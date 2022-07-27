@@ -129,3 +129,5 @@
 
 * LEZART_prob_todo\
 (xarchiv_prob_todo_lezart - page km100 wikire. Innen: WORK)
+
+* KEPZETTSEGEK_verzioi.txt (áttenni innen: WORK)
