@@ -1,6 +1,6 @@
 # km100 work
 
-→ [FIGYELT ELEMEK](FIGYELT_ELEMEK)
+→ [FIGYELT ELEMEK](FIGYELT ELEMEK)
 
 ## Segédletek
 
