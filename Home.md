@@ -4,13 +4,13 @@
 
 ## Segédletek
 
-⭕ km100_Fejlesztesi_iranyelvek_v1.4  (km100 wikire saját page)
+* [Fejlesztési irányelvek](SE-fejlesztesi-iranyelvek)
 
-⭕ km100__NJK_karlap_v1.1    (áttenni karakteralkotas könyvtára alá)
+* ⭕ km100__NJK_karlap_v1.1    (áttenni karakteralkotas könyvtára alá)
 
-⭕ km100__segedlet_v1.5
+* ⭕ km100__segedlet_v1.5
 
-⭕ km100__tomor_v6.0 (⭕ újragondolni, generálni workflow-val md merge)
+* ⭕ km100__tomor_v6.0 (⭕ újragondolni, generálni workflow-val md merge)
 
 ---
 
