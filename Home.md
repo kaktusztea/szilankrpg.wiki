@@ -2,6 +2,8 @@
 
 → [FIGYELT ELEMEK](FIGYELT-ELEMEK)
 
+→ [OUT OF SYNC](OUT-OF-SYNC)
+
 ## Segédletek
 
 * [Fejlesztési irányelvek]([SE]-Fejlesztesi-iranyelvek)
