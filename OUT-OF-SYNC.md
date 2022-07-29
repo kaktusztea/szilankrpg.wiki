@@ -39,6 +39,7 @@ Ez lehet h durva, de még finomítunk (lehet h +1 kötelező is elég)"
 "`3`-as szinttől, (ha van már Írástudó képessége), akkor tud írni/olvasni is az adott nyelven.)"
 
 ⭕Eldönteni, hogy 3-tól, vagy 4-től legyen.
+
 ---
 
 ## Méregkeverés
