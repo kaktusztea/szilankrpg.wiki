@@ -82,7 +82,7 @@ Fárasztás
 
 Tegyük fel, hogy az első oszlopot használjuk (**1. verzió**).
 
-Megsaccoljuk, hogy mennyire tápos és azt mondjuk, hogy ez pl. a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
+Megsaccoljuk, hogy a Fárasztás fortély mennyire tápos és azt mondjuk, hogy pl. ezt a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
 
 Jelenleg:
 * Harcmodor-6.szint: `46KP`
