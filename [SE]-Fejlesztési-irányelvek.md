@@ -80,9 +80,11 @@ Fárasztás
 - Követelményei: Harcmodor: 6.szint, Ügyesség: +1
 ```
 
-Együk fel, hogy az első oszlopot használjuk (`1. verzió`). Megsaccoljuk, hogy mennyire tápos és azt mondjuk, hogy ez pl. a 3. táp-kategóriába tesszük.
+Tegyük fel, hogy az első oszlopot használjuk (**1. verzió**).
 
-Így a követelményekre `80KP`-t kell költeni. Jelenleg:
+Megsaccoljuk, hogy mennyire tápos és azt mondjuk, hogy ez pl. a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
+
+Jelenleg:
 * Harcmodor-6.szint: `46KP`
 * Ügyesség +1  → `10KP`
 * Összesen: `46+10=56KP`, tehát még `80-56=24KP`-nyi követelményt kéne betenni.
