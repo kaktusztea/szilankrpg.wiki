@@ -2,9 +2,23 @@
 
 A fejlesztéshez szükség van munka-sémákra, fogalmazás- és felépítésbeli szabványokra, általános irányelvekre.
 
+---
+
 ## Képzettségek leírásához
 
-Példákat írni az egyes nehézségekre
+Amit ki kell dolgozni minden képzettségnél:
+
+- Képzettségek egyes kiemelt szintjeinek (3,6,9,12,15) esetleges követelményei
+- Példákat írni az egyes képzettségpróba-nehézségekre
+- Az adott szinten mit tud biztos tudásból a karakter
+- Képzettségek egyes szintjei által adott spec. bónuszok
+  - Lopózás/rejtőzés 12.szint vagy 15.szint(?): nem hagy nyomot a hóban (lásd mortelek). (Vagy ez fortély legyen...?)
+  - esetleg az adott szintekhez oda lehet írni, hogy az a szint melyik fortély (egyik) követelménye
+  - Lehetnek esetleges mellékhatások is!! Pl. mászás 12-nél már módosulhat a kézforma egy kicsit.
+- Van -e az adott képzettségnek „képzettség-párja”?
+- Csak biztos tudásból használható, vagy dobható rá próba? Az előbbiekre nem dobható próba, tehát ne is legyen példa próba-táblázat.
+
+---
 
 ## Fortélyok leírásához
 
@@ -47,6 +61,7 @@ Gyakorlatilag tehát a táp mértékétől függően kategorizáljuk őket. (a k
 ---
 
 ### Fortély „Táp kategóriák”
+
 Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a táblázatban megadott értékű KP-mennyiségnek kell lennie.
 > Még nem tudom, melyik oszlopot használjuk, fontos, hogy jól belőjük, mert ehhez kell igazítani majd mindent. Lehet, h az 1.kategóriára is kéne adni valami KP igényt, bár van, aminek nincs követelménye..
 
