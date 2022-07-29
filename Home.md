@@ -4,7 +4,7 @@
 
 ## Segédletek
 
-* [Fejlesztési irányelvek]([SE]-Fejlesztési-irányelvek)
+* [Fejlesztési irányelvek]([SE]-Fejlesztesi-iranyelvek)
 
 * ⭕ km100__NJK_karlap_v1.1    (áttenni karakteralkotas könyvtára alá)
 
