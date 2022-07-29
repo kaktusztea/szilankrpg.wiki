@@ -4,28 +4,7 @@
 
 → [OUT OF SYNC](OUT-OF-SYNC)
 
-## Segédletek
-
-* [Fejlesztési irányelvek]([SE]-Fejlesztesi-iranyelvek)
-
-* ⭕ km100__NJK_karlap_v1.1    (áttenni karakteralkotas könyvtára alá)
-
-* ⭕ km100__segedlet_v1.5
-
-* ⭕ km100__tomor_v6.0 (⭕ újragondolni, generálni workflow-val md merge)
-
----
-
-## Karakteralkotó eszközök
-⭕ karakteralkoto_v7.1beta.ods   (marad ods)      - "segedletek" könyvtárba
-
-⭕ km100_NJK_Tetves_teszt_v2_v1.1.odt
-
-⭕ km100_NJK_karlap_v1.1.odt
-
-⭕ km100_NJK_karlap_v1.1_ketoldalas.odt
-
-⭕ vlookup_kepletek
+→ [Fejlesztési irányelvek]([SE]-Fejlesztesi-iranyelvek)
 
 ---
 
@@ -116,6 +95,19 @@
 
 * [TODO #0X Dummy](TSzitu_0X_Dummy)
 * [PROB #0Y Dummy](PSzitu_0X_Dummy)
+
+---
+
+## Karakteralkotó eszközök
+⭕ karakteralkoto_v7.1beta.ods   (marad ods)      - "segedletek" könyvtárba
+
+⭕ km100_NJK_Tetves_teszt_v2_v1.1.odt
+
+⭕ km100_NJK_karlap_v1.1.odt
+
+⭕ km100_NJK_karlap_v1.1_ketoldalas.odt
+
+⭕ vlookup_kepletek
 
 ---
 
