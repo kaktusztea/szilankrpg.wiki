@@ -12,89 +12,89 @@
 
 ### Karakteralkotás
 
-* [TODO #0X Dummy](TKar_0X_Dummy)
-* [PROB #0Y Dummy](PKar_0X_Dummy)
+- [TODO #0X Dummy]([T]Kar_0X_Dummy)
+- [PROB #0Y Dummy]([P]Kar_0X_Dummy)
 
 ###  Képzettségrendszer
 
-* [Prob #08: Rejtőzés vs Észlelés](PKepz.08_Rejtozes.vs.eszleles)
-* [TODO #0X Dummy](TKar_0X_Dummy)
-* [PROB #0Y Dummy](PKar_0X_Dummy)
+- [Prob #08: Rejtőzés vs Észlelés]([P]Kepz.08_Rejtozes.vs.eszleles)
+- [TODO #0X Dummy]([T]Kepz_0X_Dummy)
+- [PROB #0Y Dummy]([P]Kepz_0X_Dummy)
 
 ### Fortélyok
 
-* [TODO #0X Dummy](TFort_0X_Dummy)
-* [PROB #0Y Dummy](PFort_0X_Dummy)
+- [TODO #0X Dummy]([T]Fort_0X_Dummy)
+- [PROB #0Y Dummy]([P]Fort_0X_Dummy)
 
 ### Tradíciók
 
-* [TODO #0X Dummy](TFort_0X_Dummy)
-* [PROB #0Y Dummy](PFort_0X_Dummy)
+- [TODO #0X Dummy]([T]Trad_0X_Dummy)
+- [PROB #0Y Dummy]([P]Trad_0X_Dummy)
 
 ### Harcrendszer
 
-* [TODO #0X Dummy](THarc_0X_Dummy)
-* [PROB #0Y Dummy](PHarc_0X_Dummy)
+- [TODO #0X Dummy]([T]Harc_0X_Dummy)
+- [PROB #0Y Dummy]([P]Harc_0X_Dummy)
 
 ### Távharc
 
-* [TODO #0X Dummy](TTavharc_0X_Dummy)
-* [PROB #0Y Dummy](PTavharc_0X_Dummy)
+- [TODO #0X Dummy]([T]Tavharc_0X_Dummy)
+- [PROB #0Y Dummy]([P]Tavharc_0X_Dummy)
 
 ### Pszi
 
-* [TODO #0X Dummy](TPszi_0X_Dummy)
-* [PROB #0Y Dummy](PPszi_0X_Dummy)
+- [TODO #0X Dummy]([T]Pszi_0X_Dummy)
+- [PROB #0Y Dummy]([P]Pszi_0X_Dummy)
 
 ### Mágiarendszer
 
-* [TODO #0X Dummy](TMagia_0X_Dummy)
-* [PROB #0Y Dummy](PMagia_0X_Dummy)
+- [TODO #0X Dummy]([T]Magia_0X_Dummy)
+- [PROB #0Y Dummy]([P]Magia_0X_Dummy)
 
 ### Mágia - Magasmágia
 
-* [TODO #0X Dummy](TMagiaMag_0X_Dummy)
-* [PROB #0Y Dummy](PMagiaMag_0X_Dummy)
+- [TODO #0X Dummy]([T]MagiaMag_0X_Dummy)
+- [PROB #0Y Dummy]([P]MagiaMag_0X_Dummy)
 
 ### Mágia - Vulgármágia
 
-* [TODO #0X Dummy](TMagiaVulg_0X_Dummy)
-* [PROB #0Y Dummy](PMagiaVulg_0X_Dummy)
+- [TODO #0X Dummy]([T]MagiaVulg_0X_Dummy)
+- [PROB #0Y Dummy]([P]MagiaVulg_0X_Dummy)
 
 ### Mágia - Papi
 
-* [TODO #0X Dummy](TMagiaPapi_0X_Dummy)
-* [PROB #0Y Dummy](PMagiaPapi_0X_Dummy)
+- [TODO #0X Dummy]([T]MagiaPapi_0X_Dummy)
+- [PROB #0Y Dummy]([P]MagiaPapi_0X_Dummy)
 
 ### Mágia - Sámánmágia
 
-* [TODO #0X Dummy](TMagiaSam_0X_Dummy)
-* [PROB #0Y Dummy](PMagiaVSam_0X_Dummy)
+- [TODO #0X Dummy]([T]MagiaSam_0X_Dummy)
+- [PROB #0Y Dummy]([P]MagiaSam_0X_Dummy)
 
 ### Mágia - Bárdmágia
 
-* [TODO #0X Dummy](TMagiaBard_0X_Dummy)
-* [PROB #0Y Dummy](PMagiaBard_0X_Dummy)
+- [TODO #0X Dummy]([T]MagiaBard_0X_Dummy)
+- [PROB #0Y Dummy]([P]MagiaBard_0X_Dummy)
 
 ### Mágia - Ordani tűzmágia
 
-* [TODO #0X Dummy](TMagiaTuz_0X_Dummy)
-* [PROB #0Y Dummy](PMagiaTuz_0X_Dummy)
+- [TODO #0X Dummy]([T]MagiaTuz_0X_Dummy)
+- [PROB #0Y Dummy]([P]MagiaTuz_0X_Dummy)
 
 ### Slan
 
-* [TODO #0X Dummy](TSlan_0X_Dummy)
-* [PROB #0Y Dummy](PSlan_0X_Dummy)
+- [TODO #0X Dummy]([T]Slan_0X_Dummy)
+- [PROB #0Y Dummy]([P]Slan_0X_Dummy)
 
 ### Érzékelés/Észlelés
 
-* [TODO #0X Dummy](TErzek_0X_Dummy)
-* [PROB #0Y Dummy](PErzek_0X_Dummy)
+- [TODO #0X Dummy]([T]Erzek_0X_Dummy)
+- [PROB #0Y Dummy]([P]Erzek_0X_Dummy)
 
 ### Szituációk
 
-* [TODO #0X Dummy](TSzitu_0X_Dummy)
-* [PROB #0Y Dummy](PSzitu_0X_Dummy)
+- [TODO #0X Dummy]([T]Szitu_0X_Dummy)
+- [PROB #0Y Dummy]([P]Szitu_0X_Dummy)
 
 ---
 
@@ -114,6 +114,7 @@
 ## Archív
 
 - [Belharc, mint képzettség]([AR]-Belharc-mint-kepzettseg)
+
 - [Archív törölt fortélyok](xarchiv_torolt_fortelyok)
 
 - Sebzes_es_VE_csokk_lepesszama.odt\
