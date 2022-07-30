@@ -113,15 +113,16 @@
 
 ## Archív
 
-* [Archív törölt fortélyok](xarchiv_torolt_fortelyok)
+- [Belharc, mint képzettség]([AR]-Belharc-mint-kepzettseg)
+- [Archív törölt fortélyok](xarchiv_torolt_fortelyok)
 
-* Sebzes_es_VE_csokk_lepesszama.odt\
+- Sebzes_es_VE_csokk_lepesszama.odt\
 (xarchiv_sebzes_es_VE_csokk_lepesszama - page km100 wikire. Innen: WORK/hasznos_de_nem_nyitott)
 
-* pancelok_draft__lezart.odt\
+- pancelok_draft__lezart.odt\
 (xarchiv_pancelok_draft__lezart. - page km100 wikire. Innen: WORK/hasznos_de_nem_nyitott)
 
-* LEZART_prob_todo\
+- LEZART_prob_todo\
 (xarchiv_prob_todo_lezart - page km100 wikire. Innen: WORK)
 
-* KEPZETTSEGEK_verzioi.txt (áttenni innen: WORK)
+- KEPZETTSEGEK_verzioi.txt (áttenni innen: WORK)
