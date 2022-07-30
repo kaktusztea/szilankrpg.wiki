@@ -7,6 +7,33 @@ Ide kerülnek azok a tesztelendő változtatások, amelyek működését külön
 
 ---
 
+## Harcrendszer
+
+### Egészség kategóriák TÉ levonásai jók?
+
+(0; -10; -20; -30)
+→ Ezekből lejön: (Önuralom + Fájdalomtűrés)
+
+---
+
+### Erőbónusz
+
+Jó-e így: +(ERŐ/2) SP
+
+---
+
+### Harcos elme nem túl erõs-e?
+
+Ha az új VÉ csökkentést használjuk, akkor meg nem túl gyenge..? :)
+
+---
+
+### VÉ csökkentés
+
+- Nem túl halálos az új rendszer?
+
+- hogy legyen? Mindig legyen VÉ csökk vagy csak túldobott VÉ esetén? Ha az autóbbi, akkor pl. egy pajzsos embernek soha nem verik le a VÉ-jét.
+
 ### 1 HM/CM = 5 KP
 
 Jó ez az érték, vagy legyen inkább 4 KP?
