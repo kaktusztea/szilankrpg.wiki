@@ -4,6 +4,14 @@ A fejlesztéshez szükség van munka-sémákra, fogalmazás- és felépítésbel
 
 ---
 
+## Szabályok kifejtéséhez
+
+Minden fejezet legelején pár nagyon sűrű táblázat, ami összefoglalja, amit utána kifejtünk részletesen. Így játék közben nem kell túrni.
+
+Ezeket a táblázatokat aztán a ⭕**Tömör**⭕ doksiba betenni.
+
+---
+
 ## Képzettségek leírásához
 
 Amit ki kell dolgozni minden képzettségnél:
@@ -33,20 +41,6 @@ Amit ki kell dolgozni minden képzettségnél:
 * Az azonos területet tápoló fortélyok által adott típusú harcérték módosítók közül csak a nagyobbik számít!
 
 * Egy szinten nem vehető fel két olyan Fortély, amelyek ugyanazt a jellemzőt/képzettséget, stb módosítják. Sőt a Fortélyok ne is nagyon tápoljanak konkrét számértékeket, inkább speciális képességeket, lehetőségeket adjanak. Pl. Kobratánc
-
----
-
-## Szabályok kifejtéséhez
-
-Minden fejezet legelején pár nagyon sűrű táblázat, ami összefoglalja, amit utána kifejtünk részletesen. Így játék közben nem kell túrni.
-
----
-
-## Fegyverek megalkotásához
-
-* Esetleges követelményeket beírni a leírásba. Például:
-  * Erő követelmény, Előtörténet, Klán, stb.
-* A karakter döntheti el, hogy egy vagy két kézre fogva forgatja a fegyvert.
 
 ---
 
@@ -103,6 +97,14 @@ Jelenleg:
 * Harcmodor-6.szint: `46KP`
 * Ügyesség +1  → `10KP`
 * Összesen: `46+10=56KP`, tehát még `80-56=24KP`-nyi követelményt kéne betenni.
+
+---
+
+## Fegyverek megalkotásához
+
+* Esetleges követelményeket beírni a leírásba. Például:
+  * Erő követelmény, Előtörténet, Klán, stb.
+* A karakter döntheti el, hogy egy vagy két kézre fogva forgatja a fegyvert.
 
 ---
 
