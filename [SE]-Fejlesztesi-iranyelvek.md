@@ -30,21 +30,21 @@ Amit ki kell dolgozni minden képzettségnél:
 
 ## Fortélyok leírásához
 
-* Nincs szükség +500db D20-ból átemelt fortélyra, csak nagyon indokolt esetben. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe, vagy a karakter leírásába, vagy KM adhatja Karmában. Tehát D20-hoz képest **sokkal kevesebb** Fortély legyen.
+- Nincs szükség +500db D20-ból átemelt fortélyra, csak nagyon indokolt esetben. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe, vagy a karakter leírásába, vagy KM adhatja Karmában. Tehát D20-hoz képest **sokkal kevesebb*- Fortély legyen.
 
-* Nem csak reformálás szempontjából kell végigmenni a fortélyokon, hanem az „Én felvenném -e”, illetve az „Egy NJK-nak a KM felvenné -e” típusú gondolatmenetet. Ami felesleges, vagy életképtelen, azt szüntessük meg.
+- Nem csak reformálás szempontjából kell végigmenni a fortélyokon, hanem az „Én felvenném -e”, illetve az „Egy NJK-nak a KM felvenné -e” típusú gondolatmenetet. Ami felesleges, vagy életképtelen, azt szüntessük meg.
 
-* Kellenének sablon követelmény kategóriák (pl. 6.szint v.melyik képzettségben, stb), hogy ne hasra ütés szerűek legyenek a követelmények. Egységes rendszert használni a fortélyok Követelményeinél.
+- Kellenének sablon követelmény kategóriák (pl. 6.szint v.melyik képzettségben, stb), hogy ne hasra ütés szerűek legyenek a követelmények. Egységes rendszert használni a fortélyok Követelményeinél.
 
-* A Fortélyok nem kerülnek sok KP-ba (15KP), de soknak van követelménye. Pl. a Kobratánc csak Gorviki iskolában tanuló fejvadász számára hozzáférhető, Összpontosítás, és Kardvívás (képzettség) és Kétkezes harc (fortély) követelményei vannak (értékeket nem írok, mert még változhat)
+- A Fortélyok nem kerülnek sok KP-ba (15KP), de soknak van követelménye. Pl. a Kobratánc csak Gorviki iskolában tanuló fejvadász számára hozzáférhető, Összpontosítás, és Kardvívás (képzettség) és Kétkezes harc (fortély) követelményei vannak (értékeket nem írok, mert még változhat)
 
-* Az azonos területet tápoló fortélyok által adott típusú harcérték módosítók közül csak a nagyobbik számít!
+- Az azonos területet tápoló fortélyok által adott típusú harcérték módosítók közül csak a nagyobbik számít!
 
-* Egy szinten nem vehető fel két olyan Fortély, amelyek ugyanazt a jellemzőt/képzettséget, stb módosítják. Sőt a Fortélyok ne is nagyon tápoljanak konkrét számértékeket, inkább speciális képességeket, lehetőségeket adjanak. Pl. Kobratánc
+- Egy szinten nem vehető fel két olyan Fortély, amelyek ugyanazt a jellemzőt/képzettséget, stb módosítják. Sőt a Fortélyok ne is nagyon tápoljanak konkrét számértékeket, inkább speciális képességeket, lehetőségeket adjanak. Pl. Kobratánc
 
 ---
 
-## Alapelvek fortélyok kidolgozásához
+## Alapelvek fortélyok kidolgozásához, Fortély „Táp kategóriák”
 
 Ki kéne alakítani 5 elméleti Fortély kategóriát attól függően, hogy mekkora tápot adnak. Félreértés elkerülése végett: igaz, hogy most is fokokra vannak osztva, de van amelyik csak 1 fokú és mégis nagy tápot ad (pl. Szabotőr). **Ezek a kategóriák csak fejlesztéshez kellenek a játékban sehol nem jelennek meg!**
 
@@ -54,10 +54,8 @@ Gyakorlatilag tehát a táp mértékétől függően kategorizáljuk őket. (a k
 
 ---
 
-### Fortély „Táp kategóriák”
-
 Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a táblázatban megadott értékű KP-mennyiségnek kell lennie.
-> Még nem tudom, melyik oszlopot használjuk, fontos, hogy jól belőjük, mert ehhez kell igazítani majd mindent. Lehet, h az 1.kategóriára is kéne adni valami KP igényt, bár van, aminek nincs követelménye..
+> ⭕ Még nem tudom, melyik oszlopot használjuk, fontos, hogy jól belőjük, mert ehhez kell igazítani majd mindent. Lehet, h az 1. kategóriára is kéne adni valami KP igényt, bár van, aminek nincs követelménye..
 
 | Táp-kategória | 1. verzió (teszt)  | 2. verzió (teszt) |
 | ----------- | :-----------: | :-----------: |
@@ -68,9 +66,10 @@ Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a
 | 5.kategória | 160 KP | 200 KP |
 
 Követelmények szerint megkülönböztetünk:
-* Képzettségeket (KP igényük 1:1-ben számít be)
-* ⭕ Fortélyok (nehéz a KP-sítésük..., esetleg annak a fortélynak a táp-kategória KP-igénye) ⭕
-* Tulajdonságok: az alábbi táblázat szerint „számítanak be”:
+
+- Képzettségeket (KP igényük 1:1-ben számít be)
+- ⭕ Fortélyok (nehéz a KP-sítésük..., esetleg annak a fortélynak a táp-kategória KP-igénye) ⭕
+- Tulajdonságok: az alábbi táblázat szerint „számítanak be”:
 
 | Tulajdonság | 1. verzió (teszt)  | 2. verzió (teszt) |
 | ----------- | :-----------: | :-----------: |
@@ -94,17 +93,18 @@ Tegyük fel, hogy az első oszlopot használjuk (**1. verzió**).
 Megsaccoljuk, hogy a Fárasztás fortély mennyire tápos és azt mondjuk, hogy pl. ezt a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
 
 Jelenleg:
-* Harcmodor-6.szint: `46KP`
-* Ügyesség +1  → `10KP`
-* Összesen: `46+10=56KP`, tehát még `80-56=24KP`-nyi követelményt kéne betenni.
+
+- Harcmodor-6.szint: `46KP`
+- Ügyesség +1  → `10KP`
+- Összesen: `46+10=56KP`, tehát még `80-56=24KP`-nyi követelményt kéne betenni.
 
 ---
 
 ## Fegyverek megalkotásához
 
-* Esetleges követelményeket beírni a leírásba. Például:
-  * Erő követelmény, Előtörténet, Klán, stb.
-* A karakter döntheti el, hogy egy vagy két kézre fogva forgatja a fegyvert.
+- Esetleges követelményeket beírni a leírásba. Például:
+  - Erő követelmény, Előtörténet, Klán, stb.
+- A karakter döntheti el, hogy egy vagy két kézre fogva forgatja a fegyvert.
 
 ---
 
