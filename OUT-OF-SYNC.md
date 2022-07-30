@@ -1,3 +1,9 @@
+## Érzékek KP igénye
+
+**Érzékek** és **Karakteralkotás** doksik nincsenek szinkronban a KP igény tekintetében!
+
+---
+
 ## Fajok bónuszai
 
 > 01_karakteralkotas
