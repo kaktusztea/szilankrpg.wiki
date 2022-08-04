@@ -68,3 +68,13 @@ Tisztázni az elnevezést, mert több helyen egymás szinonímájaként használ
 ⭕ README.md oldalt is csekkolni.
 
 ---
+
+## Demonológia
+
+A démonokra varázslás a "biztos tudás" és a "próba táblázatok" tartalmában inkonzisztens.
+
+⭕ Egységesíteni.
+
+Lásd a `Demonológia` képzettség leírását.
+
+---
