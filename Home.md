@@ -117,7 +117,7 @@
 
 - [Belharc, mint képzettség]([AR]-Belharc-mint-kepzettseg)
 
-- [Archív törölt fortélyok](xarchiv_torolt_fortelyok)
+- ⭕(create)[Archív törölt fortélyok](xarchiv_torolt_fortelyok)
 
 - Sebzes_es_VE_csokk_lepesszama.odt\
 (xarchiv_sebzes_es_VE_csokk_lepesszama - page km100 wikire. Innen: WORK/hasznos_de_nem_nyitott)
