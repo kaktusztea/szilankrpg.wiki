@@ -78,3 +78,11 @@ A démonokra varázslás a "biztos tudás" és a "próba táblázatok" tartalmá
 Lásd a `Demonológia` képzettség leírását.
 
 ---
+
+## Nyelvismeret
+
+**X**. szinttől ha van már Írástudó fortélya, akkor tud írni/olvasni is az adott nyelven.
+
+- A [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/new/021_kepzettseglista.md) doksiban 3-as szint van!
+- A Nyelvismeret képzettség doksiban 4-es szint.
+
