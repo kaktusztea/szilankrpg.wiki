@@ -1,7 +1,7 @@
 ## Belharc (mint képzettség)
 
-> Info: Belharc, mint képzettség megszűnt, most már fortély.\
-> Az alábbi anyag csak megőrzésre van.
+> Info: Belharc, mint képzettség megszűnt, most már fortély❗\
+> Az alábbi anyag csak megőrzésre van, nem aktuális❗
 
 ### Fegyvertelen belharc (átlagos)
 
