@@ -84,5 +84,5 @@ Lásd a `Demonológia` képzettség leírását.
 **X**. szinttől ha van már Írástudó fortélya, akkor tud írni/olvasni is az adott nyelven.
 
 - A [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/new/021_kepzettseglista.md) doksiban 3-as szint van!
-- A Nyelvismeret képzettség doksiban 4-es szint.
+- A [Nyelvismeret](https://github.com/kaktusztea/km100/blob/master/new/kepzettsegek/x_nyelvismeret.md) képzettség doksiban 4-es szint.
 
