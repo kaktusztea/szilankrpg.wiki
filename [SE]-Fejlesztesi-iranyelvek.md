@@ -4,6 +4,28 @@ A fejlesztéshez szükség van munka-sémákra, fogalmazás- és felépítésbel
 
 ---
 
+## A km100 filozófiájának sarokkövei
+
+Nagyfokú realitás, a lehető legtöbb számolást igénylő részlet karakteralkotási időbe való tolásával. "Másodhegedűs" szerep, azaz a mesélő "keze alá dolgozó", görülékeny rendszer. Az első mindig a misztikus, kalandos történet hangulata és annak karakterei - a rendszer csak "aláteszi" a kereteket.
+
+Komplexebb események során a számolási terhek tudatos elosztása játékos és mesélő között. Ez utóbbi tehermentesítése is fontos szempont. Vannak "félkész" értékek, amiket a játékos (még dobálás előtt) előre kiszámolhat - így gyorsítva a játékot.
+
+Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk eltérő jellegének előtérbe helyezésén keresztül.
+
+**Harc**:
+
+- A harcrendszer kiemelten alapoz a szituációk eltérő voltára, ugyanaz a két karakter más-más körülmények, fegyverek, páncélok és taktikák alkalmazásával gyökeresen más esélyekkel indul, így aki ésszel harcol, nagyon sokat nyerhet.
+- A lőfegyverek alapesetben rendkívül halálosak, viszont a vérteknek szintén nagy szerep jut (nem csak) ennek ellensúlyozására, illetve a célpont láthatósága, mozgása is sokat nehezít.
+
+**Mágia**:
+
+- misztikus elemekben a nagyon erős hangulati és szituáció-függés, kiszámíthatatlanság. A mágia NEM alternatív fizika. Ugyanaz a varázslat máshogy viselkedhet, vagy könnyebb/nehezebb a körülmények/együttállások/alkalmazó személyétől/hatalmától függően.
+- mágiában kisebb/nagyobb mellékhatások, különösen nagy hatalmú varázslatok esetében
+- papi mágiában igencsak számít az adott isten aktuális "befolyása" a világon, a papok hatalom tekintetében nem tekinthetőek egyenlőnek
+- egyes varázslatok fizikailag is kimerítőek lehetnek, mágikus fáradás
+
+---
+
 ## Szabályok kifejtéséhez
 
 Minden fejezet legelején pár nagyon sűrű táblázat, ami összefoglalja, amit utána kifejtünk részletesen. Így játék közben nem kell túrni.
