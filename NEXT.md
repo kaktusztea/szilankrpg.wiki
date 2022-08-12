@@ -1,0 +1,21 @@
+Merre tovább a képzettségrendszer struktúrálással?
+
+Ezeket meg kéne írni, de van -e értelmük egyáltalán?
+
+022_01_harci_kepzettsegek_intro.md
+...
+
+---
+
+1. Maradjon, ahogy van
+
+2. Szétvágni kategória-csoportok szerint (világi, harci, stb) és külön alkönyvtárba tenni őket.
+
+A közös kepzettseglista.md file-t is szétvágni?
+
+- Egybenhagyni előny: Azért jó egyben látni, nem kell (?) keresgélni annyit
+- Szétvágva előny: könnyebben kezelhető
+
+A 2. esetben használnánk ezeket az intró doksikat:
+
+022_01_harci_kepzettsegek_intro.md, stb.
