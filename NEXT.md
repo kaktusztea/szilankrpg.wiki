@@ -1,3 +1,9 @@
+# Következő lépések a fejlesztésben
+
+Jelenleg épp az odt-ből markdownba konvertálás történik. A "new" alkönyvtárban gyűlik az új, már konvertált struktúra. Ha kész, akkor egy gyors mozdulattal kicseréjük a főkönyvtárban levő doksikkal.
+
+---
+
 Merre tovább a képzettségrendszer struktúrálással?
 
 Ezeket meg kéne írni, de van -e értelmük egyáltalán?
@@ -5,11 +11,10 @@ Ezeket meg kéne írni, de van -e értelmük egyáltalán?
 022_01_harci_kepzettsegek_intro.md
 ...
 
----
 
-1. Maradjon, ahogy van
+> 1. Maradjon, ahogy van
 
-2. Szétvágni kategória-csoportok szerint (világi, harci, stb) és külön alkönyvtárba tenni őket.
+> 2. Szétvágni kategória-csoportok szerint (világi, harci, stb) és külön alkönyvtárba tenni őket.
 
 A közös kepzettseglista.md file-t is szétvágni?
 
