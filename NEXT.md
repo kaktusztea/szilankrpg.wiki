@@ -4,7 +4,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. A "new" alkönyvt
 
 ---
 
-Merre tovább a képzettségrendszer struktúrálással?
+## Merre tovább a képzettségrendszer struktúrálással?
 
 Ezeket meg kéne írni, de van -e értelmük egyáltalán?
 
@@ -24,3 +24,11 @@ A közös kepzettseglista.md file-t is szétvágni?
 A 2. esetben használnánk ezeket az intró doksikat:
 
 022_01_harci_kepzettsegek_intro.md, stb.
+
+---
+
+## Fortélyok
+
+- fortély template megalkotása
+- ha megvan a template, migrálni a fortély doksit md formátumba
+- fortély tápkategóriák (Bálint, Márk) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá

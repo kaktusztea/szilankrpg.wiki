@@ -1,3 +1,5 @@
+Jele a doksikban: 👀 (erre keress)
+
 Ide kerülnek azok a tesztelendő változtatások, amelyek működését külön figyelni kell játék során. Szempontok:
 
 * Nem túl tápos/gyenge?
