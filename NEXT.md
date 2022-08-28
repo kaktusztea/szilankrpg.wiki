@@ -29,6 +29,5 @@ A 2. esetben használnánk ezeket az intró doksikat:
 
 ## Fortélyok
 
-- fortély template megalkotása
-- ha megvan a template, migrálni a fortély doksit md formátumba
+- migrálni a fortély doksit md formátumba (folyamatban)
 - fortély tápkategóriák (Bálint, Márk) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá
