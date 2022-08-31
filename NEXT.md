@@ -30,7 +30,7 @@ A 2. esetben használnánk ezeket az intró doksikat:
 ## Fortélyok
 - Kevesebb kategória (vagy több kategória egy doksiban)?
   - Karmák, Háttér fortélyok
-  - Általános fortélyok, Alvilági és fizikai fortélyok
+  - Általános, Alvilági, Fizikai fortélyok
   - Harci fortélyok, Íjász/hajítás fortélyok, Lovas fortélyok
   - Titkos fortélyok
 - migrálni a fortély doksit md formátumba (folyamatban)
