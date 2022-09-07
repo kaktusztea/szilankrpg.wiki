@@ -36,6 +36,7 @@ A 2. esetben használnánk ezeket az intró doksikat:
 - migrálni a fortély doksit md formátumba (folyamatban)
 - fortély tápkategóriák (Bálint, Márk) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá
 
+---
 
 ## Konvertálás utáni fontos lépések
 
