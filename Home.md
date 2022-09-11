@@ -10,6 +10,10 @@
 
 ---
 
+→ [Fortély Drafts](DRAFT-FORTELY)
+
+---
+
 ## TODO, Problémák
 
 ### Karakteralkotás
