@@ -20,3 +20,11 @@ Megnézni, mi a régiben. Ha nem kell, töröljük.
 - Lótáncoltatás
 - Lovas íjászat
 - Képzett lovasroham
+
+---
+
+## Íjász, Hajítás fortélyok
+
+⭕TODO⭕: Újra átnézni őket, főleg a követelményeket a következő szempontok szerint:
+
+- Észlelés és Összpontosítás képzettségek mint követelmények
