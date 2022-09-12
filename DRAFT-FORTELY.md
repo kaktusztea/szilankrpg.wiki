@@ -1,4 +1,4 @@
-## Harcis fortélyok
+## Harci fortélyok
 
 ### Kiegészítő támadás (1 fok)
 Már van ilyen manőver...
