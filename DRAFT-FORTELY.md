@@ -1,17 +1,13 @@
 ## Harci fortélyok
 
-### Kiegészítő támadás (1 fok)
-Már van ilyen manőver...
+- Kiegészítő támadás (1 fok)
+  - Már van ilyen manőver...
 
----
+- Távoltartás
+  - Jelenleg a Manőverekhez is be van írva. Harci fortély legyen vagy Manőver??
 
-### Távoltartás
-Jelenleg a Manőverekhez is be van írva. Harci fortély legyen vagy Manőver??
-
----
-
-### Mesterkör (2 fok)
-Megnézni, mi a régiben. Ha nem kell, töröljük.
+- Mesterkör (2 fok)
+  - Megnézni, mi a régiben. Ha nem kell, töröljük.
 
 ---
 ## Lovas fortélyok
