@@ -16,6 +16,7 @@ Megnézni, mi a régiben. Ha nem kell, töröljük.
 ---
 ## Lovas fortélyok
 
+Kidolgozni az alábbi fortélyokat:
 - Legázolás
 - Lótáncoltatás
 - Lovas íjászat
