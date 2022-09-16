@@ -36,6 +36,7 @@ A 2. esetben használnánk ezeket az intró doksikat:
   - Titkos fortélyok
 - migrálni a fortély doksit md formátumba (folyamatban)
 - fortély tápkategóriák (Bálint, Márk) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá
+  - Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
 
 ---
 
