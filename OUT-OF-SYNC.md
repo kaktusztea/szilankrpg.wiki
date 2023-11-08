@@ -21,15 +21,6 @@ Ez lehet h durva, de még finomítunk (lehet h +1 kötelező is elég)"
 
 ---
 
-## 1 HM/CM = 5 KP ✅
-(**csekkolni, hogy nem out of sync valahol**)
-
-- karakteralkoto ods: módosítva ✅
-- 01_karakteralkotas: "Harcérték módosítók (HM) / Célzóérték módosítók (CM)": már jó volt✅
-- 05_harcrendszer: Harcérték Módosító (HM) módosítva ✅
-
----
-
 ## Nyelvismeret és Írástudó fortély kapcsolata
 
 > 02_kepzettsegrendszer
