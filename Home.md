@@ -105,7 +105,7 @@
 ---
 
 ## Karakteralkotó eszközök
-⭕ karakteralkoto_v7.1beta.ods   (marad ods)      - "segedletek" könyvtárba
+⭕ karakteralkoto_v7.2.ods   (marad ods)      - "segedletek" könyvtárban
 
 ⭕ km100_segedlet_karakteralkotas_v6.0beta4 (odt, csak táblázatok karakteralkotáshoz a main könyvtárban. ⭕Eldönteni, hogy lehet -e mardown-osítani, vagy maradjon odt)
 
