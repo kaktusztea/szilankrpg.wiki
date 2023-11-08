@@ -1,3 +1,10 @@
+## Találat/Túlütés, VÉ csökkentés
+
+- Túlütés az az, ha TE>=VÉ ?
+- Találatkor legyen kiskockás VÉ csökkentés PLUSZ az ÉB sebből jövő VÉ csökkentés?
+  - Logikus lenne, hogy **mindkettő**, de lassít: kiskocka nézegetése, SP számolása, ÉP táblázat nézegetése
+
+
 ## Érzékek KP igénye
 
 **Érzékek** és **Karakteralkotás** doksik nincsenek szinkronban a KP igény tekintetében!
