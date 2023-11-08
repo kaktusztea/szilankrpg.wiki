@@ -29,6 +29,12 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 
 ---
 
+### 1 HM/CM = 5 KP
+
+Jó ez az érték, vagy legyen inkább 4 KP?
+
+---
+
 ### Erőbónusz
 
 Jó-e így: +(ERŐ/2) SP
@@ -38,15 +44,3 @@ Jó-e így: +(ERŐ/2) SP
 ### Harcos elme nem túl erõs-e?
 
 Ha az új VÉ csökkentést használjuk, akkor meg nem túl gyenge..? :)
-
----
-
-### 1 HM/CM = 5 KP
-
-Jó ez az érték, vagy legyen inkább 4 KP?
-
----
-
-### Edzettség fortély nem túl táp?
-
-Dávid szerint de.
