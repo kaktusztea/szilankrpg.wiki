@@ -20,6 +20,8 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 - sebző találatkor legyen kiskockás VÉ csökkentés **PLUSZ** az ÉB sebből jövő VÉ csökkentés?
   - Logikus lenne, hogy **mindkettő**, de lassít: kiskocka nézegetése, SP számolása, ÉP táblázat nézegetése
 
+---
+
 ### Egészség kategóriák TÉ levonásai jók?
 
 (0; -10; -20; -30)
