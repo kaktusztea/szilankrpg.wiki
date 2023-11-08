@@ -2,10 +2,14 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. A "new" alkönyvtárban gyűlik az új, már konvertált struktúra. Ha kész, akkor egy gyors mozdulattal kicseréjük a főkönyvtárban levő doksikkal.
 
+- Itt tartok: 1.1.3: Sebesülés (Harcrendszer doksiból)
+
 A másik vonal a yaml és json formátumban való tárolás: képzettségek, fortélyok, fegyverek, karaktersablon (csak nem kalkulált értékek).
 Felhasználásuk:
 1. Dinamikus markdown generálás a yaml sablonokból (képzettségek, fortélyok) commit hook-ként localban, vagy manuálisan futtatva.
 2. Flask+Jinja alapú karakteralkotó felület, kalkulált értékekkel együtt exportálható karakterlap formátum.
+
+- Itt tartok: Fortélyok yaml-be konvertálása és generálása (Forgószél támadás)
 
 ---
 
