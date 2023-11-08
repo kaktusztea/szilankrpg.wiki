@@ -8,6 +8,7 @@ Ide kerülnek azok a tesztelendő változtatások, amelyek működését külön
 * Nem borítja az erőviszonyokat?
 
 A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kifejtett, vonatkozó szekcióra.
+
 ---
 
 ## Harcrendszer
