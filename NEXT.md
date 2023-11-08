@@ -2,7 +2,7 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. A "new" alkönyvtárban gyűlik az új, már konvertált struktúra. Ha kész, akkor egy gyors mozdulattal kicseréjük a főkönyvtárban levő doksikkal.
 
-- Itt tartok: 1.1.3: Sebesülés (Harcrendszer doksiból)
+- Itt tartok: 1.2 Harc (Harcrendszer doksiból)
 
 A másik vonal a yaml és json formátumban való tárolás: képzettségek, fortélyok, fegyverek, karaktersablon (csak nem kalkulált értékek).
 Felhasználásuk:
