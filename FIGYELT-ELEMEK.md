@@ -13,11 +13,12 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 
 ## Harcrendszer
 
-
 ### VÉ csökkentés
 
-- Nem túl halálos az új rendszer?
+- Nem túl halálos az új rendszer (TE>=VÉ)?
 - hogy legyen? Mindig legyen VÉ csökk (mint most) vagy csak túldobott VÉ esetén? Ha az autóbbi, akkor pl. egy pajzsos embernek soha nem verik le a VÉ-jét.
+- sebző találatkor legyen kiskockás VÉ csökkentés **PLUSZ** az ÉB sebből jövő VÉ csökkentés?
+  - Logikus lenne, hogy **mindkettő**, de lassít: kiskocka nézegetése, SP számolása, ÉP táblázat nézegetése
 
 ### Egészség kategóriák TÉ levonásai jók?
 
