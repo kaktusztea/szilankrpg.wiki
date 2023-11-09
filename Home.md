@@ -8,6 +8,8 @@
 
 → [Fejlesztési irányelvek]([SE]-Fejlesztesi-iranyelvek)
 
+→ [Software tervek](Software)
+
 ---
 
 → [Fortély Drafts](DRAFT-FORTELY)
