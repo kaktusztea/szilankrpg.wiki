@@ -1,3 +1,9 @@
+## MGT
+
+Más levonások járnak 1 MGT után a [053_01_mgt.md](https://github.com/kaktusztea/km100/blob/master/new/053_01_mgt.md)-ben és más a [Vértek, Páncélok](https://github.com/kaktusztea/km100/blob/master/km100_05_harc.pdf) fejezetben (1.6.5)!
+
+---
+
 ## Érzékek KP igénye
 
 **Érzékek** és **Karakteralkotás** doksik nincsenek szinkronban a KP igény tekintetében!
