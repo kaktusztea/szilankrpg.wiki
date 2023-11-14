@@ -46,6 +46,12 @@ Ez lehet h durva, de még finomítunk (lehet h +1 kötelező is elég)"
 
 ---
 
+## Pszi
+
+Kinn van külön doksiban és a Fortélyok doksiban is benn van. Szinkronizálni!
+
+---
+
 ## Mozaikmágia vs. Magasmágia
 
 Tisztázni az elnevezést, mert több helyen egymás szinonímájaként használjuk. VISZONT: a 02_kepzettsegrendszer doksiban van a Mozaikmágia ÉS külön a Magasmágia (táblázatban), amiben egy szál iskola képzettség árválkodik: "Ceremoniális mágiák???"
