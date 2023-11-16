@@ -36,21 +36,9 @@
 | Mágia - Sámánmágia  | - [TODO #0X Dummy]([T]MagiaSam_0X_Dummy)<br/>- [PROB #0Y Dummy]([P]MagiaSam_0X_Dummy)     |
 | Mágia - Bárdmágia   | - [TODO #0X Dummy]([T]MagiaBard_0X_Dummy)<br/>- [PROB #0Y Dummy]([P]MagiaBard_0X_Dummy)   |
 | Mágia - Ordani tűzmágia | - [TODO #0X Dummy]([T]MagiaTuz_0X_Dummy)<br/>- [PROB #0Y Dummy]([P]MagiaTuz_0X_Dummy) |
-
-### Slan
-
-- [TODO #0X Dummy]([T]Slan_0X_Dummy)
-- [PROB #0Y Dummy]([P]Slan_0X_Dummy)
-
-### Érzékelés/Észlelés
-
-- [TODO #0X Dummy]([T]Erzek_0X_Dummy)
-- [PROB #0Y Dummy]([P]Erzek_0X_Dummy)
-
-### Szituációk
-
-- [TODO #0X Dummy]([T]Szitu_0X_Dummy)
-- [PROB #0Y Dummy]([P]Szitu_0X_Dummy)
+| Slan            |- [TODO #0X Dummy]([T]Slan_0X_Dummy)<br/>- [PROB #0Y Dummy]([P]Slan_0X_Dummy)        |
+| Érzékelés/Észlelés      | - [TODO #0X Dummy]([T]Erzek_0X_Dummy)<br/>- [PROB #0Y Dummy]([P]Erzek_0X_Dummy)       |
+| Szituációk      | - [TODO #0X Dummy]([T]Szitu_0X_Dummy)<br/>- [PROB #0Y Dummy]([P]Szitu_0X_Dummy)     |
 
 ---
 
