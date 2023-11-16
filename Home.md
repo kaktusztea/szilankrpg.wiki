@@ -2,6 +2,8 @@
 
 → [NEXT](NEXT)
 
+→ [NYITOTT PROB TODO (pdf)](https://github.com/kaktusztea/km100/blob/master/NYITOTT_prob_todo.pdf?raw=true)
+
 → [FIGYELT ELEMEK](FIGYELT-ELEMEK)
 
 → [OUT OF SYNC](OUT-OF-SYNC)
