@@ -43,9 +43,9 @@
 ---
 
 ## Karakteralkotó eszközök
-⭕ karakteralkoto_v7.2.ods   (marad ods)      - "segedletek" könyvtárban
+⭕ [karakteralkoto_v7.2.ods](https://github.com/kaktusztea/km100/raw/master/new/segedletek/karakteralkoto_v7.2.ods?raw=true)   (marad ods)      - "segedletek" könyvtárban
 
-⭕ km100_segedlet_karakteralkotas_v6.0beta4 (odt, csak táblázatok karakteralkotáshoz a main könyvtárban. ⭕Eldönteni, hogy lehet -e mardown-osítani, vagy maradjon odt)
+⭕ [km100_segedlet_karakteralkotas_v6.0beta4](https://github.com/kaktusztea/km100/blob/master/odt/00_km100_main/km100_segedlet_karakteralkotas_v6.0beta4.odt?raw=true) (odt, csak táblázatok karakteralkotáshoz a main könyvtárban. ⭕Eldönteni, hogy lehet -e mardown-osítani, vagy maradjon odt)
 
 ⭕ km100_NJK_Tetves_teszt_v2_v1.1.odt
 
