@@ -15,6 +15,8 @@ Felhasználásuk:
 
 ## Merre tovább a képzettségrendszer struktúrálással?
 
+⭕Az egyes képzettséget md oldalát kidolgozni egyenként.⭕
+
 Ezeket meg kéne írni, de van -e értelmük egyáltalán?
 
 022_01_harci_kepzettsegek_intro.md
