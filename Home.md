@@ -8,7 +8,7 @@
 
 → [OUT OF SYNC](OUT-OF-SYNC)
 
-→ [Fejlesztési irányelvek]([SE]-Fejlesztesi-iranyelvek)
+→ [Fejlesztési irányelvek](Fejlesztesi-iranyelvek)
 
 → [Software tervek](Software)
 
