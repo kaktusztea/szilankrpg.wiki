@@ -31,7 +31,8 @@
 → /md/segedletek könyvtárban
 
 - [karakteralkoto_v7.2.ods](https://github.com/kaktusztea/km100/raw/master/new/segedletek/karakteralkoto_v7.2.ods?raw=true) 
-- [km100_segedlet_karakteralkotas_v6.2](https://github.com/kaktusztea/km100/blob/master/odt/00_km100_main/km100_segedlet_karakteralkotas_v6.2.odt?raw=true) (odt, csak táblázatok karakteralkotáshoz a main könyvtárban. 
+- [km100_segedlet_karakteralkotas_v6.2](https://github.com/kaktusztea/km100/blob/master/odt/00_km100_main/km100_segedlet_karakteralkotas_v6.2.odt?raw=true)\
+(csak táblázatok karakteralkotáshoz) 
 - km100_tomor_v6.1.pdf
 - km100_NJK_karlap_v1.1.odt
 - km100_NJK_karlap_v1.1_ketoldalas.odt
