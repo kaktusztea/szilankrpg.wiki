@@ -1,4 +1,11 @@
+## HM
 
+Harcérték Módosító (HM) fejezet / HM korlát alfejezet:
+"szintenként legfeljebb 3-al több HM-et lehet költeni, mint a másikra!"
+→ Ez aktuális?
+
+
+---
 ## Belharc
 
 ```diff

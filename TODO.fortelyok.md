@@ -1,10 +1,13 @@
+## Belharc
 
+Mit ad a 2.fok?? Nincs leírva. A bónusz fokonként járjon. Belharc mint képzettség?? Out of sync🔴
+
+---
 ## Kaszabolás
 
 Kaland tapasztalat: Nagyon táp!🔴
 
 ---
-
 ## Forgószél támadás
 
 NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
@@ -14,16 +17,21 @@ NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 
 
 ---
-
 ## Harcos elme
 
 A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
 
 ---
-
 ## Lövés reflexből
 
 Nem túl táp -e 1. fokúnak?
+
+---
+
+## Testőr
+
+Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
+
 
 ---
 
@@ -82,22 +90,17 @@ Vagy az ember kapjon plusz KP-t...?
 
 Esetleg a csak első szinten felvehető fortélyokat külön csoportosítsuk? (Háttér fortélyokat most szűntettük meg!)
 
-
-
 ---
-
 ## Új fortélyok kidolgozása
 
 képzettség-kapcsoltak, kérdés, hogy mennyi kell?
 
 ---
-
 ## Új Törvénykönyvből
 
 Fortély átemelések?
 
 ---
-
 ## Háttér "fortélyok"
 
 - mágikus fogékonyság háttér
@@ -107,11 +110,14 @@ Fortély átemelések?
 - Háttér fortélyok hol vannak?? Van rájuk hivatkozás! ("Kiválasztott" harci fortélynál)
 
 ---
-
 ### Fortélyok doksiban Fárasztás elavult
 Márk észrevétele.
 
 Már nincs jelentősége a harcmodornak, pusztításban, azaz pl buzogánnyal is lehet fárasztani.
 
 ---
+## Többször felvehető fortélyhoz label
 
+Pl.  Szablya; Közelharc, stb
+
+---

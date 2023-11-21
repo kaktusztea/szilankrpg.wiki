@@ -17,6 +17,13 @@
 
 - Több defenzív mágiaforma (iskolánként, vagy metamágia alá?)
 
+
+---
+## Varázslás mennyire látszik kívülről?
+
+Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
+Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni. Mennyire érződik a mana felvonása. Vagy ha nem felvonja hanem rögtön varázsol is.
+
 ---
 
 ## Elemi mágia

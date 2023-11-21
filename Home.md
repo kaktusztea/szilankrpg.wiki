@@ -2,9 +2,7 @@
 
 → [NEXT](NEXT)
 
-→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
-
-→ [FIGYELT ELEMEK](FIGYELT-ELEMEK)
+→ [FIGYELT ELEMEK](FIGYELT-ELEMEK) 👀
 
 → [OUT OF SYNC](OUT-OF-SYNC)
 
@@ -13,8 +11,9 @@
 → [Software tervek](Software)
 
 ---
-
 ## TODO, Problémák
+
+→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
 
 - [Karakteralkotás](./TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
 
@@ -33,7 +32,7 @@
 
 - [karakteralkoto_v7.2.ods](https://github.com/kaktusztea/km100/raw/master/new/segedletek/karakteralkoto_v7.2.ods?raw=true) 
 - [km100_segedlet_karakteralkotas_v6.2](https://github.com/kaktusztea/km100/blob/master/odt/00_km100_main/km100_segedlet_karakteralkotas_v6.2.odt?raw=true) (odt, csak táblázatok karakteralkotáshoz a main könyvtárban. 
-- km100_NJK_Tetves_teszt_v2_v1.1.odt
+- km100_tomor_v6.1.pdf
 - km100_NJK_karlap_v1.1.odt
 - km100_NJK_karlap_v1.1_ketoldalas.odt
 - vlookup_kepletek
@@ -41,10 +40,11 @@
 ---
 ## Archív
 
-- [Belharc, mint képzettség]([AR]-Belharc-mint-kepzettseg)
+- [Archive - Belharc, mint képzettség](x[AR]-Belharc-mint-kepzettseg)
+- [Archive - OUT-OF-SYNC](./x[AR]-OUT-OF-SYNC) (megoldott sync problémák )
 
 - /archive könyvtár
-	- Archív törölt fortélyok: 
+	- archiv_torolt_fortelyok.odt
 	- Sebzes_es_VE_csokk_lepesszama.odt
-	- pancelok_draft.odt  - csekkolni, hogy szinkronban van -e a Harcrendszer doksiban levővel. Ha igen, végleg archiválni.
+	- ❗pancelok_draft.odt  - csekkolni, hogy szinkronban van -e a Harcrendszer doksiban levővel. Ha igen, végleg archiválni.❗
 	- LEZART_prob_todo.odt

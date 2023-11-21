@@ -1,3 +1,19 @@
+## Linkek harci elemekre
+
+A 🗡️-al megjelölt kifejezéseknél link a hivatkozott harci taktikára/helyzetre/manőverre
+
+---
+## Életkor is beszámít a mágiaellenállásba
+
+Mennyire?
+
+---
+## Bevezetőbe 
+
+Email címem beleírni
+
+---
+
 ## Hol van a max szint?
 Csinálni egy nagyhatalmú mágust pl.
 
@@ -128,5 +144,11 @@ Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni.
 ## Nem rendfüggő "alkaszt" ajánlásokat lehetne csinálni
    
 → Pl. Besurranó tolvaj: észlelés, tolvajlás, zárnyitás, lopakodás/rejt., értékbecslés - ékszerek, vakharc,
+
+---
+##  Szintlépés: TP gyűjtés helyett
+
+- kis, közepes, nagy tapasztalat
+- pl. 2. szint: 3 kis tapasztalat?
 
 ---

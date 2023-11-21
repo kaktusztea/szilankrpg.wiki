@@ -11,6 +11,8 @@ a.) TSZ x (pszí fortély foka)
 b.) TSZ x 4
 → egyik se igazán jó, de akkor már inkább a b.)
 
+z.) Egyes pszi fokok követelménye legyen x pszi pont is?
+
 ---
 
 ## Pszí érzékenység háttér legyen?
