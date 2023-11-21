@@ -20,37 +20,15 @@
 
 ## TODO, Problémák
 
-- [Érzékelés, észlelés](./TODO.erzekeles.eszleles)
-
-- [Fegyverek](./TODO.fegyverek)
-- [Harcrendszer](./TODO.harcrendszer)
-- [Manőverek](./TODO.manoverek)
-- [Távharc](./TODO.tavharc)
-- [Vértek, Páncélok](./TODO.vertek.pancelok)
-
----
-
-
-- [Fortélyok](./TODO.fortelyok)
 - [Karakteralkotás](./TODO.karakteralkotas) ; [Karakteralkotó ods](./TODO.karakteralkoto.ods)
-- [Képzettségek](./TODO.kepzettsegek)
 
----
+- [Képzettségek](./TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.fortelyok)
 
-- [Mágia](./TODO.magia)
-- [Mágia - Aura](./TODO.magia.Aura)
-- [Mágia - Metamágia](./TODO.magia.metamagia)
-- [Mágia - Tűzmágia by Stib](./TODO.magia.tuzmagia.by.Stib)
-- [Pszí](./TODO.pszi)
+- [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Harcrendszer](./TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
 
----
+- [Mágia](./TODO.magia) &nbsp; - &nbsp; [Mágia - Aura](./TODO.magia.Aura) &nbsp; - &nbsp; [Mágia - Metamágia](./TODO.magia.metamagia) &nbsp; - &nbsp; [Mágia - Tűzmágia by Stib](./TODO.magia.tuzmagia.by.Stib) &nbsp; - &nbsp; [Pszí](./TODO.pszi)
 
-- [Próbák](./TODO.probak)
-- [Slan](./TODO.slan)
-- [Szituációk](./TODO.szituaciok)
-- [Tradíciók](./TODO.tradiciok)
-
----
+- [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)  &nbsp; - &nbsp; [Slan](./TODO.slan)
 
 - [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
 
