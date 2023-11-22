@@ -28,7 +28,7 @@
 ---
 ## Karakteralkotó eszközök
 
-→ /md/segedletek könyvtárban
+→ /md/segedletek és /work könyvtárakban
 
 - [karakteralkoto_v7.2.ods](https://github.com/kaktusztea/km100/raw/master/new/segedletek/karakteralkoto_v7.2.ods?raw=true) 
 - [km100_segedlet_karakteralkotas_v6.2](https://github.com/kaktusztea/km100/blob/master/odt/00_km100_main/km100_segedlet_karakteralkotas_v6.2.odt?raw=true)\
