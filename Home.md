@@ -28,7 +28,7 @@
 ---
 ## Harcszimulációk
 
-- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](./HARC-01)
+- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](./HARC.01)
 
 ---
 ## Karakteralkotó eszközök, segédletek
