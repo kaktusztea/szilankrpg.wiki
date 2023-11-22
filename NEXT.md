@@ -1,15 +1,10 @@
 # Következő lépések a fejlesztésben
 
-Jelenleg épp az odt-ből markdownba konvertálás történik. A "new" alkönyvtárban gyűlik az új, már konvertált struktúra. Ha kész, akkor egy gyors mozdulattal kicseréjük a főkönyvtárban levő doksikkal.
+Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
-- Itt tartok: 1.2.10 Harci helyzetek (Harcrendszer doksiból)
+- Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból)
 
-A másik vonal a yaml és json formátumban való tárolás: képzettségek, fortélyok, fegyverek, karaktersablon (csak nem kalkulált értékek).
-Felhasználásuk:
-1. Dinamikus markdown generálás a yaml sablonokból (képzettségek, fortélyok) commit hook-ként localban, vagy manuálisan futtatva.
-2. Flask+Jinja alapú karakteralkotó felület, kalkulált értékekkel együtt exportálható karakterlap formátum.
-
-- Itt tartok: Fortélyok yaml-be konvertálása és generálása (Forgószél támadás)
+- ❗pancelok_draft.odt  - csekkolni, hogy szinkronban van -e a Harcrendszer doksiban levővel. Ha igen, végleg archiválni, vagy törölni.❗
 
 ---
 
@@ -54,3 +49,14 @@ A 2. esetben használnánk ezeket az intró doksikat:
 ## Konvertálás utáni fontos lépések
 
 - A 🗡️ karakterrel jelölt elemek általában linkek lehetnek az adott harci helyzetre, taktikára, manőverre, fortélyra. Megcsinálni ezeket a linkeket.
+
+---
+
+# Jövőbeli (eltolt) feature
+
+A másik vonal a yaml és json formátumban való tárolás: képzettségek, fortélyok, fegyverek, karaktersablon (csak nem kalkulált értékek).
+Felhasználásuk:
+1. Dinamikus markdown generálás a yaml sablonokból (képzettségek, fortélyok) commit hook-ként localban, vagy manuálisan futtatva.
+2. Flask+Jinja alapú karakteralkotó felület, kalkulált értékekkel együtt exportálható karakterlap formátum.
+
+- Itt tartok: Fortélyok yaml-be konvertálása és generálása (Forgószél támadás)
