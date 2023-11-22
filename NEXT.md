@@ -10,7 +10,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 
 ## Merre tovább a képzettségrendszer struktúrálással?
 
-⭕Az egyes képzettséget md oldalát kidolgozni egyenként.⭕
+- ❗Az egyes képzettséget md oldalát kidolgozni egyenként.❗
 
 Ezeket meg kéne írni, de van -e értelmük egyáltalán?
 
