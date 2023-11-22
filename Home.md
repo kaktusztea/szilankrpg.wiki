@@ -26,6 +26,11 @@
 - [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)  &nbsp; - &nbsp; [Slan](./TODO.slan)
 
 ---
+## Harcszimulációk
+
+- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](./HARC-01)
+
+---
 ## Karakteralkotó eszközök, segédletek
 
 → /md/segedletek és /work könyvtárakban
