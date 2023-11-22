@@ -26,7 +26,7 @@
 - [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)  &nbsp; - &nbsp; [Slan](./TODO.slan)
 
 ---
-## Karakteralkotó eszközök
+## Karakteralkotó eszközök, segédletek
 
 → /md/segedletek és /work könyvtárakban
 
