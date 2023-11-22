@@ -1,4 +1,4 @@
-1. A [pancelok_draft](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true) munkadoksit szinkronizálni a [Harcrendszer odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.3.odt?raw=true) doksival.\
+1. A [pancelok_draft odt](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true) munkadoksit szinkronizálni a [Harcrendszer odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.3.odt?raw=true) doksival.\
 Ez valószínűleg már megtörtént, mert 2022 augusztusi az utolsó sync. Szóval valszeg nincs aszinkronitás köztük.
 
 2. A [Harcrendszer odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.3.odt?raw=true) doksiból migrálni a markdown oldalra: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
