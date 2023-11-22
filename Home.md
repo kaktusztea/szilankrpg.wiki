@@ -47,6 +47,5 @@
   (megoldott sync problémák)
 
 - /archive könyvtár
-	- archiv_torolt_fortelyok.odt
-	- ❗pancelok_draft.odt  - csekkolni, hogy szinkronban van -e a Harcrendszer doksiban levővel. Ha igen, végleg archiválni.❗
-	- LEZART_prob_todo.odt
+    - archiv_torolt_fortelyok.odt
+    - LEZART_prob_todo.odt
