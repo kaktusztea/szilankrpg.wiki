@@ -1,9 +1,9 @@
-A munkadoksit  áttenni a 058_vertek_pancelok-ba, ide meg csak a problémákat.
+1. A [pancelok_draft](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true) munkadoksit szinkronizálni a [Harcrendszer odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.3.odt?raw=true) doksival.
 
-Mondjuk újra kéne írni, hogy átláthatóbb legyen, mert most nagyon katyvasz.
+Ez valószínűleg már megtörtént, mert 2022 augusztusi az utolsó sync. Szóval valszeg nincs aszinkronitás köztük.
 
-⭕ Összehasonlitani a munkadoskit és az aktiv részt a Harcrendszer doksiban.⭕
-Az újabbat migrálni a 058_vertek_pancelok alá.
+2. A [Harcrendszer odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.3.odt?raw=true) doksiból migrálni a markdown oldalra: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
 
-**Utolsó szinkronizálás a harcrendszer és a pancelok_draft.odt doksival: 2022-08-07**
-Szóval valszeg nincs aszinkronitás köztük.
+3. Újra kéne írni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz.
+
+4. Ide csak a problémákat írni be.
