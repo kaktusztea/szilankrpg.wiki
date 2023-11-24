@@ -11,19 +11,39 @@
 → [Software tervek](Software)
 
 ---
-## TODO, Problémák
+## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
-→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
+- [Mágia - Aura](./STUDY.magia.Aura)
+- [Mágia - Metamágia](./STUDY.magia.metamagia)
+- [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
+
+---
+## TODO (elkészítendők)
 
 - [Karakteralkotás](./TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
 
 - [Képzettségek](./TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.fortelyok)
 
--  [Harcrendszer](./TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
+- [Harcrendszer](./TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
 
-- [Mágia](./TODO.magia) &nbsp; - &nbsp; [Mágia - Aura](./TODO.magia.Aura) &nbsp; - &nbsp; [Mágia - Metamágia](./TODO.magia.metamagia) &nbsp; - &nbsp; [Mágia - Tűzmágia by Stib](./TODO.magia.tuzmagia.by.Stib) &nbsp; - &nbsp; [Pszí](./TODO.pszi)
+- [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
 
 - [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)  &nbsp; - &nbsp; [Slan](./TODO.slan)
+
+---
+## Issues (problémák)
+
+→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
+
+- [Karakteralkotás](./ISSUE.karakteralkotas) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.tomor.szabalyosszegzo)
+
+- [Képzettségek](./ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.fortelyok)
+
+- [Harcrendszer](./ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek](./ISSUE.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.vertek.pancelok)
+
+- [Mágia](./ISSUE.magia) &nbsp; - &nbsp; [Mágia - Metamágia](./ISSUE.magia.metamagia) &nbsp; - &nbsp;  [Pszí](./ISSUE.pszi)
+
+- [Érzékelés, észlelés](./ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.szituaciok) &nbsp; - &nbsp; [Tradíciók](./ISSUE.tradiciok)  &nbsp; - &nbsp; [Slan](./ISSUE.slan)
 
 ---
 ## Harcszimulációk
