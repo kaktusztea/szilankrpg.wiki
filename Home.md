@@ -42,7 +42,7 @@
 
 - [Harcrendszer](./ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek](./ISSUE.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.vertek.pancelok)
 
-- [Mágia](./ISSUE.magia) &nbsp; - &nbsp; [Mágia - Metamágia](./ISSUE.magia.metamagia) &nbsp; - &nbsp;  [Pszí](./ISSUE.pszi)
+- [Mágia](./ISSUE.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.pszi)
 
 - [Érzékelés, észlelés](./ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.szituaciok) &nbsp; - &nbsp; [Tradíciók](./ISSUE.tradiciok)  &nbsp; - &nbsp; [Slan](./ISSUE.slan)
 
