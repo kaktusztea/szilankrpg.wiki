@@ -17,6 +17,7 @@
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 
 ---
 ## TODO (elkészítendők)
@@ -62,7 +63,6 @@
 - [km100_tomor_v6.1.odt](https://github.com/kaktusztea/km100/blob/master/work/km100_tomor_v6.1.odt?raw=true) 🍁 [km100_tomor_v6.1.pdf](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_tomor_v6.1.pdf?raw=true)
 - [km100_NJK_karlap_v1.1.odt](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_NJK_karlap_v1.1.odt?raw=true) 🍁 [km100_NJK_karlap_v1.1.pdf](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_NJK_karlap_v1.1.pdf?raw=true)
 - [km100_NJK_karlap_v1.1_ketoldalas.odt](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
-- [Study: Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
 
 ---
