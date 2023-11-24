@@ -13,7 +13,7 @@
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
-- [Pszí](./STUDY.pszi.md)
+- [Pszí](./STUDY.pszi)
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
