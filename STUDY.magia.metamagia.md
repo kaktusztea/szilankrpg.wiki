@@ -18,8 +18,8 @@ Egyszerre elvarázsolható mana: szint + (max mana /2)
 
 ## Varázslás gyorsítása
 
-• több mana
-• emelkedő nehézség
+- több mana
+- emelkedő nehézség
 
 ---
 
