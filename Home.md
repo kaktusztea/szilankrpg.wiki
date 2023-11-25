@@ -55,14 +55,14 @@
 ---
 ## Karakteralkotó eszközök, segédletek
 
-→ /md/segedletek és /work könyvtárakban
+→ /segedletek és /work könyvtárakban
 
-- [karakteralkoto_v7.3.ods](https://github.com/kaktusztea/km100/raw/master/new/segedletek/karakteralkoto_v7.3.ods?raw=true) 
-- [km100_segedlet_karakteralkotas_v6.2](https://github.com/kaktusztea/km100/blob/master/odt/00_km100_main/km100_segedlet_karakteralkotas_v6.2.odt?raw=true)\
+- [karakteralkoto_v7.3.ods](https://github.com/kaktusztea/km100/blob/master/segedlet/karakteralkoto_v7.3.ods?raw=true) 
+- [km100_segedlet_karakteralkotas_v6.2.odt](https://github.com/kaktusztea/km100/blob/master/work/km100_segedlet_karakteralkotas_v6.2.odt?raw=true)\
 (csak táblázatok karakteralkotáshoz) 
-- [km100_tomor_v6.1.odt](https://github.com/kaktusztea/km100/blob/master/work/km100_tomor_v6.1.odt?raw=true) 🍁 [km100_tomor_v6.1.pdf](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_tomor_v6.1.pdf?raw=true)
-- [km100_NJK_karlap_v1.1.odt](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_NJK_karlap_v1.1.odt?raw=true) 🍁 [km100_NJK_karlap_v1.1.pdf](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_NJK_karlap_v1.1.pdf?raw=true)
-- [km100_NJK_karlap_v1.1_ketoldalas.odt](https://github.com/kaktusztea/km100/blob/master/md/segedletek/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
+- [km100_tomor_v6.1.odt](https://github.com/kaktusztea/km100/blob/master/work/km100_tomor_v6.1.odt?raw=true) 🍁 [km100_tomor_v6.1.pdf](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_tomor_v6.1.pdf?raw=true)
+- [km100_NJK_karlap_v1.1.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.odt?raw=true) 🍁 [km100_NJK_karlap_v1.1.pdf](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.pdf?raw=true)
+- [km100_NJK_karlap_v1.1_ketoldalas.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
 
 ---
