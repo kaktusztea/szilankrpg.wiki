@@ -13,10 +13,10 @@ Akár csak bizonyos hatásokkal szemben gyengébb/erősebb lehet, stb.
 
 ## Pszi fortély megmaradjon (?)
 Aura:
-- képzettség külön + (szint x 3??)
+- **képzettség** külön + (szint x 3??)
 - Tradíciósok Átlagosként fejleszthetik, mások Átfogóként (?)
 - Ez a mágikus akarat és Mágiaellenállás is. 
-- Mivel alacsony szám mivel dobjunk rá? Tulajdonság beszámítson?
+- Mivel képzettség (ebben a modellben), ezért alacsony szám és intervallum (1-15). Mivel dobjunk rá? Tulajdonság beszámítson?
 
 ---
 
