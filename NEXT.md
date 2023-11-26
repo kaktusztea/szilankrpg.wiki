@@ -26,6 +26,13 @@
 
 ---
 
+## ISSUE doksik feldolgozása
+
+- szétosztani a TODO és STUDY doksikba
+- egy 4. szekció a TODO, ISSUE, STUDY mellé: NYERS ötletek (?)
+
+---
+
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
