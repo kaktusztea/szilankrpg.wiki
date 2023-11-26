@@ -14,7 +14,9 @@
   - Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Ézékelés képzettségpróba lesz, megszűntek a származtatott Érzékek
   - Ultralátás - 3 fokú
   - Infralátás - 2 fokú
-    - ahogy Márk leírta
+    - Márk:
+      - _1. fok: valami derengél, de kell észlelés próba a tájékozódáshoz és a harchoz. Ha van Vakharca is, akkor már nem kell észlelés próba a harchoz.
+      - _2. fok: lát a sötétben mint a Predátor. A távolság "használhatóságát" továbbra is az észlelés képzettség határozza meg (összefolynak a hőfoltok). Illetve a Sasszem/Elf szem is befolyásolja, ezért látnak az elfek a legtávolabb infrában"
     - Dávid: "Olvasni, tárgyak színét megnézni nem lehet, de normálisan tájékozódni akár épületekben, föld alatt, vaksötét éjszakában igen? Azt látom infrával, hogy meleg-e a leves és hideg-e a sör? Működik egyszerre a normál látással, vagy az elnyomja úgy, ahogy egy hangos, éles hang elnyom egy mély, halk zörejt?
 Szabályokra lefordítva: infrával lehet közelharcolni levonás nélkül vaksötétben normál emberek ellen? (szerintem lehessen) Élőholtak, krokodilok, szobahőmérsékletű gólemek ellen mondjuk Harc félhomályban levonásokkal? Célzó/dobófegyverrel lehet az infralátás határáig levonás nélkül lőni? Segít kiszúrni nappal az erdőben elrejtőzött, zöld ruhás haramiákat a testhőjük?"
   - Elfszem - 1 fokú
