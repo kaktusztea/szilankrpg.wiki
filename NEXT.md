@@ -1,5 +1,30 @@
 # Következő lépések a fejlesztésben
 
+- Fajok → Háttér fortélyokba (karakteralkotás md-ből)
+  - Dávid doksi check
+  - fajok lehetséges érzék listája
+  - max 1 Érzék fortélyt KELL felvenniük
+
+- Érzék fortélyok
+  - Az Érzékelés doksit is update-elni. Csak Ézékelés képzettségpróba lesz, megszűntek a származtatott Érzékek
+  - Ultralátás - 3 fokú
+  - Infralátás - 2 fokú (**ahogy Márk leírta**)
+  - Elfszem - 1 fokú
+  - Kutya hallású - 1 fokú
+  - Orkszaglású - 1 fokú
+  - Föld alatt tájékozódás - 1 fokú (2??)
+  - "Szuper tapintás" - ingyenes "háttér" fortély
+  - "Szuper ízlelés"  - ingyenes "háttér" fortély
+
+
+- Aura ötletek SN-ből Aura STUDY-ba
+
+- Maximum szint: 12 (alacsonyabb nem lehet, mert a mágikus/harci képzettség limit: szint+3)
+
+
+
+
+
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
 - Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból)
