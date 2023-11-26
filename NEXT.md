@@ -8,6 +8,7 @@
   - ajánlott képzettségek
     - törpe: Keresés, Építészet
     - ork: Természetjárás
+    - elf: Természetjárás, Lovaglás
   - karakteralkotás doksiba: a fajok mostani helyére egy utalást, linket a Háttér fortélyos doksi "Fajok" bekezdésére
 
 - Érzék fortélyok
