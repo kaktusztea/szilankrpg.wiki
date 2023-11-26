@@ -11,7 +11,7 @@
   - karakteralkotás doksiba: a fajok mostani helyére egy utalást, linket a Háttér fortélyos doksi "Fajok" bekezdésére
 
 - Érzék fortélyok
-  - Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Ézékelés képzettségpróba lesz, megszűntek a származtatott Érzékek
+  - Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
   - Ultralátás - 3 fokú
   - Infralátás - 2 fokú
     - Márk:
