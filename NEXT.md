@@ -39,7 +39,7 @@ Szabályokra lefordítva: infrával lehet közelharcolni levonás nélkül vaks�
 ## ISSUE doksik feldolgozása
 
 - szétosztani a TODO és STUDY doksikba
-- egy 4. szekció a TODO, ISSUE, STUDY mellé: INPUT (nyers ötletek) (?)
+- egy 4. szekció a TODO, ISSUE, STUDY mellé: RAW (nyers ötletek) (?)
 
 ---
 
