@@ -29,7 +29,7 @@
 ## ISSUE doksik feldolgozása
 
 - szétosztani a TODO és STUDY doksikba
-- egy 4. szekció a TODO, ISSUE, STUDY mellé: NYERS ötletek (?)
+- egy 4. szekció a TODO, ISSUE, STUDY mellé: INPUT (nyers ötletek) (?)
 
 ---
 
