@@ -1,3 +1,7 @@
+# Fajok
+
+- Márk: Érzékenységet meghagynám minden fajnál -5 +5 között.
+
 # Következő lépések a fejlesztésben
 
 - Érzék fortélyok
