@@ -23,7 +23,7 @@ Szabályokra lefordítva: infrával lehet közelharcolni levonás nélkül vaks�
   - Elfszem - 1 fokú
   - Kutya hallású - 1 fokú
   - Orkszaglású - 1 fokú
-  - Föld alatt tájékozódás - 1 fokú (2??)
+  - Barlangi tájékozódás - 1 fokú (2??)
   - "Szuper tapintás" - ingyenes "háttér" fortély
   - "Szuper ízlelés"  - ingyenes "háttér" fortély
 
