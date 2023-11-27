@@ -1,16 +1,5 @@
 # Következő lépések a fejlesztésben
 
-- Fajok → ingyenes Háttér fortélyokba (karakteralkotás md-ből)
-  - Dávid doksi check
-    - törpe úszás, futás, gyaloglás sebessége: -2 a Gyorsaságpróbákra (ne % legyen, mint most)
-  - fajok lehetséges érzék listája
-  - max 1 Érzék fortélyt KELL felvenniük
-  - ajánlott képzettségek
-    - törpe: Keresés, Építészet
-    - ork: Természetjárás
-    - elf: Természetjárás, Lovaglás
-  - karakteralkotás doksiba: a fajok mostani helyére egy utalást, linket a Háttér fortélyos doksi "Fajok" bekezdésére
-
 - Érzék fortélyok
   - Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
   - Ultralátás - 3 fokú
