@@ -1,16 +1,33 @@
 ## Aura
-  - Szint x 3
-  - Mágiaiskolák szintjeinek összege?
-  - Összpontosítás képzettség?
 
-Egységes mágiaellenállás. Nem külön asztrál/mentál pajzs. A/M sík azért van persze, de az Aura mindhárom síkon véd (asztrál/mentál/fizikai)
+### MODELL-A
+```
+Aura = szint x Aurafejlesztés képzettség (Átlagos vagy Átfogó?)
+```
 
-Olyan lenne, mint a statikus pajzs, de nem kell építgetni, viszont változhat hangulatok, események hatására is.
+>⚡ Példa: egy 5. Szintü karakter, Aurafejlesztés: 6.szint\
+>  Aura = 5 x 6 = 30
+
+**Aurafejlesztés** képzettség milyen bónuszokat adjon kiemelt szinteken?
+- 4: Szellemkéz kiterjesztés
+- 7: Zóna kiterjesztés
+- stb. ez már a Metamágia teritóriuma
+
+---
+### MODELL-B
+
+Aura = Szint x 3  + Mágiaiskolák szintjeinek összege?
+- Összpontosítás képzettség is bejátsszon??
+
+### Aura mint mágiaellenállás
+
+Egységes mágiaellenállást határoz meg. Nem külön asztrál/mentál pajzs. A/M sík azért van persze, de az Aura mindhárom síkon véd (asztrál/mentál/fizikai)
+
+Olyan lenne, mint a statikus pajzs, de nem kell építgetni, viszont változhat hangulatok, események hatására is (? csak kis mértékben ?)
 
 Akár csak bizonyos hatásokkal szemben gyengébb/erősebb lehet, stb.
 
 ---
-
 ## Pszi fortély megmaradjon (?)
 Aura:
 - **képzettség** külön + (szint x 3??)
