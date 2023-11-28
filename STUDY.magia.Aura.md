@@ -8,7 +8,7 @@ Aura = szint x Aurafejlesztés képzettség (Átlagos vagy Átfogó?)
 >⚡ Példa: egy 5. Szintü karakter, Aurafejlesztés: 6.szint\
 >  Aura = 5 x 6 = 30
 
-🔆 Az Aura a mágikus akarat és a Mágialellenállás is (Asztrál, Mentál, Fizikai)
+🔆 Az Aura a mágikus akarat és a Mágiaellenállás is (Asztrál, Mentál, Fizikai)
 
 **Aurafejlesztés** képzettség milyen bónuszokat adjon kiemelt szinteken?
 - 4: Szellemkéz kiterjesztés
