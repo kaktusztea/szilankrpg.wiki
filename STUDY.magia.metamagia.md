@@ -1,3 +1,10 @@
+Figyelem! Ez jelenleg nem igazán Metamágia-only tartalom. Ezzel a két doksival összefésülni / szétszálazni:
+
+- [km100_07_magia__main.pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia__main.pdf?raw=true)
+- [Magasmágia](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia_magasmagia__main.pdf?raw=true)
+
+---
+
 ## Varázslási idő
 
 Lehet, hogy el kéne szakadni a szegmens alapú varázslási időtől.
