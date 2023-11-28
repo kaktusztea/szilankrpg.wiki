@@ -17,17 +17,6 @@
 
 ---
 
-## Méregkeverés
-
-2 helyen van a képzettség leírva:
-
-- 02_kepzettsegek
-- meregkeveres_meregellenallas_v1.1
-
-⭕ Csekkolni, hogy nem térnek -e el, aztán 1 markdown-ba kerüljön (külön meregkeveres.md file-ba).
-
----
-
 ## Pszi
 
 Kinn van külön doksiban és a Fortélyok doksiban is benn van. Szinkronizálni!
