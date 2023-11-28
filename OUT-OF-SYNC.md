@@ -8,8 +8,7 @@
 
 **X**. szinttől ha van már Írástudó fortélya, akkor tud írni/olvasni is az adott nyelven.
 
-- A [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md#tudom%C3%A1nyos-k%C3%A9pzetts%C3%A9gek))
-  - itt 3-as szint van!
+- A [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md#tudom%C3%A1nyos-k%C3%A9pzetts%C3%A9gek)) doksiban 3-as szint van!
 
 - A [Nyelvismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/x_nyelvismeret.md) képzettség doksiban 4-es szint.
   - "`3`-as szinttől, (ha van már Írástudó képessége), akkor tud írni/olvasni is az adott nyelven.)"
