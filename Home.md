@@ -18,7 +18,7 @@
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
-- [Maximum szint](./Maximum-szint)
+- [Maximum szint](./STUDY.Maximum-szint)
 
 ---
 ## TODO (elkészítendők)
