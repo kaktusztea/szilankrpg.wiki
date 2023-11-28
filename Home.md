@@ -13,10 +13,12 @@
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
-- [Pszí](./STUDY.pszi)
+- [Mágia - szerkezeti alapok](./STUDY.magia.alapok)
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
+
+- [Pszí](./STUDY.pszi)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Maximum szint](./STUDY.Maximum-szint)
 
