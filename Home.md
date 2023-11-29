@@ -24,7 +24,7 @@
 - [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
 - [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
 - [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
-- [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Mágia Tradíció - Ordani Tűzmágia](./STUDY.magiatradicio.tuzmagia) 🍁 [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 <br/>
 
 - [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak)
