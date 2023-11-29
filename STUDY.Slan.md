@@ -1,3 +1,5 @@
+⭕km100 slan doksi migrálása ide ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/08_km100_slan/km100_slan_v0.2.3.odt?raw=true),[pdf](https://github.com/kaktusztea/km100/blob/master/archive/pdf/km100_08_slan.pdf?raw=true))
+
 ## Felépítése
 
 Slan: tradíció (Belső út néven): **50KP**
