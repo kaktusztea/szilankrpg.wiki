@@ -3,11 +3,6 @@
 A 🗡️-al megjelölt kifejezéseknél link a hivatkozott harci taktikára/helyzetre/manőverre
 
 ---
-## Életkor is beszámít a mágiaellenállásba
-
-Mennyire?
-
----
 ## Bevezetőbe 
 
 Email címem beleírni
