@@ -21,6 +21,15 @@ Továbbá, hogy biztos tudásból mit tud azon a szinten megoldani.
 **Fontos**: lehetnek olyan dolgok, amik CSAK biztos tudásból oldhatók meg. Azt külön vezetni!!\
 Kell egy táblázat, hogy melyik melyik képzettséget lehet képzetlenül megpróbálni és melyiket csak biztos tudásból. Legyen róla táblázat egyben.
 
+---
+## Gyógyítás kidolgozása
+`TODO_KEPZETTSEGEK_#8.`
+
+- Átfogó képzettség (része: Sebgyógyítás, Orvoslás)
+- Kultúrkörhöz kötött (kuruzslók, stb)
+- Nem lehet hatékonyabb a papi gyógyításnál
+
+kidolgozni a Képzettség leírásánál.
 
 ---
 
