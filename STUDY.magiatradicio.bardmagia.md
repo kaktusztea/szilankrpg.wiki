@@ -1,1 +1,1 @@
-.
+Bármágia tradíció.
