@@ -13,7 +13,7 @@
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
-- [Tradíciók](./STUDY:-Tradíciók)
+- [Tradíciók](./STUDY.Tradiciok)
 <br/>
 
 - [Mágia - szerkezeti alapok](./STUDY.magia.alapok)
@@ -23,11 +23,11 @@
 <br/>
 
 - [Pszí](./STUDY.pszi)
-- [Dzsenn pszí](./STUDY:-Dzsenn-pszi)
-- [Slan](./STUDY:-Slan)
+- [Dzsenn pszí](./STUDY.Dzsenn.pszi)
+- [Slan](./STUDY.Slan)
 <br/>
 
-- [Fortélyok táp-kategóriái](./STUDY:-Fortélyok-Táp-kategóriái)
+- [Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Maximum szint](./STUDY.Maximum-szint)
 
