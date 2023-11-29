@@ -8,11 +8,13 @@
 ## Érzékek, érzék fortélyok
 - Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
 
+- A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
+
 - Ultralátás - 3 fokú ✅
 - Infralátás - 2 fokú ✅
 - Fejlett látás - 1 fokú ✅
-- Fejlett hallás - 1 fokú
-- Fejlett szaglás - 1 fokú
+- Fejlett hallás - 1 fokú ✅
+- Fejlett szaglás - 1 fokú ✅
 - Barlangi tájékozódás - 1 fokú (2??)
 - "Fejlett tapintás" - ingyenes "háttér" fortély
 - "Fejlett ízlelés"  - ingyenes "háttér" fortély
