@@ -3,7 +3,7 @@
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
-- Folyamatban. Itt tartok: **Fortély „Táp kategóriák”** (ez study-ba fog menni)
+- Folyamatban. Itt tartok: Harcrendszer - Tapasztalati szint és Mágia célzása
 
 ## Érzékek, érzék fortélyok
 - Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
