@@ -19,9 +19,11 @@
 - [Mágia - szerkezeti alapok](./STUDY.magia.0.alapok)
 - [Mágia - Metamágia](./STUDY.magia.0.metamagia)
 - [Mágia - Aura](./STUDY.magia.Aura)
-- [Mágia - Magasmágia](./STUDY.magia.magasmagia)
-- [Mágia - Vulgármágia](./STUDY.magia.vulgarmagia)
-- [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
+<br/>
+
+- [Mágia Tradíció - Magasmágia](./STUDY.magia.magasmagia)
+- [Mágia Tradíció - Vulgármágia](./STUDY.magia.vulgarmagia)
+- [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 <br/>
 
 - [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak)
