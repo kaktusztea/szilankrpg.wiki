@@ -1,5 +1,9 @@
 ## Aura
 
+```diff
+- Codex Grimoire elolvasása előtte
+```
+
 ### MODELL-A
 ```
 Aura = szint x Aurafejlesztés képzettség (Átlagos vagy Átfogó?)
