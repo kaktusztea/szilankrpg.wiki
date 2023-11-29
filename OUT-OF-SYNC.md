@@ -16,6 +16,18 @@
 ⭕Eldönteni, hogy 3-tól, vagy 4-től legyen.
 
 ---
+## Erőbónusz
+
+```
++SP: ERŐ/2
+```
+ VAGY
+```
++SP: ERŐ +2 feletti része
+```
+
+
+---
 
 ## Pszi
 
