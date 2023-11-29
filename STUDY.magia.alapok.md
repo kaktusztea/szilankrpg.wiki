@@ -3,12 +3,12 @@ Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 - Tradíciók
   - Magasmágia
   - Vulgármágia
-  - Sámánmágia
+  - Ordani (godoni?) Tűzmágia
   - Bárdmágia
-  - Godoni Tűzmágia
-  - Papi mágia
+  - Sámánmágia
   - Ork Énekmondói mágia
-  - Rituálé
+  - Rituális mágia
+  - Papi mágia
 - Varázslás menete tradícióktól függően
 - Aura, mágikus akarat, mágiaellenállás ([STUDY](./STUDY.magia.Aura))
 - Aura és varázslás viszonya
