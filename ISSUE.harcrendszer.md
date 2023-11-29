@@ -162,6 +162,13 @@ PROB_HARC_#50
 A Harci anatómia erre is adjon valamilyen bónuszt...? Szerintem ne..
 
 ---
+## Nem harci sebződések
+`PROB_HARC_#57.`
+
+Pl. zuhanás, megégés, zúzódás, varázslatok sebzése.\
+Ezeknek is meghatározni sebzést, mint a fegyvereknek (+`x+k20`)?
+
+---
 
 ## Támadó taktika
 
