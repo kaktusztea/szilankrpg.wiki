@@ -22,12 +22,13 @@ Kell, vagy túlbonyolít?
  
 ---
 
-## KP költés 2 kategória.
+## KP költés 2 kategóriája
 
-* Eddig: Harci+Misztikus
-* Egyéb
+Eddig 2 kategória volt:
+- Harci+Misztikus
+- Egyéb
 
-Ez túl merev, legyen:
+Ez túl merev, legyen esetleg:
 * Primer képzettségek: minden Harci+Misztikus, Fájdalomtűrés, Észlelés, Emberismeret, Akrobatika
 * Szekunder képzettségek: az összes többi
 
