@@ -25,7 +25,8 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
-- Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból)
+- Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból) (❗Ez lehet későbbre tolni❗)
+- Meg kéne csinálni a többi, nagyon rövid doksit előtte
 
 - ❗pancelok_draft.odt  - csekkolni, hogy szinkronban van -e a Harcrendszer doksiban levővel. Ha igen, végleg archiválni, vagy törölni.❗
 
