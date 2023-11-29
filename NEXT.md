@@ -6,7 +6,6 @@
 - Folyamatban. Itt tartok: Harcrendszer - Tapasztalati szint és Mágia célzása
 
 ## Érzékek, érzék fortélyok
-- Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
 
 - A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
 
@@ -25,6 +24,8 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
+- Az 09 Érzékelés/Észlelés doksit ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/09_km100_erzekeles_eszleles/km100_erzekeles_eszleles_v0.1.2.odt?raw=true)) migrálni: [100_erzekeles_eszleles](https://github.com/kaktusztea/km100/blob/master/md/100_erzekeles_eszleles.md) alá.\
+Update-elni: csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
 - [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
   - A "Metamágia" fejezetet annak a külön [STUDY oldalára](./STUDY.magia.metamagia) migrálni
 - [Pszi doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/km100_pszi_v0.3.6.odt?raw=true)
