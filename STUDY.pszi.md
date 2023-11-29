@@ -11,6 +11,8 @@ más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
 
 ## Pszí modellek
 
+⭕ A migrálásra váró [km100 Pszí doksiban](https://github.com/kaktusztea/km100/blob/master/archive/pdf/km100_06_pszi.pdf?raw=true) sok ötlet van, feldolgozni őket.
+
 ### MODELL-A
 
 xyz
