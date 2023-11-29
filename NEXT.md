@@ -10,7 +10,7 @@
 
 - Ultralátás - 3 fokú ✅
 - Infralátás - 2 fokú ✅
-- Fejlett látás - 1 fokú
+- Fejlett látás - 1 fokú ✅
 - Fejlett hallás - 1 fokú
 - Fejlett szaglás - 1 fokú
 - Barlangi tájékozódás - 1 fokú (2??)
