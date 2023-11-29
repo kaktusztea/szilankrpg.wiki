@@ -1,5 +1,6 @@
 ## Doksik
 
+- [km100 Pszí doksi](https://github.com/kaktusztea/km100/blob/master/archive/pdf/km100_06_pszi.pdf?raw=true) - migrálásra vár
 - [Pszí diszciplínák táblázata](./STUDY.pszi.diszciplinak)\
 más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
 
