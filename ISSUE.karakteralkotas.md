@@ -57,7 +57,7 @@ Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni.
 - fizikai érzékek
 - állatos képzettségek, pl lovaglás
 - szexuális kultúra
-- fontos az összes művészethez. bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni maximum.
+- fontos az összes művészethez. Bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni maximum.
 - papoknál lenne még kifejezett fontos szerepe, később kifejtem miért, bár remélem ezen nincs sok kifejtenivaló
 - sámánok dettó
 - boszorkányok
