@@ -10,7 +10,7 @@ Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
   - Ork Énekmondói mágia
   - Rituálé
 - Varázslás menete tradícióktól függően
-- Aura ([STUDY](./STUDY.magia.Aura))
+- Aura, mágikus akarat, mágiaellenállás ([STUDY](./STUDY.magia.Aura))
 - Aura és varázslás viszonya
   - szellemkéz, aurában kiterjesztés: mely tradícióknál? Vagy mindnél?
 - Aura és Pszí viszonya
