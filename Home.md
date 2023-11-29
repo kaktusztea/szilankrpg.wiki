@@ -40,7 +40,7 @@
 
 → [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
 
-- [Karakteralkotás](./ISSUE.karakteralkotas) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.tomor.szabalyosszegzo)
+- [Karakteralkotás](./ISSUE.karakteralkotas)
 
 - [Képzettségek](./ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.fortelyok)
 
