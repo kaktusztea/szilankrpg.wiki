@@ -1,0 +1,3 @@
+# Fortélyok Táp kategóriái
+
+.
