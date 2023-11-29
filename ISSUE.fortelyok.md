@@ -1,8 +1,3 @@
-## Belharc
-
-Mit ad a 2.fok?? Nincs leírva. A bónusz fokonként járjon. Belharc mint képzettség?? Out of sync🔴
-
----
 ## Kaszabolás
 
 Kaland tapasztalat: Nagyon táp!🔴
@@ -15,7 +10,6 @@ NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 - ez elhasználja az össz tám/kört!
 - plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
 
-
 ---
 ## Harcos elme
 
@@ -25,13 +19,6 @@ A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától f�
 ## Lövés reflexből
 
 Nem túl táp -e 1. fokúnak?
-
----
-
-## Testőr
-
-Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
-
 
 ---
 
