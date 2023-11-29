@@ -22,7 +22,7 @@
 - [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
 <br/>
 
-- [Pszí](./STUDY.pszi)
+- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak)
 - [Dzsenn pszí](./STUDY.Dzsenn.pszi)
 - [Slan](./STUDY.Slan)
 <br/>
