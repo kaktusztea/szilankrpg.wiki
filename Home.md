@@ -23,14 +23,18 @@
 
 - [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
 - [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
+- [Mágia Tradíció - Ordani (godoni?) Tűzmágia](./STUDY.magiatradicio.tuzmagia) 🍁 [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 - [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
-- [Mágia Tradíció - Ordani Tűzmágia](./STUDY.magiatradicio.tuzmagia) 🍁 [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.samanmagia)
 - [Mágia Tradíció - Ork énekmondói](./STUDY.magiatradicio.ork.enekmondo)
+- [Mágia Tradíció - Rituális](./STUDY.magiatradicio.ritualis)
+- [Mágia Tradíció - Papi mágia](./STUDY.magiatradicio.papimagia)
+
 <br/>
 
 - [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak)
 - [Dzsenn pszí](./STUDY.Dzsenn.pszi)
-- [Slan](./STUDY.Slan)
+- [Slan Tradíció](./STUDY.Slan)
 <br/>
 
 - [Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
