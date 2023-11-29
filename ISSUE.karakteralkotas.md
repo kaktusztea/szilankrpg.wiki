@@ -51,14 +51,15 @@ Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni.
 
 ---
 
-## Fogékonyság tulajdonság mihez kell
+## Érzékenység tulajdonság mihez kell
 
-- Intuíció származtatott tulajdonság
+- Intuíció
+- fizikai érzékek
 - állatos képzettségek, pl lovaglás
 - szexuális kultúra
-- fontos az összes művészethez. bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni. maximum.
-  - papoknál lenne még kifejezett fontos szerepe, később kifejtem miért, bár remélem ezen nincs sok kifejtenivaló
-  - sámánok dettó
+- fontos az összes művészethez. bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni maximum.
+- papoknál lenne még kifejezett fontos szerepe, később kifejtem miért, bár remélem ezen nincs sok kifejtenivaló
+- sámánok dettó
 - boszorkányok
 - speciális mágikus irányzatok - asztrálmágia, szellemtan, káosziskolák
 
