@@ -157,7 +157,7 @@ PROB_HARC_#50
 ---
 
 ## Testrészre támadás
-PROB_HARC_#59
+`PROB_HARC_#59`
 
 A Harci anatómia erre is adjon valamilyen bónuszt...? Szerintem ne..
 
