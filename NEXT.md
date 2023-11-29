@@ -25,6 +25,8 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
+- [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
+
 - Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból) (❗Ez lehet későbbre tolni❗)
 - Meg kéne csinálni a többi, nagyon rövid doksit előtte
 
