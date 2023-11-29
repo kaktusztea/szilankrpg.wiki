@@ -197,7 +197,7 @@ Fortély legyen?
 ---
 
 ## Sebződések
-PROB_HARC_#57
+`PROB_HARC_#57`
 
 A fegyver sebzések OK. De mi van a zuhanásos, megégős, stb sebződésekkel? Azt hogy dobjuk?
 
@@ -205,5 +205,5 @@ A fegyver sebzések OK. De mi van a zuhanásos, megégős, stb sebződésekkel? 
 
 ## Kobratánc fortélyhoz
 
-- max 6ÉP-s seb...?
-- +15 TÉ, (+10 VÉ?)
+- max `6 ÉP`-s seb...?
+- `TÉ:+15`, (`VÉ:+10`)
