@@ -67,8 +67,12 @@ A Jatagán 0,5 pengés.
 ---
 
 ## VÉ csökkentés
-   
+
 Hogy menjen?
+
+0.) random ötlet gyorsításra
+
+Mindig `5 VÉ` legyen konstans (nem kell kiskockát nézni, gyorsít); +/-1 (előnyös hátrányos)
    
 
 **a.) VÉ csökkentés**
