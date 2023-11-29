@@ -13,4 +13,4 @@ Miben térjenek el?
 ---
 ## Magasmágia-iskolák
 
-[Elemi mágia](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia_magasmagia_elemi_magia.pdf?raw=true) - migrálni
+- Elemi mágia ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/magasmagia_iskolak/elemi_magia_v1.6.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia_magasmagia_elemi_magia.pdf?raw=true)) - migrálni
