@@ -129,12 +129,6 @@ Nincs, ne is legyen, de 1-3. szintig felvehető mágiaiskola Tradíció nélkül
 
 ---
 
-### Rúnamágia kimaradt
-
-Bizony.
-
----
-
 ## Apró varázslatok
 
 Például Boszorkánymesteri mágiában: apró hatások az áldozaton
