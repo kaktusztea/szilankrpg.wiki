@@ -27,6 +27,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 - Az 09 Érzékelés/Észlelés doksit ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/09_km100_erzekeles_eszleles/km100_erzekeles_eszleles_v0.1.2.odt?raw=true)) migrálni: [100_erzekeles_eszleles](https://github.com/kaktusztea/km100/blob/master/md/100_erzekeles_eszleles.md) alá.\
 Update-elni: csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
 - [Szituációk doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/10_km100_szituaciok/km100_szituaciok_v0.1.2.odt?raw=true)
+- [Lovasharc](./STUDY.lovasharc)
 - [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
   - A "Metamágia" fejezetet annak a külön [STUDY oldalára](./STUDY.magia.metamagia) migrálni
 - [Pszi doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/km100_pszi_v0.3.6.odt?raw=true)
