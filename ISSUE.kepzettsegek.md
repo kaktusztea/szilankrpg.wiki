@@ -1,7 +1,12 @@
 ## Méregkeverés képzettség
 
+### Inkonzisztencia
 Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
 Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
+
+### Hosszabb elkészítés bónuszai
+
+Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát egy 29-es (max) nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható. Mennyi legyen a max?
 
 ---
 
