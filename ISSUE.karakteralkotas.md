@@ -1,9 +1,3 @@
-## Linkek harci elemekre
-
-A 🗡️-al megjelölt kifejezéseknél link a hivatkozott harci taktikára/helyzetre/manőverre
-
----
-
 ## Karakteralkotás, próbák
 
 - Képzettség vs Tulajdonság ellenpróba: Beta megoldás: dob képzettségpróbát vakon. Ha például az Átlagos szintet éri el a dobás, akkor a másik fél Átlagos nehézségű Tulajdonságpróbát dob. → Túl kell dobni, vagy elég megdobni??
@@ -36,30 +30,12 @@ Ez túl merev, legyen esetleg:
 
 ## Tulajdonságok maximuma: 7!
 
-(ez a _határ_ bővülhet faji bónusz miatt (nem pluszt adnak, csak a felső határ bővül ki..??))
+Jó ez?\
+Ez a _határ_ bővülhet faji bónusz miatt (nem pluszt adnak, csak a felső határ bővül ki..??)
 
 ---
 
-## Nyelvismeretekre nincs felső korlát
-
-??
-
-Beírni
-
----
-
-## Mérgek
-
-→ Másodlagos hatás
-→ Hatás időtartama
-→ Fájdalom mértéke (a fájdalmat okozó mérgeknél)
-→ Milyen képzettség és milyen képzettségpróba kell
-	- Mérgezés gyógyításához
-	- Mérgezés felismeréséhez
-
----
-
-## +5-ös tulajdonságok
+## +5-ös tulajdonságok extrái
 
 Jó lenne kerülni a kacifántos kivétel-szabályokat.
 
@@ -88,10 +64,10 @@ Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni.
 
 ---
 
-##  Uj törvénykönyvből lopott ötletek
+## "Iskolák"
 
-### "Iskolák"
-  
+Új törvénykönyvből lopott ötletek:
+
 - pl. különböző, konkrét! bosz.rendek, ordaniak különböző irányzatai   
     → Legyenek követelmények?
 - Pl. Fátyol nővérei boszorkányszekta  
@@ -104,4 +80,3 @@ Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni.
     
     → Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
     → És adjonak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_)... Vagy adja ingyé..? Inkább ne :)
-
