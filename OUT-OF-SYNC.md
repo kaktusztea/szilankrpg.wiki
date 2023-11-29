@@ -17,7 +17,7 @@
 
 ---
 ## Erőbónusz
-Ha eldöntöttük, egységesíteni!
+Ha eldöntöttük, egységesíteni! Karakteralkotóban is lekövetni.
 
 ```
 +SP: ERŐ/2
