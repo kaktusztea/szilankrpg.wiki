@@ -1,4 +1,4 @@
-Figyelem! Ez jelenleg nem igazán Metamágia-only tartalom. Ezzel a két doksival összefésülni / szétszálazni:
+❗ Figyelem! Ez jelenleg nem igazán Metamágia-only tartalom. Ezzel a két doksival összefésülni / szétszálazni:
 
 - [Mágia szerkezeti alapok](./STUDY.magia.alapok) (STUDY)
 - km100 mágia ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia__main.pdf?raw=true))
