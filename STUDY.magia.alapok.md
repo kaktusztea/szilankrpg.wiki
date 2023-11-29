@@ -27,3 +27,13 @@ Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 - Mana pont
 - Papi varázslás
 - Metamágia Tradíciónként (vagy legyen egyetemes?)
+
+---
+## MODELL-A
+
+xyz
+
+---
+## MODELL-B
+
+xyz
