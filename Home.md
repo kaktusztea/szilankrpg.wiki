@@ -13,6 +13,7 @@
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
+- [Tradíciók](./STUDY:-Tradíciók)
 - [Mágia - szerkezeti alapok](./STUDY.magia.alapok)
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
