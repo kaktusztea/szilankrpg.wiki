@@ -1,8 +1,3 @@
-## Próbák
+## MGT
 
-Külön fejezet: menekülés, üldözés
-
-Futás ellenpróba: Gyorsaságpróba!
-
-(MGT!!! 1:1-ben levonódik a Gyorsaságból!)
-
+1:1-ben levonódik a Gyorsaságból (??) vagy csak 1/2??
