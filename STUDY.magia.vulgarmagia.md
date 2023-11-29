@@ -19,6 +19,5 @@ Ezek csak nyers ötletek, nincsenek beillesztve még a Mágiarendszer keretbe.
 
 - Esetleg lehessen csak 1-1 varázslatot megtanulni Spec. képzettségként?
 - Vagy 3db-os „csomagot” 1 spec. képzettségért.
-  - hátránya:
-    - kiválogatja magának az ütős brutál varázslatokat „ócsóér'” és megússza a Tradíció felvételét. Lehet, hogy nem kéne
-    - előnye: színesebb karakterek
+  - hátránya: kiválogatja magának az ütős brutál varázslatokat „ócsóér'” és megússza a Tradíció felvételét. Lehet, hogy nem kéne
+  - előnye: színesebb karakterek
