@@ -81,8 +81,6 @@
 ## Archív
 
 - [Archive - Belharc, mint képzettség](x[AR]-Belharc-mint-kepzettseg)
-- [Archive - OUT-OF-SYNC](./x[AR]-OUT-OF-SYNC)\
-  (megoldott sync problémák)
 
 - /archive könyvtár
     - archiv_torolt_fortelyok.odt
