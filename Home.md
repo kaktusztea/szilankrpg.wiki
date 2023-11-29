@@ -21,8 +21,9 @@
 - [Mágia - Aura](./STUDY.magia.Aura)
 <br/>
 
-- [Mágia Tradíció - Magasmágia](./STUDY.magia.magasmagia)
-- [Mágia Tradíció - Vulgármágia](./STUDY.magia.vulgarmagia)
+- [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
+- [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
+- [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
 - [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 <br/>
 
