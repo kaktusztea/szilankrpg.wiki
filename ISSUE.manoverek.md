@@ -7,3 +7,11 @@
 ## Terelés
 
 Kezdeményezés harci dominanciát jelentsen...? (ne..)
+
+---
+
+## Páncélszúrás
+
+Lehessen szálfegyverrel is? Ha igen, legyen nehezebb?
+
+---
