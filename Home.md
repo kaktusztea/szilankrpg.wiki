@@ -34,7 +34,7 @@
 ---
 ## ISSUES (problémák)
 
-→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
+→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true) (🚧feldolgozás alatt🚧)
 
 - [Karakteralkotás](./ISSUE.karakteralkotas)
 
