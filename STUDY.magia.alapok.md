@@ -1,3 +1,7 @@
+```diff
+- Codex Grimoire elolvasása előtte
+```
+
 Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 
 - Tradíciók
