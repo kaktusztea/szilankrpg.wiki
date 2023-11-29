@@ -16,8 +16,8 @@
 - [Tradíciók](./STUDY.Tradiciok)
 <br/>
 
-- [Mágia - szerkezeti alapok](./STUDY.magia.0.alapok)
-- [Mágia - Metamágia](./STUDY.magia.0.metamagia)
+- [Mágia - szerkezeti alapok](./STUDY.magia.alapok)
+- [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Aura](./STUDY.magia.Aura)
 <br/>
 
