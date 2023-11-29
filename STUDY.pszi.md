@@ -7,10 +7,16 @@ más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
 
 ## Pszí modellek
 
-1. xyz
+### MODELL-A
 
-2. xyz
+xyz
 
-3. xyz
+---
+### MODELL-B
 
-4. xyz
+xyz
+
+---
+### MODELL-C
+
+xyz
