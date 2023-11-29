@@ -53,12 +53,6 @@ Lándzsavívás helyett "Szálfegyverek"... Kardvívás helyett "Pengés fegyver
 
 ---
 
-## Fegyvereken végigmenni
-
-Csomó még piros
-
----
-
 ## Közelharcos fegyverek meghatározása
 
 → 0,5 pengénél rövidebb fegyverek? Ez jó így?
@@ -144,7 +138,9 @@ Támadás erőből nem éri meg, a többszörös túlütés van olyan jó.
 
 ## Fegyverek forgatási módja
 
-Szűnjön meg** teljesen a fegyvereknél a "**Forgatási mód**" (egykezes, kétkezes)? Végülis már nem kell semmire. (talán ahhoz, hogy lehet -e pajzzsal együtt használni)
+Szűnjön meg teljesen a fegyvereknél a "**Forgatási mód**" (egykezes, kétkezes)? 
+
+Végülis már nem kell semmire. (talán ahhoz, hogy lehet -e pajzzsal együtt használni)
 
 Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legyen a karakteralkotó táblázatával)
 
@@ -166,17 +162,6 @@ A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert
 → Nagy pajzs mellé max rövidkard méretű fegyvert lehet használni
 
 ---
-
-## Páncélok
-   
-→ Külső doksiban van, ami tök frankó, de iszonyú átláthatatlan! Újrastruktúrálni az egészet. A tartalom marad, de átláthatóbbá kell tenni!
-→ SFÉ-k átgondolása
-→ MGT-k meghatározása
-→ Ár
-→ Zajos páncél
-
----
-
 ## Lovas harc
    
 Ötlet: teljesen alap harcértékek (harcmodor is beszámít pl. kardvívás) PLUSZ hozzáadódnak a Lovaglás képzettségből bónuszok, mintha HARCMODOR lenne!! Tehát 3.szintű lovaglással ugyanannyi a harcértéke, mint ló nélkül. Ez OK is szerintem. A fölött viszont jönnek a pluszok. Mert hát egy képzett lovas ellen k. szar harcolni.
@@ -214,12 +199,6 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 
 ---
 
-## Harci alakzatok összegyűjtése, kidolgozása
-
-Alakzatharc fortélyhoz
-
----
-
 ## Harci taktikák tisztázása
 
 - Visszafogott csapás / Harc az ellenfél elfogásáért
@@ -251,5 +230,3 @@ A fegyver sebzések OK. De mi van a zuhanásos, megégős, stb sebződésekkel? 
 
 - max 6ÉP-s seb...?
 - +15 TÉ, (+10 VÉ?)
-
----
