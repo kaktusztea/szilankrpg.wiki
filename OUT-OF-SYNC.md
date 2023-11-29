@@ -17,6 +17,7 @@
 
 ---
 ## Erőbónusz
+Ha eldöntöttük, egységesíteni!
 
 ```
 +SP: ERŐ/2
