@@ -1,8 +1,8 @@
 # Következő lépések a fejlesztésben
 
-## Dzsenn pszí
+## PROB_TODO odt feldolgozása
 
-STUDY wikioldalra (SN-ből)
+Folyamatban.
 
 ## Érzékek, érzék fortélyok
 - Az 09 Érzékelés/Észlelés doksit is update-elni. Csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
@@ -14,22 +14,16 @@ STUDY wikioldalra (SN-ből)
     - _2. fok: lát a sötétben mint a Predátor. A távolság "használhatóságát" továbbra is az észlelés képzettség határozza meg (összefolynak a hőfoltok). Illetve a Sasszem/Elf szem is befolyásolja, ezért látnak az elfek a legtávolabb infrában.
   - Dávid: "Olvasni, tárgyak színét megnézni nem lehet, de normálisan tájékozódni akár épületekben, föld alatt, vaksötét éjszakában igen? Azt látom infrával, hogy meleg-e a leves és hideg-e a sör? Működik egyszerre a normál látással, vagy az elnyomja úgy, ahogy egy hangos, éles hang elnyom egy mély, halk zörejt?
 Szabályokra lefordítva: infrával lehet közelharcolni levonás nélkül vaksötétben normál emberek ellen? (szerintem lehessen) Élőholtak, krokodilok, szobahőmérsékletű gólemek ellen mondjuk Harc félhomályban levonásokkal? Célzó/dobófegyverrel lehet az infralátás határáig levonás nélkül lőni? Segít kiszúrni nappal az erdőben elrejtőzött, zöld ruhás haramiákat a testhőjük?"
-- Elfszem - 1 fokú
-- Kutya hallású - 1 fokú
-- Orkszaglású - 1 fokú
+- Fejlett látás - 1 fokú
+- Fejlett hallás - 1 fokú
+- Fejlett szaglás - 1 fokú
 - Barlangi tájékozódás - 1 fokú (2??)
-- "Szuper tapintás" - ingyenes "háttér" fortély
-- "Szuper ízlelés"  - ingyenes "háttér" fortély
+- "Fejlett tapintás" - ingyenes "háttér" fortély
+- "Fejlett ízlelés"  - ingyenes "háttér" fortély
 
 ---
 
-## ISSUE doksik feldolgozása
-
-- szétosztani a TODO és STUDY doksikba
-- egy 4. szekció a TODO, ISSUE, STUDY mellé: RAW (nyers ötletek) (?)
-
----
-
+## odt → md
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
