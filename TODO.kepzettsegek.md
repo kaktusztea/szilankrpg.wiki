@@ -4,6 +4,25 @@ Kidolgozni a sablonnal az összes képzettséget + hozzájuk fortélyokat (ne t�
 A szint követelmények legyenek inkább Tulajdonságok, nem akarunk egy tök kusza függőségi gráfot!
 
 ---
+## Képzettségek leírását kidolgozni
+`TODO_KEPZETTSEGEK_#22.`
+
+A fenti sablon alapján minden képzettségen végigmenni.\
+Minden képzettségről leírás, egyedi jellemzők, az egyes tudásszintekhez rendelt biztos tudás kifejtők.
+
+---
+## Képzettségek kifejtői, képzetlen próba, biztos tudás
+`TODO_KEPZETTSEGEK_#3.`
+
+A képzettségek kifejtőiben mindenhol beírni egy skálát (3,6,9,12,15) és hogy azon a szinten milyen **plusz** dolgot tud megcsinálni. Ilyen lehet pl. a lopózás/rejtőzés **Nagymester** (`12`) vagy **Legenda** (`15`) szintjén, hogy nem hagy nyomot a hóban (lásd mortelek). És lehetnek esetleges mellékhatások is!! Pl. **Mászás** `12`-nél már módosulhat a kézforma egy kicsit.
+
+Továbbá, hogy biztos tudásból mit tud azon a szinten megoldani.
+
+**Fontos**: lehetnek olyan dolgok, amik CSAK biztos tudásból oldhatók meg. Azt külön vezetni!!\
+Kell egy táblázat, hogy melyik melyik képzettséget lehet képzetlenül megpróbálni és melyiket csak biztos tudásból. Legyen róla táblázat egyben.
+
+
+---
 
 ## Mérgek
 
