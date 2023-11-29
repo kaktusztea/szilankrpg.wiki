@@ -1,6 +1,7 @@
 ## Fajok érzékei
 
-.
+- [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md) tápolható
+- [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
 
 ---
 ## Sebesülés, gyógyulás
