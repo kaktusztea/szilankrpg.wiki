@@ -1,1 +1,1 @@
-Ordani tűzmágia
+Ordani tűzmágia tradíció.
