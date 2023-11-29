@@ -37,6 +37,7 @@
 - [Slan Tradíció](./STUDY.Slan)
 <br/>
 
+- [Harci alakzatok](./STUDY.harci.alakzatok)
 - [Lovasharc](./STUDY.lovasharc)
 <br/>
 
