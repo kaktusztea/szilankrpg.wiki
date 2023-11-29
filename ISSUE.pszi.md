@@ -2,6 +2,26 @@
 https://lfg.hu/forum/topic/2178-pszi/
 
 ---
+## Fortély és képzettség
+
+Az alkalmazás fokát a Fortély adja (1-4 (5?))
+
+Az iskola az 1 db képzettség legyen? Pyarroni, Birodalmi, stb?
+
+---
+
+## Pszí iskolák legyenek Átfogóak!
+
+Hm?
+
+
+---
+# Pszí pontok
+
+Legyenek, vagy Aurából menjen?
+
+
+---
 
 ## Max pszí pont mennyi legyen?
 
@@ -18,11 +38,7 @@ z.) Egyes pszi fokok követelménye legyen x pszi pont is?
 ## Pszí érzékenység háttér legyen?
 Szerintem ne.
 
----
 
-## Pszí iskolák legyenek Átfogóak!
-
-Hm?
 
 ---
 
