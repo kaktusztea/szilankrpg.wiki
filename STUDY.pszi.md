@@ -3,7 +3,7 @@
 - [Pszí diszciplínák táblázata](./STUDY.pszi.diszciplinak)\
 más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
 
-- [Kráni pszí](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true)
+- [Kráni pszí](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true) - ⭕ezeket még a fenti táblázatba is betenni
 
 ## Pszí modellek
 
