@@ -2,6 +2,11 @@
 - Codex Grimoire elolvasása előtte
 ```
 
+- ⭕ Migrálni: [Mágia ISSUES](./ISSUE.magia) elemeit az alábbi munkaoldalak alá
+  - Mágia alapok Study oldala (ez)
+  - Metamágia Study oldala
+  - Egyes mágiatradíciók Study oldala
+
 Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 
 - Tradíciók
