@@ -1,6 +1,6 @@
 ## Tűzmágia by Stib
 
-http://www.akonyvesbolt.com/forum/index.php/topic,76.msg17416.html#msg17416
+http://www.akonyvesbolt.com/forum/index.php/topic,76.msg17416.html#msg17416 (halott link)
 
 - A Tűzvarázslók leírásánál szerepel valami utalás arra, hogy azok a Tűzvarázslók, akik "elfordulnak" Sogrontól, elvesztik a hatalmukat. Ezt a szerafisták, és a Sogron útját járó papok esetében helyénvalónak is érzem. De a többiek nem veszíthetik el a hatalmuk, mivel eleve nem Sogrontól kapják, mivel tapasztalati mágiát űznek!
 
