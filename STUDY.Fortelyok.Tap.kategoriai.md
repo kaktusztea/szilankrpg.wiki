@@ -4,7 +4,7 @@ Eddig feldolgozott, osztályozott fortélyok: [Márk, Bálint értékelései](ht
 
 Ki kéne alakítani 5 elméleti Fortély kategóriát attól függően, hogy mekkora tápot adnak. Félreértés elkerülése végett: igaz, hogy most is fokokra vannak osztva, de van amelyik csak 1 fokú és mégis nagy tápot ad (pl. Szabotőr).
 
-❗Ezek a kategóriák **csak** fejlesztéshez kellenek a játékban sehol nem jelennek meg!
+❗Ezek a kategóriák, fokok **csak** fejlesztéshez kellenek, a játékban sehol nem jelennek meg❗
 
 A táposabb fortélyok felvételéhez durvább követelményeket kell állítani. Viszont ezeket a követelményeket ne csak úgy hasra adjuk, legyenek standard-ok (képzettség-szint, Tulajdonság követelmények, másik fortély megléte, stb.) attól függően, hogy mekkora a táp.
 
