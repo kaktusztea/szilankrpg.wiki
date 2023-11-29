@@ -32,19 +32,6 @@
 - [Maximum szint](./STUDY.Maximum-szint)
 
 ---
-## TODO (elkészítendők)
-
-- [Karakteralkotás](./TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
-
-- [Képzettségek](./TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.fortelyok)
-
-- [Harcrendszer](./TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
-
-- [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
-
-- [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)  &nbsp; - &nbsp; [Slan](./TODO.slan)
-
----
 ## ISSUES (problémák)
 
 → [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
@@ -58,6 +45,19 @@
 - [Mágia](./ISSUE.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.pszi)
 
 - [Érzékelés, észlelés](./ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.szituaciok) &nbsp; - &nbsp; [Tradíciók](./ISSUE.tradiciok)  &nbsp; - &nbsp; [Slan](./ISSUE.slan)
+
+---
+## TODO (elkészítendők)
+
+- [Karakteralkotás](./TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
+
+- [Képzettségek](./TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.fortelyok)
+
+- [Harcrendszer](./TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
+
+- [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
+
+- [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)  &nbsp; - &nbsp; [Slan](./TODO.slan)
 
 ---
 ## Harcszimulációk
