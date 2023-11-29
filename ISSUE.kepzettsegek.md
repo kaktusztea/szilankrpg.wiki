@@ -27,12 +27,6 @@ Legyen egyáltalán? (Márk)
 
 ---
 
-## Rúnamágia
-
-Kimaradt a Magasmágia iskolái közül
-
----
-
 ## Ősi nyelv ismerete
 
 Ne legyen inkább Átfogó..? (Bár a sima nyelvismeret csak Könnyű)
