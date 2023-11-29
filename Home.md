@@ -16,9 +16,11 @@
 - [Tradíciók](./STUDY.Tradiciok)
 <br/>
 
-- [Mágia - szerkezeti alapok](./STUDY.magia.alapok)
+- [Mágia - szerkezeti alapok](./STUDY.magia.0.alapok)
+- [Mágia - Metamágia](./STUDY.magia.0.metamagia)
 - [Mágia - Aura](./STUDY.magia.Aura)
-- [Mágia - Metamágia](./STUDY.magia.metamagia)
+- [Mágia - Magasmágia](./STUDY.magia.magasmagia)
+- [Mágia - Vulgármágia](./STUDY.magia.vulgarmagia)
 - [Mágia - Tűzmágia by Stib](./STUDY.magia.tuzmagia.by.Stib)
 <br/>
 
