@@ -35,13 +35,6 @@ Harci akrobatika mehessen szálfegyverrel is?
 
 ---
 
-## Harci anatómia fortély
-
-Hogyan működik? Milyen esetben adja a bónuszokat? mikor jár a +SP?
-követelményeinek kidolgozása
-
----
-
 ## Elsöprő roham fortély
 
 Megmaradjon?
@@ -53,29 +46,10 @@ Megmaradjon?
 Legyen külön (fortély)? (Iván)
 
 ---
-## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
-
-A követelményeiket újra meghatározni enek megfelelően.
-
-Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
-
----
 
 ## Távoltartás harci fortély
 
 Kidolg. (vagy ez manőver?)
-
----
-
-## Faj-fortélyok
-
-PROB-FORTÉLY#3.
-
-A Fajok különleges képességeikkel együtt egy „csomagban” legyenek „beárazva” „Faj-fortélynak”?
-
-Vagy az ember kapjon plusz KP-t...?
-
-Esetleg a csak első szinten felvehető fortélyokat külön csoportosítsuk? (Háttér fortélyokat most szűntettük meg!)
 
 ---
 ## Új fortélyok kidolgozása
@@ -83,28 +57,16 @@ Esetleg a csak első szinten felvehető fortélyokat külön csoportosítsuk? (H
 képzettség-kapcsoltak, kérdés, hogy mennyi kell?
 
 ---
-## Új Törvénykönyvből
-
-Fortély átemelések?
-
----
 ## Háttér "fortélyok"
 
-- mágikus fogékonyság háttér
+- mágikus fogékonyság háttér legyen?
 - pszí érzékenység háttér! (legyen?)
 - Nemesség!!! (ne legyen!! Bár Márk szereti)
 
-- Háttér fortélyok hol vannak?? Van rájuk hivatkozás! ("Kiválasztott" harci fortélynál)
+- "Kiválasztott" harci fortélynál hivatkozás linkelése a Háttér fortélyokra
 
 ---
 ### Fortélyok doksiban Fárasztás elavult
 Márk észrevétele.
 
 Már nincs jelentősége a harcmodornak, pusztításban, azaz pl buzogánnyal is lehet fárasztani.
-
----
-## Többször felvehető fortélyhoz label
-
-Pl.  Szablya; Közelharc, stb
-
----
