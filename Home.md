@@ -25,7 +25,7 @@
 - [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
 - [Mágia Tradíció - Ordani (godoni?) Tűzmágia](./STUDY.magiatradicio.tuzmagia) 🍁 [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 - [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
-- [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.samanmagia)
+- [Mágia Tradíció - Sámánmágia](./STUDY.magiatradicio.samanmagia)
 - [Mágia Tradíció - Ork énekmondói](./STUDY.magiatradicio.ork.enekmondo)
 - [Mágia Tradíció - Rituális](./STUDY.magiatradicio.ritualis)
 - [Mágia Tradíció - Papi mágia](./STUDY.magiatradicio.papimagia)
