@@ -2,6 +2,8 @@
 
 Tradíció (50 KP)
 
+Ide tartoznak a **Boszorkány** és **Boszorkánymesteri** mágiák.
+
 ## Vulármágia-iskolák
 
 Ezek csak nyers ötletek, nincsenek beillesztve még a Mágiarendszer keretbe.
