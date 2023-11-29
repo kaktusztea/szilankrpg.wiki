@@ -25,6 +25,7 @@
 - [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
 - [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
 - [Mágia Tradíció - Ordani Tűzmágia](./STUDY.magiatradicio.tuzmagia) 🍁 [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Mágia Tradíció - Ork énekmondói](./STUDY.magiatradicio.ork.enekmondo)
 <br/>
 
 - [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak)
