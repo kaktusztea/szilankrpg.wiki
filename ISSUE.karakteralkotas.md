@@ -7,9 +7,10 @@
 ## Sebesülés, gyógyulás
 
 **Fájdalomtűrés**:
-→ Ájulás legyen S4-ben ((Edzettség+Fájdalomtűrés) képzettségpróba vagy simán Edzettség próba, vagy simán Önuralom..)?
+- Ájulás legyen S4-ben: bekerülésnél képzettségpróba (Edzettség+Fájdalomtűrés). Célszám: Nehéz (12)
+- Minden újabb sebzésnél újabb próba.
 
-Gyógyulás hogy legyen?
+Gyógyulás hogy legyen? Naponta 1 ÉP, ha ellátják. OK.
 
 Sebzés típusok, sebek jellege ([TODO_HARC_#27](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true))
 Kell, vagy túlbonyolít?
