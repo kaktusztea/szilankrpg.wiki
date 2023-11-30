@@ -5,6 +5,14 @@
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
 - Folyamatban. Itt tartok: Harcrendszer - Tapasztalati szint és Mágia célzása
 
+---
+## TODO-val jelölt részekből ISSUE-kat csinálni
+
+Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
+
+Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
+
+---
 ## Érzékek, érzék fortélyok
 
 - A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
@@ -19,7 +27,6 @@
 - "Fejlett ízlelés"  - ingyenes "háttér" fortély
 
 ---
-
 ## odt → md
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
