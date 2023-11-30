@@ -23,8 +23,8 @@ Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link 
 - Fejlett hallás - 1 fokú ✅
 - Fejlett szaglás - 1 fokú ✅
 - Barlangi tájékozódás - 1 fokú (2??) 🚧
-- "Fejlett tapintás" - ingyenes "háttér" fortély 🚧
-- "Fejlett ízlelés"  - ingyenes "háttér" fortély 🚧
+- "Fejlett tapintás" - ingyenes "háttér" fortély ✅
+- "Fejlett ízlelés"  - ingyenes "háttér" fortély ✅
 
 ---
 ## odt → md
