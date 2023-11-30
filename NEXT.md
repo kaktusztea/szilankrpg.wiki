@@ -31,8 +31,6 @@ Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link 
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
-- Az 09 Érzékelés/Észlelés doksit ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/09_km100_erzekeles_eszleles/km100_erzekeles_eszleles_v0.1.2.odt?raw=true)) migrálni: [100_erzekeles_eszleles](https://github.com/kaktusztea/km100/blob/master/md/100_erzekeles_eszleles.md) alá.\
-Update-elni: csak Érzékelés képzettségpróba lesz, megszűntek a származtatott Érzékek. Az már rég nem így hívott "Intuíció" Tulajdonságot is átírni "**Érzékenység**"-re.
 - [Szituációk doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/10_km100_szituaciok/km100_szituaciok_v0.1.2.odt?raw=true)
 - [Lovasharc](./STUDY.lovasharc)
 - Fortélyok migrálásának folytatása, befejezése. Nem yaml-ből, hanem sima szerkesztéssel.
