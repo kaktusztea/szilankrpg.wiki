@@ -49,6 +49,8 @@ Jó lenne kerülni a kacifántos kivétel-szabályokat.
 
 Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni. Bejelenti a játékos szintlépésnél, aztán még 3 szintlépés kell, míg használhatja és felírhatja a lapjára.
 
+🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
+
 ---
 
 ## Érzékenység tulajdonság mihez kell
