@@ -19,6 +19,8 @@ Legyen ilyen passzív ismeretet adó képzettség? Pl. jellegzetes szagok, anyag
 
 Számítson, hogy mennyivel lett meg?
 
+Számítson, ha biztos tudásból van meg?
+
 ---
 
 ## Összpontosítás képzettség
