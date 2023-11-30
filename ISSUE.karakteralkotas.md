@@ -14,6 +14,7 @@ Gyógyulás hogy legyen? Naponta 1 ÉP, ha ellátják. OK.
 
 Sebzés típusok, sebek jellege ([TODO_HARC_#27](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true))
 Kell, vagy túlbonyolít?
+- Ne legyen. OK.
  
 ---
 
