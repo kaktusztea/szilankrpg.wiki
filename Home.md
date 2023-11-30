@@ -58,7 +58,7 @@
 
 - [Mágia](./ISSUE.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.pszi)
 
-- [Érzékelés, észlelés](./ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.szituaciok) &nbsp; - &nbsp; [Tradíciók](./ISSUE.tradiciok)  &nbsp; - &nbsp; [Slan](./ISSUE.slan)
+- [Érzékelés, észlelés](./ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.szituaciok) &nbsp; - &nbsp; [Tradíciók](./ISSUE.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./ISSUE.slan)⛔
 
 ---
 ## TODO (elkészítendők)
@@ -71,7 +71,7 @@
 
 - [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
 
-- [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)  &nbsp; - &nbsp; [Slan](./TODO.slan)
+- [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./TODO.slan)⛔
 
 ---
 ## Harcszimulációk
