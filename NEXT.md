@@ -85,9 +85,9 @@ A 2. esetben használnánk ezeket az intró doksikat:
 - migrálni a fortély doksit md formátumba (folyamatban)
 - [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/archive/odt.dok/03_km100_fortelyok/tap_kategorizalas) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá
   - Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
+  - [STUDY: Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
 
 ---
-
 ## Konvertálás utáni fontos lépések
 
 - A 🗡️ karakterrel jelölt elemek általában linkek lehetnek az adott harci helyzetre, taktikára, manőverre, fortélyra. Megcsinálni ezeket a linkeket.
