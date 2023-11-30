@@ -31,7 +31,6 @@ Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link 
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
-- [Szituációk doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/10_km100_szituaciok/km100_szituaciok_v0.1.2.odt?raw=true)
 - [Lovasharc](./STUDY.lovasharc)
 - Fortélyok migrálásának folytatása, befejezése. Nem yaml-ből, hanem sima szerkesztéssel.
 - Képzettségek migrálása (amelyik megvan). Amelyik nem, annak x_név formátumú md-t csinálni.
