@@ -15,6 +15,8 @@
 
 ⭕Eldönteni, hogy 3-tól, vagy 4-től legyen.
 
+3-as legyen. Ősi nyelvre nem vonatkozik.   OK
+
 ---
 ## Erőbónusz
 Ha eldöntöttük, egységesíteni! Karakteralkotóban is lekövetni.
