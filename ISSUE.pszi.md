@@ -1,5 +1,6 @@
 ⭕ Ezt migrálni a [Pszí STUDY](./STUDY.pszi) alá.
 
+---
 ## LFG fórum topik
 https://lfg.hu/forum/topic/2178-pszi/
 
