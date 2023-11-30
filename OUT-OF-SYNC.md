@@ -20,13 +20,8 @@
 Ha eldöntöttük, egységesíteni! Karakteralkotóban is lekövetni.
 
 ```
-+SP: ERŐ/2
++SP: 1:1 ERŐ  (levonás negativnál!)     OK
 ```
- VAGY
-```
-+SP: ERŐ +2 feletti része
-```
-
 
 ---
 
