@@ -22,9 +22,9 @@ Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link 
 - Fejlett látás - 1 fokú ✅
 - Fejlett hallás - 1 fokú ✅
 - Fejlett szaglás - 1 fokú ✅
-- Barlangi tájékozódás - 1 fokú (2??)
-- "Fejlett tapintás" - ingyenes "háttér" fortély
-- "Fejlett ízlelés"  - ingyenes "háttér" fortély
+- Barlangi tájékozódás - 1 fokú (2??) 🚧
+- "Fejlett tapintás" - ingyenes "háttér" fortély 🚧
+- "Fejlett ízlelés"  - ingyenes "háttér" fortély 🚧
 
 ---
 ## odt → md
