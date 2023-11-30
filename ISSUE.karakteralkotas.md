@@ -27,6 +27,10 @@ Eddig 2 kategória volt:
 Ez túl merev, legyen esetleg:
 * Primer képzettségek: minden Harci+Misztikus, Fájdalomtűrés, Észlelés, Emberismeret, Akrobatika
 * Szekunder képzettségek: az összes többi
+Nem kell, maradjon.
+
+- Észlelés legyen Átfogó képzettség OK
+- Fájdalomtűrés megy a harciba, maradjon Átlagos OK
 
 ---
 
