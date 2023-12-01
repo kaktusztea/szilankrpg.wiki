@@ -65,11 +65,7 @@ képzettség-kapcsoltak, kérdés, hogy mennyi kell?
 ---
 ## Háttér "fortélyok"
 
-- mágikus fogékonyság háttér legyen?
-- pszí érzékenység háttér! (legyen?)
 - Nemesség!!! (ne legyen!! Bár Márk szereti)
-
-- "Kiválasztott" harci fortélynál hivatkozás linkelése a Háttér fortélyokra
 
 ---
 ### Fortélyok doksiban Fárasztás elavult
