@@ -23,7 +23,6 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 <br />
 
 - Harcrendszer doksi migrálás folytatása. Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból) (❗Ez lehet későbbre tolni❗)
-- ❗pancelok_draft.odt  - csekkolni, hogy szinkronban van -e a Harcrendszer doksiban levővel. Ha igen, végleg archiválni, vagy törölni.❗
 
 ---
 ## TODO-val jelölt részekből ISSUE-kat csinálni
