@@ -11,23 +11,6 @@
 - Folyamatban. Itt tartok: Harcrendszer - Tapasztalati szint és Mágia célzása
 
 ---
-## TODO-val jelölt részekből ISSUE-kat csinálni
-
-Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
-
-Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
-
----
-## Érzékek, érzék fortélyok
-
-- A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
-
-Konkrétan ezek szintejei mit adjanak és hogy viszonyuljanak a Vaklharchoz:
-- Ultralátás - 3 fokú 
-- Infralátás - 2 fokú 
-
-
----
 ## odt → md
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
@@ -47,7 +30,13 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 - ❗pancelok_draft.odt  - csekkolni, hogy szinkronban van -e a Harcrendszer doksiban levővel. Ha igen, végleg archiválni, vagy törölni.❗
 
 ---
+## TODO-val jelölt részekből ISSUE-kat csinálni
 
+Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
+
+Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
+
+---
 ## Merre tovább a képzettségrendszer struktúrálással?
 
 - ❗Az egyes képzettséget md oldalát kidolgozni egyenként.❗
