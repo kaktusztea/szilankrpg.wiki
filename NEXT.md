@@ -1,10 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Kicsi változtatások - közös megbeszélések után
-
-- Másfélkezes fegyverek 1 kézzel forgatva: az Erőbónusz levonás változik az Erőbónusz változása miatt (1:1).
-
----
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
@@ -16,7 +11,7 @@
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
 - [Lovasharc](./STUDY.lovasharc)
-- Fortélyok migrálásának folytatása, befejezése. Nem yaml-ből, hanem sima szerkesztéssel.
+- Fortélyok migrálásának folytatása, befejezése. Nem yaml-be, hanem sima szerkesztéssel.
 - Képzettségek migrálása (amelyik megvan). Amelyik nem, annak x_név formátumú md-t csinálni.
 <br />
 
