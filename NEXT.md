@@ -2,7 +2,7 @@
 
 ## Kicsi változtatások - közös megbeszélések után
 
-- OUT-OF-SYNC első 3, megoldott lépését beírni
+- [OUT-OF-SYNC](./OUT-OF-SYNC) első 3, megoldott lépését beírni
 - Észlelés képzettség update a változások alapján
 - 051_eletero.md: Fájdalomtűrés rész update a megbeszéltek alapján
 - [Gyógyulás, gyógyítás STUDY](./STUDY.gyogyulas.gyogyitas)-ba beírni az én modellemet
