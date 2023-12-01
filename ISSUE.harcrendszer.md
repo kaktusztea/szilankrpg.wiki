@@ -79,7 +79,7 @@ Hátrányos helyzetű: (3 lehetőség van)
 - +2 pengehossznál: 2 kocka összegével csökkent VÉ-t
 - De ez már brutális lenne. 2 kör és vége a harcnak.
 
-- Esetleg emelni az alap VÉ-t.. Az viszont az Első Vágás manőver és meglepetésből támadásokat rontaná le.
+Esetleg emelni az alap VÉ-t.. Az viszont az Első Vágás manőver és meglepetésből támadásokat rontaná le.
 
 
 ### c.) Mindenki **kiskockával** csökkent - **MOST EZT HASZNÁLJUK**
