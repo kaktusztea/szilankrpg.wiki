@@ -1,8 +1,8 @@
 # Következő lépések a fejlesztésben
 
-## Észlelés képzettség update
+- Észlelés képzettség update a változások alapján
+- 051_eletero.md: Fájdalomtűrés rész update a megbeszéltek alapján
 
-.
 
 ---
 ## PROB_TODO odt feldolgozása
