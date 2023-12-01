@@ -1,8 +1,10 @@
 # Következő lépések a fejlesztésben
 
+## Kicsi változtatások - közös megbeszélések után
+
 - Észlelés képzettség update a változások alapján
 - 051_eletero.md: Fájdalomtűrés rész update a megbeszéltek alapján
-
+- [Gyógyulás, gyógyítás STUDY](./STUDY.gyogyulas.gyogyitas)-ba beírni az én modellemet
 
 ---
 ## PROB_TODO odt feldolgozása
