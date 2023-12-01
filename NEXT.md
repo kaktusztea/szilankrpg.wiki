@@ -4,6 +4,7 @@
 
 - [OUT-OF-SYNC](./OUT-OF-SYNC) első 3, megoldott lépését beírni
 - Észlelés képzettség update a változások alapján
+- Másfélkezes fegyverek 1 kézzel forgatva: az Erőbónusz levonás változik az Erőbónusz változása miatt (1:1).
 - 051_eletero.md: Fájdalomtűrés rész update a megbeszéltek alapján
 - [Gyógyulás, gyógyítás STUDY](./STUDY.gyogyulas.gyogyitas)-ba beírni az én modellemet
 - Természetes fegyver - 1.fok fortély kidolgoz (khál mancsai, harapása, stb).
