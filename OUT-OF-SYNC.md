@@ -1,6 +1,6 @@
 ## Érzékek
 
-**Érzékek** és **Karakteralkotás** doksik nincsenek szinkronban.
+**Érzékekelés, Észlelés** és **Karakteralkotás** doksik nincsenek szinkronban.
 
 ---
 
