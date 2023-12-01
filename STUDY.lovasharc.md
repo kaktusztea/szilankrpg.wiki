@@ -2,8 +2,9 @@
 
 ## Lovas íjászat fortély
 
-Az "Alapeset" ugyanaz, mint az 1. fok!
-A Lovas fortélyoknál 2x szerepel!!
+Probléma:
+- Az "Alapeset" ugyanaz, mint az 1. fok!
+- A Lovas fortélyoknál 2x szerepel!!
 
 ---
 ## Lovas harci taktikák
