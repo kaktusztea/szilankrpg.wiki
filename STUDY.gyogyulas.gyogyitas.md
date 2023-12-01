@@ -1,1 +1,22 @@
 Hogy menjen a gyógyulás, gyógyítás a rendszerben.
+
+# MODELL-A
+
+## papi gyógyítás
+
+Ezt még ki kell dolgozni.
+
+## Gyógyítás képzettség (Átfogó)
+- szűnjön meg alatta a Sebgyógítás és Orvoslás, foglalja magába mindkettőt
+- javasasszonyok, gyógyítók behozása
+- egyes szintekhez rendelt **biztos tudás** képességek
+- egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból 1 ÉP/nap)
+- Herbalizmus képzettség adjon pluszt a fenti szorzóhoz
+
+
+
+---
+# MODELL-B
+
+---
+# MODELL-C
