@@ -3,7 +3,7 @@
 Kaland tapasztalat: Nagyon táp!🔴
 
 ---
-Harci láz
+## Harci láz
 
 - minden foka +1-et ad az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára.
 
