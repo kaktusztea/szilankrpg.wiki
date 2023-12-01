@@ -27,14 +27,6 @@ NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 Nem túl táp -e 1. fokúnak?
 
 ---
-
-## Lovas íjászat
-
-Az "Alapeset" ugyanaz, mint az 1. fok!
-A Lovas fortélyoknál 2x szerepel!!
-
----
-
 ### Harci akrobatika
 
 Harci akrobatika mehessen szálfegyverrel is?
