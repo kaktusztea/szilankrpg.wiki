@@ -60,11 +60,15 @@ Mindig `5 VÉ` legyen konstans (nem kell kiskockát nézni, gyorsít); +/-1 (el�
    
 
 ### a.) VÉ csökkentés
-- hátrányos helyzetű: (3 lehetőség van)
 
-(x) I. nem csökkent VÉ-t\
-II. fix 2 VÉ-t csökkent...?\
-III. (Kiskocka/2) (fel vagy lefele kerekítve)\
+**VÉ csökkentés** - HA MEGVAN A VÉGLEGES, AKKOR MÓDOSÍTANI ANNAK MEGFELELŐEN MINDENHOL A HARCRENDSZER DOKBAN!!
+
+Hátrányos helyzetű: (3 lehetőség van)
+
+### a.) megoldás verziói
+- I. Nem csökkent VÉ-t
+- II. fix 2 VÉ-t csökkent...?
+- III. (Kiskocka/2) (fel vagy lefele kerekítve)
 - Előnyös helyzetű: kiskockával csökkent VÉ-t
 - +2 pengehossznál: nagykockával csökkent VÉ-t
 
@@ -83,8 +87,6 @@ III. (Kiskocka/2) (fel vagy lefele kerekítve)\
 - Hátrányos helyzetű: -1 (-2)
 - Előnyös helyzetű: +1 (+2)
 - Fárasztás harci taktika: kiskockából nagykockát csinál (az alkalmazó 3 VÉ csökkenést szenved el)
-
-**VÉ csökkentés** - HA MEGVAN A VÉGLEGES, AKKOR MÓDOSÍTANI ANNAK MEGFELELŐEN MINDENHOL A HARCRENDSZER DOKBAN!! ******
 
 ---
 
