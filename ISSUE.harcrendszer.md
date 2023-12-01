@@ -4,6 +4,9 @@ Harcérték Módosító (HM) fejezet / HM korlát alfejezet:
 "szintenként legfeljebb 3-al több HM-et lehet költeni, mint a másikra!"
 → Ez aktuális?
 
+- [Katarteralkotás: KP elosztása](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa)
+  - ⭕max 5 HM/szint tehető egy harcértékre⭕. Ez aktuális?
+
 ---
 
 ## Védő taktika + manőver táp
