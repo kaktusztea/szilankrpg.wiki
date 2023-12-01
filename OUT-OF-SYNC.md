@@ -1,12 +1,3 @@
-## Erőbónusz
-Ha eldöntöttük, egységesíteni! Karakteralkotóban is lekövetni.
-
-```
-+SP: 1:1 ERŐ  (levonás negativnál!)     OK
-```
-
----
-
 ## Pszi
 
 Kinn van külön doksiban és a Fortélyok doksiban is benn van. Szinkronizálni!
