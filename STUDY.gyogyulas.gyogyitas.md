@@ -17,7 +17,14 @@ Ezt még ki kell dolgozni.
 ---
 # MODELL-B
 
-xyz
+## "Egy harc" megközelítés
+- A játék képzeletbeli alapsége az "egy harc". Azon belül kell csak az életerőt menedzselni, a harc után könnyen elérhető a teljes gyógyulás
+- A harcon belüli gyógyulás lehetősége magas szinten jön be, amikor már igazán nagy hatalmú ellenfelekkel küzdenek a kalandozók
+- Emiatt a harcon kívüli gyógyítás olcsó, a harcom belüli drága dolog
+- A papi gyógyítás kezdettől fogva elérhető a játékosok számára pap csapattag formájában
+- A papi gyógyításnak kezdettől fogva képesnek kell lennie a csapat felgyógyítására. Ez nem feltétlenül jelent max Ép-t, de nagyjából harcra készen kell tudnia állnia a csapatnak
+- Nagyon fontos meghatározni, hogy hány Kp-ba kerül a papi gyógyítást megszerezni. Ehhez az értékhez kell viszonyítani az egyéb lehetőségek Kp költségét
+- Gyógyítás képzettség (Átlagos): kombinálható Herbalizmussal, Élettannal és Pszível
 
 ---
 # MODELL-C
