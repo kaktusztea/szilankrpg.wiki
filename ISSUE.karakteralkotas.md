@@ -4,15 +4,9 @@
 - [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
 
 ---
-## KP költés 2 kategóriája
-
-Eddig 2 kategória volt:
-- Harci+Misztikus: Fájdalomtűrés is legyen harci, marad Átlagos. ✅
-- Egyéb: Észlelés legyen Átfogó képzettség ✅
-
----
-
 ## Tulajdonságok maximuma: 7!
+
+Minden mágia, stb extrával egy humanoid maximum ekkora értékkel rendelkezhessen.
 
 Jó ez?\
 Ez a _határ_ bővülhet faji bónusz miatt (nem pluszt adnak, csak a felső határ bővül ki..??)
