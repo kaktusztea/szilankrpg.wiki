@@ -18,5 +18,9 @@ Ezt még ki kell dolgozni.
 ---
 # MODELL-B
 
+xyz
+
 ---
 # MODELL-C
+
+xyz
