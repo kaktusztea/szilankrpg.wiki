@@ -1,11 +1,17 @@
 ❗ Figyelem! Ez jelenleg nem igazán Metamágia-only tartalom. Ezzel a két doksival összefésülni / szétszálazni:
 
 - [Mágia szerkezeti alapok](./STUDY.magia.alapok) (STUDY)
-- km100 mágia ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia__main.pdf?raw=true))
+- km100 mágia - main ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia__main.pdf?raw=true))
 - Magasmágia - Metamágia fejezet ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia_magasmagia__main.pdf?raw=true))  
+<br />
+
+- "Random" mágia mozaik
+- "Hatás-kötés"
+<br />
+
+- Input-3: Grimoire
 
 ---
-
 ## Varázslási idő
 
 Lehet, hogy el kéne szakadni a szegmens alapú varázslási időtől.
