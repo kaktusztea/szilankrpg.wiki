@@ -1,7 +1,11 @@
 ## Fajok érzékei
 
+A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
+
 - [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md) tápolható
 - [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
+
+Konkrétan ezek szintejei mit adjanak és hogy viszonyuljanak a Vaklharchoz. Ebben nem volt egyetértés.
 
 ---
 ## Tulajdonságok maximuma: 7!
