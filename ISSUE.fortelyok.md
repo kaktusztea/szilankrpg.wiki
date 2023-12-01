@@ -13,7 +13,8 @@ NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 ---
 ## Harcos elme
 
-A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
+- A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
+- "1 ponttal mérsékeli a sebesülés hatására elszenvedett TÉ csökkenést" - ez elég táp, meghagyjuk?
 
 ---
 ## Lövés reflexből
