@@ -3,6 +3,7 @@
 ## Kicsi változtatások - közös megbeszélések után
 
 - Észlelés képzettség update a változások alapján
+- [ISSUE Karakteralkotás](./ISSUE.karakteralkotas) megoldott elemeit átvezetni
 - 051_eletero.md: Fájdalomtűrés rész update a megbeszéltek alapján
 - [Gyógyulás, gyógyítás STUDY](./STUDY.gyogyulas.gyogyitas)-ba beírni az én modellemet
 - Természetes fegyver - 1.fok fortély kidolgoz (khál mancsai, harapása, stb).
