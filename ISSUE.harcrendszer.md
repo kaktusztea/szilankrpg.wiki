@@ -104,11 +104,7 @@ Ha mindent felfog a páncél, olyankor nincs VÉ csökk egyáltalán!
 Támadás erőből nem éri meg, a többszörös túlütés van olyan jó.
 - Beta megoldás: helyette legyen ez alapból egy harci taktika ("Támadás erőből") és lehessen fortéllyal rátápolni (??)
 
-00 dobás: tuti találat is legyen? Vagy CSAK 3 SP?
-- Beta megoldás: Szerintem legyen tuti találat.
-
 ---
-
 ## Kezdeményezés
 
 → Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
@@ -149,7 +145,10 @@ A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert
 ---
 
 ## 00-ás dobás
-PROB_HARC_#50
+`PROB_HARC_#50`
+
+- tuti találat is legyen? Vagy CSAK 3 SP?
+  - Beta megoldás: Szerintem legyen tuti találat.
 
 - ellenfél vért SFÉ nem számít?
 	- Aranyharang?
