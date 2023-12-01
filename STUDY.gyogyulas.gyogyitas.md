@@ -2,7 +2,7 @@ Hogy menjen a gyógyulás, gyógyítás a rendszerben.
 
 # MODELL-A
 
-## papi gyógyítás
+## Papi gyógyítás
 
 Ezt még ki kell dolgozni.
 
