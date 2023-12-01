@@ -1,9 +1,3 @@
-## Érzékek
-
-**Érzékekelés, Észlelés** és **Karakteralkotás** doksik nincsenek szinkronban.
-
----
-
 ## Nyelvismeret és Írástudó fortély kapcsolata
 
 **X**. szinttől ha van már Írástudó fortélya, akkor tud írni/olvasni is az adott nyelven.
