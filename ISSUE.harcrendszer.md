@@ -90,12 +90,12 @@ III. (Kiskocka/2) (fel vagy lefele kerekítve)\
 
 ## Túlütés, VÉ csökkentés
 
-a.) 2 sávos * **MOST EZT HASZNÁLJUK**
-- + 20 VÉ mindenkinek
+### a.) 2 sávos módszer - **MOST EZT HASZNÁLJUK**
+- adunk +20 VÉ-t mindenkinek
 - így a sima találat (TÉ dobás>=VÉ) rögtön sebző
 - ami támadó dobás a VÉ alá megy, az mindig VÉ-t csökkent. Muszáj, mert egy pajzsos fickó VÉ-jét senki nem verné le soha...
 
-b.) 3 sávos
+### b.) 3 sávos módszer
 - marad, ahogy most
 - 20-al túl kell ütni a VÉ-t sebzéshez
 - VÉ csökkentés csak akkor van, ha túldobta a támadó a VÉ-t.
