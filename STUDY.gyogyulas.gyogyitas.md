@@ -67,7 +67,7 @@ Ezt még ki kell dolgozni.
 - Gyógyítás képzettség (Átlagos): kombinálható Herbalizmussal, Élettannal és Pszível
 
 ---
-Archív
+# Archív
 
 `TODO_HARC_#38.` ticket alatt egy (túl) részletes modell volt a gyógyulásra - sebek típusától függően, de elvetettük.\
 Archiválva ide: LEZART_prob_todo.odt
