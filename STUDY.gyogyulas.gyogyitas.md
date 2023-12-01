@@ -7,12 +7,49 @@ Hogy menjen a gyógyulás, gyógyítás a rendszerben.
 Ezt még ki kell dolgozni.
 
 ## Gyógyítás képzettség (Átfogó)
-- szűnjön meg alatta a Sebgyógítás és Orvoslás, foglalja magába mindkettőt
+- szűnjön meg alatta a **Sebgyógyítás** és **Orvoslás**, foglalja magába mindkettőt
 - egyes szintekhez rendelt **biztos tudás** képességek
-- egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból 1 ÉP/nap)
-- Herbalizmus képzettség adjon pluszt a fenti szorzóhoz
-- Magas szinteken (9+) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (javasasszonyok, gyógyítók behozása)
+- egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból `1 ÉP`/nap)
+- **Herbalizmus** képzettség adjon pluszt a fenti szorzóhoz
+- Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (javasasszonyok, gyógyítók behozása)
 
+#### Gyógyítás
+
+**Próba:** dobható
+**Domináns Tulajdonságok**: Intelligencia, Érzékenység, Emlékezet
+**Képzettség párja**: Herbalizmus
+**Kapcsolódó fortélyok**: ⭕xyz
+**Leírás**: ⭕xyz
+
+<br />
+
+> Biztos tudás, követelmények
+
+| Képzettség szint | Biztos tudás | Speciális <br /> <sub>(tanulható fortély, különleges képesség)</sub> | Követelmény |
+| :----- | :----- | :----- | :-----: |
+| Novícius (3) | Közepes seb (max 6 ÉP) vérzésének elállítása | | |
+| Kismester (6) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: `x2` | |
+| Mester (9) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: ⭕`x3` <br /> kézrátétellel képes gyógyítani. Naponta ⭕`3 ÉP`-t. | |
+| Nagymester (12) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: ⭕`x4` <br /> kézrátétellel képes gyógyítani. Naponta ⭕`6 ÉP`-t. | |
+| Élő legenda (15) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: ⭕`x5` <br /> kézrátétellel képes gyógyítani. Naponta ⭕`12 ÉP`-t. | |
+
+<br />  
+
+> Próbák
+
+| Célszám | Példa |
+| :----------- | :----------- |
+| Könnyű (6) | Közepes seb (max 6 ÉP) vérzésének elállítása |
+| Átlagos (9) | |
+| Nehéz (12) | |
+| Nagyon nehéz (15) | |
+| Rendkívül nehéz (18) | |
+| Emberfeletti (21) | |
+
+<br />
+
+> Célszámot módosító körülmények
+- ⭕xyz
 
 ---
 # MODELL-B
