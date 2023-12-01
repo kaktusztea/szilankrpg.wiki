@@ -13,6 +13,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 - [Lovasharc](./STUDY.lovasharc)
 - Fortélyok migrálásának folytatása, befejezése. Nem yaml-be, hanem sima szerkesztéssel.
 - Képzettségek migrálása (amelyik megvan). Amelyik nem, annak x_név formátumú md-t csinálni.
+- [Vértek, páncélok](./TODO.vertek.pancelok) migrálása. STUDY alá, vagy a végleges oldal alá?
 <br />
 
 - [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
