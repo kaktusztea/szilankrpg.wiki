@@ -7,19 +7,19 @@
 ## Sebesülés, gyógyulás
 
 **Fájdalomtűrés**:
-- S4 kategóriába bekerülésnél képzettségpróba (Edzettség+Fájdalomtűrés). Célszám: Nehéz (12). Ha sikertelen: ájulás.
-- Minden újabb sebzésnél újabb próba.
+- S4 kategóriába bekerülésnél képzettségpróba (Edzettség+Fájdalomtűrés). Célszám: Nehéz (12). Ha sikertelen: ájulás. ✅
+- Minden újabb sebzésnél újabb próba. ✅
 
 Gyógyulás hogy legyen? 
-- Naponta 1 ÉP, ha ellátják. OK.
+- Naponta 1 ÉP, ha ellátják. OK. ✅
  
 ---
 
 ## KP költés 2 kategóriája
 
 Eddig 2 kategória volt:
-- Harci+Misztikus: Fájdalomtűrés is legyen harci, marad Átlagos.
-- Egyéb: Észlelés legyen Átfogó képzettség
+- Harci+Misztikus: Fájdalomtűrés is legyen harci, marad Átlagos. ✅
+- Egyéb: Észlelés legyen Átfogó képzettség ✅
 
 ---
 
