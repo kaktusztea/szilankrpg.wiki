@@ -12,7 +12,7 @@ Ezt még ki kell dolgozni.
 - egyes szintekhez rendelt **biztos tudás** képességek
 - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból 1 ÉP/nap)
 - Herbalizmus képzettség adjon pluszt a fenti szorzóhoz
-
+- Magas szinteken (9+) bejöhet a félmágikus ÉP gyógyítás
 
 
 ---
