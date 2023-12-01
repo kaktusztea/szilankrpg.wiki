@@ -3,8 +3,6 @@
 ## Kicsi változtatások - közös megbeszélések után
 
 - [ISSUE Karakteralkotás](./ISSUE.karakteralkotas) megoldott elemeit átvezetni
-- 051_eletero.md: Fájdalomtűrés rész update a megbeszéltek alapján
-- [Gyógyulás, gyógyítás STUDY](./STUDY.gyogyulas.gyogyitas)-ba beírni az én modellemet
 - Természetes fegyver - 1.fok fortély kidolgoz (khál mancsai, harapása, stb).
 - Másfélkezes fegyverek 1 kézzel forgatva: az Erőbónusz levonás változik az Erőbónusz változása miatt (1:1).
 
