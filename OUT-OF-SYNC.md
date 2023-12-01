@@ -1,9 +1,3 @@
-## Pszi
-
-Kinn van külön doksiban és a Fortélyok doksiban is benn van. Szinkronizálni!
-
----
-
 ## Mozaikmágia vs. Magasmágia
 
 Magasmágia - ✅ (megállapodtunk ebben)
@@ -23,3 +17,8 @@ A démonokra varázslás a "biztos tudás" és a "próba táblázatok" tartalmá
 ⭕ Egységesíteni.
 
 Lásd a `Demonológia` képzettség leírását.
+
+---
+## Pszi
+
+Kinn van külön doksiban és a Fortélyok doksiban is benn van. Szinkronizálni!
