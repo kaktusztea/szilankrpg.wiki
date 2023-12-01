@@ -4,17 +4,6 @@
 - [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
 
 ---
-## Sebesülés, gyógyulás
-
-**Fájdalomtűrés**:
-- S4 kategóriába bekerülésnél képzettségpróba (Edzettség+Fájdalomtűrés). Célszám: Nehéz (12). Ha sikertelen: ájulás. ✅
-- Minden újabb sebzésnél újabb próba. ✅
-
-Gyógyulás hogy legyen? 
-- Naponta 1 ÉP, ha ellátják. OK. ✅
- 
----
-
 ## KP költés 2 kategóriája
 
 Eddig 2 kategória volt:
