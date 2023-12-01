@@ -8,6 +8,14 @@ Harcérték Módosító (HM) fejezet / HM korlát alfejezet:
   - ⭕max 5 HM/szint tehető egy harcértékre⭕. Ez aktuális?
 
 ---
+## Mesterfegyver fortély bónuszai
+```
+KÉ:+2,  TÉ:+3,  VÉ:+3,  SP:+1
+```
+
+Jó így, ami fokonkért jár, vagy emeljünk rajta?
+
+---
 
 ## Védő taktika + manőver táp
 
