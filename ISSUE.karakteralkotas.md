@@ -7,30 +7,19 @@
 ## Sebesülés, gyógyulás
 
 **Fájdalomtűrés**:
-- Ájulás legyen S4-ben: bekerülésnél képzettségpróba (Edzettség+Fájdalomtűrés). Célszám: Nehéz (12)
+- S4 kategóriába bekerülésnél képzettségpróba (Edzettség+Fájdalomtűrés). Célszám: Nehéz (12). Ha sikertelen: ájulás.
 - Minden újabb sebzésnél újabb próba.
 
-Gyógyulás hogy legyen? Naponta 1 ÉP, ha ellátják. OK.
-
-Sebzés típusok, sebek jellege ([TODO_HARC_#27](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true))
-Kell, vagy túlbonyolít?
-- Ne legyen. OK.
+Gyógyulás hogy legyen? 
+- Naponta 1 ÉP, ha ellátják. OK.
  
 ---
 
 ## KP költés 2 kategóriája
 
 Eddig 2 kategória volt:
-- Harci+Misztikus
-- Egyéb
-
-Ez túl merev, legyen esetleg:
-* Primer képzettségek: minden Harci+Misztikus, Fájdalomtűrés, Észlelés, Emberismeret, Akrobatika
-* Szekunder képzettségek: az összes többi
-Nem kell, maradjon.
-
-- Észlelés legyen Átfogó képzettség OK
-- Fájdalomtűrés megy a harciba, maradjon Átlagos OK
+- Harci+Misztikus: Fájdalomtűrés is legyen harci, marad Átlagos.
+- Egyéb: Észlelés legyen Átfogó képzettség
 
 ---
 
