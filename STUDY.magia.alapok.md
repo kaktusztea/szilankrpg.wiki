@@ -3,6 +3,8 @@
 ```
 ---
 ⭕ Migrálni: [Mágia ISSUES](./ISSUE.magia) elemeit az alábbi munkaoldalak alá
+- [Mágiarendszer - általános odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true)
+- [Magasmágia](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true)
 - Mágia alapok Study oldala (ez az oldal)
 - Metamágia Study oldala
 - Egyes mágiatradíciók Study oldala
