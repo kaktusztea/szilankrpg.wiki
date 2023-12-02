@@ -1,5 +1,10 @@
 # Következő lépések a fejlesztésben
 
+## Táp-kategóriák - duplikátum megszűntetése
+- [STUDY: Fortélyok Táp kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
+- [Fejlesztési irányelvek - Táp kategóriák](./Fejlesztesi-iranyelvek#alapelvek-fortélyok-kidolgozásához-fortély-táp-kategóriák)
+
+---
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
