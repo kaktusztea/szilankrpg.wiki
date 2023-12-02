@@ -34,7 +34,7 @@ Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link 
 ---
 ## Merre tovább a képzettségrendszer struktúrálással?
 
-- ❗Az egyes képzettséget md oldalát kidolgozni egyenként.❗
+- ❗Az egyes képzettségek md oldalát kidolgozni egyenként.❗
 
 Ezeket meg kéne írni, de van -e értelmük egyáltalán?
 
