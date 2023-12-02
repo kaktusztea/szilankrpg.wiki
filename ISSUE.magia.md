@@ -36,12 +36,7 @@ minden plusz erősség +1 szegmens varázslási idő
 
 ## Mágikus lövészet
 
-Képzettség kerüljön be a harcmodorok közé
-
-- a "fegyver" a CÉ számolásnál az iskola szintjétől függjön (de ne legyen nagyon táp!)
-- külön mágikus fortélyok:ű
-	- "pontos mágikus lövész" - 1,2.szint ?
-	- követelményei: éles, extrém szituációk is legyenek, esetleg személyiségfüggő
+→ Lásd [Mágia célzása](./TODO.tavharc#m%C3%A1gia-c%C3%A9lz%C3%A1sa)
 
 ---
 
