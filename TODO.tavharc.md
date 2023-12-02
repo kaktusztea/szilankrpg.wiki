@@ -15,6 +15,7 @@ Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is te
 
 ---
 ## Mágia célzása
+`PROB_HARC_#60.`
 
 A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
 
