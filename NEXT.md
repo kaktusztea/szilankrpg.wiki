@@ -8,7 +8,7 @@
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
-- Folyamatban. Itt tartok: Harcrendszer - Tapasztalati szint és Mágia célzása
+- Folyamatban. Itt tartok: Harcrendszer - Vértek, páncélok  – TODO_HARC_#29.
 
 ---
 ## odt → md
