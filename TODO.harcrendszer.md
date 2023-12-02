@@ -85,3 +85,9 @@ Többen harcolnak egy ellenféllel. A társ hogyan fér hozzá az ellenfélhez, 
 
 - Ha nem tud róla, akkor 6-10-es dobás esetén ismétlődnek meg a fentiek.
 ```
+
+---
+### Visszafogott csapás / Harc az ellenfél elfogásáért
+
+- ⭕TODO
+- Bónuszt ad: **Harci anatómia** fortély
