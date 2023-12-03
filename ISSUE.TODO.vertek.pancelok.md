@@ -1,0 +1,1 @@
+Egyelőre a [STUDY](./STUDY.vertek.pancelok) oldalán készül, amint bekerül a végleges helyére, jöhetnek a TODO és ISSUE ticketek.
