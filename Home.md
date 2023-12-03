@@ -50,7 +50,7 @@
 - [Maximum szint](./STUDY.Maximum-szint)
 
 ---
-## ISSUES (problémák)
+## ISSUES / TODO (problémák, megoldandók)
 
 → [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true) (🚧feldolgozás alatt🚧)
 
@@ -65,11 +65,6 @@
 - [Mágia](./ISSUE.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.pszi)
 
 - [Érzékelés, észlelés](./ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.szituaciok) &nbsp; - &nbsp; [Tradíciók](./ISSUE.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./ISSUE.slan)⛔
-
----
-## TODO (elkészítendők)
-
-- [Slan](./TODO.slan)⛔
 
 ---
 ## Harcszimulációk
