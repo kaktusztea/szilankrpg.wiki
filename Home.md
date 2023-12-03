@@ -69,7 +69,7 @@
 ---
 ## TODO (elkészítendők)
 
-- [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./TODO.slan)⛔
+- [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./TODO.slan)⛔
 
 ---
 ## Harcszimulációk
