@@ -68,7 +68,7 @@
 
 - [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
 
-- [Képzettségek](./TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.fortelyok)
+- [Fortélyok](./TODO.fortelyok)
 
 - [Harcrendszer](./TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
 
