@@ -69,8 +69,6 @@
 ---
 ## TODO (elkészítendők)
 
-- [Vértek, Páncélok](./TODO.vertek.pancelok)
-
 - [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
 
 - [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./TODO.slan)⛔
