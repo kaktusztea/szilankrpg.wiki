@@ -28,7 +28,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 - Harcrendszer doksi migrálás folytatása. Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból) (❗Ez lehet későbbre tolni❗)
 
 ---
-## TODO-val jelölt részekből ISSUE-kat csinálni
+## odt doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
 
 Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
 
@@ -39,24 +39,8 @@ Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link 
 
 - ❗Az egyes képzettségek md oldalát kidolgozni egyenként.❗
 
-Ezeket meg kéne írni, de van -e értelmük egyáltalán?
-
-022_01_harci_kepzettsegek_intro.md
-...
-
-
-> 1. Maradjon, ahogy van
-
-> 2. Szétvágni kategória-csoportok szerint (világi, harci, stb) és külön alkönyvtárba tenni őket.
-
-A közös kepzettseglista.md file-t is szétvágni?
-
-- Egybenhagyni előny: Azért jó egyben látni, nem kell (?) keresgélni annyit
-- Szétvágva előny: könnyebben kezelhető
-
-A 2. esetben használnánk ezeket az intró doksikat:
-
-022_01_harci_kepzettsegek_intro.md, stb.
+- Az egyes képzettség-kategóriákhoz (harci, világi, stb.) külön intro oldalt írni. Van ennek értelme egyáltalán?\
+Példa: 022_01_harci_kepzettsegek_intro.md
 
 ---
 
@@ -68,7 +52,7 @@ A 2. esetben használnánk ezeket az intró doksikat:
   - Mágikus fortélyok
   - Titkos fortélyok
 - migrálni a fortély doksit md formátumba (folyamatban)
-- [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/archive/odt.dok/03_km100_fortelyok/tap_kategorizalas) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá
+- [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/archive/odt.dok/03_km100_fortelyok/tap_kategorizalas) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. ([STUDY: Táp kategóriák](./STUDY.Fortelyok.Tap.kategoriai))
   - Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
   - [STUDY: Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
 
