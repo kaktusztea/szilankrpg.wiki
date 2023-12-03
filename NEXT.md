@@ -1,5 +1,8 @@
 # Következő lépések a fejlesztésben
 
+Az ISSUE/TODO összevonás után megkeresni és frissíteni a rájuk mutató linkeket.
+
+---
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
