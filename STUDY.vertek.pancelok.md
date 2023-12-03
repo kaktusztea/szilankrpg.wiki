@@ -2,8 +2,8 @@
 
 ## Migrálás
 
-1. A [pancelok_draft.odt](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true) doksiból migrálni ide.\
-Újra kéne írni és struktúrálni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz.
+1. A [pancelok_draft.odt](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true)\
+Újra kéne írni és struktúrálni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz. Utána migrálni ide.
 
 2. [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) fortéllyal szinkronizálni.
 
