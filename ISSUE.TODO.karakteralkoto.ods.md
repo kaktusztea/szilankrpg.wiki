@@ -24,3 +24,5 @@ Képzettségek választása legördülő menüből, mint a fegyvereknél, de ez 
 Fegyverek: komment mező (pl Kétkezes kardnál sem jó a komment.)
 
 ---
+
+Vértek: MGT-ből lejön az ERŐ Tulajdonság kétszerese (`2 x Erő`)
