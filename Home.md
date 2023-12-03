@@ -69,7 +69,7 @@
 ---
 ## TODO (elkészítendők)
 
-- [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
+- [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
 
 - [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
 
