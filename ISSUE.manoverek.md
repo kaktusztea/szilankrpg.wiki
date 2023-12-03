@@ -1,3 +1,5 @@
+# ISSUE
+
 ## Öklelés" és "Pajzzsal öklelés"
 
 Összevonjuk őket?
@@ -19,3 +21,12 @@ Lehessen szálfegyverrel is? Ha igen, legyen nehezebb?
 
 Nem működnek a Tartalomjegyzékben.
 
+---
+---
+# TODO
+
+## Minden manővnél meghatározni
+
+- A Végrehajtás követelményét
+- Ha fejleszthető a manőver, akkor az 1.fok, 2.fok... felvételének követelményét
+- Hatását
