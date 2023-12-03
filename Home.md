@@ -68,7 +68,7 @@
 ---
 ## TODO (elkészítendők)
 
-- [Harcrendszer](./TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
+- [Manőverek](./TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.vertek.pancelok)
 
 - [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
 
