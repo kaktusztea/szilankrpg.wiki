@@ -56,15 +56,15 @@
 
 - [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
 
-- [Karakteralkotás](./ISSUE.karakteralkotas)
+- [Karakteralkotás](./ISSUE.TODO.karakteralkotas)
 
-- [Képzettségek](./ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.fortelyok)
+- [Képzettségek](./ISSUE.TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.TODO.fortelyok)
 
-- [Harcrendszer](./ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek](./ISSUE.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.vertek.pancelok)
+- [Harcrendszer](./ISSUE.TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.TODO.tavharc) &nbsp; - &nbsp; [Fegyverek](./ISSUE.TODO.fegyverek) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.TODO.vertek.pancelok)
 
-- [Mágia](./ISSUE.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.pszi)
+-  [Tradíciók](./ISSUE.TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./ISSUE.TODO.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.TODO.pszi) &nbsp; - &nbsp; [Slan](./ISSUE.TODO.slan)⛔
 
-- [Érzékelés, észlelés](./ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.szituaciok) &nbsp; - &nbsp; [Tradíciók](./ISSUE.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./ISSUE.slan)⛔
+- [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
 
 ---
 ## Harcszimulációk
