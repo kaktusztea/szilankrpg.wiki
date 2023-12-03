@@ -68,57 +68,7 @@ Amit ki kell dolgozni minden képzettségnél:
 
 ## Alapelvek fortélyok kidolgozásához, Fortély „Táp kategóriák”
 
-Ki kéne alakítani 5 elméleti Fortély kategóriát attól függően, hogy mekkora tápot adnak. Félreértés elkerülése végett: igaz, hogy most is fokokra vannak osztva, de van amelyik csak 1 fokú és mégis nagy tápot ad (pl. Szabotőr). **Ezek a kategóriák csak fejlesztéshez kellenek a játékban sehol nem jelennek meg!**
-
-A táposabb fortélyok felvételéhez durvább követelményeket kell állítani. Viszont ezeket a követelményeket ne csak úgy hasra adjuk, legyenek standard-ok (képzettség-szint, Tulajdonság követelmények, másik fortély megléte, stb.) attól függően, hogy mekkora a táp.
-
-Gyakorlatilag tehát a táp mértékétől függően kategorizáljuk őket. (a külön fokokat is).
-
----
-
-Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a táblázatban megadott értékű KP-mennyiségnek kell lennie.
-> ⭕ Még nem tudom, melyik oszlopot használjuk, fontos, hogy jól belőjük, mert ehhez kell igazítani majd mindent. Lehet, h az 1. kategóriára is kéne adni valami KP igényt, bár van, aminek nincs követelménye..
-
-| Táp-kategória | 1. verzió (teszt)  | 2. verzió (teszt) |
-| ----------- | :-----------: | :-----------: |
-| 1.kategória | ⭕ 0 KP | ⭕ 0 KP |
-| 2.kategória | 40 KP | 50 KP |
-| 3.kategória | 80 KP | 100 KP |
-| 4.kategória | 120 KP | 150 KP |
-| 5.kategória | 160 KP | 200 KP |
-
-Követelmények szerint megkülönböztetünk:
-
-- Képzettségeket (KP igényük 1:1-ben számít be)
-- ⭕ Fortélyok (nehéz a KP-sítésük..., esetleg annak a fortélynak a táp-kategória KP-igénye) ⭕
-- Tulajdonságok: az alábbi táblázat szerint „számítanak be”:
-
-| Tulajdonság | 1. verzió (teszt)  | 2. verzió (teszt) |
-| ----------- | :-----------: | :-----------: |
-| 0 | ⭕ 0 KP | ⭕ 0 KP |
-| +1 | 10 KP | 20 KP |
-| +2 | 30 KP | 40 KP |
-| +3 | 50 KP | 60 KP |
-| +4 | 80 KP | 80 KP |
-| +5 | 100 KP | 100 KP |
-
-> Példa
-
-```
-Fárasztás
-- 1 fokú
-- Követelményei: Harcmodor: 6.szint, Ügyesség: +1
-```
-
-Tegyük fel, hogy az első oszlopot használjuk (**1. verzió**).
-
-Megsaccoljuk, hogy a Fárasztás fortély mennyire tápos és azt mondjuk, hogy pl. ezt a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
-
-Jelenleg:
-
-- Harcmodor-6.szint: `46KP`
-- Ügyesség +1  → `10KP`
-- Összesen: `46+10=56KP`, tehát még `80-56=24KP`-nyi követelményt kéne betenni.
+→ Lásd [STUDY: Fortélyok Táp kategóriái oldalt!](./STUDY.Fortelyok.Tap.kategoriai)
 
 ---
 
