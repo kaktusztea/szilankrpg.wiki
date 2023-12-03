@@ -3,6 +3,10 @@
 ## Vértek, páncélok
 - [Vértek, páncélok](./STUDY.vertek.pancelok) feldolgozása, migrálása STUDY alatt/alá.
 
+
+## Mágiaiskolák
+A [021_kepzettseglista.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) állományból a mágiaiskolákat kinyerni a Tradíciók alá.
+
 ---
 ## PROB_TODO odt feldolgozása
 
