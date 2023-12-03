@@ -69,7 +69,7 @@
 ---
 ## TODO (elkészítendők)
 
-- [Tradíciók](./TODO.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./TODO.slan)⛔
+- [Slan](./TODO.slan)⛔
 
 ---
 ## Harcszimulációk
