@@ -16,7 +16,7 @@
 - [Tradíciók](./STUDY.Tradiciok)
 <br/>
 
-- [Mágia - szerkezeti alapok](./STUDY.magia.alapok)
+- [Mágia - szerkezeti alapok](./STUDY.magia.alapok) 🍁 [RAW mágia ötletek](./RAW.magia)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Aura](./STUDY.magia.Aura)
 <br/>
