@@ -1,8 +1,5 @@
 # Következő lépések a fejlesztésben
 
-- Az ISSUE/TODO összevonás után megkeresni és frissíteni a rájuk mutató linkeket.
-
----
 ## Vértek, páncélok
 - [Vértek, páncélok](./STUDY.vertek.pancelok) feldolgozása, migrálása STUDY alatt/alá.
 
