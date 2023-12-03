@@ -1,9 +1,12 @@
-- Külső doksiban van, ami tök frankó, de iszonyú átláthatatlan! Újrastruktúrálni az egészet. A tartalom marad, de átláthatóbbá kell tenni!
+# Vértek, Páncélok
+
+## TODO
 - SFÉ-k átgondolása
 - MGT-k meghatározása
-. Ár
+- Ár
 - Zajos páncél
 
+## Migrálás
 1. A [pancelok_draft odt](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true) munkadoksit szinkronizálni a [Harcrendszer odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.3.odt?raw=true) doksival.\
 Ez valószínűleg már megtörtént, mert 2022 augusztusi az utolsó sync. Szóval valszeg nincs aszinkronitás köztük.
 
@@ -11,6 +14,6 @@ Ez valószínűleg már megtörtént, mert 2022 augusztusi az utolsó sync. Szó
 
 3. A [Harcrendszer odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.3.odt?raw=true) doksiból migrálni ide.
 
-4. Újra kéne írni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz.
+4. Újra kéne írni és struktúrálni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz.
 
 5. Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
