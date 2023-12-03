@@ -16,7 +16,7 @@
 - [Tradíciók](./STUDY.Tradiciok)
 <br/>
 
-- [Mágia - szerkezeti alapok](./STUDY.magia.alapok) 🍁 [RAW mágia ötletek](./RAW.magia)
+- [Mágia - szerkezeti alapok](./STUDY.magia.alapok) 🍁 **[RAW mágia ötletek](./RAW.magia)**
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Aura](./STUDY.magia.Aura)
 <br/>
@@ -32,7 +32,7 @@
 
 <br/>
 
-- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 [Raw pszí](./RAW.pszi)
+- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
 - [Dzsenn pszí](./STUDY.Dzsenn.pszi)
 - [Slan Tradíció](./STUDY.Slan)
 <br/>
