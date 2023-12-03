@@ -1,0 +1,1 @@
+🔆Amíg nincsenek rendesen kidolgozva (STUDY oldalak), addig ide ne írjunk semmit.
