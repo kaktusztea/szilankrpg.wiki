@@ -36,7 +36,7 @@ minden plusz erősség +1 szegmens varázslási idő
 
 ## Mágikus lövészet
 
-→ Lásd [Mágia célzása](./TODO.tavharc#m%C3%A1gia-c%C3%A9lz%C3%A1sa)
+→ Lásd [Mágia célzása](./ISSUE.TODO.tavharc#m%C3%A1gia-c%C3%A9lz%C3%A1sa)
 
 ---
 
