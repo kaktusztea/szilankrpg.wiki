@@ -1,3 +1,4 @@
+# ISSUE
 ## Csatabárd
 
 Dávid szerint nem elég erős, szarok az értékei :)
@@ -17,3 +18,12 @@ Az Erőbónusz levonásnak változnia kell, mert az Erőbónusz beszámítása i
   - vagy ⭕`SP:-2`
 - Sebesség, Sebzés marad
 
+---
+---
+# TODO
+
+## Fegyvereken végigmenni
+
+Csomó még piros
+
+---
