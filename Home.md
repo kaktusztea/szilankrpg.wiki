@@ -40,6 +40,7 @@
 - [Harci alakzatok](./STUDY.harci.alakzatok)
 - [Vértek, páncélok](./STUDY.vertek.pancelok)
 - [Lovasharc](./STUDY.lovasharc)
+- [Mágia célzása](./STUDY.magia.celzasa)
 <br/>
 
 - [Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
