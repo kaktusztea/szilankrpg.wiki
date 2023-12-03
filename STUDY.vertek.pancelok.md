@@ -2,15 +2,13 @@
 
 ## Migrálás
 
-1.  TODO_PROB odt: Vértek, páncélok – `TODO_HARC_#29.` → ezzel szinkronizálni
+1. A [pancelok_draft.odt](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true) doksiból migrálni ide.
 
-2. A [pancelok_draft.odt](https://github.com/kaktusztea/km100/blob/master/work/pancelok_draft.odt?raw=true) doksiból migrálni ide.
+2. Újra kéne írni és struktúrálni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz.
 
-3. Újra kéne írni és struktúrálni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz.
+3. [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) fortéllyal szinkronizálni.
 
-4. [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) fortéllyal szinkronizálni.
-
-5. Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
+4. Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
 
 ---
 ## TODO
