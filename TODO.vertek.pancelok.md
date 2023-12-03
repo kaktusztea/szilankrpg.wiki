@@ -1,1 +1,0 @@
-Egyelőre a STUDY oldalán készül, amint bekerül a végleges helyére, jöhetnek a TODO és ISSUE ticketek.
