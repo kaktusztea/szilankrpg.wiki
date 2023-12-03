@@ -66,7 +66,7 @@
 ---
 ## TODO (elkészítendők)
 
-- [Karakteralkotás](./TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
+- [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
 
 - [Képzettségek](./TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.fortelyok)
 
