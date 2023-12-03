@@ -1,3 +1,5 @@
+# ISSUE
+
 ## Ajtóstul nekirontani az ajtónyitó embernek
 
 Ez milyen szitu?
@@ -9,3 +11,9 @@ Hogy megy a KÉ?
 ## Üldözés szitu.
 
 Üldöző beéri az üldözöttet, rácsap hátulról karddal. Milyen harcértékekkel megy a szitu?
+
+---
+---
+# TODO
+
+.
