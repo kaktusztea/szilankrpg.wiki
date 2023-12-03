@@ -1,6 +1,7 @@
 # Következő lépések a fejlesztésben
 
-Az ISSUE/TODO összevonás után megkeresni és frissíteni a rájuk mutató linkeket.
+- Nyitóoldalon frissíteni a linkeket az ISSUE.TODO oldalakra.
+- Az ISSUE/TODO összevonás után megkeresni és frissíteni a rájuk mutató linkeket.
 
 ---
 ## PROB_TODO odt feldolgozása
