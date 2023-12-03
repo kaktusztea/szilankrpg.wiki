@@ -1,6 +1,5 @@
-⭕ Ezt migrálni a [Pszí STUDY](./STUDY.pszi) alá.
+# Nyers pszí ötletek, anyagok
 
----
 ## LFG fórum topik
 https://lfg.hu/forum/topic/2178-pszi/
 
