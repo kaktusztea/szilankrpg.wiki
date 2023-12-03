@@ -14,6 +14,6 @@
 
 3. Újra kéne írni és struktúrálni az egészet, hogy átláthatóbb legyen, mert most nagyon katyvasz.
 
-4. Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
+4. [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) fortéllyal szinkronizálni.
 
-5. [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) fortéllyal szinkronizálni.
+5. Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
