@@ -13,7 +13,7 @@ SFÉ és MGT szekciókra bontani, aszerint rendezni.
 
 ---
 ## TODO
-- 1 MGT → -1/5 mozgást igénylő képzettségpróbákra )
+- 1 MGT → -1/5 mozgást igénylő képzettségpróbákra
 - Vértviselet – 3.foknál
   - félvért esetén +5VÉ, teljes vért esetén +10VÉ járjon (jelenleg ez van)
     - ⭕DE... NE járjon meglepetéskor, hátulról, félhátulról támadásnál, ismeretlen támadási forma ellen (KM dönt)!⭕
