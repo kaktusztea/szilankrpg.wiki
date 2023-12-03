@@ -53,6 +53,8 @@
 
 → [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true) (🚧feldolgozás alatt🚧)
 
+- [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
+
 - [Karakteralkotás](./ISSUE.karakteralkotas)
 
 - [Képzettségek](./ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.fortelyok)
@@ -65,8 +67,6 @@
 
 ---
 ## TODO (elkészítendők)
-
-- [Karakteralkotó ods](./TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.tomor.szabalyosszegzo)
 
 - [Fortélyok](./TODO.fortelyok)
 
