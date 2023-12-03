@@ -50,9 +50,9 @@ Amit ki kell dolgozni minden képzettségnél:
 
 ---
 
-## Fortélyok leírásához
+## Fortélyok létrehozásához, leírásához
 
-- Nincs szükség +500db D20-ból átemelt fortélyra, csak nagyon indokolt esetben. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe, vagy a karakter leírásába, vagy KM adhatja Karmában. Tehát D20-hoz képest **sokkal kevesebb** Fortély legyen.
+- Nincs szükség +500db D20-ból átemelt fortélyra, csak nagyon indokolt esetben. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - ajár ingyenes [Háttér-fortélyként](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma-Fortélyban](https://github.com/kaktusztea/km100/blob/master/md/031_karmak.md). Tehát D20-hoz képest **sokkal kevesebb** Fortély legyen.
 
 - Nem csak reformálás szempontjából kell végigmenni a fortélyokon, hanem az „Én felvenném -e”, illetve az „Egy NJK-nak a KM felvenné -e” típusú gondolatmenetet. Ami felesleges, vagy életképtelen, azt szüntessük meg.
 
