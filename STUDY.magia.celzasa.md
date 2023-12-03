@@ -1,3 +1,5 @@
+# Mágia célzása
+
 `PROB_HARC_#60.`
 
 A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
