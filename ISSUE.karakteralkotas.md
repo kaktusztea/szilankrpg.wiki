@@ -1,3 +1,5 @@
+# ISSUES
+
 ## Fajok érzékei
 
 A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
@@ -65,3 +67,21 @@ Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni.
     
     → Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
     → És adjonak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_)... Vagy adja ingyé..? Inkább ne :)
+
+---
+---
+# TODO
+
+## Linkek harci elemekre
+
+A 🗡️-al megjelölt kifejezéseknél link a hivatkozott harci taktikára/helyzetre/manőverre
+
+---
+
+## Nyelvismeretekre nincs felső korlát
+
+Már 1. szinten is fel lehet venni őket bármilyen szinten.
+
+Beírni.
+
+---
