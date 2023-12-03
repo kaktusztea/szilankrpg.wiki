@@ -69,7 +69,7 @@
 ---
 ## TODO (elkészítendők)
 
-- [Mágia](./TODO.magia) &nbsp; - &nbsp;  [Pszí](./TODO.pszi)
+- [Pszí](./TODO.pszi)
 
 - [Érzékelés, észlelés](./TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.probak) &nbsp; - &nbsp; [Szituációk](./TODO.szituaciok) &nbsp; - &nbsp; [Tradíciók](./TODO.tradiciok)⛔  &nbsp; - &nbsp; [Slan](./TODO.slan)⛔
 
