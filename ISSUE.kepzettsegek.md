@@ -49,7 +49,7 @@ Hova tartozzon? Csapdaállítás, vagy Mechanika is jó?
 
 ---
 ---
-TODO
+# TODO
 
 ## Képzettség sablonok
 
