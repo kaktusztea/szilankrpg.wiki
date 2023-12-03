@@ -1,13 +1,16 @@
 # Következő lépések a fejlesztésben
 
-- Nyitóoldalon frissíteni a linkeket az ISSUE.TODO oldalakra.
 - Az ISSUE/TODO összevonás után megkeresni és frissíteni a rájuk mutató linkeket.
+
+---
+## Vértek, páncélok
+- [Vértek, páncélok](./STUDY.vertek.pancelok) feldolgozása, migrálása STUDY alatt/alá.
 
 ---
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
-- Folyamatban. Itt tartok: Harcrendszer - Vértek, páncélok  – TODO_HARC_#29.
+- Folyamatban. Itt tartok: Harcrendszer - Pajzsok, Alkarvédők  – TODO_HARC_#15.
 
 ---
 ## odt → md
@@ -17,7 +20,6 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 - [Lovasharc](./STUDY.lovasharc)
 - Fortélyok migrálásának folytatása, befejezése. Nem yaml-be, hanem sima szerkesztéssel.
 - Képzettségek migrálása (amelyik megvan). Amelyik nem, annak x_név formátumú md-t csinálni.
-- [Vértek, páncélok](./TODO.vertek.pancelok) migrálása. STUDY alá, vagy a végleges oldal alá?
 <br />
 
 - [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
