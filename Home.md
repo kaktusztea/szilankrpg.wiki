@@ -38,6 +38,7 @@
 <br/>
 
 - [Harci alakzatok](./STUDY.harci.alakzatok)
+- [Vértek, páncélok](./STUDY.vertek.pancelok)
 - [Lovasharc](./STUDY.lovasharc)
 <br/>
 
