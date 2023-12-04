@@ -7,6 +7,9 @@
 ## Mágiaiskolák
 A [021_kepzettseglista.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) állományból a mágiaiskolákat kinyerni a Tradíciók alá.
 
+## SP → ÉP átváltó táblázat
+Indoklást kifejteni.
+
 ---
 ## PROB_TODO odt feldolgozása
 
