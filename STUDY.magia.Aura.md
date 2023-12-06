@@ -6,11 +6,18 @@
 
 ### MODELL-A
 ```
-Aura = szint x Aurafejlesztés képzettség (Átlagos vagy Átfogó?)
+Aura = szint  x  (3 + Aurafejlesztés képzettség)
+
+Aurafejlesztés: Átlagos vagy Átfogó legyen?
 ```
 
+A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek magas szinten azért rendelkezzenek számottető Mágiaellenállással.
+
 >⚡ Példa: egy 5. Szintü karakter, Aurafejlesztés: 6.szint\
->  Aura = 5 x 6 = 30
+>  Aura = 5 x (3+6) = 45
+
+>⚡ Példa: egy 4. Szintü karakter, Aurafejlesztés nélkül (tapasztalt, átlagos NJK)\
+> Aura = 4 x 3 = 12
 
 🔆 Az Aura a mágikus akarat és a Mágiaellenállás is (Asztrál, Mentál, Fizikai)
 
