@@ -327,9 +327,9 @@ Az SFÉ táblázatban nem véletlenül _százalék_ értékek szerepelnek arany,
 
 #### SFÉ
 
-- Alapanyag minősége: leggyengébb (`SFÉ:-2`)
-- Bronzból van: (`SFÉ:-3`) =⭕ -5 SFÉ⭕
 - Alap SFÉ: `12 / 14 / 9`
+- Alapanyag minősége: leggyengébb (`SFÉ:-2`)
+- Bronzból van: (`SFÉ:-3`)
 - Összesen: `7 / 9 / 4` SFÉ
 
 #### Ár
