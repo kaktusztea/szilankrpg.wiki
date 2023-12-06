@@ -5,7 +5,7 @@
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
 - Fortélyok migrálásának folytatása, befejezése
-  - Itt tartok: 1.10: Szociális fortélyok 👈
+  - Itt tartok: 1.10: Szociális fortélyok 👈 (Általános fortélyok alá? Direktben, vagy csak a linkelés húzza egybe őket külön könyvtárból?)
 - Képzettségek migrálása (amelyik megvan). Amelyik nem, annak x_név formátumú md-t csinálni.
 <br />
 
