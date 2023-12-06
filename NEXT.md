@@ -3,6 +3,9 @@
 ## SP → ÉP átváltó táblázat
 Indoklást kifejteni.
 
+Mindenképpen kell mapping a VÉ csökkenéshez, viszont így jobban tudunk skálázni nagyobb sebesüléseket. Exponenciális a felső tartomány.\
+Az alsóbb traktus kisebbet sebez, a felsőbb nagyobbat. A k20-al dobni támadást pedig gyorsabb.
+
 ---
 ## PROB_TODO odt feldolgozása
 
