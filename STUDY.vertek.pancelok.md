@@ -101,7 +101,7 @@ Az alábbi alapértékeket akkor kell beleszámítani az MGT-be, ha a karakter v
 |Brigantin|?|
 |Lánc|12|
 |Sodrony|15|
-|Pikkely|17?|
+|Pikkely|⭕17?|
 |Lemez|18|
 
 ---
