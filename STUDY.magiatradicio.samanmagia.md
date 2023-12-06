@@ -2,7 +2,7 @@ Sámánmágia tradíció.
 
 Papi mágia alá tartozzon, vagy legyen külön?
 
-## Sámánmágia iskolák
+## Sámánmágia-iskolák
 - Szabadmágia
 - Ráolvasás
 - Átkok
