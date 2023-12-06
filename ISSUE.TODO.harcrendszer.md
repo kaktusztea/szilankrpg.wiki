@@ -38,33 +38,6 @@ Lándzsavívás helyett "Szálfegyverek"... Kardvívás helyett "Pengés fegyver
 
 ---
 
-## Közelharcos fegyverek meghatározása
-
-→ 0,5 pengénél rövidebb fegyverek? Ez jó így?
-
----
-
-### Jatagán
-Márk észrevétele.
-
-A Jatagán 0,5 pengés.
-
----
-### Garott használat
-`PROB_HARC_#11.`
-
-- Csak Közelharc harcmodorban lehet használni
-- Követelmény: Orvtámadás fortély  (1.fok) + Észrevétlen támadás
-- Sebzés: 1.körben +8 SP, később körönként +4 SP.
-- Szabadulás: 
-  - ⭕Belharci szitu?⭕
-  - TÉ: -30 ; VÉ: -40
-- A Garott használója is kiszolgáltatott külső támadó ellen:
-  - Élő pajzs „manőver”: beforgatni magad elé az áldozatot, hogy ne férjenek hozzád. Ezt hogy?
-- Harc helyhez kötve
-
----
-
 ## VÉ csökkentés
 
 Hogy menjen?
@@ -149,13 +122,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 
 ---
 
-### Másfélkezes szabályból 
-Márk észrevétele.
-
-A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert az már egységesítve lett.
-
----
-
 ## Pajzsok
 
 → Véglegesítés, MGT tisztázása
@@ -224,12 +190,6 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 
 ---
 
-## Alkalmatlan fegyver dobása
-
-Fortély legyen?
-
----
-
 ## Sebződések
 `PROB_HARC_#57`
 
@@ -287,7 +247,6 @@ Ide, vagy ne ide?\
 
 ---
 ### Mögékerülés
-
 
 ```diff
 - PROB_HARC_#51.
