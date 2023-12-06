@@ -30,10 +30,23 @@ Eltalálhat mást! Tömeg % dobás. Legyen?
 ---
 # TODO
 
-## Nem hajításra készített tárgyaknál
+## Hajítófegyverek
+`TODO_HARC_#32.`
 
-Maximális Hatótávjukhoz hozzáadható: ERŐ
-"Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+### Nem hajításra készített tárgyaknál
+
+- Maximális Hatótávjukhoz hozzáadható: ERŐ
+  - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+
+### Speciális fegyver hajítása
+
+Esetleg harci fortély legyen az adott fegyverre?\
+Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani 1-et (pl. egy hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ⭕CÉ-je `2`-vel⭕ emelkedik.
+
+### Slan csillag
+
+Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
+Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 
 ---
 ## Nyílpuskák
