@@ -1,11 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## PROB_TODO odt feldolgozása
-
-- [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
-- Folyamatban. Itt tartok: Harcrendszer - Fegyverek – TODO_HARC_#27.
-
----
 ## odt → md
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
