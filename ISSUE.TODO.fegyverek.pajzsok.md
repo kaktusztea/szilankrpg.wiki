@@ -19,12 +19,10 @@ Fortély legyen?
 ---
 # TODO
 
-## Fegyvereken végigmenni
 
-Csomó még piros
+
 
 ---
-
 ## Közelharcos fegyverek meghatározása
 
 → 0,5 pengénél rövidebb fegyverek? Ez jó így?
@@ -52,3 +50,6 @@ A Jatagán 0,5 pengés.
 
 ---
 
+## Fegyvereken végigmenni
+
+Csomó még piros
