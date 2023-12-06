@@ -13,7 +13,6 @@
 ---
 ## ISSUES / TODO (problémák, megoldandók)
 
-
 - [Karakteralkotás](./ISSUE.TODO.karakteralkotas)
 
 - [Képzettségek](./ISSUE.TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.TODO.fortelyok)
@@ -25,6 +24,12 @@
 - [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
 
 - [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
+
+---
+## Fortélyok, Képzettségek - progress
+
+- [Fortélyok](./PROGRESS.fortely)
+- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md)
 
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
