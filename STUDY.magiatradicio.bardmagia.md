@@ -16,6 +16,12 @@ Követelmény:
 - Manavisszanyerés: csillagokból, a mágikus összhangzat megszólaltatásával.
 ```
 
+### Bárdmágia-iskolák
+
+- [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md)
+- Hangmágia
+- Dalmágia
+- Asztrálmágia
 
 ## Bárd varázslatok táblázat
 http://users.atw.hu/atlantisz/magus/D20/Varazslatok-Pszi/Bardmagia.pdf
