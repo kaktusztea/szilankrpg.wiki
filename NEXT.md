@@ -4,7 +4,6 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
-- [Lovasharc](./STUDY.lovasharc)
 - Fortélyok migrálásának folytatása, befejezése. Nem yaml-be, hanem sima szerkesztéssel.
 - Képzettségek migrálása (amelyik megvan). Amelyik nem, annak x_név formátumú md-t csinálni.
 <br />
