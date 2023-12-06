@@ -35,12 +35,6 @@ Jó ez az érték, vagy legyen inkább 4 KP?
 
 ---
 
-### Erőbónusz
-
-Jó-e így: +(ERŐ/2) SP
-
----
-
 ### Harcos elme nem túl erõs-e?
 
 Ha az új VÉ csökkentést használjuk, akkor meg nem túl gyenge..? :)
