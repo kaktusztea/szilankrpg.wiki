@@ -19,7 +19,17 @@ Fortély legyen?
 ---
 # TODO
 
+##### Fegyverek minősége
 
+ 
+| Fegyverek minősége | Módosítók   |
+| :---: | :---                     |
+| +1-es | KÉ,TÉ,VÉ:+5, SP:+1       |
+| -1-es |-5 KÉ, TÉ, VÉ, -1 sebzés  |
+| -2-es |-10 KÉ,TÉ, VÉ, -3 sebzés? |
+
+
+→ Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
 
 
 ---
@@ -30,9 +40,9 @@ Fortély legyen?
 ---
 
 ### Jatagán
-Márk észrevétele.
+Márk észrevétele:  a Jatagán 0,5 pengés.
 
-A Jatagán 0,5 pengés.
+jatagán =/= handzsár
 
 ---
 ### Garott használat
@@ -49,7 +59,61 @@ A Jatagán 0,5 pengés.
 - Harc helyhez kötve
 
 ---
+## Harc egyedi fegyverekkel
 
+Például: ostor, garott (lásd fenn), korbács
+
+---
+## Páncélszúró tőrök!
+
+Alacsonyabb harcérték, de van nagy átütése!!
+
+---
+## Alabárd talán a legjobb páncélok ellen
+
+Nagy átütés!!
+
+---
+## Parittya
+
+Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
+
+---
+## Rapír nagy fegyverek ellen
+
+- Olyan fegyver ellen, amik nem háríthatóak csuklóból: VÉ csökk??
+- Pusztító fegyverek ellen fokozottan!!!
+- Sokkal könnyebb ellene a fegyvertörés
+
+---
+## Hajítótőr
+
+- Legyen kevésbé halálos. A történelemben se jött be igazán. SFÉ bónusz esetleg..
+- Figyelni rá
+
+---
+## Hárítófegyverek
+
+Kapcsolódó fortély: „[Hárítófegyver-használat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+- Alkarvédő
+	- közelharci fegyverek ellen +10 VÉ, egykezes, pengefegyverek ellen +5 VÉ. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+    
+- Köpeny
+	- ⭕TODO
+    
+- Csatakesztyű
+	- ⭕TODO
+    
+- Tonfa
+	- értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+	- spec: ⭕TODO
+    
+- Fejvadászkard
+	- értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+	- spec: ⭕TODO
+
+---
 ## Fegyvereken végigmenni
 
 Csomó még piros
