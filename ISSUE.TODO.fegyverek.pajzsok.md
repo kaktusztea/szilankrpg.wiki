@@ -5,6 +5,18 @@
 Dávid szerint nem elég erős, szarok az értékei :)
 
 ---
+### Másfélkezes szabályból 
+Márk észrevétele.
+
+A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert az már egységesítve lett.
+
+---
+## Alkalmatlan fegyver dobása
+
+Fortély legyen?
+
+---
+---
 # TODO
 
 ## Fegyvereken végigmenni
@@ -39,15 +51,4 @@ A Jatagán 0,5 pengés.
 - Harc helyhez kötve
 
 ---
-
-### Másfélkezes szabályból 
-Márk észrevétele.
-
-A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert az már egységesítve lett.
-
----
-
-## Alkalmatlan fegyver dobása
-
-Fortély legyen?
 
