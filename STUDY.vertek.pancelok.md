@@ -50,7 +50,8 @@ Az SFÉ független attól, hogy csak egy mellvért-darab, vagy teljes páncélza
 
 Az SFÉ értékét a páncél fizikai felépítése, anyaga adja. Az egyes páncél struktúrák különbözőképpen alkalmasak a három fő támadási típus (szúró/vágó/zúzó) ellen való védekezésre. Sebzéskor a támadó karakter dobás után bemondja végleges SP értékét (példa: „18, Szúró”), és az áldozat annak megfelelő (szúró) SFÉ értéket von le belőle.
 
-Amennyiben egy **fém**-páncél struktúrális minősége a táblázatban megjelölt határokon belül javíthatja/ronthatja az SFÉ értékét. A jobb minőség nagyon megdobhatja a vért árát.
+Az egyes **fém-páncél** példányok struktúrális minősége erősen eltérhet (függ az anyagtól és a készítő mestertől is). Lenn SFÉ határokkal jelezzük ezt a jelenséget. Például "Szúró 10-12-14" azt jelenti, hogy 10-14-es intervallumon belül lehet az ilyen anyagú vért, az átlagos struktúrális-minőség a 12-es.\
+A jobb minőség nagyon megdobhatja a vért árát.
 
 |**Páncél struktúra**|**Szúró SFÉ**|**Vágó SFÉ**|**Zúzó SFÉ**|**Ár**|
 |---|---|---|---|---|
