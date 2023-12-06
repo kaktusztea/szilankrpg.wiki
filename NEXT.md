@@ -3,7 +3,7 @@
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
-- Folyamatban. Itt tartok: Harcrendszer - Pajzsok, Alkarvédők  – TODO_HARC_#15.
+- Folyamatban. Itt tartok: Harcrendszer - Hajítófegyverek  – TODO_HARC_#32.
 
 ---
 ## odt → md
