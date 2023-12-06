@@ -1,16 +1,3 @@
-⭕NYITOTT_prop_todo.odt file - [TODO_HARC_#31](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true) - migrálni ide
-
-## Lovas harc - fortély
-
-- [link](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md)
-
-## Lovas íjászat fortély
-
-Probléma:
-- Az "Alapeset" ugyanaz, mint az 1. fok!
-- A Lovas fortélyoknál 2x szerepel!!
-
----
 ## Lovas harc és fortélyaik
 `TODO_HARC_#31.`
 
@@ -22,6 +9,8 @@ Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lo
 Bővebben lásd
 - [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
 - [Lovas íjászat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_ijaszat.md) fortély
+  - Az "Alapeset" ugyanaz, mint az 1. fok!
+  - A Lovas fortélyoknál 2x szerepel!!
 
 ---
 ## Harc lóhátról
