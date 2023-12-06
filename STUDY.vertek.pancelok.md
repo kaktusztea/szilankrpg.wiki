@@ -2,15 +2,12 @@
 
 ## Migrálás
 
-1. [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) fortéllyal szinkronizálni.
+1. Kivasalni a nyitott, megjelölt részeket (hiányzó SFÉ, MGT, lenti TODO szekció, stb.)
 2. Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
 
 ---
 ## TODO
 - 1 MGT → -1/5 mozgást igénylő képzettségpróbákra
-- Vértviselet – 3.foknál
-  - félvért esetén +5VÉ, teljes vért esetén +10VÉ járjon (jelenleg ez van)
-    - ⭕DE... NE járjon meglepetéskor, hátulról, félhátulról támadásnál, ismeretlen támadási forma ellen (KM dönt)!⭕
 - Fáradás, kimerültség full vértben
   - X idő után VÉ csökkenés (vagy Kábulat sebesülés?), vagy általános harcérték csökkenés\
 Fontos, mert a vértekben sokkal gyorsabban kifárad az ember!!!
