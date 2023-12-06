@@ -51,10 +51,9 @@ Megmaradjon?
 Legyen külön (fortély)? (Iván)
 
 ---
-
 ## Távoltartás harci fortély
 
-Kidolg. (vagy ez manőver?)
+Ez jelenleg Manőver. Legyen fortély?
 
 ---
 ## Új fortélyok kidolgozása

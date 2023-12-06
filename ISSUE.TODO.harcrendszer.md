@@ -18,7 +18,6 @@ KÉ:+2,  TÉ:+3,  VÉ:+3,  SP:+1
 Jó így, ami fokonkért jár, vagy emeljünk rajta?
 
 ---
-
 ## Védő taktika + manőver táp
 
 Probléma: átmegy full Védő taktikába (+20VÉ, -40 TÉ) és elkezd manővereket dobálni
@@ -27,7 +26,6 @@ Probléma: átmegy full Védő taktikába (+20VÉ, -40 TÉ) és elkezd manővere
 - 🟢Megoldás 2: Védő taktikában ne lehessen manőverezni csak Kibontakozást?? (én inkább ezt támogatnám)
 
 ---
-
 ## Harcmodorok elnevezése
 
 Egyértelművé tenni, hogy ez fegyver-kategóriákkal való bánást jelenti
@@ -37,7 +35,6 @@ Egyértelművé tenni, hogy ez fegyver-kategóriákkal való bánást jelenti
 Lándzsavívás helyett "Szálfegyverek"... Kardvívás helyett "Pengés fegyverek"?
 
 ---
-
 ## VÉ csökkentés
 
 Hogy menjen?
@@ -77,7 +74,6 @@ Esetleg emelni az alap VÉ-t.. Az viszont az Első Vágás manőver és meglepet
 - Fárasztás harci taktika: kiskockából nagykockát csinál (az alkalmazó 3 VÉ csökkenést szenved el)
 
 ---
-
 ## Túlütés, VÉ csökkentés
 
 ### a.) 2 sávos módszer - **MOST EZT HASZNÁLJUK**
@@ -92,7 +88,6 @@ Esetleg emelni az alap VÉ-t.. Az viszont az Első Vágás manőver és meglepet
 
 
 ---
-
 ## Sebzésnél mi legyen a VÉ csökkentéssel?
 
 Ha mindent felfog a páncél, olyankor nincs VÉ csökk egyáltalán! 
@@ -109,7 +104,6 @@ Támadás erőből nem éri meg, a többszörös túlütés van olyan jó.
 → A "Terelés" miatt fontos, ami most (még teljesen kidolgozatlan) manőver
 
 ---
-
 ## Fegyverek forgatási módja
 
 Szűnjön meg teljesen a fegyvereknél a "**Forgatási mód**" (egykezes, kétkezes)? 
@@ -121,7 +115,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 → Forgatási mód pedig megszűnik..?
 
 ---
-
 ## Pajzsok
 
 → Véglegesítés, MGT tisztázása
@@ -134,7 +127,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 Ötlet: teljesen alap harcértékek (harcmodor is beszámít pl. kardvívás) PLUSZ hozzáadódnak a Lovaglás képzettségből bónuszok, mintha HARCMODOR lenne!! Tehát 3.szintű lovaglással ugyanannyi a harcértéke, mint ló nélkül. Ez OK is szerintem. A fölött viszont jönnek a pluszok. Mert hát egy képzett lovas ellen k. szar harcolni.
 
 ---
-
 ## 00-ás dobás
 `PROB_HARC_#50`
 
@@ -162,20 +154,17 @@ Pl. zuhanás, megégés, zúzódás, varázslatok sebzése.\
 Ezeknek is meghatározni sebzést, mint a fegyvereknek (+`x+k20`)?
 
 ---
-
 ## Támadó taktika
 
 Alkalmazható legyen Meglepetés szituációban?
 (Észrevétlen támadásnál nem alkalmazható)
 
 ---
-
-### Fárasztás taktika
+## Fárasztás taktika
 
 A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes sebzést a **Harcos elme** fortély?  Vagy csak akkor csökkentse, ha megvan a **Fárasztás** fortély is?
 
 ---
-
 ## Harci taktikák tisztázása
 
 - Visszafogott csapás / Harc az ellenfél elfogásáért
@@ -189,14 +178,12 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 	- Mi legyen az Erőbónusszal? Hozzáadódjon? Egyéb bónuszok nem adódnak hozzá.
 
 ---
-
 ## Sebződések
 `PROB_HARC_#57`
 
 A fegyver sebzések OK. De mi van a zuhanásos, megégős, stb sebződésekkel? Azt hogy dobjuk?
 
 ---
-
 ## Kobratánc fortélyhoz
 
 - max `6 ÉP`-s seb...?
@@ -286,3 +273,26 @@ Többen harcolnak egy ellenféllel. A társ hogyan fér hozzá az ellenfélhez, 
 
 - ⭕TODO
 - Bónuszt ad: **Harci anatómia** fortély
+
+---
+## Emberméret-módosító fegyveres harcban
+`TODO_HARC_#10.`
+
+Kidolgozni a méretek különbözőségét.
+
+---
+## Átlagemberek szintje, értékei
+`TODO_HARC_#18.`
+
+- Harcértékeket be kellene lőni.
+- Közemberek harcértékei : Példákat írni majd (városőr, paraszt, veterán katona, stb)
+
+---
+## Megterheltség, kimerültség
+`TODO_HARC_#20.`
+
+- Kidolgozni
+- A "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
+
+---
+
