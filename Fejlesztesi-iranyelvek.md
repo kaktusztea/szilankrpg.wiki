@@ -77,3 +77,10 @@ Amit ki kell dolgozni minden képzettségnél:
 - Esetleges követelményeket beírni a leírásba. Például:
   - Erő követelmény, Előtörténet, Klán, stb.
 - A karakter döntheti el, hogy egy vagy két kézre fogva forgatja a fegyvert.
+
+## SP → ÉP átváltó táblázat
+
+Miért használjuk?
+
+Mindenképpen kell mapping a VÉ csökkenéshez, viszont így jobban tudunk skálázni nagyobb sebesüléseket. Exponenciális a felső tartomány.\
+Az alsóbb traktus kisebbet sebez, a felsőbb nagyobbat. A k20-al dobni támadást pedig gyorsabb.
