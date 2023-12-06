@@ -5,7 +5,12 @@
 - Lövészet, Hajítás: halálosak. Talán túlságosan is.
 
 - Túl kicsi a fej szorzója
-- sima nyíl: magas átütés (?), kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
+- sima nyíl: átütés milyen legyen? Kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
+- 1.3.12 Lőfegyverek harcértékei (Harcrendszer dok)
+    - A Sebzést és Átütést a nyílhegy is meghatározza! ⭕TODO⭕      
+    - 1 helyen rögzített „lengő” anyagok könnyen megfoghatják a lövedékeket (pl. száradó ruha).
+        
+- A lőfegyver Sebzés-típusa: Szúró
 
 - Márk véleménye: nyílpuskáknál mindegyik kétkezes legyen! Azért egyik sem olyan kicsi, hogy egy kézbe lehessen fogni.
 

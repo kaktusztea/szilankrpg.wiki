@@ -295,4 +295,35 @@ Kidolgozni a méretek különbözőségét.
 - A "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
 
 ---
+## **Védő Érték regenerálódása, tartós VÉ csökkenés
+`TODO_HARC_#60.`
+
+🔆Először el kell dönteni, hogy mennyire heroikus/realisztikus világképet akarunk! A pár ÉP-vel tengődő harcos képes legyen-e számottevő harci teljesítményt nyújtani, vagy már egy goblin is könnyen levágja?
+
+⭕Az egyszerűbb (1 kör nyugi) lesz valszeg, de az edzettséget is bele kéne valahogy venni!⭕
+
+Nem mindegy, hogy a harc során kifáradt küzdő mennyi idő múlva nyeri vissza Védő Értékét. Ez leginkább attól függ, mekkora az Edzettség Tulajdonsága.
+
+
+```
+ A kör pihenéssel töltött idő alatt:
+ VÉ regenerálódás = 50 + (Edzettség x 10)
+```
+
+- Ha a harc nem ért véget, de épp csak méregetik egymást az ellenfelek, akkor egy kicsi visszatérhetne... Mondjuk a -30-on felüli rész...? De ez megint nem jó, mert az Edzettségtől nagyon függ!!
+
+### A sebesülésből adódó VÉ levonások
+
+- pihenéssel NEM regenerálódnak!
+- Tartós VÉ csökkenés:
+	- a.) 3 x ÉP veszteség: legegyszerűbb harc után kihúzni minden VÉ csökkentést, majd a teljes értékből levonni az aktuális ÉP veszteség háromszorosát. Ez jelképezi, hogy a sérülés korlátozza a karaktert.
+	- b.) Mi lenne, ha ugyanannyi lenne a tartós VÉ levonás, mint a TÉ levonások?! Az lehet h kevés...
+
+- Ne feledkezzünk el az Sebesülés-kategóriák (S1,S2,S3,S4) által okozott TÉ levonásokról sem! Azok is megmaradnak.
+
+### Győzelmi szabály
+
+Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő Értékéhez visszatér +10 pont. (a siker hatása a szervezetre + heroizmus).
+⭕Ide kitalálni valamit a goblin-mészárlással VÉ-visszanyerést folytató idióták ellen..⭕
+
 
