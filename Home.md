@@ -11,6 +11,23 @@
 → [Software tervek](Software)
 
 ---
+## ISSUES / TODO (problémák, megoldandók)
+
+→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true) (🚧feldolgozás alatt🚧)
+
+- [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
+
+- [Karakteralkotás](./ISSUE.TODO.karakteralkotas)
+
+- [Képzettségek](./ISSUE.TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.TODO.fortelyok)
+
+- [Harcrendszer](./ISSUE.TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.TODO.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./ISSUE.TODO.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.TODO.vertek.pancelok)
+
+-  [Tradíciók](./ISSUE.TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./ISSUE.TODO.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.TODO.pszi) &nbsp; - &nbsp; [Slan](./ISSUE.TODO.slan)⛔
+
+- [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
+
+---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
 - [Vértek, páncélok](./STUDY.vertek.pancelok)
@@ -48,23 +65,6 @@
 - [Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Maximum szint](./STUDY.Maximum-szint)
-
----
-## ISSUES / TODO (problémák, megoldandók)
-
-→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true) (🚧feldolgozás alatt🚧)
-
-- [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
-
-- [Karakteralkotás](./ISSUE.TODO.karakteralkotas)
-
-- [Képzettségek](./ISSUE.TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.TODO.fortelyok)
-
-- [Harcrendszer](./ISSUE.TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.TODO.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./ISSUE.TODO.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.TODO.vertek.pancelok)
-
--  [Tradíciók](./ISSUE.TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./ISSUE.TODO.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.TODO.pszi) &nbsp; - &nbsp; [Slan](./ISSUE.TODO.slan)⛔
-
-- [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
 
 ---
 ## Harcszimulációk
