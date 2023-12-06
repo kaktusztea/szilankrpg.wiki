@@ -13,11 +13,11 @@
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
-- [Harci alakzatok](./STUDY.harci.alakzatok)
 - [Vértek, páncélok](./STUDY.vertek.pancelok)
 - [Lovasharc](./STUDY.lovasharc)
-- [Mágia célzása](./STUDY.magia.celzasa)
 - [Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
+- [Mágia célzása](./STUDY.magia.celzasa)
+- [Harci alakzatok](./STUDY.harci.alakzatok)
 <br/>
 
 - [Tradíciók](./STUDY.Tradiciok)
