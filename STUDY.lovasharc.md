@@ -9,9 +9,9 @@ Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lo
 Bővebben lásd
 - [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
 - [Lovas íjászat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_ijaszat.md) fortély
-- Legázolás❓
-- Lótáncoltatás❓
-- Képzett lovasroham❓
+- Lóval legázolás❓legyen❓
+- Lótáncoltatás❓legyen❓
+- Képzett lovasroham❓legyen❓
 
 ---
 ## Harc lóhátról
