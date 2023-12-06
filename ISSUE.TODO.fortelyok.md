@@ -5,6 +5,11 @@
 Kaland tapasztalat: Nagyon táp!🔴
 
 ---
+## Mesterfegyver fortély bónuszai
+
+→ [lásd a Harcrendszernél](./ISSUE.TODO.harcrendszer#mesterfegyver-fort%C3%A9ly-b%C3%B3nuszai)
+
+---
 ## Harci láz
 
 - minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára.
