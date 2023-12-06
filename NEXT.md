@@ -1,13 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## SP → ÉP átváltó táblázat
-
-Miért használjuk?
-
-Mindenképpen kell mapping a VÉ csökkenéshez, viszont így jobban tudunk skálázni nagyobb sebesüléseket. Exponenciális a felső tartomány.\
-Az alsóbb traktus kisebbet sebez, a felsőbb nagyobbat. A k20-al dobni támadást pedig gyorsabb.
-
----
 ## PROB_TODO odt feldolgozása
 
 - [odt file link](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true)
