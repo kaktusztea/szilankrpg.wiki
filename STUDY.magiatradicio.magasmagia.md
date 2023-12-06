@@ -25,6 +25,6 @@ Miben térjenek el?
 - Nekromancia
 - Drágakőmágia
 - Rúnamágia (?)
--⭕Idézés (szellemek) (Codexből)
+- ⭕Idézés (szellemek) (Codexből)
 - ⭕Ceremoniális mágiák (???)
 - 🔴Demonológia (lásd: Misztikus képzettségek)
