@@ -1,9 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Vértek, páncélok
-- [Vértek, páncélok](./STUDY.vertek.pancelok) feldolgozása, migrálása STUDY alatt/alá.
-
----
 ## SP → ÉP átváltó táblázat
 Indoklást kifejteni.
 
