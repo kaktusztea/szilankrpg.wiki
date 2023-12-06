@@ -13,9 +13,6 @@
 ---
 ## ISSUES / TODO (problémák, megoldandók)
 
-→ [NYITOTT PROB TODO (odt)](https://github.com/kaktusztea/km100/blob/master/work/NYITOTT_prob_todo.odt?raw=true) (🚧feldolgozás alatt🚧)
-
-- [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
 
 - [Karakteralkotás](./ISSUE.TODO.karakteralkotas)
 
@@ -26,6 +23,8 @@
 -  [Tradíciók](./ISSUE.TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./ISSUE.TODO.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.TODO.pszi) &nbsp; - &nbsp; [Slan](./ISSUE.TODO.slan)⛔
 
 - [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
+
+- [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
 
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
