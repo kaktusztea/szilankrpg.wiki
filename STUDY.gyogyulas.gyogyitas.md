@@ -1,5 +1,7 @@
 Hogy menjen a gyógyulás, gyógyítás a rendszerben.
 
+Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/x_gyogyitas_sebgyogyitas_orvoslas.md)
+
 # MODELL-A
 
 ## Papi gyógyítás
