@@ -66,10 +66,17 @@ képzettség-kapcsoltak, kérdés, hogy mennyi kell?
 - Nemesség!!! (ne legyen!! Bár Márk szereti)
 
 ---
-### Fortélyok doksiban Fárasztás elavult
+## Fortélyok doksiban Fárasztás elavult
 Márk észrevétele.
 
 Már nincs jelentősége a harcmodornak, pusztításban, azaz pl buzogánnyal is lehet fárasztani.
+
+## Jóslás fortély
+Legyen?
+
+Követelmény:
+- 1.fok: Fogékonyság: x
+- 2.fok: Fogékonyság: y
 
 ---
 ---
