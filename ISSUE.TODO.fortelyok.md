@@ -99,3 +99,7 @@ Hogyan működik? Milyen esetben adja a bónuszokat? mikor jár a +SP?
 követelményeinek kidolgozása
 
 ---
+## Nyelvtehetség fortély
+
+Legyen?
+Hatása: esetleg kevesebb KP-ért tanulhatna nyelveket...
