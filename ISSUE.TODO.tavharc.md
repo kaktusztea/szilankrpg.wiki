@@ -24,7 +24,9 @@
 ---
 ## Kitérés lövés elől sikertelen
 
-Áldozat rontott "kitérés lövés elől" dobása után a lövész milyen mozgás módosító szorzóval lő?
+Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is tenni, mert nem biztos a találat attól még! Beírni.
+
+A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 
 ---
 ## Elvétett lövés
@@ -57,11 +59,6 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ## Nyílpuskák
 
 Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből bemásolni)
-
----
-## Kitérés lövés elől sikertelen
-
-Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is tenni, mert nem biztos a találat attól még! Beírni.
 
 ---
 ## Mágia célzása
