@@ -15,6 +15,11 @@
 - Márk véleménye: nyílpuskáknál mindegyik kétkezes legyen! Azért egyik sem olyan kicsi, hogy egy kézbe lehessen fogni.
 
 ---
+[Szorzó - Láthatóság módosító](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#szorz%C3%B3---l%C3%A1that%C3%B3s%C3%A1g-m%C3%B3dos%C3%ADt%C3%B3)
+
+Számítson a Vakharc (mint most), vagy ezt szedjük ki?
+
+---
 ## km100 célzás szorzó
 
 - Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
