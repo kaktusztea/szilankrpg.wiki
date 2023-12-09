@@ -8,6 +8,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
   - Itt tartok: 1.10: Szociális fortélyok 👈 (Általános fortélyok alá, majd a linkelésnél lehet külön venni)
 - Képzettségek migrálása (amelyik megvan). Amelyik nem, annak x_név formátumú md-t csinálni.
 <br />
+- [Távolsági harc migrálása](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true)
 
 - [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
   - A "Metamágia" fejezetet annak a külön [STUDY oldalára](./STUDY.magia.metamagia) migrálni
