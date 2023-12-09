@@ -4,6 +4,8 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
+- [Távharc tömör](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavharc_tomor_v1.0.odt?raw=true) doksi update és betenni a segédeletek közé + linket rá.
+
 - Minden főfejezet legelejére link az ISSUE/TODO oldalra.
 
 - [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
