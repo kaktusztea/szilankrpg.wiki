@@ -17,6 +17,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 <br />
 
 - [Harcrendszer](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.4.odt?raw=true) doksi migrálás folytatása. Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból) (❗Ez lehet későbbre tolni❗)
+  - Fegyverek; Pajzsok; Vértek fejezetek vannak már csak hátra
 
 ---
 ## odt doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
