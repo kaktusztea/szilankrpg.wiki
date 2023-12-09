@@ -72,4 +72,4 @@ Ezt még ki kell dolgozni.
 # Archív
 
 `TODO_HARC_#38.` ticket alatt egy (túl) részletes modell volt a gyógyulásra - sebek típusától függően, de elvetettük.\
-Archiválva ide: [done__LEZART_prob_todo.odt](https://github.com/kaktusztea/km100/blob/master/archive/LEZART_prob_todo.odt?raw=true)
+Archiválva ide: [LEZART_prob_todo.odt](https://github.com/kaktusztea/km100/blob/master/archive/done__LEZART_prob_todo.odt?raw=true)
