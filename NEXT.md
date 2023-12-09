@@ -19,6 +19,8 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
   - Pajzsok, Hárítófegyverek
   - Vértek, Páncéolok
 
+- [Távolsági harci fegyverek a távharc odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true) doksiból
+
 ---
 ## odt doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
 
