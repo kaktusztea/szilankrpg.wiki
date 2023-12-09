@@ -94,4 +94,6 @@
 
 - [Archive - Belharc, mint képzettség](x[AR]-Belharc-mint-kepzettseg)
 
-- `/archive` könyvtár: `archiv_torolt_fortelyok.odt`, `LEZART_prob_todo.odt`,  `NYITOTT_prob_todo.odt`
+- `/archive` könyvtár:
+  - `archiv_torolt_fortelyok.odt`
+  - `LEZART_prob_todo.odt`,  `NYITOTT_prob_todo.odt` (feldolgozva (md))
