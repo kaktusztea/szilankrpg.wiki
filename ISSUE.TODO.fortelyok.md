@@ -71,12 +71,19 @@ Márk észrevétele.
 
 Már nincs jelentősége a harcmodornak, pusztításban, azaz pl buzogánnyal is lehet fárasztani.
 
+---
 ## Jóslás fortély
 Legyen?
 
 Követelmény:
 - 1.fok: Fogékonyság: x
 - 2.fok: Fogékonyság: y
+
+---
+## Nyelvtehetség fortély
+
+Legyen?
+Hatása: esetleg kevesebb KP-ért tanulhatna nyelveket...
 
 ---
 ---
@@ -106,7 +113,6 @@ Hogyan működik? Milyen esetben adja a bónuszokat? mikor jár a +SP?
 követelményeinek kidolgozása
 
 ---
-## Nyelvtehetség fortély
+## Antissjárás fortély
 
-Legyen?
-Hatása: esetleg kevesebb KP-ért tanulhatna nyelveket...
+FElülvizsgálni majd ha a mágiával foglalkozunk.
