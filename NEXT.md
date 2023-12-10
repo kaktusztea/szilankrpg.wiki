@@ -23,6 +23,11 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 - [Távolsági harci fegyverek a távharc odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true) doksiból
 
 ---
+Feltölteni a [Fortély progress](./PROGRESS.fortely) oldalt
+- % jelet a az adott fortéky végére egy számmal (hol tart kidolgozottságban)
+- annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne:
+
+---
 ## odt doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
 
 Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
