@@ -107,10 +107,10 @@ Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
 
 ---
 
-## Harci anatómia fortély
+## [Harci anatómia fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
 
-Hogyan működik? Milyen esetben adja a bónuszokat? mikor jár a +SP?
-követelményeinek kidolgozása
+- Hogyan működik? Milyen esetben adja a bónuszokat? mikor jár a +SP?
+- követelmények: nem túl durva a 2. fok követelménye?
 
 ---
 ## Antissjárás fortély
