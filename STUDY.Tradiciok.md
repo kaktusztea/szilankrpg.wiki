@@ -1,3 +1,5 @@
+# MODELL-A
+
 ## Tradíciók és Féltradíciók (cél-tradíciók)
 
 - Tradíciókat is bontsuk fortélyra (4, vagy 5 fokú?)?\
@@ -7,7 +9,7 @@ Szerintem ne. A Tradíció olyan, mint hogy "beiratkoztál az egytemre".
 
 ---
 
-## Tradíciók (50 KP)
+### Tradíciók (50 KP)
 
 - mágikus
 - Belső út (slan) - Tisztázni a Slant!
@@ -15,7 +17,7 @@ Szerintem ne. A Tradíció olyan, mint hogy "beiratkoztál az egytemre".
 
 ---
 
-## Céltradíciók (25 KP)
+### Céltradíciók (25 KP)
 
 - mágikus (pl. Quars tradíció)
 - CSAK 1 bizonyos spec, egyedi mágia-iskola tanulható vele (Pl. Quars(árnymágia))
@@ -23,10 +25,20 @@ Szerintem ne. A Tradíció olyan, mint hogy "beiratkoztál az egytemre".
 
 ---
 
-## Később felvehető Tradíciók
+### Később felvehető Tradíciók
 
 Legyenek egyáltalán?
 
 Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP elköltése szintlépéskor nem okoz-e gondot...
 
 ---
+---
+# MODELL - B
+
+- Tradíciók mégis (átfogó) fortélyok legyenek?
+- Gyakorlatilag az adott tradíció Metamágia képettség legyen (mint CX-ben?)
+
+- Egy-egy mágiaiskola szintje nem lehet magasabb mint a tradíció szintje. 
+- Aurafejlesztéssel mi legyen? Jöjjön ingyen a tradícióval (táp), esetleg legyen az is Átlagos..?
+- Szint követelmények.
+
