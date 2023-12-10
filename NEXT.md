@@ -6,7 +6,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 
 - [Távharc tömör](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavharc_tomor_v1.0.odt?raw=true) doksi update és betenni a segédeletek közé + linket rá.
 
-- Minden főfejezet legelejére link az ISSUE/TODO oldalra.
+- Minden főfejezet legelejére link az ISSUE/TODO oldalra és a nyitó (start.md) oldalra.
 
 - Manőverek oldalon nem működnek a tartalomjegyzék linjei
 
