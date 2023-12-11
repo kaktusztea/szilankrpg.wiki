@@ -55,11 +55,12 @@ Ezt tologatják a delták.
 
 | **Próba nehézsége** | **Hatás/Bónusz**                                                            |
 |:-------------------:|:--------------------------------------------------------------------------- |
-|       4.szint       | Az átalakítás hatásfoka 20%                                                 |
-|       6.szint       | Az átalakítás hatásfoka 40%                                                 |
-|       9.szint       | Az átalakítás hatásfoka 70%                                                 |
-|      12.szint       | Az átalakítás hatásfoka 100%<br />Az energiából XY Mp-ot képes visszanyerni |
-|      15.szint       | Az átalakítás hatásfoka 100%<br />Az energiából ZY Mp-ot képes visszanyerni |
+|       6.szint       | Az átalakítás hatásfoka 20%                                                 |
+|       9.szint       | Az átalakítás hatásfoka 40%                                                 |
+|       12.szint      | Az átalakítás hatásfoka 60%                                                 |
+|      15.szint       | Az átalakítás hatásfoka 80%<br />Az energiából XY Mp-ot képes visszanyerni  |
+|      18.szint       | Az átalakítás hatásfoka 100%<br />Az energiából ZY Mp-ot képes visszanyerni |
+|      21.szint       | Az átalakítás hatásfoka 100%<br />Az energiából ZY Mp-ot képes visszanyerni |
 
 Az ordani tűzvarázsló hogy 40%-on át tudjon alakítani hőt és fényt oda-vissza, az egy 6. szintű próba. Ugyanez egy  Bárd számára (6+3)=9. szintű nehézség.
 
