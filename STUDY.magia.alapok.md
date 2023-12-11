@@ -53,7 +53,7 @@ Ezt tologatják a delták.
 
 <br />
 
-| **Képzettség** | **Követelmény** | **Hatás/Bónusz, Megjegyzés**                                                      |
+| **Próba nehézsége** | **Követelmény** | **Hatás/Bónusz, Megjegyzés**                                                      |
 |:-------------- |:---------------:|:--------------------------------------------------------------------------- |
 | 1.szint        |       xx        | 1-3.szintig csak elméleti ismeret.                                          |
 | 4.szint        |       xx        | Az átalakítás hatásfoka 20%                                                 |
@@ -67,6 +67,15 @@ Az ordani tűzvarázsló hogy 40%-on át tudjon alakítani hőt és fényt oda-v
 Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás (ez még nem eldöntött):
 - Az ordani tűzvarázsló 6. szinten éri el, hogy biztos tudásból az átalakítás hatásfoka 40% legyen.
 - A bár csak (6+3)=9. szinten éri ezt el biztos tudásból.
+
+| **Képzettség** | **Követelmény** | **Biztos tudás Bónusz, Megjegyzés**                                                      |
+|:-------------- |:---------------:|:--------------------------------------------------------------------------- |
+| 1.szint        |       xx        | 1-3.szintig csak elméleti ismeret.                                          |
+| 4.szint        |       xx        | Az átalakítás hatásfoka 20%                                                 |
+| 6.szint        |       xx        | Az átalakítás hatásfoka 40%                                                 |
+| 9.szint        |       xx        | Az átalakítás hatásfoka 70%                                                 |
+| 12.szint       |       xx        | Az átalakítás hatásfoka 100%<br />Az energiából XY Mp-ot képes visszanyerni |
+| 15.szint       |       xx        | Az átalakítás hatásfoka 100%<br />Az energiából ZY Mp-ot képes visszanyerni |
 
 
 ---
