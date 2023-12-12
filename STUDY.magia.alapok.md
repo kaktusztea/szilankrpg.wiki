@@ -38,7 +38,7 @@ Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 
 Nem több, csak 1 Tűzmàgia iskola lesz, minden Tradíció azt használja, viszont nem minden tradíció ismer minden formulát belőle.
 
-Az egyes formuláknál oszlopok (tradíciók), ahova az van beírva, mennyi a "delta" az alapállapothoz képest. Pl. Fénycsóva (Fénymágia): Bárd -3 szint delta. 
+Az egyes formuláknál oszlopok (tradíciók), ahova az van beírva, mennyi a "delta" az alapállapothoz képest. Pl. Fénycsóva (Fénymágia): Bárd +3 szint delta. 
 Több sor van 1 formulához: a különböző bonyolultságú fajtáihoz x. szinthez rendelve. 
 Ezt tologatják a delták. 
 
