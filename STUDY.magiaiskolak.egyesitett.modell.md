@@ -27,7 +27,7 @@ A papi mágia nem képezi részét.
 - Drágakőmágia
 <br />
 
-- Szellemtan ([Idézés](https://github.com/kaktusztea/km100/blob/master/md/magia.saman/idezesek.md), Űzés, Theurgia rész: papi mágiába) (CX)
+- Szellemtan (Idézés, Űzés. A Theurgia, Goécia rész: papi mágiába) (CX)
 - Természeti mágia (természeti erőket befolyásoló. Szellemtannal átfedés?)
 <br />
 
