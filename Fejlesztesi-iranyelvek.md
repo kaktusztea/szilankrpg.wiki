@@ -16,6 +16,8 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 
 - A harcrendszer kiemelten alapoz a szituációk eltérő voltára, ugyanaz a két karakter más-más körülmények, fegyverek, páncélok és taktikák alkalmazásával gyökeresen más esélyekkel indul, így aki ésszel harcol, nagyon sokat nyerhet.
 - A lőfegyverek alapesetben rendkívül halálosak, viszont a vérteknek szintén nagy szerep jut (nem csak) ennek ellensúlyozására, illetve a célpont láthatósága, mozgása is sokat nehezít.
+- kisebb skála: nem tömegjelenetekben frontális mészárlásra, inkább a kisebb létszámú, helyzeti előnyöket kihasználó felek összecsapására optimalizált
+
 
 **Mágia**:
 
