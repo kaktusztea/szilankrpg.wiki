@@ -94,7 +94,7 @@ Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 ---
 ## Hárítófegyverek
 
-Kapcsolódó fortély: „[Hárítófegyver-használat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
 
 - Alkarvédő
 	- közelharci fegyverek ellen +10 VÉ, egykezes, pengefegyverek ellen +5 VÉ. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
