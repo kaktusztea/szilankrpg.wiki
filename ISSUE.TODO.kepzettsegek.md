@@ -78,6 +78,8 @@ Kell egy táblázat, hogy melyik melyik képzettséget lehet képzetlenül megpr
 ## Gyógyítás kidolgozása
 `TODO_KEPZETTSEGEK_#8.`
 
+→ [STUDY: Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
+
 - Átfogó képzettség (része: Sebgyógyítás, Orvoslás)
 - Kultúrkörhöz kötött (kuruzslók, stb)
 - Nem lehet hatékonyabb a papi gyógyításnál
