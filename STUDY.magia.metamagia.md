@@ -7,6 +7,8 @@
 
 - "Random" mágia mozaik
 - "Hatás-kötés"
+- csoportos varázslás (pl. alacsony hatalmú isten papjai. Minden pap +1 szintet ad, amivel kitolható a mágiaskola szint plafonja. Pl. Morgena papjai max 7. szintű invokációkat tudnak, de mondjuk egy 9. szintűhöz kell: 1 + (8+9) pap, azaz összesen: 18.
+- )
 <br />
 
 - Input-3: Grimoire
