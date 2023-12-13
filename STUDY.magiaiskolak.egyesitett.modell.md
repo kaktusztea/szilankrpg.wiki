@@ -8,7 +8,7 @@ A papi mágia nem képezi részét.
 <br />
 
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
-- Természetes anyagok mágiája  //  Titkos Alkímia?? (CX)
+- Természetes anyagok mágiája
 - Ideamágia (CX)
 <br />
 
