@@ -5,8 +5,13 @@ A papi mágia nem képezi részét.
 ---
 
 - [Metamágia](./STUDY.magia.metamagia)
+<br />
+
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
 - Természetes anyagok mágiája  //  Titkos Alkímia?? (CX)
+- Ideamágia (CX)
+<br />
+
 - Asztrálmágia
 - Mentálmágia
 <br />
@@ -18,23 +23,20 @@ A papi mágia nem képezi részét.
 
 - Időmágia
 - Térmágia
-- Nekromancia
+- Nekromancia (CX Szellemtanból + Magus Boszmesterből, Mozaikmágiából)
 - Drágakőmágia
 <br />
 
 - Szellemtan ([Idézés](https://github.com/kaktusztea/km100/blob/master/md/magia.saman/idezesek.md), Űzés, Theurgia rész: papi mágiába) (CX)
-- Ideamágia (CX)
+- Természeti mágia (természeti erőket befolyásoló. Szellemtannal átfedés?)
+<br />
+
 - Lélekmágia (CX, nagyon high-level, átfedés: Ráolvasás, Átkok)
+  - Ráolvasás (átfedés: Lélekmágia?)
+  - Átkok (átfedés: Lélekmágia?)
 - Jelmágia (rúnák)
-<br />
-
-- Ráolvasás (átfedés: Lélekmágia?)
-- Átkok (átfedés: Lélekmágia?)
-<br />
-
 - Maszkmágia
 - Bábúmágia (esetleg egybe a maszkmágiával)
-- Természeti mágia (természeti erőket befolyásoló. Szellemtannal átfedés?)
 <br />
 
 - Rituális mágia
