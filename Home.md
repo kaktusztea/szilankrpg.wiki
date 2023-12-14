@@ -13,7 +13,7 @@
 ---
 ## ISSUES / TODO (problémák, megoldandók)
 
-- [Karakteralkotás](./ISSUE.TODO.karakteralkotas)
+- [Karakteralkotás](./ISSUE.TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods)
 
 - [Képzettségek](./ISSUE.TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.TODO.fortelyok)
 
@@ -23,7 +23,7 @@
 
 - [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
 
-- [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
+[TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
 
 ---
 ## Fortélyok, Képzettségek - progress
