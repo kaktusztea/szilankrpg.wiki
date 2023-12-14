@@ -40,20 +40,6 @@ minden plusz erősség +1 szegmens varázslási idő
 
 ---
 
-## "Random" - új mágia mozaik
-Kiszámíthatatlanságot visz a varázslatba. Pl egy hőaura varázslatba szőve nem pontosan tartja a hőt, hanem ingadozik.
-
-Fordított szemlélet: a kezdő varázslók mágiája eleve ingadozik, ahogy fejlődik, úgy lesz egyre stabilabb, pontosabb. (Mágia iskola képzettség szintjétől függ)
-
-Példa: Asztrálmágia - 7.szint → 70% pontosság.
-
-• Fortélyként felvehető: "Pontos mágia - asztrálmágia"
-→ +1 szint: +20% pontosság
-• Varázslásnál próba dobandó, a random hatás attól függ, mennyivel dobott fölé.
-Nehézség: (5+mozaik szint)
-
----
-
 ## Mágikus Komponensek
 
 Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
@@ -155,4 +141,101 @@ Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap m�
 - az ilyen tárgyak zavarjanak bele a varázslásba (ha több van belőlük)
 
 ---
+
+---
+## Varázslási idő
+
+Lehet, hogy el kéne szakadni a szegmens alapú varázslási időtől.
+
+---
+
+## Delay
+
+Két varázslás között kell egy minimális idő (UTK-ban 2 szegmens)
+
+---
+
+## Egyszerre elvarázsolható mana
+
+Egyszerre elvarázsolható mana: szint + (max mana /2)
+
+---
+
+## Varázslás gyorsítása
+
+- több mana
+- emelkedő nehézség
+
+---
+
+## Összhangok
+
+adhatnak boostot, kidolgozni őket a'la Codex.
+
+---
+
+## Mágia pool
+
+Egy adott hatás mana igénye nem konstans. Ez egy keret, amiből egy adott tartományon belül fenntartható egy konstans állapot. Pl. enyhe öröm, kártevők távoltartása.
+
+---
+
+## Mágia "kopása"
+
+Idővel gyengül a hatása, erőssége. Kidolgozni.
+
+---
+
+## Mágia előkészítése és megbízhatóság
+Mágia előkészítése csökkenti a kiszámíthatatlanságot.
+
+
+---
+
+## Manaháló
+
+Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-10 (0: holt, 10: nagyon gazdag) Alap: 5.
+
+1: holt terület
+2: 2,5x manaköltség ??? Külső erősre?
+3: 2x manaköltség
+4: 1,5x manaköltség
+
+---
+
+## Varázslás mellékhatások
+
+Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
+
+---
+
+## Varázslatok "érlelése"
+
+→ Hosszú ideig érlelhet, formálhat egy varázslatot egy mágiatudó. Saját képére formálja, csiszolja, tökéletesíti. Ez kihat a lelkivilágára, viselkedésére is!
+
+Játéktechnikailag még nem tudom, mi értelme lenne, de jól hangzik :)
+
+---
+
+## Varázsló aura jellege
+
+A varázsló személyiségétől, aurájától függően mást és mást érezhet az áldozat, ha a mágia aktiválódik rajta. Ha a varázsló odafigyel ennek elrejtésére (+3 szegmens pl.) akkor az áldozat nem érzi ezt.
+
+---
+
+## Varázsló vs Harcos harci helyzet
+
+- Varázsló reakciója, kezdeményezése (fel tudja-e vonni a pajzsot pl. a dobótőr előtt)
+
+- Külön fortély esetleg?
+
+- Harcos hogy kerülhet el egy tűzkitörést? Stb.
+- A távolság felmérése ne menjen automatice
+
+|    -    | 9 m alatt | 9-20m | 21-40m | 40m felett |
+|:-------:|:---------:|:-----:|:------:|:----------:|
+| Tévedés |    1 m    | D4 m  |  D6 m  |    D8 m    |
+
+---
+
 
