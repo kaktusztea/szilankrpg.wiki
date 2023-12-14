@@ -23,7 +23,7 @@
 
 - [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
 
-[TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
+- [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
 
 ---
 ## Fortélyok, Képzettségek - progress
