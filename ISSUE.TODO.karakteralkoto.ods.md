@@ -2,7 +2,7 @@
 
 ---
 
-CÉ alapba fixen az Önuralom 2x-esét számolja, pedig vannak Erőből dobott fegyverek is.\
+CÉ alapba fixen az `Önuralom` 2x-esét számolja, pedig vannak `Erő`ből dobott fegyverek is.\
 Mi legyen?
 
 ---
