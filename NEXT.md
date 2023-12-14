@@ -4,9 +4,9 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 
 ## Apróságok
 
-- [Távharc tömör](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavharc_tomor_v1.0.odt?raw=true) doksi update és betenni a segédeletek közé + linket rá.
-- Minden főfejezet legelejére link az ISSUE/TODO oldalra és a nyitó (start.md) oldalra.
 - Manőverek oldalon nem működnek a tartalomjegyzék linkjei
+
+
 
 ## odt → md
 
@@ -16,6 +16,7 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 - [Slan doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/08_km100_slan/km100_slan_v0.2.3.odt?raw=true)
 <br />
 
+- Minden főfejezet legelejére link az ISSUE/TODO oldalra és a nyitó (start.md) oldalra.
 - [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) oldalon "x %" formában utánuk írni egyenként az elkészültségi állapotukat, illetve annyi ⭕ jelet, amennyi nyitott kérdés van bennük.
 - [Harcrendszer](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.4.odt?raw=true) doksi migrálás folytatása. Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból). Hátra van még:
   - Fegyverek
