@@ -12,12 +12,13 @@ Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 - Saját mágia megszüntetése: bármikor, energia befektetése nélkül
 - Grimoire-ból még amit lehet
 
-## Rácsatlakozás
+### Rácsatlakozás
 
 Utólagos rácsatlakozássaját mágiára.
 - egy meglevő saját varázslatra
 - más varázslatára
 
+---
 ### Fürkészés
 
 | **Próba nehézsége** | **Hatás/Bónusz** |
@@ -29,7 +30,7 @@ Utólagos rácsatlakozássaját mágiára.
 |      18.szint       | xy               |
 |      21.szint       | xy               |
 
-
+---
 ### Destrukció
 
 | **Próba nehézsége** | **Hatás/Bónusz** |
@@ -41,6 +42,8 @@ Utólagos rácsatlakozássaját mágiára.
 |      18.szint       | xy               |
 |      21.szint       | xy               |
 
+
+---
 ### Leplezés
 
 Akkor leplez sima vizsgálódás ellen teljesen, ha a legmagasabb mozaik erősségének megfelelő erősségű leplezést adunk hozzá. **VAGY** az össz mana x %-át.
@@ -60,11 +63,14 @@ A tartósan leplezett varázslatok folyamatosan manát vonnak el a manahálóbó
 |      18.szint       | xy               |
 |      21.szint       | xy               |
 
+
+---
 ### Hamis leplezés
 
 A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor a Fürkészésre más eredményt ad kap a fürkésző. Ha a valós (magasabb) nehézséget is eléri, akkor rájön a varázslat **valódi** természetére.
 
 
+---
 ### Célpont-többszörözés
 
 | **Próba nehézsége** | **Hatás/Bónusz** |
@@ -76,11 +82,14 @@ A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor 
 |      18.szint       | +5 célpont       |
 |      21.szint       | +7 célpont       |
 
+
+---
 ### Mágia kitartása
 
 A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
 
 
+---
 ### Mágia megzavarása
 
 | **Próba nehézsége** | **Hatás/Bónusz** |
@@ -92,6 +101,8 @@ A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
 |      18.szint       | xy               |
 |      21.szint       | xy               |
 
+
+---
 ### Mágiskola próba szintcsökkentés
 
 | **Próba nehézsége** | **Hatás/Bónusz** |
@@ -104,6 +115,7 @@ A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
 |      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br /> |
 
 
+---
 ### Varázslási komponens hiánya
 
 Ha a varázsláshoz szükséges komponens hiányzik
@@ -118,20 +130,26 @@ Ha a varázsláshoz szükséges komponens hiányzik
 | Duplázás (üvöltve varázsol, mániákus mutogatás) | -(1-3) szint nehézség |
 
 
+---
 ### Csoportos varázslás
 
 Például alacsony hatalmú isten papjai. További papok bevonásával kitolható a mágiaskola szint plafonja. Pl. Morgena papjai max 7. szintű invokációkat tudnak, de mondjuk egy 9. szintűhöz kell: 1 + (8+9) pap, azaz összesen: 18 db pap és persze mind el kell tudniuk végezni a varázslatot. Ha bárki hibázik, dől a varázslat.
 
 
+---
 ### Manaterelés/formázás
 (Manakontroll)
   - Alacsonyabb szinten érzékelésre (mana áramlása), magasabb szinten a Mana áramoltatására, manipulálására lehet használni. FANTÁZIA!!
   - Manaholt „buborékok” létrehozása például.  
   - Ideiglenes manafókuszok létesítése (hosszabb, ceremoniális mágia inkább)
 
+
+---
 ### Manára varázslás
 ez még nagyon experimental ötlet. Ideglenesen megváltoztatná a manának, mint esszenciának tulajdonságait. Megbolonduló varázslatok, stb.
 
+
+---
 ### Szipoly
 
 Ezzel a mozaikkal lehessen manát szipolyozni más manatestéből. Ez elég táp, szóval a nehézség szintjeit jó magasan kell kezdeni. Persze kérdéses még, hogy egyáltalán ez alá az iskola alá tartozzon-e… Kell hozzá csomó „komponens” pl. az áldozat vére(?), igazi neve(?).
@@ -139,16 +157,21 @@ Ezzel a mozaikkal lehessen manát szipolyozni más manatestéből. Ez elég táp
 - Emberből
 - Varázslatból (Destrukció során?)
 
+
+---
 ### Varázslat rejtjelezése
 
 - ez kicsit informatika szagú
 - Nehezebb az ilyen mágiát destruálni. Először mindenképpen Fürkészni kell, ki kell ismerni. A „kód” lehet egy érzelem, gondolat, stb. De könnyebb intuitíven ráérezni, magából a varázslatból, mint mondjuk egy „password”-re. Inkább olyan, mint egy rejtvény megfejtése.
 
 
+---
 ### Random
 
 Váratlan hatás befűzése
 
+
+---
 ### Hatás-kötés
 
 If-then
@@ -156,7 +179,7 @@ If-then
 
 
 
-
+---
 ---
 ## Varázslási idő
 
