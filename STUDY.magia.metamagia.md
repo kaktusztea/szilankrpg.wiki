@@ -24,6 +24,27 @@ Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 
 
 ---
+### Varázslási komponens hiánya
+
+Ha a varázsláshoz szükséges komponens hiányzik
+- mozdulatok
+- beszéd
+- transz
+- fizikai kellék
+
+| Leírás                                          | **Hatás**             |
+|:----------------------------------------------- |:--------------------- |
+| 1. komponens hiánya                             | +3 szint nehézség     |
+
+---
+### Varázslási komponens túltelítése
+
+| Leírás                                          | **Hatás**             |
+|:----------------------------------------------- |:--------------------- |
+| Üvöltve varázsol, mániákus mutogatás            | -(1-3) szint nehézség |
+
+
+---
 ### Rácsatlakozás
 
 Utólagos rácsatlakozás saját mágiára, módosítani utólag? Időtartam kitolás?
@@ -113,21 +134,6 @@ A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
 |      15.szint       | xy               |
 |      18.szint       | xy               |
 |      21.szint       | xy               |
-
-
----
-### Varázslási komponens hiánya
-
-Ha a varázsláshoz szükséges komponens hiányzik
-- mozdulatok
-- beszéd
-- transz
-- fizikai kellék
-
-| Leírás                                          | **Hatás**             |
-|:----------------------------------------------- |:--------------------- |
-| 1. komponens hiánya                             | +3 szint nehézség     |
-| Duplázás (üvöltve varázsol, mániákus mutogatás) | -(1-3) szint nehézség |
 
 
 ---
