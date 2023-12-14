@@ -9,11 +9,6 @@ Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 - Saját mágia megszüntetése: bármikor, energia befektetése nélkül
 - Grimoire-ból még amit lehet
 
-### Rácsatlakozás
-
-Utólagos rácsatlakozás saját mágiára, módosítani utólag? Időtartam kitolás?
-- egy meglevő saját varázslatra
-- más varázslatára
 
 ---
 ### Mágiskola próba szintcsökkentés
@@ -26,6 +21,14 @@ Utólagos rácsatlakozás saját mágiára, módosítani utólag? Időtartam kit
 |      15.szint       | Kábulat ÉP (KT) csere 2 mágiaiskola szintért<br />  |
 |      18.szint       | xy |
 |      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br /> |
+
+
+---
+### Rácsatlakozás
+
+Utólagos rácsatlakozás saját mágiára, módosítani utólag? Időtartam kitolás?
+- egy meglevő saját varázslatra
+- más varázslatára
 
 
 ---
