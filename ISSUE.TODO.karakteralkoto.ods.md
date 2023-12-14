@@ -1,5 +1,12 @@
 ## Karakteralkotó ODS file
 
+---
+
+CÉ alapba fixen az Önuralom 2x-esét számolja, pedig vannak Erőből dobott fegyverek is.\
+Mi legyen?
+
+---
+
 Pszí alkalmazás foka:
 → 3. és 4.fokon már szintenként 5 Pp vehető fel! A KP_tablazat fülre 1 mező helyett 2 és LOOKUP!
 
