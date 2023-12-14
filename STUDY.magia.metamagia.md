@@ -19,6 +19,19 @@ Utólagos rácsatlakozássaját mágiára.
 - más varázslatára
 
 ---
+### Mágiskola próba szintcsökkentés
+
+| **Próba nehézsége** | **Hatás/Bónusz** |
+|:-------------------:|:---------------- |
+|       6.szint       | xy               |
+|       9.szint       | Kábulat ÉP (KT) csere 1 mágiaiskola szintért<br />  |
+|      12.szint       | xy  |
+|      15.szint       | Kábulat ÉP (KT) csere 2 mágiaiskola szintért<br />  |
+|      18.szint       | xy |
+|      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br /> |
+
+
+---
 ### Fürkészés
 
 | **Próba nehézsége** | **Hatás/Bónusz** |
@@ -100,19 +113,6 @@ A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
 |      15.szint       | xy               |
 |      18.szint       | xy               |
 |      21.szint       | xy               |
-
-
----
-### Mágiskola próba szintcsökkentés
-
-| **Próba nehézsége** | **Hatás/Bónusz** |
-|:-------------------:|:---------------- |
-|       6.szint       | xy               |
-|       9.szint       | Kábulat ÉP (KT) csere 1 mágiaiskola szintért<br />  |
-|      12.szint       | xy  |
-|      15.szint       | Kábulat ÉP (KT) csere 2 mágiaiskola szintért<br />  |
-|      18.szint       | xy |
-|      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br /> |
 
 
 ---
