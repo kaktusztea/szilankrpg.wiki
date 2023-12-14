@@ -1,17 +1,161 @@
-❗ Figyelem! Ez jelenleg nem igazán Metamágia-only tartalom. Ezzel a két doksival összefésülni / szétszálazni:
 
-- [Mágia szerkezeti alapok](./STUDY.magia.alapok) (STUDY)
-- km100 mágia - main ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia__main.pdf?raw=true))
-- Magasmágia - Metamágia fejezet ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/raw/master/archive/pdf/km100_07_magia_magasmagia__main.pdf?raw=true))  
-<br />
+Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 
-- "Random" mágia mozaik
-- "Hatás-kötés"
-- csoportos varázslás (pl. alacsony hatalmú isten papjai. Minden pap +1 szintet ad, amivel kitolható a mágiaskola szint plafonja. Pl. Morgena papjai max 7. szintű invokációkat tudnak, de mondjuk egy 9. szintűhöz kell: 1 + (8+9) pap, azaz összesen: 18.
-- )
-<br />
+### Aurarejtés/hamisítás
+- ez menjen az Aurafejlesztés képzettség alá
 
-- Input-3: Grimoire
+
+## TODO
+
+- Összhangok!!!
+- Mágiaérzékelés
+- Saját mágia megszüntetése: bármikor, energia befektetése nélkül
+- Grimoire-ból még amit lehet
+
+## Rácsatlakozás
+
+Utólagos rácsatlakozássaját mágiára.
+- egy meglevő saját varázslatra
+- más varázslatára
+
+### Fürkészés
+
+| **Próba nehézsége** | **Hatás/Bónusz** |
+|:-------------------:|:---------------- |
+|       6.szint       | xy               |
+|       9.szint       | xy               |
+|      12.szint       | xy               |
+|      15.szint       | xy               |
+|      18.szint       | xy               |
+|      21.szint       | xy               |
+
+
+### Destrukció
+
+| **Próba nehézsége** | **Hatás/Bónusz** |
+|:-------------------:|:---------------- |
+|       6.szint       | xy               |
+|       9.szint       | xy               |
+|      12.szint       | xy               |
+|      15.szint       | xy               |
+|      18.szint       | xy               |
+|      21.szint       | xy               |
+
+### Leplezés
+
+Akkor leplez sima vizsgálódás ellen teljesen, ha a legmagasabb mozaik erősségének megfelelő erősségű leplezést adunk hozzá. **VAGY** az össz mana x %-át.
+
+Ha ennél gyengébb a leplezés akkor is segít csak nem teljesen.
+
+**Tűzkitörés leplezés**: nem érződik a kiáramló hő a levegőben mikor a mana gyűlik a kitörés pontjába a robbanás előtt. Nem látszik az aurakapcsolat a varázslóval. X erejű őselem felett már láthatóak szabad szemmel is kísérő hatások.
+
+A tartósan leplezett varázslatok folyamatosan manát vonnak el a manahálóból. Ez feltűnhet, lehet árulkodó jel.
+
+| **Próba nehézsége** | **Hatás/Bónusz** |
+|:-------------------:|:---------------- |
+|       6.szint       | xy               |
+|       9.szint       | xy               |
+|      12.szint       | xy               |
+|      15.szint       | xy               |
+|      18.szint       | xy               |
+|      21.szint       | xy               |
+
+### Hamis leplezés
+
+A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor a Fürkészésre más eredményt ad kap a fürkésző. Ha a valós (magasabb) nehézséget is eléri, akkor rájön a varázslat **valódi** természetére.
+
+
+### Célpont-többszörözés
+
+| **Próba nehézsége** | **Hatás/Bónusz** |
+|:-------------------:|:---------------- |
+|       6.szint       | xy               |
+|       9.szint       | +1 célpont       |
+|      12.szint       | +2 célpont       |
+|      15.szint       | +3 célpont       |
+|      18.szint       | +5 célpont       |
+|      21.szint       | +7 célpont       |
+
+### Mágia kitartása
+
+A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
+
+
+### Mágia megzavarása
+
+| **Próba nehézsége** | **Hatás/Bónusz** |
+|:-------------------:|:---------------- |
+|       6.szint       | xy               |
+|       9.szint       | xy               |
+|      12.szint       | xy               |
+|      15.szint       | xy               |
+|      18.szint       | xy               |
+|      21.szint       | xy               |
+
+### Mágiskola próba szintcsökkentés
+
+| **Próba nehézsége** | **Hatás/Bónusz** |
+|:-------------------:|:---------------- |
+|       6.szint       | xy               |
+|       9.szint       | Kábulat ÉP (KT) csere 1 mágiaiskola szintért<br />  |
+|      12.szint       | xy  |
+|      15.szint       | Kábulat ÉP (KT) csere 2 mágiaiskola szintért<br />  |
+|      18.szint       | xy |
+|      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br /> |
+
+
+### Varázslási komponens hiánya
+
+Ha a varázsláshoz szükséges komponens hiányzik
+- mozdulatok
+- beszéd
+- transz
+- fizikai kellék
+
+| Leírás                                          | **Hatás**             |
+|:----------------------------------------------- |:--------------------- |
+| 1. komponens hiánya                             | +3 szint nehézség     |
+| Duplázás (üvöltve varázsol, mániákus mutogatás) | -(1-3) szint nehézség |
+
+
+### Csoportos varázslás
+
+Például alacsony hatalmú isten papjai. További papok bevonásával kitolható a mágiaskola szint plafonja. Pl. Morgena papjai max 7. szintű invokációkat tudnak, de mondjuk egy 9. szintűhöz kell: 1 + (8+9) pap, azaz összesen: 18 db pap és persze mind el kell tudniuk végezni a varázslatot. Ha bárki hibázik, dől a varázslat.
+
+
+### Manaterelés/formázás
+(Manakontroll)
+  - Alacsonyabb szinten érzékelésre (mana áramlása), magasabb szinten a Mana áramoltatására, manipulálására lehet használni. FANTÁZIA!!
+  - Manaholt „buborékok” létrehozása például.  
+  - Ideiglenes manafókuszok létesítése (hosszabb, ceremoniális mágia inkább)
+
+### Manára varázslás
+ez még nagyon experimental ötlet. Ideglenesen megváltoztatná a manának, mint esszenciának tulajdonságait. Megbolonduló varázslatok, stb.
+
+### Szipoly
+
+Ezzel a mozaikkal lehessen manát szipolyozni más manatestéből. Ez elég táp, szóval a nehézség szintjeit jó magasan kell kezdeni. Persze kérdéses még, hogy egyáltalán ez alá az iskola alá tartozzon-e… Kell hozzá csomó „komponens” pl. az áldozat vére(?), igazi neve(?).
+
+- Emberből
+- Varázslatból (Destrukció során?)
+
+### Varázslat rejtjelezése
+
+- ez kicsit informatika szagú
+- Nehezebb az ilyen mágiát destruálni. Először mindenképpen Fürkészni kell, ki kell ismerni. A „kód” lehet egy érzelem, gondolat, stb. De könnyebb intuitíven ráérezni, magából a varázslatból, mint mondjuk egy „password”-re. Inkább olyan, mint egy rejtvény megfejtése.
+
+
+### Random
+
+Váratlan hatás befűzése
+
+### Hatás-kötés
+
+If-then
+
+
+
+
 
 ---
 ## Varázslási idő
@@ -60,17 +204,6 @@ Idővel gyengül a hatása, erőssége. Kidolgozni.
 ## Mágia előkészítése és megbízhatóság
 Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 
----
-
-## Leplezés mozaik
-
-Akkor leplez sima vizsgálódás ellen teljesen, ha a legmagasabb mozaik erősségének megfelelő erősségű leplezést adunk hozzá. **VAGY** az össz mana x %-át.
-
-Ha ennél gyengébb a leplezés akkor is segít csak nem teljesen.
-
-**Tűzkitörés leplezés**: nem érződik a kiáramló hő a levegőben mikor a mana gyűlik a kitörés pontjába a robbanás előtt. Nem látszik az aurakapcsolat a varázslóval. X erejű őselem felett már láthatóak szabad szemmel is kísérő hatások.
-
-A tartósan leplezett varázslatok folyamatosan manát vonnak el a manahálóból. Ez feltűnhet, lehet árulkodó jel.
 
 ---
 
@@ -88,13 +221,6 @@ Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-1
 ## Varázslás mellékhatások
 
 Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
-
----
-
-## Reconnect
-Utólagos rácsatlakozás
-- egy varázslatra
-- más varázslatára
 
 ---
 
