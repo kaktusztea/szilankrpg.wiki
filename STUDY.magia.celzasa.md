@@ -13,7 +13,7 @@ A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
 
 A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, mint minden távharc fegyvernek, **ha a térben egy ponton akar létrehozni mágiát, vagy oda lő**.
 
-- Mágikus Célzás harcmodor (Átfogó) használandó ilyenkor
+- **Mágikus Célzás** harcmodor (Átfogó) használandó ilyenkor
   - CÉ alap + CM (Célzóérték Módosító) adandó hozzá
 - A Mágkikus célzás, mint "fegyver"
   - Távolsági **Osztója**: `1` (Fortélyból lehessen növelni 4-ig (?)) - "Távmágia - 1-3. fok"
