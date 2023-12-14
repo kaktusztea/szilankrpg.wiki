@@ -1,20 +1,17 @@
 
 Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 
-### Aurarejtés/hamisítás
-- ez menjen az Aurafejlesztés képzettség alá
-
-
 ## TODO
 
 - Összhangok!!!
+- Aurarejtés/hamisítás: ez menjen az Aurafejlesztés képzettség alá
 - Mágiaérzékelés
 - Saját mágia megszüntetése: bármikor, energia befektetése nélkül
 - Grimoire-ból még amit lehet
 
 ### Rácsatlakozás
 
-Utólagos rácsatlakozássaját mágiára.
+Utólagos rácsatlakozás saját mágiára, módosítani utólag? Időtartam kitolás?
 - egy meglevő saját varázslatra
 - más varázslatára
 
