@@ -2,12 +2,6 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
-## Apróságok
-
-- Manőverek oldalon nem működnek a tartalomjegyzék linkjei
-
-
-
 ## odt → md
 
 - [Magasmágia doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true) migrálása a [STUDY oldala](./STUDY.magiatradicio.magasmagia) alá.
