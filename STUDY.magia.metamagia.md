@@ -177,4 +177,10 @@ Példa: Asztrálmágia - 7.szint → 70% pontosság.
 ---
 ### Hatás-kötés
 
-If-then
+- pl. egy adott mágikus hatást egy másik személy érzelméhez kötni. Pl. szeretet, hit. Az érzelemnek kötelezően a célpontra kell irányulnia. A "táplálónak" bele kell egyeznie a varázslatba.
+
+- pl. amíg Kontyos szereti Rühest, a tolvajt, addig Rühesen aktív egy +2-es erősségű méregellenállás
+
+- KÉRDÉS: a mágikus energia táplálását is ehhez kötni, vagy azt manából kell fedezni és az érzelem csak a feltétel a hatáshoz?
+
+- esetleg: ki lehessen pótolni. Pl. nincs elég mana _____
