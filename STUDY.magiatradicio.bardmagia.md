@@ -29,11 +29,9 @@ http://users.atw.hu/atlantisz/magus/D20/Varazslatok-Pszi/Bardmagia.pdf
 
 ### Vakság varázslat
 
-• Jelen formájában nagyon brutál
-• legyen könnyű létrehozni (mint most), de...
-• fenntartani legyen nehéz. Ha mozog a cél, „rajta kell tartani”
-• Összpontosítás próba
-• ha nem látja a célpontot, akkor arról lefoszlik a varázslat (ebbe mondjuk bele lehet kötni...)
-
+- Jelen formájában nagyon brutál
+- legyen könnyű létrehozni (mint most), de...
+- fenntartani legyen nehéz. Ha mozog a cél, „rajta kell tartani” (**Összpontosítás**/ próba)
+- ha nem látja a célpontot, akkor arról lefoszlik a varázslat (ebbe mondjuk bele lehet kötni...)
 
 ⭕Kidolgozandó.⭕
