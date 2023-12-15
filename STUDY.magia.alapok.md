@@ -12,6 +12,22 @@
 - [Mágiarendszer - általános odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true)
 - [Magasmágia - main odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true)
 
+
+---
+## Alapszabályok
+
+- Mágia tradíciók: 50KP ; Követelményeik vannak.
+- 1 Mana pont = 3KP
+- Max „vehető” mana = ???? x 10)
+  - ha szétválasztjuk a max manát, a max egyszerre felhasználható manától, akkor nem biztos, hogy kell ez a limit
+- Mágiaiskolák: átlagos képzettségek
+  - A mágiaiskolák első 3 szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség 4.szintjétől alkalmazhatja a mágiatudó!
+  - Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
+  - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
+    - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
+  - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
+
+
 ---
 Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 
