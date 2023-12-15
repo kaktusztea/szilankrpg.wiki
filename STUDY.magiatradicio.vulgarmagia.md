@@ -25,7 +25,7 @@ Ezek csak nyers ötletek, nincsenek beillesztve még a Mágiarendszer keretbe.
 - Mentálmágia
 - Termékenységi mágia
 - Rontások+Átkok
-- Betegségmágia
+- Betegségmágia: Fogfájás, Szag manipuláló varázslatok (szag leplezés, változtatás, máshova helyezés)
 - Szexuálmágia (bájolások is)
 - Tűzmágia
 - Gyertyamágia
