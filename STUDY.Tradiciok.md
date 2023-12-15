@@ -30,6 +30,7 @@ Egyéb (NJK) tradíció ötletek
 - Dawai irreálmágia
 - Gnómok mágiája (?? Ez is irreál ??)
 
+A mágia-tradíciók és a mágiaiskolák követelményeivel biztosítható, hogy csak az tanulhasson bizonyos mágikus ismereteket, aki teljesíti azok feltételeit. Így lehetséges, hogy pl. egy varázsló nem képes egy bizonyos mágiaiskolát megtanulni (vagy magasabb szintet elérni belőle), mert nem képes teljesíteni annak követelményeit, továbbá az is kivédhető, hogy valaki csak úgy felvegyen egy „Kyr alapú Mozaikmágia” mágia tradíciót, hogy megkapja annak tápjait.
 
 ---
 
