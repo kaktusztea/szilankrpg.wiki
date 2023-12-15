@@ -381,3 +381,14 @@ Egyszerűbb lenne az egész személyes aurás baromságot a kukába dobni és k�
 A mindenféle más személyen lévő tárgybuzerálós varázslatokat meg egyszerűen meg kell drágítani és nem lesz "egyensúlyborogatás". 
 Legalábbis szerintem ez normálisabb megoldás mint az egész aurás dolog (mi van benne, mi nincs, mikor védett a tárgy mikor nem, mennyi idő múlva lesz része az aurának, melyik varázslatokat nem érdekli, a többit miért zavarja, stb)."
 
+---
+### Varázslás kezdeményezése
+
+[SaGa Jr](http://www.akonyvesbolt.com/forum/index.php?PHPSESSID=654618e576cecf906b2eb05629d2d7aa&action=profile;u=140):
+
+"Engem csak a varázslatokkal való kezdeményezési sorrend hiánya zavart eddig nagyon a harcban. Nincs konkretizálva, hogy mikor kezdi el a varázslatát a mágiahasználó és az mikor jön létre (melyik kezdeményezési értéken). Erre nem tért ki a könyv, csak szegmensekre. 
+
+Pedig nem egy kihagyható dolog, mivel a varázslásba elvileg be lehet zavarni, elő lehetne készíteni ellenvarázslatot és lenne értelme végre a varázslatfelismerést elősegítő képzettségeknek. Plusz anno az első évfolyam egyik Rúnájának magisztériumában (I/6 10. oldal) benne volt, hogy az éppen varázslatát létrehozó karaktert mindenki annyiszor megcsaphatja, ahányadik szintű. Nade mikor és hogyan, ha egyszer nem tisztázott, meddig tart a varázslat létrehozása, mikor kezdődik, mikor ér véget és mikor jön létre a hatás?"
+
+"Erre eddig csak annyit tudtunk kiötleni, hogy mikor a varázsolni kívánó személy kezdeményezése elérkezik, akkor elkezdi a varázslatát. Maga a varázslat pedig (ha kevesebb 1 körnél) később jön létre abban a körbenmikor elkezdte. Egészen pontosan mágiahasználó Ké értéke mínusz ahány szegmenses a varázslat létrehozási ideje (például jön egy boszmester 35-ös kezdeménynél és elmond egy rontást ami 5 szegmens míg létrejön, akkor a varázslat maga majd 30-as kezdeményezési értéknél jön létre; aki ennél hamarabb üthet vagy több támadása van amiből még nem adott le mindent, az bezavarhat a mágiahasználónak - nem kunszt hisz varázsol, nem védekezik). Aki eközben meg tudja csapni az belezavarhat a varázslás folyamatába, megakadályozhatja annak létrejöttét. Így lenne értelme a tartalékolt íjászoknak és tőrvetőknek."
+
