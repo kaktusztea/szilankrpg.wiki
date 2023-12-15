@@ -86,3 +86,30 @@ A Mágiaellenállás nem statikus, körülménytől függően változhat:
 - Meglevő érzelmek (Asztrálmágia vs. AME):\
 Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiák ellen alacsonyabb legyen az AME, hiszen a hatást ne csak úgy tekintsük, mint valami ami "be akar jutni", hanem, hogy mennyire elfogadható az számunkra.\
 Vagy legyen alacsonyabb a manaigény?? (Ez kicsit Codexes... de nekem tetszik)
+
+---
+## Varázslat Átütése
+```diff
+-- Elavult, de ötlet lehet benne
+```
+
+Asztrál, Mentál és Természetes anyagok mágiája esetén az áldozat természetes és szellemi védelmének erejével szegül szembe a varázslattal.
+
+A varázsló e három mágiaiskola alkalmazásakor a Varázslat ún. Átütését állítja szembe az áldozat Mágiaellenállásával. Ez egyfajta aktív mágikus akarat. Ennek számítása:
+
+```
+Varázslat Átütése = Mágiaiskola szintje + Erősség (ezt lehet manából tovább erősíteni)
+```
+
+Emlékeztetőül a Mágiaellenállás :
+```
+Mágiaellenállás = TME + T.Szint + Pszi pajzsok + Kapcsolódó mágiaiskola
+```
+
+Hogy ennek mi értelme van?
+1. Sokkal magasabb szintű varázsló kevés manából is le tud valakit varázsolni. 
+2. Sokkal magasabb szintű sudribunkó is ellen tud állni a gyenge varázslatoknak.
+3. Így nem kell 3/4 manáját elhasználnia, vagy mindig pszi-ostromolni, hogy levarázsoljon 1db kezdőt, akinek azért van pajzsa. (És akkor még ott vannak a haverjai is)
+4. Nincs "deadlock", mint a Codex-ben, ahol ha meggebedtél se tudtad erősíteni a varázslat E-jét (mert egyenlő volt az Auráddal). Itt ha nem elég erős, akkor ugyanúgy megtápolhatod manából, mint eddig.
+Tehát (ez nagyon fontos!): a mágiaellenállásban a pszi pajzsok dominánsabbak lennének, de finomítana a T.SZ. 
+Szerintem a fentiek jól ötvözik a Codex Aura szerű rendszerének előnyét és a pszi-pajzsos világot (kiküszöbölve a Codex „nem tudom erősíteni” problémáját).
