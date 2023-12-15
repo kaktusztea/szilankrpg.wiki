@@ -11,16 +11,55 @@ Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 
 
 ---
+## Formulák
+
+- Mágia kitartása
+- Mana felvonása
+- Mágiskola próba szintcsökkentés
+- Varázslási komponens hiánya
+- Varázslási komponens túltelítése
+- Rácsatlakozás
+- Leplezés
+- Fürkészés
+- Destrukció
+- Hamis leplezés
+- Célpont-többszörözés
+- Mágia megzavarása
+- Csoportos varázslás
+- Manaterelés/formázás
+- Manára varázslás
+- Szipoly
+- Varázslat rejtjelezése
+- Random
+- Hatás-kötés
+
+---
+### Mágia kitartása
+
+A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.\
+Varázslás előtt „felhúzza” a manát, így gyorsabban varázsolhat (de csak azt, amit meghatározott..?)
+
+Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a felvont mana 1/10-e (??) elszivárog.
+
+---
+### Mana felvonása
+`TODO_MÁGIA_#11.`
+
+Varázslás előtt „felhúzza” a manát, így gyorsabban varázsolhat (de csak azt, amit meghatározott..?)\
+Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a felvont mana 1/10-e (??) elszivárog.
+
+
+---
 ### Mágiskola próba szintcsökkentés
 
-| **Próba nehézsége** | **Hatás/Bónusz** |
-|:-------------------:|:---------------- |
-|       6.szint       | xy               |
+| **Próba nehézsége** | **Hatás/Bónusz**                                    |
+|:-------------------:|:--------------------------------------------------- |
+|       6.szint       | xy                                                  |
 |       9.szint       | Kábulat ÉP (KT) csere 1 mágiaiskola szintért<br />  |
-|      12.szint       | xy  |
+|      12.szint       | xy                                                  |
 |      15.szint       | Kábulat ÉP (KT) csere 2 mágiaiskola szintért<br />  |
-|      18.szint       | xy |
-|      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br /> |
+|      18.szint       | xy                                                  |
+|      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br />  |
 
 
 ---
@@ -51,17 +90,6 @@ Utólagos rácsatlakozás saját mágiára, módosítani utólag? Időtartam kit
 - egy meglevő saját varázslatra
 - más varázslatára
 
-
----
-### Fürkészés
-
-xyz
-
----
-### Destrukció
-
-xyz
-
 ---
 ### Leplezés
 
@@ -82,6 +110,15 @@ A tartósan leplezett varázslatok folyamatosan manát vonnak el a manahálóbó
 |      18.szint       | xy               |
 |      21.szint       | xy               |
 
+---
+### Fürkészés
+
+xyz
+
+---
+### Destrukció
+
+xyz
 
 ---
 ### Hamis leplezés
@@ -100,12 +137,6 @@ A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor 
 |      15.szint       | +3 célpont       |
 |      18.szint       | +5 célpont       |
 |      21.szint       | +7 célpont       |
-
-
----
-### Mágia kitartása
-
-A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
 
 
 ---
