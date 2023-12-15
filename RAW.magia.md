@@ -325,4 +325,59 @@ Megoldás: a fizikai távolság a létrehozásnál okozzon
 - plusz manaigényt?
 
 ---
-## 
+## Sirámok fórumokból
+
+### Régi rendszer hibái (Noro)
+
+„...alapvetően a mozaikos mágiarendszer erősen rossz volt. Soroljam? 
+- Tömegfüggő anyagmágia
+- használhatatlanul lassan létrehozható időmágia
+- mágiaérzékelés, -semlegesítés
+- összezagyvált nekromancia és idézőmágia, 
+- alapvető elemek (pl fénymágia) hiánya... „
+
+Ötlet: elvi kategóriák
+- aprócska
+- átlagos
+- masszív
+- monumentális
+- ???
+
+---
+### Minimum IQ mágiatanuláshoz
+
+Minimum **Intelligencia** szükséges a Tapasztalati és a magas mágiához.
+
+Mekkora? Tapasztalatihoz: `+1`, Magas mágiához: `+2`, vagy `+3`
+
+---
+### Boszorkánymesteri villámvarázs
+
+Villámvarázs
+- Van egy konkrét nehézsége (Villámmágia iskola képzettséggel szemben)
+- Forduló: +2 nehézség fordulónként
+- Visszaverődő: ???
+- CÉ növelés: +2 nehézség / +10CÉ
+
+Kérdés: ha nem biztos tudásból megy, hanem dobható próba, akkor melyik tulajdonsággal?
+
+---
+### Mágia sebzése
+
+Noro:\
+"Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagyméretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az Fp-t, vagy erősíteni kell az Fp/Ép átváltást (pld kitörésnél minden 4 Fp után 1 Ép teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
+Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bármi mást feltételezni"
+
+---
+### Fizikai ellenállás
+
+Noro:\
+"Ha már felmerült, én itt bevezetnék egy harmadik ME-t, a fizikait. Ami arról szólna, hogy a személyes aura milyen erős (tehát nem végtelen!), milyen eséllyel tudja megakadályozni az átváltoztató-varázslatok létrejöttét."
+
+Saga Jr:\
+"Eddig az ilyesmikhez vagy beleegyezés kellett, vagy lélekaltatás (AME és MME legyűrése). Ezért teljesen felesleges egy újabb ME-t bevezetni. 
+Egyszerűbb lenne az egész személyes aurás baromságot a kukába dobni és két mondatta elintézni a problemákat amik az esetelges átalakítósdi vagy testbe/testen manipulálósdi során felmerülnének (élőlényekbe és mágikus kreatúrákba/tárgyakba nem lehet manipulálni csak ha az illető beleegyezését adja azt csókolom). 
+
+A mindenféle más személyen lévő tárgybuzerálós varázslatokat meg egyszerűen meg kell drágítani és nem lesz "egyensúlyborogatás". 
+Legalábbis szerintem ez normálisabb megoldás mint az egész aurás dolog (mi van benne, mi nincs, mikor védett a tárgy mikor nem, mennyi idő múlva lesz része az aurának, melyik varázslatokat nem érdekli, a többit miért zavarja, stb)."
+
