@@ -55,27 +55,12 @@ Utólagos rácsatlakozás saját mágiára, módosítani utólag? Időtartam kit
 ---
 ### Fürkészés
 
-| **Próba nehézsége** | **Hatás/Bónusz** |
-|:-------------------:|:---------------- |
-|       6.szint       | xy               |
-|       9.szint       | xy               |
-|      12.szint       | xy               |
-|      15.szint       | xy               |
-|      18.szint       | xy               |
-|      21.szint       | xy               |
+xyz
 
 ---
 ### Destrukció
 
-| **Próba nehézsége** | **Hatás/Bónusz** |
-|:-------------------:|:---------------- |
-|       6.szint       | xy               |
-|       9.szint       | xy               |
-|      12.szint       | xy               |
-|      15.szint       | xy               |
-|      18.szint       | xy               |
-|      21.szint       | xy               |
-
+xyz
 
 ---
 ### Leplezés
@@ -108,7 +93,7 @@ A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor 
 ### Célpont-többszörözés
 
 | **Próba nehézsége** | **Hatás/Bónusz** |
-|:-------------------:|:---------------- |
+|:-------------------:|:----------------:|
 |       6.szint       | xy               |
 |       9.szint       | +1 célpont       |
 |      12.szint       | +2 célpont       |
@@ -126,14 +111,7 @@ A varázslatot nem azonnal lövöm el, hanem még egyben tartom X ideig, várok.
 ---
 ### Mágia megzavarása
 
-| **Próba nehézsége** | **Hatás/Bónusz** |
-|:-------------------:|:---------------- |
-|       6.szint       | xy               |
-|       9.szint       | xy               |
-|      12.szint       | xy               |
-|      15.szint       | xy               |
-|      18.szint       | xy               |
-|      21.szint       | xy               |
+xyz
 
 
 ---
