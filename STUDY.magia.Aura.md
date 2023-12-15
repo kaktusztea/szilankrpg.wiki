@@ -113,3 +113,4 @@ Hogy ennek mi értelme van?
 4. Nincs "deadlock", mint a Codex-ben, ahol ha meggebedtél se tudtad erősíteni a varázslat E-jét (mert egyenlő volt az Auráddal). Itt ha nem elég erős, akkor ugyanúgy megtápolhatod manából, mint eddig.
 Tehát (ez nagyon fontos!): a mágiaellenállásban a pszi pajzsok dominánsabbak lennének, de finomítana a T.SZ. 
 Szerintem a fentiek jól ötvözik a Codex Aura szerű rendszerének előnyét és a pszi-pajzsos világot (kiküszöbölve a Codex „nem tudom erősíteni” problémáját).
+
