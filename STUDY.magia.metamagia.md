@@ -138,6 +138,14 @@ A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor 
 |      18.szint       | +5 célpont       |
 |      21.szint       | +7 célpont       |
 
+Ide tartozik a `TODO_MÁGIA_#12.` ticketből alternatív gondolatok:
+
+**Összpontosítás** próba.
+- Külön Képesség felvehető (3 fok): Kiterjesztett varázslás - [mágiatípus]
+  - +2 pont fokonként a próbára a 2. fokig
+  - 3.fok: azokra is tud hatni, akiket nem lát és elvétik a mentőt ⭕X ellen
+- A nehézség attól függ, hány plusz célra tud hatni
+
 
 ---
 ### Mágia megzavarása
