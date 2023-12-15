@@ -34,7 +34,7 @@ Ha a varázsláshoz szükséges komponens hiányzik
 
 | Leírás                                          | **Hatás**             |
 |:----------------------------------------------- |:--------------------- |
-| 1. komponens hiánya                             | +3 szint nehézség     |
+| 1 db komponens hiánya                             | +3 szint nehézség     |
 
 ---
 ### Varázslási komponens túltelítése
