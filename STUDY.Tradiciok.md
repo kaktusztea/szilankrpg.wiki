@@ -35,7 +35,7 @@ Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP
 ---
 # MODELL - B
 
-- Tradíciók mégis (átfogó) fortélyok legyenek?
+- Tradíciók mégis (átfogó) képzettségek legyenek?
 - Gyakorlatilag az adott tradíció Metamágia képettség legyen (mint CX-ben?)
 
 - Egy-egy mágiaiskola szintje nem lehet magasabb mint a tradíció szintje. 
