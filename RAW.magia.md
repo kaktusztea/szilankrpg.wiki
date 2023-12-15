@@ -1,6 +1,29 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+---
+## Mágikus fáradás
 
+A mana formázása (varázslás) kimerültséget okoz. Ezt több dolog befolyásolja:
+- A varázslat energiaigénye (MP). Ne a mana fogyása, hanem az egyben elvarázsolt mana mennyisége legyen meghatározó. Tehát a 0 MP nem jelent automatice kimerültséget ha pl. apró varázslatokkal „merítette le” magát. Ilyenkor csak a Manatestéből „fogyott el” a mana.
+- Összpontosítás képzettség (?)
+- Edzettség (?)  (Önuralom?)
+
+A mágikus fáradás megjelenhetne KT (Kábulat Pont) „begyűjtésével”
+- Varázslatra jellemző testi tünetek (pl. tűzvihartól nagy fáradás, test kiszáradás, stb) (ez nem biztos, hogy kell...)
+
+---
+## Varázslás ideje, varázslási idő
+
+Lehet, hogy el kéne szakadni a szegmens alapú varázslási időtől.
+
+Arra gondoltunk, hogy a Codex-hez hasonlóan standard varázslás hosszok legyenek. A mágia tradíció fokától (vagy használt mágiaiskola szintjétől??) függ, hogy mennyi. Bizonyos kiemelt fokokon egyre jobban csökken:
+```
+1 kör; 5 szegmens; 2 szegmens és végül mindössze 1 szegmens
+```
+
+Ha több iskola mozaikjait használja egyszerre (és a mágiaiskolától tesszük függővé a varázslás hosszt), akkor a legalacsonyabb szintű iskola szabja meg a hosszt.
+
+---
 ## Manapont vásárlás egyszerre
  
 - Lehet, hogy az unlimited manavásárlás nem jó ötlet. Ha beáldoz 1 szintet, az nálunk 80/3=24MP!!
@@ -60,45 +83,38 @@ Pl. egy elégetett levél helyreállítása hamuból.
 Halottbeszéltetés (testbe visszaidézve könnyebb)
 
 ---
-
 ## Felhőkreálás
     - elemi mágia - víz
     - Természetismeret
 
 
 ---
-
 ## Elemi mágia kitörés
 
 - Távolság plusz szegmenseket ad hozzá
 - Erősség plusz szegmenseket ad hozzá ÉS sz elemtől függő mellékhatásokat. Pl. nagy tűzkitörés: több idő és látványosan szivárognak tűzszálak a varázslótól abba a pontba.
 
 ---
-
 ## Teleport
 - annál könnyebb,minél jobban ismert a cél.
 - van veszèlye h nem oda sikerül, vagy nem egyben érkezik meg a célba. Veszélyes.
 
 ---
-
 ## Tapadás/tapadósság mágia
 
 Összhangok, követelmények
 
 ---
-
 ## Mágikus érzékelés
 
 Minél alaposabb, annál manaigényesebb körönként. 1-5?
 Szint == Nehézség??
 
 ---
-
 ## Mágiaismeret
 Nincs, ne is legyen, de 1-3. szintig felvehető mágiaiskola Tradíció nélkül, megfelelő előtörténeti indokkal. Az csak lexikális tudás és nem is fejleszthető tovább.
 
 ---
-
 ## Apró varázslatok
 
 Például Boszorkánymesteri mágiában: apró hatások az áldozaton
@@ -108,85 +124,60 @@ Például Boszorkánymesteri mágiában: apró hatások az áldozaton
 Hogy tudjon aprókat is varázzolni, ne csak kombájn mód legyen.
 
 ---
-
 ## Elemi erő
 
 Az ütések gyengítsék! Ennek is 3 féle SFÉ-je legyen? Szúrás ellen a leggyengébb. Vágás, zúzás ellen kb. ugyanakkora.
 
 ---
-
 ## Mágikus jelek védelmei
 
 Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap mágia ellen?
 
 ---
-
 ## Jelmágia visszafogása
 
 - Nagyon spéci anyagokra lehessen csak felírni
 
 - az ilyen tárgyak zavarjanak bele a varázslásba (ha több van belőlük)
 
----
 
 ---
-## Varázslás ideje, varázslási idő
-
-Lehet, hogy el kéne szakadni a szegmens alapú varázslási időtől.
-
-Arra gondoltunk, hogy a Codex-hez hasonlóan standard varázslás hosszok legyenek. A mágia tradíció fokától (vagy használt mágiaiskola szintjétől??) függ, hogy mennyi. Bizonyos kiemelt fokokon egyre jobban csökken:
-```
-1 kör; 5 szegmens; 2 szegmens és végül mindössze 1 szegmens
-```
-
-Ha több iskola mozaikjait használja egyszerre (és a mágiaiskolától tesszük függővé a varázslás hosszt), akkor a legalacsonyabb szintű iskola szabja meg a hosszt.
-
-
----
-
 ## Delay
 
 Két varázslás között kell egy minimális idő (UTK-ban 2 szegmens)
 
 ---
-
 ## Egyszerre elvarázsolható mana
 
 Egyszerre elvarázsolható mana: szint + (max mana /2)
 
 ---
-
 ## Varázslás gyorsítása
 
 - több mana
 - emelkedő nehézség
 
 ---
-
 ## Összhangok
 
 adhatnak boostot, kidolgozni őket a'la Codex.
 
 ---
-
 ## Mágia pool
 
 Egy adott hatás mana igénye nem konstans. Ez egy keret, amiből egy adott tartományon belül fenntartható egy konstans állapot. Pl. enyhe öröm, kártevők távoltartása.
 
 ---
-
 ## Mágia "kopása"
 
 Idővel gyengül a hatása, erőssége. Kidolgozni.
 
 ---
-
 ## Mágia előkészítése és megbízhatóság
 Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 
 
 ---
-
 ## Manaháló
 
 Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-10 (0: holt, 10: nagyon gazdag) Alap: 5.
@@ -197,13 +188,11 @@ Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-1
 4: 1,5x manaköltség
 
 ---
-
 ## Varázslás mellékhatások
 
 Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
 
 ---
-
 ## Varázslatok "érlelése"
 
 → Hosszú ideig érlelhet, formálhat egy varázslatot egy mágiatudó. Saját képére formálja, csiszolja, tökéletesíti. Ez kihat a lelkivilágára, viselkedésére is!
@@ -211,13 +200,11 @@ Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
 Játéktechnikailag még nem tudom, mi értelme lenne, de jól hangzik :)
 
 ---
-
 ## Varázsló aura jellege
 
 A varázsló személyiségétől, aurájától függően mást és mást érezhet az áldozat, ha a mágia aktiválódik rajta. Ha a varázsló odafigyel ennek elrejtésére (+3 szegmens pl.) akkor az áldozat nem érzi ezt.
 
 ---
-
 ## Varázsló vs Harcos harci helyzet
 
 - Varázsló reakciója, kezdeményezése (fel tudja-e vonni a pajzsot pl. a dobótőr előtt)
