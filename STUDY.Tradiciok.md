@@ -36,8 +36,10 @@ A mágia-tradíciók és a mágiaiskolák követelményeivel biztosítható, hog
 
 ### Céltradíciók (25 KP)
 
-- mágikus (pl. Quars tradíció)
-- CSAK 1 bizonyos spec, egyedi mágia-iskola tanulható vele (Pl. Quars(árnymágia))
+- Quars, Árnymágia
+  - CSAK 1 bizonyos spec, egyedi mágia-iskola tanulható vele (Pl. Quars(árnymágia))
+  - brutál követelményekkel, mester, aki tanítja ; klán ; stb.
+  - nem erősíthető varázslatok
 - fejvadász (slan-light) (Durva követelmények!)
 
 ---
