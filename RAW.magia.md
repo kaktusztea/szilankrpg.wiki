@@ -130,9 +130,17 @@ Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap m�
 ---
 
 ---
-## Varázslási idő
+## Varázslás ideje, varázslási idő
 
 Lehet, hogy el kéne szakadni a szegmens alapú varázslási időtől.
+
+Arra gondoltunk, hogy a Codex-hez hasonlóan standard varázslás hosszok legyenek. A mágia tradíció fokától (vagy használt mágiaiskola szintjétől??) függ, hogy mennyi. Bizonyos kiemelt fokokon egyre jobban csökken:
+```
+1 kör; 5 szegmens; 2 szegmens és végül mindössze 1 szegmens
+```
+
+Ha több iskola mozaikjait használja egyszerre (és a mágiaiskolától tesszük függővé a varázslás hosszt), akkor a legalacsonyabb szintű iskola szabja meg a hosszt.
+
 
 ---
 
