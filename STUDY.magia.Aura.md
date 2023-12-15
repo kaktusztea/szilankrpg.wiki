@@ -29,7 +29,7 @@ A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek mag
 ---
 ### MODELL-B
 
-Aura = Szint x 3  + Mágiaiskolák szintjeinek összege?
+Aura = Szint x (3 + Mágiaiskolák szintjeinek összege)?
 - Összpontosítás képzettség is bejátsszon??
 
 ### Aura mint mágiaellenállás
@@ -75,3 +75,14 @@ Aura:
 Fizikai ellenállásba mi számítson bele és számítson-e a pszí-pajzs / Aura?
 
 ---
+## Mágiaellenállás
+
+A Mágiaellenállás nem statikus, körülménytől függően változhat:
+- Meglepődés / Harc / Érzelmi sokk / másra koncentrálás közben ideiglenesen csökkenhet a Mágiaellenállás, mivel egy időben nehezebb védekezni a fizikai és a felsőbb síkokon. Esetleg **Összpontosítás** próba, hogy csökken-e, vagy nem.
+- Egyes speciális helyzetek növelhetik is. Például:
+  - Asztrál ME nő kiégettség esetében.
+  - AME (vagy/és MME?) Harci lázban, vagy őrjöngésben emelkedjen.
+  - A szélsőséges érzelmek, a kiszolgáltatottság az ADOTT PILLANATBAN csökkentsék az AME-t! Ha épp meghalt a karakter kedvese és iszonyúan szenved, akkor egy boszorkány gonoszul lecsaphat rá kihasználva a meggyengült védelmet. Ez szerintem nagyon passzol hangulatilag.
+- Meglevő érzelmek (Asztrálmágia vs. AME):\
+Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiák ellen alacsonyabb legyen az AME, hiszen a hatást ne csak úgy tekintsük, mint valami ami "be akar jutni", hanem, hogy mennyire elfogadható az számunkra.\
+Vagy legyen alacsonyabb a manaigény?? (Ez kicsit Codexes... de nekem tetszik)
