@@ -23,6 +23,19 @@ Arra gondoltunk, hogy a Codex-hez hasonlóan standard varázslás hosszok legyen
 
 Ha több iskola mozaikjait használja egyszerre (és a mágiaiskolától tesszük függővé a varázslás hosszt), akkor a legalacsonyabb szintű iskola szabja meg a hosszt.
 
+
+---
+## Összhangok
+
+Adhatnak boostot, kidolgozni őket a'la Codex.
+
+Hasonlóan a Codexhez legyenek itt is összhangok, meg ütközések, de egyszerűbben. Nem kell az ott alkalmazott pentagramma (Grimoire hátlapján levő), kicsit freestyle-osabb legyen, a KM döntse el, mennyi „kedvezmény” jár egy varázslatra egy (vagy több) körülményt (és a JK alakítását is) figyelembe véve. A játékos persze „lobbizhat”, de ne ez (kuncsorgás) vigye el a játék felét.
+
+Meg kell határozni, hogy max mennyi bónuszt/büntetést adhatnak a körülmények.
+
+Szerintem `max +/-50%`
+
+
 ---
 ## Manapont vásárlás egyszerre
  
@@ -156,11 +169,6 @@ Egyszerre elvarázsolható mana: szint + (max mana /2)
 
 - több mana
 - emelkedő nehézség
-
----
-## Összhangok
-
-adhatnak boostot, kidolgozni őket a'la Codex.
 
 ---
 ## Mágia pool
