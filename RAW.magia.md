@@ -314,3 +314,15 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
     - többen ismerik a mágiát.. (bár a Vulgármágia Nevelt fortély és a MP vásárlás visszatartó erő lehet)
   - előnye: színesebb karakterek
 
+---
+## Hatás létrejöttének helye
+`TODO_MÁGIA_#13.`
+
+Pl. ha a tűzgolyót az ellenfél arcában hozom létre, akkor mi értelme lődözni/irányítani?
+
+Megoldás: a fizikai távolság a létrehozásnál okozzon
+- nehézség növekedést?
+- plusz manaigényt?
+
+---
+## 
