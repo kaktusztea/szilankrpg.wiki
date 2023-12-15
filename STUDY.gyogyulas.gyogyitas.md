@@ -69,6 +69,15 @@ Ezt még ki kell dolgozni.
 - Gyógyítás képzettség (Átlagos): kombinálható Herbalizmussal, Élettannal és Pszível
 
 ---
+# Vegyes ötletek
+
+## Kábulat ÉP-k gyógyulás papi gyógyítás hatására
+`PROB_MÁGIA_#1.`
+
+A KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
+
+
+---
 # Archív
 
 `TODO_HARC_#38.` ticket alatt egy (túl) részletes modell volt a gyógyulásra - sebek típusától függően, de elvetettük.\
