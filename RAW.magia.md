@@ -224,5 +224,10 @@ A varázsló személyiségétől, aurájától függően mást és mást érezhe
 | Tévedés |    1 m    | D4 m  |  D6 m  |    D8 m    |
 
 ---
+## Varázsló, pszí használó kezdeményezése
+`TODO_MÁGIA_#7.`
 
+Harcoló ellenféllel szemben. Számít a távolság, az ellenfél sebessége, és a varázslás hossza!
+
+Kellene a haladási sebesség. Vagy a varázslatoknak nem hossza, hanem **KÉ**-je lesz talán...
 
