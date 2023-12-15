@@ -49,6 +49,7 @@
 	- [Mágiaiskolák - egyesített modellben](./STUDY.magiaiskolak.egyesitett.modell)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Aura](./STUDY.magia.Aura)
+- [Mágikus fortélyok](./STUDY.magia.fortelyok)
 <br/>
 
 - [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
