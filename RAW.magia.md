@@ -231,3 +231,86 @@ Harcoló ellenféllel szemben. Számít a távolság, az ellenfél sebessége, �
 
 Kellene a haladási sebesség. Vagy a varázslatoknak nem hossza, hanem **KÉ**-je lesz talán...
 
+---
+## Ceremoniális mágiák
+`TODO_MÁGIA_#1.`
+
+Kidolgozni őket és több misztikumot, bizonytalanságot bele.
+
+Pár alapkoncepció:
+- Más varázshasználó (vagy csak az azonos mágia tradíciót tanult?) beleadhassa manapontjait, HA ismeri az „átadó” formulát.
+- Esetleg együttállások (bár az olyan Codexes)
+- Varázsatok „megkötése”, tárgyba foglalása
+- M*-os könyvekből ötleteket átemelni a játékba (varázslatok, hangulati elemek)
+
+---
+## Idegen ceremoniális mágiák
+`TODO_MÁGIA_#6.`
+
+Legyenek egyedi nagy varázslatok, amelyeknek csomó követelménye van és nem „szabványosak”. Pl Crantai varázslatok, a fenti Ceremoniális mágiák, stb.
+
+Olyanok, amelyeket alapból nem ismer a varázshasználó, hiába ismer egy hasonló irányultságú mágiaiskolát.
+
+Kérdés, hogy hogyan alkalmazhasson, más mágiákat.
+
+---
+## Varázslatok időtartama
+`TODO_MÁGIA_#2.`
+
+Valamilyen reform kéne a mostani helyett, mert az elég béna.
+
+---
+## Drágakőmágia és Rúnamágia
+`TODO_MÁGIA_#3.`
+
+Drágakőmágia és Rúnamágia külön mágiaiskola lesz, képzettségként megszűnnek.
+
+---
+## Szeráfi mágiák
+`TODO_MÁGIA_#4.`
+
+- Sok követelménye legyen
+- Hangulatilag illeszkedjen a világba
+- Ne adjon túl sok tápot
+- Ne adjon átfogó mágikus hatalmat, csak egy konkrét körű mágikus hatást/hatásokat.
+- Magas szinten erősebb kapocs az „Adományozóval”
+- Esetleges testi elváltozások
+- Avatár előtti állapot
+- Avatár
+- Nagyon kevés szabály, inkább hangulati festés
+
+---
+## Babonák beépítése
+`TODO_MÁGIA_#8.`
+
+Például víz felett rossz aludni, stb
+
+
+---
+## Villámmágia
+`TODO_MÁGIA_#5.`
+
+Villámot kontrollálni is tudni kell.
+
+Sokkal randomabb legyen a sebzés (ez már ÉP!!)
+- Nem villámmester: SP/X ÉP.
+- Villámmester: SP/Y ÉP
+ahol Y<X
+
+Most nem sebezhet ÉP-t a villám. Ez hülyeség.
+- Villámmester
+  - Belső iskola szerűség (fortély). Követelménye: Villámmágia: 9. (vagy 12?) szint
+  - legyenek villámrúnák, amik felrajzolhatóak (kézre, testre, tárgyra(?))
+- Villám lövés után ózon szag terjenghet a varázsló körül. Esetleg ha magas szintű, akkor folyamatosan.
+
+---
+## Vulgármágiához ötletek
+`TODO_MÁGIA_#10.`
+
+- Esetleg lehessen csak 1-1 varázslatot megtanulni Spec. képzettségként?
+- Vagy 3db-os „csomagot” 1 spec. képzettségért.
+  - hátránya: 
+    - kiválogatja magának az ütős brutál varázslatokat „ócsóér'”
+    - többen ismerik a mágiát.. (bár a Vulgármágia Nevelt fortély és a MP vásárlás visszatartó erő lehet)
+  - előnye: színesebb karakterek
+
