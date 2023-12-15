@@ -11,9 +11,25 @@ Szerintem ne. A Tradíció olyan, mint hogy "beiratkoztál az egytemre".
 
 ### Tradíciók (50 KP)
 
-- mágikus
-- Belső út (slan) - Tisztázni a Slant!
-- Papi
+- Magasmágia
+- Vulgármágia
+- Ordani (godoni?) Tűzmágia
+- Bárdmágia
+- Sámánmágia
+- Ork Énekmondói mágia
+- Rituális mágia
+- Papi mágia
+- Slan
+
+Egyéb (NJK) tradíció ötletek
+- Aquir eredetű
+- Smaragdmágusok (Sheenwall)
+- Ryeki démonikus tradíciók
+- Niare, Enoszuke?
+- Crantai tradíciók
+- Dawai irreálmágia
+- Gnómok mágiája (?? Ez is irreál ??)
+
 
 ---
 
@@ -41,4 +57,5 @@ Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP
 - Egy-egy mágiaiskola szintje nem lehet magasabb mint a tradíció szintje. 
 - Aurafejlesztéssel mi legyen? Jöjjön ingyen a tradícióval (táp), esetleg legyen az is Átlagos..?
 - Szint követelmények.
+
 
