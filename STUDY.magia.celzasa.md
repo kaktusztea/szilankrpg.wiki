@@ -25,3 +25,11 @@ A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, min
 - Lövedék sebessége mekkora?
   - a kitéréses Gyorsaságpróbába is kellhet egy új oszlop
   - ha alapból lassú, akkor ezzel is lehet játszani (gyorsítás több manáért), változik a Gyorsaságpróba célszám.
+
+
+## Mágikus lövedék
+Lásd: Elemi mágia - Formulák - Őselem idézése
+(lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba)
+
+[Kitérés lövés elől](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l): táblázat kibővítve a Mágikus lövedékekkel
+
