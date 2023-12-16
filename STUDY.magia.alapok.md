@@ -96,4 +96,12 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 ---
 ## MODELL-B
 
-xyz
+`Mágiaiskola+Tulajdonság+1` = A varázslat célszáma → nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
+
+`Mágiaiskola+Tulajdonság+k10 = Célszám - 9` → halálos hiba, a varázshasználó meghal (ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob), "Kalandod itt véget ér", új karaktert kell indítani
+
+`Mágiaiskola+Tulajdonság+k10 = Célszám - 1` → a varázslat sikertelen, de nincs semmi mellékhatás
+
+`Mágiaiskola+Tulajdonság+k10 = Célszám - 8` → katasztrofális hiba, a varázshasználó élet-halál között lebeg, és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni
+
+`Mágiaiskola+Tulajdonság+k10 = Célszám - 7` → kritikus hiba, a varázshasználó `0 ÉP`-re kerül
