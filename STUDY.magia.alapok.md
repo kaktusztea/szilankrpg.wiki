@@ -96,9 +96,9 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 ### Tradíciók
 - **Átfogó** szekunder képzettség (`szint+8` határig növelhető)
 - A **Metamágia** képzettség == **Tradíció** képzettséggel (ingyen)
-- `6.` szintű tradíciótól (Metamágiától)
+- `6.` szintű Tradíciótól (Metamágiától)
   - lehet elkezdeni varázsolni egyáltalán
-   - ez a feltétele a mágiaiskolák 3. szintjének is
+  - ez a feltétele a mágiaiskolák `3.` szintjének is
 - megállhatsz `6.` szinten. Ami feljebb van, azok a metamágia spécijei. Lásd [ott](./STUDY.magia.metamagia).
 - Metamágia iskolák tradíciók szerint eltérnek
 
