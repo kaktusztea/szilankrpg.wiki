@@ -1,9 +1,14 @@
 # Következő lépések a fejlesztésben
 
-## Élő fejlesztésből
+## Karakter max szint meghatározása
 
-Beírni a jegyzeteket MODELL-B-be
+Csinálni 12, 15. szintű karaktereket.
+- Varázshasználó
+- Harcos
 
+Gondolatok:
+- 12 előnye: mindennel osztható
+- 15 előnye: a képzettség-skála is 15 fokú
 
 ## odt → md
 
