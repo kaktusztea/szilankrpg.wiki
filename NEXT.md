@@ -4,7 +4,7 @@
 
 Csinálni 12, 15. szintű karaktereket.
 - Varázshasználó
-- Harcos
+- Harcos (mekkora a TÉ/VÉ-je)
 
 Gondolatok:
 - 12 előnye: mindennel osztható
