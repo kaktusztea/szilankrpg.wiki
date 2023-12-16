@@ -68,7 +68,6 @@ Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a
 Ha a varázsláshoz szükséges komponens hiányzik
 - mozdulatok
 - beszéd
-- transz
 - fizikai kellék
 
 | Leírás                                          | **Hatás**             |
