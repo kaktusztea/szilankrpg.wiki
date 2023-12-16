@@ -13,21 +13,6 @@
 
 
 ---
-## Alapszabályok
-
-- Mágia tradíciók: 50KP ; Követelményeik vannak.
-- 1 Mana pont = 3KP
-- Max „vehető” mana = ???? x 10)
-  - ha szétválasztjuk a max manát, a max egyszerre felhasználható manától, akkor nem biztos, hogy kell ez a limit
-- Mágiaiskolák: átlagos képzettségek
-  - A mágiaiskolák első 3 szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség 4.szintjétől alkalmazhatja a mágiatudó!
-  - Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
-  - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
-    - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
-  - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
-
-
----
 Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 
 - Tradíciók
@@ -51,6 +36,18 @@ Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 ---
 ## MODELL-A - mágiaiskolákra
 
+- Mágia tradíciók: 50KP ; Követelményeik vannak.
+- 1 Mana pont = 3KP
+- Max „vehető” mana = ???? x 10)
+  - ha szétválasztjuk a max manát, a max egyszerre felhasználható manától, akkor nem biztos, hogy kell ez a limit
+- Mágiaiskolák: átlagos képzettségek
+  - A mágiaiskolák első 3 szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség 4.szintjétől alkalmazhatja a mágiatudó!
+  - Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
+  - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
+    - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
+  - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
+
+### Összevont mágiaiskola modell
 Nem több, csak 1 Tűzmàgia iskola lesz, minden Tradíció azt használja, viszont nem minden tradíció ismer minden formulát belőle.
 
 Az egyes formuláknál oszlopok (tradíciók), ahova az van beírva, mennyi a "delta" az alapállapothoz képest. Pl. Fénycsóva (Fénymágia): Bárd +3 szint delta. 
@@ -106,7 +103,13 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 - Metamágia iskolák tradíciók szerint eltérnek
 
 ### Mágiaskolák
-- már 3. szinttől lehet varázsolni (eddig 4-től lehetett), de Tradíció kell hozzá
+- Mágiaiskolák: átlagos képzettségek
+  - A mágiaiskolák első `2` szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség `3.` szintjétől alkalmazhatja a mágiatudó!
+  - Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
+  - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
+    - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
+  - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
+
 
 ### Mana
 Nem lesz manapont, mindent nehézség szintekkel kontrollálunk és skálázunk (nagy tűzgolyó: nagyobb nehezség)
