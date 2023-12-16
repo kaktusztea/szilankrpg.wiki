@@ -13,25 +13,25 @@ Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 ---
 ## Formulák
 
-- Mágia kitartása
-- Mana felvonása
-- Mágiskola próba szintcsökkentés
-- Varázslási komponens hiánya
-- Varázslási komponens túltelítése
-- Rácsatlakozás
-- Leplezés
-- Fürkészés
-- Destrukció
-- Hamis leplezés
-- Célpont-többszörözés
-- Mágia megzavarása
-- Csoportos varázslás
-- Manaterelés/formázás
-- Manára varázslás
-- Szipoly
-- Varázslat rejtjelezése
-- Random
-- Hatás-kötés
+- [Mágia kitartása](#m%C3%A1gia-kitart%C3%A1sa)
+- [Mana felvonása](#mana-felvon%C3%A1sa)
+- [Mágiskola próba szintcsökkentés](#m%C3%A1giskola-pr%C3%B3ba-szintcs%C3%B6kkent%C3%A9s)
+- [Varázslási komponens hiánya](#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
+- [Varázslási komponens túltelítése](#var%C3%A1zsl%C3%A1si-komponens-t%C3%BAltel%C3%ADt%C3%A9se)
+- [Rácsatlakozás](#r%C3%A1csatlakoz%C3%A1s)
+- [Leplezés](#leplez%C3%A9s)
+- [Fürkészés](#f%C3%BCrk%C3%A9sz%C3%A9s)
+- [Destrukció](#destrukci%C3%B3)
+- [Hamis leplezés](#hamis-leplez%C3%A9s)
+- [Célpont-többszörözés](#c%C3%A9lpont-t%C3%B6bbsz%C3%B6r%C3%B6z%C3%A9s)
+- [Mágia megzavarása](#m%C3%A1gia-megzavar%C3%A1sa)
+- [Csoportos varázslás](#csoportos-var%C3%A1zsl%C3%A1s)
+- [Manaterelés/formázás](#manaterel%C3%A9sform%C3%A1z%C3%A1s)
+- [Manára varázslás](#man%C3%A1ra-var%C3%A1zsl%C3%A1s)
+- [Szipoly](#szipoly)
+- [Varázslat rejtjelezése](#var%C3%A1zslat-rejtjelez%C3%A9se)
+- [Random](#random)
+- [Hatás-kötés](#hat%C3%A1s-k%C3%B6t%C3%A9s)
 
 ---
 ### Mágia kitartása
