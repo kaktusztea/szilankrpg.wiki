@@ -97,15 +97,16 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 ## MODELL-B
 
 ### Tradíciók
-- **Átfogó** szekunder képzettség (növelhető szint+8)
-- A Metamágia képzettség == Tradíció képzettséggel (ingyen)
-- 6. szintű tradíciótól (Metamágiától) lehet elkezdeni varázsolni egyáltalán.
+- **Átfogó** szekunder képzettség (`szint+8` határig növelhető)
+- A **Metamágia** képzettség == **Tradíció** képzettséggel (ingyen)
+- `6.` szintű tradíciótól (Metamágiától)
+  - lehet elkezdeni varázsolni egyáltalán
    - ez a feltétele a mágiaiskolák 3. szintjének is
-- megállhatsz 6. szinten. Ami feljebb van, azok a metamágia spécijei
-- metamágia iskolák tradíciók szerint eltérnek
+- megállhatsz `6.` szinten. Ami feljebb van, azok a metamágia spécijei. Lásd [ott](./STUDY.magia.metamagia).
+- Metamágia iskolák tradíciók szerint eltérnek
 
 ### Mágiaskolák
-- már 3. szinttől lehet varázsolni (nem 4 mostantól), de Tradíció kell hozzá
+- már 3. szinttől lehet varázsolni (eddig 4-től lehetett), de Tradíció kell hozzá
 
 ### Mana
 Nem lesz manapont, mindent nehézség szintekkel kontrollálunk és skálázunk (nagy tűzgolyó: nagyobb nehezség)
