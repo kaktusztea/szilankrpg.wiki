@@ -1,12 +1,12 @@
 # Vértek, Páncélok
 
-## Migrálás
+## Migrálás véhén
 
-1. Kivasalni a nyitott, megjelölt részeket (hiányzó SFÉ, MGT, lenti TODO szekció, stb.)
-2. Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
+Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
 
 ---
 ## TODO
+- Kivasalni a nyitott, megjelölt részeket (hiányzó SFÉ, MGT, lenti TODO szekció, stb.)
 - 1 MGT → -1/5 mozgást igénylő képzettségpróbákra
 - Fáradás, kimerültség full vértben
   - X idő után VÉ csökkenés (vagy Kábulat sebesülés?), vagy általános harcérték csökkenés\
