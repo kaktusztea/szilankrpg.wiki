@@ -101,15 +101,24 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
   - ez a feltétele a mágiaiskolák `3.` szintjének is
 - megállhatsz `6.` szinten. Ami feljebb van, azok a metamágia spécijei. Lásd [ott](./STUDY.magia.metamagia).
 - Metamágia iskolák tradíciók szerint eltérnek
+- Új Tradíció: Természeti mágia tradíció
+  - szellemmágia
+  - szellemektől kapott képzettségek
+  - idézés, űzés, stb. (Grimoire)
 
 ### Mágiaskolák
-- Mágiaiskolák: átlagos képzettségek
-  - A mágiaiskolák első `2` szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség `3.` szintjétől alkalmazhatja a mágiatudó!
-  - Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
-  - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
-    - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
-  - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
+Mágiaiskolák: átlagos képzettségek
+- A mágiaiskolák első `2` szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség `3.` szintjétől alkalmazhatja a mágiatudó!
+- Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
+- A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
+  - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
+- 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
 
+# Mágiaismeret
+
+Nem, nem hozzuk vissza 🙂
+Ha van Tradíció alacsonyabb szinten, mint 6, akkor 3. szinttől (!) lehet mágiaiskolákat tanulni 1., vagy 2. szinten.\
+Ez csak elméleti nagyon alaptudás.
 
 ### Mana
 Nem lesz manapont, mindent nehézség szintekkel kontrollálunk és skálázunk (nagy tűzgolyó: nagyobb nehezség)
@@ -117,11 +126,6 @@ Nem lesz manapont, mindent nehézség szintekkel kontrollálunk és skálázunk 
 ### TODO: Varászlatok
 Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
 
-
-### Új Tradíció: Természeti mágia tradíció
-- szellemmágia
-- szellemektől kapott képzettségek
-- idézés, űzés, stb. (Grimoire)
 
 ### Mágiaiskola próba varázsláskor
 `Mágiaiskola + Tulajdonság + 1` = A varázslat célszáma → nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
