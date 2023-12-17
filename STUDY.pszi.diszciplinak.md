@@ -150,8 +150,13 @@
 - Kapcsolódó pszí-fortélyok: ⭕TODO⭕
 - Alkalmazási szintjei: minél magasabb szintű a „Tudati védelem” iskola, annál később „bomlik le”.
 
-
-
+| Szint|     |
+| ---- | --- |
+| 3 -  | xyz |
+| 6 -  |     |
+| 9 -  |     |
+| 12 - |     |
+| 15 - |     |
 
 - Leírás: A Statikus pajzsok az elme külső behatásoktól való védelmét hivatottak megvalósítani. Az asztrális statikus pajzs értelemszerűen az asztrálsíkon, míg a mentálpajzs a mentálsíkon véd. A pajzsok Erőssége hozzáadható az asztrális, illetve a mentális mágiaellenálláshoz.
 
