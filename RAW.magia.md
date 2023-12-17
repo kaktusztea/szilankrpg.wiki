@@ -443,3 +443,31 @@ Vegyes ötletek.
 
 Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön ugyanazt megcsinálni, mint a bárdmágiát alkalmazónak és a nehézsége is magasabb legyen. (vagy csak a nehézség legyen magasabb...?)
 
+---
+### Csendmágia
+
+⭕TODO: Kidolgozni teljesen.⭕
+
+1. Egy definiált zóna határon átmenő hangokat
+
+- csak befelé / csak kifelé / mindkét irányba
+  - gyengíti
+  - kioltja
+  - visszhangoztatja
+  - eltéríti: más irányból érkezőnek tűnik
+  - megszűri hangtartomány szerint 
+    - csak egy konkrét hangtartomány menjen át
+    - csak egy konkrét hangtartomány NE menjen át (pl. beszédhangok menjenek csak át)
+
+2. Egy definiált zónán belül 
+
+- mindenhol
+  - gyengíti
+  - kioltja
+  - visszhangoztatja
+  - megszűri hangtartomány szerint 
+    - csak egy konkrét hangtartomány legyen hallható
+    - csak egy konkrét hangtartomány NE legyen hallható (pl. csak beszédhangok legyenek hallatóak)
+- csak bizonyos területen??? (uez)
+- a távolság függvényében 
+  - intenzívebben halkul a hang (tehát, ha a sima beszédet eddig 10m-ről közepesen jól lehetett hallani, akkor most már csak rosszul)
