@@ -101,6 +101,14 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 | 15.szint       |       xx        | Az átalakítás hatásfoka 100%<br />Az energiából ZY Mp-ot képes visszanyerni |
 
 
+### Maximum és Felvonható manapont fogalma
+- Max mana: maximum manatestbe befogadható manapont mennyiség
+- Felvonható mana: egy varázslatba max ennyi manapontot képes egyszerre befektetni\
+(legyen mondjuk a manaigény (vagy max mana?) fele, vagy 2/3-a)\
+(Így magas szinten több erős varázslatot is ellőhet.)
+- Emiatt talán nincs is szükség a max 10MP/szint korlátra
+- Spéci pszí diszciplína: +x Ψp-ért +10% lehet az egyben felvonható mana
+
 ---
 ## MODELL-B
 
