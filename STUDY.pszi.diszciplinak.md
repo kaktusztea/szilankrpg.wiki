@@ -158,6 +158,84 @@
 | 12 - |     |
 | 15 - |     |
 
-- Leírás: A Statikus pajzsok az elme külső behatásoktól való védelmét hivatottak megvalósítani. Az asztrális statikus pajzs értelemszerűen az asztrálsíkon, míg a mentálpajzs a mentálsíkon véd. A pajzsok Erőssége hozzáadható az asztrális, illetve a mentális mágiaellenálláshoz.
-
+- Leírás: A Statikus pajzsok az elme külső behatásoktól való védelmét hivatottak megvalósítani. Az asztrális statikus pajzs értelemszerűen az asztrálsíkon, míg a mentálpajzs a mentálsíkon véd. A pajzsok Erőssége hozzáadható az asztrális, illetve a mentális mágiaellenálláshoz.\
 A statikus pajzs felépítése után hosszú ideig megmarad, nem kell koncentrálni rá, vagy pszí pontot „tárolni” benne. Mindazonáltal nem örökkévaló, egy idő után lebomlik (ez a körülményektől függ), valamint az egyes lelki hatások is „erodálhatják”.
+
+---
+## Dinamikus pajzs
+- Iskola: Tudati védelem
+- Követelménye: TODO
+- Ψp: lásd a leírást!
+- Időtartam: lásd a leírást!
+- Hatótáv: speciális\
+Fenntartása mellett más diszciplínát alkalmazni: "Könnyű" Összpontosítás próbát kell dobni.
+- Korlátozások, hátrányos helyzet: 
+TODO
+- Bónusz:-
+- Külön Fortély: nem
+- Kapcsolódó pszí-fortélyok: TODO
+- Alkalmazási szintjei:
+
+| Szint|     |
+| ---- | --- |
+| 3 -  | xyz |
+| 6 -  |     |
+| 9 -  |     |
+| 12 - |     |
+| 15 - |     |
+- Leírás: A Dinamikus pajzsok szintén az elme külső behatásoktól való védelmét hivatottak megvalósítani. Az asztrális dinamikus pajzs értelemszerűen az asztrálsíkon, míg a mentálpajzs a mentálsíkon véd. A pajzsok Erőssége hozzáadható az asztrális, illetve a mentális mágiaellenálláshoz.\
+A dinamikus pajzs fenntartása enyhe összpontosítást igényel és csak éber állapotban alkalmazható. Ha az alkalmazó dinamikus pajzsot épít, akkor az arra fordított Ψ pontok ideiglenesen a pajzsban tárolódnak, így csökken az aktuális max Ψp mennyiség.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
