@@ -13,7 +13,11 @@ Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból). Hátra van még:
   - Vértek, Páncéolok
 
 - [Távolsági harci fegyverek a távharc odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true) doksiból
-- Minden főfejezet legelejére link az ISSUE/TODO oldalra és a nyitó (start.md) oldalra.
+
+- Minden főfejezet legelejére link az
+  - ISSUE/TODO oldalra 
+  - nyitó (start.md) oldalra
+
 ---
 ## Karakter max szint meghatározása
 
