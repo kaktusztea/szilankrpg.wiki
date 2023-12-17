@@ -4,6 +4,20 @@
 https://lfg.hu/forum/topic/2178-pszi/
 
 ---
+## A Pszí "összetevői"
+
+A pszí tömören a következőképpen épül fel:
+- „Pszí-alkalmazás”: 4 fokú Fortély, meghatározza a pszí használatának fokát.
+- Pszí iskolák : Átlagos típusú képzettségek.
+- 1 Ψp = 2KP
+- A nagyon erős diszciplínákat külön fortélyban (15KP) kell felvenni egy megadott iskola alá
+- ⭕Pszí kisiskolák? (pl. fejvádszoknak)⭕
+  - ⭕esetleg ezek inkább háttérek legyenek (30KP). Megadja a Slan egyes diszciplínáinak megtanulásának lehetőségét.⭕
+
+A fenti tagolású pszí-rendszer azért jó, mert könnyen be lehet illeszteni új kultúrkört, sőt annak esetleges saját, speciális iskoláit, vagy diszciplínáit is.
+
+
+---
 ## Fortély és képzettség
 
 Az alkalmazás fokát a Fortély adja (1-4 (5?))
@@ -16,12 +30,24 @@ Az iskola az 1 db képzettség legyen? Pyarroni, Birodalmi, stb?
 
 Hm?
 
-
 ---
 # Pszí pontok
 
 Legyenek, vagy Aurából menjen?
 
+---
+## Pszí iskola képzettségek szint-követelményei?
+
+Legyenek-e a Pszí iskola képzettségek egyes szintjeinek is követelményei?
+
+Szerintem igen. Ugyanúgy, mint a többi képzettségnek is.
+
+---
+## Max Hatótáv
+
+A Max Hatótáv a "Pszí alkalmazás" fortély egyes fokainak leírásánál jó-e?
+
+??
 
 ---
 
@@ -133,3 +159,23 @@ Egy lény asztrál- vagy mentáltestét megnézni miért kyr 5.fok? OK, hogy az 
 ## Kyr
 
 Nincs komoly változás. Még mindig nem értem, hogy az érzékelés miért monopóliuma.
+
+Eddig a "Kyr pszí" a varázslók privilégiuma volt és lényegében a Mana visszanyerési technikák ismeretét jelentette.
+
+**Kérdés**: Legyen külön Kyr iskola, ami gyakorlatilag sima – kyr alapú – pszí és északon használják, vagy ott is a Godoni-eredetű terjedt el?
+
+Ha az utóbbi és a "Kyr energia-gyűjtés" "csak sima diszciplína", akkor melyik iskola alól legyen felvehető? Pl. egy Toroni varázsló milyen pszí iskolát vesz fel? (Ne feledjük: a hatodkori Kyr-pszí gyakorlatilag csak a Mana visszanyerésére korlátozódott!)
+
+
+---
+## Melyik iskolának mi legyen az erőssége/gyengesége?
+
+Beidézem Noro által leírtakat, szerintem ezt is vitassuk meg:
+
+Noro:\
+"Ettol függetlenül, szvsz a mentál a dzsenn iskola erossége, a godonié az érzékelés (Fogadalom c. regény, ahonnét valamelyest megtudható, milyen szoros kapcsolatban állhattak a godoniak a belso síkokkal & a manahálóval), a kyreké alapvetoen segédeszköz (a mágiához), esetleg a kommunikáció lehet erosségük, a kráni pszít pedig a démonikus óbirodalomból származtatnám (nem az aquiroktól, hiszen azok közül csak a legkorcsabbak használnak pszít), akárcsak a slant(!) - utóbbi a déli hegyek szerzeteseinél alakult ki, és ki tudja hogyan jutott északra (talán a szigetvilág közvetítésével). Ennek valóban a fizikai sík és az önkontroll
+az erossége. 
+
+Gyengeségei: a dzsenneknek az asztrál, a godoninak talán a fizikai (az asztrált már azért sem kéne mindenhova beírni, mert unalmas:), a kyreknek egyáltalán a dolgok közvetlen befolyásolása, az elfeknek valszeg a fentiek közül az összes (náluk is van szvsz egy ilyen segédeszköz-feeling, de errol túl kevés az infó), kránnal kapcsolatban pedig elég nehéz lenne feltételezni, hogy van gyenge pontjuk egyáltalán :D
+
+A siopával kapcsolatban kérdés, hogy mi az? Mentalista vagy UT-pszí harcos? Az elobbi kommunikáció-érzékelés alapú (a dzsennekhez szvsz kevés köze van, hiszen nem manipulatív természetu, inkább kyr-godoni), az utóbbi erosen elfajzott fizikai. Mindketto viszonylag újkeletu, de azért nem múlt századi. Mondjuk hetedkori"
