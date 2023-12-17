@@ -1,5 +1,13 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+
+---
+## Összpontosítás képzettség
+
+- [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/x_osszpontositas.md)
+
+"Pszí és mágia alkalmazása nehéz körülmények között, rázós helyzetekben. Olyan helyzetekben, amelyek a külvilág kizárását igénylik. Normál, nyugodt helyzetben nem kell használni! A diszciplínák alkalmazásainak szintje nem függ ezen képzettségtől."
+
 ---
 ## Mágikus fáradás
 
