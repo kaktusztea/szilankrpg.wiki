@@ -11,6 +11,10 @@
 ⭕Migrálni odt:
 - [Magasmágia - main odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true)
 
+---
+## Input
+
+- [lfg.hu - Mozaikmágia projekt](https://lfg.hu/forum/topic/8245-mozaikmagia-projekt/)
 
 ---
 Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
@@ -46,6 +50,13 @@ Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
   - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
     - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
   - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
+
+### Mana-sík
+
+Az Asztrál és Mentálsík mellett legyen egy Mana-sík, ahol a lények „Manateste” van (Codexben ilyen az „Erők síkja”). Aki ért a varázsláshoz, vagy fogékony, annak fejlettebb, aktív a Manateste, képes manát befogadni, sűríteni, tanulással a benne tárolt manát formázni (varázsolni). A M* varázshasználói ebből a szempontból a codexes „Belső erős” varázslóknak felelnek meg, de a varázslással nem csökken mágiaellenállásuk, mint ott.
+
+Alapból a varázslás a manatestben tárolt manából történik, melyet az elme erejével formáz varázslatba a mágiahasználó.
+
 
 ### Összevont mágiaiskola modell
 Nem több, csak 1 Tűzmàgia iskola lesz, minden Tradíció azt használja, viszont nem minden tradíció ismer minden formulát belőle.
