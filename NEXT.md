@@ -1,15 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Karakter max szint meghatározása
-
-Csinálni 12, 15. szintű karaktereket.
-- Varázshasználó
-- Harcos (mekkora a TÉ/VÉ-je)
-
-Gondolatok:
-- 12 előnye: mindennel osztható
-- 15 előnye: a képzettség-skála is 15 fokú
-
 ## odt → md
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
@@ -29,6 +19,17 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
   - Vértek, Páncéolok
 
 - [Távolsági harci fegyverek a távharc odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true) doksiból
+
+---
+## Karakter max szint meghatározása
+
+Csinálni 12, 15. szintű karaktereket.
+- Varázshasználó
+- Harcos (mekkora a TÉ/VÉ-je)
+
+Gondolatok:
+- 12 előnye: mindennel osztható
+- 15 előnye: a képzettség-skála is 15 fokú
 
 ---
 Feltölteni a [Fortély progress](./PROGRESS.fortely) oldalt
