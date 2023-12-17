@@ -121,3 +121,8 @@ Hogy ennek mi értelme van?
 Tehát (ez nagyon fontos!): a mágiaellenállásban a pszi pajzsok dominánsabbak lennének, de finomítana a T.SZ. 
 Szerintem a fentiek jól ötvözik a Codex Aura szerű rendszerének előnyét és a pszi-pajzsos világot (kiküszöbölve a Codex „nem tudom erősíteni” problémáját).
 
+## Fizikai hatás távoli létrehozása
+
+Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, hogy hatékonyabb/ésszerűbb, mi értelme lenne távolról „rálőni” az áldozatra - mint ahogy azt "kéne" :)?
+
+**Megoldás**: minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
