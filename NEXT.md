@@ -10,7 +10,8 @@ Már csak az "1.3 Fegyverek" van hátra. 63-73. oldal.
 - [Távolsági harci fegyverek a távharc odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true) doksiból
 
 
-## Apróságok
+## Linkelés
+- Fortélyok szülőoldalainak organizálása, fortélyok linkelése egyenként VAGY egyesítő scriptet írni
 - Minden főfejezet legelejére link az
   - ISSUE/TODO oldalra 
   - nyitó (start.md) oldalra
