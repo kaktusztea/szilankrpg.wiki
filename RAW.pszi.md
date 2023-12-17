@@ -50,6 +50,20 @@ A Max Hatótáv a "Pszí alkalmazás" fortély egyes fokainak leírásánál jó
 ??
 
 ---
+## Diszciplínák alkalmazási szintjei
+
+A diszíciplínák használatának kifinomultsága attól függ, hogy az iskolát, amelybe tartozik, milyen magas (képzettség)szinten ismeri a karakter. Minden diszciplína leírásában kifejtjük, hogy az egyes képzettség-szinteken mire képes vele az alkalmazó.
+
+Pl. a karakter egy "Telekinézis” diszciplínát az iskola 3.szintjén használva nagyon lassú lebegtetésre tudja használni.
+Az iskola 12.szintjén viszont már olyan sebességgel képes azt használni, hogy az irányított tárgyat akár bele is tudja vágni valakibe/valamibe.
+
+A Ψp költség viszont megegyezik - ez esetben a tárgy súlyától függ. Tehát mindkét esetben mondjuk 
+`1 Ψp/kg` (ez csak has érték).
+
+A leírt alkalmazási szintek csak biztos tudásból vehetőek igénybe, nincs lehetőség képzettségpróbára!
+
+
+---
 
 ## Max pszí pont mennyi legyen?
 
@@ -155,7 +169,23 @@ Egy lény asztrál- vagy mentáltestét megnézni miért kyr 5.fok? OK, hogy az 
     3. a mana egyszerű átirányítása (pl képes egy már működő varázslatot tovább táplálni vagy gyengíteni)
 
 ---
+## Pszí iskolák
 
+- Átlagos képzettségek követelményekkel
+- A diszciplínákat 4.képzettség szinttől használhatóak, első három szinten csak elméleti a tudás
+- Nem minden diszciplína tanulható az egyes iskolákban.
+- Sőt, az egyes iskoláknak megvannak az erősségei, gyengeségei. Pl. a Godoni iskola az érzékelés jellegű iskolákban erősebb (könnyebben használja).
+- Iskolák: 
+  - Godoni eredetű (Pyarron, Shadon, Gorvik(?))
+  - Dzsenn eredetű (dzsad?),
+  - Birodalmi (Krán, Gorvik)
+  - Kyr gyökerű (Északi szövetség területe, Toron)  
+    - ((Kyr gyökerű mit takar?? Lásd a  8.kérdést!))
+  - Slan
+    - pár alap diszciplína tartozik alá, és minden slan technika 15KP-ba kerül (fortélyként kell felvenni)
+  - Elf
+
+---
 ## Kyr
 
 Nincs komoly változás. Még mindig nem értem, hogy az érzékelés miért monopóliuma.
@@ -170,6 +200,23 @@ Ha az utóbbi és a "Kyr energia-gyűjtés" "csak sima diszciplína", akkor mely
 ---
 ## Melyik iskolának mi legyen az erőssége/gyengesége?
 
+- Godoni alapú (Pyarroni, Shadoni, Gorviki)
+  - Mindent tud (kivéve slan és extrák)
+  - ~Erősség: Mentál dolgok~
+  - ~Gyengeség: Asztrál, és ???~
+- Dzsenn eredetű (Dzsad )
+  - Erősség: Mentál dolgok
+  - Gyengeség: Fizikai, asztrál?
+- Birodalmi (Aquir eredetű) (Kráni-gorviki)
+  - Erősség: Fizikai
+  - Gyengeség: TODO
+- Elf
+  - Erősség: Önmagára ható érzelmi, mentális dolgok
+  - Gyengeség: má
+- Kyr gyökerű (Északi szöv, Toron)
+  - TODO
+- Slan
+
 Beidézem Noro által leírtakat, szerintem ezt is vitassuk meg:
 
 Noro:\
@@ -179,3 +226,12 @@ az erossége.
 Gyengeségei: a dzsenneknek az asztrál, a godoninak talán a fizikai (az asztrált már azért sem kéne mindenhova beírni, mert unalmas:), a kyreknek egyáltalán a dolgok közvetlen befolyásolása, az elfeknek valszeg a fentiek közül az összes (náluk is van szvsz egy ilyen segédeszköz-feeling, de errol túl kevés az infó), kránnal kapcsolatban pedig elég nehéz lenne feltételezni, hogy van gyenge pontjuk egyáltalán :D
 
 A siopával kapcsolatban kérdés, hogy mi az? Mentalista vagy UT-pszí harcos? Az elobbi kommunikáció-érzékelés alapú (a dzsennekhez szvsz kevés köze van, hiszen nem manipulatív természetu, inkább kyr-godoni), az utóbbi erosen elfajzott fizikai. Mindketto viszonylag újkeletu, de azért nem múlt századi. Mondjuk hetedkori"
+
+## Ősfajok pszíje
+- Ősi dzsenn pszi
+- Ősaquir??
+- Óelf
+- Ryeki démonikus
+- Sárkány
+- Démonikus
+
