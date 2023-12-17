@@ -410,3 +410,7 @@ Pedig nem egy kihagyható dolog, mivel a varázslásba elvileg be lehet zavarni,
 
 "Erre eddig csak annyit tudtunk kiötleni, hogy mikor a varázsolni kívánó személy kezdeményezése elérkezik, akkor elkezdi a varázslatát. Maga a varázslat pedig (ha kevesebb 1 körnél) később jön létre abban a körbenmikor elkezdte. Egészen pontosan mágiahasználó Ké értéke mínusz ahány szegmenses a varázslat létrehozási ideje (például jön egy boszmester 35-ös kezdeménynél és elmond egy rontást ami 5 szegmens míg létrejön, akkor a varázslat maga majd 30-as kezdeményezési értéknél jön létre; aki ennél hamarabb üthet vagy több támadása van amiből még nem adott le mindent, az bezavarhat a mágiahasználónak - nem kunszt hisz varázsol, nem védekezik). Aki eközben meg tudja csapni az belezavarhat a varázslás folyamatába, megakadályozhatja annak létrejöttét. Így lenne értelme a tartalékolt íjászoknak és tőrvetőknek."
 
+---
+### Lehallgatás távolról
+
+Hova passzol be? (mágiaiskola)
