@@ -6,7 +6,8 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 
 - [Pszi doksi odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/km100_pszi_v0.3.6.odt?raw=true)
 
-- [Harcrendszer](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.4.odt?raw=true) doksi migrálás folytatása. Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból). Hátra van még:
+- [Harcrendszer](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.4.odt?raw=true) doksi migrálás folytatása.\
+Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból). Hátra van még:
   - Fegyverek
   - Pajzsok, Hárítófegyverek
   - Vértek, Páncéolok
