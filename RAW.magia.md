@@ -437,3 +437,9 @@ Vegyes ötletek.
   - ⭕Meghatározni, hogy mekkora erre az esély a különböző próba eredményektől függően⭕
 - Állatokra asztrál- és mentálmágia követelmény
   - Természetjárás? Idomítás?
+
+---
+### Fénymágia
+
+Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön ugyanazt megcsinálni, mint a bárdmágiát alkalmazónak és a nehézsége is magasabb legyen. (vagy csak a nehézség legyen magasabb...?)
+
