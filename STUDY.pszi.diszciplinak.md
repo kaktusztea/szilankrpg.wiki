@@ -117,3 +117,42 @@
 |Hőmérséklet tolerancia (SR)||||||||
 |Idegütés<br/>(SR)<br/>_Többet sebez, de csak KT-t_||||||||
 |Távoli csapás<br/>(SR)||||||||
+
+
+---
+## Diszciplínák leírása
+
+### Statikus pajzs
+- Iskola: Tudati védelem
+⭕A besorolás már nem e szerint lesz! Az iskola már mást jelent! (Pl. Pyarroni, stb)⭕
+
+- Követelménye: ⭕TODO⭕
+- Ψp: lásd a leírást!
+- Időtartam: lásd a leírást!
+- Hatótáv: speciális
+- Korlátozások, hátrányos helyzet, egyedi jellemzők: 
+  - Építése magának az alkalmazónak: 1E = 2Ψp
+  - Építése másnak (nehezebb): 1E = 3Ψp
+  - Építési idő: ???
+  - Asztrálpajzs építéséhez tartós lelki nyugalom szükségeltetik (mondjuk legalább 1 hete). ⭕Valamilyen próbát is lehetne dobatni.⭕
+  - Mentálpajzs építéséhez pedig higgadtnak kell lenni (??)  (mondjuk legalább 1 hete)
+  - ⭕Esetleg lehessen torz ideológiákból, eszelős, őrült érzelmekből is pajzsot építeni?⭕
+  - A Mentálmágia mágiaiskola képzettség szintje hozzáadódik a mentál statikus pajzs max értékéhez
+  - Az Asztrálmágia mágiaiskola képzettség szintje hozzáadódik az asztrál statikus pajzs max értékéhez
+  - A pajzs nem örökkévaló. Karban kell tartani, frissíteni kell, különben "elkopik" szép lassan. A "Tudati védelem" iskola szintjétől függ, hogy mennyi idő alatt bomlik le.
+  - A másnak épített pajzs még gyorsabban bomlik (⭕mondjuk 10x gyorsabban⭕)
+  - ⭕Karbantartása: újjá kelljen építeni, vagy lehet „renoválni”??⭕
+  - A szélsőséges érzelmek, őrület, idegbetegség az asztrál pajzsokat hosszú távon intenzívebben "erodálják". (mennyire gyorsuljon fel a bomlás?)
+  - A megrögzöttség, kényszerbetegség, stb. pedig a mentál pajzsokat rongálja.
+    - ⭕Varázsláskor legyen érezhető a pajzs jellege?⭕
+- Bónusz:-
+- Külön Fortély: nem
+- Kapcsolódó pszí-fortélyok: ⭕TODO⭕
+- Alkalmazási szintjei: minél magasabb szintű a „Tudati védelem” iskola, annál később „bomlik le”.
+
+
+
+
+- Leírás: A Statikus pajzsok az elme külső behatásoktól való védelmét hivatottak megvalósítani. Az asztrális statikus pajzs értelemszerűen az asztrálsíkon, míg a mentálpajzs a mentálsíkon véd. A pajzsok Erőssége hozzáadható az asztrális, illetve a mentális mágiaellenálláshoz.
+
+A statikus pajzs felépítése után hosszú ideig megmarad, nem kell koncentrálni rá, vagy pszí pontot „tárolni” benne. Mindazonáltal nem örökkévaló, egy idő után lebomlik (ez a körülményektől függ), valamint az egyes lelki hatások is „erodálhatják”.
