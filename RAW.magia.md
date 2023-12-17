@@ -414,3 +414,14 @@ Pedig nem egy kihagyható dolog, mivel a varázslásba elvileg be lehet zavarni,
 ### Lehallgatás távolról
 
 Hova passzol be? (mágiaiskola)
+
+---
+### Asztrálmágia
+
+Vegyes ötletek.
+
+- „Akaratátvitel” mozaik
+  - asztrálmágia legyen, ne mentál?
+  - Követelmények:
+    - Emberismeret követelmény: mondjuk 3-al alacsonyabb szinten kell, hogy meglegyen, mint a mágiaiskola
+    - Stabilitás Tulajdonság egyre magasabb fokai
