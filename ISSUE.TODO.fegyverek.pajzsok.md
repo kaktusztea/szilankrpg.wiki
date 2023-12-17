@@ -93,25 +93,26 @@ Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 
 ---
 ## Hárítófegyverek
+`TODO_HARC_#27.`
 
 Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
 
 - Alkarvédő
-	- közelharci fegyverek ellen +10 VÉ, egykezes, pengefegyverek ellen +5 VÉ. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
     
 - Köpeny
-	- ⭕TODO
+  - ⭕TODO
     
 - Csatakesztyű
-	- ⭕TODO
+  - ⭕TODO
     
 - Tonfa
-	- értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-	- spec: ⭕TODO
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
     
 - Fejvadászkard
-	- értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-	- spec: ⭕TODO
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
 
 ---
 ## Fegyvereken végigmenni
