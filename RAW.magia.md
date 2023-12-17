@@ -430,3 +430,10 @@ Vegyes ötletek.
   - Nem érzelmet ébreszt valami iránt, hanem egy hangulatot idéz elő, természetesen változtatható erősséggel. Ha az célpont ellentétes hangulatban van, akkor nehezebb.
   - Ehhez lehetne követelmény valamilyen alacsonyabb szintű művészet
 
+---
+### Mentálmágia
+
+- Ha emlék olvasás folyik, vagy valamilyen mentál operáció, akkor az érintett emlékek a homlokterébe kerülhetnek az áldozatnak. Hogy mennyire, az a Mentálmágia képzettségpróbától függ. Pontosabban, hogy mennyivel haladja meg a célszámot. Ha rontás történt, akkor erre még nagyobb az esély (majdnem tuti).
+  - ⭕Meghatározni, hogy mekkora erre az esély a különböző próba eredményektől függően⭕
+- Állatokra asztrál- és mentálmágia követelmény
+  - Természetjárás? Idomítás?
