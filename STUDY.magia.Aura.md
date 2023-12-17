@@ -47,6 +47,7 @@ Olyan lenne, mint a statikus pajzs, de nem kell építgetni, viszont változhat 
 Akár csak bizonyos hatásokkal szemben gyengébb/erősebb lehet, stb.
 
 ---
+---
 ## Pszi fortély megmaradjon (?)
 Aura:
 - **képzettség** külön + (szint x 3??)
