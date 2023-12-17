@@ -29,7 +29,7 @@ A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek mag
 
 ### Mágikus tárgyak készítése
 - Auramegkötés: bele kell kötnöm az Aurámból
-- Max. az Aurafejlesztés szintjének megfelelő pontot tudsz megkötni varázstárgyakban
+- Max. az Aurafejlesztés szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
 - szimpatikus viszonyba kerülsz velük
 
 ---
