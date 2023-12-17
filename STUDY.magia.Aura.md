@@ -24,6 +24,7 @@ A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek mag
 **Aurafejlesztés** képzettség milyen bónuszokat adjon kiemelt szinteken?
 - 4: Szellemkéz kiterjesztés
 - 7: Zóna kiterjesztés
+- ??: Aurarejtés/hamisítás
 - stb. ez már a Metamágia teritóriuma
 
 ---
