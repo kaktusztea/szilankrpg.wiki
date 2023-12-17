@@ -53,6 +53,13 @@ Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a
 Varázslás előtt „felhúzza” a manát, így gyorsabban varázsolhat (de csak azt, amit meghatározott..?)\
 Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a felvont mana 1/10-e (??) elszivárog.
 
+Ez nem veszélytelen művelet, pár másodpercig (körig?) tudja csak, utána a mana elszabadul. Kevésbé rossz esetben a mana elillan, a varázsló szempontjából elvész. Rosszabb esetben... 😈 
+
+Csak Mozaikmágus tudja, vagy más mágia-tradíciót tanult is?\
+Az ilyen fókuszt egy magas szintű Metamágus kívülről tudja manipulálni, esetleg fókuszként felhasználni.. Ez is érdekes szituációkhoz vezethet :)
+
+Valamilyen próbadobás kelljen ide is persze.
+
 
 ---
 ### Mágiskola próba szintcsökkentés
