@@ -9,7 +9,7 @@ Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
   - helyszín hangulata
   - együttállás
   - beleélés érzete
-- Mágikus fókuszok, emitterek
+- [Mágikus fókuszok, emitterek](./RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
 - Mágiaérzékelés
 - Saját mágia megszüntetése: bármikor, energia befektetése nélkül
 - Grimoire-ból még amit lehet
