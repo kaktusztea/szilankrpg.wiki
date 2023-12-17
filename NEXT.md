@@ -37,6 +37,8 @@ Gondolatok:
 
 
 ---
+## Progress
+
 Feltölteni a [Fortély progress](./PROGRESS.fortely) oldalt
 - % jelet a az adott fortéky végére egy számmal (hol tart kidolgozottságban)
 - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne:
