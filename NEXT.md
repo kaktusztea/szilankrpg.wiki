@@ -4,9 +4,9 @@
 
 Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvtárban gyűlik az új, már konvertált struktúra.
 
-- [Távolsági harci fegyverek a távharc odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true) doksiból
-
-Vannak eltérések a már migrált táblázattal (Harcrendszer doksiból)❗
+- [Távolsági harci fegyverek a távharc odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/tavolsagi_harc/km100_tavolsagi_harc_v0.4.5.odt?raw=true) doksiból a [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/057_fegyverek.md) oldalra.
+  - Már migrálva vannak a Harcrendszer doksiból
+  - Viszont ott van a Távharc doksiban is és vannak eltérések a már migrált táblázattal (Harcrendszer doksiból)❗
 
 ---
 ## Linkelés
