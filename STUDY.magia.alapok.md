@@ -114,7 +114,7 @@ Mágiaiskolák: átlagos képzettségek
   - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
 - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
 
-# Mágiaismeret
+### Mágiaismeret
 
 Nem, nem hozzuk vissza 🙂
 Ha van Tradíció alacsonyabb szinten, mint 6, akkor 3. szinttől (!) lehet mágiaiskolákat tanulni 1., vagy 2. szinten.\
