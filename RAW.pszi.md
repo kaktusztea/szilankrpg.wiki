@@ -64,7 +64,6 @@ A leírt alkalmazási szintek csak biztos tudásból vehetőek igénybe, nincs l
 
 
 ---
-
 ## Max pszí pont mennyi legyen?
 
 Hozzá kell hangolni a diszciplínák pszí pont igényeihez is!
@@ -76,28 +75,27 @@ b.) TSZ x 4
 z.) Egyes pszi fokok követelménye legyen x pszi pont is?
 
 ---
-
 ## Pszí érzékenység háttér legyen?
 Szerintem ne.
 
+---
+## Összpontosítás képzettség
 
+Azért említjük itt ezt a – látszólag nem ide tartozó – képzettséget, mert bizonyos esetekben kapcsolódik a pszí használattól. Ez a képzettség alapestben nem köthető sem a mágiához, sem a pszíhez. Olyankor van rá szükség, mikor **nem** megszokott körülmények között kell alkalmazni koncentrációt igénylő feladatot. Ez viszont lehet akár varázslás, vagy pszí használat is, de a kötélen egyensúlyozás is ide tartozik, ha közben üvöltöznek az illető fülébe, vagy lőnek rá.
 
 ---
-
 ## Pajzsok
 
  - "Pszí Pajzs" = régi "Dinamikus pajzs"
   → ezt lehet módosítgatni, de csak 1 támadást fogjon fel..? (D20 jó ötlete) Illetve gyengüljön a próbálkozásnál.
 
 ---
-
 ## Mágiatagadás fortély/háttér
 
 - ME pontokat lehessen venni!! KP-ért.
 - Ha van fizikai ellenállás, akkor a bosz.mesteri betegségmágia ellen jobban lehet védekezni. Bár... ez talán pont jó..
 
 ---
-
 ## Tiszta elme
 
 (UTK diszciplína).
@@ -105,7 +103,6 @@ Kevés Pp → rövid ideig nagy ME (kell ez...?)
 
 
 --- 
-
 ## Diszciplína: Radar
 
 - Új diszciplína (csak varázslóknak?)
@@ -113,14 +110,12 @@ Kevés Pp → rövid ideig nagy ME (kell ez...?)
 - Magas szinten már a helyét is be tudja egyre pontosabban
 
 ---
-
 ## Diszciplína: Telepátia-boost
 
 - Telepátia hatótáv növelő (Pl Ascyra ezt használta a "hazatelefonálásra")
 - Megnöveli a lehetséges telepátia hatótávot
 
 ---
-
 ## Diszciplína: Pajzskerülés
 
 (már van ilyen!!! )
@@ -133,7 +128,6 @@ Ne automatice sikeres, hanem valami próbával meg lehessen kerülni a pajzsot. 
 
 ---
 ---
-
 # Új Törvénykönyvből lopott pszí ötletek
 
 ## Tudat és Test útja
@@ -141,13 +135,11 @@ Ne automatice sikeres, hanem valami próbával meg lehessen kerülni a pajzsot. 
 (3.fokú pszínél kell választani. Nekem nem tetszik
 
 ---
-
 ## ME
 
 ME-t adhat még a **mágiatagadás** (szintenként 1-5 pont), a **védőszellem** (szintenként 2-3 pont) és az **isteni kegy** (vallásismerettől függő bónusz)
 
 ---
-
 ## Tudatnyitás
 
 Megjelenik a harmadik szem, Tudatnyitás címén.
@@ -155,13 +147,11 @@ Megjelenik a harmadik szem, Tudatnyitás címén.
 Ez pyarroni 1.fok, és látjuk vele a belső síkokat.
 
 ---
-
 ## Asztrál/mentáltest vizsgálata
 
 Egy lény asztrál- vagy mentáltestét megnézni miért kyr 5.fok? OK, hogy az asztrál/mentálszem több infót ad, de hol van itt a fokozatosság?
 
 ---
-
 ## Godoni út 3 diszc-val jelentkezik
 
     1. egyszerű managyűjtés
