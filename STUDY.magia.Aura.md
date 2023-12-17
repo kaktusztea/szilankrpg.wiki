@@ -4,7 +4,7 @@
 - Codex Grimoire elolvasása előtte
 ```
 
-### MODELL-A
+## MODELL-A
 ```
 Aura = szint  x  (3 + Aurafejlesztés képzettség)
 
@@ -27,8 +27,13 @@ A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek mag
 - ??: Aurarejtés/hamisítás
 - stb. ez már a Metamágia teritóriuma
 
+### Mágikus tárgyak készítése
+- Auramegkötés: bele kell kötnöm az Aurámból
+- Max. az Aurafejlesztés szintjének megfelelő pontot tudsz megkötni varázstárgyakban
+- szimpatikus viszonyba kerülsz velük
+
 ---
-### MODELL-B
+## MODELL-B
 
 Aura = Szint x (3 + Mágiaiskolák szintjeinek összege)?
 - Összpontosítás képzettség is bejátsszon??
