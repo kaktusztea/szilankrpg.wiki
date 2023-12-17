@@ -8,7 +8,6 @@ Jelenleg épp az odt-ből markdownba konvertálás történik. Az "md" alkönyvt
 <br />
 
 - Minden főfejezet legelejére link az ISSUE/TODO oldalra és a nyitó (start.md) oldalra.
-- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) oldalon "x %" formában utánuk írni egyenként az elkészültségi állapotukat, illetve annyi ⭕ jelet, amennyi nyitott kérdés van bennük.
 - [Harcrendszer](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/05_km100_harcrendszer/km100_harc_1.5.4.odt?raw=true) doksi migrálás folytatása. Itt tartok: 1.3 Fegyverek (Harcrendszer doksiból). Hátra van még:
   - Fegyverek
   - Pajzsok, Hárítófegyverek
@@ -36,9 +35,11 @@ Gondolatok:
 ---
 ## Progress
 
-Feltölteni a [Fortély progress](./PROGRESS.fortely) oldalt
-- % jelet a az adott fortéky végére egy számmal (hol tart kidolgozottságban)
-- annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne:
+- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) oldalon "x %" formában utánuk írni egyenként az elkészültségi állapotukat, illetve annyi ⭕ jelet, amennyi nyitott kérdés van bennük.
+
+- Feltölteni a [Fortély progress](./PROGRESS.fortely) oldalt
+  - % jelet a az adott fortéky végére egy számmal (hol tart kidolgozottságban)
+  - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne:
 
 ---
 ## odt doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
