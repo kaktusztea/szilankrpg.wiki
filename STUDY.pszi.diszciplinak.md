@@ -183,59 +183,57 @@ TODO
 | 9 -  |     |
 | 12 - |     |
 | 15 - |     |
+
 - Leírás: A Dinamikus pajzsok szintén az elme külső behatásoktól való védelmét hivatottak megvalósítani. Az asztrális dinamikus pajzs értelemszerűen az asztrálsíkon, míg a mentálpajzs a mentálsíkon véd. A pajzsok Erőssége hozzáadható az asztrális, illetve a mentális mágiaellenálláshoz.\
 A dinamikus pajzs fenntartása enyhe összpontosítást igényel és csak éber állapotban alkalmazható. Ha az alkalmazó dinamikus pajzsot épít, akkor az arra fordított Ψ pontok ideiglenesen a pajzsban tárolódnak, így csökken az aktuális max Ψp mennyiség.
 
+---
+## Szellemnyelv
+- Iskola: Kommunikáció 
+- Követelménye:
+- Ψp:  TODO
+- Időtartam: TODO
+- Hatótáv: TODO
+- Korlátozások, hátrányos helyzet: 
+  - Távolság: 
+    - ⭕Sima alkalmazás: (képzettség szint) x mérföld (vagy 100m?)⭕
+    - ⭕Meditációban: (képzettség szint) x 100 mérföld?⭕
+    - ⭕Látni kell a partnert, vagy nem? Ha nem, akkor mi legyen a "jól ismerem", akkor tudok neki üzenni fél-szabállyal?⭕\
+     ⭕Ez szerintem soha nem működött jól.   ; Legyen több pszí pont?  ; Kinek lehessen üzenni látatlanul?⭕
+- Bónusz: (pl. egy képzettség X.szintje után kevesebb Pp, vagy spéci módon használhatja)
+- Külön Fortély: nem
+- Kapcsolódó pszí-fortélyok: Tudati háló, Lehallgatás
+- Alkalmazási szintjei:
 
+| Szint|     |
+| ---- | --- |
+| 3 -  | xyz |
+| 6 -  |     |
+| 9 -  |     |
+| 12 - |     |
+| 15 - |     |
 
+---
+⭕TODO: Kidolgozni a többi diszciplínát is!⭕
 
+---
+## Template
+- Iskola: 
+- Követelménye:
+- Ψp: 
+- Időtartam: 
+- Hatótáv: 
+- Korlátozások, hátrányos helyzet: 
+- Bónusz: (pl. egy képzettség X.szintje után kevesebb Pp, vagy spéci módon használhatja)
+- Külön Fortély: (igen/nem)
+- Alkalmazási szintjei:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+| Szint|     |
+| ---- | --- |
+| 3 -  | xyz |
+| 6 -  |     |
+| 9 -  |     |
+| 12 - |     |
+| 15 - |     |
 
 
