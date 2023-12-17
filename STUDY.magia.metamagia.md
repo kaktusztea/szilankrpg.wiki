@@ -4,7 +4,12 @@ Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
 ## TODO
 
 - Összhangok!!!
-- Aurarejtés/hamisítás: ez menjen az Aurafejlesztés képzettség alá
+  - Varázslat célja
+  - Pillanatnyi hangulat
+  - helyszín hangulata
+  - együttállás
+  - beleélés érzete
+- Mágikus fókuszok, emitterek
 - Mágiaérzékelés
 - Saját mágia megszüntetése: bármikor, energia befektetése nélkül
 - Grimoire-ból még amit lehet
