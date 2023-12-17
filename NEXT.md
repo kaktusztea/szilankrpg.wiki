@@ -45,7 +45,7 @@ Gondolatok:
   - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne:
 
 ---
-## odt doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
+## md doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
 
 Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
 
