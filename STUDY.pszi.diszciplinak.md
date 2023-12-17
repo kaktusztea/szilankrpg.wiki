@@ -214,6 +214,64 @@ A dinamikus pajzs fenntartása enyhe összpontosítást igényel és csak éber 
 | 15 - |     |
 
 ---
+### Regenerálódó elme
+- A karakternek gyorsabban regenerálódnak a pszi pontjai. (dupla sebesség).
+- Többször is felvehető!
+- Kell ez? A iskolától függően most is más már a visszarérés üteme.
+- ⭕Követelmény: TODO⭕
+
+---
+### Védelem regenerálása
+- ⭕Külön felvehető pszi-fortély legyen? (Inkább ne, mert aki nem veszi fel, az nagy hátrányba kerül)⭕
+- ⭕Legyen nagy pontigénye (1VÉ=3 Pszi pont)⭕
+- Követelmény: ⭕TODO⭕
+
+---
+### Testhő változtatás
+Ez a Slan technika kiszivárgott az „alsóbb” iskolákba, így külön Fortélyként megtanulható  egyszerű Pszí diszciplínaként is a Testkontroll diszciplína alatt.
+
+- Követelmény: ⭕TODO⭕
+
+---
+### Tetszhalál
+
+Ez a Slan technika kiszivárgott az „alsóbb” tradíciókba, így külön Fortélyként megtanulható  egyszerű Pszí diszciplínaként is a Testkontroll diszciplína alatt.
+- Követelmény: 
+
+---
+### Zárt elme
+
+Képes az elmefürkészést becsapni. Fejvadászok, orvgyilkosok kedvelt diszciplínája.
+
+⭕Kidolgozni⭕
+
+---
+### Abszolút látás
+
+⭕TODO: Leírni.⭕
+- Követelmény: Pszí-Harmadik szem iskola: ⭕6.szint⭕
+
+---
+### Tudati háló 
+
+Olyan, mint a Pszí-mesteres haonwelli a novellában (sequaidon háló-szerűség)).
+- Követelmény: 
+  - Pszí-Kommunikáció iskola – 12.szint
+  - Összpontosítás - 12. szint
+
+Pszí pont igény: Z + N x (háló tagok száma)
+
+---
+### Lehallgatás
+
+Le lehet hallgatni pszí kommunikációt.
+
+Kérdéses: hatótáv, pszí pont igény, stb (TODO)
+
+- Követelmény: 
+  - Összpontosítás - 9. szint
+
+---
 ⭕TODO: Kidolgozni a többi diszciplínát is!⭕
 
 ---
