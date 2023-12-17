@@ -1,5 +1,6 @@
 ## Pajzsok, Pajzshasználat
 
+- [ISSUE/TODO: Fegyverek, pajzsok](./ISSUE.TODO.fegyverek.pajzsok)
 - [Pajzshasználat fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/pajzshasznalat.md)
 
 |**Pajzs**|**SP**|**Átütés**|**Pengehossz**|**KÉ**|**TÉ**|**VÉ**|**Sebesség**|**Speciális**|
