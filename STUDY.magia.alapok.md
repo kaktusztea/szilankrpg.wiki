@@ -156,7 +156,7 @@ Mágiaiskolák: átlagos képzettségek
 
 Nem, nem hozzuk vissza 🙂
 Ha van Tradíció alacsonyabb szinten, mint 6, akkor 3. szinttől (!) lehet mágiaiskolákat tanulni 1., vagy 2. szinten.\
-Ez csak elméleti nagyon alaptudás.
+Ez csak nagyon elméleti alaptudás.
 
 ### Mana
 Nem lesz manapont, mindent nehézség szintekkel kontrollálunk és skálázunk (nagy tűzgolyó: nagyobb nehezség)
