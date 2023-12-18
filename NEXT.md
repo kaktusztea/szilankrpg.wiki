@@ -7,6 +7,13 @@
   - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne
 
 ---
+## md doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
+
+Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
+
+Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
+
+---
 ## Lovasharc kidolgozása
 
 Lásd a [STUDY](./STUDY.lovasharc) oldalát.
@@ -26,13 +33,6 @@ Gondolatok:
 ## Szándékos kitérés lövés elől
 
 → [táblázat hangolása](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
-
----
-## md doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
-
-Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
-
-Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
 
 ---
 ## Fortély tápkategóriák
