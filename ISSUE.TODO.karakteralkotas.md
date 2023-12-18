@@ -1,5 +1,16 @@
 # ISSUES
 
+## Bevezető szöveg
+
+https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
+
+
+---
+## Tulajdonségok +5-ös extrái, linkek
+
+- [Tulajdonságok leírásánál](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#er%C5%91)
+
+---
 ## Fajok érzékei
 
 A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
