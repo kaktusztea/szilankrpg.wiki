@@ -232,10 +232,14 @@ Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://githu
 
 ⭕TODO
 
+- [link](https://github.com/kaktusztea/km100/blob/master/md/055_01_02_harci_helyzetek.md)
+
 ---
 ### A védekező takarásban
 
 ⭕TODO
+
+- [link](https://github.com/kaktusztea/km100/blob/master/md/055_01_02_harci_helyzetek.md)
 
 ---
 ### Lóról leesés
