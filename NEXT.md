@@ -45,26 +45,11 @@ Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nin
 Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
 
 ---
-## Merre tovább a képzettségrendszer struktúrálással?
+## Fortély tápkategóriák
 
-- ❗Az egyes képzettségek md oldalát kidolgozni egyenként.❗
-
-- Az egyes képzettség-kategóriákhoz (harci, világi, stb.) külön intro oldalt írni. Van ennek értelme egyáltalán?\
-Példa: 022_01_harci_kepzettsegek_intro.md
-
----
-
-## Fortélyok
-- Kevesebb kategória (vagy több kategória egy doksiban)?
-  - Karmák, Háttér fortélyok
-  - Általános, Alvilági, Fizikai fortélyok (legyen csak mint "Általános"?)
-  - Harci fortélyok, Íjász/hajítás fortélyok, Lovas fortélyok
-  - Mágikus fortélyok
-  - Titkos fortélyok
-- migrálni a fortély doksit md formátumba (folyamatban)
 - [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/archive/odt.dok/03_km100_fortelyok/tap_kategorizalas) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. ([STUDY: Táp kategóriák](./STUDY.Fortelyok.Tap.kategoriai))
-  - Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
-  - [STUDY: Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
+- Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
+- [STUDY: Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
 
 ---
 ## Konvertálás utáni fontos lépések
