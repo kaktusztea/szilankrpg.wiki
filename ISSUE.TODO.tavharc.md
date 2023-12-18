@@ -39,6 +39,13 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 Eltalálhat mást! Tömeg % dobás. Legyen?
 
 ---
+## Szorzó - Mozgás módosító
+
+Lassú, egyenletes alá tartozzanak ezek is?
+- Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕
+- (Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕
+
+---
 ---
 # TODO
 
@@ -68,3 +75,14 @@ Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből 
 ---
 ## Mágia célzása
 → [STUDY: Mágia célzása](./STUDY.magia.celzasa)
+
+---
+## Íjászat és Lövészet félképzetlen kapcsolatban vannak egymással.
+
+Kifejteni [itt](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#t%C3%A1vols%C3%A1gi-harcmodor-k%C3%A9pzetts%C3%A9gek).
+
+---
+## Szorzó Méret
+
+[Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
+
