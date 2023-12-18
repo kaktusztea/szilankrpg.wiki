@@ -8,6 +8,7 @@ Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://gith
 ## TODO
 - Kivasalni a nyitott, megjelölt részeket (hiányzó SFÉ, MGT, lenti TODO szekció, stb.)
 - 1 MGT → -1/5 mozgást igénylő képzettségpróbákra
+- 1:1-ben levonódik a Gyorsaságból (??) vagy csak 1/2??
 - Fáradás, kimerültség full vértben
   - X idő után VÉ csökkenés (vagy Kábulat sebesülés?), vagy általános harcérték csökkenés\
 Fontos, mert a vértekben sokkal gyorsabban kifárad az ember!!!
