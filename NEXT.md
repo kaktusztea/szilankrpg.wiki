@@ -1,14 +1,8 @@
 # Következő lépések a fejlesztésben
 
-## md doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
+## Linkek készítése
 
-Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
-
-Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
-
----
-## Konvertálás utáni fontos lépések
-
+- ⭕link⭕ helyeken megcsinálni
 - A 🗡️ karakterrel jelölt elemek általában linkek lehetnek az adott harci helyzetre, taktikára, manőverre, fortélyra. Megcsinálni ezeket a linkeket.
 
 ---
