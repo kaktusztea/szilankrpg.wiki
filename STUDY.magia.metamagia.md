@@ -1,5 +1,5 @@
 
-Azonos a Mágiatradíció (Átfogó) képzettség szintjével.
+Azonos a Mágiatradíció (Átfogó) képzettség szintjével ([Mágia szerkezeti alapok - MODELL-B](./STUDY.magia.alapok#modell-b)).
 
 ## TODO
 
