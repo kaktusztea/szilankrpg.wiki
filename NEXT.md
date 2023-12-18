@@ -1,12 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Progress oldal
-
-- Fortély oldalak
-  - % jelet a az adott fortély végére egy számmal (hol tart kidolgozottságban)
-  - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne
-
----
 ## md doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
 
 Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nincs rá ISSUE, akkor csinálni egyet.
