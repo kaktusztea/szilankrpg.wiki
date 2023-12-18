@@ -389,3 +389,9 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
   - "Ha levédi a páncél az SP-t, akkor nincs VÉ csökkenés, míg ha nincs sebzés, akkor van... Erre kitalálni valami nem bonyolított megoldást."
 - [Élőholtak VÉ regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#%C3%A9l%C5%91holtak-sebz%C3%A9se)
 - [Védő érték regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
+
+---
+### Belharci szituáció
+
+Tisztázni a kérdéses részeket ([link](https://github.com/kaktusztea/km100/blob/master/md/055_02_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3))
+
