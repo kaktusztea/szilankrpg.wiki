@@ -244,6 +244,12 @@ Ide, vagy ne ide?\
 ⭕TODO
 
 ---
+### Megrendült
+
+- [Milyen értékek legyenek?](https://github.com/kaktusztea/km100/blob/master/md/055_01_02_harci_helyzetek.md#megrend%C3%BClt)
+ - Az oldal tetején levő táblázatban ott van
+
+---
 ### Mögékerülés
 
 ```diff
