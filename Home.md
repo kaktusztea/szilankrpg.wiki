@@ -28,11 +28,11 @@
 ---
 ## Fortélyok, Képzettségek - progress
 
-[Karmák](031_karmak.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Háttér fortélyok](032_hatter_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Általános, alvilági és fizikai fortélyok](033_altalanos_fortelyok.md)
+- [Karmák](031_karmak.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Háttér fortélyok](032_hatter_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Általános, alvilági és fizikai fortélyok](033_altalanos_fortelyok.md)
 
-[Harci, távharc és lovas fortélyok](034_harci_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Titkos fortélyok](035_titkos_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Misztikus fortélyok](036_misztikus_fortelyok.md) 
+- [Harci, távharc és lovas fortélyok](034_harci_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Titkos fortélyok](035_titkos_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Misztikus fortélyok](036_misztikus_fortelyok.md) 
 
-[Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md)
+- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md)
 
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
