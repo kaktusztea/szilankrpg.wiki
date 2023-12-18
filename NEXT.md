@@ -2,8 +2,6 @@
 
 ## Progress oldal
 
-- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) oldalon "x %" formában utánuk írni egyenként az elkészültségi állapotukat, illetve annyi ⭕ jelet, amennyi nyitott kérdés van bennük.
-
 - Fortély oldalak
   - % jelet a az adott fortély végére egy számmal (hol tart kidolgozottságban)
   - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne
