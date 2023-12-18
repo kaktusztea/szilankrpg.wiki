@@ -1,5 +1,10 @@
 # ISSUE
 
+## Külső linkek mindegyik oldalon
+
+Jelölése: ⭕link⭕
+
+---
 ## HM
 
 Harcérték Módosító (HM) fejezet / HM korlát alfejezet:
@@ -326,4 +331,31 @@ Nem mindegy, hogy a harc során kifáradt küzdő mennyi idő múlva nyeri vissz
 Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő Értékéhez visszatér +10 pont. (a siker hatása a szervezetre + heroizmus).
 ⭕Ide kitalálni valamit a goblin-mészárlással VÉ-visszanyerést folytató idióták ellen..⭕
 
+---
+## Külső linkek
+
+- https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#fejbe-v%C3%A1g%C3%A1s
+
+---
+## Kábulat ÉP alkalmazás példa - akutalizálni
+
+[link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
+
+---
+## Fájdalomtűrés harc közben
+
+- [Harcos elme fortély hatása](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#f%C3%A1jdalomt%C5%B1r%C3%A9s-harc-k%C3%B6zben)
+
+---
+## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
+
+- [link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
+- [link2](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#harci-láz)
+
+---
+### Harcértékek elemei oldal
+
+- [Harci Tulajdonságok](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harci-tulajdons%C3%A1gok) link
+- [Harcmodor képzettségek](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek)
+  - "Közelharc: közelharci ⭕**(legfeljebb 0,5 penge hosszú)**⭕ fegyverek"
 
