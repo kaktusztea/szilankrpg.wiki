@@ -125,3 +125,13 @@ Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
 ## Antissjárás fortély
 
 FElülvizsgálni majd ha a mágiával foglalkozunk.
+
+---
+## Karmák
+
+Vannak [hiányos karma-fortélyok](https://github.com/kaktusztea/km100/blob/master/md/031_karmak.md)
+- Bajnok
+- Alkoholista
+- Gyilkos
+- Összhang
+- Mágikus karma
