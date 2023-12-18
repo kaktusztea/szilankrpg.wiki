@@ -37,9 +37,9 @@
 ---
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
+- [Lovasharc](./STUDY.lovasharc)
 - [Vértek, páncélok](./STUDY.vertek.pancelok)
 - [Pajzsok, pajzshasználat](./STUDY.pajzsok.pajzshasznalat)
-- [Lovasharc](./STUDY.lovasharc)
 - [Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
 - [Mágia célzása](./STUDY.magia.celzasa)
 - [Harci alakzatok](./STUDY.harci.alakzatok)
