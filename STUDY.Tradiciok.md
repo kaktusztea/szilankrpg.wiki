@@ -54,6 +54,8 @@ Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP
 ---
 # MODELL - B
 
+- Lásd: [Mágia szerkezeti alapok - MODELL B](./STUDY.magia.alapok#modell-b)
+
 - Tradíciók mégis (átfogó) képzettségek legyenek?
 - Gyakorlatilag az adott tradíció Metamágia képettség legyen (mint CX-ben?)
 
