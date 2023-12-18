@@ -158,10 +158,14 @@ Nem, nem hozzuk vissza 🙂
 Ha van Tradíció alacsonyabb szinten, mint 6, akkor 3. szinttől (!) lehet mágiaiskolákat tanulni 1., vagy 2. szinten.\
 Ez csak nagyon elméleti alaptudás.
 
-### Mana
+### Mana, Erősítés
 Nem lesz manapont, mindent nehézség szintekkel kontrollálunk és skálázunk (nagy tűzgolyó: nagyobb nehezség)
+- Ötlet: 2x legyen próba
+  - 1. próba: nehézségre
+  - 2. próba: erősségre (lehet, hogy csak biztos tudásból és akkor nem kell próba sem). A varázslat "akarata" a támadó aktuális Aura értéke, NEM az Erősség. Lehet, hogy kéne egy másik elnevezés az "Erősség" helyett.
 
-### TODO: Varászlatok
+
+### TODO: Varázslatok
 Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
 
 
