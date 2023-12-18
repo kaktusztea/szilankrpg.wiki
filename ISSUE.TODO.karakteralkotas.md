@@ -4,11 +4,17 @@
 
 https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
 
+---
+## Külső linkek
+
+Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
+
 
 ---
-## Tulajdonségok +5-ös extrái, linkek
+## Tulajdonségok +5-ös extrái
 
 - [Tulajdonságok leírásánál](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#er%C5%91)
+
 
 ---
 ## Fajok érzékei
