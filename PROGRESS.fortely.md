@@ -1,1 +1,0 @@
-Fortély lista ide. Mindegyik mellé egy progress %.
