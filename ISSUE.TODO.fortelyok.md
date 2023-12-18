@@ -135,3 +135,9 @@ Vannak [hiányos karma-fortélyok](https://github.com/kaktusztea/km100/blob/mast
 - Gyilkos
 - Összhang
 - Mágikus karma
+
+---
+## Faj-Hátterek
+
+- Érzék-Fortélyokra a linkeket megcsinálni ([link](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#faj-h%C3%A1tterek)
+- [Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#kh%C3%A1l) fortély (Khál) kidolgozása
