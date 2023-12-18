@@ -19,7 +19,7 @@
 
 - [Harcrendszer](./ISSUE.TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.TODO.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./ISSUE.TODO.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.TODO.vertek.pancelok)
 
--  [Tradíciók](./ISSUE.TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./ISSUE.TODO.magia) &nbsp; - &nbsp; [Pszí](./ISSUE.TODO.pszi) &nbsp; - &nbsp; [Slan](./ISSUE.TODO.slan)⛔
+-  [Tradíciók](./ISSUE.TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./ISSUE.TODO.magia)⛔&nbsp; - &nbsp; [Pszí](./ISSUE.TODO.pszi)⛔&nbsp; - &nbsp; [Slan](./ISSUE.TODO.slan)⛔
 
 - [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)
 
