@@ -6,6 +6,12 @@ Végigmenni az összes doksin, megnézni a pirossal jelölt részeket és ha nin
 
 Ha már migrálva van a doksi, akkor nem kell számot adni neki, elég egy link az ISSUE oldalon az anchor linkkel.
 
+
+---
+## Szándékos kitérés lövés elől
+
+→ [táblázat hangolása](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
+
 ---
 ## Lovasharc kidolgozása
 
@@ -21,11 +27,6 @@ Csinálni 12, 15. szintű karaktereket.
 Gondolatok:
 - 12 előnye: mindennel osztható
 - 15 előnye: a képzettség-skála is 15 fokú
-
----
-## Szándékos kitérés lövés elől
-
-→ [táblázat hangolása](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
 
 ---
 ## Fortély tápkategóriák
