@@ -6,6 +6,15 @@ Minden főfejezet legelejére link az
 - ISSUE/TODO oldalra 
 - nyitó (start.md) oldalra
 
+## Progress oldal
+
+- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) oldalon "x %" formában utánuk írni egyenként az elkészültségi állapotukat, illetve annyi ⭕ jelet, amennyi nyitott kérdés van bennük.
+
+- Feltölteni a [Fortély progress](./PROGRESS.fortely) oldalt
+  - % jelet a az adott fortéky végére egy számmal (hol tart kidolgozottságban)
+  - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne:
+
+
 ---
 ## Lovasharc kidolgozása
 
@@ -26,16 +35,6 @@ Gondolatok:
 ## Szándékos kitérés lövés elől
 
 → [táblázat hangolása](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
-
-
----
-## Progress
-
-- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) oldalon "x %" formában utánuk írni egyenként az elkészültségi állapotukat, illetve annyi ⭕ jelet, amennyi nyitott kérdés van bennük.
-
-- Feltölteni a [Fortély progress](./PROGRESS.fortely) oldalt
-  - % jelet a az adott fortéky végére egy számmal (hol tart kidolgozottságban)
-  - annyi ⭕(TODO) jelet, amennyi nyitott kérdés van benne:
 
 ---
 ## md doksikon végigmenni, a TODO-val jelölt részekből ISSUE/TODO-t csinálni
