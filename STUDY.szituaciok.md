@@ -27,11 +27,14 @@ Hogy megy a KÉ?
 ---
 ## Képzettség és Tulajdonság próbák, ellenpróbák
 
-### Lopakodás vs. Észlelés
+### Lopakodás/rejtőzés vs. Észlelés
+`PROB_KEPZETTSEGEK_#8`
 
 Lásd az Érzékelés, Észlelés [idevágó részét](https://github.com/kaktusztea/km100/blob/master/md/100_erzekeles_eszleles.md#áldozat-háta-mögé-lopakodás).
 
-Mi az alapeset, mikor kellenek módosítók?
+Mik a körülmény módosítók?
+
+Mi az alapeset, mikor kellenek módosítók? Azaz mikor dobnak ellenpróbát a felek módosító nélkül? (Fényes nappal, vagy szürkületben? Tömegben, vagy kihalt utcán? Recsegő avaron, vagy sima talajon?)
 
 ---
 ## Szociális szituációk
