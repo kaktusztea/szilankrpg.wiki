@@ -6,6 +6,11 @@
 - A 🗡️ karakterrel jelölt elemek általában linkek lehetnek az adott harci helyzetre, taktikára, manőverre, fortélyra. Megcsinálni ezeket a linkeket.
 
 ---
+## TODO/ISSUE dedup
+
+Végigmenni rajtuk, a duplikátumokat összevonni.
+
+---
 ## Release
 
 0.4-es release létrehozása.
