@@ -8,10 +8,6 @@
 - Egyes mágiatradíciók Study oldala
 
 ---
-⭕Migrálni odt:
-- [Magasmágia - main odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/magasmagia/km100_magasmagia_v0.0.3.odt?raw=true)
-
----
 ## Input
 
 - [lfg.hu - Mozaikmágia projekt](https://lfg.hu/forum/topic/8245-mozaikmagia-projekt/)
