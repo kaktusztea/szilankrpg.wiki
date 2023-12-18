@@ -1,12 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Linkelés
-
-Minden főfejezet legelejére link az
-- ISSUE/TODO oldalra 
-- nyitó (start.md) oldalra
-
----
 ## Progress oldal
 
 - [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) oldalon "x %" formában utánuk írni egyenként az elkészültségi állapotukat, illetve annyi ⭕ jelet, amennyi nyitott kérdés van bennük.
