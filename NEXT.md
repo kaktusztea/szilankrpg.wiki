@@ -1,10 +1,10 @@
 # Következő lépések a fejlesztésben
 
 ## Linkelés
-- Fortélyok szülőoldalainak organizálása, fortélyok linkelése egyenként VAGY egyesítő scriptet írni
-- Minden főfejezet legelejére link az
-  - ISSUE/TODO oldalra 
-  - nyitó (start.md) oldalra
+
+Minden főfejezet legelejére link az
+- ISSUE/TODO oldalra 
+- nyitó (start.md) oldalra
 
 ---
 ## Lovasharc kidolgozása
