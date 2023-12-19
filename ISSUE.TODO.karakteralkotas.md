@@ -52,8 +52,13 @@ Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni.
 
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
 
----
 
+---
+## Asztrális mágiaellenállás említése Tulajdonságokban
+
+Ha Aura lesz, akkor ezt frissíteni (Önurlaom, Érzékenység)
+
+---
 ## Érzékenység tulajdonság mihez kell
 
 - Intuíció
