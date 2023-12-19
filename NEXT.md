@@ -2,7 +2,6 @@
 
 ## Linkek készítése
 
-- "lásd" helyeken linkeket megcsinálni
 - pont-per linkek javítása
 - A 🗡️ karakterrel jelölt elemek általában linkek lehetnek az adott harci helyzetre, taktikára, manőverre, fortélyra. Megcsinálni ezeket a linkeket.
 
