@@ -199,12 +199,6 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 	- Mi legyen az Erőbónusszal? Hozzáadódjon? Egyéb bónuszok nem adódnak hozzá.
 
 ---
-## Kobratánc fortélyhoz
-
-- max `6 ÉP`-s seb...?
-- `TÉ:+15`, (`VÉ:+10`)
-
----
 ---
 # TODO
 
