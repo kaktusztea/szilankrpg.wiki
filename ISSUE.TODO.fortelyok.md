@@ -8,6 +8,14 @@
 - ⭕**Ötlet_2**:  a halálos harci fortély-kombók ellen: minden fortély adjon valamilyen típusú „karmát” és legyen „karma-limit” típusoktól függően (karakter jellemétől függjön, hol a limit...?)⭕
 
 ---
+## Harc mindhalálig
+
+Legyen?
+
+
+
+
+---
 ## Kaszabolás
 
 Kaland tapasztalat: Nagyon táp!🔴
