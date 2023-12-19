@@ -317,6 +317,8 @@ Kidolgozni a méretek különbözőségét.
 ## Védő Érték regenerálódása, tartós VÉ csökkenés
 `TODO_HARC_#60.`
 
+→ [Védő Érték regenerálódása fejezet](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
+
 🔆Először el kell dönteni, hogy mennyire heroikus/realisztikus világképet akarunk! A pár ÉP-vel tengődő harcos képes legyen-e számottevő harci teljesítményt nyújtani, vagy már egy goblin is könnyen levágja?
 
 ⭕Az egyszerűbb (1 kör nyugi) lesz valszeg, de az edzettséget is bele kéne valahogy venni!⭕
