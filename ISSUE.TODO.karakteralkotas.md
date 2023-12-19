@@ -19,8 +19,6 @@ Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karak
 ---
 ## Fajok érzékei
 
-A Háttér doksi Faj fortélyokhoz belinkelni az egyes érzék-fortélyokat.
-
 - [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md) tápolható
 - [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
 
@@ -93,12 +91,6 @@ Ha Aura lesz, akkor ezt frissíteni (Önurlaom, Érzékenység)
 ---
 ---
 # TODO
-
-## Linkek harci elemekre
-
-A 🗡️-al megjelölt kifejezéseknél link a hivatkozott harci taktikára/helyzetre/manőverre
-
----
 
 ## Nyelvismeretekre nincs felső korlát
 
