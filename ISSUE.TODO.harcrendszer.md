@@ -177,6 +177,8 @@ Alkalmazható legyen Meglepetés szituációban?
 ---
 ## Fárasztás taktika
 
+→ [Fárasztás](./ISSUE.TODO.fortelyok#fort%C3%A9lyok-doksiban-f%C3%A1raszt%C3%A1s-elavult) fortély issue
+
 A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes sebzést a **Harcos elme** fortély?  Vagy csak akkor csökkentse, ha megvan a **Fárasztás** fortély is?
 
 - [Bónuszok?](https://github.com/kaktusztea/km100/blob/master/md/055_02_harci_taktikak.md#%C3%B6sszefoglal%C3%B3)
