@@ -16,11 +16,15 @@ Harcérték Módosító (HM) fejezet / HM korlát alfejezet:
 
 ---
 ## Mesterfegyver fortély bónuszai
+
+→ [lásd a Harcrendszernél](./ISSUE.TODO.harcrendszer#mesterfegyver-fort%C3%A9ly-b%C3%B3nuszai)
+
 ```
 KÉ:+2,  TÉ:+3,  VÉ:+3,  SP:+1
 ```
 
 Jó így, ami fokonkért jár, vagy emeljünk rajta?
+
 
 ---
 ## Védő taktika + manőver táp
