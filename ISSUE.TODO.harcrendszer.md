@@ -189,7 +189,7 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 ## Harci taktikák tisztázása
 
 - Visszafogott csapás / Harc az ellenfél elfogásáért
-
+  - Bónuszt ad: Harci anatómia fortély
 - Mögékerülés, Rávetődés, Nyakba ugrás hátulról
 
 - Csoportos fejezés
@@ -294,12 +294,6 @@ Többen harcolnak egy ellenféllel. A társ hogyan fér hozzá az ellenfélhez, 
 ```
 
 ---
-### Visszafogott csapás / Harc az ellenfél elfogásáért
-
-- ⭕TODO
-- Bónuszt ad: **Harci anatómia** fortély
-
----
 ## Emberméret-módosító fegyveres harcban
 `TODO_HARC_#10.`
 
@@ -320,7 +314,7 @@ Kidolgozni a méretek különbözőségét.
 - A "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
 
 ---
-## **Védő Érték regenerálódása, tartós VÉ csökkenés
+## Védő Érték regenerálódása, tartós VÉ csökkenés
 `TODO_HARC_#60.`
 
 🔆Először el kell dönteni, hogy mennyire heroikus/realisztikus világképet akarunk! A pár ÉP-vel tengődő harcos képes legyen-e számottevő harci teljesítményt nyújtani, vagy már egy goblin is könnyen levágja?
