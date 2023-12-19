@@ -161,8 +161,8 @@ A Harci anatómia erre is adjon valamilyen bónuszt...? Szerintem ne..
 
 - [link](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
 
-Pl. zuhanás, megégés, zúzódás, varázslatok sebzése.\
-Ezeknek is meghatározni sebzést, mint a fegyvereknek (+`x+k20`)?
+Pl. zuhanás, megégés, zúzódás, varázslatok sebzése. Ezeket hogy dobjuk?\
+Ezeknek is meghatározzunk sebzést, mint a fegyvereknek (+`x+k20`)?
 
 ---
 ## Példák sebzésre
@@ -197,12 +197,6 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 - Hátulról leütésnél:
 	- a FT próba nehézsége inkább legyen pont akkora legyen, amekkora az okozott ÉP seb.
 	- Mi legyen az Erőbónusszal? Hozzáadódjon? Egyéb bónuszok nem adódnak hozzá.
-
----
-## Sebződések
-`PROB_HARC_#57`
-
-A fegyver sebzések OK. De mi van a zuhanásos, megégős, stb sebződésekkel? Azt hogy dobjuk?
 
 ---
 ## Kobratánc fortélyhoz
