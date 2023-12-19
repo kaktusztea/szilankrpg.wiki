@@ -2,7 +2,6 @@
 
 ## Linkek készítése
 
-- ⭕link⭕ helyeken megcsinálni
 - "lásd" helyeken linkeket megcsinálni
 - A 🗡️ karakterrel jelölt elemek általában linkek lehetnek az adott harci helyzetre, taktikára, manőverre, fortélyra. Megcsinálni ezeket a linkeket.
 
