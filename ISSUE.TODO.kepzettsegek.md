@@ -15,6 +15,16 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát egy 29-es (ma
 
 Legyen ilyen passzív ismeretet adó képzettség? Pl. jellegzetes szagok, anyagok feismerése (pl. testőr, ételkóstoló számára)?
 
+
+### Mérgek
+
+→ Másodlagos hatása
+→ Hatás időtartama
+→ Fájdalom mértéke (a fájdalmat okozó mérgeknél)
+→ Milyen képzettség és milyen képzettségpróba kell
+  - Mérgezés gyógyításához
+  - Mérgezés felismeréséhez
+
 ---
 
 ## Képzettségpróba
@@ -79,17 +89,6 @@ Kell egy táblázat, hogy melyik melyik képzettséget lehet képzetlenül megpr
 - Nem lehet hatékonyabb a papi gyógyításnál
 
 kidolgozni a Képzettség leírásánál.
-
----
-
-## Mérgek
-
-→ Másodlagos hatás
-→ Hatás időtartama
-→ Fájdalom mértéke (a fájdalmat okozó mérgeknél)
-→ Milyen képzettség és milyen képzettségpróba kell
-  - Mérgezés gyógyításához
-  - Mérgezés felismeréséhez
 
 ---
 ## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
