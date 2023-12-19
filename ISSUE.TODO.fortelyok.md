@@ -1,6 +1,16 @@
 # ISSUE
 
+---
+## Új fortélyok kidolgozása
 
+képzettség-kapcsoltak, kérdés, hogy mennyi kell?
+
+---
+## Háttér "fortélyok"
+
+- Nemesség!!! (ne legyen!! Bár Márk szereti)
+
+---
 ## Harci fortélyok
 
 - ⭕**Ötlet_1**: HM követelményt bevezethetnénk: pl. 30 elköltött HM kell, hogy fel lehessen venni egy bizonyos fortélyt.⭕
@@ -12,18 +22,10 @@
 
 Legyen?
 
-
-
-
 ---
 ## Kaszabolás
 
 Kaland tapasztalat: Nagyon táp!🔴
-
----
-## Mesterfegyver fortély bónuszai
-
-→ [lásd a Harcrendszernél](./ISSUE.TODO.harcrendszer#mesterfegyver-fort%C3%A9ly-b%C3%B3nuszai)
 
 ---
 ## Harci láz
@@ -70,16 +72,6 @@ Legyen külön (fortély)? (Iván)
 ## Távoltartás harci fortély
 
 Ez jelenleg Manőver. Legyen fortély?
-
----
-## Új fortélyok kidolgozása
-
-képzettség-kapcsoltak, kérdés, hogy mennyi kell?
-
----
-## Háttér "fortélyok"
-
-- Nemesség!!! (ne legyen!! Bár Márk szereti)
 
 ---
 ## Fortélyok doksiban Fárasztás elavult
@@ -132,10 +124,10 @@ Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
 ---
 ## Antissjárás fortély
 
-FElülvizsgálni majd ha a mágiával foglalkozunk.
+Felülvizsgálni majd ha a mágiával foglalkozunk.
 
 ---
-## Karmák
+## Karma fortélyok
 
 Vannak [hiányos karma-fortélyok](https://github.com/kaktusztea/km100/blob/master/md/031_karmak.md)
 - Bajnok
@@ -145,7 +137,6 @@ Vannak [hiányos karma-fortélyok](https://github.com/kaktusztea/km100/blob/mast
 - Mágikus karma
 
 ---
-## Faj-Hátterek
+## Háttér - Faj fortélyok
 
-- Érzék-Fortélyokra a linkeket megcsinálni ([link](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#faj-h%C3%A1tterek)
 - [Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#kh%C3%A1l) fortély (Khál) kidolgozása
