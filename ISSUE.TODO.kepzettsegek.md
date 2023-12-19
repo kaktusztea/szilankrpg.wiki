@@ -43,7 +43,7 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 
 ---
 
-## A Csapdák _hatástalanítása_
+## A Csapdák hatástalanítása
 
 Hova tartozzon? Csapdaállítás, vagy Mechanika is jó?
 
