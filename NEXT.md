@@ -1,10 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## TODO/ISSUE dedup
-
-Végigmenni rajtuk, a duplikátumokat összevonni.
-
----
 ## Release
 
 0.4-es release létrehozása.
