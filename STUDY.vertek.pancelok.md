@@ -1,6 +1,6 @@
 # Vértek, Páncélok
 
-## Migrálás véhén
+## Migrálás végén
 
 Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
 
