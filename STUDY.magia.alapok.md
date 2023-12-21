@@ -177,7 +177,7 @@ k3:
 
 `Mágiaiskola + Tulajdonság + k10 = Célszám - 7` → Ájulás, SP sebzés: `k20+0` kritikus hiba. A mágia elszabadul, a varázslat valamilyen bizarr módon visszahat, teljes erősséggel.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 6` → Kábulat SP sebzés: `k20+10`. A varázslat valamilyen bizarr módon visszahat, kb. fele erősségel, esetleg célt vált. KM dönt.
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 6` → Kábulat SP sebzés: `k20+10`. A varázslat valamilyen bizarr módon visszahat, kb. fele erősségel, esetleg célt vált. KM dönt. Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 21 (Nehéz) esetén semmi).
 
 `Mágiaiskola + Tulajdonság + k10 = Célszám - 5` → Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 18 (Nehéz) esetén semmi), Kábulat SP sebzés: `k20+5`
 
