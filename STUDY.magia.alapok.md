@@ -168,10 +168,18 @@ Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, 
 ### Mágiaiskola próba varázsláskor
 `Mágiaiskola + Tulajdonság + 1` = A varázslat célszáma → nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 9` → halálos hiba, a varázshasználó meghal (ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob), "Kalandod itt véget ér", új karaktert kell indítani
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 9` → halálos hiba, a varázshasználó meghal (ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob), "Kalandod itt véget ér", új karaktert kell indítani. A mágia elszabadul.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 1` → a varázslat sikertelen, de nincs semmi mellékhatás
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 8` → katasztrofális hiba, a varázshasználó élet-halál között lebeg (ÉP:0), és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni. A mágia elszabadul.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 8` → katasztrofális hiba, a varázshasználó élet-halál között lebeg, és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 7` → kritikus hiba, a varázshasználó `0 ÉP`-re kerül. A mágia elszabadul
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 7` → kritikus hiba, a varázshasználó `0 ÉP`-re kerül
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 6` → 
+
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 5` → 
+
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 4` → 
+
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 3` → Zavarodottság, 1 kör elvész
+
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 1-2` → a varázslat sikertelen, de nincs semmi mellékhatás
