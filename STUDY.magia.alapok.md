@@ -170,16 +170,16 @@ Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, 
 
 `Mágiaiskola + Tulajdonság + k10 = Célszám - 9` → halálos hiba, a varázshasználó meghal (ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob), "Kalandod itt véget ér", új karaktert kell indítani. A mágia elszabadul.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 8` → katasztrofális hiba, a varázshasználó élet-halál között lebeg (ÉP:0), és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni. A mágia elszabadul.
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 8` → katasztrofális hiba, ájulás, a varázshasználó élet-halál között lebeg (ÉP:0), és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni. A mágia elszabadul.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 7` → kritikus hiba, a varázshasználó `0 ÉP`-re kerül. A mágia elszabadul
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 7` → Ájulás, SP sebzés: `k20+0` kritikus hiba. A mágia elszabadul, a varázslat valamilyen bizarr módon visszahat, teljes erősséggel.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 6` → 
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 6` → Kábulat SP sebzés: `k20+10`. A varázslat valamilyen bizarr módon visszahat, kb. fele erősségel, esetleg célt vált. KM dönt.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 5` → 
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 5` → Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 18 (Nehéz) esetén semmi), Kábulat SP sebzés: `k20+5`
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 4` → 
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 4` → Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 15 (Nehéz) esetén semmi), Kábulat SP sebzés: `k20+0`
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 3` → Zavarodottság, 1 kör elvész
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 3` → Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 12 (Nehéz) esetén semmi)
 
 `Mágiaiskola + Tulajdonság + k10 = Célszám - 1-2` → a varázslat sikertelen, de nincs semmi mellékhatás
