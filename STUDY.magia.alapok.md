@@ -166,9 +166,12 @@ Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, 
 
 
 ### Mágiaiskola próba varázsláskor
+
+k3:
+
 `Mágiaiskola + Tulajdonság + 1` = A varázslat célszáma → nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 9` → halálos hiba, a varázshasználó meghal (ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob), "Kalandod itt véget ér", új karaktert kell indítani. A mágia elszabadul.
+`Mágiaiskola + Tulajdonság + k10 = Célszám - 9` → halálos hiba, a mágia elszabadul, a varázshasználó meghal. Másodlagos hatásokat a KM dönti el. Például: Manaháló roncsolódik (erősség függő, hogy meddig), Térkapu-vihar, Síkkapu-vihar, Démon jelenik meg. "Kalandod itt véget ér", új karaktert kell indítani. Ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob).
 
 `Mágiaiskola + Tulajdonság + k10 = Célszám - 8` → katasztrofális hiba, ájulás, a varázshasználó élet-halál között lebeg (ÉP:0), és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni. A mágia elszabadul.
 
