@@ -1,5 +1,22 @@
 # ISSUE
 
+## Primer és Szekunder képzettségek
+
+a max 3+Szint és max 8+szint ezekre is vonatkozik, vagy csak a Szekunderre a külön KP?
+
+Észlelés és Tradíciók képzettségek kapcsán probléma.
+
+Észlelés:
+- Átlagos
+- Primer képzettség, de jó lenne hagyni a 8+szintre növelést
+- A külön KP-ból NE lehessen növelni (primer miatt ez megvan)
+
+Tradíció:
+- Átfogó
+- Primer képzettség, de kivétel: 8+szint-ig lehessen növelni
+- A külön KP-ból NE lehessen növelni (primer miatt ez megvan)
+
+---
 ## Méregkeverés képzettség
 
 ### Inkonzisztencia
