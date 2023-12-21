@@ -31,5 +31,58 @@ A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, min
 Lásd: Elemi mágia - Formulák - Őselem idézése
 (lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba)
 
-[Kitérés lövés elől](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l): táblázat kibővítve a Mágikus lövedékekkel
+### Általánosságok
+Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésablakkal (tól ig) rendelkeznek, tehát különböző méretű sebzést tudnak alapból és max hordozni.
 
+
+### Formák
+#### Nyíl
+Pontosabb, de kisebb energiát tud átadni.
+- CÉ:15
+- alap sebzés: +0
+- max sebzés: +10
+
+#### Gömb
+Kevésbé pontos, de nagyobb területen tud nagyobb hatást kifejteni
+- CÉ: 7
+- alap sebzés: +5
+- max sebzés: +20 
+
+
+### 1. Mágikus lövedék
+A varázslótól indul, vagy egy szellemkézzel elért pontból.
+- Mágikus célzás kell
+- Hátrány: gyengüljön minden 5 (?) méter után
+- Előny: nem kell kinyúlni auraval
+- Lehet kinyúlva máshonnan, más szögből indítani -- de ez nehezít
+- Ellen Észleléspróba harc közben: Könnyű nehézség
+
+### 2. Egy távoli pontban létrehozott elemi mágia
+- Mágikus célzás kell ehhez is!
+- Az egyes formáknak itt is más-más CÉ-je van
+- Pl. kitörés, fal, stb.
+- Hátrány:
+  - ki kell nyúlni
+  - lassú létrehozás
+  - látszik az auraszál ha nincs leplezve
+- Előny: nem gyengül a távolsággal
+- Ellen Észleléspróba harc közben: Átlagos (?) nehézség
+
+Osztó: alapból 1
+- Nehézség növeléssel lehet növelni 4-ig (vagy fortéllyal, lásd lenn)
+
+
+### Fortélyok
+
+#### Mágikus lövész fortély
+- `1-3.` fok
+- fokonként `1`-el nő az Osztó
+
+#### Mágikus lövedék gyorsítás
+- 1-4. fok
+- fokonként nő a sebessége, nehezebb kitérni előle
+
+
+### Kitérés lövés elől
+
+[Kitérés lövés elől](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l): táblázat kibővítve a Mágikus lövedékekkel
