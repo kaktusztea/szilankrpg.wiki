@@ -79,7 +79,7 @@ Osztó: alapból 1
 - fokonként `1`-el nő az Osztó
 
 #### Mágikus lövedék gyorsítás
-- 2. fok
+- `2.` fok
 - fokonként nő a sebessége, nehezebb kitérni előle
 
 
