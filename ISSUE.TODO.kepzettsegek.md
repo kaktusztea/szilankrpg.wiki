@@ -2,7 +2,8 @@
 
 ## Primer és Szekunder képzettségek
 
-a max 3+Szint és max 8+szint ezekre is vonatkozik, vagy csak a Szekunderre a külön KP?
+- Primer: max 3+Szint
+- Szekunder: max 8+szint, spéci KP-kból
 
 Észlelés és Tradíciók képzettségek kapcsán probléma.
 
