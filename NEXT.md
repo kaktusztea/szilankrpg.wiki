@@ -4,9 +4,9 @@
 
 A szóbeli fejlesztés eredményeit
 
-## Szándékos kitérés lövés elől
+## Mágia célzása
 
-→ [táblázat hangolása](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
+→ befejezni, beírni
 
 ---
 ## Lovasharc kidolgozása
