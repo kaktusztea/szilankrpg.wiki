@@ -129,16 +129,29 @@ Mindenesetre külön mozaik, amit hozzá kell fűzni a varázslathoz.
 
 ### Tradíciók
 - **Átfogó** szekunder képzettség (`szint+8` határig növelhető)
+- Részét képezi a mágiatörténet, mágialegendák, kultúra
 - A **Metamágia** képzettség == **Tradíció** képzettséggel (ingyen)
 - `6.` szintű Tradíciótól (Metamágiától)
-  - lehet elkezdeni varázsolni egyáltalán
-  - ez a feltétele a mágiaiskolák `3.` szintjének is
-- megállhatsz `6.` szinten. Ami feljebb van, azok a metamágia spécijei. Lásd [ott](./STUDY.magia.metamagia).
+  - lehet elkezdeni varázsolni egyáltalán, ez a feltétele a mágiaiskolák `3.` szintjének is
+  - megállhatsz `6.` szinten. Ami feljebb van, azok a metamágia spécijei. Lásd [ott](./STUDY.magia.metamagia).
+  - egyes metamágia formulákat szétszórhatjuk biztos tudás szintek közé
+  - 6. szinten:
+    - Leplezés
+    - Fürkészés
+    - Destrukció
+    - Később a többit magasabb szinten
+
 - Metamágia iskolák tradíciók szerint eltérnek
 - Új Tradíció: Természeti mágia tradíció
   - szellemmágia
   - szellemektől kapott képzettségek
   - idézés, űzés, stb. (Grimoire)
+
+
+
+
+
+
 
 ### Mágiaskolák
 Mágiaiskolák: átlagos képzettségek
