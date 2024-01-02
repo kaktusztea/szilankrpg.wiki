@@ -1,4 +1,4 @@
-## MODELL-A
+## Mágia alapok - MODELL-A
 
 ### Tradíciók
 - **Átfogó** szekunder képzettség (`szint+8` határig növelhető)
