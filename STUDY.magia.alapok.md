@@ -1,3 +1,10 @@
+## Mágia alap modellek
+
+Ezek egymástól független, más-más szellemiségű modellek. Jelenleg az "A" verzió a preferált.
+
+- [MODELL-A](STUDY.magia.modell.a)
+- [MODELL-B](STUDY.magia.modell.b)
+
 ## Migrálni
 
 ⭕[RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá:
@@ -31,11 +38,3 @@ Az alábbi tényezőket kell kitalálni és egymáshoz illeszteni:
 - Mana pont
 - Papi varázslás
 - Metamágia Tradíciónként (vagy legyen egyetemes?)
-
----
-## Mágia alap modellek
-
-Ezek egymástól független, más-más szellemiségű modellek. Jelenleg az "A" verzió a preferált.
-
-- [MODELL-A](STUDY.magia.modell.a)
-- [MODELL-B](STUDY.magia.modell.b)
