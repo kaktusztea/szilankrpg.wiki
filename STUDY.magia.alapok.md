@@ -1,8 +1,6 @@
-```diff
-- Codex Grimoire elolvasása előtte
-```
----
-⭕ Migrálni: [RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá
+## Migrálni
+
+⭕[RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá:
 - Mágia alapok Study oldala (ez az oldal)
 - Metamágia Study oldala
 - Egyes mágiatradíciók Study oldala
@@ -10,6 +8,7 @@
 ---
 ## Input
 
+- Codex Grimoire elolvasása!!
 - [lfg.hu - Mozaikmágia projekt](https://lfg.hu/forum/topic/8245-mozaikmagia-projekt/)
 
 ---
