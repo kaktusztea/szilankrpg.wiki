@@ -8,7 +8,7 @@
   - lehet elkezdeni varázsolni egyáltalán, ez a feltétele a mágiaiskolák `3.` szintjének is
   - megállhatsz `6.` szinten. Ami feljebb van, azok a metamágia spécijei. Lásd [ott](./STUDY.magia.metamagia).
   - egyes metamágia formulákat szétszórhatjuk biztos tudás szintek közé
-  - 6. szinten:
+  - `6.` szinten:
     - Leplezés
     - Fürkészés
     - Destrukció
@@ -53,9 +53,7 @@ Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, 
 
 ### Mágiaiskola próba varázsláskor
 
-k3:
-
-`Mágiaiskola + Tulajdonság + 1` = A varázslat célszáma → nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
+`Mágiaiskola + Tulajdonság + 1` <= A varázslat célszáma → nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
 
 `Mágiaiskola + Tulajdonság + k10 = Célszám - 9` → halálos hiba, a mágia elszabadul, a varázshasználó meghal. Másodlagos hatásokat a KM dönti el. Például: Manaháló roncsolódik (erősség függő, hogy meddig), Térkapu-vihar, Síkkapu-vihar, Démon jelenik meg. "Kalandod itt véget ér", új karaktert kell indítani. Ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob).
 
