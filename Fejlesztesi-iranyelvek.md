@@ -32,7 +32,7 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 
 Minden fejezet legelején pár nagyon sűrű táblázat, ami összefoglalja, amit utána kifejtünk részletesen. Így játék közben nem kell túrni.
 
-Ezeket a táblázatokat aztán a ⭕**Tömör**⭕ doksiba betenni.
+Ezeket a táblázatokat aztán a [Tömör](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_tomor_v6.1.pdf) doksiba betenni.
 
 ---
 
