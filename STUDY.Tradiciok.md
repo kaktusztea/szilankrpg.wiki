@@ -1,4 +1,18 @@
-# MODELL-A
+# MODELL - A
+
+- Lásd: [Mágia szerkezeti alapok - MODELL B](STUDY.magia.modell.a)
+
+- Tradíciók mégis (átfogó) képzettségek legyenek?
+- Gyakorlatilag az adott tradíció Metamágia képettség legyen (mint CX-ben?)
+
+- Egy-egy mágiaiskola szintje nem lehet magasabb mint a tradíció szintje. 
+- Aurafejlesztéssel mi legyen? Jöjjön ingyen a tradícióval (táp), esetleg legyen az is Átlagos..?
+- Szint követelmények.
+
+---
+---
+
+# MODELL-B
 
 ## Tradíciók és Féltradíciók (cél-tradíciók)
 
@@ -49,18 +63,4 @@ A mágia-tradíciók és a mágiaiskolák követelményeivel biztosítható, hog
 Legyenek egyáltalán?
 
 Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP elköltése szintlépéskor nem okoz-e gondot...
-
----
----
-# MODELL - B
-
-- Lásd: [Mágia szerkezeti alapok - MODELL B](./STUDY.magia.alapok#modell-b)
-
-- Tradíciók mégis (átfogó) képzettségek legyenek?
-- Gyakorlatilag az adott tradíció Metamágia képettség legyen (mint CX-ben?)
-
-- Egy-egy mágiaiskola szintje nem lehet magasabb mint a tradíció szintje. 
-- Aurafejlesztéssel mi legyen? Jöjjön ingyen a tradícióval (táp), esetleg legyen az is Átlagos..?
-- Szint követelmények.
-
 
