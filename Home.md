@@ -49,7 +49,8 @@
 <br/>
 
 - [Mágia - szerkezeti alapok](./STUDY.magia.alapok) 🍁 **[RAW mágia ötletek](./RAW.magia)**
-	- [Mágiaiskolák - egyesített modellben](./STUDY.magiaiskolak.egyesitett.modell)
+  - [Mágiaelmélet, alapszabályok - MODELL-A](./STUDY.magia.modell.a)
+  - ([Mágiaelmélet, alapszabályok - MODELL-B](./STUDY.magia.modell.b)) 🍁 [Mágiaiskolák - MODELL-B szerint](./STUDY.magiaiskolak.egyesitett.modell) (egyesített modell)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Fortélyok](./STUDY.magia.fortelyok)
