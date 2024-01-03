@@ -147,10 +147,6 @@ Minél alaposabb, annál manaigényesebb körönként. 1-5?
 Szint == Nehézség??
 
 ---
-## Mágiaismeret
-Nincs, ne is legyen, de 1-3. szintig felvehető mágiaiskola Tradíció nélkül, megfelelő előtörténeti indokkal. Az csak lexikális tudás és nem is fejleszthető tovább.
-
----
 ## Apró varázslatok
 
 Például Boszorkánymesteri mágiában: apró hatások az áldozaton
