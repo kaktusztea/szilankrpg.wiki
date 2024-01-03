@@ -1,6 +1,23 @@
 ## Mágia alapok - MODELL-A
 
+### TODO: Varázslatok⭕
+Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
+
+### Vegyes ötletek
+
+#### Erősség és Komplexitás próbák
+Ötlet: körönként újra kell dobni..?
+
+#### Varázslási módszerek
+⭕ 3-4 (?) fajta módszer a Rítus-Belelélés-Összpontosítás helyett / mellett ⭕
+
+---
+---
+
+## Mágia alapszabályok
+
 ### Tradíciók
+
 - **Átfogó** primer képzettség (`szint+3` határig növelhető)
 - Részét képezi a mágiatörténet, mágialegendák, kultúra
 - A **Metamágia** képzettség == **Tradíció** képzettséggel (ingyen)
@@ -22,52 +39,304 @@
   - idézés, űzés, stb. (Grimoire)
 
 
+---
+### Arkánumok (Mágiaskolák)
 
-
-
-
-
-### Mágiaskolák
-Mágiaiskolák: átlagos képzettségek
+Az Arkánumok (mágiaiskolák) átlagos képzettségek.
 - A mágiaiskolák első `2` szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség `3.` szintjétől alkalmazhatja a mágiatudó!
 - Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
 - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
   - 🔆Kérdés: a megjelent mellékeffekt a varázsló, vagy az áldozat képzeletvilágától függjön?
 - 🔆Egyes mágiaiskolák bizonyos mozaikjai magas nehézségűek legyenek alaperősítésen is. Így egy iskola alacsony szinten való megtanulásával csak annak egyszerűbb formuláit lehet megcsinálni.
 
-### Mágiaismeret
+#### Mágiaismeret
 
-Nem, nem hozzuk vissza 🙂
-Ha van Tradíció alacsonyabb szinten, mint 6, akkor 3. szinttől (!) lehet mágiaiskolákat tanulni 1., vagy 2. szinten.\
-Ez csak nagyon elméleti alaptudás.
+Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudás nyújt.
 
-### Mana, Erősítés
-Nem lesz manapont, mindent nehézség szintekkel kontrollálunk és skálázunk (nagy tűzgolyó: nagyobb nehezség)
-- Ötlet: 2x legyen próba
-  - 1. próba: nehézségre
-  - 2. próba: erősségre (lehet, hogy csak biztos tudásból és akkor nem kell próba sem). A varázslat "akarata" a támadó aktuális Aura értéke, NEM az Erősség. Lehet, hogy kéne egy másik elnevezés az "Erősség" helyett.
+<br />
+
+---
+### Varázslás menete
+
+1. **Auraérintés**, **mágikus akaratok** összemérése (`Aura+k10  vs  Aura +k10`). Ha a támadóé az erősebb, tovább a lentiekkel.
+2. **Komplexitás-próba** minden a varázslatban használt Arkánumra (csak ha nincs meg biztos tudásból). Lásd: Mágia komplexitása. ⭕anchor link⭕
+3. Erősség meghatározása minden minden a varázslatban használt formulára. Ezt lehet majd Fürkészni, Destruálni más mágiatudók által. Az **Időtartam** kitolás is ezt az értéket tolja fel.
+4. **Erősség-próba** minden minden a varázslatban használt Arkánumra (a 3-as pontban meghatározott formula Arkánumára - csak ha nincs meg biztos tudásból). Lásd: Mágia Erőssége. ⭕anchor link⭕
+5. **Mágikus fáradás**:  Arkánum szintek ideiglenes csökkenése (ha a biztos tudás felett van az Erősség)
+
+### Erősség és Komplexitás próbák varázsláskor
+
+`Mágiaiskola + Tulajdonság + 1  <=  A varázslat célszáma`\
+→ nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 9`\
+→ halálos hiba, a mágia elszabadul, a varázshasználó meghal. Másodlagos hatásokat a KM dönti el. Például: Manaháló roncsolódik (erősség függő, hogy meddig), Térkapu-vihar, Síkkapu-vihar, Démon jelenik meg. "Kalandod itt véget ér", új karaktert kell indítani. Ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob).
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 8`\
+→ katasztrofális hiba, ájulás, a varázshasználó élet-halál között lebeg (ÉP:0), és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni. A mágia elszabadul.
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 7`\
+→ Ájulás, SP sebzés: `k20+0` kritikus hiba. A mágia elszabadul, a varázslat valamilyen bizarr módon visszahat, teljes erősséggel.
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 6`\
+→ Kábulat SP sebzés: `k20+10`. A varázslat valamilyen bizarr módon visszahat, kb. fele erősségel, esetleg célt vált. KM dönt. Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 21 (Nehéz) esetén semmi).
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 5`\
+→ Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 18 (Nehéz) esetén semmi), Kábulat SP sebzés: `k20+5`
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 4`\
+→ Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 15 (Nehéz) esetén semmi), Kábulat SP sebzés: `k20+0`
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 3`\
+→ Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 12 (Nehéz) esetén semmi)
+
+`Mágiaiskola + Tulajdonság + k10  =  Célszám - 1-2`\
+→ a varázslat sikertelen, de nincs semmi mellékhatás
+
+<br />
+
+---
+## Alapfogalmak
+
+Most megismerkedünk a fent zanzásított fogalmakkal részleteiben is.
+
+<br/>
+
+### Mágia Akarata
+```
+Varázsló Aura + k10   vs.  Célpont Aura + 10
+```
+A varázsló vagy a mágiát létrehozó mágikus akarat, tárgy, terület **aktuális** Aurája. Ez feszül szembe a célpont Aurájával (ha van). A varázsló aktuális Aurája nyilván alacsonyabb lehet ha kinyúl Szellemkezével, vagy zónában kiterjeszti akaratát.
+
+<br />
+
+---
+### Mágia Erőssége
+
+```
+Arkánum-1 + Tulajdonság + k10  vs.  Formula-1 meghatározott Erőssége
+Arkánum-2 + Tulajdonság + k10  vs.  Formula-2 meghatározott Erőssége
+...
+```
+
+A manafókuszba húzott mágikus energia nagyságát adja meg az Erősség értéke. A hatás nagyságát, a változtatás nagyságától függő, változtató/romboló, stb. erőt befolyásolja, valamint az **Időtartam** kitolást is ennek növelésével lehet elérni.
+
+Az Erősségnek nincs köze a formulák komplexitásához. Lehet egy gyenge (alacsony Erősség), de szofisztikált (magas komplexitású) varázslat is. A varázslatban minden mozaiknak saját Erőssége van és a mágia létrehozója dönti el, hogy ezek mekkora szintűek legyenek. Az Erősség növelésének nem csak romboló varázslatoknál van értelme, pédául ha egy mentálvarázslatot jól felerősítek, nehezebb lesz azt destruálni és a természetes lebomlása is tovább tart.
+
+Amennyiben a játékos nem adja meg az Erősséget, akkor az egyes mozaikok automatikusan
+- ⭕a. 1-es Erősségüek lesznek
+VAGY
+- ⭕b. az adott Arkánumban való jártasság szintjével (max biztos tudás) egyeznek meg
+
+Itt is a mozaikhoz tartozó Arkánumok szintjéhez mérjük a próbát.  Ha biztos tudással megvan, nem kell dobni.  Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: ⭕link⭕Erősség és Komplexitás próbák varázsláskor).
+#### ⚡Példa-1
+Ailtas, a varázslótanonc ismert Arkánumai (mágiaiskola-képzettségek):
+```
+Elemi mágia: 5.szint
+Fénymágia:   4.szint
+```
+  
+**A varázslat**: "Vízes tűzgolyó", azaz tűzgolyó idézése, ami fénymágiával vízgömbnek tűnik.
+Ailtas kicsit több naftát (`8.szint`) tol bele az Elemi mágiából, mint amit biztos kézzel meg tudna tenni - kockáztat.
+
+**Mozaikok:**
+```
+Elemi mágia - Őselem idézése (8. szint)
+  → Erősség: 8 (próba: 5 + Tulajdonság + k10   vs.  célszám: 8)
+Fénymágia   - Mozgó Illúzió (4. szint)
+  → Erősség: 4 (biztos tudásból megvan)
+```
+
+<br/>
+
+#### Időtartam kitolás
+
+A mágia időtartamának kitolása a mágia Erősségét növeli.
+
+🚧Előnye: így nem lehet például egy 15. szintűre Erősített tűzvihart sokáig kitartani.🚧
+
+🚧⭕Probléma: az 5. szintű (Erősségű) tűzvihar időben (+1 perc: +3 szint) kitolva 5+3=8. szintű (Erősségű) lesz. Biztos jó ez? Igazából ez egy 5. Erősségű mágia, csak ki lett tolva a hatóideje ⭕🚧
+
+| **Plusz Időtartam** | **+ Erősség** |
+| -------------------:|:-------------:|
+|           +1 percig |      +3       |
+|          +10 percig |      +6       |
+|            +1 óráig |      +9       |
+|           +10 óráig |      +12      |
+|            +1 hétig |      +15      |
+|          +2 hónapig |      +18      |
+|             +2 évig |      +21      |
+
+⭕TODO: hangolni a táblázatot⭕
+
+#### ⚡Példa-2
+Ugyanez a varázslat, de +1 perccel időben kitolva.
+
+**Mozaikok:**
+
+```
+- Elemi mágia - Őselem idézése (8. szint) + 3 (plusz 1 perc)
+   → Erősség: 11 (próba: 5+k10, célszám: 11)
+- Fénymágia   - Mozgó Illúzió (4. szint)  + 3 (plusz 1 perc)
+   → Erősség: 7  (próba: 4+k10, célszám: 7)
+```
+
+<br />
+
+---
+### Mágia komplexitása
+
+A varázslat bonyolultságát, szofisztikáltságát adja. A használt formuláknak mind külön van Komplexitása, ezek ugyanúgy az Arkánumok szintjeivel kerülnek összevetésre, mint az Erősség esetén. Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: ⭕link⭕Erősség és Komplexitás próbák varázsláskor).
+
+#### ⚡Példa-1
+Maradva az Erősségnél bemutatott példánál:
+
+```
+Elemi mágia - Őselem idézése
+- Alap nehézség                    :  3.szint
+- tűzgolyó forma                   : +0 szint
+- Gyorsan mozog (Mágikus lövedék I): +9 szint
+
+→ komplexitása: 12. szint (próba: 5 + Tulajdonság + k10   vs.  célszám: 12)
+```
+  
+
+```
+Fénymágia - Mozgó Illúzió
+- Alap nehézség      :  3.szint
+- alap alakzat (gömb): +0 szint
+- 2 embernyi méret   : +3 szint
+- gyors mozgatás     : +9 szint
+
+→ komplexitása: 15. szint (próba: 4 + Tulajdonség + k10   vs.  célszám: 15)
+(ez elég kockázatos)
+```
+  
+
+---
+
+### Varázslás utáni kimerülés
+
+Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol, mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.    
+
+🚧Modell alap: varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke ideiglenesen csökken. Ez által az Erősség és Komplexitás próba is nehezedik.🚧
+
+- 🚧modell-a: használt Arkánum szint: 1-5→ 0 csökkenés; 6-10→ 1 csökkenés; 11-15→ 2 csökkenés
+- 🚧modell-b: 1:1 csökken annyival, amelyik szinten használva volt (ez elég kemény)
+- 🚧modell-c: 1/3 annyival csökken, amelyik szinten használva volt (ez jobb, de számolgatós....)
+- 🚧modell-d: ha biztos tudásból megy, akkor 0 csökkenés, felette 1 (2, 3?) csökkenés
+
+  
+---
+---
+### Mágiaelmélet
+
+A mágikus hatások, varázslatok és varázstárgyak Manafókuszként jelennek meg az Erők síkján.  
+Mágikusnak az számít, ami fókuszálja a Manát - ez lehet személy, tárgy, terület is. A fókusz az Erők síkján jelenik meg és árnyékot vet a többi síkra.  
+Amint a fókusz megjelenik, a mágia érzékelhetővé válik.
+
+---
+### Auraérintés, Mágia célpontja
+
+Az Aura az ember (vagy mágikus tárgy, hely) megjelenése az Erők síkján. Egy másik Aura érintését - akár egy fizikai érintést - szinte mindenki képes érzékelni.  
+Varázsolni oda lehet, amit Aurával érint, vagy szükség esetén lefed a mágiatudó. Varázsolni az alábbiakra lehet, meghatározott módon:
+
+1. értelmes lény, mágikus tárgy, vagy szellemmel megszállt tárgy: rájuk közvetlen Auraérintéssel lehet hatni, amennyiben a célpontnak van Aurája. A "rész-egész" elve miatt csak az egész lényre, egyes testrészeire külön nem lehet varázsolni. A lény által viselt ruhákat,felszerelést védi a személyes Aura. Ha a lény fizikai átlakítása a cél ÉS a lény nagyobb egy embernél, akkor ⭕a varázslat Erősségét annyival kell emelni, ahányszor a célpont nagyobb egy ember méreténél⭕
+
+2. emberméretnél kisebb, nem-mágikus alkotott tárgy: elég Aurával érinteni. Az alkotott tárgyakat védi saját Ideájuk. Egy nagyobb tárgyra, annak Ideája és a "rész-egész" elve miatt nem lehet részleteiben varázsolni.
+
+3. emberméretnél nagyobb, nem-mágikus alkotott tárgy: körbe kell vennie a varázsló Aurájával (zónában kiterjesztett Aura). Az alkotott tárgyakat védi saját Ideájuk. ⭕A varázslat Erősségét annyival kell emelni, ahányszor a célpont nagyobb egy ember méreténél⭕
+
+4. természetes képződmény, terület: a varázsló zónában, gömbként kiterjesztett Aurájával mindenre és mindenkire hat, aki a területen van, vagy belép oda a varázslat hatóideje alatt és az - esetleges - célpont-feltételeknek megfelel. Itt nem játszik szerepet a részt-egész fogalma és lehetséges a terület egyes részeire hatni, például a tó egy pár méter átmérőjű részére. Ráadásul a célpont mérete sem emeli a varázslat ⭕Erősségét⭕. A fentiek alól kivételt képeznek a szellemek átal lakott képződmények, amelyek ugyanúgy az 1-es kategóriába számítanak, mint bármely élőlény.  
+    Ha egy természetes tárgy kapcsolatban van egy alkotott tárggyal és egymástól függenek, akkor a magasabb rendű (alkotott) tárgy "megvédelmezi" az alacsonyabbrendűt, így annak egészére is ki kell terjeszteni a mágiát. Például egy sziklafal sárrá változtatása a felette megépített kastély alatt nem lehetséges, mert a kastély idája sérülne a sziklafal megváltoztatásával.
 
 
-### TODO: Varázslatok
-Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
+### Rész-egész
 
+Az Idea, a tárgyak mentális alapelve következtében a tárgyakat nem lehet részleteiben megváltoztatni/tönkretenni. Egy tárgy részeire csak akkor mágikus erővel lehet hatni, amellyel már az egész tárgyat le tudnánk gyűrni. Ha a rész megváltoztatása a nagy egészre is hatással lenne, akkor ez az elv automatikusan életbe lép.
 
-### Mágiaiskola próba varázsláskor
+### Célpont mérete, Embernagyság
 
-`Mágiaiskola + Tulajdonság + 1` <= A varázslat célszáma → nem kell dobni, "at will" varázslás (mert minimum egyet dobna, és azzal is elérné ezt az értéket)
+Ha a célpont fizikai jellemzőit akarjuk megváltoztatni, számít a méret. Az embernagyságnál kisebb tárgyakra sima Szellemkézzel való érintéssel varázsolhatunk. Az ennél nagyobb alkotott tárgyaknál már kiterjesztett Aurát kell alkalmaznunk, ráadásul az Erősség is nő.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 9` → halálos hiba, a mágia elszabadul, a varázshasználó meghal. Másodlagos hatásokat a KM dönti el. Például: Manaháló roncsolódik (erősség függő, hogy meddig), Térkapu-vihar, Síkkapu-vihar, Démon jelenik meg. "Kalandod itt véget ér", új karaktert kell indítani. Ez abban az esetben jön ki, ha csak `10`-es dobás esetén sikerülne a varázslat, de `1`-t dob).
+|                   **Tárgy** | **Arányok**  | **+ Erősség** |
+| ---------------------------:|:------------:|:-------------:|
+|    emberméretű, vagy kisebb |  1 x 1 x 1   |       -       |
+|            ló, ogre, csónak |  2 x 2 x 2   |      +2       |
+|                  kis kunyhó |  3 x 3 x 3   |      +4       |
+|              fogadó szobája |  4 x 4 x 4   |      +6       |
+|                     kis ház |  5 x 5 x 5   |      +8       |
+|                 halászbárka |  6 x 6 x 6   |      +10      |
+|      nagyobb ház, városkapu |  7 x 7 x 7   |      +12      |
+|           kétszintes fogadó |  8 x 8 x 8   |      +14      |
+|     szélmalom, nagyobb hajó |  9 x 9 x 9   |      +16      |
+| torony, gálya, tengeri hajó | 10 x 10 x 10 |      +18      |
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 8` → katasztrofális hiba, ájulás, a varázshasználó élet-halál között lebeg (ÉP:0), és oly mértékben roncsolódik a manateste, hogy elveszíti a varázslás képességét. Külön kaland lesz ezt helyrehozni. A mágia elszabadul.
+⭕TODO: hangolni a táblázatot⭕
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 7` → Ájulás, SP sebzés: `k20+0` kritikus hiba. A mágia elszabadul, a varázslat valamilyen bizarr módon visszahat, teljes erősséggel.
+⭕TODO: Transzmutáció⭕
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 6` → Kábulat SP sebzés: `k20+10`. A varázslat valamilyen bizarr módon visszahat, kb. fele erősségel, esetleg célt vált. KM dönt. Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 21 (Nehéz) esetén semmi).
+<br />
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 5` → Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 18 (Nehéz) esetén semmi), Kábulat SP sebzés: `k20+5`
+---
+### Varázslat hatása, mágiaellenállás
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 4` → Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 15 (Nehéz) esetén semmi), Kábulat SP sebzés: `k20+0`
+Ha egy Aura kapcsolatba kerül egy manafókusszal, akkor az összegyűlt mágia képes kifejteni az Aura tulajdonosára a hatást (ez lehet személy, mágikus tárgy, vagy mágiával átszőtt terület is). A célpont Aurája azonban ellenfeszül a varázslatnak és ha kellően erős, akkor képes a Manát az Erők síkján tartani, így az alsóbb síkokon nem jön létre a mágikus hatás. Az Aura a Negyedik Síkon (Erők Síkja) lakik, ahol a Mana és a manafókuszok is kifejtik hatásukat. Az Aura a lények mágikus akarta és ellenálló ereje.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 3` → Zavarodottság, 1 kör elvész (vagy Összpontosítás próba: 12 (Nehéz) esetén semmi)
+A támadó és védekező mágikus akarat tehát az Erők síkján feszül egymásnak. A védekező ezen Mágiaellenállása "ösztönös", mivel az Aura közvetlenül a Lélek alatt lakozik, a segítő és romboló szándékú mágikus hatásokat képes ösztönösen megkülönböztetni - még a célpont eszméletlen állapotában is. A Mágiaellenállás tehát nem igényel koncentrációt.
 
-`Mágiaiskola + Tulajdonság + k10 = Célszám - 1-2` → a varázslat sikertelen, de nincs semmi mellékhatás
+A mágia mindig az Erők síkján fejti ki hatását, csak ha ott legyűrte a védekező akaratot, akkor hozza létre a célpontban a hatást, amely alsóbb síkokra (Asztrál, Mentál, Fizikai) "árnyékot vetve" ott is megnyilvánul. Tehát közvetlenül az Asztrál, Mentál, Fizikai síkokon nem lehetséges mágikus hatást bejuttatni, azok csak gondolatok, érzelmek, vagy mondjuk egy jó nagy pofon formájában nyilvánulhatnak meg, amelyek nyilvánvalóan nem mágikusak.
+
+<br />
+
+---
+### A Mágia akarata
+
+A varázsló vagy a mágiát létrehozó mágikus akarat aktuális Aurájának ereje. Ez feszül szembe a célpont Aurájával (ha van) és amennyiben meghaladja azt, a mágikus hatás létrejön a kívánt alsóbb síkokon is. Az Akarat értéke független a mágia Erősségétől, vagy Komplexitásától. Az aktuális Aura értéke dinamikusan változhat az Aura kiterjesztéstől, vagy egyéb azt gyengítő/erősítő tényezőktől.
+
+Ha nem mágia, hanem valamilyen magasszintű művészet, szakma által jön létre a mágia, akkor a
+
+```
+Mágia akarata == (Alkotó személy szintje  x  Művészet/Szakma képzettség szintje)
+```
+
+<br />
+
+---
+### Területre ható varázslatok
+
+Az ilyen varázslatok az Erők síkján belengik a területet egészét, mindenkire, aki Aurával rendelkezik - és a varázslat esetleges feltételének megfelel -, arra megbróbálnak befolyást gyakorolni, bejuttatni az Erők síkján a hatást. Amennyiben a Mágiaellenállás sikeres, akkor a célpont Auráján belül nem jön létre a hatás, rajta kívül viszont mindenhol ott lebeg.
+
+⚡Példa: egy területre ható félelemvarázs. Aki belép oda, Mágiaellenállást dob a Varázslat akarata ellen. Ha sikeres, érzékeli a körülötte tomboló félelmet, de őrá nem hat. Ha elvéti a próbát őt is maga alá gyűri a rettegés.
+
+---
+### Mágiaimmunitás
+
+Akinek nincs Aurája, arra nem is hat a mágia, viszont ez szinte mindig démonikus jelenlétet feltételez, aminek árnyoldalai messze túlmutatnak annak előnyein.
+
+---
+### Hatóterület
+
+⭕TODO⭕
+
+---
+### Mágia mozgatása
+
+- Helyhez kötött
+- Követi a varázslót
+- Követi a célpontot
+- Fókuszhoz kötött
+
+Komplexitás szintjét növeli.
+
+⭕TODO⭕
+
+---
+### Formulák kapcsolata
+
+⭕TODO⭕
+
+---
+### Teremtés és Pusztítás misztériuma
+⭕TODO⭕
+
