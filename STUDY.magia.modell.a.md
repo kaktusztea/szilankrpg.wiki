@@ -205,10 +205,10 @@ Elemi mágia - Őselem idézése
 Fénymágia - Mozgó Illúzió
 - Alap nehézség      :  3.szint
 - alap alakzat (gömb): +0 szint
-- 2 embernyi méret   : +3 szint
+- 2 embernyi méret   : +2 szint
 - gyors mozgatás     : +9 szint
 
-→ komplexitása: 15. szint (próba: 4 + Tulajdonség + k10   vs.  célszám: 15)
+→ komplexitása: 15. szint (próba: 4 + Tulajdonség + k10   vs.  célszám: 14)
 (ez elég kockázatos)
 ```
   
