@@ -6,7 +6,7 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
 
 ## Papi gyógyítás
 
-Ezt még ki kell dolgozni.
+⭕Ezt még ki kell dolgozni.⭕
 
 ## Gyógyítás képzettség (Átfogó)
 - szűnjön meg alatta a **Sebgyógyítás** és **Orvoslás**, foglalja magába mindkettőt
