@@ -341,4 +341,3 @@ Komplexitás szintjét növeli.
 ---
 ### Teremtés és Pusztítás misztériuma
 ⭕TODO⭕
-
