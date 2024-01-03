@@ -1,6 +1,6 @@
 # MODELL - A
 
-- Lásd: [Mágia szerkezeti alapok - MODELL B](STUDY.magia.modell.a)
+- Lásd: [Mágia szerkezeti alapok - MODELL-A](STUDY.magia.modell.a)
 
 - Tradíciók mégis (átfogó) képzettségek legyenek?
 - Gyakorlatilag az adott tradíció Metamágia képettség legyen (mint CX-ben?)
