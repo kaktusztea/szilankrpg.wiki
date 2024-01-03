@@ -221,7 +221,7 @@ Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból v
 
 🚧Modell alap: varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke ideiglenesen csökken. Ez által az Erősség és Komplexitás próba is nehezedik.🚧
 
-- 🚧modell-a: használt Arkánum szint: 1-5→ 0 csökkenés; 6-10→ 1 csökkenés; 11-15→ 2 csökkenés
+- 🚧modell-a: használt Arkánum szint: 1-5→ 0 csökkenés;&nbsp; 6-10→ 1 csökkenés;&nbsp; 11-15→ 2 csökkenés
 - 🚧modell-b: 1:1 csökken annyival, amelyik szinten használva volt (ez elég kemény)
 - 🚧modell-c: 1/3 annyival csökken, amelyik szinten használva volt (ez jobb, de számolgatós....)
 - 🚧modell-d: ha biztos tudásból megy, akkor 0 csökkenés, felette 1 (2, 3?) csökkenés
