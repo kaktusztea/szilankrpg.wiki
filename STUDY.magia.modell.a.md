@@ -243,17 +243,19 @@ Varázsolni oda lehet, amit Aurával érint, vagy szükség esetén lefed a mág
 
 1. értelmes lény, mágikus tárgy, vagy szellemmel megszállt tárgy: rájuk közvetlen Auraérintéssel lehet hatni, amennyiben a célpontnak van Aurája. A "rész-egész" elve miatt csak az egész lényre, egyes testrészeire külön nem lehet varázsolni. A lény által viselt ruhákat,felszerelést védi a személyes Aura. Ha a lény fizikai átlakítása a cél ÉS a lény nagyobb egy embernél, akkor a varázslat **Erősségét** kell emelni a [Célpont méret táblázatban](#c%C3%A9lpont-m%C3%A9rete-embernagys%C3%A1g) megadott értékkel.
 
-2. emberméretnél kisebb, nem-mágikus alkotott tárgy: elég Aurával érinteni. Az alkotott tárgyakat védi saját Ideájuk. Egy nagyobb tárgyra, annak Ideája és a "rész-egész" elve miatt nem lehet részleteiben varázsolni.
+2. emberméretnél kisebb, nem-mágikus alkotott tárgy: elég Aurával érinteni. Az alkotott tárgyakat védi saját Ideájuk. Egy nagyobb tárgyra, annak Ideája és a [rész-egész](#r%C3%A9sz-eg%C3%A9sz) elve miatt nem lehet részleteiben varázsolni.
 
-3. emberméretnél nagyobb, nem-mágikus alkotott tárgy: körbe kell vennie a varázsló Aurájával (zónában kiterjesztett Aura). Az alkotott tárgyakat védi saját Ideájuk. ⭕A varázslat Erősségét annyival kell emelni, ahányszor a célpont nagyobb egy ember méreténél⭕
+3. emberméretnél nagyobb, nem-mágikus alkotott tárgy: körbe kell vennie a varázsló Aurájával (zónában kiterjesztett Aura). Az alkotott tárgyakat védi saját Ideájuk. A varázslat **Erősségét** kell emelni a [Célpont méret táblázatban](#c%C3%A9lpont-m%C3%A9rete-embernagys%C3%A1g) megadott értékkel.
 
-4. természetes képződmény, terület: a varázsló zónában, gömbként kiterjesztett Aurájával mindenre és mindenkire hat, aki a területen van, vagy belép oda a varázslat hatóideje alatt és az - esetleges - célpont-feltételeknek megfelel. Itt nem játszik szerepet a részt-egész fogalma és lehetséges a terület egyes részeire hatni, például a tó egy pár méter átmérőjű részére. Ráadásul a célpont mérete sem emeli a varázslat ⭕Erősségét⭕. A fentiek alól kivételt képeznek a szellemek átal lakott képződmények, amelyek ugyanúgy az 1-es kategóriába számítanak, mint bármely élőlény.  
-    Ha egy természetes tárgy kapcsolatban van egy alkotott tárggyal és egymástól függenek, akkor a magasabb rendű (alkotott) tárgy "megvédelmezi" az alacsonyabbrendűt, így annak egészére is ki kell terjeszteni a mágiát. Például egy sziklafal sárrá változtatása a felette megépített kastély alatt nem lehetséges, mert a kastély idája sérülne a sziklafal megváltoztatásával.
+4. természetes képződmény, terület: a varázsló zónában, gömbként kiterjesztett Aurájával mindenre és mindenkire hat, aki a területen van, vagy belép oda a varázslat hatóideje alatt és az - esetleges - célpont-feltételeknek megfelel. Itt nem játszik szerepet a részt-egész fogalma és lehetséges a terület egyes részeire hatni, például a tó egy pár méter átmérőjű részére. Ráadásul a célpont mérete sem emeli a varázslat **Erősségét**. A fentiek alól kivételt képeznek a szellemek átal lakott képződmények, amelyek ugyanúgy az 1-es kategóriába számítanak, mint bármely élőlény.
+
+Ha egy természetes tárgy kapcsolatban van egy alkotott tárggyal és egymástól függenek, akkor a magasabb rendű (alkotott) tárgy "megvédelmezi" az alacsonyabbrendűt, így annak egészére is ki kell terjeszteni a mágiát. Például egy sziklafal sárrá változtatása a felette megépített kastély alatt nem lehetséges, mert a kastély Idája sérülne a sziklafal megváltoztatásával.
 
 
 ### Rész-egész
 
 Az Idea, a tárgyak mentális alapelve következtében a tárgyakat nem lehet részleteiben megváltoztatni/tönkretenni. Egy tárgy részeire csak akkor mágikus erővel lehet hatni, amellyel már az egész tárgyat le tudnánk gyűrni. Ha a rész megváltoztatása a nagy egészre is hatással lenne, akkor ez az elv automatikusan életbe lép.
+
 
 ### Célpont mérete, Embernagyság
 
