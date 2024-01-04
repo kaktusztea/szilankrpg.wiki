@@ -58,7 +58,7 @@ Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mág
 ---
 ### Varázslás menete
 
-1. **Auraérintés**, **mágikus akaratok** összemérése (`Aura+k10  vs  Aura +k10`). Ha a támadóé az erősebb, tovább a lentiekkel.
+1. **Auraérintés**, **mágikus akaratok** összemérése (`Aura+k10  vs  Aura +k10`). Ha a támadóé az erősebb, tovább a lentiekkel. Csak ha a varázsló direkt a célpontra varázsol.
 2. **Komplexitás-próba** minden a varázslatban használt Arkánumra (csak ha nincs meg biztos tudásból). Lásd: [Mágia komplexitása](#m%C3%A1gia-komplexit%C3%A1sa-komplexit%C3%A1s-pr%C3%B3ba).
 3. **Erősség** meghatározása minden minden a varázslatban használt formulára. Ezt lehet majd Fürkészni, Destruálni más mágiatudók által. Az **Időtartam** kitolás is ezt az értéket tolja fel.
 4. **Erősség-próba** minden minden a varázslatban használt Arkánumra (a 3-as pontban meghatározott formula Arkánumára - csak ha nincs meg biztos tudásból). Lásd: [Mágia Erőssége](#m%C3%A1gia-er%C5%91ss%C3%A9ge-er%C5%91ss%C3%A9g-pr%C3%B3ba).
@@ -106,7 +106,7 @@ Most megismerkedünk a fent zanzásított fogalmakkal részleteiben is.
 ```
 Varázsló Aura + k10   vs.  Célpont Aura + 10
 ```
-A varázsló vagy a mágiát létrehozó mágikus akarat, tárgy, terület **aktuális** Aurája. Ez feszül szembe a célpont Aurájával (ha van). A varázsló aktuális Aurája nyilván alacsonyabb lehet ha kinyúl Szellemkezével, vagy zónában kiterjeszti akaratát.
+A varázsló vagy a mágiát létrehozó mágikus akarat, tárgy, terület **aktuális** Aurája. Ez feszül szembe a célpont Aurájával (ha van). A varázsló aktuális Aurája nyilván alacsonyabb lehet ha kinyúl Szellemkezével, vagy Zónában kiterjeszti akaratát.
 
 <br />
 
@@ -121,7 +121,7 @@ Arkánum-2 + Tulajdonság + k10  vs.  Formula-2 meghatározott Erőssége
 
 A manafókuszba húzott mágikus energia nagyságát adja meg az Erősség értéke. A hatás nagyságát, a változtatás nagyságától függő, változtató/romboló, stb. erőt befolyásolja, valamint az **Időtartam** kitolást is ennek növelésével lehet elérni.
 
-Az Erősségnek nincs köze a formulák komplexitásához. Lehet egy gyenge (alacsony Erősség), de szofisztikált (magas komplexitású) varázslat is. A varázslatban minden mozaiknak saját Erőssége van és a mágia létrehozója dönti el, hogy ezek mekkora szintűek legyenek. Az Erősség növelésének nem csak romboló varázslatoknál van értelme, pédául ha egy mentálvarázslatot jól felerősítek, nehezebb lesz azt destruálni és a természetes lebomlása is tovább tart.
+Az Erősségnek nincs köze a formulák komplexitásához. Lehet egy gyenge (alacsony Erősség), de szofisztikált (magas komplexitású) varázslat is. Az egyes formuláknak **nincs alap Erősségük**, amit növelnie kéne a mágiatudónak. A varázslatban minden mozaiknak/formulának saját Erőssége van és a mágia létrehozója dönti el, hogy ezek mekkora szintűek legyenek. Az **Erősség** növelésének nem csak romboló varázslatoknál van értelme, pédául ha egy mentálvarázslatot jól felerősítek, nehezebb lesz azt destruálni és a természetes lebomlása is tovább tart.
 
 Amennyiben a játékos nem adja meg az Erősséget, akkor az egyes mozaikok automatikusan
 - ⭕a. 1-es Erősségüek lesznek
@@ -139,7 +139,7 @@ Fénymágia:   4.szint
 **A varázslat**: "Vízes tűzgolyó", azaz tűzgolyó idézése, ami fénymágiával vízgömbnek tűnik.
 Ailtas kicsit több naftát (`8.szint`) tol bele az Elemi mágiából, mint amit biztos kézzel meg tudna tenni - kockáztat.
 
-**Mozaikok:**
+**Formulák:**
 ```
 Elemi mágia - Őselem idézése (8. szint)
   → Erősség: 8 (próba: 5 + Tulajdonság + k10   vs.  célszám: 8)
@@ -188,33 +188,41 @@ Ugyanez a varázslat, de +1 perccel időben kitolva.
 
 A varázslat bonyolultságát, szofisztikáltságát adja. A használt formuláknak mind külön van Komplexitása, ezek ugyanúgy az Arkánumok szintjeivel kerülnek összevetésre, mint az Erősség esetén. Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: [Erősség és Komplexitás próbák varázsláskor](#er%C5%91ss%C3%A9g-%C3%A9s-komplexit%C3%A1s-pr%C3%B3b%C3%A1k-var%C3%A1zsl%C3%A1skor)). A siker mértéke (mennyivel lett meg) nem számít.
 
-#### ⚡Példa-1
-Maradva az Erősségnél bemutatott példánál:
+A formuláknak mind van meghatározott, alap Komplexitás szintjük, ezt módosíthatják (általában felfelé) annak nehezebb szintjeinek alkalmazása.
 
+#### ⚡Példa-1
+Maradva az Erősségnél bemutatott "Vízes tűzgolyó" példánál:
+
+Ailtas, a varázslótanonc ismert Arkánumai (mágiaiskola-képzettségek):
+```
+Elemi mágia: 5.szint
+Fénymágia:   4.szint
+```
+
+**Formula-1:**
 ```
 Elemi mágia - Őselem idézése
-- Alap nehézség                    :  3.szint
+- Alap komplexitás                 :  3.szint
 - tűzgolyó forma                   : +0 szint
 - Gyorsan mozog (Mágikus lövedék I): +9 szint
 
 → komplexitása: 12. szint (próba: 5 + Tulajdonság + k10   vs.  célszám: 12)
 ```
   
-
+**Formula-2:**
 ```
 Fénymágia - Mozgó Illúzió
-- Alap nehézség      :  3.szint
+- Alap komplexitás   :  3.szint
 - alap alakzat (gömb): +0 szint
 - 2 embernyi méret   : +2 szint
 - gyors mozgatás     : +9 szint
 
-→ komplexitása: 15. szint (próba: 4 + Tulajdonség + k10   vs.  célszám: 14)
+→ komplexitása: 14. szint (próba: 4 + Tulajdonség + k10   vs.  célszám: 14)
 (ez elég kockázatos)
 ```
   
 
 ---
-
 ### Varázslás utáni kimerülés
 
 Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol, mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.    
@@ -251,12 +259,11 @@ Varázsolni oda lehet, amit Aurával érint, vagy szükség esetén lefed a mág
 
 Ha egy természetes tárgy kapcsolatban van egy alkotott tárggyal és egymástól függenek, akkor a magasabb rendű (alkotott) tárgy "megvédelmezi" az alacsonyabbrendűt, így annak egészére is ki kell terjeszteni a mágiát. Például egy sziklafal sárrá változtatása a felette megépített kastély alatt nem lehetséges, mert a kastély Idája sérülne a sziklafal megváltoztatásával.
 
-
-### Rész-egész
+### Rész-egész fogalma
 
 Az Idea, a tárgyak mentális alapelve következtében a tárgyakat nem lehet részleteiben megváltoztatni/tönkretenni. Egy tárgy részeire csak akkor mágikus erővel lehet hatni, amellyel már az egész tárgyat le tudnánk gyűrni. Ha a rész megváltoztatása a nagy egészre is hatással lenne, akkor ez az elv automatikusan életbe lép.
 
-
+---
 ### Célpont mérete, Embernagyság
 
 Ha a célpont fizikai jellemzőit akarjuk megváltoztatni, számít a méret. Az embernagyságnál kisebb tárgyakra sima Szellemkézzel való érintéssel varázsolhatunk. Az ennél nagyobb alkotott tárgyaknál már kiterjesztett Aurát kell alkalmaznunk, ráadásul az Erősség is nő.
