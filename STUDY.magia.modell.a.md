@@ -106,7 +106,7 @@ Most megismerkedünk a fent zanzásított fogalmakkal részleteiben is.
 ```
 Varázsló Aura + k10   vs.  Célpont Aura + 10
 ```
-A varázsló vagy a mágiát létrehozó mágikus akarat, tárgy, terület **aktuális** Aurája. Ez feszül szembe a célpont Aurájával (ha van). A varázsló aktuális Aurája nyilván alacsonyabb lehet ha kinyúl Szellemkezével, vagy Zónában kiterjeszti akaratát.
+A varázsló vagy a mágiát létrehozó mágikus akarat, tárgy, terület **aktuális** Aurája. Ez feszül szembe a célpont Aurájával (ha van). A varázsló aktuális Aurája nyilván alacsonyabb lehet ha kinyúl Szellemkezével, vagy Zónában kiterjeszti akaratát. Amennyiben a varázsló dobott értéke eléri, vagy meghaladja a védekező félét, a mágia átjutott annak védelmén és kifejti rá hatását az alsóbb síkokon.
 
 <br />
 
