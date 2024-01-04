@@ -176,9 +176,9 @@ Ugyanez a varázslat, de +1 perccel időben kitolva.
 
 ```
 - Elemi mágia - Őselem idézése (8. szint) + 3 (plusz 1 perc)
-   → Erősség: 11 (próba: 5+k10, célszám: 11)
+   → Erősség: 11 (próba: 5 + Tulajdonság + k10   vs.  célszám: 11)
 - Fénymágia   - Mozgó Illúzió (4. szint)  + 3 (plusz 1 perc)
-   → Erősség: 7  (próba: 4+k10, célszám: 7)
+   → Erősség: 7  (próba: 4 + Tulajdonság + k10   vs.  célszám: 7)
 ```
 
 <br />
