@@ -25,6 +25,7 @@ Szerintem ne. A Tradíció olyan, mint hogy "beiratkoztál az egytemre".
 
 ### Tradíciók (50 KP)
 
+Mágikus
 - Magasmágia
 - Vulgármágia
 - Ordani (godoni?) Tűzmágia
@@ -32,8 +33,15 @@ Szerintem ne. A Tradíció olyan, mint hogy "beiratkoztál az egytemre".
 - Sámánmágia
 - Ork Énekmondói mágia
 - Rituális mágia
+
+Szakrális
 - Papi mágia
+
+Misztikus
 - Slan
+- Fejvadász
+- Dzsenn tradíció
+
 
 Egyéb (NJK) tradíció ötletek
 - Aquir eredetű
