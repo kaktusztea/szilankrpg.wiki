@@ -45,7 +45,15 @@
 - [Harci alakzatok](./STUDY.harci.alakzatok)
 <br/>
 
+
+- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
+
+<br/>
+
 - [Tradíciók](./STUDY.Tradiciok)
+  - [Slan Tradíció](./STUDY.Slan)
+  - [Fejvadász Tradíció](./STUDY.fejvadasz.tradicio)
+
 <br/>
 
 - [Mágia - szerkezeti alapok](./STUDY.magia.alapok) 🍁 **[RAW mágia ötletek](./RAW.magia)**
@@ -65,11 +73,6 @@
 - [Mágia Tradíció - Rituális](./STUDY.magiatradicio.ritualis)
 - [Mágia Tradíció - Papi mágia](./STUDY.magiatradicio.papimagia)
 
-<br/>
-
-- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
-- [Slan Tradíció](./STUDY.Slan)
-- [Fejvadász Tradíció](./STUDY.fejvadasz.tradicio)
 <br/>
 
 - [Szituációk](./STUDY.szituaciok)
