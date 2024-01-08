@@ -16,9 +16,10 @@ A Slan Pszí alatt marad külön iskolaként talán „Belső út” néven.
 
 ## Slan Tradíció felépítése
 
+Átfogó, primer képzettség, csak 1. szinten vehető fel
+
 Követelmények:
 - előtörténet, iskola, mester
-- Átfogó, primer képzettség, csak 1. szinten vehető fel
 - Pszí általános használat (általános képzettség) iskola megléte - nem lehet alacsonyabb, mint a Tradíció szintje
 - a Tradíció képzettség adja - szintekre szétszórva - az egyes különleges Slan diszciplínákat
 
