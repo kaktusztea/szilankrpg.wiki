@@ -50,7 +50,7 @@ Ezek nem technikák!
 ---
 ## Slan Technikák listája
 
-Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. párnaizmus.
+Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
 
 - Kiáltás (Random ötlet: +5 VÉ csökkentést is okozzon.)
   - Ha Kiáltás diszciplínát alkalmaz a slan, képes lesz puszta kézzel fegyvert törni
