@@ -1,13 +1,40 @@
+Mágia
+- Magasmágia
+- Vulgármágia
+- Ordani (godoni?) Tűzmágia
+- Bárdmágia
+- Sámánmágia
+- Ork Énekmondói mágia
+- Rituális mágia
+
+Szakrális
+- Papi mágia
+
+Misztikus
+- Slan
+- Fejvadász
+- Dzsenn tradíció
+- Amund Tradíció
+
+Egyéb (NJK) tradíciók
+- Aquir eredetű
+- Smaragdmágusok (Sheenwall)
+- Ryeki démonikus tradíciók
+- Niare, Enoszuke?
+- Crantai tradíciók
+- Dawai irreálmágia
+- Gnómok mágia (Ez is irreál?)
+
+---
 # MODELL - A
 
 - Lásd: [Mágia szerkezeti alapok - MODELL-A](STUDY.magia.modell.a)
 
-- Tradíciók mégis (átfogó) képzettségek legyenek?
-- Gyakorlatilag az adott tradíció Metamágia képettség legyen (mint CX-ben?)
+- Tradíciók átfogó, primer képzettségek
+- Metamágia képettség == Tradíció képzettség (ingyen)
 
-- Egy-egy mágiaiskola szintje nem lehet magasabb mint a tradíció szintje. 
-- Aurafejlesztéssel mi legyen? Jöjjön ingyen a tradícióval (táp), esetleg legyen az is Átlagos..?
-- Szint követelmények.
+- Aurafejlesztést külön kell fejleszteni
+- Tradíció szint követelmények
 
 ---
 ---
@@ -24,33 +51,6 @@ Szerintem ne. A Tradíció olyan, mint hogy "beiratkoztál az egytemre".
 ---
 
 ### Tradíciók (50 KP)
-
-Mágikus
-- Magasmágia
-- Vulgármágia
-- Ordani (godoni?) Tűzmágia
-- Bárdmágia
-- Sámánmágia
-- Ork Énekmondói mágia
-- Rituális mágia
-
-Szakrális
-- Papi mágia
-
-Misztikus
-- Slan
-- Fejvadász
-- Dzsenn tradíció
-
-
-Egyéb (NJK) tradíció ötletek
-- Aquir eredetű
-- Smaragdmágusok (Sheenwall)
-- Ryeki démonikus tradíciók
-- Niare, Enoszuke?
-- Crantai tradíciók
-- Dawai irreálmágia
-- Gnómok mágiája (?? Ez is irreál ??)
 
 A mágia-tradíciók és a mágiaiskolák követelményeivel biztosítható, hogy csak az tanulhasson bizonyos mágikus ismereteket, aki teljesíti azok feltételeit. Így lehetséges, hogy pl. egy varázsló nem képes egy bizonyos mágiaiskolát megtanulni (vagy magasabb szintet elérni belőle), mert nem képes teljesíteni annak követelményeit, továbbá az is kivédhető, hogy valaki csak úgy felvegyen egy „Kyr alapú Mozaikmágia” mágia tradíciót, hogy megkapja annak tápjait.
 
