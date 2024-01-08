@@ -16,20 +16,11 @@ A Slan Pszí alatt marad külön iskolaként talán „Belső út” néven.
 
 ## Slan Tradíció felépítése
 
-Más néven "Belső út". `50` KP.
-
-- csak 1. szinten vehető fel
-- Gyakorlatilag Pszí-2.foknak felel meg
-- "Belső út pszí" iskola tanulható vele
-- chi harc + tanulhatóak spéci diszciplínák fortélyból
-- Chi harc csak 4.szintű "Belső út" pszí iskolától (képzettség!) legyen alkalmazható
-- Követelménye: előtörténet, ??
-
----
-## „Belső út” pszí iskola
-Ebben benne van a godoni egy része + pár alap belső utas diszciplína.
-
-⭕A Slan iskola diszciplínáit Pszí képzettségként lehet fejleszteni...? EZT RENDBERAKNI!!⭕
+Követelmények:
+- előtörténet, iskola, mester
+- Átfogó, primer képzettség, csak 1. szinten vehető fel
+- Pszí általános használat (általános képzettség) iskola megléte - nem lehet alacsonyabb, mint a Tradíció szintje
+- a Tradíció képzettség adja - szintekre szétszórva - az egyes különleges Slan diszciplínákat
 
 ---
 ## Speciális Slan fortélyok
@@ -42,13 +33,7 @@ Ezek nem technikák!
   - követelménye: Kétkezes harc - 3.fok
 
 ---
-## Slan Technikák felépítése
-- Külön fortély mind (`15`KP) egyedi követelményekkel
-- A „Belső út” pszí iskola alá integrálódnak, ha megtanulta a karakter
-- ⭕TODO: A konkrét technikák megvitatása: milyen követelmények, hány Pszí pontba kerüljenek, stb.⭕
-
----
-## Slan Technikák listája
+## Slan diszciplínák listája
 
 Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
 
@@ -90,11 +75,9 @@ Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pr
 ## Chi harc
 
 - Olyan, mint Codex-ben a Khirin
-- Harci transz, nem "kikapcsolom-bekapcsolom" jellegű. Kijönni belőle se könnyű
-- NEM fogyaszt Chi pontot, de minimum 1 Chi pont kell, hogy használni lehessen
-- Fixen +5KÉ és +10 TÉ/VÉ bónuszt ad.
+- Harci transz, nem "kikapcsolom-bekapcsolom" jellegű. Kijönni belőle se könnyű.
+- Fixen `KÉ:+5` és `TÉ/VÉ:+10` bónuszt ad.
 - Bódultság esetén nem használható, kábaság, súlyos sebesülés esetén Összpontosítás próbával növelhető.
-- Chi pont visszatérés: 1 Cp/perc
 - A Chi harc mágiaellenállást is ad, mert transz-szerű állapot: +X ME
 
 ---
