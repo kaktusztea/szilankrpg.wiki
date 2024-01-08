@@ -68,7 +68,6 @@
 <br/>
 
 - [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
-- [Dzsenn pszí](./STUDY.Dzsenn.pszi)
 - [Slan Tradíció](./STUDY.Slan)
 <br/>
 
