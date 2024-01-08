@@ -1,5 +1,4 @@
-
-Azonos a Mágiatradíció (Átfogó) képzettség szintjével ([Mágia szerkezeti alapok - MODELL-B](./STUDY.magia.alapok#modell-b)).
+A Metamágia Arkánum (mágiaiskola) azonos a Mágia-tradíció (Átfogó) képzettség szintjével ([Mágia szerkezeti alapok - MODELL-A](./STUDY.magia.modell.a)).
 
 ## TODO
 
