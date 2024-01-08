@@ -69,6 +69,7 @@
 
 - [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
 - [Slan Tradíció](./STUDY.Slan)
+- [Fejvadász Tradíció](./STUDY.fejvadasz.tradicio)
 <br/>
 
 - [Szituációk](./STUDY.szituaciok)
