@@ -20,6 +20,7 @@ A Slan Pszí alatt marad külön iskolaként talán „Belső út” néven.
 
 Követelmények:
 - előtörténet, iskola, mester
+- ember faj (a Xing nem játszható faj 🙂)
 - Pszí általános használat (általános képzettség) iskola megléte - nem lehet alacsonyabb, mint a Tradíció szintje
 - a Tradíció képzettség adja - szintekre szétszórva - az egyes különleges Slan diszciplínákat
 
