@@ -50,8 +50,8 @@
 
 <br/>
 
-- [Tradíciók](./STUDY.Tradiciok)
-  - [Slan Tradíció](./STUDY.Slan)
+- [Tradíciók](./STUDY.tradiciok)
+  - [Slan Tradíció](./STUDY.slan)
   - [Fejvadász Tradíció](./STUDY.fejvadasz.tradicio)
 
 <br/>
