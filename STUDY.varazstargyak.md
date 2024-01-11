@@ -8,8 +8,7 @@ Mágikus tárgyaknak legyen Aurája
 - Mi legyen
   - ha nem tudja megdobni az összesített ellen-Aurát, akkor egyik tárgy se működik
   - ((Ez legyen)) vagy eldöntheti h melyik tárgyakat használ, azokba sűríti az akaratát. Pl. van rajta mágikus-mellvért, mágikus-pajzs, mágikus-kard. Ő csak a kardot és pajzsot akarja használni, akkor azokban köti meg az esszenciáját. Ekkor (kard Aura + pajzs Aura) vs ember Aura. Ez egy megkötő rituálé. Varázspálca is ilyen.
-- Egyszer használatos varázstárgyakra (bájitalok, tekercsek): itt nem kell ilyen, működnek simán
-- Ereklyék külön: saját akarata van, lehetnek feltételei.
+- Egyszer használatos varázstárgyakra (bájitalok, tekercsek): itt nem kell ilyen, működnek simán.
 
 
 ### Hány varázstárgyat tud készíteni egy mágiatudó
@@ -30,7 +29,7 @@ Lehet személyiségük, elvárásaik.
 
 #### Mágikus Emitterek
 
-- Lehet, hogy ereklyének számítanak??
+- ereklyének számítanak
 - Csak a hatókörében aktiválódnak a felrúnázott tárgyak.
 - Lehet elvárása, pl. csak Kyr vérű hordozhatja. Ha ez nem teljesül, nem bocsájtja ki az aktiváló hatást.
 
