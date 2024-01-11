@@ -75,7 +75,11 @@
 
 <br/>
 
-- [Szituációk](./STUDY.szituaciok)
+- [Varázstárgyak](STUDY.varazstargyak)
+
+<br/>
+
+- [Szituációk](STUDY.szituaciok)
 - [Fortélyok táp-kategóriái](./STUDY.fortelyok.tap.kategoriai)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Maximum szint](./STUDY.maximum-szint)
