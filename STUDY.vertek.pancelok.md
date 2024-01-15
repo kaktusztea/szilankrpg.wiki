@@ -25,17 +25,36 @@ Fontos, mert a vértekben sokkal gyorsabban kifárad az ember!!!
 
 Kapcsolódó harci fortély: [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) ⭕
 
-Egy páncélt két jellemző ír le: a Sebzésfelfogó Érték (**SFÉ**) és a Mozgásgátló tényező (**MGT**).
+Egy páncélt három jellemző ír le: a Sebzésfelfogó Érték (**SFÉ**), a Mozgásgátló tényező (**MGT**) és az **Ár**. Ezeket az alábbi jellemzők befolyásolják:
 
-A páncélok fenti értékeit az alábbi tényezők befolyásolják:
+- SFÉ
+  - választott struktúra (bőr, sodrony, stb) és annak anyagminősége
+  - alapanyag típus (fém vérteknél: milyen fémből készült)
+
+- MGT
+  - választott struktúra (bőr, sodrony, stb)
+  - alapanyag típus (fém vérteknél: milyen fémből készült)
+  - vért kidolgozottsága (illesztések)
+  - mennyire passzol a vértviselő testére
+  - csatolt elemek száma
+
+- Ár
+  - választott struktúra (bőr, sodrony, stb) és annak anyagminősége
+  - alapanyag típus (fém vérteknél: milyen fémből készült)
+  - vért kidolgozottsága (illesztések)
+
+<br />
+
+A fenti jellemzők fordított nézetőpontból:
 
 - választott struktúra (bőr, sodrony, stb) → SFÉ-re, Alap-MGT-re hat
-- anyagminőség (fém vérteknél) → SFÉ-re hat
+- alapanyag (fém vérteknél: milyen fémből készült) → SFÉ-re hat
 - alapanyag típus (acél, abbit, mithrill) → SFÉ-re, Alap-MGT-re hat
 - kidolgozottság minősége (illesztések) → MGT-re hat
 - mennyire passzol a vértviselő testére → MGT-re hat
 - csatolt elemek száma → MGT-re és védett területre hat
 
+---
 ### Sebzésfelfogó Érték (SFÉ)
 
 Minden páncél rendelkezik **három** úgynevezett Sebzés Felfogó Értékkel (**SFÉ**), amely a páncél nyújtotta védelmet hivatott szimulálni (szúró/vágó/zúzófegyverek ellen). Az SFÉ értéke sebzéskor levonódik a támadás `SP` értékéből (nem a sebzésből!), így jó eséllyel csökkenti a sebzés kategóriáját. Természetesen a támadás jellege (`Szúró`/`Vágó`/`Zúzó`) határozza meg, hogy mely SFÉ értéket kell a csapással szembeállítani.
