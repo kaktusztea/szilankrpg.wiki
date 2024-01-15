@@ -32,18 +32,19 @@ A pszí tömören a következőképpen épül fel:
 ---
 ## Pszí iskolák
 
-- Pyarroni pszí (Átlagos képzettség)
+- Pyarroni pszí
+	- Átlagos képzettség
 	- általános, elterjedt, átlagember számára tanulható mentális út
 - Kyr pszí
-	- Magasmágia tradíció képzettség része
+	- Magasmágia tradíció képzettség része (adja ingyen)
 	- Pyarroni iskola (Átlagos) a része, de tanulni kell (KP) és nem lehet alacsonyabb, mint a Magasmágia képzettség!
 	- Spéci, varázslói diszciplínákat ad: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
 - Slan pszí
-	- Slan tradíció képzettség adja ingyen
+	- Slan tradíció képzettség része (adja ingyen)
 	- Pyarroni iskola (Átlagos) a része, de tanulni kell (KP) és nem lehet alacsonyabb, mint a Slan képzettség!
 	- Spéci, Slan diszciplínákat ad
 - Siopa
-	- Siopa tradíció képzettség adja ingyen
+	- Siopa tradíció képzettség része (adja ingyen)
 	- Pyarroni iskola (Átlagos) a része, de tanulni kell (KP) és nem lehet alacsonyabb, mint a Siopa képzettség!
 	- Spéci, Siopa diszciplínákat ad
 
