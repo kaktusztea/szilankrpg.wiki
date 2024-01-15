@@ -119,7 +119,7 @@ Az alábbi alapértékeket akkor kell beleszámítani az MGT-be, ha a karakter v
 |Posztó|3|
 |Bőr|6|
 |Keményített bőr|9|
-|Brigantin|?|
+|Brigantin|⭕?|
 |Lánc|12|
 |Sodrony|15|
 |Pikkely|⭕17?|
@@ -130,13 +130,13 @@ Az alábbi alapértékeket akkor kell beleszámítani az MGT-be, ha a karakter v
 
 A különböző fém ötvözetek alapanyagai változtathatnak az MGT értékeken. Amihez viszonyítunk az alaphelyzetben az az acél.
 
-| | Alap MGT | Ár (anyag-szorzó) |
-|---| :---: | :---: |
-|Acél|+0|1x|
-|Bronz|⭕+6|⭕0,5x|
-|Abbitacél|⭕-?|10x|
-|Mithrill|⭕-?|100x|
-|Lunír|⭕-?|⭕?|
+| | Alap MGT |
+|---| :---: |
+|Acél|+0|
+|Bronz|⭕+6|
+|Abbitacél|⭕-?|
+|Mithrill|⭕-?|
+|Lunír|⭕-?|
 
 ---
 #### Erőbónusz MGT csökkentése
