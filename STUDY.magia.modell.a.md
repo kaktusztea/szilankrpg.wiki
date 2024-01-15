@@ -254,7 +254,7 @@ Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból v
 - ⭕Bálint: 10 méteren belül alap KÉ vs KÉ, azon kívül +1 KÉ / méter a varázslónak
 
 
-## Varázslások száma körönként
+### Varázslások száma körönként
 
 - At-will-t többször (erre kell egy képlet).
 - Próbadobásost max 1x.
