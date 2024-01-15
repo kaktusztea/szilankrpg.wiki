@@ -234,6 +234,32 @@ Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból v
 - 🚧modell-c: 1/3 annyival csökken, amelyik szinten használva volt (ez jobb, de számolgatós....)
 - 🚧modell-d: ha biztos tudásból megy, akkor 0 csökkenés, felette 1 (2, 3?) csökkenés
 
+---
+### Kezdeményezés varázsláskor
+
+- Alap KÉ (10)
+- Intelligencia + Önuralom
+- Szint
+- Tradíció képzettség szintje által kapott bónusz (mintha [Harcmodor képzettség](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) lenne).
+- ⭕Arkánum szintje is adjon KÉ-t? (De melyik?)
+- Gyors Kezdeményezés fortély
+- ⭕
+
+#### Harcos vs Varázshasználó
+
+⭕Attila: ha range-en belül van a, sima KÉ döntsön, ha azon kívül, akkor a varázslóé a KÉ.
+
+- At-will varázslatok: 1 szegmens alatt, egy fegyveres csapásnak megfelelő sebességgel
+- Próbás varázslatok: minusz KÉ (?)
+- ⭕Bálint: 10 méteren belül alap KÉ vs KÉ, azon kívül +1 KÉ / méter a varázslónak
+
+
+## Varázslások száma körönként
+
+- At-will-t többször (erre kell egy képlet).
+- Próbadobásost max 1x.
+- lehessen olyat h 1 at-will, 1 próbás?
+
   
 ---
 ---
