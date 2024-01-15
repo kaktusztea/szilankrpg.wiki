@@ -2,27 +2,69 @@
 
 - [RAW Pszí](./RAW.pszi) - felhasználni fejlesztéshez, ami jó, azt ide
 - [Pszí diszciplínák táblázata](./STUDY.pszi.diszciplinak)\
-más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun). A táblázatok után egyes diszciplínák kifejtése.
+más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun). A táblázatok tartalmainak átnézése. Kidobni, ami nem kell, összevonni, amit lehet, kiegyensúlyozni. Ezek után az egyes diszciplínák kifejtése.
 
 - [Kráni pszí](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true) - ⭕ezeket még a fenti táblázatba is betenni
 
 ---
 ---
+## Bevezető
 
-## Pszí modellek
+A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - direktben, nem pedig a Manasíkon. Manamentes területen is lehet használni.\
+⭕️⭕️ez ellen nem védene az Aura, mert az a Manasíkon hat!! Valamit kitalálni⭕️⭕️
 
-⭕ A migrálásra váró [km100 Pszí doksiban](https://github.com/kaktusztea/km100/blob/master/archive/pdf/km100_06_pszi.pdf?raw=true) sok ötlet van, feldolgozni őket.
+### Asztrális diszciplínák
 
-### MODELL-A
-
-xyz
+⭕️Ezek még természetesen változhatnak. Összevonhatunk, törölhetünk, átdolgozhatunk belőlük.⭕️
+- Asztrál szem
+- Megfélemlítés
+- Vágy kioltása
+- Asztrálfátyol
+- Asztrálköd
 
 ---
-### MODELL-B
+## A Pszí "összetevői"
 
-xyz
+A pszí tömören a következőképpen épül fel:
+- **Pszí-alkalmazás**: 4 fokú Fortély, meghatározza a pszí használatának fokát. Kire, kikre, milyen kiterjedésben képes hatni az alkalmazó.
+- Pszí iskolák: Ezek adják a konkrét alkalmazott ismereteket (diszciplínák formájában). Átlagos típusú képzettségek, vagy ehhez hozzákapcsolva Tradícióból "ingyen" kapott extra diszciplínák összessége. 
 
 ---
-### MODELL-C
+## Pszí iskolák
 
-xyz
+- Pyarroni pszí (Átlagos képzettség)
+	- általános, elterjedt, átlagember számára tanulható mentális út
+- Kyr pszí
+	- Magasmágia tradíció képzettség része
+	- Pyarroni iskola (Átlagos) a része, de tanulni kell (KP) és nem lehet alacsonyabb, mint a Magasmágia képzettség!
+	- Spéci, varázslói diszciplínákat ad: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
+- Slan pszí
+	- Slan tradíció képzettség adja ingyen
+	- Pyarroni iskola (Átlagos) a része, de tanulni kell (KP) és nem lehet alacsonyabb, mint a Slan képzettség!
+	- Spéci, Slan diszciplínákat ad
+- Siopa
+	- Siopa tradíció képzettség adja ingyen
+	- Pyarroni iskola (Átlagos) a része, de tanulni kell (KP) és nem lehet alacsonyabb, mint a Siopa képzettség!
+	- Spéci, Siopa diszciplínákat ad
+
+
+## Fajok pszí képességei
+
+- **pro**: egyes (nem túl tápos) faj-specifikus diszciplínákat ingyen megkapnak (elf, törpe)
+- **kontra**: egyes diszciplínákat nem tudnak használni
+- fajok között nincs pszí-képesség átjárás
+
+## Ősfajok pszí képességei
+
+- [Dzsenn tradíció és -pszí](https://github.com/kaktusztea/km100/blob/master/md/044_01_dzsenn_tradicio.md)
+  
+
+---
+## Pszí diszciplínák használata
+
+⭕️PLAN-A⭕️
+
+- Mint a varázslásnál
+- diszciplínák vannak használati szintjei (biztos tudás) vagy Nehézségei (ha lehet próbadobással használni) ⭕️VAGY: a Pszí csak biztos tudásból mehessen⭕
+- at-will és próbadobásos
+- ami próbadobás, az csökkenti a Pszí képzettség szintjét ideiglenesen
