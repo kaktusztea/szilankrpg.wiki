@@ -71,10 +71,11 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
 ---
 # Vegyes ötletek
 
-## Kábulat ÉP-k gyógyulás papi gyógyítás hatására
+## Papi gyógyítás
 `PROB_MÁGIA_#1.`
 
-A KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
+- A KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
+- A Pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak
 
 
 ---
