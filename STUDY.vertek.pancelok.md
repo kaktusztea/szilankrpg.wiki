@@ -75,7 +75,7 @@ A jobb minőség nagyon megdobhatja a vért árát.
 |Posztó/Bunda|0|2|2|⭕?%|
 |Bőr|2|4|2|⭕?%|
 |Keményített bőr|3|5|3|⭕?%|
-|Brigantin|⭕|⭕|⭕|⭕?%|
+|Fegyverkabát|⭕|⭕|⭕|⭕?%|
 |Lánc|8-10-12|5-7-9|2-3-4|?% - 60% - ⭕?%|
 |Sodrony|⭕10-12-14⭕|7-9-11|3-4-5|⭕?% - 100% - ⭕?%|
 |Pikkelypáncél|⭕10-12-14⭕|11-13-15|4-6-8|⭕?% - ?% - ⭕?%|
@@ -116,7 +116,7 @@ Az alábbi alapértékeket akkor kell beleszámítani az MGT-be, ha a karakter v
 |Posztó|3|
 |Bőr|6|
 |Keményített bőr|9|
-|Brigantin|⭕?|
+|Fegyverkabát|⭕?|
 |Lánc|12|
 |Sodrony|15|
 |Pikkely|⭕17?|
