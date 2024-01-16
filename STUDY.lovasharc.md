@@ -15,10 +15,11 @@ Bővebben lásd
 
 ---
 ## Harc lóhátról
-#### 💡Ötlet lovasharc harcértékeire
-- teljesen alap harcértékek (harcmodor is beszámít pl. kardvívás) **PLUSZ** hozzáadódnak a Lovaglás képzettségből bónuszok, mintha HARCMODOR lenne!!
-- Tehát 3.szintű lovaglással ugyanannyi a harcértéke, mint ló nélkül. Ez OK is szerintem.
-- A fölött viszont jönnek a pluszok. Mert hát egy képzett lovas ellen k. szar harcolni.
+
+- Az alapból használt harcmodor harcértékek (pl. Kardvívás) számítanak és ehhez **hozzáadódik** a Lovaglás képzettségből, mint egy újabb harcmodorból adódó bónuszok!
+- Tehát 3.szintű Lovaglással ugyanannyi a harcértéke, mint ló nélkül, az alatt járnak a képzetlenségből adódó levonások
+- A 3. szint fölött viszont jönnek a plusz harcérték módosítók.
+- Ha sebet kap a lovas, akkor Lovaglás képzettségpróba, hogy leesik -e.
 
 ### Módosítók
 
@@ -30,8 +31,11 @@ Bővebben lásd
 ---
 ## Lovas harci taktikák
 ### Lovas roham
-
-⭕Ezt teljesen átnézni, újraalkotni.⭕
+```
+- TÉ: 30
+- VÉ: -60
+- SP: +10
+```
 
 Nincs elsöprőbb, mint egy lovas roham! Persze megfelelő feltételek szükségesek hozzá. Amennyiben ezek megvannak, a rohamozó komoly előnyhöz jut.
 
