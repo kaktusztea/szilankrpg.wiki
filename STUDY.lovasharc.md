@@ -1,5 +1,10 @@
-## Lovas harc és fortélyaik
+## TODO
 `TODO_HARC_#31.`
+- vissza Átlagos képzettségbe...? A Lovas harc úgy is 2 fokú fortély
+- Gond: ha a Lovaglás nem primer képzettség akkor ezzel nagyon lehet tápolni alacsony szinten is!
+
+---
+## Lovas harc és fortélyaik
 
 Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lova állandó mozgása, fenyegetése miatt. Sok függ viszont a Lovaglás képzettség fokától és a „Lovas harc” fortély meglététől.
 
@@ -62,4 +67,13 @@ Követelmények:
 ### ⭕XY lovas harci taktika
 
 Ha van még, akkor itt kidolgozni
+
+
+## Lovas manőverek
+
+### Manőver: Lovas akasztása
+
+- Védekező végezheti
+- Lépések: M V
+- Követelmény: csak akkor lehet használni ha a lándzsás előnyben van fegyverhosszban!
 
