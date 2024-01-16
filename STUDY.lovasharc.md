@@ -18,7 +18,6 @@ Bővebben lásd
 - A 3. szint fölött viszont jönnek a plusz harcérték módosítók.
 - Ha sebet kap a lovas, akkor Lovaglás képzettségpróba, hogy leesik -e.
 - nem adódik hozzá pluszban a Harc magasabbról módosítója
-
 - ⭕Körbevéve, beszorítva: ???  ⭕
 - ⭕Félhátulról, hátulról jön egyszerre igen sok támadás!⭕
 
