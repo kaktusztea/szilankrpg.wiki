@@ -23,6 +23,8 @@ Bővebben lásd
 - A 3. szint fölött viszont jönnek a plusz harcérték módosítók.
 - Ha sebet kap a lovas, akkor Lovaglás képzettségpróba, hogy leesik -e.
 - nem adódik hozzá pluszban a Harc magasabbról módosítója
+- Minumum fegyverméret: lóról minimum 1 pengés fegyverrel lehet csak harcolni, annál kisebbel nem
+- Fegyverméret-kategória: a ló 2 plusz méret-kategóriát ad a lovasnak (+1 pengényi) az előnyös-hátrányos helyzet megállapításánál
 - ⭕Körbevéve, beszorítva: ???  ⭕
 - ⭕Félhátulról, hátulról jön egyszerre igen sok támadás!⭕
 
