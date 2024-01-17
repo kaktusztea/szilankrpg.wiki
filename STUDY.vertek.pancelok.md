@@ -280,7 +280,7 @@ Mellvért ár = (mellvért alapára  x  kidolgozottság-szorzó  x  anyag-szorz�
 
 - a mellvért-darab árát az **SFÉ** táblázatban találjuk (%), anyagminőségtől is függ.
 - a **Kidolgozottság** szorzót a [Vértek kidolgozottsága](#v%C3%A9rt-kidolgozotts%C3%A1ga-csatolt-elemek-sz%C3%A1ma)  táblázat tartalmazza. Érthető módon ha jobb a kidolgozottság, drágább a páncél.
-- Ha fém vértről beszélünk és a vért nem hagyományosan acélból készült, akkor a ⭕„Fém vértek alapanyagai”⭕(link⭕) táblázatban található **anyag-szorzó** értéket is be kell vonni. (az Acél szorzója: `1`) Pl. abbitacél esetén az értéket `10`-zel kell szorozni.
+- Ha fém vértről beszélünk és a vért nem hagyományosan acélból készült, akkor a [Fém vértek alapanyagai](#f%C3%A9m-v%C3%A9rtek-alapanyaga---sf%C3%A9) táblázatban található **anyag-szorzó** értéket is be kell vonni. (az Acél szorzója: `1`) Pl. abbitacél esetén az értéket `10`-zel kell szorozni.
 
 #### Csatolt tagok ára
 ```
