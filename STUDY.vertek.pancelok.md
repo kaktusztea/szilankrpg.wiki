@@ -115,11 +115,12 @@ Az alábbi alapértékeket akkor kell beleszámítani az MGT-be, ha a karakter v
 |**Struktúra**|**Mellvért MGT alap**|
 | :--- | :---: |
 |Posztó|3|
-|Bőr|6|
-|Keményített bőr|9|
+|Bőr|6-9|
+|(régi Keményített bőr)|9|
 |Fegyverkabát|⭕?|
-|Lánc|12|
-|Sodrony|15|
+|Brigantin|⭕?|
+|Lánc/Sodrony|12-15|
+|(régi Sodrony)|15|
 |Pikkely|⭕17?|
 |Lemez|18|
 
