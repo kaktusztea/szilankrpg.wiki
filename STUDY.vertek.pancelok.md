@@ -73,9 +73,9 @@ A jobb minőség nagyon megdobhatja a vért árát.
 |**Páncél struktúra**|**Szúró SFÉ**|**Vágó SFÉ**|**Zúzó SFÉ**|**Ár**|
 |---|---|---|---|---|
 |Posztó/Bunda|0|2|2|⭕?%|
+|Fegyverkabát|⭕|⭕|⭕|⭕?%|
 |Bőr|2|4|2|⭕?%|
 |Keményített bőr|3|5|3|⭕?%|
-|Fegyverkabát|⭕|⭕|⭕|⭕?%|
 |Brigantin|⭕|⭕|⭕|⭕?%|
 |Lánc/Sodrony|8-10-12|5-7-9|2-3-4|?% - 60% - ⭕?%|
 |(régi Sodrony)|⭕10-12-14⭕|7-9-11|3-4-5|⭕?% - 100% - ⭕?%|
@@ -115,9 +115,9 @@ Az alábbi alapértékeket akkor kell beleszámítani az MGT-be, ha a karakter v
 |**Struktúra**|**Mellvért MGT alap**|
 | :--- | :---: |
 |Posztó|3|
+|Fegyverkabát|⭕?|
 |Bőr|6-9|
 |(régi Keményített bőr)|9|
-|Fegyverkabát|⭕?|
 |Brigantin|⭕?|
 |Lánc/Sodrony|12-15|
 |(régi Sodrony)|15|
