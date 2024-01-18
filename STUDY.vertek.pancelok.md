@@ -90,10 +90,10 @@ A különböző fém ötvözetek alapanyagai változtathatnak az SFÉ értékeke
 ||SFÉ|Ár (anyag-szorzó)|
 |---| :---: | :---: |
 |Acél|+0|1x|
-|Bronz|-3|0,5x|
-|Abbitacél|+3|10x|
-|Mithrill|+6|100x|
-|Lunír|⭕+10|"a csillagos ég"|
+|Bronz|-5|0,5x|
+|Abbitacél|+5|10x|
+|Mithrill|+10|100x|
+|Lunír|⭕+10-20|"a csillagos ég"|
 
 ---
 ### Mozgásgátló Tényező (MGT)
