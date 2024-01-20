@@ -95,7 +95,7 @@
 
 → /segedletek és /work könyvtárakban
 
-- [karakteralkoto_v7.5.ods](https://github.com/kaktusztea/km100/blob/master/segedlet/karakteralkoto_v7.5.ods?raw=true) 
+- [karakteralkoto_v7.6.ods](https://github.com/kaktusztea/km100/blob/master/segedlet/karakteralkoto_v7.6.ods?raw=true) 
 - [km100_segedlet_karakteralkotas_v6.3.odt](https://github.com/kaktusztea/km100/blob/master/work/km100_segedlet_karakteralkotas_v6.3.odt?raw=true)\
 (csak táblázatok karakteralkotáshoz) 
 - [km100_tomor_v6.1.odt](https://github.com/kaktusztea/km100/blob/master/work/km100_tomor_v6.1.odt?raw=true) 🍁 [km100_tomor_v6.1.pdf](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_tomor_v6.1.pdf?raw=true)
