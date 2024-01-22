@@ -1,10 +1,5 @@
 ## TODO
 - Áttenni a saját [fejezetébe](https://github.com/kaktusztea/km100/blob/master/md/056_lovas_harc.md), Manővereket belinkelni a Manőver, Harci taktikákat meg a Harci taktikák oldal alatt.
-- Lovaglás: vissza sima **Átlagos** és **szekunder** képzettségbe
-- A Lovas harc fortély 2-ről 3 fokúra emelkedik, tehát "beszúrtunk" egy fokot alulra a mostanihoz képest.
-  - _1. fokon nem jár levonás a képzetlenségből,
-  - _2. fokon: fele harcérték bónuszok
-  - _3. fokon: 1:1 harcérték bónuszok.
 - VÉ csökkentés: A lovas alapból kapjon +3 (?) VÉ-csökkentést a "Lovas harc" minden foka után (minden gyalogos elleni támadására)? Egy lovast kimozogni sokkal kimerítőbb.
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 
