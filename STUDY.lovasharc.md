@@ -96,9 +96,7 @@ Megveted lábad és szálfegyvered végét a földbe támasztod. A fegyver hegye
 Lovas végezheti.\
 Lovaddal vadul forgolódsz, a hátas ki-kirúg ide-oda, borzasztó nehéz közel kerülni hozzád.
 
-
 - Nehézség: -
 - Fázisok: (M)egakasztás
 - Végbevitel követelménye: ⭕Lótáncoltatás fortély⭕ **VAGY** ⭕járjon ingyen a "**Lovas harc**" fortély 1, vagy 2. fokától⭕
-
 - Hatás: Ha megvannak a követelmények, akkor megelőző (M)egakasztást dobhatsz minden ellenfeled ellen. Ha a támadás sikeres, az ellenfél elveszíti a támadást, de nem sebződik.
