@@ -1,6 +1,6 @@
 ## TODO
 `TODO_HARC_#31.`
-- vissza sima Átlagos és szekunder képzettségbe
+- Lovaglás: vissza sima **Átlagos** és **szekunder** képzettségbe
 - A Lovas harc fortély 2-ről 3 fokúra emelkedik, tehát "beszúrtunk" egy fokot alulra a mostanihoz képest.
   - _1. fokon nem jár levonás a képzetlenségből,
   - _2. fokon: fele harcérték bónuszok
