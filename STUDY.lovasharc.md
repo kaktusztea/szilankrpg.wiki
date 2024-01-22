@@ -5,7 +5,7 @@
   - _1. fokon nem jár levonás a képzetlenségből,
   - _2. fokon: fele harcérték bónuszok
   - _3. fokon: 1:1 harcérték bónuszok.
-- VÉ csökkentés: lovas alapnból kapjon ⭕+5 VÉ⭕ csökkentést? Egy lovast lemozogni sokkal kimerítőbb.
+- VÉ csökkentés: lovas alapból kapjon ⭕+5 VÉ⭕ csökkentést? Egy lovast lemozogni sokkal kimerítőbb.
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 
 ---
