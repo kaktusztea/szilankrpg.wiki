@@ -98,5 +98,5 @@ Lovaddal vadul forgolódsz, a hátas ki-kirúg ide-oda, borzasztó nehéz közel
 
 - Nehézség: -
 - Fázisok: (M)egakasztás
-- Végbevitel követelménye: ⭕Lótáncoltatás fortély⭕ **VAGY** ⭕járjon ingyen a "**Lovas harc**" fortély 1, vagy 2. fokától⭕
+- Végbevitel követelménye: "**Lovas harc**" fortély 2. fokától jár
 - Hatás: Ha megvannak a követelmények, akkor megelőző (M)egakasztást dobhatsz minden ellenfeled ellen. Ha a támadás sikeres, az ellenfél elveszíti a támadást, de nem sebződik.
