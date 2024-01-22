@@ -1,7 +1,11 @@
 ## TODO
 `TODO_HARC_#31.`
-- vissza Átlagos képzettségbe...? A Lovas harc úgy is 2 fokú fortély
-- Gond: ha a Lovaglás nem primer képzettség akkor ezzel nagyon lehet tápolni alacsony szinten is!
+- vissza sima Átlagos és szekunder képzettségbe
+- A Lovas harc fortély 2-ről 3 fokúra emelkedik, tehát "beszúrtunk" egy fokot alulra a mostanihoz képest.
+  - _1. fokon nem jár levonás a képzetlenségből,
+  - _2. fokon: fele harcérték bónuszok
+  - _3. fokon: 1:1 harcérték bónuszok.
+
 
 ---
 ## Lovas harc és fortélyaik
