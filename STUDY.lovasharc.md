@@ -5,7 +5,8 @@
   - _1. fokon nem jár levonás a képzetlenségből,
   - _2. fokon: fele harcérték bónuszok
   - _3. fokon: 1:1 harcérték bónuszok.
-
+- VÉ csökkentés: lovas alapnból kapjon ⭕+5 VÉ⭕ csökkentést? Egy lovast lemozogni sokkal kimerítőbb.
+- Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 
 ---
 ## Lovas harc és fortélyaik
@@ -75,12 +76,29 @@ Követelmények:
 
 Ha van még, akkor itt kidolgozni
 
+<br />
 
 ## Lovas manőverek
 
 ### Manőver: Lovas akasztása
 
-- Védekező végezheti
-- Lépések: M V
-- Követelmény: csak akkor lehet használni ha a lándzsás előnyben van fegyverhosszban!
+Gyalogos szálfegyverrel végezheti.\
+Megveted lábad és szálfegyvered végét a földbe támasztod. A fegyver hegye a feléd haladó lovas felé mutat. Megelőző támadásodnál támadódat a "Lovas roham" / "Lovas támadás galoppból" és egyéb harci taktikákból adódó VÉ levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni.
 
+- Nehézség: 4⭕
+- Fázisok: (M)egakasztás, (E)llenpróba
+- Végbevitel követelménye: csak akkor lehet használni ha a szálfegyveres előnyben van fegyverhosszban a lovashoz képest!
+- Hatás: Sebző dobást teszel mielőtt a lovas lecsaphatna rád ⭕és a lovas elveszíti támadását, továbbrobog.⭕
+
+---
+### Manőver: Lótáncoltatás
+
+Lovas végezheti.\
+Lovaddal vadul forgolódsz, a hátas ki-kirúg ide-oda, borzasztó nehéz közel kerülni hozzád.
+
+
+- Nehézség: -
+- Fázisok: (M)egakasztás
+- Végbevitel követelménye: ⭕Lótáncoltatás fortély⭕ **VAGY** ⭕járjon ingyen a "**Lovas harc**" fortély 1, vagy 2. fokától⭕
+
+- Hatás: Ha megvannak a követelmények, akkor megelőző (M)egakasztást dobhatsz minden ellenfeled ellen. Ha a támadás sikeres, az ellenfél elveszíti a támadást, de nem sebződik.
