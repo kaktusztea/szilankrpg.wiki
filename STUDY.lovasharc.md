@@ -1,11 +1,12 @@
 ## TODO
 - Áttenni a saját [fejezetébe](https://github.com/kaktusztea/km100/blob/master/md/056_lovas_harc.md), Manővereket belinkelni a Manőver, Harci taktikákat meg a Harci taktikák oldal alatt.
+- ⭕Migráláskor a linkeket relatív linkké alakítani⭕
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 
 ---
 ## Lovas harc és fortélyaik
 
-Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lova állandó mozgása, fenyegetése miatt. Sok függ viszont a [Lovaglás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) fokától és a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély meglététől.
+Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lova állandó mozgása, fenyegetése miatt. Sok függ viszont a [Lovaglás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) szintjétől és a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély megtanult fokainak mértékétől.
 
 Bővebben lásd
 - [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
@@ -14,15 +15,21 @@ Bővebben lásd
 
 ---
 ## Harc lóhátról
+```
+Harcértékek = gyalogos harcértékek  +  harcmodor bónuszok Lovaglás képzettség után, mintha harcmodor képezettség lenne
+(Lovas harc fortély fokától függő mértékben)
+```
+
+Akinek csak Lovaglás képzettsége van, még nem képes lóról harcolni, harcértékeihez a képzetlen harcmodor harcérték levonásai adódnak hozzá.
 
 - **Követelmény**: [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
 - Az alapból használt harcmodor harcértékek (pl. Kardvívás) számítanak és ehhez **hozzáadódik** a Lovaglás képzettségből, mint egy újabb harcmodorból adódó bónuszok a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortélynál leírt mértékben.
-- Tehát 3.szintű Lovaglással ugyanannyi a harcértéke, mint ló nélkül, az alatt járnak a képzetlenségből adódó levonások
+- Tehát 3.szintű **Lovaglással** ugyanannyi a harcértéke, mint ló nélkül, az alatt járnak a képzetlenségből adódó levonások
 - A 3. szint fölött viszont jönnek a plusz harcérték módosítók.
-- Ha sebet kap a lovas, akkor **Lovaglás** képzettségpróba, hogy leesik -e.
-- nem adódik hozzá pluszban a Harc magasabbról módosítója
+- A harcértékekhez nem adódik hozzá pluszban a [Harc magasabbról](https://github.com/kaktusztea/km100/blob/master/md/055_01_harci_helyzetek.md#harc-magasabbr%C3%B3l) módosítója
 - Minumum fegyverméret: lóról **minimum 1 pengés** fegyverrel lehet csak harcolni, annál kisebbel nem
 - Fegyverméret-kategória: a ló 2 plusz méret-kategóriát ad a lovasnak (+1 pengényi) az előnyös-hátrányos helyzet megállapításánál
+- Ha sebet kap a lovas, akkor **Lovaglás** képzettségpróba, hogy leesik -e.
 - ⭕Körbevéve, beszorítva: ???  ⭕
 - ⭕Félhátulról, hátulról jön egyszerre igen sok támadás!⭕
 
