@@ -9,13 +9,12 @@
 
 Észlelés:
 - Átlagos
-- Primer képzettség, de jó lenne hagyni a 8+szintre növelést
-- A külön KP-ból NE lehessen növelni (primer miatt ez megvan)
+- Primer képzettség (a külön KP-ból nem lehet növelni)
+- jó lenne hagyni a 8+szintre növelést
 
 Tradíció:
 - Átfogó
-- Primer képzettség, de kivétel: 8+szint-ig lehessen növelni
-- A külön KP-ból NE lehessen növelni (primer miatt ez megvan)
+- Primer képzettség (a külön KP-ból nem lehet növelni)
 
 ---
 ## Méregkeverés képzettség
