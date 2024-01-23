@@ -1,5 +1,11 @@
 # ISSUE
 
+## Képzettség-párok
+
+Megszűnjenek a Képzettség-párok? Annyira ritkák.\
+Milyenek vannak jelenleg?
+
+---
 ## Primer és Szekunder képzettségek
 
 - Primer: max 3+Szint
