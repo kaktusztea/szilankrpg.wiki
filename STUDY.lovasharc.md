@@ -29,7 +29,7 @@ Akinek csak Lovaglás képzettsége van, még nem képes lóról harcolni, harc�
 - A harcértékekhez nem adódik hozzá pluszban a [Harc magasabbról](https://github.com/kaktusztea/km100/blob/master/md/055_01_harci_helyzetek.md#harc-magasabbr%C3%B3l) módosítója
 - Minumum fegyverméret: lóról **minimum 1 pengés** fegyverrel lehet csak harcolni, annál kisebbel nem
 - Fegyverméret-kategória: a ló 2 plusz méret-kategóriát ad a lovasnak (+1 pengényi) az előnyös-hátrányos helyzet megállapításánál
-- Ha sebet kap a lovas, akkor **Lovaglás** képzettségpróba, hogy leesik -e.
+- Ha sebet kap a lovas, akkor **Lovaglás** képzettségpróbát kell dobnia, hogy leesik -e.
 - ⭕Körbevéve, beszorítva: ???  ⭕
 - ⭕Félhátulról, hátulról jön egyszerre igen sok támadás!⭕
 
