@@ -41,10 +41,13 @@ Ezeket a táblázatokat aztán a [Tömör](https://github.com/kaktusztea/km100/b
 Amit ki kell dolgozni minden képzettségnél:
 
 - Képzettségek egyes kiemelt szintjeinek (3,6,9,12,15) esetleges követelményei
+  - A követelmények lehetőség szerint mérsékelt Tulajdonság igények legyenek
+  - Lehetőleg kerüljük a képzettség és fortély követelményeket, vagy csak nagyon enyhe szinten tegyük be őket, így elkerülhetjük egy kaotikus függőség-gráf létrejöttét
 - Példákat írni az egyes képzettségpróba-nehézségekre
 - Az adott szinten mit tud biztos tudásból a karakter
-- Képzettségek egyes szintjei által adott spec. bónuszok
-  - Lopózás/rejtőzés 12.szint vagy 15.szint(?): nem hagy nyomot a hóban (lásd mortelek). (Vagy ez fortély legyen...?)
+- Képzettségek egyes szintjei által adott speciális bónuszok
+  - Ezek lehetnek tanulandó fortélyok (`15 KP`) vagy ingyenes [Háttér fortélyok](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md)
+  - Példa: Lopózás/rejtőzés `12.szint` vagy `15.szint`(?): nem hagy nyomot a hóban (lásd mortelek). 
   - esetleg az adott szintekhez oda lehet írni, hogy az a szint melyik fortély (egyik) követelménye
   - Lehetnek esetleges mellékhatások is!! Pl. mászás 12-nél már módosulhat a kézforma egy kicsit.
 - Van -e az adott képzettségnek „képzettség-párja”?
