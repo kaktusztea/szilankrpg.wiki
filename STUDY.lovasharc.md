@@ -4,11 +4,11 @@
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 
 ---
-## Lovas harc és fortélyaik
+## Lovas harc, Fortélyai és Manőverei
 
 Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lova állandó mozgása, fenyegetése miatt. Sok függ viszont a [Lovaglás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) szintjétől és a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély megtanult fokainak mértékétől.
 
-Bővebben lásd
+Kapcsolódó fortélyok:
 - [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
 - [Lovas íjászat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_ijaszat.md) fortély
 - Lóval legázolás❓legyen❓
@@ -20,15 +20,15 @@ Harcértékek = gyalogos harcértékek  +  harcmodor bónuszok Lovaglás képzet
 (Lovas harc fortély fokától függő mértékben)
 ```
 
-Akinek csak Lovaglás képzettsége van, még nem képes lóról harcolni, harcértékeihez a képzetlen harcmodor harcérték levonásai adódnak hozzá.
+Akinek csak Lovaglás képzettsége van, még nem képes lóról harcolni, gyalogos harcértékeihez a képzetlen harcmodor harcérték levonásai adódnak hozzá.
 
 - **Követelmény**: [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
 - Az alapból használt harcmodor harcértékek (pl. Kardvívás) számítanak és ehhez **hozzáadódik** a Lovaglás képzettségből, mint egy újabb harcmodorból adódó bónuszok a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortélynál leírt mértékben.
-- Tehát 3.szintű **Lovaglással** ugyanannyi a harcértéke, mint ló nélkül, az alatt járnak a képzetlenségből adódó levonások
+- Tehát `3.szintű` **Lovaglással** ugyanannyi a harcértéke, mint ló nélkül, az alatt járnak a képzetlenségből adódó levonások
 - A 3. szint fölött viszont jönnek a plusz harcérték módosítók.
 - A harcértékekhez nem adódik hozzá pluszban a [Harc magasabbról](https://github.com/kaktusztea/km100/blob/master/md/055_01_harci_helyzetek.md#harc-magasabbr%C3%B3l) módosítója
-- Minumum fegyverméret: lóról **minimum 1 pengés** fegyverrel lehet csak harcolni, annál kisebbel nem
-- Fegyverméret-kategória: a ló 2 plusz méret-kategóriát ad a lovasnak (+1 pengényi) az előnyös-hátrányos helyzet megállapításánál
+- Minumum fegyverméret: lóról **minimum `1` pengés** fegyverrel lehet csak harcolni, annál kisebbel nem
+- Fegyverméret-kategória: a ló `2` plusz méret-kategóriát ad a lovasnak (`+1` pengényi) az előnyös-hátrányos helyzet megállapításánál
 - Ha sebet kap a lovas, akkor **Lovaglás** képzettségpróbát kell dobnia, hogy leesik -e.
 - ⭕Körbevéve, beszorítva: ???  ⭕
 - ⭕Félhátulról, hátulról jön egyszerre igen sok támadás!⭕
@@ -49,7 +49,7 @@ Ilyen támadásnál összesen 1-1 oda- és visszatámadásra van lehetőség, ut
 
 Követelmények:
 - **Lovaglás** képzettségpróba ⭕xx⭕ célszám ellen
-- Megfelelő mennyiségű és dőlésszögű hely a begyorsuláshoz. A KM dönt, hogy az adott terepen, az adott lóval a karakter el tudja -e érni a rohamhoz szükséges sebességet. Itt a fentieken túl kalkulálja be a ló állapotát, erejét, illetve a súlyt is, amit cipel. Ha sikerül elegendően begyorsulni, akkor a megkapja a fenti módosítókat 
+- Megfelelő mennyiségű és dőlésszögű hely a begyorsuláshoz. A KM dönt, hogy az adott terepen, az adott lóval a karakter el tudja -e érni a rohamhoz szükséges sebességet. Itt a fentieken túl kalkulálja be a ló állapotát, erejét, illetve a súlyt is, amit cipel. Ha sikerül elegendően begyorsulni, akkor a megkapja a fenti módosítókat.
 
 
 ---
@@ -81,7 +81,7 @@ Ha van még, akkor itt kidolgozni
 
 ### Manőver: Lovas akasztása
 
-Gyalogos szálfegyverrel végezheti.\
+Nem a lovas, hanem a **védekező gyalogos**, szálfegyverrel végezheti!\
 Megveted lábad és szálfegyvered végét a földbe támasztod. A fegyver hegye a feléd haladó lovas felé mutat. Megelőző támadásodnál támadódat a "Lovas roham" / "Lovas támadás galoppból" és egyéb harci taktikákból adódó VÉ levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni.
 
 - Nehézség: 4⭕
@@ -98,4 +98,4 @@ Lovaddal vadul forgolódsz, a hátas ki-kirúg ide-oda, borzasztó nehéz közel
 - Nehézség: -
 - Fázisok: (M)egakasztás
 - Végbevitel követelménye: "**Lovas harc**" fortély 2. fokától jár
-- Hatás: Ha megvannak a követelmények, akkor megelőző (M)egakasztást dobhatsz minden ellenfeled ellen. Ha a támadás sikeres, az ellenfél elveszíti a támadást, de nem sebződik.
+- Hatás: Ha megvannak a követelmények, akkor megelőző (M)egakasztást dobhatsz minden veled harcérintkezésben levő ellenfeled ellen. Ha a támadás sikeres, az ellenfél elveszíti a támadást, de nem sebződik. Látható, hogy így sebezni nem tudsz, de a feléd irányuló támadásokat elháríthatod.
