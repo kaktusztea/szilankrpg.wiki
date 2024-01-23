@@ -1,7 +1,7 @@
 → [Lovas harc fejezet](https://github.com/kaktusztea/km100/blob/master/md/056_lovas_harc.md)
 
 ## Nem harci lovaglás (áttenni)
-Lovaglás: minden szárazföldi állatra jó, 1 óra gyakorlás után megkapja ingyenes Háttér fortélyban. Pl. "Elefántlovas".
+Lovaglás: minden szárazföldi állatra jó, 1 óra gyakorlás után megkapja ingyenes [Háttér fortélyban](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md). Pl. "Elefántlovas".
 
 ## Léglovaglás harc
 https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/leglovaglas.md
