@@ -4,7 +4,7 @@
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 
 ---
-## Lovas harc, Fortélyai és Manőverei
+## Lovas harc menete, Fortélyai és Manőverei
 
 Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lova állandó mozgása, fenyegetése miatt. Sok függ viszont a [Lovaglás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) szintjétől és a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély megtanult fokainak mértékétől.
 
