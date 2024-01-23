@@ -23,7 +23,7 @@ Harcértékek = gyalogos harcértékek  +  harcmodor bónuszok Lovaglás képzet
 Akinek csak Lovaglás képzettsége van, még nem képes lóról harcolni, gyalogos harcértékeihez a képzetlen harcmodor harcérték levonásai adódnak hozzá.
 
 - **Követelmény**: [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
-- Az alapból használt harcmodor harcértékek (pl. Kardvívás) számítanak és ehhez **hozzáadódik** a Lovaglás képzettségből, mint egy újabb harcmodorból adódó bónuszok a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortélynál leírt mértékben.
+- Az alapból használt gyalogos harcmodor harcértékei (pl. Kardvívás) számítanak és ehhez **hozzáadódik** a Lovaglás képzettségből - mint egy újabb harcmodorból adódó - bónuszok a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortélynál leírt mértékben.
 - Tehát `3.szintű` **Lovaglással** ugyanannyi a harcértéke, mint ló nélkül, az alatt járnak a képzetlenségből adódó levonások
 - A 3. szint fölött viszont jönnek a plusz harcérték módosítók.
 - A harcértékekhez nem adódik hozzá pluszban a [Harc magasabbról](https://github.com/kaktusztea/km100/blob/master/md/055_01_harci_helyzetek.md#harc-magasabbr%C3%B3l) módosítója
