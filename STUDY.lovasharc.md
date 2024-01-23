@@ -1,12 +1,11 @@
 ## TODO
 - Áttenni a saját [fejezetébe](https://github.com/kaktusztea/km100/blob/master/md/056_lovas_harc.md), Manővereket belinkelni a Manőver, Harci taktikákat meg a Harci taktikák oldal alatt.
-- VÉ csökkentés: A lovas alapból kapjon +3 (?) VÉ-csökkentést a "Lovas harc" minden foka után (minden gyalogos elleni támadására)? Egy lovast kimozogni sokkal kimerítőbb.
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 
 ---
 ## Lovas harc és fortélyaik
 
-Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lova állandó mozgása, fenyegetése miatt. Sok függ viszont a Lovaglás képzettség fokától és a „Lovas harc” fortély meglététől.
+Aki lóról harcol, az előnyben van, részben a magasabb pozíció, részben lova állandó mozgása, fenyegetése miatt. Sok függ viszont a [Lovaglás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) fokától és a [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély meglététől.
 
 Bővebben lásd
 - [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md) fortély
