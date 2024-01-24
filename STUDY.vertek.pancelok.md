@@ -7,13 +7,13 @@ Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://gith
 ---
 ## TODO
 - Kivasalni a nyitott, megjelölt részeket (hiányzó SFÉ, MGT, lenti TODO szekció, stb.)
+- SFÉ értékek meghatározása
+- MGT értékek meghatározása
 - 1 MGT → -1/5 mozgást igénylő képzettségpróbákra
 - 1:1-ben levonódik a Gyorsaságból (??) vagy csak 1/2??
 - Vértek rongálódásának modellezése (A különböző típusú támadások különféle nagyságú rongálódást okoznak pl. a páncélokon.)
-- SFÉ-k átgondolása
-- MGT-k meghatározása
-- Ár
-- Zajos páncél
+- Ár: az alap elem (átlagos acél mellvért) árát meghatározni
+- Zajos páncél: melyik zajos, melyik nem
 
 ---
 ---
