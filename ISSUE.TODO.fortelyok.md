@@ -1,6 +1,5 @@
 # ISSUE
 
----
 ## Titkos fortélyok
 
 12-15. képzettségszinteken kapható, spéci képességeket adó ismeretek\
