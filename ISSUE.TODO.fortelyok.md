@@ -1,6 +1,14 @@
 # ISSUE
 
 ---
+## Titkos fortélyok
+
+12-15. képzettségszinteken kapható, spéci képességeket adó ismeretek\
+Lehetnének ingyenes "Háttér fortélyok"\
+ez elvenné az egyediséget, mert mindenki megkapná, bár... lehet h jó így\
+Vagy tanulandó fortélyok (`15KP`)
+
+---
 ## Háttér "fortélyok"
 
 - Nemesség!!! (ne legyen!! Bár Márk szereti)
