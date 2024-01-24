@@ -108,6 +108,8 @@ kidolgozni a Képzettség leírásánál.
 ---
 ## Többszintű képzettségek listája
 
+Megéri hogy legyenek ilyenek, vagy bontsuk szét őket, olyan kevés van?
+
 Akrobatika
 - Esés
 - Ugrás
