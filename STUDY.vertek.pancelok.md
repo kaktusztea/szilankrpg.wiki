@@ -7,6 +7,11 @@ Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://gith
 ---
 ## TODO
 - Kivasalni a nyitott, megjelölt részeket (hiányzó SFÉ, MGT, lenti TODO szekció, stb.)
+- Vért nevek véglegesítése (összevonás, szétválasztás, stb)
+- ha véglegesek a nevek, a data állományokban is átvezetni
+  - data/konstansok.yaml
+  - data/skeletons/vertezet.yaml
+  - md/fortelyok.harci/vertviselet.md
 - SFÉ értékek meghatározása
 - MGT értékek meghatározása
 - 1 MGT → -1/5 mozgást igénylő képzettségpróbákra
@@ -14,6 +19,7 @@ Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://gith
 - Vértek rongálódásának modellezése (A különböző típusú támadások különféle nagyságú rongálódást okoznak pl. a páncélokon.)
 - Ár: az alap elem (átlagos acél mellvért) árát meghatározni
 - Zajos páncél: melyik zajos, melyik nem
+
 
 ---
 ---
