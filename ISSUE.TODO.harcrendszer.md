@@ -239,12 +239,6 @@ Többen harcolnak egy ellenféllel. A társ hogyan fér hozzá az ellenfélhez, 
 ```
 
 ---
-## Emberméret-módosító fegyveres harcban
-`TODO_HARC_#10.`
-
-Kidolgozni a méretek különbözőségét.
-
----
 ## Átlagemberek szintje, értékei
 `TODO_HARC_#18.`
 
