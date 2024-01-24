@@ -1,9 +1,14 @@
 # ISSUE
 
-## Képzettség-párok
+##  Képzettség szint bónuszok fixen
 
-Megszűnjenek a Képzettség-párok? Annyira ritkák.\
-Milyenek vannak jelenleg?
+Honnan jöjjenek?
+
+(6), 9, 12, 15 szinteken jöjjenek.
+
+- Bálint: Szerintem elég lenne a 9. szinttől (mester).
+- Márk: 6. szinttől is adjon
+- csak szekunder képzettségek adjanak ilyet?
 
 ---
 ## Primer és Szekunder képzettségek
