@@ -19,7 +19,7 @@ Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://gith
 ---
 ## Vértek, Páncélok
 
-Kapcsolódó harci fortély: [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md) ⭕
+Kapcsolódó harci fortély: **[Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md)**
 
 Egy páncélt három jellemző ír le: a Sebzésfelfogó Érték (**SFÉ**), a Mozgásgátló tényező (**MGT**) és az **Ár**. Ezeket az alábbi jellemzők befolyásolják:
 
@@ -49,6 +49,8 @@ A fenti jellemzők fordított nézetőpontból:
 - kidolgozottság minősége (illesztések) → MGT-re hat
 - mennyire passzol a vértviselő testére → MGT-re hat
 - csatolt elemek száma → MGT-re és védett területre hat
+
+<br />
 
 ---
 ### Sebzésfelfogó Érték (SFÉ)
@@ -93,6 +95,8 @@ A különböző fém ötvözetek alapanyagai változtathatnak az SFÉ értékeke
 |Abbitacél|+5|10x|
 |Mithrill|+10|100x|
 |Lunír|⭕+10-20|"a csillagos ég"|
+
+<br />
 
 ---
 ### Mozgásgátló Tényező (MGT)
@@ -231,6 +235,8 @@ Ha megsérül a vért, az bizony előbb-utóbb akadályozni fog a mozgásban.
 
 ⭕**Opcionális szabály**: az **MGT** az eredetihez képest annyi százalékkal nő, amennyi a vért Sérülés jellemzője.⭕
 
+<br />
+
 ---
 ### Páncél tagok és a védett terület
 
@@ -239,6 +245,8 @@ Ha megsérül a vért, az bizony előbb-utóbb akadályozni fog a mozgásban.
 |Mellvért|50%|Csak a torzót védi elöl, hátul, oldalt.|
 |+ Sisak|+10%|A fejet védi|
 |Felkarok / alkarok / combok / lábszárak|+10%\*|Tagonként értendő a +10%.|
+
+<br />
 
 ---
 ### Páncéldobás
@@ -250,6 +258,8 @@ százalékdobás k10-zel
 Az áldozat dobja `k10`-el ellenfele sebzésdobása után (közben). Tulajdonképpen egy egyszerűsített százalékdobás, hogy a csapás páncéllal fedett területet talált-e el. Minden páncél **X %**-ban védi a testet. **X**-et a fenti táblázatból lehet kiszámolni.
 
 ⚡Például: torzót, felkart és alkart védő páncél a test `70%`-át védi (`50+10+10`). Így `k10`-en az `1-7`-es dobás esetén véd a páncél, `8-10`-es esetén nem, mert a csapás fedetlen részt talált el.
+
+<br />
 
 ---
 ### Vértviselet fortély
@@ -267,6 +277,8 @@ Ennek a fortélynak az ismerete csökkenti az MGT okozta levonások hatását.
 ```
 
 ⭕A Tulajdonság- és Képzettségpróbáknál is csökkenjen a büntetés?⭕
+
+<br />
 
 ---
 ### Páncél Ára
@@ -295,6 +307,8 @@ A plusz csatolt tagok egyenként a mellvért-darab `1/5`-ét érik, azaz egy tel
 #### Miért százalék érték az „Ár”?
 
 Az SFÉ táblázatban nem véletlenül _százalék_ értékek szerepelnek arany, vagy más fizetőeszköz helyett. Ennek oka az, hogy tájegységtől függően más-más a vértek ára. Itt csak az egyes típusok közötti ár-arányt adtuk meg. Természetesen ebbe is bele lehet kötni, hogy pl. egy adott országban nem pont ezek az arányok, de ennyire részletes bontásba véleményünk szerint értelmetlen belemenni – felesleges bonyolítás lenne.
+
+<br />
 
 ---
 ### Példa egy páncél leírására
