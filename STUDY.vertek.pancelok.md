@@ -28,6 +28,13 @@ Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://gith
 - A sodronyinget megnevezés úgy vélem egy rossz fordítás, vagy akármi, nyugodtan kivehetjük, és lehetnének jobb SFÉ-jű, finomabb gyűrűkből készült láncingek, amik a sodronying értékeit hozzák. ÉS lehet hogy a bőr vs. keményített páncélnál is lehetne ugyanez, SFÉ tartománnyal (-tól, -ig)
 - Szóval a páncél kidolgozottsága hathatna az SFÉ mértékére is, nem csak az MGT-re. Pl, brigantin amiben vastagabb lemezek vannak, vagy a láncing finomabb láncszemekből...
 
+x
+
+- Láncing: alatta és fölötte is hordtak textíliát. Fölötte azért, mert ez volt az IFF (identification friend or foe). Rajta volt a címered, a színedet felismerték a társaid. Ez a ruházat a lovagoknál az ún. surcoat, magyar megfelelőjét nem találtam, de ez az a szerkó amin a lovagok címere szokott lenni. Ennek a ruházatnak nincs ujja, amolyan mellény+szoknya. Van közülük vastag, bélelt, meg van vékonyabb de erős posztó. Az az elmélet is él, hogy azért hordták, mert a napon forró lesz a fém, és ha a tenyereddel hozzáérsz, magad is meg tudod égetni, plusz hogy fel tudja sérteni a tenyered amiatt is hogy megkarcol. Ennek ellentmond hogy épp ujjai nem voltak ennek a surcoatnak. A láncvért valójában tök jól tud szellőzni, szóval nem annyira para a forrósodás. Tud forró lenni, de a kesztyű meg az alatta hordott öltözet megvéd.
+- Alatta azért hordanak bélést, mert az átforrósodó fémtől az védi a bőröd, valamint a csapásokat az tompítja. De ez a bélés nem egy bőrmellény vagy kivert bőr akármi, hanem egy posztó, bélelt ruházat, amit angolul gambesonnak neveznek, magyarul fegyverkabátnak. 
+- Önmagában a láncvért egyáltalán nem okoz MGT-t, mert igaz hogy nehéz mint állat, de a testeden hordva nagyon jól eloszlik a súlya, észre se veszed, és a mozgásodban pedig egyáltalán nem korlátoz. Ami picit nehezíti a mozgásodat, az inkább a bélelt fegyverkabát, e az se vészesen.
+
+
 ---
 ---
 ## Vértek, Páncélok
