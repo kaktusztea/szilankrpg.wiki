@@ -14,6 +14,14 @@ A szóbeli fejlesztés eredményeit
 
 Jelenleg már 4 alfajtája van. Struktúrálni.
 
+### 4. típus (Háttér fortélyok)
+
+Olyan fortélyok, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
+pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
+1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
+
+
+
 ---
 ## Harcmodor képzettség leírása
 
