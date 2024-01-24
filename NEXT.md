@@ -1,8 +1,13 @@
 # Következő lépések a fejlesztésben
 
-## Beírni
 
-A szóbeli fejlesztés eredményeit
+## Varázslás Kezdeményezése
+
+Kérdéses:
+- Mágia "harcmodor-sebesség": "Tradíció + Gyorsaság" - ez OK. Beírni új bekezdésbe.
+- Mágia "fegyver" Sebesség értéke honnan jöjjön? Ha az Arkánumból, akkor több Arkánum használatánál mi lesz? Ha az adott Formulából, akkor legyen saját Sebesség értéke a formuláknak? (ne)
+
+
 
 ## Mágia célzása
 
