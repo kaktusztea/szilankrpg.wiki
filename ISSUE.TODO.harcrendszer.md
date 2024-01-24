@@ -287,7 +287,7 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 - https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#fejbe-v%C3%A1g%C3%A1s
 
 ---
-## Kábulat ÉP alkalmazás példa - akutalizálni
+## Kábulat ÉP alkalmazás példa - aktualizálni
 
 [link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
 
