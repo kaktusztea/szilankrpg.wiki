@@ -81,13 +81,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 → Forgatási mód pedig megszűnik..?
 
 ---
-## Pajzsok
-
-→ Véglegesítés, MGT tisztázása
-→ Ha csak pajzs van a kézben, milyen értékekkel harcol és mi a pajzs KÉ,TÉ értéke (és a harcmodor)?
-→ Nagy pajzs mellé max rövidkard méretű fegyvert lehet használni
-
----
 ## 00-ás dobás
 `PROB_HARC_#50`
 
