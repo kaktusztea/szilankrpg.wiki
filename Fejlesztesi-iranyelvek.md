@@ -40,22 +40,28 @@ Ezeket a táblázatokat aztán a [Tömör](https://github.com/kaktusztea/km100/b
 
 Amit ki kell dolgozni minden képzettségnél:
 
+- leírás
+- képzetlen próba
+- egyedi jellemzők
+- az egyes tudásszintekhez rendelt biztos tudás kifejtők
+
+<br />
+
 - Képzettségek egyes kiemelt szintjeinek (3,6,9,12,15) esetleges követelményei
   - A követelmények lehetőség szerint mérsékelt Tulajdonság igények legyenek
   - Lehetőleg kerüljük a képzettség és fortély követelményeket, vagy csak nagyon enyhe szinten tegyük be őket, így elkerülhetjük egy kaotikus függőség-gráf létrejöttét
 - Példákat írni az egyes képzettségpróba-nehézségekre
-- Az adott szinten mit tud biztos tudásból a karakter
+- Az adott szinteken mit tud biztos tudásból a karakter
 - Képzettségek egyes szintjei által adott speciális bónuszok
   - Ezek lehetnek tanulandó fortélyok (`15 KP`) vagy ingyenes [Háttér fortélyok](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md)
   - Ne adjanak hatalmas tápot, legyen sokkal fontosabb a hangulatosos, misztikus, "élmény" vonal
   - Példa: Lopózás/rejtőzés `12.szint` vagy `15.szint`(?): nem hagy nyomot a hóban (lásd mortelek). 
   - esetleg az adott szintekhez oda lehet írni, hogy az a szint melyik fortély (egyik) követelménye
   - Lehetnek esetleges mellékhatások is!! Pl. mászás 12-nél már módosulhat a kézforma egy kicsit.
-- Van -e az adott képzettségnek „képzettség-párja”?
-- Csak biztos tudásból használható, vagy dobható rá próba? Az előbbiekre nem dobható próba, tehát ne is legyen példa próba-táblázat.
+- Csak biztos tudásból használható az egész képzettség, vagy dobható rá próba? Ha csak biztos tudásból, akkor ne is legyen példa próba-táblázat az adott képzettség leírásánál.
+- Lehetnek a képzettségnek olyan aspektusai, amelyek CSAK biztos tudásból oldhatók meg. Ezeket külön megemlíteni.
 
 ---
-
 ## Fortélyok létrehozásához, leírásához
 
 - Nincs szükség +500db D20-ból átemelt fortélyra, csak nagyon indokolt esetben. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Háttér-fortélyként](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma-Fortélyban](https://github.com/kaktusztea/km100/blob/master/md/031_karmak.md). Tehát D20-hoz képest **sokkal kevesebb** Fortély legyen.
