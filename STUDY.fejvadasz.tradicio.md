@@ -8,3 +8,11 @@ Játektechnikailag ugyanaz, de lore szerint más forrásból eredő, nem harci d
 - 7., 9., 11., 13., 15. szint: plusz sebzés
 - 6., 8., 10., 12., 14. szint: plusz KÉ
 ```
+
+### Kobratánc
+
+Az is ide jöjjön. Hogy illesszük be?
+
+Legyen fortély, adott "Fejvadász Tradíció" szint követelménnyel?
+
+Jelenleg [Titkos fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.titkos/kobratanc.md), de át kéne gondolni.
