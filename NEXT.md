@@ -25,8 +25,6 @@ Olyan fortélyok, amik ingyen jönnek képzettségekhez, ha minimális időt gya
 pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
 1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
 
-
-
 ---
 ## Harcmodor képzettség leírása
 
@@ -43,6 +41,11 @@ Csinálni 12, 15. szintű karaktereket.
 Gondolatok:
 - 12 előnye: mindennel osztható
 - 15 előnye: a képzettség-skála is 15 fokú
+
+---
+## Segédletek frissítése
+[Karakteralkotáshoz táblázatok v6.3 (PDF)](https://github.com/kaktusztea/km100/raw/master/segedlet/km100_segedlet_karakteralkotas_v6.3.pdf?raw=true)
+[Tömör szabályrendszer v6.1 (PDF)](https://github.com/kaktusztea/km100/raw/master/segedlet/km100_tomor_v6.1.pdf?raw=true)
 
 ---
 ## Fortély tápkategóriák
