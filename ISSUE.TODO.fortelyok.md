@@ -74,12 +74,6 @@ Legyen külön (fortély)? (Iván)
 Ez jelenleg Manőver. Legyen fortély?
 
 ---
-## Kobratánc titkos fortély
-
-- max `6 ÉP`-s seb...?
-- `TÉ:+15`, (`VÉ:+10`)
-
----
 ## Fortélyok doksiban Fárasztás elavult
 Márk észrevétele.
 
