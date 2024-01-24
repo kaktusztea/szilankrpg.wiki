@@ -1,11 +1,6 @@
 # ISSUE
 
 ---
-## Új fortélyok kidolgozása
-
-képzettség-kapcsoltak, kérdés, hogy mennyi kell?
-
----
 ## Háttér "fortélyok"
 
 - Nemesség!!! (ne legyen!! Bár Márk szereti)
@@ -97,6 +92,12 @@ Hatása: esetleg kevesebb KP-ért tanulhatna nyelveket...
 ---
 # TODO
 
+---
+## Új fortélyok kidolgozása
+
+képzettség-kapcsoltak, kérdés, hogy mennyi kell?
+
+---
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
 
 A követelményeiket újra meghatározni enek megfelelően.
