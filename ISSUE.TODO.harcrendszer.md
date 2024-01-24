@@ -190,11 +190,6 @@ Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://githu
 
 - [link](https://github.com/kaktusztea/km100/blob/master/md/055_01_02_harci_helyzetek.md)
 
----
-### Lóról leesés
-
-Ide, vagy ne ide?\
-⭕TODO
 
 ---
 ### Megrendült
