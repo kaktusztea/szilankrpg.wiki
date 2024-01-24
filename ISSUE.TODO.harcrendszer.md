@@ -53,49 +53,6 @@ Hogy menjen?
 Mindig `5 VÉ` legyen konstans (nem kell kiskockát nézni, gyorsít); +/-1 (előnyös hátrányos)
    
 
-### a.) VÉ csökkentés
-
-**VÉ csökkentés** - HA MEGVAN A VÉGLEGES, AKKOR MÓDOSÍTANI ANNAK MEGFELELŐEN MINDENHOL A HARCRENDSZER DOKBAN!!
-
-Hátrányos helyzetű: (3 lehetőség van)
-
-### a.) megoldás verziói
-- I. Nem csökkent VÉ-t
-- II. fix 2 VÉ-t csökkent...?
-- III. (Kiskocka/2) (fel vagy lefele kerekítve)
-- Előnyös helyzetű: kiskockával csökkent VÉ-t
-- +2 pengehossznál: nagykockával csökkent VÉ-t
-
-
-### b.) Ugyanez, csak 1 kategóriával nagyobb csökkentés
-- hátrányos helyzetű: kiskockával csökkent VÉ-t
-- Előnyös helyzetű: nagykockával csökkent VÉ-t
-- +2 pengehossznál: 2 kocka összegével csökkent VÉ-t
-- De ez már brutális lenne. 2 kör és vége a harcnak.
-
-Esetleg emelni az alap VÉ-t.. Az viszont az Első Vágás manőver és meglepetésből támadásokat rontaná le.
-
-
-### c.) Mindenki **kiskockával** csökkent - **MOST EZT HASZNÁLJUK**
-
-- Hátrányos helyzetű: -1 (-2)
-- Előnyös helyzetű: +1 (+2)
-- Fárasztás harci taktika: kiskockából nagykockát csinál (az alkalmazó 3 VÉ csökkenést szenved el)
-
----
-## Túlütés, VÉ csökkentés
-
-### a.) 2 sávos módszer - **MOST EZT HASZNÁLJUK**
-- adunk +20 VÉ-t mindenkinek
-- így a sima találat (TÉ dobás>=VÉ) rögtön sebző
-- ami támadó dobás a VÉ alá megy, az mindig VÉ-t csökkent. Muszáj, mert egy pajzsos fickó VÉ-jét senki nem verné le soha...
-
-### b.) 3 sávos módszer
-- marad, ahogy most
-- 20-al túl kell ütni a VÉ-t sebzéshez
-- VÉ csökkentés csak akkor van, ha túldobta a támadó a VÉ-t.
-
-
 ---
 ## Sebzésnél mi legyen a VÉ csökkentéssel?
 
@@ -131,11 +88,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 → Nagy pajzs mellé max rövidkard méretű fegyvert lehet használni
 
 ---
-## Lovas harc
-   
-Ötlet: teljesen alap harcértékek (harcmodor is beszámít pl. kardvívás) PLUSZ hozzáadódnak a Lovaglás képzettségből bónuszok, mintha HARCMODOR lenne!! Tehát 3.szintű lovaglással ugyanannyi a harcértéke, mint ló nélkül. Ez OK is szerintem. A fölött viszont jönnek a pluszok. Mert hát egy képzett lovas ellen k. szar harcolni.
-
----
 ## 00-ás dobás
 `PROB_HARC_#50`
 
@@ -147,13 +99,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 	- Elemi Erő aura? (már be van írva, nem...?)
 
 - támadó +5 SP bónuszt adhat sebzéséhez.
-
----
-
-## Testrészre támadás
-`PROB_HARC_#59`
-
-A Harci anatómia erre is adjon valamilyen bónuszt...? Szerintem ne..
 
 ---
 ## Nem harci sebződések
@@ -198,10 +143,16 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 	- a FT próba nehézsége inkább legyen pont akkora legyen, amekkora az okozott ÉP seb.
 	- Mi legyen az Erőbónusszal? Hozzáadódjon? Egyéb bónuszok nem adódnak hozzá.
 
+
 ---
 ---
 # TODO
 
+## Nagy méretű lények
+
+Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés, stb.
+
+---
 ## Harci alakzatok összegyűjtése, kidolgozása
 
 Alakzatharc fortélyhoz
