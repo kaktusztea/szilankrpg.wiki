@@ -15,4 +15,4 @@ Minden légi állatra jó, 1 óra gyakorlás után megkapja ingyenes Háttér fo
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 - nem harcra trenírozott ló támadásra megbokrosodik! Beírni.
 - Lótáncoltatás Célzás Mozgás szorzója mennyi?
-- Lóról leesés próba
+- Lóról leesés: harci szituáció, de a "Lovas harc" alá kell beírni. Link rá a "Harci szituációk" alól.
