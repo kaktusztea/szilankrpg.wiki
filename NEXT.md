@@ -9,9 +9,10 @@ A szóbeli fejlesztés eredményeit
 → befejezni, beírni
 
 ---
-## Lovasharc kidolgozása
 
-Lásd a [STUDY](./STUDY.lovasharc) oldalát.
+## Háttér fortélyokat kicsit egyértelműsíteni
+
+Jelenleg már 4 alfajtája van. Struktúrálni.
 
 ---
 ## Harcmodor képzettség leírása
