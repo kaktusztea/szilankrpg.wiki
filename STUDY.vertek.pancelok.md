@@ -20,6 +20,13 @@ Ha kész, akkor ez lesz a végleges helye: [058_vertek_pancelok.md](https://gith
 - Ár: az alap elem (átlagos acél mellvért) árát meghatározni
 - Zajos páncél: melyik zajos, melyik nem
 
+---
+## Kutatott anyagok
+
+- A fegyverkabát sok rétegnyi lenből/vászonból álló "páncél", ami a vágó fegyvertől tud némi védelmet adni, és talán picivel jobban véd zúzófegyverek ellen (képzeld el hogy egy párna van előtted, valaki azt megüti, az energia szétoszlik), de itt is számíthat az anyag minősége, talán a selyem jobban véd. Fém páncélok alá is hordják, hogy kipárnázzon. Mellesleg rohadt meleg lehet, és ha megázik megszívhatja magát vízzel (?). SFÉ-je lehetne Sz1 V2 Z3
+- A brigantin egy bőr, vagy vászon(?) kívülről, belülre fémlemezek vannak erősítve. Hogy miért belülre, ezt nem tudja senki, tradíció. Úgy mint egy láncingnél, a szúró fegyverek könnyebben átjuthatnak rajta, de vagdosás, zúzás ellen jobb lehet. SFÉ-t nézve, érzésem szerint a sodronying fölött lehet. SFÉ-je lehetne Sz10 V12 Z12  (+/- 2?)
+- A sodronyinget megnevezés úgy vélem egy rossz fordítás, vagy akármi, nyugodtan kivehetjük, és lehetnének jobb SFÉ-jű, finomabb gyűrűkből készült láncingek, amik a sodronying értékeit hozzák. ÉS lehet hogy a bőr vs. keményített páncélnál is lehetne ugyanez, SFÉ tartománnyal (-tól, -ig)
+- Szóval a páncél kidolgozottsága hathatna az SFÉ mértékére is, nem csak az MGT-re. Pl, brigantin amiben vastagabb lemezek vannak, vagy a láncing finomabb láncszemekből...
 
 ---
 ---
