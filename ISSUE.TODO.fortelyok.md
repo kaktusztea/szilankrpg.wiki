@@ -6,6 +6,11 @@
 - Lehetnének ingyenes "Háttér fortélyok" - ez elvenné az egyediséget, mert mindenki megkapná, bár... lehet h jó így
 - VAGY tanulandó fortélyok (`15KP`)
 
+Márk:
+- _12. szint: a karakter a megült állattal folyamatos telepatikus kapcsolatban van, képes csupán a gondolataival irányítani őt. De az nem köteles engedelmeskedni, ez pusztán kétoldalú kommunikáció, nem akaratirányítás. Ha van a lovasnak  egy olyan állata, amellyel régóta egy párost alkotnak, akkor már bármekkora távolságból képes kommunikálni vele.
+- _15. szint: a lovas ideiglenesen egybeolvad asztrálian és mentálisan az állattal, egy egységet alkotnak. A lovas érzékel az állat érzékszerveivel is, és saját testeként mozog vele
+
+
 ---
 ## Háttér "fortélyok"
 
