@@ -9,6 +9,7 @@
 
 - Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
 
+---
 ## Varázslás Kezdeményezése
 
 Kérdéses:
