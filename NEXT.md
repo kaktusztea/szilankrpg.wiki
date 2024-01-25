@@ -8,10 +8,18 @@ Kérdéses:
 - Mágia "fegyver" Sebesség értéke honnan jöjjön? Ha az Arkánumból, akkor több Arkánum használatánál mi lesz? Ha az adott Formulából, akkor legyen saját Sebesség értéke a formuláknak? (ne)
 
 
-
+---
 ## Mágia célzása
 
 → befejezni, beírni
+
+
+---
+## Képzettség szint bónuszok / Titkos fortélyok
+
+Mi legyen? Ingyen járjanak mint Háttér fortély
+- [Titkos fortélyok](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#titkos-fort%C3%A9lyok)
+
 
 ---
 
