@@ -20,14 +20,13 @@ Kérdéses:
 ---
 ## Mágia célzása
 
-→ befejezni, beírni
+→ [befejezni, beírni](STUDY.magia.celzasa)
 
 
 ---
 ## Képzettség szint bónuszok / Titkos fortélyok
 
-Mi legyen? Ingyen járjanak mint Háttér fortély
-- [Titkos fortélyok](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#titkos-fort%C3%A9lyok)
+→ [Mi legyen?](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#titkos-fort%C3%A9lyok)
 
 
 ---
