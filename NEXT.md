@@ -1,6 +1,14 @@
 # Következő lépések a fejlesztésben
 
 
+## Lovaglás, Léglovaglás
+
+- kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
+
+- Léglovagláshoz: "Léglovas harc" 3 fokú fortély létrehozása. Ugyanazt adja, mint a "Lovas harc".
+
+- Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
+
 ## Varázslás Kezdeményezése
 
 Kérdéses:
