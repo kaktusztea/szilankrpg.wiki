@@ -16,3 +16,11 @@ Minden légi állatra jó, 1 óra gyakorlás után megkapja ingyenes Háttér fo
 - nem harcra trenírozott ló támadásra megbokrosodik! Beírni.
 - Lótáncoltatás Célzás Mozgás szorzója mennyi?
 - Lóról leesés: harci szituáció, de a "Lovas harc" alá kell beírni. Link rá a "Harci szituációk" alól.
+- Lóval legázolás❓legyen❓
+- Körbevéve, beszorítva: ??
+- Félhátulról, hátulról jön egyszerre igen sok támadás ??
+- Lovas roham
+  - Lovaglás képzettségpróba ⭕xx⭕ célszám ellen
+- Lovas támadás galoppból
+  - Lovaglás képzettségpróba ⭕xx-as⭕ célszám ellen
+- Legyen még plusz lovas harci taktika?
