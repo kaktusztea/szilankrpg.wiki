@@ -9,7 +9,6 @@
 ## Lovaglás, Léglovaglás
 
 - kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
-
 - Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
 
 ---
