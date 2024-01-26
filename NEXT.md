@@ -34,7 +34,7 @@ pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bü
 
 
 ---
-## Képzettség szint bónuszok / Titkos fortélyok
+## Képzettség szint bónuszok (Háttér fortélyok IV.)
 
 → [Mi legyen?](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#titkos-fort%C3%A9lyok)
 
