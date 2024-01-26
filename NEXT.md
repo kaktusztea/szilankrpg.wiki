@@ -1,6 +1,18 @@
 # Következő lépések a fejlesztésben
 
+---
+## Hátterek
 
+Jelenleg már 4 alfajtája van.
+
+### 5. (?) típus (Háttér)
+
+Mehet a Bónusz Hátterek alá
+Olyan fortélyok, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
+pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
+1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
+
+---
 ## Teszt Karakteralkotás
 - v7.8 használata!
 - 6, 9. szintű varázslókat csinálni (már van 3, 15)
@@ -10,18 +22,6 @@
 
 - kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
 - Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
-
----
-## Hátterek
-
-Jelenleg már 4 alfajtája van. Struktúrálni.
-
-### 5. (?) típus (Háttér)
-
-Mehet a Bónusz Hátterek alá
-Olyan fortélyok, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
-pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
-1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
 
 
 ### Karmák
