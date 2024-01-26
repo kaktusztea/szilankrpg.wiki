@@ -1,6 +1,12 @@
 # Következő lépések a fejlesztésben
 
 
+## Teszt Karakteralkotás
+- v7.8 használata!
+- 15. szintű varázslónak képzettségeket rendesen beírni
+- 3, 6, 9. szintű varázslókat csinálni
+
+---
 ## Lovaglás, Léglovaglás
 
 - kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
