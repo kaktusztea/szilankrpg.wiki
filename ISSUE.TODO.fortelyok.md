@@ -2,7 +2,9 @@
 
 ## Titkos fortélyok
 
-12-15. képzettségszinteken kapható, spéci képességeket adó ismeretek\
+Lehet, hogy át kéne nevezni és nem csak a Titkos, hanem minden **ingyenes** "Képzettség-Bónusz Háttér-fortély" ide tartozna. Nem csak a 12-15. szinten kapottak.
+
+A 12-15. képzettségszinteken kapható, spéci képességeket adó ismeretek\
 - Lehetnének ingyenes "Háttér fortélyok" - ez elvenné az egyediséget, mert mindenki megkapná, bár... lehet h jó így
 - VAGY tanulandó fortélyok (`15KP`)
 
