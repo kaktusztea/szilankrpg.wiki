@@ -19,6 +19,11 @@ pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bü
 1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
 
 ---
+## Képzettség szint bónuszok (Háttér fortélyok IV.)
+
+→ [Mi legyen?](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#titkos-fort%C3%A9lyok)
+
+---
 ## Varázslás Kezdeményezése
 
 - [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
@@ -31,12 +36,6 @@ pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bü
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
-
-
----
-## Képzettség szint bónuszok (Háttér fortélyok IV.)
-
-→ [Mi legyen?](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#titkos-fort%C3%A9lyok)
 
 ---
 ## Harcmodor képzettség leírása
