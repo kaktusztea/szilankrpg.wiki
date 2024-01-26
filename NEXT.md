@@ -12,15 +12,22 @@
 - Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
 
 ---
-## Háttér fortélyokat kicsit egyértelműsíteni
+## Hátterek
 
 Jelenleg már 4 alfajtája van. Struktúrálni.
 
-### 4. típus (Háttér fortélyok)
+### 5. (?) típus (Háttér)
 
+Mehet a Bónusz Hátterek alá
 Olyan fortélyok, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
 pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
 1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
+
+
+### Karmák
+
+Betenni a Hátterek alá?
+
 
 ---
 ## Képzettség szint bónuszok (Háttér fortélyok IV.)
