@@ -5,8 +5,6 @@
 
 - kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
 
-- Léglovagláshoz: "Léglovas harc" 3 fokú fortély létrehozása. Ugyanazt adja, mint a "Lovas harc".
-
 - Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
 
 ---
@@ -45,17 +43,6 @@ pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bü
 
 - [Harcmodorok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/harcmodorok.md) képzettség
 - A [Harcrendszer fejezetéből](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) bemásolni a képzettség alá (is?).
-
----
-## Karakter max szint meghatározása
-
-Csinálni 12, 15. szintű karaktereket.
-- Varázshasználó
-- Harcos (mekkora a TÉ/VÉ-je)
-
-Gondolatok:
-- 12 előnye: mindennel osztható
-- 15 előnye: a képzettség-skála is 15 fokú
 
 ---
 ## Segédletek frissítése
