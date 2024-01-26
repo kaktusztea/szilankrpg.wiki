@@ -2,11 +2,7 @@
 
 ## Titkos fortélyok
 
-Lehet, hogy át kéne nevezni és nem csak a Titkos, hanem minden **ingyenes** "Képzettség-Bónusz Háttér-fortély" ide tartozna. Nem csak a 12-15. szinten kapottak.
-
-A 12-15. képzettségszinteken kapható, spéci képességeket adó ismeretek\
-- Lehetnének ingyenes "Háttér fortélyok" - ez elvenné az egyediséget, mert mindenki megkapná, bár... lehet h jó így
-- VAGY tanulandó fortélyok (`15KP`)
+Lehet, hogy át kéne nevezni és nem csak a Titkos, hanem minden **ingyenes** "Képzettség-Bónusz Háttér-fortély" ide tartozna. Nem csak a 12-15. szinten kapottak. Ne automatikusan járjon, hanem lehessen választani. Pl. "Speciális fegyver használata".
 
 Márk: ("Állat testvér"-rel összevonni, ingyenessé tenni)
 - _12. szint: a karakter a megült állattal folyamatos telepatikus kapcsolatban van, képes csupán a gondolataival irányítani őt. De az nem köteles engedelmeskedni, ez pusztán kétoldalú kommunikáció, nem akaratirányítás. Ha van a lovasnak  egy olyan állata, amellyel régóta egy párost alkotnak, akkor már bármekkora távolságból képes kommunikálni vele.
