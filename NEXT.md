@@ -3,8 +3,7 @@
 
 ## Teszt Karakteralkotás
 - v7.8 használata!
-- _15. szintű varázslónak képzettségeket rendesen beírni
-- 3, 6, 9. szintű varázslókat csinálni
+- 6, 9. szintű varázslókat csinálni (már van 3, 15)
 
 ---
 ## Lovaglás, Léglovaglás
