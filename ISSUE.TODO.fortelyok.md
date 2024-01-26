@@ -10,6 +10,8 @@ Márk:
 - _12. szint: a karakter a megült állattal folyamatos telepatikus kapcsolatban van, képes csupán a gondolataival irányítani őt. De az nem köteles engedelmeskedni, ez pusztán kétoldalú kommunikáció, nem akaratirányítás. Ha van a lovasnak  egy olyan állata, amellyel régóta egy párost alkotnak, akkor már bármekkora távolságból képes kommunikálni vele.
 - _15. szint: a lovas ideiglenesen egybeolvad asztrálian és mentálisan az állattal, egy egységet alkotnak. A lovas érzékel az állat érzékszerveivel is, és saját testeként mozog vele
 
+→ [Fejvadász Tradíció magas szintű spécijei](STUDY.fejvadasz.tradicio#magas-szintek-sp%C3%A9ciei)
+
 
 ---
 ## Háttér "fortélyok"
