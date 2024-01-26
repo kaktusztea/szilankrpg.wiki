@@ -38,7 +38,6 @@
 ## STUDY (nagy, átfogó struktúrális tervek, modellek)
 
 - [Lovasharc](./STUDY.lovasharc)
-- [Maximum szint](./STUDY.maximum-szint)
 - [Vértek, páncélok](./STUDY.vertek.pancelok)
 - [Pajzsok, pajzshasználat](./STUDY.pajzsok.pajzshasznalat)
 - [Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
