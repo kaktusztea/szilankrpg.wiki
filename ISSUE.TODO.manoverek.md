@@ -6,7 +6,7 @@ Nem túl durva a 2. fokának követelménye\
 ([Harci anatómia fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) - 2.fok)
 
 ---
-## Öklelés" és "Pajzzsal öklelés"
+## "Öklelés" és "Pajzzsal öklelés"
 
 Összevonjuk őket?
 
