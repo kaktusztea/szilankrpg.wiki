@@ -13,16 +13,15 @@ Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karak
 ---
 ## Tulajdonségok +5-ös extrái
 
+Legyen egyáltalán?
+
 - [Tulajdonságok leírásánál](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#er%C5%91)
 
+- Jó lenne kerülni a kacifántos kivétel-szabályokat.
 
----
-## Fajok érzékei
-
-- [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md) tápolható
-- [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
-
-Konkrétan ezek szintejei mit adjanak és hogy viszonyuljanak a Vaklharchoz. Ebben nem volt egyetértés.
+- Erő +5: átütést ad (+1/+2?)
+- Gyorsaság +5: +1 Sebzés? (nem értek egyet...)
+- Ügyesség: ??
 
 ---
 ## Tulajdonságok maximuma: 7!
@@ -32,15 +31,14 @@ Minden mágia, stb extrával egy humanoid maximum ekkora értékkel rendelkezhes
 Jó ez?\
 Ez a _határ_ bővülhet faji bónusz miatt (nem pluszt adnak, csak a felső határ bővül ki..??)
 
+
 ---
+## Fajok érzékei
 
-## +5-ös tulajdonságok extrái
+- [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md) tápolható
+- [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
 
-Jó lenne kerülni a kacifántos kivétel-szabályokat.
-
-- Erő +5: átütést ad (+1/+2?)
-- Gyorsaság +5: +1 Sebzés? (nem értek egyet...)
-- Ügyesség: ??
+Konkrétan ezek szintjei mit adjanak és hogy viszonyuljanak a Vakharchoz. Ebben nem volt egyetértés.
 
 ---
 
@@ -92,10 +90,4 @@ Ha Aura lesz, akkor ezt frissíteni (Önurlaom, Érzékenység)
 ---
 # TODO
 
-## Nyelvismeretekre nincs felső korlát
-
-Már 1. szinten is fel lehet venni őket bármilyen szinten.
-
-Beírni.
-
----
+.
