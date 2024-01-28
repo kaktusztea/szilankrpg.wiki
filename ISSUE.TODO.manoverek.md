@@ -32,7 +32,7 @@ Lehessen szálfegyverrel is? Ha igen, legyen nehezebb?
 - Ha fejleszthető a manőver, akkor az 1.fok, 2.fok... felvételének követelményét
 - Hatását
 
-## Átnézni az össze Manővert a táblázatban
+## Átnézni az összes Manővert a táblázatban
 
 - ami piros, azt javítani/kidolgozni (követelményekkel)  
 - Ha elfogy a MFP, hogy legyen növelhető? (+10 KP elég béna)
