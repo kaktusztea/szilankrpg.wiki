@@ -1,5 +1,12 @@
 # Következő lépések a fejlesztésben
 
+
+---
+## Lovaglás, Léglovaglás
+
+- kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
+- Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
+
 ---
 ## Hátterek
 
@@ -16,17 +23,6 @@ pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bü
 ## Teszt Karakteralkotás
 - v7.8 használata!
 - 6, 9. szintű varázslókat csinálni (már van 3, 15)
-
----
-## Lovaglás, Léglovaglás
-
-- kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
-- Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
-
-
-### Karmák
-
-Betenni a Hátterek alá?
 
 
 ---
