@@ -68,6 +68,13 @@ Számítson, ha biztos tudásból van meg?
 Legyen egyáltalán? (Márk)
 
 ---
+## Nyelvismeretekre nincs felső korlát
+
+Már 1. szinten is fel lehet venni őket bármilyen szinten.
+
+Beírni.
+
+---
 
 ## Ősi nyelv ismerete
 
