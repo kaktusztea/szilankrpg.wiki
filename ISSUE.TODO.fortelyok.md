@@ -1,12 +1,16 @@
 # ISSUE
 
-## Bónusz Hátterek
+## Állat testvér (Bónusz Háttér)
 
 → [Állat testvér](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-%C3%A1llat-testv%C3%A9r)-rel összevonni az alábbiakat (by Márk):
 - _12. szint: a karakter a megült állattal folyamatos telepatikus kapcsolatban van, képes csupán a gondolataival irányítani őt. De az nem köteles engedelmeskedni, ez pusztán kétoldalú kommunikáció, nem akaratirányítás. Ha van a lovasnak  egy olyan állata, amellyel régóta egy párost alkotnak, akkor már bármekkora távolságból képes kommunikálni vele.
 - _15. szint: a lovas ideiglenesen egybeolvad asztrálian és mentálisan az állattal, egy egységet alkotnak. A lovas érzékel az állat érzékszerveivel is, és saját testeként mozog vele
 
-→ [Fejvadász Tradíció magas szintű spécijei](STUDY.fejvadasz.tradicio#magas-szintek-sp%C3%A9ciei)
+
+---
+## Fejvadász tradíció Bónusz Hátterei
+
+→ Lásd a [STUDY](STUDY.fejvadasz.tradicio#magas-szintek-sp%C3%A9ciei) oldalát.
 
 
 ---
