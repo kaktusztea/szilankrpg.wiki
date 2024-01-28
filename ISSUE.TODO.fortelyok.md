@@ -58,7 +58,7 @@ NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 Nem túl táp -e 1. fokúnak?
 
 ---
-### Harci akrobatika
+## Harci akrobatika
 
 Harci akrobatika mehessen szálfegyverrel is?
 
