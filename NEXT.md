@@ -20,15 +20,16 @@ pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bü
 1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
 
 ---
+## Állat testvér (Bónusz Háttér)
+
+→ [Link](ISSUE.TODO.fortelyok#%C3%A1llat-testv%C3%A9r-b%C3%B3nusz-h%C3%A1tt%C3%A9r)
+
+
+---
 ## Teszt Karakteralkotás
 - v7.8 használata!
 - 6, 9. szintű varázslókat csinálni (már van 3, 15)
 
-
----
-## Képzettség szint bónuszok (Háttér fortélyok IV.)
-
-→ [Mi legyen?](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#titkos-fort%C3%A9lyok)
 
 ---
 ## Varázslás Kezdeményezése
