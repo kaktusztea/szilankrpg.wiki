@@ -12,11 +12,6 @@ Márk: ("Állat testvér"-rel összevonni, ingyenessé tenni)
 
 
 ---
-## Háttér "fortélyok"
-
-- Nemesség!!! (ne legyen!! Bár Márk szereti)
-
----
 ## Harci fortélyok
 
 - ⭕**Ötlet_1**: HM követelményt bevezethetnénk: pl. 30 elköltött HM kell, hogy fel lehessen venni egy bizonyos fortélyt.⭕
