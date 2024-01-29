@@ -1,6 +1,5 @@
 # Következő lépések a fejlesztésben
 
-
 ---
 ## Lovaglás, Léglovaglás
 
@@ -10,20 +9,40 @@
 ---
 ## Hátterek
 
-Jelenleg már 4 alfajtája van.
+1.) Mindegyik al-háttér alá bevezető tanács szöveg az új kreálásához.
 
-### 5. (?) típus (Háttér)
+b.) Jelenleg már 4 alfajtája van. 5. (?) típus (Háttér)
 
-Mehet a Bónusz Hátterek alá
+Mehet a Bónusz Hátterek alá:\
 Olyan fortélyok, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
 pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
 1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
 
 ---
-## Állat testvér (Bónusz Háttér)
+## Harci láz - 3.fok
 
+Ez egy Bónusz Háttér, betenni a Bónusz Hátterekbe
+https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md
+
+---
+## Bevezetés
+
+000_bevezetes.md: szinkronizálni a README-md -vel, vagy akár ki is venni belőle az azonos szöveges részt
+
+---
+## Állat testvér (Bónusz Háttér)
 → [Link](ISSUE.TODO.fortelyok#%C3%A1llat-testv%C3%A9r-b%C3%B3nusz-h%C3%A1tt%C3%A9r)
 
+---
+## nem encode-olt anchor linkek (in-document)
+
+- python script: [ekezet_encode.py](https://github.com/kaktusztea/km100/blob/master/code/ekezet_encode.py)
+- regexp még nem jó
+```
+grep -RE '(\#[a-z].+á[a-z].+\))'         á/é/ö/ü/ó/ő/ú/ű
+
+(\#[a-z].+\))
+```
 
 ---
 ## Teszt Karakteralkotás
