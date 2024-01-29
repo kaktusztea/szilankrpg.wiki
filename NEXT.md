@@ -3,7 +3,8 @@
 ---
 ## Lovaglás, Léglovaglás képzettség
 
-- kifejteni az ingyenes Háttér fortélyos dolgot más állatokra
+- kifejteni az ingyenes Háttér dolgot más állatokra
+- Létrehozni a [Bónusz Hátterek](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md) alatt egy új Hátteret: "Lovaglás: (__földi hátas faj__)"
 - Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
 
 ---
