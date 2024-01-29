@@ -1,11 +1,9 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Lovaglás, Léglovaglás képzettség
+## Lovas harc
 
-- Létrehozni a [Bónusz Hátterek](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md) alatt egy új Hátteret: "Lovaglás: (__hátas faj__)"
-  - Ha megvan a Lovaglás/Léglovaglás, akkor ha egy eddig nem ült fajt akar megülni a karakter, akkor ha minimális időt gyakorlásra szán (1 óra), akkor ugyanúgy képes onanntól kezdve az adott állatot ugyanolyan képezttség-szinttel megülni, mint az elsődleges fajt (ló pl). Ha hirtelen üli meg, akkor a képzetlen lovas értékeivel használhatja.
-- Lovas harc mint fejezet és Lovas harc mint fortély. Zavaró lehet. Átnevezni a fejezetet??
+"Lovas harc" mint fejezet és "Lovas harc" mint fortély. Zavaró lehet. Átnevezni a fejezetet??
 
 ---
 ## Hátterek
