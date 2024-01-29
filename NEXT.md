@@ -10,17 +10,6 @@
 → [Link](ISSUE.TODO.fortelyok#%C3%A1llat-testv%C3%A9r-b%C3%B3nusz-h%C3%A1tt%C3%A9r)
 
 ---
-## nem encode-olt anchor linkek (in-document)
-
-- python script: [ekezet_encode.py](https://github.com/kaktusztea/km100/blob/master/code/ekezet_encode.py)
-- regexp még nem jó
-```
-grep -RE '(\#[a-z].+á[a-z].+\))'         á/é/ö/ü/ó/ő/ú/ű
-
-(\#[a-z].+\))
-```
-
----
 ## Teszt Karakteralkotás
 - v7.8 használata!
 - 6, 9. szintű varázslókat csinálni (már van 3, 15)
@@ -59,7 +48,17 @@ grep -RE '(\#[a-z].+á[a-z].+\))'         á/é/ö/ü/ó/ő/ú/ű
 - [STUDY: Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
 
 ---
+## nem encode-olt anchor linkek (in-document)
 
+- python script: [ekezet_encode.py](https://github.com/kaktusztea/km100/blob/master/code/ekezet_encode.py)
+- regexp még nem jó
+```
+grep -RE '(\#[a-z].+á[a-z].+\))'         á/é/ö/ü/ó/ő/ú/ű
+
+(\#[a-z].+\))
+```
+
+---
 # Jövőbeli (eltolt) feature
 
 A másik vonal a yaml és json formátumban való tárolás: képzettségek, fortélyok, fegyverek, karaktersablon (csak nem kalkulált értékek).
