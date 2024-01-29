@@ -1,12 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Harci láz - 3.fok
-
-Ez egy Bónusz-Háttér, betenni a Bónusz-Hátterekbe
-https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md
-
----
 ## Bevezetés
 
 000_bevezetes.md: szinkronizálni a README-md -vel, vagy akár ki is venni belőle az azonos szöveges részt
