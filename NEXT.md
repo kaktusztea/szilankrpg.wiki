@@ -3,13 +3,9 @@
 ---
 ## Hátterek
 
-1.) Mindegyik al-háttér alá bevezető tanács szöveg az új kreálásához.
-
-b.) Jelenleg már 4 alfajtája van. 5. (?) típus (Háttér)
-
-Mehet a Bónusz Hátterek alá:\
-Olyan fortélyok, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
-pl: Lovaglás minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
+Bónusz Hátterek alá egy másik alfajta:\
+Olyan Hátterek, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
+pl: Lénylovas minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
 1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
 
 ---
