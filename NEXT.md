@@ -1,11 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Lovas harc
-
-"Lovas harc" mint fejezet és "Lovas harc" mint fortély. Zavaró lehet. Átnevezni a fejezetet??
-
----
 ## Hátterek
 
 1.) Mindegyik al-háttér alá bevezető tanács szöveg az új kreálásához.
