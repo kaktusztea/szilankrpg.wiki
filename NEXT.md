@@ -1,17 +1,9 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Hátterek
-
-Bónusz Hátterek alá egy másik alfajta:\
-Olyan Hátterek, amik ingyen jönnek képzettségekhez, ha minimális időt gyakorlásra szán a karakter.\
-pl: Lénylovas minden szárazföldi fajra jó, de amit nem próbált ki, arra bünti van.
-1 óra gyakorlás után megkapja pl. az "Elefántlovas" háttér fortélyt és már nincs bünti.
-
----
 ## Harci láz - 3.fok
 
-Ez egy Bónusz Háttér, betenni a Bónusz Hátterekbe
+Ez egy Bónusz-Háttér, betenni a Bónusz-Hátterekbe
 https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md
 
 ---
