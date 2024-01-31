@@ -6,7 +6,7 @@
 
 ---
 ## Teszt Karakteralkotás
-- v7.8 használata!
+- Karakteralkotó v7.8 használatával
 - 6, 9. szintű varázslókat csinálni (már van 3, 15)
 
 
