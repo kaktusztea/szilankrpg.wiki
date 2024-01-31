@@ -1,11 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Bevezetés
-
-000_bevezetes.md: szinkronizálni a README-md -vel, vagy akár ki is venni belőle az azonos szöveges részt
-
----
 ## Állat testvér (Bónusz Háttér)
 → [Link](ISSUE.TODO.fortelyok#%C3%A1llat-testv%C3%A9r-b%C3%B3nusz-h%C3%A1tt%C3%A9r)
 
