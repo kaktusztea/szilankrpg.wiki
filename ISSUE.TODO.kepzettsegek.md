@@ -31,9 +31,6 @@ A "Kötéltánc": jelenleg [fortély](https://github.com/kaktusztea/km100/blob/m
 - 🔺maradjon fortèlyban?
 - 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen és és szűnjön meg a fortély?
 
-### Zene átalakítása
-
-Legyen 1 db **Zeneszerző** (Átlagos) és **Zene (hangszercsoport)**, ami szintén Átlagos, de hangszercsoportokra kell felvenni (pl. pengetős hangszerek). A konkrét hangszer specializáció megszűnne.
 
 ---
 ---
