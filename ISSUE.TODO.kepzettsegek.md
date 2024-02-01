@@ -26,10 +26,10 @@ Jelenleg az 🔴Akrobatika egy Átfogó képzettség, ami alá az 🔵Esés és 
 A terv:\
 Csak 🔴Akrobatika lesz (marad Átfogó), **megszűnik az Esés és Ugrás**.
 
-A "Kötéltánc"
-- 🔺megy az Akrobatika alá
-- 🔺VAGY menjen fortèlyba?
-- 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen?
+A "Kötéltánc": jelenleg [fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/koteltanc.md).
+- 🔺menjen az Akrobatika alá és szűnjön meg a fortély
+- 🔺maradjon fortèlyban?
+- 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen és és szűnjön meg a fortély?
 
 ### Szerencsejáték
 
