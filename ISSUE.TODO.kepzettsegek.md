@@ -3,23 +3,39 @@
 ---
 ## Képzettségek összevonása
 
-### Zárnyitás, Csapdaállítás
+### Zárnyitás, Csapdaállítás, Mechanika
 
-Van
-nem kellenek spec/könnyű alfajok, plusz(!) vonjuk őket össze. Esetleg a Mechanikával is. "Te hogy vennéd fel?"
+Mindháromnak van jelenleg specializációja (Könnyű képzettség): zár-kategóriák, csapda-kategóriák, egyedi szerkezetek.\
+Ezeket mind megszűntetném, sőt a fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással.
 
+Esetleg:\
+🔴Mechanika (átfogó)
+- 🔵Zárnyitás
+- 🔵Csapdaállítás
 
-Értékbecslés: Átlagos legyen inkább, nem kell spec?
+### Értékbecslés
 
-Akrobatika
-Esés, Ugrás szűnjön meg alatta?
-Kötéltánc - Akrobatika alá vagy menjen fortèlyba?
+Most Átfogó, **legyen inkább Átlagos és nem kell specializáció**.\
+Jelenleg ilyen altípusai vannak (adott tárgycsoport): fegyverek, ékszerek, festmények, szobrok.
 
-Szerencsejáték: nem kell alatta a spec.
+### Akrobatika, Esés, Ugrás, Kötéltánc
 
-Zene átalakítás:
-Zeneszerző (Átlagos)
-Zene (hangszercsoport) (Átlagos)
+Jelenleg ez egy Átfogó képzettség, ami alá az 🔵Esés és 🔵Ugrás tartozik.\
+A terv:\
+Csak Akrobatika lesz (marad Átfogó), megszűnik az Esés és Ugrás.
+
+A "Kötéltánc"
+- megy az Akrobatika alá
+- VAGY menjen fortèlyba?
+- VAGY sima Ügyességpróba (Tulajdonságpróba) legyen?
+
+### Szerencsejáték
+
+Jelenleg van specializációja (kocka, kártya), ezt megszűntetném.
+
+### Zene átalakítása
+
+Legyen 1 db **Zeneszerző** (Átlagos) és **Zene (hangszercsoport)**, ami szintén Átlagos, de hangszercsoportokra kell felvenni (pl. pengetős hangszerek). A konkrét hangszer specializáció megszűnne.
 
 
 
