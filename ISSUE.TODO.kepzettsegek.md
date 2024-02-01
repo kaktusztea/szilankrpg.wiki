@@ -13,6 +13,8 @@ Esetleg:\
 - 🔵Zárnyitás
 - 🔵Csapdaállítás
 
+🔺VAGY legyen CSAK Mechanika (Átfogó), a többi szűnjön meg.
+
 ### Értékbecslés
 
 Most Átfogó, **legyen inkább Átlagos és nem kell specializáció**.\
@@ -25,9 +27,9 @@ A terv:\
 Csak Akrobatika lesz (marad Átfogó), megszűnik az Esés és Ugrás.
 
 A "Kötéltánc"
-- megy az Akrobatika alá
-- VAGY menjen fortèlyba?
-- VAGY sima Ügyességpróba (Tulajdonságpróba) legyen?
+- 🔺megy az Akrobatika alá
+- 🔺VAGY menjen fortèlyba?
+- 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen?
 
 ### Szerencsejáték
 
@@ -37,10 +39,8 @@ Jelenleg van specializációja (kocka, kártya), ezt megszűntetném.
 
 Legyen 1 db **Zeneszerző** (Átlagos) és **Zene (hangszercsoport)**, ami szintén Átlagos, de hangszercsoportokra kell felvenni (pl. pengetős hangszerek). A konkrét hangszer specializáció megszűnne.
 
-
-
-
-
+---
+---
 ##  Képzettség szint bónuszok fixen
 
 Honnan jöjjenek?
