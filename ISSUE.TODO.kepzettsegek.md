@@ -1,5 +1,30 @@
 # ISSUE
 
+---
+## Képzettségek összevonása
+
+### Zárnyitás, Csapdaállítás
+
+Van
+nem kellenek spec/könnyű alfajok, plusz(!) vonjuk őket össze. Esetleg a Mechanikával is. "Te hogy vennéd fel?"
+
+
+Értékbecslés: Átlagos legyen inkább, nem kell spec?
+
+Akrobatika
+Esés, Ugrás szűnjön meg alatta?
+Kötéltánc - Akrobatika alá vagy menjen fortèlyba?
+
+Szerencsejáték: nem kell alatta a spec.
+
+Zene átalakítás:
+Zeneszerző (Átlagos)
+Zene (hangszercsoport) (Átlagos)
+
+
+
+
+
 ##  Képzettség szint bónuszok fixen
 
 Honnan jöjjenek?
@@ -9,23 +34,6 @@ Honnan jöjjenek?
 - Bálint: Szerintem elég lenne a 9. szinttől (mester).
 - Márk: 6. szinttől is adjon
 - csak szekunder képzettségek adjanak ilyet?
-
----
-## Primer és Szekunder képzettségek
-
-- Primer: max 3+Szint
-- Szekunder: max 8+szint, spéci KP-kból
-
-Észlelés és Tradíciók képzettségek kapcsán probléma.
-
-Észlelés:
-- Átlagos
-- Primer képzettség (a külön KP-ból nem lehet növelni)
-- jó lenne hagyni a 8+szintre növelést
-
-Tradíció:
-- Átfogó
-- Primer képzettség (a külön KP-ból nem lehet növelni)
 
 ---
 ## Méregkeverés képzettség
