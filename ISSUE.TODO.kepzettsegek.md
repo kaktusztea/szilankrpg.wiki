@@ -151,7 +151,7 @@ Festészet, Szobrászat, Kalligráfia
 - Hamisítás-festészet, Hamisítás-Szobrászat, Hamisítás-Kalligráfia
 
 Irodalom
-- Irodalom ismeret (adott régió
+- Irodalom ismeret (adott régió)
 
 Méregmester
 - Méregkeverés (méreg csoport)
