@@ -15,11 +15,6 @@ Esetleg:\
 
 🔺VAGY legyen CSAK Mechanika (Átfogó), a többi szűnjön meg.
 
-### Értékbecslés
-
-Most Átfogó, **legyen inkább Átlagos és nem kell specializáció**.\
-Jelenleg ilyen altípusai vannak (adott tárgycsoport): fegyverek, ékszerek, festmények, szobrok.
-
 ### Akrobatika, Esés, Ugrás, Kötéltánc
 
 Jelenleg az 🔴Akrobatika egy Átfogó képzettség, ami alá az 🔵Esés és 🔵Ugrás tartozik.\
