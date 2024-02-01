@@ -6,10 +6,12 @@
 ### Zárnyitás, Csapdaállítás, Mechanika
 
 Mindháromnak van jelenleg specializációja (Könnyű képzettség): zár-kategóriák, csapda-kategóriák, egyedi szerkezetek.\
-Ezeket mind megszüntetném, sőt a fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással.
+Ezeket mind megszüntetném, sőt a fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással.\
+Jelenleg különálló képzettségek.
 
-Esetleg:\
-🔴Mechanika (átfogó)
+Esetleg így:\
+Legyen a Mechanika Átfogó és alá besorolni a másik kettőt - Átlagos képzettségként
+🔴Mechanika 
 - 🔵Zárnyitás
 - 🔵Csapdaállítás
 
