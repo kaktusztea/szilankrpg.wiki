@@ -22,9 +22,9 @@ Jelenleg ilyen altípusai vannak (adott tárgycsoport): fegyverek, ékszerek, fe
 
 ### Akrobatika, Esés, Ugrás, Kötéltánc
 
-Jelenleg ez egy Átfogó képzettség, ami alá az 🔵Esés és 🔵Ugrás tartozik.\
+Jelenleg az 🔴Akrobatika egy Átfogó képzettség, ami alá az 🔵Esés és 🔵Ugrás tartozik.\
 A terv:\
-Csak Akrobatika lesz (marad Átfogó), megszűnik az Esés és Ugrás.
+Csak 🔴Akrobatika lesz (marad Átfogó), **megszűnik az Esés és Ugrás**.
 
 A "Kötéltánc"
 - 🔺megy az Akrobatika alá
