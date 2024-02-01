@@ -6,25 +6,25 @@
 ### Zárnyitás, Csapdaállítás, Mechanika
 
 Mindháromnak van jelenleg specializációja (Könnyű képzettség): zár-kategóriák, csapda-kategóriák, egyedi szerkezetek.\
-Ezeket mind megszűntetném, sőt a fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással.
+Ezeket mind megszüntetném, sőt a fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással.
 
 Esetleg:\
 🔴Mechanika (átfogó)
 - 🔵Zárnyitás
 - 🔵Csapdaállítás
 
-🔺VAGY legyen CSAK Mechanika (Átfogó), a többi szűnjön meg.
+🔺VAGY legyen CSAK Mechanika (Átfogó), a többi szünjön meg.
 
 ### Akrobatika, Esés, Ugrás, Kötéltánc
 
 Jelenleg az 🔴Akrobatika egy Átfogó képzettség, ami alá az 🔵Esés és 🔵Ugrás tartozik.\
 A terv:\
-Csak 🔴Akrobatika lesz (marad Átfogó), **megszűnik az Esés és Ugrás**.
+Csak 🔴Akrobatika lesz (marad Átfogó), **megszünik az Esés és Ugrás**.
 
 A "Kötéltánc": jelenleg [fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/koteltanc.md).
-- 🔺menjen az Akrobatika alá és szűnjön meg a fortély
+- 🔺menjen az Akrobatika alá és szünjön meg a fortély
 - 🔺maradjon fortèlyban?
-- 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen és és szűnjön meg a fortély?
+- 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen és és szünjön meg a fortély?
 
 
 ---
