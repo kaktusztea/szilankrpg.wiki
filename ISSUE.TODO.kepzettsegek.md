@@ -133,16 +133,6 @@ Akrobatika
 - Esés
 - Ugrás
 
-Zeneszerző
-- Zene
-
-Szerencsejáték
-- Kártyázás
-- Kockázás
-
-Értékbecslés
-- Értékbecslés - adott tárgycsoport
-
 Szakma
 - hamisítás - szakma
 
