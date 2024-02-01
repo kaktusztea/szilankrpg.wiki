@@ -147,9 +147,18 @@ Történelemismeret
 Vallásismeret
 - Vallásismeret (adott hitvilág)
 
+Festészet, Szobrászat, Kalligráfia
+- Hamisítás-festészet, Hamisítás-Szobrászat, Hamisítás-Kalligráfia
+
+Irodalom
+- Irodalom ismeret (adott régió
+
 Méregmester
 - Méregkeverés (méreg csoport)
 
 Hadászat
 - Taktika
 - Stratégia
+
+Tánc
+- Tánc - belső stílus
