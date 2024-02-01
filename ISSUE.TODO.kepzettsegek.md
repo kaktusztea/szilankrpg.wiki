@@ -11,6 +11,7 @@ Jelenleg különálló képzettségek.
 
 Esetleg így:\
 Legyen a Mechanika Átfogó és alá besorolni a másik kettőt - Átlagos képzettségként
+
 🔴Mechanika 
 - 🔵Zárnyitás
 - 🔵Csapdaállítás
