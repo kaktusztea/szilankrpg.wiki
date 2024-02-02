@@ -23,8 +23,10 @@ Legyen egyáltalán?
 - Gyorsaság +5: +1 Sebzés? (nem értek egyet...)
 - Ügyesség: ??
 
+🔆Szerintem már túl sok ilyen kivétel van. Inkább helyezzük a hangsúlyt a képzettégekre.
+
 ---
-## Tulajdonságok maximuma: 7!
+## Tulajdonságok maximuma: 7!?
 
 Minden mágia, stb extrával egy humanoid maximum ekkora értékkel rendelkezhessen.
 
@@ -44,15 +46,14 @@ Konkrétan ezek szintjei mit adjanak és hogy viszonyuljanak a Vakharchoz. Ebben
 
 ## Mágikus tradíciók későbbi tanulása ötlet
 
-Esetleg fel lehessen venni később is, de 4 szinten keresztül kelljen tanulni. Bejelenti a játékos szintlépésnél, aztán még 3 szintlépés kell, míg használhatja és felírhatja a lapjára.
-
+Esetleg fel lehessen venni később is, deugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 6. szinttől "aktívak".\ 
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
 
 
 ---
 ## Asztrális mágiaellenállás említése Tulajdonságokban
 
-Ha Aura lesz, akkor ezt frissíteni (Önurlaom, Érzékenység)
+Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
 
 ---
 ## Érzékenység tulajdonság mihez kell
@@ -62,32 +63,7 @@ Ha Aura lesz, akkor ezt frissíteni (Önurlaom, Érzékenység)
 - állatos képzettségek, pl lovaglás
 - szexuális kultúra
 - fontos az összes művészethez. Bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni maximum.
-- papoknál lenne még kifejezett fontos szerepe, később kifejtem miért, bár remélem ezen nincs sok kifejtenivaló
-- sámánok dettó
+- papoknál lenne még kifejezett fontos szerepe
+- sámánok
 - boszorkányok
 - speciális mágikus irányzatok - asztrálmágia, szellemtan, káosziskolák
-
----
-
-## "Iskolák"
-
-Új törvénykönyvből lopott ötletek:
-
-- pl. különböző, konkrét! bosz.rendek, ordaniak különböző irányzatai   
-    → Legyenek követelmények?
-- Pl. Fátyol nővérei boszorkányszekta  
-    1. nővér: szexuális kultúra-4.szint, tánc-5.szint, stb.
-    2. beavatott: Vulgár-asztrálmágia-5.szint, szexuális kultúra-8.szint, tánc-9.szint, Legendaismeret(Ibara)-5.szint, stb
-    3...
-    4. Rendfőnöknő: über követelmények
-    
-    Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)
-    
-    → Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
-    → És adjonak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_)... Vagy adja ingyé..? Inkább ne :)
-
----
----
-# TODO
-
-.
