@@ -480,3 +480,18 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
 - csak bizonyos területen??? (uez)
 - a távolság függvényében 
   - intenzívebben halkul a hang (tehát, ha a sima beszédet eddig 10m-ről közepesen jól lehetett hallani, akkor most már csak rosszul)
+
+---
+## "Varázsló/boszorkány iskolák"
+
+Új törvénykönyvből lopott ötletek:
+- pl. különböző, konkrét! bosz.rendek, ordaniak különböző irányzatai   
+  - Legyenek követelmények?
+- Példa: "Fátyol nővérei boszorkányszekta"
+  - _1. nővér: szexuális kultúra-4.szint, tánc-5.szint, stb.
+  - _2. beavatott: Vulgár-asztrálmágia-5.szint, szexuális kultúra-8.szint, tánc-9.szint, Legendaismeret(Ibara)-5.szint, stb
+  - _3...
+  - _4. Rendfőnöknő: über követelmények  
+- Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)  
+  - Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
+  - És adjanak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_).
