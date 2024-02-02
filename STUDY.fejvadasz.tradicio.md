@@ -13,7 +13,9 @@ Játektechnikailag ugyanaz, de lore szerint más forrásból eredő, nem harci d
 
 ### 1. Kobratánc
 
-[Kobratánc](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kobrat%C3%A1nc)
+- [Kobratánc](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kobrat%C3%A1nc)
+- Harci transz, ⭕(kizökkenéshez mi kell?)⭕
+- VÉ: `+10`⭕??
 
 ### 2. Speciális fegyverhasználat
 
