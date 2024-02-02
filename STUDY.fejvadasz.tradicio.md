@@ -9,15 +9,11 @@ Játektechnikailag ugyanaz, de lore szerint más forrásból eredő, nem harci d
 - 6., 8., 10., 12., 14. szint: plusz KÉ
 ```
 
-## Magas szintek spéciei
+## Magas szintek Bónusz-Hátterei
 
 ### 1. Kobratánc
 
-Az is ide jöjjön. Hogy illesszük be?
-
-Legyen fortély, adott "Fejvadász Tradíció" szint követelménnyel?
-
-Jelenleg [Bónusz-Háttér](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kobrat%C3%A1nc), de át kéne gondolni.
+[Kobratánc](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kobrat%C3%A1nc)
 
 ### 2. Speciális fegyverhasználat
 
