@@ -1,4 +1,4 @@
-Fejvadász Tradíciót nem csak emberek dolgoztak ki, ellentétben a Slannal.
+Fejvadász Tradíciót nem csak embereknek dolgoztak ki, ellentétben a Slannal.
 
 `6.` szintig: a Slan pszíhez hasonló
 
