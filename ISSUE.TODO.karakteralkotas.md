@@ -11,7 +11,7 @@ Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karak
 
 
 ---
-## Tulajdonségok +5-ös extrái
+## Tulajdonságok +5-ös extrái
 
 Legyen egyáltalán?
 
