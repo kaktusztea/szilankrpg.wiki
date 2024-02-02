@@ -1,9 +1,5 @@
 # ISSUE
 
-## Állat testvér (Bónusz Háttér)
-
-Link a Idomítás, Lovaglás, Léglovaglás alá.
-
 ---
 ## Fejvadász tradíció Bónusz Hátterei
 
