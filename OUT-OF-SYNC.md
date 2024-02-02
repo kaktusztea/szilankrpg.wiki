@@ -1,15 +1,3 @@
-## Mozaikmágia vs. Magasmágia
-
-Magasmágia - ✅ (megállapodtunk ebben)
-
-Tisztázni az elnevezést, mert több helyen egymás szinonímájaként használjuk. VISZONT: a 02_kepzettsegrendszer doksiban van a Mozaikmágia ÉS külön a Magasmágia (táblázatban), amiben egy szál iskola képzettség árválkodik: "Ceremoniális mágiák???"
-
-⭕ Szóval rendbetenni, hogy melyik, melyik és egységesen alkalmazni.
-
-⭕ README.md oldalt is csekkolni.
-
----
-
 ## Demonológia
 
 A démonokra varázslás a "biztos tudás" és a "próba táblázatok" tartalmában inkonzisztens.
