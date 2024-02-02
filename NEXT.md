@@ -1,10 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Állat testvér (Bónusz Háttér)
-→ [Link](ISSUE.TODO.fortelyok#%C3%A1llat-testv%C3%A9r-b%C3%B3nusz-h%C3%A1tt%C3%A9r)
-
----
 ## Teszt Karakteralkotás
 - Karakteralkotó v7.8 használatával
 - 6, 9. szintű varázslókat csinálni (már van 3, 15)
