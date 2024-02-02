@@ -1,10 +1,15 @@
 # ISSUE
 
 ---
-## Fejvadász tradíció Bónusz Hátterei
+## Fortélyok doksiban Fárasztás elavult
+Márk észrevétele.
 
-→ Lásd a [STUDY](STUDY.fejvadasz.tradicio#magas-szintek-sp%C3%A9ciei) oldalát.
+Már nincs jelentősége a harcmodornak, pusztításban, azaz pl buzogánnyal is lehet fárasztani.
 
+---
+## Misztikus fortélyok
+
+[Felülvizsgálni majd](https://github.com/kaktusztea/km100/blob/master/md/035_misztikus_magia_fortelyok.md) ha a mágiával foglalkozunk.
 
 ---
 ## Harci fortélyok
@@ -70,12 +75,6 @@ Legyen külön (fortély)? (Iván)
 Ez jelenleg Manőver. Legyen fortély?
 
 ---
-## Fortélyok doksiban Fárasztás elavult
-Márk észrevétele.
-
-Már nincs jelentősége a harcmodornak, pusztításban, azaz pl buzogánnyal is lehet fárasztani.
-
----
 ## Jóslás fortély
 Legyen?
 
@@ -124,14 +123,9 @@ Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
 - mikor jár a +SP?
 
 ---
-## Antissjárás fortély
+## Karma Hátterek
 
-Felülvizsgálni majd ha a mágiával foglalkozunk.
-
----
-## Karma fortélyok
-
-Vannak [hiányos karma-fortélyok](https://github.com/kaktusztea/km100/blob/master/md/031_karmak.md)
+Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/master/md/043_karma_hatterek.md)
 - Bajnok
 - Alkoholista
 - Gyilkos
@@ -139,6 +133,6 @@ Vannak [hiányos karma-fortélyok](https://github.com/kaktusztea/km100/blob/mast
 - Mágikus karma
 
 ---
-## Háttér - Faj fortélyok
+## Faj Hátterek alá tartozó fortélyok
 
 - [Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#kh%C3%A1l) fortély (Khál) kidolgozása
