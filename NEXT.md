@@ -27,7 +27,7 @@
 - A [Harcrendszer fejezetéből](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) bemásolni a képzettség alá (is?).
 
 ---
-## Képzettségeken végigmenni és kidolgozni.
+## Képzettségeken végigmenni és kidolgozni
 
 - [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
 - [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
