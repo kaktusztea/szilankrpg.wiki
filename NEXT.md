@@ -11,11 +11,7 @@ A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Prime
 - Gyógyítás
 - Lopakodás/Rejtőzés
 
----
-## Primer képzettségekhez komment
-
-Minden primer képzettség leírásába betenni, hogy Primer (linkkel), mint az [Összpontosításnál](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md) (ott már megvan).
-
+Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba.
 
 ---
 ## Teszt Karakteralkotás
