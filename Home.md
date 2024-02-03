@@ -97,8 +97,7 @@
 - [karakteralkoto_v7.8.ods](https://github.com/kaktusztea/km100/blob/master/segedlet/karakteralkoto_v7.8.ods?raw=true) 
 - [km100_segedlet_karakteralkotas_v6.3.odt](https://github.com/kaktusztea/km100/blob/master/work/km100_segedlet_karakteralkotas_v6.3.odt?raw=true)\
 (csak táblázatok karakteralkotáshoz) 
-- [km100_NJK_karlap_v1.1.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.odt?raw=true) 🍁 [km100_NJK_karlap_v1.1.pdf](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.pdf?raw=true)
-- [km100_NJK_karlap_v1.1_ketoldalas.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
+- [km100_NJK_karlap_v1.1.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.odt?raw=true) 🍁 [PDF](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.pdf?raw=true), [kétoldalas ODT](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
 - [Study: Sebzés és VÉ csökkentés lépések száma](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
 
