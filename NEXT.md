@@ -1,6 +1,12 @@
 # Következő lépések a fejlesztésben
 
 ---
+## Primer képzettségekhez komment
+
+Minden primer képzettség leírásába betenni, hogy Primer (linkkel), mint az [Összpontosításnál](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md) (ott már megvan).
+
+
+---
 ## Teszt Karakteralkotás
 - Karakteralkotó v7.8 használatával
 - 6, 9. szintű varázslókat csinálni (már van 3, 15)
