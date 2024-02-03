@@ -29,6 +29,9 @@
 ---
 ## Képzettségeken végigmenni és kidolgozni.
 
+- [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
+- [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
+
 ---
 ## Fortély tápkategóriák
 
