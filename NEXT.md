@@ -1,6 +1,17 @@
 # Következő lépések a fejlesztésben
 
 ---
+A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Primer képzettségek alá:
+- Észlelés
+- Összpontosítás
+- Fájdalomtűrés
+
+Újak (?):
+- Akrobatika
+- Gyógyítás
+- Lopakodás/Rejtőzés
+
+---
 ## Primer képzettségekhez komment
 
 Minden primer képzettség leírásába betenni, hogy Primer (linkkel), mint az [Összpontosításnál](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md) (ott már megvan).
