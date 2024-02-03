@@ -9,7 +9,7 @@
 ---
 ## Varázslás Kezdeményezése
 
-- [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
+- [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
 - Kérdéses:
   - Mágia "harcmodor-sebesség": "Tradíció + Gyorsaság" - ez OK. ⭕Beírni új bekezdésbe.⭕
   - Mágia "fegyver" Sebesség értéke honnan jöjjön? Ha az Arkánumból, akkor több Arkánum használatánál mi lesz? Ha az adott Formulából, akkor legyen saját Sebesség értéke a formuláknak? (ne)
