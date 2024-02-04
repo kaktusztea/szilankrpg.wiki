@@ -16,8 +16,11 @@ Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba
 ---
 ## Teszt Karakteralkotás
 - Karakteralkotó v7.8 használatával
-- 6, 9. szintű varázslókat csinálni (már van 3, 15)
+- 9. szintű varázslókat csinálni (már van 3, 15)
 
+---
+## Képzettségek összevonása
+→ [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gek-%C3%B6sszevon%C3%A1sa)
 
 ---
 ## Varázslás Kezdeményezése
