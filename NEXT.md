@@ -14,11 +14,6 @@ A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Prime
 Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba.
 
 ---
-## Teszt Karakteralkotás
-- Karakteralkotó v7.8 használatával
-- _9. szintű varázslót csinálni (már van 3, 15)
-
----
 ## Képzettségek összevonása
 → [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gek-%C3%B6sszevon%C3%A1sa)
 
