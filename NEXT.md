@@ -16,7 +16,7 @@ Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba
 ---
 ## Teszt Karakteralkotás
 - Karakteralkotó v7.8 használatával
-- _9. szintű varázslókat csinálni (már van 3, 15)
+- _9. szintű varázslót csinálni (már van 3, 15)
 
 ---
 ## Képzettségek összevonása
