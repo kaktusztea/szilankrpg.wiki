@@ -51,7 +51,7 @@ Az Arkánumok (mágiaiskolák) Átfogó képzettségek.
 
 #### Mágiaismeret
 
-Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudás nyújt.
+Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudást nyújt.
 
 <br />
 
