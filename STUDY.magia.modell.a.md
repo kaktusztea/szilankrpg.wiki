@@ -233,6 +233,7 @@ Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból v
 - 🚧modell-b: 1:1 csökken annyival, amelyik szinten használva volt (ez elég kemény)
 - 🚧modell-c: 1/3 annyival csökken, amelyik szinten használva volt (ez jobb, de számolgatós....)
 - 🚧modell-d: ha biztos tudásból megy, akkor 0 csökkenés, felette 1 (2, 3?) csökkenés
+- 🚧modell-e: a túlcsúszás mértékével csökkenjen ideiglenesen a **Tradíció képzettég** szintje. Legyen pluszban ugyanennyi KT "sebzés" is?
 
 ---
 ### Kezdeményezés varázsláskor
