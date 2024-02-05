@@ -1,5 +1,13 @@
 # Következő lépések a fejlesztésben
 
+
+---
+
+## Mágiaelmélet átolvasása
+
+→ [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.a)
+
+
 ---
 ## Mágia célzása
 
