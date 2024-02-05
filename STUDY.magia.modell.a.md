@@ -42,7 +42,7 @@ Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, 
 ---
 ### Arkánumok (Mágiaskolák)
 
-Az Arkánumok (mágiaiskolák) átlagos képzettségek.
+Az Arkánumok (mágiaiskolák) Átfogó képzettségek.
 - A mágiaiskolák első `2` szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség `3.` szintjétől alkalmazhatja a mágiatudó!
 - Az egyes kiemelt szinteknek követelményei vannak, mint a „sima” képzettségeknél. Ezek iskolánként eltérőek. (🔆A mágiaiskolák követelményei magasabbak, keményebbek legyenek, mint a Pszí iskoláké. Főleg Tudományos képzettségek legyenek követelmények!🔆)
 - A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak kis extrákat. Például pár MP-ért vizualizálni a varázslatot (pl.: betegség varázslat közben kis döglegyek képe kőröz az áldozat körül)
