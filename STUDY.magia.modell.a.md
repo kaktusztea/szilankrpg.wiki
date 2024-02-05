@@ -62,7 +62,7 @@ Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mág
 2. **Komplexitás-próba** minden a varázslatban használt Arkánumra (csak ha nincs meg biztos tudásból). Lásd: [Mágia komplexitása](#m%C3%A1gia-komplexit%C3%A1sa-komplexit%C3%A1s-pr%C3%B3ba).
 3. **Erősség** meghatározása minden a varázslatban használt formulára. Ezt lehet majd Fürkészni, Destruálni más mágiatudók által. Az **Időtartam** kitolás is ezt az értéket tolja fel.
 4. **Erősség-próba** minden a varázslatban használt Arkánumra (a 3-as pontban meghatározott formula Arkánumára - csak ha nincs meg biztos tudásból). Lásd: [Mágia Erőssége](#m%C3%A1gia-er%C5%91ss%C3%A9ge-er%C5%91ss%C3%A9g-pr%C3%B3ba).
-5. **Mágikus fáradás**:  Arkánum szintek ideiglenes csökkenése (ha a biztos tudás felett van az Erősség)
+5. **Mágikus fáradás**: ha a biztos tudás felett van az Erősség, akkor: [link](#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s)
 
 ### Erősség és Komplexitás próbák varázsláskor
 
