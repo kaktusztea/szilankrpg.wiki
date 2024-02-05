@@ -31,6 +31,13 @@ Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba
 
 → [befejezni, beírni](STUDY.magia.celzasa)
 
+
+---
+## Metamágia formuláinak kidolgozása
+
+→ [link](STUDY.magia.metamagia)
+
+
 ---
 ## Harcmodor képzettség leírása
 
