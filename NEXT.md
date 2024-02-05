@@ -1,6 +1,29 @@
 # Következő lépések a fejlesztésben
 
 ---
+## Varázslás Kezdeményezése
+
+- [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
+
+Kérdéses: [Formula-Sebesség](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama.md#formula-sebess%C3%A9g), azaz a mágia "fegyver" Sebesség értéke honnan jöjjön?
+- Ha az Arkánumból, akkor több Arkánum használatánál mi lesz?
+- Ha az adott Formulából, akkor legyen saját Sebesség értéke a formuláknak? (ne)
+- Varázslat Erősségétől függjön? Minél erősebb, annál tovább tart ellőni.
+
+"Varázslás Sebesség" range: 6 - 18
+- _3.szint: 6 + 3 = 9   (Gyorsaság: 3)
+- _6.szint: 9 + 3 = 12
+- _9.szint: 12 + 3 = 15
+- _12.szint: 15 + 3 = 18
+
+Modell-A:
+  - "Formula Sebesség:" 4 + Legmagasabb Mozaik Erőssége
+  - `_1  →  5`
+  - `_15  →  19`
+  - `_1  →  5`
+  - `_1  →  5`
+
+---
 A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Primer képzettségek alá:
 - Észlelés
 - Összpontosítás
@@ -16,14 +39,6 @@ Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba
 ---
 ## Képzettségek összevonása
 → [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gek-%C3%B6sszevon%C3%A1sa)
-
----
-## Varázslás Kezdeményezése
-
-- [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
-- Kérdéses:
-  - Mágia "harcmodor-sebesség": "Tradíció + Gyorsaság" - ez OK. ⭕Beírni új bekezdésbe.⭕
-  - Mágia "fegyver" Sebesség értéke honnan jöjjön? Ha az Arkánumból, akkor több Arkánum használatánál mi lesz? Ha az adott Formulából, akkor legyen saját Sebesség értéke a formuláknak? (ne)
 
 
 ---
