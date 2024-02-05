@@ -1,36 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Varázslás Kezdeményezése
-
-- [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
-
-Kérdéses: [Formula-Sebesség](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama.md#formula-sebess%C3%A9g), azaz a mágia "fegyver" Sebesség értéke honnan jöjjön?
-
-A Varázslat Erősségétől függjön. Minél erősebb, annál tovább tart ellőni, ezt úgy érjük el, hogy a "Formula-Sebesség" dinamikus:
-```
-"Formula-Sebesség"  = 4 + Legmagasabb Mozaik Erőssége
-```
-
----
-A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Primer képzettségek alá:
-- Észlelés
-- Összpontosítás
-- Fájdalomtűrés
-
-Újak (?):
-- Akrobatika
-- Gyógyítás
-- Lopakodás/Rejtőzés
-
-Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba.
-
----
-## Képzettségek összevonása
-→ [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gek-%C3%B6sszevon%C3%A1sa)
-
-
----
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
@@ -47,6 +17,30 @@ Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba
 
 - [Harcmodorok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/harcmodorok.md) képzettség
 - A [Harcrendszer fejezetéből](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) bemásolni a képzettség alá (is?).
+
+---
+## Varázslás Kezdeményezése (🚧 Megbeszélni 🚧)
+
+- [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama.md#t%C3%A1mad%C3%A1sok-sz%C3%A1ma-var%C3%A1zsl%C3%A1skor)
+
+---
+## Primer képzettségek bővítése (🚧 Megbeszélni 🚧)
+A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Primer képzettségek alá:
+- Észlelés
+- Összpontosítás
+- Fájdalomtűrés
+
+Újak (?):
+- Akrobatika
+- Gyógyítás
+- Lopakodás/Rejtőzés
+
+Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba.
+
+---
+## Képzettségek összevonása (🚧 Megbeszélni 🚧)
+→ [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gek-%C3%B6sszevon%C3%A1sa)
+
 
 ---
 ## Képzettségeken végigmenni és kidolgozni
