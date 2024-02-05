@@ -18,6 +18,14 @@
 - [Harcmodorok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/harcmodorok.md) képzettség
 - A [Harcrendszer fejezetéből](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) bemásolni a képzettség alá (is?).
 
+
+---
+## Képzettségeken végigmenni és kidolgozni
+
+- [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
+- [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
+
+
 ---
 ## Varázslás Kezdeményezése (🚧 Megbeszélni 🚧)
 
@@ -39,14 +47,11 @@ Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba
 
 ---
 ## Képzettségek összevonása (🚧 Megbeszélni 🚧)
+- Zárnyitás, Csapdaállítás, Mechanika
+- Akrobatika, Esés, Ugrás, Kötéltánc
+
 → [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gek-%C3%B6sszevon%C3%A1sa)
 
-
----
-## Képzettségeken végigmenni és kidolgozni
-
-- [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
-- [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
 
 ---
 ## Fortély tápkategóriák
