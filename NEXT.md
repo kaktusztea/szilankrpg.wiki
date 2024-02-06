@@ -1,5 +1,11 @@
 # Következő lépések a fejlesztésben
 
+---
+## Varázslás Kezdeményezése 
+
+Rendbetenni, egységesíteni:
+- [érték számítása](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.a#kezdem%C3%A9nyez%C3%A9s-var%C3%A1zsl%C3%A1skor)
+- [KÉ a Harc menete során](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
 
 ---
 
@@ -35,7 +41,7 @@
 
 
 ---
-## Varázslás Kezdeményezése (🚧 Megbeszélni 🚧)
+## Varázslások száma egy körben (🚧 Megbeszélni 🚧)
 
 - [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama.md#t%C3%A1mad%C3%A1sok-sz%C3%A1ma-var%C3%A1zsl%C3%A1skor)
 
