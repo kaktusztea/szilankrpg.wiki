@@ -5,9 +5,9 @@
 
 ### Zárnyitás, Csapdaállítás, Mechanika
 
-Mindháromnak van jelenleg specializációja (Könnyű képzettség): zár-kategóriák, csapda-kategóriák, egyedi szerkezetek.\
-Ezeket mind megszüntetném, sőt a fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással.\
-Jelenleg különálló képzettségek.
+A fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással. Jelenleg különálló képzettségek.
+
+A Csapdák hatástalanítását se feledjük (Csapdaállítás, vagy Mechanika is jó?)
 
 Esetleg így:\
 Legyen a Mechanika Átfogó és alá besorolni a másik kettőt - Átlagos képzettségként
@@ -17,6 +17,8 @@ Legyen a Mechanika Átfogó és alá besorolni a másik kettőt - Átlagos képz
 - 🔵Csapdaállítás
 
 🔺VAGY legyen CSAK Mechanika (Átfogó), a többi szünjön meg.
+
+<br />
 
 ### Akrobatika, Esés, Ugrás, Kötéltánc
 
@@ -101,11 +103,6 @@ Ne legyen inkább Átfogó..? (Bár a sima nyelvismeret csak Könnyű)
 
 Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 
----
-
-## A Csapdák hatástalanítása
-
-Hova tartozzon? Csapdaállítás, vagy Mechanika is jó?
 
 ---
 ---
