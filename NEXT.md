@@ -9,10 +9,14 @@ Rendbetenni, egységesíteni:
 
 ---
 
-## Mágiaelmélet átolvasása
+## Mágia alapok oldalainak átrendezése, egyszerűsítése
 
-→ [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.a)
+- [Mágia alapok nyitó](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapok) - egybeolvasztani a Modell A-val
+- [Mágia modell A](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.a) - ez legyen a main, a többit archiválni
 
+Archiválni
+- [Modell B](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.b)
+- [Modell B Mágiaiskolák](https://github.com/kaktusztea/km100/wiki/STUDY.magiaiskolak.egyesitett.modell)
 
 ---
 ## Mágia célzása
