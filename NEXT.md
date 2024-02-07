@@ -1,21 +1,11 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Mágia alapok oldalainak átrendezése, egyszerűsítése
-
-- [Mágia alapok nyitó](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapok) - egybeolvasztani a Modell A-val
-- [Mágia modell A](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.a) - ez legyen a main, a többit archiválni
-
-Archiválni
-- [Modell B](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.b)
-- [Modell B Mágiaiskolák](https://github.com/kaktusztea/km100/wiki/STUDY.magiaiskolak.egyesitett.modell)
-
----
 ## Varázslás Kezdeményezése 
 
 Rendbetenni, egységesíteni:
-- [érték számítása](https://github.com/kaktusztea/km100/wiki/STUDY.magia.modell.a#kezdem%C3%A9nyez%C3%A9s-var%C3%A1zsl%C3%A1skor)
-- [KÉ a Harc menete során](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
+- [KÉ számítása](STUDY.magia.alapszabalyok#kezdem%C3%A9nyez%C3%A9s-var%C3%A1zsl%C3%A1skor)
+- [Kezdeményezés a Harc menete során](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
 
 ---
 ## Mágia célzása
