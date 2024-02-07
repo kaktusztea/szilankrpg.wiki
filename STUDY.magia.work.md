@@ -1,3 +1,15 @@
+## TODO: Varázslatok
+Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
+
+## Vegyes mágia ötletek  - RAW alá?
+
+### Erősség és Komplexitás próbák
+Ötlet: körönként újra kell dobni..?
+
+### Varázslási módszerek
+⭕ 3-4 (?) fajta módszer a Rítus-Belelélés-Összpontosítás helyett / mellett ⭕
+
+---
 ## Migrálni
 
 ⭕[RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá:
