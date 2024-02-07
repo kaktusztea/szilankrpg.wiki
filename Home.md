@@ -102,7 +102,8 @@
 ---
 ## Archív
 
-- [Archive - Belharc, mint képzettség](x[AR]belharc.mint.kepzettseg)
+
+- [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
 - [Karakteralkotáshoz táblázatok v6.4 (PDF)](https://github.com/kaktusztea/km100/raw/master/segedlet/km100_segedlet_karakteralkotas_v6.4.pdf?raw=true)
 - `/archive` könyvtár:
   - `archiv_torolt_fortelyok.odt`
