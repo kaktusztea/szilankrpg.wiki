@@ -1,5 +1,9 @@
 ## Mágia alapok - MODELL-B
 
+---
+🔆Archiválva, a másik modellt használjuk🔆
+
+---
 - Mágia tradíciók: 50KP ; Követelményeik vannak.
 - 1 Mana pont = 3KP
 - Max „vehető” mana = ???? x 10)
