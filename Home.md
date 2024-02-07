@@ -45,22 +45,11 @@
 - [Harci alakzatok](./STUDY.harci.alakzatok)
 <br/>
 
-
-- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
-
-<br/>
-
-- [Tradíciók](./STUDY.tradiciok)
-  - [Slan Tradíció](./STUDY.slan)
-  - [Fejvadász Tradíció](./STUDY.fejvadasz.tradicio)
-
-<br/>
-
-- [Mágia - szerkezeti alapok](./STUDY.magia.alapok) 🍁 **[RAW mágia ötletek](./RAW.magia)**
-  - [Mágiaelmélet, alapszabályok - MODELL-A](./STUDY.magia.modell.a)
-  - ([Mágiaelmélet, alapszabályok - MODELL-B](./STUDY.magia.modell.b)) 🍁 [Mágiaiskolák - MODELL-B szerint](./STUDY.magiaiskolak.egyesitett.modell) (egyesített modell)
-- [Mágia - Metamágia](./STUDY.magia.metamagia)
+- [Mágia - WORK](./STUDY.magia.work) 🍁 **[RAW mágia ötletek](./RAW.magia)**
+- [Mágiaelmélet](./STUDY.magiaelmelet)
+- [Mágia alapszabályok](./STUDY.magia.alapszabalyok) 🍁 [Mágiaiskolák lista](STUDY.magiaiskolak.lista)
 - [Mágia - Aura](./STUDY.magia.Aura)
+- [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Fortélyok](./STUDY.magia.fortelyok)
 <br/>
 
@@ -72,6 +61,16 @@
 - [Mágia Tradíció - Ork énekmondói](./STUDY.magiatradicio.ork.enekmondo)
 - [Mágia Tradíció - Rituális](./STUDY.magiatradicio.ritualis)
 - [Mágia Tradíció - Papi mágia](./STUDY.magiatradicio.papimagia)
+
+<br/>
+
+- [Tradíciók](./STUDY.tradiciok)
+  - [Slan Tradíció](./STUDY.slan)
+  - [Fejvadász Tradíció](./STUDY.fejvadasz.tradicio)
+
+<br/>
+
+- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
 
 <br/>
 
