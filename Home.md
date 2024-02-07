@@ -30,7 +30,7 @@
 
 - [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md)
 
-- [Általános, alvilági és fizikai fortélyok](https://github.com/kaktusztea/km100/blob/master/md/033_altalanos_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Harci, távharc és lovas fortélyok](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Titkos fortélyok](https://github.com/kaktusztea/km100/blob/master/md/035_titkos_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Misztikus fortélyok](https://github.com/kaktusztea/km100/blob/master/md/036_misztikus_fortelyok.md) 
+- [Általános, alvilági és fizikai fortélyok](https://github.com/kaktusztea/km100/blob/master/md/033_altalanos_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Harci, távharc és lovas fortélyok](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp; [Misztikus fortélyok](https://github.com/kaktusztea/km100/blob/master/md/036_misztikus_fortelyok.md) 
 
 - [Hátterek](https://github.com/kaktusztea/km100/blob/master/md/040_hattererek.md)
 
