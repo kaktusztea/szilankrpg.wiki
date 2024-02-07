@@ -28,7 +28,7 @@ Csak 🔴Akrobatika lesz (marad Átfogó), **megszünik az Esés és Ugrás**.
 
 A "Kötéltánc": jelenleg [fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/koteltanc.md).
 - 🔺menjen az Akrobatika alá és szünjön meg a fortély
-- 🔺maradjon fortèlyban?
+- 🔺maradjon fortélyban?
 - 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen és és szünjön meg a fortély?
 
 
