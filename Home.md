@@ -45,9 +45,9 @@
 - [Harci alakzatok](./STUDY.harci.alakzatok)
 <br/>
 
-- [Mágia - WORK](./STUDY.magia.work) 🍁 **[RAW mágia ötletek](./RAW.magia)**
+- [Mágia - WORK](./STUDY.magia.work) 🍁 **[RAW mágia ötletek](./RAW.magia)** 🍁 [Mágiaiskolák lista](STUDY.magiaiskolak.lista)
 - [Mágiaelmélet](./STUDY.magiaelmelet)
-- [Mágia alapszabályok](./STUDY.magia.alapszabalyok) 🍁 [Mágiaiskolák lista](STUDY.magiaiskolak.lista)
+- [Mágia alapszabályok](./STUDY.magia.alapszabalyok)
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Fortélyok](./STUDY.magia.fortelyok)
