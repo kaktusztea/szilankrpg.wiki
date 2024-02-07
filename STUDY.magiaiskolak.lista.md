@@ -1,4 +1,4 @@
-Ez egy kísérleti modell ([MODELL-A](./STUDY.magia.alapok#modell-a---mágiaiskolákra)) alapján az összes létező mágiaiskola egy helyre gyűjtése.
+Az összes létező mágiaiskola egy helyre gyűjtése - Tradíciók szerint NEM csoportosítva.
 
 A papi mágia nem képezi részét.
 
