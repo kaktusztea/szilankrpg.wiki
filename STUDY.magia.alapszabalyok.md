@@ -1,21 +1,5 @@
 ## Mágia alapszabályok
 
-### TODO: Varázslatok⭕
-Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
-
-### Vegyes ötletek
-
-#### Erősség és Komplexitás próbák
-Ötlet: körönként újra kell dobni..?
-
-#### Varázslási módszerek
-⭕ 3-4 (?) fajta módszer a Rítus-Belelélés-Összpontosítás helyett / mellett ⭕
-
----
----
-
-## Mágia alapszabályok
-
 ### Tradíciók
 
 - **Átfogó** primer képzettség (`szint+3` határig növelhető)
