@@ -133,9 +133,6 @@ Akrobatika
 - Esés
 - Ugrás
 
-Szakma
-- hamisítás - szakma
-
 Gyógyítás
 - Sebgyógyítás
 - Orvoslás
@@ -146,9 +143,6 @@ Történelemismeret
 
 Vallásismeret
 - Vallásismeret (adott hitvilág)
-
-Festészet, Szobrászat, Kalligráfia
-- Hamisítás-festészet, Hamisítás-Szobrászat, Hamisítás-Kalligráfia
 
 Irodalom
 - Irodalom ismeret (adott régió)
