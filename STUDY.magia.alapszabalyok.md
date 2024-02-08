@@ -211,13 +211,18 @@ Fénymágia - Mozgó Illúzió
 
 Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol, mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.    
 
-🚧Modell alap: varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke ideiglenesen csökken. Ez által az Erősség és Komplexitás próba is nehezedik.🚧
+🚧Modell-1: varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke ideiglenesen csökken. Ez által az Erősség és Komplexitás próba is nehezedik.🚧
 
 - 🚧modell-a: használt Arkánum szint: 1-5→ 0 csökkenés;&nbsp; 6-10→ 1 csökkenés;&nbsp; 11-15→ 2 csökkenés
 - 🚧modell-b: 1:1 csökken annyival, amelyik szinten használva volt (ez elég kemény)
 - 🚧modell-c: 1/3 annyival csökken, amelyik szinten használva volt (ez jobb, de számolgatós....)
 - 🚧modell-d: ha biztos tudásból megy, akkor 0 csökkenés, felette 1 (2, 3?) csökkenés
-- 🚧modell-e: a túlcsúszás mértékével csökkenjen ideiglenesen a **Tradíció képzettég** szintje. Legyen pluszban ugyanennyi KT "sebzés" is?
+
+VAGY
+
+- 🚧modell-2: a túlcsúszás mértékével csökkenjen ideiglenesen a **Tradíció képzettég** szintje. Legyen pluszban ugyanennyi KT "sebzés" is?
+
+A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslatoknak nagyobb a Varázslás-Sebessége, így ritkábban lehet ellőni ilyen varázslatokat. ezt magyarázhatjuk a Kimerüléssel is.
 
 ---
 ### Kezdeményezés varázsláskor
@@ -226,9 +231,11 @@ Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból v
 - Intelligencia + Önuralom
 - Szint
 - Tradíció képzettség szintje által kapott bónusz (mintha [Harcmodor képzettség](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) lenne).
-- ⭕Arkánum szintje is adjon KÉ-t? (De melyik?)
+- ⭕Mf-nek megfelelő `2-4-6` skála?
+  - ⭕Arkánum szintjéből adódjon? (De melyiké?)
+  - Külön fortély erre (mint a ).
 - Gyors Kezdeményezés fortély
-- ⭕
+
 
 #### Harcos vs Varázshasználó
 
