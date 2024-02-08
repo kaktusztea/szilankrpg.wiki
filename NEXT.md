@@ -18,7 +18,7 @@ Rendbetenni, egységesíteni:
 ---
 ## Többszintű képzettségek megszüntetése
 
-→ (Link)[https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja]
+→ [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
 ---
 ## Metamágia formuláinak kidolgozása
