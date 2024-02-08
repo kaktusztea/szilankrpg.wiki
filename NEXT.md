@@ -1,7 +1,7 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Varázslás Kezdeményezése 
+## Varázslás Kezdeményezése
 
 Rendbetenni, egységesíteni:
 - [KÉ táblázat](https://github.com/kaktusztea/km100/blob/d7c325f3e5cbc4da91a386a74d4a6255569220ff/md/062_02_ke_te_ve_ce.md#kezdem%C3%A9nyez%C5%91-%C3%A9rt%C3%A9k)
