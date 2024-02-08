@@ -4,7 +4,7 @@
 ## Varázslás Kezdeményezése 
 
 Rendbetenni, egységesíteni:
-- 
+- [KÉ táblázat](https://github.com/kaktusztea/km100/blob/d7c325f3e5cbc4da91a386a74d4a6255569220ff/md/062_02_ke_te_ve_ce.md#kezdem%C3%A9nyez%C5%91-%C3%A9rt%C3%A9k)
 - [Varázslás KÉ számítása - szabályok](STUDY.magia.alapszabalyok#kezdem%C3%A9nyez%C3%A9s-var%C3%A1zsl%C3%A1skor)
 - Varázslás KÉ bevezetése a szabályrendszerben. Ha lehet a standard KÉ táblázatba tenni, ha túl sok eltérés van, akkor külön
 - [Kezdeményezés a Harc menete során](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
