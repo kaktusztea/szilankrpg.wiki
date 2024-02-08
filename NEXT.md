@@ -21,12 +21,6 @@ Rendbetenni, egységesíteni:
 → [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
 ---
-## Metamágia formuláinak kidolgozása
-
-→ [link](STUDY.magia.metamagia)
-
-
----
 ## Harcmodor képzettség leírása
 
 - [Harcmodorok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/harcmodorok.md) képzettség
@@ -39,6 +33,10 @@ Rendbetenni, egységesíteni:
 - [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
 - [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
 
+---
+## Metamágia formuláinak kidolgozása
+
+→ [link](STUDY.magia.metamagia)
 
 ---
 ## Varázslások száma egy körben (🚧 Megbeszélni 🚧)
