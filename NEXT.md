@@ -14,6 +14,11 @@
 → [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma-k%C3%B6r%C3%B6nk%C3%A9nt---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 ---
+## Varázslás utáni fáradás
+
+xyz
+
+---
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
@@ -41,10 +46,6 @@
 
 → [link](STUDY.magia.metamagia)
 
----
-## Varázslások száma egy körben (🚧 Megbeszélni 🚧)
-
-→ [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama.md#t%C3%A1mad%C3%A1sok-sz%C3%A1ma-var%C3%A1zsl%C3%A1skor)
 
 ---
 ## Primer képzettségek bővítése (🚧 Megbeszélni 🚧)
