@@ -2,6 +2,11 @@
 
 
 ---
+## Mágia lebomlása:
+
+alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erősségű mozaik számít)
+
+---
 ## Összpontosítás képzettség
 
 - [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md)
