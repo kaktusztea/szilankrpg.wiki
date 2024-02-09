@@ -14,9 +14,9 @@
 → [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma-k%C3%B6r%C3%B6nk%C3%A9nt---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 ---
-## Varázslás utáni fáradás
+## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
-xyz
+→ [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 ---
 ## Mágia célzása
