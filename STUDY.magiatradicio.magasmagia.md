@@ -18,6 +18,7 @@ Miben térjenek el?
 - Természetes anyagok mágiája
 - Asztrálmágia
 - Mentálmágia
+- Ideamágia
 - Fénymágia
 - Csendmágia
 - Időmágia
@@ -28,3 +29,10 @@ Miben térjenek el?
 - ⭕Idézés (szellemek) (Codexből)
 - ⭕Ceremoniális mágiák (???)
 - 🔴Demonológia (lásd: Misztikus képzettségek)
+
+
+### Ideamágia
+
+Varázslás Élőlényre:
+- nincs, csak tárgyakra muxik??
+- Ha van, akkor az Edzettség nehezítse a Komplexitás szintjét.
