@@ -1,15 +1,46 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
 
----
-## Mágia lebomlása
 
-alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erősségű mozaik számít)
+## Varázsló vs Harcos harci helyzet
+
+- Varázsló reakciója, kezdeményezése (fel tudja-e vonni a pajzsot pl. a dobótőr előtt)
+
+- Harcos hogy kerülhet el egy tűzkitörést? Stb.
+- A távolság felmérése ne menjen automatice
+
+|    -    | 9 m alatt | 9-20m | 21-40m | 40m felett |
+|:-------:|:---------:|:-----:|:------:|:----------:|
+| Tévedés |    1 m    | D4 m  |  D6 m  |    D8 m    |
+
+---
+### Régi rendszer hibái (Noro)
+
+„...alapvetően a mozaikos mágiarendszer erősen rossz volt. Soroljam? 
+- Tömegfüggő anyagmágia
+- használhatatlanul lassan létrehozható időmágia
+- mágiaérzékelés, -semlegesítés
+- összezagyvált nekromancia és idézőmágia, 
+- alapvető elemek (pl fénymágia) hiánya... „
+
+Ötlet: elvi kategóriák
+- aprócska
+- átlagos
+- masszív
+- monumentális
+- ???
+
+---
+## Mágia lebomlása, "kopása"
+
+Idővel gyengül a hatása, erőssége. Kidolgozni.
+
+Alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erősségű mozaik számít)?
 
 ---
 ## Összpontosítás képzettség
 
-- [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md)
+→ [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md)
 
 "Pszí és mágia alkalmazása nehéz körülmények között, rázós helyzetekben. Olyan helyzetekben, amelyek a külvilág kizárását igénylik. Normál, nyugodt helyzetben nem kell használni! A diszciplínák alkalmazásainak szintje nem függ ezen képzettségtől."
 
@@ -30,25 +61,9 @@ Metamágia, vagy Időmágia legyen?
 ---
 ## Mágikus fáradás
 
-A mana formázása (varázslás) kimerültséget okoz. Ezt több dolog befolyásolja:
-- A varázslat energiaigénye (MP). Ne a mana fogyása, hanem az egyben elvarázsolt mana mennyisége legyen meghatározó. Tehát a 0 MP nem jelent automatice kimerültséget ha pl. apró varázslatokkal „merítette le” magát. Ilyenkor csak a Manatestéből „fogyott el” a mana.
-- Összpontosítás képzettség (?)
-- Edzettség (?)  (Önuralom?)
-
 A mágikus fáradás megjelenhetne KT (Kábulat Pont) „begyűjtésével”
-- Varázslatra jellemző testi tünetek (pl. tűzvihartól nagy fáradás, test kiszáradás, stb) (ez nem biztos, hogy kell...)
 
----
-## Varázslás ideje, varázslási idő
-
-Lehet, hogy el kéne szakadni a szegmens alapú varázslási időtől.
-
-Arra gondoltunk, hogy a Codex-hez hasonlóan standard varázslás hosszok legyenek. A mágia tradíció fokától (vagy használt mágiaiskola szintjétől??) függ, hogy mennyi. Bizonyos kiemelt fokokon egyre jobban csökken:
-```
-1 kör; 5 szegmens; 2 szegmens és végül mindössze 1 szegmens
-```
-
-Ha több iskola mozaikjait használja egyszerre (és a mágiaiskolától tesszük függővé a varázslás hosszt), akkor a legalacsonyabb szintű iskola szabja meg a hosszt.
+Varázslatra jellemző testi tünetek (pl. tűzvihartól nagy fáradás, test kiszáradás, stb) (ez nem biztos, hogy kell...)
 
 
 ---
@@ -62,12 +77,6 @@ Meg kell határozni, hogy max mennyi bónuszt/büntetést adhatnak a körülmén
 
 Szerintem `max +/-50%`
 
-
----
-## Manapont vásárlás egyszerre
- 
-- Lehet, hogy az unlimited manavásárlás nem jó ötlet. Ha beáldoz 1 szintet, az nálunk 80/3=24MP!!
-- Legyen mondjuk max 15MP/szint
 
 ---
 ## Mágikus fókuszok, emitterek
@@ -86,7 +95,7 @@ Ehhez vagy kelljen külön elosztó/generátor/manafókusz/varázskör (hívjuk 
 
 
 ---
-## Mágiaiskolákat meghatározni az egyes Tradíciók alá
+## Mágia taniskolákat meghatározni az egyes Tradíciók alá
 
 - Demonológia a Képzettségek könyvtár alatt van jelenleg.
 - boszorkányok: táncmágiája (Ezer Fátyol Nővérei: dzsad szekta nyomja)
@@ -103,18 +112,6 @@ Ehhez vagy kelljen külön elosztó/generátor/manafókusz/varázskör (hívjuk 
 
 Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
 Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni. Mennyire érződik a mana felvonása. Vagy ha nem felvonja hanem rögtön varázsol is.
-
----
-
-## Elemi mágia
-
-minden plusz erősség +1 szegmens varázslási idő
-
----
-
-## Mágikus lövészet
-
-→ [STUDY: Mágia célzása](./STUDY.magia.celzasa)
 
 ---
 
@@ -200,30 +197,10 @@ Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap m�
 
 
 ---
-## Delay
-
-Két varázslás között kell egy minimális idő (UTK-ban 2 szegmens)
-
----
-## Egyszerre elvarázsolható mana
-
-Egyszerre elvarázsolható mana: szint + (max mana /2)
-
----
-## Varázslás gyorsítása
-
-- több mana
-- emelkedő nehézség
-
----
 ## Mágia pool
 
 Egy adott hatás mana igénye nem konstans. Ez egy keret, amiből egy adott tartományon belül fenntartható egy konstans állapot. Pl. enyhe öröm, kártevők távoltartása.
 
----
-## Mágia "kopása"
-
-Idővel gyengül a hatása, erőssége. Kidolgozni.
 
 ---
 ## Mágia előkészítése és megbízhatóság
@@ -257,27 +234,6 @@ Játéktechnikailag még nem tudom, mi értelme lenne, de jól hangzik :)
 
 A varázsló személyiségétől, aurájától függően mást és mást érezhet az áldozat, ha a mágia aktiválódik rajta. Ha a varázsló odafigyel ennek elrejtésére (+3 szegmens pl.) akkor az áldozat nem érzi ezt.
 
----
-## Varázsló vs Harcos harci helyzet
-
-- Varázsló reakciója, kezdeményezése (fel tudja-e vonni a pajzsot pl. a dobótőr előtt)
-
-- Külön fortély esetleg?
-
-- Harcos hogy kerülhet el egy tűzkitörést? Stb.
-- A távolság felmérése ne menjen automatice
-
-|    -    | 9 m alatt | 9-20m | 21-40m | 40m felett |
-|:-------:|:---------:|:-----:|:------:|:----------:|
-| Tévedés |    1 m    | D4 m  |  D6 m  |    D8 m    |
-
----
-## Varázsló, pszí használó kezdeményezése
-`TODO_MÁGIA_#7.`
-
-Harcoló ellenféllel szemben. Számít a távolság, az ellenfél sebessége, és a varázslás hossza!
-
-Kellene a haladási sebesség. Vagy a varázslatoknak nem hossza, hanem **KÉ**-je lesz talán...
 
 ---
 ## Ceremoniális mágiák
@@ -293,7 +249,6 @@ Pár alapkoncepció:
 
 ---
 ## Idegen ceremoniális mágiák
-`TODO_MÁGIA_#6.`
 
 Legyenek egyedi nagy varázslatok, amelyeknek csomó követelménye van és nem „szabványosak”. Pl Crantai varázslatok, a fenti Ceremoniális mágiák, stb.
 
@@ -303,19 +258,16 @@ Kérdés, hogy hogyan alkalmazhasson, más mágiákat.
 
 ---
 ## Varázslatok időtartama
-`TODO_MÁGIA_#2.`
 
 Valamilyen reform kéne a mostani helyett, mert az elég béna.
 
 ---
 ## Drágakőmágia és Rúnamágia
-`TODO_MÁGIA_#3.`
 
 Drágakőmágia és Rúnamágia külön mágiaiskola lesz, képzettségként megszűnnek.
 
 ---
 ## Szeráfi mágiák
-`TODO_MÁGIA_#4.`
 
 - Sok követelménye legyen
 - Hangulatilag illeszkedjen a világba
@@ -329,7 +281,6 @@ Drágakőmágia és Rúnamágia külön mágiaiskola lesz, képzettségként meg
 
 ---
 ## Babonák beépítése
-`TODO_MÁGIA_#8.`
 
 Például víz felett rossz aludni, stb
 
@@ -351,45 +302,11 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
   - legyenek villámrúnák, amik felrajzolhatóak (kézre, testre, tárgyra(?))
 - Villám lövés után ózon szag terjenghet a varázsló körül. Esetleg ha magas szintű, akkor folyamatosan.
 
----
-## Vulgármágiához ötletek
-`TODO_MÁGIA_#10.`
-
-- Esetleg lehessen csak 1-1 varázslatot megtanulni Spec. képzettségként?
-- Vagy 3db-os „csomagot” 1 spec. képzettségért.
-  - hátránya: 
-    - kiválogatja magának az ütős brutál varázslatokat „ócsóér'”
-    - többen ismerik a mágiát.. (bár a Vulgármágia Nevelt fortély és a MP vásárlás visszatartó erő lehet)
-  - előnye: színesebb karakterek
-
----
-## Hatás létrejöttének helye
-`TODO_MÁGIA_#13.`
-
-Pl. ha a tűzgolyót az ellenfél arcában hozom létre, akkor mi értelme lődözni/irányítani?
-
-Megoldás: a fizikai távolság a létrehozásnál okozzon
-- nehézség növekedést?
-- plusz manaigényt?
 
 ---
 ## Sirámok fórumokból
 
-### Régi rendszer hibái (Noro)
 
-„...alapvetően a mozaikos mágiarendszer erősen rossz volt. Soroljam? 
-- Tömegfüggő anyagmágia
-- használhatatlanul lassan létrehozható időmágia
-- mágiaérzékelés, -semlegesítés
-- összezagyvált nekromancia és idézőmágia, 
-- alapvető elemek (pl fénymágia) hiánya... „
-
-Ötlet: elvi kategóriák
-- aprócska
-- átlagos
-- masszív
-- monumentális
-- ???
 
 ---
 ### Minimum IQ mágiatanuláshoz
