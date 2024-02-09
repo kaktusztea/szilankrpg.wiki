@@ -207,9 +207,9 @@ Fénymágia - Mozgó Illúzió
   
 
 ---
-### Varázslás utáni kimerülés
+### Varázslás utáni kimerülés - Rizikó varázslatnál
 
-Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol, mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.    
+Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol (Rizikó), mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.    
 
 🚧Modell-1: varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke ideiglenesen csökken. Ez által az Erősség és Komplexitás próba is nehezedik.🚧
 
