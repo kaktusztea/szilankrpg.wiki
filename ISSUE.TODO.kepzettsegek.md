@@ -129,10 +129,6 @@ kidolgozni a Képzettség leírásánál.
 
 Megéri hogy legyenek ilyenek, vagy bontsuk szét őket, olyan kevés van?
 
-Akrobatika
-- Esés
-- Ugrás
-
 Gyógyítás
 - Sebgyógyítás
 - Orvoslás
