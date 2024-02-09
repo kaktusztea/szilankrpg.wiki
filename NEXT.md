@@ -1,6 +1,18 @@
 # Következő lépések a fejlesztésben
 
 ---
+Mágia todos, raw rendszerezni
+
+. Mágiaelmélet
+- Mágia alapszabályai
+- Aura
+- Mágia fortélyok
+- Mágia Tradíciók dolgai
+- Mágiaiskolák dolgai
+- Általános mágia ötletek
+
+
+---
 ## Varázslás Kezdeményezése
 
 - [Kezdeményezés varázsláskor - Harcos vs Varázshasználó](STUDY.magia.alapszabalyok#kezdem%C3%A9nyez%C3%A9s-var%C3%A1zsl%C3%A1skor---harcos-vs-var%C3%A1zshaszn%C3%A1l%C3%B3) - out-of-range, Rizikó varázsláskor ⭕
