@@ -15,11 +15,11 @@ alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erőssé
 
 
 ---
-## Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát.
+## Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát
 
-- Nehezebb varázsolni?
-- Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
+Nehezebb varázsolni?
 
+Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
 
 
 ---
