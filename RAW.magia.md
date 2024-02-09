@@ -13,6 +13,15 @@ alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erőssé
 
 "Pszí és mágia alkalmazása nehéz körülmények között, rázós helyzetekben. Olyan helyzetekben, amelyek a külvilág kizárását igénylik. Normál, nyugodt helyzetben nem kell használni! A diszciplínák alkalmazásainak szintje nem függ ezen képzettségtől."
 
+
+---
+## Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát.
+
+- Nehezebb varázsolni?
+- Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
+
+
+
 ---
 ## Időzítés mozaik
 
@@ -112,6 +121,13 @@ minden plusz erősség +1 szegmens varázslási idő
 ## Mágikus Komponensek
 
 Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
+
+Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
+
+Ez Vulgármágiánál legyen csak így vagy Magasmágiánál is?
+
+Erő megnöveléséhez medvekarom, stb. 
+
 
 ---
 
