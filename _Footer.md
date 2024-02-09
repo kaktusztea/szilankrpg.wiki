@@ -1,0 +1,1 @@
+[km100 szabályrendszer](https://github.com/kaktusztea/km100/blob/master/md/start.md)
