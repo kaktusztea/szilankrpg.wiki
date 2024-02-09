@@ -48,26 +48,17 @@
 
 
 ---
-## Primer képzettségek bővítése (🚧 Megbeszélni 🚧)
+## Gyógyítás Primer képzettség legyen? (🚧 Megbeszélni 🚧)
 A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Primer képzettségek alá:
 - Észlelés
 - Összpontosítás
 - Fájdalomtűrés
-
-Újak (?):
 - Akrobatika
-- Gyógyítás
 - Lopakodás/Rejtőzés
 
-Ha ezek is primerek, akkor a kommentet linkkel ezekhez is beírni az első sorba.
+Kommentet link ezekhez az első sorba.
 
----
-## Képzettségek összevonása (🚧 Megbeszélni 🚧)
-- Zárnyitás, Csapdaállítás, Mechanika
-- Akrobatika, Esés, Ugrás, Kötéltánc
-
-→ [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gek-%C3%B6sszevon%C3%A1sa)
-
+- Gyógyítás???
 
 ---
 ## Fortély tápkategóriák
