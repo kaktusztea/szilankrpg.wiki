@@ -230,12 +230,11 @@ A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslato
 ⭕Attila: ha range-en belül van a, sima KÉ döntsön, ha azon kívül, akkor a varázslóé a KÉ.
 
 - At-will varázslatok: 1 szegmens alatt, egy fegyveres csapásnak megfelelő sebességgel
-- Próbás varázslatok: minusz KÉ (?)
+- Rizikó varázslatok: minusz KÉ (?)
 - ⭕Bálint: 10 méteren belül alap KÉ vs KÉ, azon kívül +1 KÉ / méter a varázslónak
 
 
-### Varázslások száma körönként
+### Varázslások száma körönként - Rizikó varázslatnál
 
-- At-will-t többször (ez magvan).
 - Rizikót max 1x?
 - lehessen olyat h 1 at-will, 1 próbás?
