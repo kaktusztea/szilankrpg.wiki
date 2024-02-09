@@ -1,9 +1,9 @@
 # Következő lépések a fejlesztésben
 
 ---
-Mágia todos, raw rendszerezni
+## Mágia todos, raw rendszerezni
 
-. Mágiaelmélet
+- Mágiaelmélet
 - Mágia alapszabályai
 - Aura
 - Mágia fortélyok
