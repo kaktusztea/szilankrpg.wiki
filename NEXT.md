@@ -41,13 +41,6 @@
 → [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
 ---
-## Harcmodor képzettség leírása
-
-- [Harcmodorok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/harcmodorok.md) képzettség
-- A [Harcrendszer fejezetéből](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) bemásolni a képzettség alá (is?).
-
-
----
 ## Képzettségeken végigmenni és kidolgozni
 
 - [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
