@@ -2,7 +2,7 @@
 
 
 ---
-## Mágia lebomlása:
+## Mágia lebomlása
 
 alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erősségű mozaik számít)
 
