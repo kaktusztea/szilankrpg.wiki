@@ -225,19 +225,7 @@ VAGY
 A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslatoknak nagyobb a Varázslás-Sebessége, így ritkábban lehet ellőni ilyen varázslatokat. ezt magyarázhatjuk a Kimerüléssel is.
 
 ---
-### Kezdeményezés varázsláskor
-
-- Alap KÉ (10)
-- Intelligencia + Önuralom
-- Szint
-- Tradíció képzettség szintje által kapott bónusz (mintha [Harcmodor képzettség](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek) lenne).
-- ⭕Mf-nek megfelelő `2-4-6` skála?
-  - ⭕Arkánum szintjéből adódjon? (De melyiké?)
-  - Külön fortély erre (mint a ).
-- Gyors Kezdeményezés fortély
-
-
-#### Harcos vs Varázshasználó
+### Kezdeményezés varázsláskor - Harcos vs Varázshasználó
 
 ⭕Attila: ha range-en belül van a, sima KÉ döntsön, ha azon kívül, akkor a varázslóé a KÉ.
 
@@ -248,6 +236,6 @@ A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslato
 
 ### Varázslások száma körönként
 
-- At-will-t többször (erre kell egy képlet).
-- Próbadobásost max 1x.
+- At-will-t többször (ez magvan).
+- Rizikót max 1x?
 - lehessen olyat h 1 at-will, 1 próbás?
