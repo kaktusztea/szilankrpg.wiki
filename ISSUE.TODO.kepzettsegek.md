@@ -1,48 +1,9 @@
 # ISSUE
 
 ---
-## Képzettségek összevonása
-
-### Zárnyitás, Csapdaállítás, Mechanika
-
-A fenti három képzettséget valahogy ki kéne egyszerűsíteni egymással. Jelenleg különálló képzettségek.
-
-A Csapdák hatástalanítását se feledjük (Csapdaállítás, vagy Mechanika is jó?)
-
-Esetleg így:\
-Legyen a Mechanika Átfogó és alá besorolni a másik kettőt - Átlagos képzettségként
-
-🔴Mechanika 
-- 🔵Zárnyitás
-- 🔵Csapdaállítás
-
-🔺VAGY legyen CSAK Mechanika (Átfogó), a többi szünjön meg.
-
-<br />
-
-### Akrobatika, Esés, Ugrás, Kötéltánc
-
-Jelenleg az 🔴Akrobatika egy Átfogó képzettség, ami alá az 🔵Esés és 🔵Ugrás tartozik.\
-A terv:\
-Csak 🔴Akrobatika lesz (marad Átfogó), **megszünik az Esés és Ugrás**.
-
-A "Kötéltánc": jelenleg [fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/koteltanc.md).
-- 🔺menjen az Akrobatika alá és szünjön meg a fortély
-- 🔺maradjon fortélyban?
-- 🔺VAGY sima Ügyességpróba (Tulajdonságpróba) legyen és és szünjön meg a fortély?
-
-
----
----
 ##  Képzettség szint bónuszok fixen
 
-Honnan jöjjenek?
-
-(6), 9, 12, 15 szinteken jöjjenek.
-
-- Bálint: Szerintem elég lenne a 9. szinttől (mester).
-- Márk: 6. szinttől is adjon
-- csak szekunder képzettségek adjanak ilyet?
+9, 12, 15 szinteken jöjjenek. Beírni. 
 
 ---
 ## Méregkeverés képzettség
