@@ -1,6 +1,10 @@
 ## TODO: Varázslatok
 Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
 
+Első: Magasmágia - anyagmágia
+- Grimoire: Ideamágia, Természetes Anyagok mágiája
+- Ars Magícát is átolvasni hozzá
+
 ## Vegyes mágia ötletek  - RAW alá?
 
 ### Erősség és Komplexitás próbák
