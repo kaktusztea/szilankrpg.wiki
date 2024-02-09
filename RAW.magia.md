@@ -14,23 +14,6 @@
 | Tévedés |    1 m    | D4 m  |  D6 m  |    D8 m    |
 
 ---
-## Sirámok fórumokból - Régi rendszer hibái (Noro)
-
-„...alapvetően a mozaikos mágiarendszer erősen rossz volt. Soroljam? 
-- Tömegfüggő anyagmágia
-- használhatatlanul lassan létrehozható időmágia
-- mágiaérzékelés, -semlegesítés
-- összezagyvált nekromancia és idézőmágia, 
-- alapvető elemek (pl fénymágia) hiánya... „
-
-Ötlet: elvi kategóriák
-- aprócska
-- átlagos
-- masszív
-- monumentális
-- ???
-
----
 ## Mágia lebomlása, "kopása"
 
 Idővel gyengül a hatása, erőssége. Kidolgozni.
