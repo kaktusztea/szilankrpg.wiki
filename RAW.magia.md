@@ -14,7 +14,7 @@
 | Tévedés |    1 m    | D4 m  |  D6 m  |    D8 m    |
 
 ---
-### Régi rendszer hibái (Noro)
+## Sirámok fórumokból - Régi rendszer hibái (Noro)
 
 „...alapvetően a mozaikos mágiarendszer erősen rossz volt. Soroljam? 
 - Tömegfüggő anyagmágia
@@ -92,19 +92,6 @@ Ehhez vagy kelljen külön elosztó/generátor/manafókusz/varázskör (hívjuk 
 ⚡Második példa: egy ősi nép sírja, amelyet az elhalt régiek, lidércként ott kódorgó lelkei népesítenek be a nem látható világban. A belőlük áradó túlvilági szomorúság lengi be az egész kriptát. Amíg ez az asztrális hatás tart, addig az élőholt védők fegyvereiben aktív a mágia. Amint megbékéltek a lelkek, a fegyverek nem mágikusak többé, feladatukat betöltötték és senki más halandó nem bitorolhatja őket, hogy varázshatásukat másra fordítsa. Sőt, esetleg a védő csontikat is ez "tartja aktívan" (jó, ez már nem fegyver topik téma), és a "megnyugvás" után ők se mozdulnak többé. Ebben a példában a kisugárzó források (emitterek) maguk a lelkek, de más esetben lehet akár természeti hatás is.
 
 ⚡Harmadik példa: Harcoló kyr alakulat (anno). Az alakzat közepén halad az emitter varázstárgy, ami aktívvá teszi a fegyvereket X méter sugarú körben és amit az őt hordozó varázslónak/mágiahasználónak egy állandó enyhe koncentrációval kell működtetnie. Ha az ellen esetleg elzsákmányolja a fegyvereket, a mágia kialszik. Sőt az emitterrel se mennek semmire, mert nem tudják használni.
-
-
----
-## Mágia taniskolákat meghatározni az egyes Tradíciók alá
-
-- Demonológia a Képzettségek könyvtár alatt van jelenleg.
-- boszorkányok: táncmágiája (Ezer Fátyol Nővérei: dzsad szekta nyomja)
-- Árnymágia, Quars (fejvadászok): szerafizmus legyen! (Kornya)
-- Szerafizmus ne illeszkedjen direkt az újkori magasmágiába
-
-- sokkal színesebb. Patrónustól függjön, hogy milyen hatalmat, formulákat ad. De hasson ki a felhasználóra.
-
-- Több defenzív mágiaforma (iskolánként, vagy metamágia alá?)
 
 
 ---
@@ -287,7 +274,6 @@ Például víz felett rossz aludni, stb
 
 ---
 ## Villámmágia
-`TODO_MÁGIA_#5.`
 
 Villámot kontrollálni is tudni kell.
 
@@ -301,19 +287,6 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
   - Belső iskola szerűség (fortély). Követelménye: Villámmágia: 9. (vagy 12?) szint
   - legyenek villámrúnák, amik felrajzolhatóak (kézre, testre, tárgyra(?))
 - Villám lövés után ózon szag terjenghet a varázsló körül. Esetleg ha magas szintű, akkor folyamatosan.
-
-
----
-## Sirámok fórumokból
-
-
-
----
-### Minimum IQ mágiatanuláshoz
-
-Minimum **Intelligencia** szükséges a Tapasztalati és a magas mágiához.
-
-Mekkora? Tapasztalatihoz: `+1`, Magas mágiához: `+2`, vagy `+3`
 
 ---
 ### Boszorkánymesteri villámvarázs
@@ -332,30 +305,6 @@ Kérdés: ha nem biztos tudásból megy, hanem dobható próba, akkor melyik tul
 Noro:\
 "Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagyméretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az Fp-t, vagy erősíteni kell az Fp/Ép átváltást (pld kitörésnél minden 4 Fp után 1 Ép teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
 Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bármi mást feltételezni"
-
----
-### Fizikai ellenállás
-
-Noro:\
-"Ha már felmerült, én itt bevezetnék egy harmadik ME-t, a fizikait. Ami arról szólna, hogy a személyes aura milyen erős (tehát nem végtelen!), milyen eséllyel tudja megakadályozni az átváltoztató-varázslatok létrejöttét."
-
-Saga Jr:\
-"Eddig az ilyesmikhez vagy beleegyezés kellett, vagy lélekaltatás (AME és MME legyűrése). Ezért teljesen felesleges egy újabb ME-t bevezetni. 
-Egyszerűbb lenne az egész személyes aurás baromságot a kukába dobni és két mondatta elintézni a problemákat amik az esetelges átalakítósdi vagy testbe/testen manipulálósdi során felmerülnének (élőlényekbe és mágikus kreatúrákba/tárgyakba nem lehet manipulálni csak ha az illető beleegyezését adja azt csókolom). 
-
-A mindenféle más személyen lévő tárgybuzerálós varázslatokat meg egyszerűen meg kell drágítani és nem lesz "egyensúlyborogatás". 
-Legalábbis szerintem ez normálisabb megoldás mint az egész aurás dolog (mi van benne, mi nincs, mikor védett a tárgy mikor nem, mennyi idő múlva lesz része az aurának, melyik varázslatokat nem érdekli, a többit miért zavarja, stb)."
-
----
-### Varázslás kezdeményezése
-
-[SaGa Jr](http://www.akonyvesbolt.com/forum/index.php?PHPSESSID=654618e576cecf906b2eb05629d2d7aa&action=profile;u=140):
-
-"Engem csak a varázslatokkal való kezdeményezési sorrend hiánya zavart eddig nagyon a harcban. Nincs konkretizálva, hogy mikor kezdi el a varázslatát a mágiahasználó és az mikor jön létre (melyik kezdeményezési értéken). Erre nem tért ki a könyv, csak szegmensekre. 
-
-Pedig nem egy kihagyható dolog, mivel a varázslásba elvileg be lehet zavarni, elő lehetne készíteni ellenvarázslatot és lenne értelme végre a varázslatfelismerést elősegítő képzettségeknek. Plusz anno az első évfolyam egyik Rúnájának magisztériumában (I/6 10. oldal) benne volt, hogy az éppen varázslatát létrehozó karaktert mindenki annyiszor megcsaphatja, ahányadik szintű. Nade mikor és hogyan, ha egyszer nem tisztázott, meddig tart a varázslat létrehozása, mikor kezdődik, mikor ér véget és mikor jön létre a hatás?"
-
-"Erre eddig csak annyit tudtunk kiötleni, hogy mikor a varázsolni kívánó személy kezdeményezése elérkezik, akkor elkezdi a varázslatát. Maga a varázslat pedig (ha kevesebb 1 körnél) később jön létre abban a körbenmikor elkezdte. Egészen pontosan mágiahasználó Ké értéke mínusz ahány szegmenses a varázslat létrehozási ideje (például jön egy boszmester 35-ös kezdeménynél és elmond egy rontást ami 5 szegmens míg létrejön, akkor a varázslat maga majd 30-as kezdeményezési értéknél jön létre; aki ennél hamarabb üthet vagy több támadása van amiből még nem adott le mindent, az bezavarhat a mágiahasználónak - nem kunszt hisz varázsol, nem védekezik). Aki eközben meg tudja csapni az belezavarhat a varázslás folyamatába, megakadályozhatja annak létrejöttét. Így lenne értelme a tartalékolt íjászoknak és tőrvetőknek."
 
 ---
 ### Lehallgatás távolról
@@ -433,3 +382,13 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
 - Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)  
   - Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
   - És adjanak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_).
+
+---
+## Mágia taniskolákat meghatározni az egyes Tradíciók alá
+
+- Demonológia a Képzettségek könyvtár alatt van jelenleg.
+- boszorkányok: táncmágiája (Ezer Fátyol Nővérei: dzsad szekta nyomja)
+- Árnymágia, Quars (fejvadászok): szerafizmus legyen! (Kornya)
+- Szerafizmus ne illeszkedjen direkt az újkori magasmágiába
+- sokkal színesebb. Patrónustól függjön, hogy milyen hatalmat, formulákat ad. De hasson ki a felhasználóra.
+- Több defenzív mágiaforma (iskolánként, vagy metamágia alá?)
