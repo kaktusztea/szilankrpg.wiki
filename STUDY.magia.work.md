@@ -17,6 +17,15 @@ At-will neve: tudásból, biztos-tudásból, tudott, ösztön
 Dobálós: **rizikó**-varázslat, kockázatos, próbás
 
 ---
+## Varázslás menete
+
+- rúnák
+- mozdulatok
+- varázsigék
+- beleélés
+- rítus
+
+---
 ## Migrálni
 
 ⭕[RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá:
