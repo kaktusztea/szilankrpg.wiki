@@ -1,1 +1,1 @@
-[km100 szabályrendszer](https://github.com/kaktusztea/km100/blob/master/md/start.md)
+[km100 szabályrendszer](https://github.com/kaktusztea/km100/blob/master/md/start.md)&nbsp;&nbsp;&nbsp;⚜️&nbsp;&nbsp;&nbsp;[Fejlesztő portál](https://github.com/kaktusztea/km100/wiki)
