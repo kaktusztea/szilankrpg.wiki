@@ -26,6 +26,20 @@ Dobálós: **rizikó**-varázslat, kockázatos, próbás
 - rítus
 
 ---
+## Mágiaiskolák tanulásának menete
+
+Ez sehol nincs leírva. Kitalálni.
+
+- rítusok, mantrák a varázslásig eljutáshoz
+  - CX: Rítus, Beleélés, Összpontosítás
+- a varázsláskor levegőbe írt rúnák tanulása
+- a varázsszavak tanulása, hang megváltozása varázsláskor
+- manafókusz megteremtése
+- összhangok (pozitív/negatív)
+- manaháló működése, viselkedése
+- kiszámíthatatlansági tényezők
+
+---
 ## Migrálni
 
 ⭕[RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá:
