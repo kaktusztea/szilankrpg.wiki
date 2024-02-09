@@ -8,6 +8,8 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
 
 ⭕Ezt még ki kell dolgozni.⭕
 
+Gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge, de nem hátráltatja a csapatot.
+
 ## Gyógyítás képzettség (Átfogó)
 - szűnjön meg alatta a **Sebgyógyítás** és **Orvoslás**, foglalja magába mindkettőt
 - egyes szintekhez rendelt **biztos tudás** képességek
