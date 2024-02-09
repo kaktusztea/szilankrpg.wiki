@@ -95,7 +95,7 @@ Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiá
 Vagy legyen alacsonyabb a manaigény?? (Ez kicsit Codexes... de nekem tetszik)
 
 ---
-## Varázslat Átütése
+## Varázslat Akarata
 ```diff
 -- Elavult, de ötlet lehet benne
 ```
