@@ -2,6 +2,7 @@
 
 ```diff
 - Codex Grimoire elolvasása előtte
+- Egységesíteni a Mágiaelmélet STUDY-val!
 ```
 
 ## MODELL-A
