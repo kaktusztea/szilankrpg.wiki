@@ -4,6 +4,8 @@ Tradíció (50 KP)
 
 Ide tartoznak a **Boszorkány** és **Boszorkánymesteri** mágiák.
 
+Legyenek jó-boszorkányok, javasasszonyok is.
+
 ## Vulgármágia "kiscsomag"
 `TODO-MÁGIA#10.`
 
