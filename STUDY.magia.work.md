@@ -10,6 +10,13 @@ Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, 
 ⭕ 3-4 (?) fajta módszer a Rítus-Belelélés-Összpontosítás helyett / mellett ⭕
 
 ---
+## At-Will varázslat, neve
+
+At-will neve: tudásból, biztos-tudásból, tudott, ösztön
+
+Dobálós: **rizikó**-varázslat, kockázatos, próbás
+
+---
 ## Migrálni
 
 ⭕[RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá:
