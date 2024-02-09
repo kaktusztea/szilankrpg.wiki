@@ -1,5 +1,12 @@
 # Következő lépések a fejlesztésben
 
+
+---
+## Többszintű képzettségek megszüntetése
+
+→ [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
+
+
 ---
 ## Mágia todos, raw rendszerezni
 
@@ -34,11 +41,6 @@
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
-
----
-## Többszintű képzettségek megszüntetése
-
-→ [Link](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
 ---
 ## Képzettségeken végigmenni és kidolgozni
