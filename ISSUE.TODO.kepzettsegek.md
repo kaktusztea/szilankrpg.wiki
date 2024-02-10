@@ -1,11 +1,6 @@
 # ISSUE
 
 ---
-##  Képzettség szint bónuszok fixen
-
-9, 12, 15 szinteken jöjjenek. Beírni. 
-
----
 ## Méregkeverés képzettség
 
 ### Inkonzisztencia
@@ -72,6 +67,11 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 ## Végigmenni az össze képzettségen
 
 Kidolgozni őket.
+
+---
+##  Képzettség szint bónuszok fixen
+
+9, 12, 15 szinteken jöjjenek. Beírni. 
 
 ---
 ## Gyógyítás kidolgozása
