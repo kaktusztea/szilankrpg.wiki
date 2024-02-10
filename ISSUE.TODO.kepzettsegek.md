@@ -69,8 +69,12 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 ---
 # TODO
 
+## Végigmenni az össze képzettségen
+
+Kidolgozni őket.
+
+---
 ## Gyógyítás kidolgozása
-`TODO_KEPZETTSEGEK_#8.`
 
 → [STUDY: Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
 
