@@ -113,6 +113,3 @@ Méregmester
 Hadászat
 - Taktika
 - Stratégia
-
-Tánc
-- Tánc - belső stílus
