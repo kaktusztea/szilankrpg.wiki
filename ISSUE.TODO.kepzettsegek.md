@@ -126,8 +126,8 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 
 **Gyógyítás** - fortély (1 fokú)
 - Gyógyítás kézrátétellel, kellékek nélkül!
-- virtual képzettséget szolgáltat:
-szint = (Vajákosság + Élettan + Alkímia) / 3
+- virtual képzettséget szolgáltat:\
+`szint = (Vajákosság + Élettan + Alkímia) / 3`
 
 
 **Méregkeverés** - fortély (1 fokú)
@@ -135,8 +135,8 @@ szint = (Vajákosság + Élettan + Alkímia) / 3
   - Étel és italmérgek
   - Légi- és kontaktmérgek
   - Fegyvermérgek
-- virtual képzettséget szolgáltat:
-szint = (Vajákosság + Élettan + Alkímia) / 3
+- virtual képzettséget szolgáltat:\
+`szint = (Vajákosság + Élettan + Alkímia) / 3`
 
 ---
 ---
