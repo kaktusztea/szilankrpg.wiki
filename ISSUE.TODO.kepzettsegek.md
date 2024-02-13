@@ -71,7 +71,7 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 - Sebgyógyítás
 - Orvoslás
 - Herbalizmus (Vajákosság? Növényi ÉS állati eredetű szerek ismerete. Kenőcsök, főzetek készítése.)
-- Méregmester/Méregkeverés
+- [Méregmester/Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md)
 - Élettan
 - Alkímia
 
