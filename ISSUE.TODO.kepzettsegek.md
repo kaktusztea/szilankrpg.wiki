@@ -63,6 +63,30 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 ---
 # TODO
 
+---
+## Képzettségek szétválasztása, függése
+
+Érintett képzettségek:
+- Gyógyítás
+- Sebgyógyítás
+- Orvoslás
+- Herbalizmus (Vajákosság? Növényi ÉS állati eredetű szerek ismerete. Kenőcsök, főzetek készítése.)
+- Méregmester/Méregkeverés
+- Élettan
+
+Fortélyok:
+- [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
+
+Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK számára előkerülhetnek. Ezek kapcsolatát, függőségét is állapítsuk meg és ha ez megvan, akkor lehet a **képzettség/fortély/háttér** rendszerbe illeszteni őket.
+- gyógyítás kézrátétellel
+- gyógyhatású keverékek előállítása
+- mérgek előállítása
+- anatómiai ismeretek (emberek, állatok)
+- anyagok (pl. nyomok) elemzése ("mi ez az anyag itt a nemesúr holtteste mellett?")
+- prima matéria kutatása
+- fizikai mágikus komponensek létrehozása (szeretnék a nagyobb, rituális, szimpatikus, stb. varázslatokhoz anyagi komponenseket csatolni)
+
+
 ## Végigmenni az össze képzettségen
 
 Kidolgozni őket.
