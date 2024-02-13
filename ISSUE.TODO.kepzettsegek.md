@@ -66,7 +66,7 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 ---
 ## Képzettségek szétválasztása, függése
 
-Érintett képzettségek:
+#### Érintett képzettségek
 - Gyógyítás
 - Sebgyógyítás
 - Orvoslás
@@ -83,8 +83,10 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 - Élettan
 - Alkímia
 
-Fortélyok:
+#### Fortélyok
 - [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
+
+#### Pszeudo kategóriák
 
 Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK számára előkerülhetnek. Ezek halmazokba rendezését, kapcsolatát, függőségét is állapítsuk meg és ha ez megvan, akkor lehet a **képzettség/fortély/háttér** rendszerbe illeszteni őket.
 - gyógyítás kézrátétellel
@@ -95,7 +97,7 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 - kémiai kísérletek, prima matéria kutatása
 - fizikai mágikus komponensek létrehozása (szeretnék a nagyobb, rituális, szimpatikus, stb. varázslatokhoz anyagi komponenseket csatolni)
 
-
+---
 ## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
