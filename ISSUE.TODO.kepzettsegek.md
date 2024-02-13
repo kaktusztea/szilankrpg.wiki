@@ -82,8 +82,8 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 - gyógyhatású keverékek előállítása
 - mérgek előállítása
 - anatómiai ismeretek (emberek, állatok)
-- anyagok (pl. nyomok) elemzése ("mi ez az anyag itt a nemesúr holtteste mellett?")
-- prima matéria kutatása
+- anyagok összetevőinek elemzése (Például: "mi ez az anyag itt a nemesúr holtteste mellett?")
+- kémiai kísérletek, prima matéria kutatása
 - fizikai mágikus komponensek létrehozása (szeretnék a nagyobb, rituális, szimpatikus, stb. varázslatokhoz anyagi komponenseket csatolni)
 
 
