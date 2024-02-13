@@ -72,6 +72,14 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 - Orvoslás
 - Herbalizmus (Vajákosság? Növényi ÉS állati eredetű szerek ismerete. Kenőcsök, főzetek készítése.)
 - [Méregmester/Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md)
+  - méreg csoportok:
+    - Étel és italmérgek
+    - Légi- és kontaktmérgek
+    - Fegyvermérgek
+  - mérgek összetevő szerinti kategóriák:
+    - állati
+    - növényi
+    - ásványi (szervetlen)
 - Élettan
 - Alkímia
 
