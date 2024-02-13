@@ -120,17 +120,16 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 **Élettan** (Átlagos képzettség)
 - anatómiai ismeretek (emberek, állatok)
 - mágiához komponensek létrehozása, tárolása
+- méreganyag alapanyagok kinyerése állatokból
 
 
-
-**Gyógyítás** - fortély (1)
+**Gyógyítás** - fortély (1 fokú)
 - Gyógyítás kézrátétellel, kellékek nélkül!
 - virtual képzettséget szolgáltat:
 szint = (Vajákosság + Élettan + Alkímia) / 3
 
 
-
-**Méregkeverés** - fortély (1)
+**Méregkeverés** - fortély (1 fokú)
 - 3x felvehető:
   - Étel és italmérgek
   - Légi- és kontaktmérgek
