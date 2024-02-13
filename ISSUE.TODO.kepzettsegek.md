@@ -78,7 +78,7 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 Fortélyok:
 - [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
 
-Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK számára előkerülhetnek. Ezek kapcsolatát, függőségét is állapítsuk meg és ha ez megvan, akkor lehet a **képzettség/fortély/háttér** rendszerbe illeszteni őket.
+Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK számára előkerülhetnek. Ezek halmazokba rendezését, kapcsolatát, függőségét is állapítsuk meg és ha ez megvan, akkor lehet a **képzettség/fortély/háttér** rendszerbe illeszteni őket.
 - gyógyítás kézrátétellel
 - gyógyhatású keverékek előállítása
 - mérgek előállítása
