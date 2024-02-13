@@ -73,6 +73,7 @@ Jelenleg 2 fokú fortély. Legyen inkább képzettség?
 - Herbalizmus (Vajákosság? Növényi ÉS állati eredetű szerek ismerete. Kenőcsök, főzetek készítése.)
 - Méregmester/Méregkeverés
 - Élettan
+- Alkímia
 
 Fortélyok:
 - [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
