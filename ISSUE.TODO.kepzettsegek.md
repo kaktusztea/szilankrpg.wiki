@@ -97,6 +97,48 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 - kémiai kísérletek, prima matéria kutatása
 - fizikai mágikus komponensek létrehozása (szeretnék a nagyobb, rituális, szimpatikus, stb. varázslatokhoz anyagi komponenseket csatolni)
 
+
+---
+## Képzettség felbontás: MODELL-A
+
+**Vajákosság** (Átlagos képzettség)
+- növényi anyagok ismerete
+- állati kivonatok ismerete
+- ásványok ismerete
+- gyógyítás és gyógyhatású keverékek előállítása
+- sebkötözés, vérzés elállítása
+
+
+**Alkímia** (Átlagos képzettség)
+- anyagok összetevőinek elemzése
+- kémiai kísérletek
+- ásványi alapú gyógyhatású keverékek előállítása
+- mágiához komponensek létrehozása, tárolása
+- prima materia kutatása
+
+
+**Élettan** (Átlagos képzettség)
+- anatómiai ismeretek (emberek, állatok)
+- mágiához komponensek létrehozása, tárolása
+
+
+
+**Gyógyítás** - fortély (1)
+- Gyógyítás kézrátétellel, kellékek nélkül!
+- virtual képzettséget szolgáltat:
+szint = (Vajákosság + Élettan + Alkímia) / 3
+
+
+
+**Méregkeverés** - fortély (1)
+- 3x felvehető:
+  - Étel és italmérgek
+  - Légi- és kontaktmérgek
+  - Fegyvermérgek
+- virtual képzettséget szolgáltat:
+szint = (Vajákosság + Élettan + Alkímia) / 3
+
+---
 ---
 ## Végigmenni az összes képzettségen
 
