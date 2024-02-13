@@ -105,14 +105,15 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 - növényi anyagok ismerete
 - állati kivonatok ismerete
 - ásványok ismerete
-- gyógyítás és gyógyhatású keverékek előállítása
+- gyógyhatású készítmények előállítása, ezekkel való gyógyítás
 - sebkötözés, vérzés elállítása
+- bájitalok készítése
 
 
 **Alkímia** (Átlagos képzettség)
-- anyagok összetevőinek elemzése
+- anyagok összetevőinek elemzése saját laboreszközökkel
 - kémiai kísérletek
-- ásványi alapú gyógyhatású keverékek előállítása
+- ásványi alapú gyógyhatású készítmények előállítása, ezekkel való gyógyítás
 - mágiához komponensek létrehozása, tárolása
 - prima materia kutatása
 
