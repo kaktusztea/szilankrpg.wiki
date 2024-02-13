@@ -88,7 +88,7 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 - fizikai mágikus komponensek létrehozása (szeretnék a nagyobb, rituális, szimpatikus, stb. varázslatokhoz anyagi komponenseket csatolni)
 
 
-## Végigmenni az össze képzettségen
+## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
 
