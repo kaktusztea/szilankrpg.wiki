@@ -13,17 +13,17 @@
 ---
 ## ISSUES / TODO
 
-- [Karakteralkotás](./ISSUE.TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./ISSUE.TODO.karakteralkoto.ods)
+- [Karakteralkotás](./TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.ISSUE.karakteralkoto.ods)
 
-- [Képzettségek](./ISSUE.TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./ISSUE.TODO.fortelyok)
+- [Képzettségek](./TODO.ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.ISSUE.fortelyok)
 
-- [Harcrendszer](./ISSUE.TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](./ISSUE.TODO.manoverek) &nbsp; - &nbsp;  [Távharc](./ISSUE.TODO.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./ISSUE.TODO.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./ISSUE.TODO.vertek.pancelok)⛔
+- [Harcrendszer](./TODO.ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./TODO.ISSUE.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.ISSUE.vertek.pancelok)⛔
 
--  [Tradíciók](./ISSUE.TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./ISSUE.TODO.magia)⛔&nbsp; - &nbsp; [Pszí](./ISSUE.TODO.pszi)⛔&nbsp; - &nbsp; [Slan](./ISSUE.TODO.slan)⛔
+- [Tradíciók](./TODO.ISSUE.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./TODO.ISSUE.magia)⛔&nbsp; - &nbsp; [Pszí](./TODO.ISSUE.pszi)⛔&nbsp; - &nbsp; [Slan](./TODO.ISSUE.slan)⛔
 
-- [Érzékelés, észlelés](./ISSUE.TODO.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./ISSUE.TODO.probak) &nbsp; - &nbsp; [Szituációk](./ISSUE.TODO.szituaciok)⛔
+- [Érzékelés, észlelés](./TODO.ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./TODO.ISSUE.szituaciok)⛔
 
-- [TÖMÖR Szabályösszegző](./ISSUE.TODO.tomor.szabalyosszegzo)
+- [TÖMÖR Szabályösszegző](./TODO.ISSUE.tomor.szabalyosszegzo)
 
 ---
 ## Képzettségek, Fortélyok, Hátterek - progress
@@ -43,14 +43,16 @@
 - [Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
 - [Mágia célzása](./STUDY.magia.celzasa)
 - [Harci alakzatok](./STUDY.harci.alakzatok)
+
 <br/>
 
 - [Mágia - WORK](./STUDY.magia.work) 🍁 **[RAW mágia ötletek](./RAW.magia)** 🍁 [Mágiaiskolák lista](STUDY.magiaiskolak.lista)
 - [Mágiaelmélet](./STUDY.magiaelmelet)
-- [Mágia alapszabályok](./STUDY.magia.alapszabalyok)
+- [Mágia - Alapszabályok](./STUDY.magia.alapszabalyok)
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Fortélyok](./STUDY.magia.fortelyok)
+
 <br/>
 
 - [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
@@ -100,7 +102,6 @@
 
 ---
 ## Archív
-
 
 - [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
 - [Archive - Mágia - MODELL-B](x%5BAR%5D.study.magia.modell.b)

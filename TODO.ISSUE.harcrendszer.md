@@ -17,7 +17,7 @@ Harcérték Módosító (HM) fejezet / HM korlát alfejezet:
 ---
 ## Mesterfegyver fortély bónuszai
 
-→ [lásd a Harcrendszernél](./ISSUE.TODO.harcrendszer#mesterfegyver-fort%C3%A9ly-b%C3%B3nuszai)
+→ [lásd a Harcrendszernél](./TODO.ISSUE.harcrendszer#mesterfegyver-fort%C3%A9ly-b%C3%B3nuszai)
 
 ```
 KÉ:+2,  TÉ:+3,  VÉ:+3,  SP:+1
@@ -115,7 +115,7 @@ Alkalmazható legyen Meglepetés szituációban?
 ---
 ## Fárasztás taktika
 
-→ [Fárasztás](./ISSUE.TODO.fortelyok#fort%C3%A9lyok-doksiban-f%C3%A1raszt%C3%A1s-elavult) fortély issue
+→ [Fárasztás](./TODO.ISSUE.fortelyok#fort%C3%A9lyok-doksiban-f%C3%A1raszt%C3%A1s-elavult) fortély issue
 
 A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes sebzést a **Harcos elme** fortély?  Vagy csak akkor csökkentse, ha megvan a **Fárasztás** fortély is?
 
@@ -288,7 +288,7 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 ## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
 
 - [link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
-- [link2](https://github.com/kaktusztea/km100/wiki/ISSUE.TODO.fortelyok#harci-láz)
+- [link2](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#harci-láz)
 
 ---
 ### Harcértékek elemei oldal
