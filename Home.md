@@ -11,7 +11,7 @@
 → [Software tervek](Software)
 
 ---
-## ISSUES / TODO
+## TODO, ISSUES
 
 - [Karakteralkotás](./TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.ISSUE.karakteralkoto.ods)
 
