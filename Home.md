@@ -1,10 +1,6 @@
 # km100 work
 
-→ [NEXT](NEXT)
-
-→ [FIGYELT ELEMEK](FIGYELT-ELEMEK) 👀
-
-→ [OUT OF SYNC](OUT-OF-SYNC)
+→ [NEXT](NEXT) 🍁 [FIGYELT ELEMEK](FIGYELT-ELEMEK) 👀 🍁 [OUT OF SYNC](OUT-OF-SYNC)
 
 → [Fejlesztési irányelvek](Fejlesztesi-iranyelvek) 🍁 [Software tervek](Software)
 
