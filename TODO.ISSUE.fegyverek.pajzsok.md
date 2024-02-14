@@ -1,22 +1,3 @@
-# ISSUE
-
-## Csatabárd
-
-Dávid szerint nem elég erős, szarok az értékei :)
-
----
-### Másfélkezes szabályból 
-Márk észrevétele.
-
-A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert az már egységesítve lett.
-
----
-## Alkalmatlan fegyver dobása
-
-Fortély legyen?
-
----
----
 # TODO
 
 ##### Fegyverek minősége
@@ -30,7 +11,6 @@ Fortély legyen?
 
 
 → Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
-
 
 ---
 ## Közelharcos fegyverek meghatározása
@@ -118,3 +98,24 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
 ## Fegyvereken végigmenni
 
 Csomó még piros
+
+<br />
+
+---
+---
+# ISSUE
+
+## Csatabárd
+
+Dávid szerint nem elég erős, szarok az értékei :)
+
+---
+### Másfélkezes szabályból 
+Márk észrevétele.
+
+A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert az már egységesítve lett.
+
+---
+## Alkalmatlan fegyver dobása
+
+Fortély legyen?
