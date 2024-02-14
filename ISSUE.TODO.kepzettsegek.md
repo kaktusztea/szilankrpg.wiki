@@ -1,66 +1,3 @@
-# ISSUE
-
----
-## Méregkeverés képzettség
-
-### Inkonzisztencia
-Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
-Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
-
-### Hosszabb elkészítés bónuszai
-
-Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát egy 29-es (max) nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható. Mennyi legyen a max?
-
-### Passzív méregismeret
-
-Legyen ilyen passzív ismeretet adó képzettség? Pl. jellegzetes szagok, anyagok feismerése (pl. testőr, ételkóstoló számára)?
-
-
-### Mérgek
-
-→ Másodlagos hatása
-→ Hatás időtartama
-→ Fájdalom mértéke (a fájdalmat okozó mérgeknél)
-→ Milyen képzettség és milyen képzettségpróba kell
-  - Mérgezés gyógyításához
-  - Mérgezés felismeréséhez
-
----
-
-## Képzettségpróba
-
-Számítson, hogy mennyivel lett meg?
-
-Számítson, ha biztos tudásból van meg?
-
----
-
-## Összpontosítás képzettség
-
-Legyen egyáltalán? (Márk)
-
----
-## Nyelvismeretekre nincs felső korlát
-
-Már 1. szinten is fel lehet venni őket bármilyen szinten.
-
-Beírni.
-
----
-
-## Ősi nyelv ismerete
-
-Ne legyen inkább Átfogó..? (Bár a sima nyelvismeret csak Könnyű)
-
----
-
-### Kocsihajtás
-
-Jelenleg 2 fokú fortély. Legyen inkább képzettség?
-
-
----
----
 # TODO
 
 ---
@@ -190,3 +127,65 @@ Méregmester
 Hadászat
 - Taktika
 - Stratégia
+
+---
+---
+# ISSUE
+
+---
+## Méregkeverés képzettség
+
+### Inkonzisztencia
+Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
+Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
+
+### Hosszabb elkészítés bónuszai
+
+Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát egy 29-es (max) nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható. Mennyi legyen a max?
+
+### Passzív méregismeret
+
+Legyen ilyen passzív ismeretet adó képzettség? Pl. jellegzetes szagok, anyagok feismerése (pl. testőr, ételkóstoló számára)?
+
+
+### Mérgek
+
+→ Másodlagos hatása
+→ Hatás időtartama
+→ Fájdalom mértéke (a fájdalmat okozó mérgeknél)
+→ Milyen képzettség és milyen képzettségpróba kell
+  - Mérgezés gyógyításához
+  - Mérgezés felismeréséhez
+
+---
+
+## Képzettségpróba
+
+Számítson, hogy mennyivel lett meg?
+
+Számítson, ha biztos tudásból van meg?
+
+---
+
+## Összpontosítás képzettség
+
+Legyen egyáltalán? (Márk)
+
+---
+## Nyelvismeretekre nincs felső korlát
+
+Már 1. szinten is fel lehet venni őket bármilyen szinten.
+
+Beírni.
+
+---
+
+## Ősi nyelv ismerete
+
+Ne legyen inkább Átfogó..? (Bár a sima nyelvismeret csak Könnyű)
+
+---
+
+### Kocsihajtás
+
+Jelenleg 2 fokú fortély. Legyen inkább képzettség?
