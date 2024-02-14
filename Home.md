@@ -6,9 +6,7 @@
 
 → [OUT OF SYNC](OUT-OF-SYNC)
 
-→ [Fejlesztési irányelvek](Fejlesztesi-iranyelvek)
-
-→ [Software tervek](Software)
+→ [Fejlesztési irányelvek](Fejlesztesi-iranyelvek) 🍁 [Software tervek](Software)
 
 ---
 ## TODO, ISSUES
