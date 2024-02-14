@@ -1,13 +1,3 @@
-# ISSUE
-
-## Képzettség vs Tulajdonság ellenpróba
-
-Nem elkerülhető valahogy?
-
-Beta megoldás: dob képzettségpróbát vakon. Ha például az Átlagos szintet éri el a dobás, akkor a másik fél Átlagos nehézségű Tulajdonságpróbát dob. → Túl kell dobni, vagy elég megdobni??
-
----
----
 # TODO
 
 ## Ellenpróbás szituációk fejezete
@@ -20,3 +10,15 @@ Csinálni a Képzettségek fejezetbe a Képzettség ellenpróba leírásához eg
 Megadjuk, hogy
 - Mi az alapeset
 - Mikor kell módosítót adni egyik, vagy másik félnek
+
+<br />
+
+---
+---
+# ISSUE
+
+## Képzettség vs Tulajdonság ellenpróba
+
+Nem elkerülhető valahogy?
+
+Beta megoldás: dob képzettségpróbát vakon. Ha például az Átlagos szintet éri el a dobás, akkor a másik fél Átlagos nehézségű Tulajdonságpróbát dob. → Túl kell dobni, vagy elég megdobni??
