@@ -1,3 +1,46 @@
+# TODO
+
+## Hajítófegyverek
+`TODO_HARC_#32.`
+
+### Nem hajításra készített tárgyaknál
+
+- Maximális Hatótávjukhoz hozzáadható: ERŐ
+  - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+
+### Speciális fegyver hajítása
+
+Esetleg harci fortély legyen az adott fegyverre?\
+Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani 1-et (pl. egy hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ⭕CÉ-je `2`-vel⭕ emelkedik.
+
+### Slan csillag
+
+Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
+Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
+
+---
+## Nyílpuskák
+
+Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből bemásolni)
+
+---
+## Mágia célzása
+→ [STUDY: Mágia célzása](./STUDY.magia.celzasa)
+
+---
+## Íjászat és Lövészet félképzetlen kapcsolatban vannak egymással.
+
+Kifejteni [itt](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#t%C3%A1vols%C3%A1gi-harcmodor-k%C3%A9pzetts%C3%A9gek).
+
+---
+## Szorzó Méret
+
+[Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
+
+<br />
+
+---
+---
 # ISSUE
 
 ## Lövészet, Hajítás kaland tapasztalatok
@@ -44,45 +87,3 @@ Eltalálhat mást! Tömeg % dobás. Legyen?
 Lassú, egyenletes alá tartozzanak ezek is?
 - Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕
 - (Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕
-
----
----
-# TODO
-
-## Hajítófegyverek
-`TODO_HARC_#32.`
-
-### Nem hajításra készített tárgyaknál
-
-- Maximális Hatótávjukhoz hozzáadható: ERŐ
-  - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
-
-### Speciális fegyver hajítása
-
-Esetleg harci fortély legyen az adott fegyverre?\
-Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani 1-et (pl. egy hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ⭕CÉ-je `2`-vel⭕ emelkedik.
-
-### Slan csillag
-
-Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
-Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
-
----
-## Nyílpuskák
-
-Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből bemásolni)
-
----
-## Mágia célzása
-→ [STUDY: Mágia célzása](./STUDY.magia.celzasa)
-
----
-## Íjászat és Lövészet félképzetlen kapcsolatban vannak egymással.
-
-Kifejteni [itt](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#t%C3%A1vols%C3%A1gi-harcmodor-k%C3%A9pzetts%C3%A9gek).
-
----
-## Szorzó Méret
-
-[Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
-
