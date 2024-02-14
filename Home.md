@@ -1,8 +1,8 @@
 # km100 work
 
-→ [NEXT](NEXT) 🍁 [FIGYELT ELEMEK](FIGYELT-ELEMEK) 👀 🍁 [OUT OF SYNC](OUT-OF-SYNC)
+→ [NEXT](NEXT) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC)
 
-→ [Fejlesztési irányelvek](Fejlesztesi-iranyelvek) 🍁 [Software tervek](Software)
+→ [Fejlesztési irányelvek](Fejlesztesi-iranyelvek) • [Software tervek](Software)
 
 ---
 ## TODO, ISSUES
@@ -40,7 +40,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 <br/>
 
-- [Mágia - WORK](./STUDY.magia.work) 🍁 **[RAW mágia ötletek](./RAW.magia)** 🍁 [Mágiaiskolák lista](STUDY.magiaiskolak.lista)
+- [Mágia - WORK](./STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)** • [Mágiaiskolák lista](STUDY.magiaiskolak.lista)
 - [Mágiaelmélet](./STUDY.magiaelmelet)
 - [Mágia - Alapszabályok](./STUDY.magia.alapszabalyok)
 - [Mágia - Aura](./STUDY.magia.Aura)
@@ -51,7 +51,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 - [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
 - [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
-- [Mágia Tradíció - Ordani (godoni?) Tűzmágia](./STUDY.magiatradicio.tuzmagia) 🍁 [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Mágia Tradíció - Ordani (godoni?) Tűzmágia](./STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 - [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
 - [Mágia Tradíció - Sámánmágia](./STUDY.magiatradicio.samanmagia)
 - [Mágia Tradíció - Ork énekmondói](./STUDY.magiatradicio.ork.enekmondo)
@@ -66,7 +66,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 <br/>
 
-- [Pszí](./STUDY.pszi) 🍁 [Pszí diszciplínák](./STUDY.pszi.diszciplinak) 🍁 **[Raw pszí](./RAW.pszi)**
+- [Pszí](./STUDY.pszi) • [Pszí diszciplínák](./STUDY.pszi.diszciplinak) • **[Raw pszí](./RAW.pszi)**
 
 <br/>
 
@@ -90,7 +90,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 → /segedletek és /work könyvtárakban
 
 - [karakteralkoto_v7.9.1.ods](https://github.com/kaktusztea/km100/blob/master/segedlet/karakteralkoto_v7.9.1.ods?raw=true) 
-- [km100_NJK_karlap_v1.1.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.odt?raw=true) 🍁 [PDF](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.pdf?raw=true), [kétoldalas ODT](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
+- [km100_NJK_karlap_v1.1.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.odt?raw=true) • [PDF](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1.pdf?raw=true), [kétoldalas ODT](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
 - [Study: Sebzés és VÉ csökkentés lépések száma](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
 
