@@ -18,7 +18,7 @@
 - [Érzékelés, észlelés](./TODO.ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./TODO.ISSUE.szituaciok)⛔
 
 ---
-## Képzettségek, Fortélyok, Hátterek - progress
+## Progress: Képzettségek, Fortélyok, Hátterek
 
 - [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md)
 
@@ -27,7 +27,9 @@
 - [Hátterek](https://github.com/kaktusztea/km100/blob/master/md/040_hattererek.md)
 
 ---
-## STUDY (nagy, átfogó struktúrális tervek, modellek)
+## STUDY
+
+Nagy, átfogó struktúrális tervek, modellek.
 
 - [Lovasharc](./STUDY.lovasharc)
 - [Vértek, páncélok](./STUDY.vertek.pancelok)
