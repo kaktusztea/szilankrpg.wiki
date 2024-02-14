@@ -1,3 +1,54 @@
+# TODO
+
+---
+## Új fortélyok kidolgozása
+
+képzettség-kapcsoltak, kérdés, hogy mennyi kell?
+
+---
+## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
+
+A követelményeiket újra meghatározni enek megfelelően.
+
+Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
+
+---
+## Többször felvehető fortélyhoz label
+
+Pl.  Szablya; Közelharc, stb
+
+---
+## Testőr
+
+Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
+
+---
+
+## [Harci anatómia fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
+
+- Hogyan működik?
+- Milyen esetben adja a bónuszokat?
+- mikor jár a +SP?
+
+---
+## Karma Hátterek
+
+Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/master/md/043_karma_hatterek.md)
+- Bajnok
+- Alkoholista
+- Gyilkos
+- Összhang
+- Mágikus karma
+
+---
+## Faj Hátterek alá tartozó fortélyok
+
+- [Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#kh%C3%A1l) fortély (Khál) kidolgozása
+
+<br />
+
+---
+---
 # ISSUE
 
 ---
@@ -87,52 +138,3 @@ Követelmény:
 
 Legyen?
 Hatása: esetleg kevesebb KP-ért tanulhatna nyelveket...
-
----
----
-# TODO
-
----
-## Új fortélyok kidolgozása
-
-képzettség-kapcsoltak, kérdés, hogy mennyi kell?
-
----
-## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
-
-A követelményeiket újra meghatározni enek megfelelően.
-
-Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
-
----
-## Többször felvehető fortélyhoz label
-
-Pl.  Szablya; Közelharc, stb
-
----
-## Testőr
-
-Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
-
----
-
-## [Harci anatómia fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
-
-- Hogyan működik?
-- Milyen esetben adja a bónuszokat?
-- mikor jár a +SP?
-
----
-## Karma Hátterek
-
-Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/master/md/043_karma_hatterek.md)
-- Bajnok
-- Alkoholista
-- Gyilkos
-- Összhang
-- Mágikus karma
-
----
-## Faj Hátterek alá tartozó fortélyok
-
-- [Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#kh%C3%A1l) fortély (Khál) kidolgozása
