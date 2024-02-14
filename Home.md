@@ -51,7 +51,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 - [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
 - [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
-- [Mágia Tradíció - Ordani (godoni?) Tűzmágia](./STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Mágia Tradíció - Godoni Tűzmágia](./STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 - [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
 - [Mágia Tradíció - Sámánmágia](./STUDY.magiatradicio.samanmagia)
 - [Mágia Tradíció - Ork énekmondói](./STUDY.magiatradicio.ork.enekmondo)
