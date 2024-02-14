@@ -7,7 +7,7 @@
 ---
 ## TODO, ISSUES
 
-- [Karakteralkotás](./TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.ISSUE.karakteralkoto.ods)
+- [Karakteralkotás](./TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.ISSUE.karakteralkoto.ods) &nbsp; - &nbsp; [TÖMÖR Szabályösszegző](./TODO.ISSUE.tomor.szabalyosszegzo)
 
 - [Képzettségek](./TODO.ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.ISSUE.fortelyok)
 
@@ -16,8 +16,6 @@
 - [Tradíciók](./TODO.ISSUE.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./TODO.ISSUE.magia)⛔&nbsp; - &nbsp; [Pszí](./TODO.ISSUE.pszi)⛔&nbsp; - &nbsp; [Slan](./TODO.ISSUE.slan)⛔
 
 - [Érzékelés, észlelés](./TODO.ISSUE.erzekeles.eszleles) &nbsp; - &nbsp; [Próbák](./TODO.ISSUE.probak) &nbsp; - &nbsp; [Szituációk](./TODO.ISSUE.szituaciok)⛔
-
-- [TÖMÖR Szabályösszegző](./TODO.ISSUE.tomor.szabalyosszegzo)
 
 ---
 ## Képzettségek, Fortélyok, Hátterek - progress
