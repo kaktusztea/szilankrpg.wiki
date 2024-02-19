@@ -14,6 +14,10 @@
 
 
 ---
+## Összhangok átalakítása
+→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
+
+---
 ##  Teszt karakterek
 
 - méregkeverő késdobáló
