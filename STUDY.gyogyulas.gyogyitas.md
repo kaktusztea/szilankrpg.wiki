@@ -8,12 +8,12 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
 
 ⭕Ezt még ki kell dolgozni.⭕
 
-Mágikus gyógyításkor (magas szintű képzettség vagy papi) a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge, de nem hátráltatja a csapatot.
+Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge, de nem hátráltatja a csapatot.
 
 ## Gyógyítás képzettség (Átfogó)
 - egyes szintekhez rendelt **biztos tudás** képességek
 - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból `1 ÉP`/nap)
-- Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (javasasszonyok, gyógyítók behozása)
+- Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (javasasszonyok, gyógyítók behozása), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
 
 #### Gyógyítás
 
