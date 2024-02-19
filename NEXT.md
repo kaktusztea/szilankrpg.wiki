@@ -16,6 +16,11 @@
 - boszorkány
 
 ---
+## Karakteralkotás manual step-by-step.
+
+Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
+
+---
 ## Mágia todos, raw rendszerezni
 
 - Mágiaelmélet
