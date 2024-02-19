@@ -11,17 +11,6 @@ Kidolgozni őket.
 9, 12, 15 szinteken jöjjenek. Beírni. 
 
 ---
-## Gyógyítás kidolgozása
-
-→ [STUDY: Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
-
-- Átfogó képzettség (része: Sebgyógyítás, Orvoslás)
-- Kultúrkörhöz kötött (kuruzslók, stb)
-- Nem lehet hatékonyabb a papi gyógyításnál
-
-kidolgozni a Képzettség leírásánál.
-
----
 ## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
 
 - [Link](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
@@ -29,11 +18,7 @@ kidolgozni a Képzettség leírásánál.
 ---
 ## Többszintű képzettségek listája
 
-Megéri hogy legyenek ilyenek, vagy bontsuk szét őket, olyan kevés van?
-
-Gyógyítás
-- Sebgyógyítás
-- Orvoslás
+Szüntessük meg őket.
 
 Történelemismeret
 - Történelemismeret - adott régió
@@ -44,9 +29,6 @@ Vallásismeret
 
 Irodalom
 - Irodalom ismeret (adott régió)
-
-Méregmester
-- Méregkeverés (méreg csoport)
 
 Hadászat
 - Taktika
