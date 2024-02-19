@@ -1,11 +1,20 @@
 # Következő lépések a fejlesztésben
 
 ---
+## Összhangok összeszedése beírása az alábbi képzettségek alá
+- alkímia
+- vajákosság
+- gyógyítás
+- méregkeverés
+
+
+---
 ## Méregkeverés
 
 - Méreg alapanyagok követelménye alkimia+vajákosság: (méreg szintje / 2)
 - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
   - mondjuk Alkimia: 3, Vajákosság: 5
+
 
 ---
 ## Többszintű képzettségek megszüntetése
@@ -17,6 +26,7 @@
 ## Összhangok átalakítása
 → [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
 
+
 ---
 ##  Teszt karakterek
 
@@ -25,10 +35,12 @@
 - magas szintű gyógyitó boszorkány (mágia nélkül)
 - boszorkány
 
+
 ---
 ## Karakteralkotás manual step-by-step.
 
 Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
+
 
 ---
 ## Mágia todos, raw rendszerezni
