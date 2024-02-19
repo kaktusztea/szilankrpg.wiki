@@ -63,6 +63,10 @@ Aura:
  - Mágiaiskolák
  - Hogyan integrálható km100-ba?
 
+## Tegumentum
+
+Épületek Aurája! Legyen.
+
 ---
 
 ## Mana pontot vegyünk vagy Aurát?
@@ -94,6 +98,8 @@ A Mágiaellenállás nem statikus, körülménytől függően változhat:
 - Meglevő érzelmek (Asztrálmágia vs. AME):\
 Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiák ellen alacsonyabb legyen az AME, hiszen a hatást ne csak úgy tekintsük, mint valami ami "be akar jutni", hanem, hogy mennyire elfogadható az számunkra.\
 Vagy legyen alacsonyabb a manaigény?? (Ez kicsit Codexes... de nekem tetszik)
+
+<br />
 
 ---
 ## Varázslat Akarata
