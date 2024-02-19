@@ -25,6 +25,11 @@ Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fi
 
 ---
 ## Gyógyítás képzettség (Átfogó)
+- Kultúrkörhöz kötött (kuruzslók, stb).
+- A Nem lehet hatékonyabb a papi gyógyításnál.
+
+.
+
 - egyes szintekhez rendelt **biztos tudás** képességek
 - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból `1 ÉP`/nap)
 - Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (javasasszonyok, gyógyítók behozása), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
