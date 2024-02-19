@@ -1,7 +1,7 @@
 # TODO
 
 ---
-## Összhang
+## Összhangok átalakítása
 
 **Probléma**: a jelenlegi Összhangok (főleg ha több van) boríthatják a hangolt 15-ös skálát, 2 erős összhanggal már akár +10-et is adhatnának a próbára, ami nem jó.
 
