@@ -15,7 +15,6 @@
 ---
 ## Méregkeverés
 
-- [Képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md) alól a Méregrendszert kitenni a külön fejezetbe: [link](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md)
 - Méreg alapanyagok követelménye alkimia+vajákosság: (méreg szintje / 2)
 - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
   - mondjuk Alkimia: 3, Vajákosság: 5
