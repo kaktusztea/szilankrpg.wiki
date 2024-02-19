@@ -14,7 +14,9 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 
 
 ---
-## Képzettség felbontás: MODELL-A
+## Képzettség felbontás terv
+
+Végül ez volt a kiindulópont és ezt hangoltuk tovább.
 
 **Vajákosság** (Átlagos képzettség)
 - növényi anyagok ismerete
