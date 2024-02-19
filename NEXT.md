@@ -8,6 +8,14 @@
 
 
 ---
+##  Teszt karakterek
+
+- méregkeverő késdobáló
+- kyr pusztitó
+- magas szintű gyógyitó boszorkány (mágia nélkül)
+- boszorkány
+
+---
 ## Mágia todos, raw rendszerezni
 
 - Mágiaelmélet
