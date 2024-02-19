@@ -1,5 +1,11 @@
 # Következő lépések a fejlesztésben
 
+---
+## Méregkeverés
+
+- Méreg alapanyagok követelménye alkimia+vajákosság: (méreg szintje / 2)
+- Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
+  - mondjuk Alkimia: 3, Vajákosság: 5
 
 ---
 ## Többszintű képzettségek megszüntetése
