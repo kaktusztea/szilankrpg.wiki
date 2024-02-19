@@ -7,6 +7,14 @@
 
 **Megoldás**: az Összhang egyáltalán ne bónuszt adjon, hanem (az is) helyettesítésként működjön. Így alacsony szinten - max 5. szintig adhasson segítséget. Ha több összhang van, akkor az összegük számít, de az 5-öt nem haladhatja meg (kismesteri szint nem elérhető így). Amint a főképzettség eléri a 6.szintet, onnantól így már nem játszanak szerepet a helyettesítő/összhang képzettségek.
 
+Példa:
+- Történelemismeret - Erős Összhang - 6.szint
+- Vallásismeret - Erős Összhang - 9.szint
+
+6/3 + 9/3 = 5
+
+Ez a maximum.
+
 ---
 ## Végigmenni az összes képzettségen
 
