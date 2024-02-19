@@ -7,6 +7,10 @@
 - gyógyítás
 - méregkeverés
 
+---
+## Összhangok átalakítása
+→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
+
 
 ---
 ## Méregkeverés
@@ -21,11 +25,6 @@
 ## Többszintű képzettségek megszüntetése
 
 → [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
-
-
----
-## Összhangok átalakítása
-→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
 
 
 ---
