@@ -10,6 +10,10 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
 
 Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge, de nem hátráltatja a csapatot.
 
+- A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
+- A Pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak
+
+---
 ## Gyógyítás képzettség (Átfogó)
 - egyes szintekhez rendelt **biztos tudás** képességek
 - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból `1 ÉP`/nap)
@@ -67,16 +71,6 @@ Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fi
 - Ami a papi gyógyításnál gyengébb, az kevesebb Kp-ba is kerüljön
 - Ha a képzettségrendszerből és a karakteralkotásból fakadóan nem lehet ezt az elvet tartani, akkor magukat a képzettségeket kell erősebbé tenni. Például a kézrátétel kezdettől fogva opció a Gyógyításnál, Herbalizmussal önmagában lehet gyógyitalt főzni (ez esetben a gyógyital csak akkor hatásos, ha a karakter nyugalomban van, és kell hozzá pár perc -> harcban nem használható) stb.
 - Gyógyítás képzettség (Átlagos): kombinálható Herbalizmussal, Élettannal és Pszível
-
----
-# Vegyes ötletek
-
-## Papi gyógyítás
-`PROB_MÁGIA_#1.`
-
-- A KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
-- A Pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak
-
 
 ---
 # Archív
