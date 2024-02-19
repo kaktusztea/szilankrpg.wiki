@@ -5,7 +5,7 @@
 
 **Probléma**: a jelenlegi Összhangok (főleg ha több van) boríthatják a hangolt 15-ös skálát, 2 erős összhanggal már akár +10-et is adhatnának a próbára, ami nem jó.
 
-**Megoldás*: az Összhang egyáltalán ne bónuszt adjon, hanem (az is) helyettesítésként működjön. Így alacsony szinten - max 5. szintig adhasson segítséget. Ha több összhang van, akkor az összegük számít, de az 5-öt nem haladhatja meg (kismesteri szint nem elérhető így). Amint a főképzettség eléri a 6.szintet, onnantól így már nem játszanak szerepet a helyettesítő/összhang képzettségek.
+**Megoldás**: az Összhang egyáltalán ne bónuszt adjon, hanem (az is) helyettesítésként működjön. Így alacsony szinten - max 5. szintig adhasson segítséget. Ha több összhang van, akkor az összegük számít, de az 5-öt nem haladhatja meg (kismesteri szint nem elérhető így). Amint a főképzettség eléri a 6.szintet, onnantól így már nem játszanak szerepet a helyettesítő/összhang képzettségek.
 
 ---
 ## Végigmenni az összes képzettségen
