@@ -20,7 +20,7 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
 Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge és nem hátráltatja a csapatot.
 
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
-- A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak
+- A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak. Az arányok a szféra szintjétől függjenek?
 
 ---
 ## Gyógyítás képzettség (Átfogó)
