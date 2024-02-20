@@ -34,7 +34,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Lovasharc](./STUDY.lovasharc)
 - [Vértek, páncélok](./STUDY.vertek.pancelok)
 - [Pajzsok, pajzshasználat](./STUDY.pajzsok.pajzshasznalat)
-- [Gyógyulás, gyógyítás](./STUDY.gyogyulas.gyogyitas)
+- [Gyógyulás, gyógyítás](./STUDY.gyogyitas.gyogyulas)
 - [Mágia célzása](./STUDY.magia.celzasa)
 - [Harci alakzatok](./STUDY.harci.alakzatok)
 
