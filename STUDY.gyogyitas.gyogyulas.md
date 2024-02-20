@@ -17,7 +17,7 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
     - sima Gyógyítás képzettségnél hányadik szinttől tudja ezt és milyen mértékben? A Papi gyógyítást kéne "eltolni" **X** szinttel.
     - X = 3? 6? 9?
 
-Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge, de nem hátráltatja a csapatot.
+Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge, de nem hátráltatja a csapatot.
 
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
 - A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak
