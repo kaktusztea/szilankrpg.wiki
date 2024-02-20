@@ -1,4 +1,4 @@
-Hogy menjen a gyógyulás, gyógyítás a rendszerben.
+Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
 
