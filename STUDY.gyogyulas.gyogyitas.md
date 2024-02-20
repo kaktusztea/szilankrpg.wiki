@@ -5,23 +5,22 @@ Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kak
 
 ## Általános kérdések
 
-- Próbadobás nehézség és legnagyobb seb (ÉP táblázatból) - arány képlet
-  - vérzés elállítás
-  - gyógyítás sebességének gyorsítása
-  - azonnali gyógyítás (a sima Gyógyítás képzettség)
-- mik lesznek a gyógyulási sebességek az egyes képzettségek használatakor?
-  - Gyógyítás
+
+- Gyógyítási módszerek:
+  - Gyógyítás képzettség
   - Papi gyógyítás
 
-
-## Papi gyógyítás
-
-⭕Ezt még ki kell dolgozni.⭕
+- Próbadobás nehézségek: a legnagyobb seb (ÉP táblázatból) értékével kéne egy arány-képlet ezekre:
+  - vérzés elállítás
+  - gyógyítás sebességének gyorsítása
+  - azonnali (mágikus) gyógyítás
+    - sima Gyógyítás képzettségnél hányadik szinttől tudja ezt és milyen mértékben? A Papi gyógyítást kéne "eltolni" **X** szinttel.
+    - X = 6? 9?
 
 Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge, de nem hátráltatja a csapatot.
 
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
-- A Pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak
+- A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak
 
 ---
 ## Gyógyítás képzettség (Átfogó)
