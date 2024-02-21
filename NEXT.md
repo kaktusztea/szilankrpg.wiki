@@ -9,7 +9,7 @@
 
 ---
 ## Összhangok átalakítása
-→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
+→ [Link](TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
 
 
 ---
@@ -21,9 +21,9 @@
 
 
 ---
-## Többszintű képzettségek megszüntetése
+## Halmazos képzettségek megszüntetése
 
-→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#t%C3%B6bbszint%C5%B1-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
+→ [Link](TODO.ISSUE.kepzettsegek#halmazos-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
 
 ---
@@ -64,12 +64,12 @@ Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás
 ---
 ## Varázslások száma körönként - Rizikó varázslatnál
 
-→ [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma-k%C3%B6r%C3%B6nk%C3%A9nt---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
+→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma-k%C3%B6r%C3%B6nk%C3%A9nt---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
-→ [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
+→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 ---
 ## Mágia célzása
