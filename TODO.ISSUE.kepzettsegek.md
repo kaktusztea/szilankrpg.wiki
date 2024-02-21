@@ -31,7 +31,7 @@ Kidolgozni őket.
 - [Link](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
 
 ---
-## Többszintű képzettségek listája
+## Halmazos képzettségek listája
 
 Szüntessük meg őket.
 
