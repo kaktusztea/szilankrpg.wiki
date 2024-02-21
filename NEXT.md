@@ -19,6 +19,11 @@
 - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
   - mondjuk Alkimia: 3, Vajákosság: 5
 
+---
+## Gyógyítás rendszer kidolgozása
+
+→ [STUDY](STUDY.gyogyitas.gyogyulas)
+
 
 ---
 ## Halmazos képzettségek megszüntetése
