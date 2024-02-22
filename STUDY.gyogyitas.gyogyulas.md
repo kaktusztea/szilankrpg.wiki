@@ -56,8 +56,6 @@ Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fi
 
 **Domináns Tulajdonságok**: Intelligencia, Érzékenység, Emlékezet
 
-**Képzettség párja**: Herbalizmus
-
 **Kapcsolódó fortélyok**: ⭕xyz
 
 **Leírás**: ⭕xyz
