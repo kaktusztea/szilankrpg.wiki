@@ -85,4 +85,4 @@ Osztó: alapból 1
 
 ### Kitérés lövés elől - Mágikus lövedék elől is
 
-[Kitérés lövés elől](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l): táblázat kibővítve a Mágikus lövedékekkel
+[Kitérés lövés elől](https://github.com/kaktusztea/km100/blob/master/md/070_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l): táblázat kibővítve a Mágikus lövedékekkel
