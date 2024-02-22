@@ -1,14 +1,4 @@
-→ [Lovas harc fejezet](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohartol.md)
-
-## Nem harci lovaglás (⭕áttenni⭕)
-Lovaglás: minden szárazföldi állatra jó, 1 óra gyakorlás után megkapja ingyenes [Háttér fortélyban](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md). Pl. "Elefántlovas".
-
-## Léglovaglás harc (⭕áttenni⭕)
-https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/leglovaglas.md
-
-Hogy megy a harc? Ehhez is legyen 3 fokú "Léglovas harc" fortély, mint a Lovagláshoz.
-
-Minden légi állatra jó, 1 óra gyakorlás után megkapja ingyenes Háttér fortélyban. Pl. "Racklalovas".
+→ [066_harc_lohartol.md](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohartol.md)
 
 ---
 ## TODO
