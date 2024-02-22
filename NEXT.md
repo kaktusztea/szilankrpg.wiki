@@ -8,6 +8,9 @@
 ---
 ## Méregkeverés
 
+→ [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md)
+→ [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md) képzettségek
+
 - Biztos tudásból vagy lehessen próbát dobni?
   - Biztos tudás: a méregkeverő legfeljebb olyan Szintű mérget képes kikeverni, ami **nem nagyobb a Méregkeverés képzettség szintjének kétszeresénél**. (Ez az aktuális⚠️) Valamint szükséges a megfelelő összetevők megléte!
   - Próbadobásos: a Méreg szintje legyen a Nehézség (Preferált✅)
