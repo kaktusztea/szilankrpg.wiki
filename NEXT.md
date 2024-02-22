@@ -34,6 +34,11 @@
 
 
 ---
+##
+
+→ [021_kepzettseglist.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) frissítése, szinkronba hozása az aktuális képzettség .md állományokkal
+
+---
 ##  Teszt karakterek
 
 - méregkeverő késdobáló
