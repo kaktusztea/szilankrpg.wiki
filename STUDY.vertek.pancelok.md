@@ -1,6 +1,6 @@
 # Vértek, Páncélok
 
-→ [058_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/058_vertek_pancelok.md)
+→ [068_vertek_pancelok.md](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md)
 
 ---
 ## TODO
