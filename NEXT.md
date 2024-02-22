@@ -1,11 +1,9 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Összhangok összeszedése beírása az alábbi képzettségek alá
-- alkímia
-- vajákosság
-- gyógyítás
-- méregkeverés
+## Méregkeverés Összhangok
+
+Alkímia, Vajákosság adjon?
 
 ---
 ## Összhangok átalakítása
