@@ -1,11 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Méregkeverés Összhangok
-
-Alkímia, Vajákosság adjon?
-
----
 ## Összhangok átalakítása
 → [Link](TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
 
@@ -13,9 +8,15 @@ Alkímia, Vajákosság adjon?
 ---
 ## Méregkeverés
 
-- Méreg alapanyagok követelménye alkimia+vajákosság: (méreg szintje / 2)
-- Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
-  - mondjuk Alkimia: 3, Vajákosság: 5
+- Biztos tudásból vagy lehessen próbát dobni?
+  - Biztos tudás: a méregkeverő legfeljebb olyan Szintű mérget képes kikeverni, ami **nem nagyobb a Méregkeverés képzettség szintjének kétszeresénél**. (Ez az aktuális⚠️) Valamint szükséges a megfelelő összetevők megléte!
+  - Próbadobásos: a Méreg szintje legyen a Nehézség (Preferált✅)
+- Méreg alapanyagok követelménye: `(Alkimia + Vajákosság) >= (méreg szintje / 2)`
+  - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
+  - mondjuk Alkimia: `3`, Vajákosság: `5`
+- 🔻A Méregkeverés képzettség szintje nem lehet magasabb, mint az `Élettan`, `Vajákosság` és `Alkímia` képzettségek szintjeinek összege.
+- 🔻Méreganyagok kivonásához növényből/állatból a `Vajákosság`, ásványokból az `Alkímia` képzettség szükséges.
+- Összhangok: Alkímia, Vajákosság adjon?
 
 ---
 ## Gyógyítás rendszer kidolgozása
