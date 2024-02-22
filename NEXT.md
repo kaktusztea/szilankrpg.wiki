@@ -12,7 +12,7 @@
 → [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md) képzettség
 
 - Biztos tudásból vagy lehessen próbát dobni?
-  - Biztos tudás: a méregkeverő legfeljebb olyan Szintű mérget képes kikeverni, ami **nem nagyobb a Méregkeverés képzettség szintjének kétszeresénél**. (Ez az aktuális⚠️) Valamint szükséges a megfelelő összetevők megléte!
+  - Biztos tudás: a méregkeverő legfeljebb olyan Szintű mérget képes kikeverni, ami **nem nagyobb a Méregkeverés képzettség szintjének kétszeresénél**. (Ez az aktuális⚠️)
   - Próbadobásos: a Méreg szintje legyen a Nehézség (Preferált✅)
 - Méreg alapanyagok követelménye: `(Alkimia + Vajákosság) >= (méreg szintje / 2)`
   - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
