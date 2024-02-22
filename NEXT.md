@@ -14,12 +14,12 @@
 - Biztos tudásból vagy lehessen próbát dobni?
   - Biztos tudás: a méregkeverő legfeljebb olyan Szintű mérget képes kikeverni, ami **nem nagyobb a Méregkeverés képzettség szintjének kétszeresénél**. (Ez az aktuális⚠️)
   - Próbadobásos: a Méreg szintje legyen a Nehézség (Preferált✅)
-- Méreg alapanyagok követelménye: `(Alkimia + Vajákosság) >= (méreg szintje / 2)`
+- Méreg alapanyagok követelménye: `(Alkimia + Vajákosság) >= (méreg szintje / 2)` - megbeszélt, OK ✅
   - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
   - mondjuk Alkimia: `3`, Vajákosság: `5`
 - 🔻A Méregkeverés képzettség szintje nem lehet magasabb, mint az `Élettan`, `Vajákosság` és `Alkímia` képzettségek szintjeinek összege.
 - 🔻Méreganyagok kivonásához növényből/állatból a `Vajákosság`, ásványokból az `Alkímia` képzettség szükséges.
-- Összhangok: Alkímia, Vajákosság adjon?
+- 🔻Összhangok: Alkímia, Vajákosság adjon?
 
 ---
 ## Gyógyítás rendszer kidolgozása
