@@ -9,31 +9,6 @@ https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
 
 Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
 
-
----
-## Tulajdonságok +5-ös extrái
-
-Legyen egyáltalán?
-
-- [Tulajdonságok leírásánál](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#er%C5%91)
-
-- Jó lenne kerülni a kacifántos kivétel-szabályokat.
-
-- Erő +5: átütést ad (+1/+2?)
-- Gyorsaság +5: +1 Sebzés? (nem értek egyet...)
-- Ügyesség: ??
-
-🔆Szerintem már túl sok ilyen kivétel van. Inkább helyezzük a hangsúlyt a képzettégekre.
-
----
-## Tulajdonságok maximuma: 7!?
-
-Minden mágia, stb extrával egy humanoid maximum ekkora értékkel rendelkezhessen.
-
-Jó ez?\
-Ez a _határ_ bővülhet faji bónusz miatt (nem pluszt adnak, csak a felső határ bővül ki..??)
-
-
 ---
 ## Fajok érzékei
 
