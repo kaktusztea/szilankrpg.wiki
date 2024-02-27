@@ -1,8 +1,16 @@
 # Következő lépések a fejlesztésben
 
+
 ---
-## Összhangok átalakítása
-→ [Link](TODO.ISSUE.kepzettsegek#%C3%B6sszhangok-%C3%A1talak%C3%ADt%C3%A1sa)
+## Sebesüléshez kiegészítés
+
+"Ha a KT túlcsordul az S4 végén, akkor "felülről" (S1 felöl átalakítja a KT-kat ÉP-vé)."
+
+
+---
+## Lovaglás képzettség 
+
+A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) képzettség "próbák" szekciója alatt még Léglovaglás részek vannak!
 
 
 ---
