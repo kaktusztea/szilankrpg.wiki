@@ -1,21 +1,21 @@
 ## Ősi nyelv ismerete (by Márk)
 
-Mind mágikus nyelvek, mágiát használni velük.
+Mind mágikus nyelvek, mágiát használni velük:
 - a.) Od ponttal
 - b.) nem Od-dal. 9. szinttől használhatod csak.
   - Erősség: max Szint/3 tud mágia formulát használni.
   - Komplexitás próba alapból megvan, mert ösztönből megy.
-  - Átütés: saját Aura értéked számit
+  - Átütés: saját Aura értéked számit.
 
-Nem kell Auraérintés, mindenkire hat, aki hallja. Ha halk, akkor gyengül az Átütés.\
+Nem kell Auraérintés, mindenkire hat, aki hallja. Ha halk, akkor gyengül az **Átütés**.\
 Ha érti az olvasó az irott nyelvet, akkor írásban is kifejti a hatását MINDIG.
 
-Bónusz-Hátterek:
+**Bónusz-Hátterek**:
 - `9. szint`: innen használhatod csak.
 - `12. szint`: innen befogott fül nem segit.
 - `15. szint`: Írásban is kifejti a hatását. Az írást készitő személy akkori aktuális Aurája lesz az **Átütés** ereje.
 
-Nyelvek hatásai:
+**Nyelvek hatásai**:
 - Aquir: rontások, betegségek
 - Amund: asztrálmágia
 - Dzsenn: mentálmágia
@@ -31,11 +31,11 @@ Az Ősi nyelvek úgymond "vannak", a Teremtésből származnak, nem kifejlődtek
 
 Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkrét főneveket, igéket, nyelvtani kivétel szabályokat titkolnak a többiek elől, így akadályozva meg, hogy azok jobban varázsoljanak.  Ez a többi fajnál nem jellemző. A szabály mindegyik "Odos"  ősi nyelvre azonos, az Emlékezet feltétel meg az összesre.
 
-- `3. szint`: Korcs Nyelv, 1 Od, feltétel +1 Emlékezet
-- `6. szint`: Szolga Nyelv, 2 Od, feltétel +2 Emlékezet
-- `9. szint`: Nemes Nyelv, 3 Od, feltétel +3 Emlékezet
-- `12. szint`: Titkos Nyelv, 4 Od, feltétel +4 Emlékezet
-- `15. szint`: Kornya Nyelv, 5 Od, feltétel +5 Emlékezet (Ezek azok a aquirok például, akik csak ragadványnévvel szerepelnek a Summáriumban, például a Könnytelen Öreg)
+- `3. szint`: Korcs Nyelv, `1` Od, követelmény: Emlékezet:`+1`
+- `6. szint`: Szolga Nyelv, `2` Od, követelmény: Emlékezet:`+2`
+- `9. szint`: Nemes Nyelv, `3` Od, követelmény: Emlékezet:`+3`
+- `12. szint`: Titkos Nyelv, `4` Od, követelmény: Emlékezet:`+4`
+- `15. szint`: Kornya Nyelv, `5` Od, követelmény: Emlékezet:`+5` (Ezek azok a aquirok például, akik csak ragadványnévvel szerepelnek a Summáriumban, például a Könnytelen Öreg)
 
 És ami az Ősi nyelvek második legnagyobb ereje (a hatalomszavak használata után), hogy a használók ereje összeadódik! Azaz hiába tud csak gyenge varázslatokat létrehozni egy Ősi nyelv beszélő, ha sokan vannak gigászi mágiákat mozgatnak meg. Így építkeztek például a Crantaiak. Ők óriási kőépítményeket emeltek, tömeges kántálással.
 
