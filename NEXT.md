@@ -19,22 +19,12 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 → [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md) fejezet\
 → [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md) képzettség
 
-- Próbadobásos képzettség
-  - a Méreg szintje a Nehézség ✅
-- Méreg alapanyagok követelménye: `(Alkimia + Vajákosság) >= (méreg szintje / 2)` - megbeszélt, OK ✅
-  - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
-  - mondjuk Alkimia: `3`, Vajákosság: `5`
-  - Ha csak szervetlen alkotóelemet akar a méregkeverő, akkor csak az Alkimia tudja az alapanyag követelményt teljesiteni
-  - Ha csak állati/növényi alkotóelemet akar a méregkeverő, akkor csak a Vajákosság tudja az alapanyag követelményt teljesiteni
-- Méreganyagok kivonásához növényből/állatból a `Vajákosság`, ásványokból az `Alkímia` képzettség szükséges. ✅
-- Erős Összhangok: Alkímia, Vajákosság ✅
-- Ellenméreg kikeverése: Ellenpróba a méreg szintje ellen
+- Legyen "Méregkeverés követelménye" (oszlop) az egyes tételeknek mint most, vagy ne?
+- méreg azonositása próba: Alkimia próba. Célszám: ???
+- Próbák: méregérzékelés ⭕TODO⭕
+  - Érzékenység-próba ?? Mi az alapeset?
+  - Spec: szagtalan, stb.
 
-#### Bónusz-Hátterek
-
-- `9. szint`: Dobhatsz Érzékenység-próbát méregérzékelésre érzék használata nélkül is. Bele sem kell innia. Szagolnia sem kell.
-- `12. szint`: Érintésed mérgező, ha akarod (izzadságból, vagy nyálból) (méreg testkontroll)
-- `15. szint`: Banarát készithet, HA kráni vagy; immunissá válsz a mérgekre
 
 ---
 ## Képzettség sablon
