@@ -56,6 +56,7 @@ Bónusz-Hátterek:
 - `12. szint`: innen befogott fül nem segit.
 - `15. szint`: Irásban is kifejti a hatását. Az irast készitő személy akkori aktuális Aurája lesz az Átütés ereje.
 
+Nyelvek hatásai:
 - Aquir: rontások, betegségek
 - Amund: asztrálmágia
 - Dzsenn: mentálmágia
