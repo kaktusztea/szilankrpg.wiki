@@ -1,7 +1,5 @@
 ## Ősi nyelv ismerete (by Márk)
 
-- Ne legyen inkább Átfogó..? (Bár a sima nyelvismeret csak Könnyű)
-
 Mind mágikus nyelvek, mágiát használni velük.
 - a.) Od ponttal
 - b.) nem Od-dal. 9. szinttől használhatod csak.
