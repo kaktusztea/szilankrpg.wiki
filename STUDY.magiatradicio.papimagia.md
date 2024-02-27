@@ -75,12 +75,7 @@ Például Ranagol papja a „Lelki utak” szféra alatti nem anyagi síkokra va
 
 - Áldás
 - Átok
-- Gyógyítás. Formulái:
-  - Sebgyógyítás
-  - Betegségek gyógyítása
-  - Méregsemlegesítés
-  - Fiatalítás
-  - Lelki szenvedés enyhítése
+- Gyógyítás
 - Rontás: a betegségek létrehozását fedi. A Gyógyítás "párja".
 - Idézés
 - Űzés (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
@@ -192,11 +187,14 @@ Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az �
 
 ### Gyógyítás szféra varázslatai
 
-> Ide csak a Gyógyítás varázslat tartozik.
+A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógyításban is, és így könnyebb lenne kitalálni, hogy a magasabb szinteken mi történik. 
 
-Ez egy speciális iskola, a „Gyógyítás” képzettség (átfogó) felvételét igényli. Ez integrálódik be a papi tradíció alá Szféra formájában. A Gyógyítás Szféra képzettség szintje egyenlő lesz a Gyógyítás képzettség szintjével, nem kell 2x növelni, mivel azonos vele.
-
-⭕Esetleg a Slan tradíció alá is integrálható legyen ugyanígy.⭕
+#### Formulák
+- Sebgyógyítás
+- Betegségek gyógyítása
+- Méregsemlegesítés
+- Fiatalítás
+- Lelki szenvedés enyhítése
 
 
 #### Általános szabályok Gyógyításra
@@ -220,8 +218,8 @@ Ne automatice menjen a Gyógyítás.
 
 - Dobás `k10`-el (százalékdobás, mint a **Páncéldobás**)
 - Van egy alap esély %-ban a gyógyításra
-	- ha ez alá, vagy egyenlőt dob: az isten segít (gyógyít)
+  - ha ez alá, vagy egyenlőt dob: az isten segít (gyógyít)
 - A % függ:
-	- A gyógyítandó karakter legutóbbi tettei + harmóniája az isten elveivel
-	- A pap hatalma
-	- A pap „státusza” istenénél (elveinek megfelelően él, esetleg épp haragszik rá az isten)
+  - A gyógyítandó karakter legutóbbi tettei + harmóniája az isten elveivel
+  - A pap hatalma
+  - A pap „státusza” istenénél (elveinek megfelelően él, esetleg épp haragszik rá az isten)
