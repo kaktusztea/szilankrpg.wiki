@@ -36,6 +36,13 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 - `12. szint`: Érintésed mérgező, ha akarod (izzadságból, vagy nyálból) (méreg testkontroll)
 - `15. szint`: Banarát készithet, HA kráni vagy; immunissá válsz a mérgekre
 
+---
+## Képzettség sablon
+ 
+Összevonjuk ezt a két oszlopot?
+- Biztos tudás
+- Speciális (tanulható fortély, Bónusz-Háttér)
+
 
 ---
 ## Gyógyítás rendszer kidolgozása
