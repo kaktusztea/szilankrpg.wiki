@@ -28,6 +28,14 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
   - Ha csak állati/növényi alkotóelemet akar a méregkeverő, akkor csak a Vajákosság tudja az alapanyag követelményt teljesiteni
 - Méreganyagok kivonásához növényből/állatból a `Vajákosság`, ásványokból az `Alkímia` képzettség szükséges. ✅
 - Erős Összhangok: Alkímia, Vajákosság ✅
+- Ellenméreg kikeverése: Ellenpróba a méreg szintje ellen
+
+#### Bónusz-Hátterek
+
+- `9. szint`: Dobhatsz Érzékenység-próbát méregérzékelésre érzék használata nélkül is. Bele sem kell innia. Szagolnia sem kell.
+- `12. szint`: Érintésed mérgező, ha akarod (izzadságból, vagy nyálból) (méreg testkontroll)
+- `15. szint`: Banarát készithet, HA kráni vagy; immunissá válsz a mérgekre
+
 
 ---
 ## Gyógyítás rendszer kidolgozása
