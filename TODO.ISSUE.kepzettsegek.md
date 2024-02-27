@@ -34,6 +34,24 @@ Hadászat
 - Taktika
 - Stratégia
 
+
+---
+
+## Ősi nyelv ismerete (by Márk)
+
+- Ne legyen inkább Átfogó..? (Bár a sima nyelvismeret csak Könnyű)
+
+Ősi nyelven, az Od-ot is beleemeltem. Először is ez a képzettség az anyanyelvi használó számára olyan, mint egy szónoklat/szaknyelv/memoriter/kalligráfia képzettség. Azaz az anyanyelve egy külön képzettség. Azaz nem Ősi nyelv (aquir) képzettséggel beszélgettek egymás között az átlagos aquirok, hanem a Nyelvismeret (aquirral). Fontos, hogy nem feltétele az Ősi nyelvnek a Nyelvismeret. Viszont oda-vissza erős az összhang. Meg lehet tanulni egyházi latinul teológiai értekezések, nyelvtankönyvek és zsoltárok által is, anélkül, hogy belemélyednénk az egyszerű 2. századi római polgárok beszédébe (bár ez utóbbi példa itt pont a régebbi nyelvállapot).
+Az Ősi nyelvek úgymond "vannak", a Teremtésből származnak, nem kifejlődtek. Csak leromlani tudnak. Szinte azonnal kivált belőlük a hétköznapi beszéd. A Kyr császár is csak akkor beszélt őskyrül, amikor annak rituális jelentősége volt, amúgy a kyr Nyelvismeret 12+ szintjét használta.
+Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkrét főneveket, igéket, nyelvtani kivétel szabályokat titkolnak a többiek elől, így akadályozva meg, hogy azok jobban varázsoljanak.  Ez a többi fajnál nem jellemző. A szabály mindegyik "Odos"  ősi nyelvre azonos, az Emlékezet feltétel meg az összesre.
+3. szint: Korcs Nyelv, 1 Od, feltétel +1 Emlékezet
+6. szint: Szolga Nyelv, 2 Od, feltétel +2 Emlékezet
+9. szint: Nemes Nyelv, 3 Od, feltétel +3 Emlékezet
+12. szint: Titkos Nyelv, 4 Od, feltétel +4 Emlékezet
+15. szint: Kornya Nyelv, 5 Od, feltétel +5 Emlékezet (Ezek azok a aquirok például, akik csak ragadványnévvel szerepelnek a Summáriumban, például a Könnytelen Öreg)
+
+És ami az Ősi nyelvek második legnagyobb ereje (a hatalomszavak használata után), hogy a használók ereje összeadódik! Azaz hiába tud csak gyenge varázslatokat létrehozni egy Ősi nyelv beszélő, ha sokan vannak gigászi mágiákat mozgatnak meg. Így építkeztek például a Crantaiak. Ők óriási kőépítményeket emeltek, tömeges kántálással.
+
 ---
 ---
 # ISSUE
@@ -83,12 +101,6 @@ Legyen egyáltalán? (Márk)
 Már 1. szinten is fel lehet venni őket bármilyen szinten.
 
 Beírni.
-
----
-
-## Ősi nyelv ismerete
-
-Ne legyen inkább Átfogó..? (Bár a sima nyelvismeret csak Könnyű)
 
 ---
 
