@@ -19,15 +19,15 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 → [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md) fejezet\
 → [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md) képzettség
 
-- Biztos tudásból vagy lehessen próbát dobni?
-  - Biztos tudás: a méregkeverő legfeljebb olyan Szintű mérget képes kikeverni, ami **nem nagyobb a Méregkeverés képzettség szintjének kétszeresénél**. (Ez az aktuális⚠️)
-  - Próbadobásos: a Méreg szintje legyen a Nehézség (Preferált✅)
+- Próbadobásos képzettség
+  - a Méreg szintje a Nehézség ✅
 - Méreg alapanyagok követelménye: `(Alkimia + Vajákosság) >= (méreg szintje / 2)` - megbeszélt, OK ✅
   - Például: méreg szintje: 16, ez 8-as követelmény: (alkimia+vajákosság) szint összege legalább 8 legyen.
   - mondjuk Alkimia: `3`, Vajákosság: `5`
-- 🔻A Méregkeverés képzettség szintje nem lehet magasabb, mint az `Élettan`, `Vajákosság` és `Alkímia` képzettségek szintjeinek összege.
-- 🔻Méreganyagok kivonásához növényből/állatból a `Vajákosság`, ásványokból az `Alkímia` képzettség szükséges.
-- 🔻Összhangok: Alkímia, Vajákosság adjon?
+  - Ha csak szervetlen alkotóelemet akar a méregkeverő, akkor csak az Alkimia tudja az alapanyag követelményt teljesiteni
+  - Ha csak állati/növényi alkotóelemet akar a méregkeverő, akkor csak a Vajákosság tudja az alapanyag követelményt teljesiteni
+- Méreganyagok kivonásához növényből/állatból a `Vajákosság`, ásványokból az `Alkímia` képzettség szükséges. ✅
+- Erős Összhangok: Alkímia, Vajákosság ✅
 
 ---
 ## Gyógyítás rendszer kidolgozása
