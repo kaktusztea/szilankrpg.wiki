@@ -17,13 +17,13 @@ Minél hasonlatosabbá válsz istenedhez, annál magasabb a Tradició szinted.
 
 ---
 
-### Harci combat varázslatok kiiktatása - TODO PAP #1.
+### Harci combat varázslatok kiiktatása
 
 A pap ne csatai tényező legyen.
 
 ---
   
-### Papi varázslási rendszer – TODO PAP #2.
+### Papi varázslási rendszer
 
 Vagy:
 
@@ -37,7 +37,7 @@ Vagy:
 
 ---
 
-## Sámánmágia - TODO PAP #3.
+## Sámánmágia
 
 Papi mágia alá tartozzon?
 
@@ -66,23 +66,6 @@ A varázslatoknak szféra szint követelménye van és **Biztos tudás szükség
 Minden istennél fel van sorolva, hogy mely szférákat ural, valamint ki van fejtve, hogy az egyes szférákat papja milyen egyedi módon tudja alkalmazni.
 
 Például Ranagol papja a „Lelki utak” szféra alatti nem anyagi síkokra való gondolati utazások közül csak a mentálsíkra tehet látogatást, míg Noir papja például az Antyss-ra.
-
----
-
-#### **Varázslat szférák**
-
-Átlagos képzettségek. Témában összetartozó varázslatok gyűjtőcsoportjai. Gyakorlatilag a mágiaiskoláknak feleltethetőek meg.
-
-- Áldás
-- Átok
-- Gyógyítás
-- Rontás: a betegségek létrehozását fedi. A Gyógyítás "párja".
-- Idézés
-- Űzés (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
-- Lelki utak (mentál, asztrál, Antyss)
-- Érzékelés (ezt szét kéne bontani, mert tápos)
-- Természet
-- ⭕TODO⭕
 
 ---
 
@@ -132,60 +115,77 @@ TODO: milyen varázslatokra, hogyan, stb.
 
 Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az „Igaz szó” és „Egyéválás” varázslatokban található.
 
+---
+## **Papi szférák**
+
+Átfogó képzettségek. Témában összetartozó varázslatok gyűjtőcsoportjai. Gyakorlatilag a mágiaiskoláknak feleltethetőek meg.
+
+- Áldás
+- Átok
+- Gyógyítás
+- Rontás: a betegségek létrehozását fedi. A Gyógyítás "párja".
+- Idézés
+- Űzés (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
+- Lelki utak (mentál, asztrál, Antyss)
+- Érzékelés (ezt szét kéne bontani, mert tápos)
+- Természet
+- ⭕TODO⭕
 
 ---
 
-### **Papi szférák részletes bemutatása**
+## **Papi szférák részletes bemutatása**
 
 ⭕**TODO: kifejtőt írni**⭕
 
-#### Érzékelés szféra varázslatai
+### Érzékelés szféra varázslatai
 
+### Sztornó
+
+- ~~Veszély érzékelése: helyette 6. érzék~~
+- ~~Asztrál pillantás: NE LEGYEN. Pszíben Asztrálszem.~~
+- ~~Mentál pillantás: NE LEGYEN. Pszíben Mentálszem.~~
+- ~~Átokérzékelés: Átok iskola alá~~
+
+### Formulák
 - Igaz szó: csak növeli az Emberismeretet, nem tuti, Követelmény: 5.szint
 - Egyéválás: ceremóniális. Képek villannak be, nem 1:1-ben látsz mindent. Megérzések villannak be. ⭕Esetleg kitenni fortélyba.⭕
 - Életérzékelés: ⭕TODO⭕
 - Jellemérzékelés: ez is csak Emberismeretet növel. Követelmény: 3.szint
 
-#### Sztornó
-
-- ~~Veszély érzékelése: helyette 6. érzék  ~~
-- ~~Asztrál pillantás: NE LEGYEN. Pszíben Asztrálszem.~~
-- ~~Mentál pillantás: NE LEGYEN. Pszíben Mentálszem.~~
-- ~~Átokérzékelés: Átok iskola alá~~
 
 ---
-  
-
-#### **Áldás szféra varázslatai**
+### Áldás szféra varázslatai
 
 - Átfogóbb dolog
 - Biztos tudásból megy csak (?) → Nehéz a skálázás és erősítés
 - Adott célra (Pl. "a mai csodához")
 - Hadjáratot megáldani: apróbb pluszok minden résztvevőnek
-	- Pl. Csábítás ellen +1
-	- Olyan kis dolgokra kis plusz, ami a célhoz kötheti
-		- pl. jókedv
-		- kis + mágiaellenállás
+  - Pl. Csábítás ellen +1
+  - Olyan kis dolgokra kis plusz, ami a célhoz kötheti
+    - pl. jókedv
+    - kis + mágiaellenállás
 - Cél "halmaz" kitejesztése: + szint követelménye.
-	- Pl. kardot megáldani: +0 nehézség
-	- Hadjáratot megáldani: +10 nehézség
-		vagy/és mondjuk
-	- 5. szinten tárgyra
-	- 10.szinten emberekre (fanatizálás pl (Hősi lélek szerű))
-	- 12.szinten eszmékre
+  - Pl. kardot megáldani: +0 nehézség
+  - Hadjáratot megáldani: +10 nehézség
+ 	vagy/és mondjuk
+  - 5. szinten tárgyra
+  - 10.szinten emberekre (fanatizálás pl (Hősi lélek szerű))
+  - 12.szinten eszmékre
 - Méregdetektálásra NE legyen jó
 - Nem porosodik a tárgy: ez maradhat
 - Felszentelés
-	- Templomban napokon keresztül
-		- ekkor +2 "valami" bónusz
-	- 1 kör alatt elvarázsolva
-		- ekkor csak +1 "valami" bónusz
+  - Templomban napokon keresztül
+    - ekkor +2 "valami" bónusz
+  - 1 kör alatt elvarázsolva
+    - ekkor csak +1 "valami" bónusz
 - Erősítés: TODO
 
   
 ---  
 
 ### Gyógyítás szféra varázslatai
+
+→ Lásd [STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
 
 A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógyításban is, és így könnyebb lenne kitalálni, hogy a magasabb szinteken mi történik. 
 
@@ -198,6 +198,8 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 
 
 #### Általános szabályok Gyógyításra
+
+→ Szinkronba hozni ezzel ⭕[STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
 
 A gyógyítás csak a sebet gyógyítja be, de ÉP-t nem ad vissza, a sebek KT-vé "alakulnak", így óránként 1 visszatér.
 ```diff
