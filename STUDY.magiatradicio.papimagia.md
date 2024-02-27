@@ -75,7 +75,13 @@ Például Ranagol papja a „Lelki utak” szféra alatti nem anyagi síkokra va
 
 - Áldás
 - Átok
-- Gyógyítás
+- Gyógyítás. Formulái:
+  - Sebgyógyítás
+  - Betegségek gyógyítása
+  - Méregsemlegesítés
+  - Fiatalítás
+  - Lelki szenvedés enyhítése
+- Rontás: a betegségek létrehozását fedi. A Gyógyítás "párja".
 - Idézés
 - Űzés (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
 - Lelki utak (mentál, asztrál, Antyss)
