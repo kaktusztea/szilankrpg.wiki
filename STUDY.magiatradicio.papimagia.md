@@ -1,11 +1,19 @@
-Papi mágia tradíciók.
-
-Be kell illeszteni az egyes pantheonokat a mágiarendszerbe.
-
-## Papi mágia
+# Papi mágia
 
 Itt kerülnek megvitatásra a mágiát érintő kidolgozandók,  problémák.
 Nyers ötletek, workbench 🚧
+
+---
+## Papi mágia tradíciók
+
+Be kell illeszteni az egyes pantheonokat a mágiarendszerbe.
+
+Minél hasonlatosabbá válsz istenedhez, annál magasabb a Tradició szinted.
+
+### Bónusz-Hátterek
+
+- `15.szint`: eléri az adott vallás megvilágosodását (??)
+
 
 ---
 
