@@ -49,12 +49,12 @@ Mind mágikus nyelvek, mágiát használni velük.
   - Átütés: saját Aura értéked számit
 
 Nem kell Auraérintés, mindenkire hat, aki hallja. Ha halk, akkor gyengül az Átütés.\
-Ha érti az olvasó az irott nyelvet, akkor irásban is kifejti a hatását MINDIG.
+Ha érti az olvasó az irott nyelvet, akkor írásban is kifejti a hatását MINDIG.
 
 Bónusz-Hátterek:
 - `9. szint`: innen használhatod csak.
 - `12. szint`: innen befogott fül nem segit.
-- `15. szint`: Irásban is kifejti a hatását. Az irast készitő személy akkori aktuális Aurája lesz az Átütés ereje.
+- `15. szint`: Írásban is kifejti a hatását. Az írást készitő személy akkori aktuális Aurája lesz az **Átütés** ereje.
 
 Nyelvek hatásai:
 - Aquir: rontások, betegségek
