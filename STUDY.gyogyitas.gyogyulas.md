@@ -1,10 +1,9 @@
 Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
-Képzettség: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
+Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
 
 
 ## Általános kérdések
-
 
 - Gyógyítási módszerek:
   - Gyógyítás képzettség
@@ -33,20 +32,22 @@ Követelmény:
   - ez alatt van a Gyógyítás formula (rituálé?)
 
 
-
 ---
-## Gyógyítás képzettség (Átfogó)
+---
+## (Világi) Gyógyítás képzettség (Átfogó)
 - Kultúrkörhöz kötött (kuruzslók, stb).
 - A Nem lehet hatékonyabb a papi gyógyításnál.
 
-.
+Számok:
 
 - egyes szintekhez rendelt **biztos tudás** képességek
 - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból `1 ÉP`/nap)
 - Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (javasasszonyok, gyógyítók behozása), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
 
+<br />
+
 ---
-#### Gyógyítás
+#### (Világi) Gyógyítás
 
 **Próba:** dobható
 
