@@ -26,7 +26,8 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 - Nehéz (12): 2 S kategóriát begyógyítani (ÉP → KT)
 - Nagyon nehéz (15): 3 S kategóriát begyógyítani (ÉP → KT)
 - Rendkívül nehéz (18): 4 S kategóriát begyógyítani (ÉP → KT)
-- Emberfeletti (21): halottfeltámasztás
+- Emberfeletti (21): Halottfeltámasztás (több napos ceremónia); Visszafiatalitani valakit. 1 nap gyógyitas == 1 évvel fiatalitás. Ha félbehagyja, megáll. Fizikai komponensek kellenek. Unikornisháj, stb.
+
 
 ### Kérdések
 
@@ -45,7 +46,10 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 ---
 ## (Világi) Gyógyítás képzettség (Átfogó)
 - Kultúrkörhöz kötött (kuruzslók, stb).
-- A Nem lehet hatékonyabb a papi gyógyításnál.
+- A Nem lehet hatékonyabb a papi gyógyításnál
+- csonkolást tud gyógyitani, de heg marad és csak ha megvan a végtag, visszanöveszteni nem tud.
+- tudjon egyáltalán kézrátételt? Vagy inkább csak 9. szinttől és gyengébben, mint a pap.
+
 
 Számok:
 
