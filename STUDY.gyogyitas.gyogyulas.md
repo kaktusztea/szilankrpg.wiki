@@ -6,6 +6,15 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ## Papi gyógyítás: Gyógyítás szféra / Sebgyógyítás 
 
+Gyógyítás szféra formulái:
+- **Sebgyógyítás** → ❗most ezt tárgyaljuk❗
+- Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön?)
+- Betegségek gyógyítása
+- Méregsemlegesítés
+- Fiatalítás
+- Lelki szenvedés enyhítése
+
+
 ### Követelmény
 
 - Tradíció - Papi mágia (Átfogó képzettség)
