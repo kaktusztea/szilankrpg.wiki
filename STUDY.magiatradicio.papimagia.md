@@ -191,6 +191,7 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 
 #### Formulák
 - Sebgyógyítás
+- Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
 - Betegségek gyógyítása
 - Méregsemlegesítés
 - Fiatalítás
