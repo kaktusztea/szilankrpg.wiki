@@ -31,7 +31,7 @@ Gyógyítás szféra formulái:
 
 ### Próbák
 
-- Könnyű (6): Fejfájás elmúlasztása; 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT)
+- Könnyű (6): 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT); Fejfájás elmúlasztása
 - Átlagos (9): 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
 - Nehéz (12): 3 S kategóriát begyógyítani (ÉP → KT)
 - Nagyon nehéz (15): 4 S kategóriát begyógyítani (ÉP → KT); Csonkolt végtag helyreillesztése
