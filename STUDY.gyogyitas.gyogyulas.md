@@ -27,7 +27,7 @@ Gyógyítás szféra formulái:
 - a gyógyítás minden sebre egyszerre hat. Ha nem gyógyítottuk be az összeset, akkor is mindegyik "kisebb", kevásbé súlyos lesz
 - Sebesülés KATEGÓRIÁKAT gyógyítunk. Minél több kategóriát, annál nagyobb a Próba nehézsége.
 - A gyógyítással szerzett KT nem "tolja" maga előtt az új ÉP sebeket, hanem ezek a KT-k alakulnak ÉP-vé (fentről lefele).
-- Lehet kevesebb ktegóriát is gyógyítani mint amilyen állapotban a páciens van
+- Lehet kevesebb kategóriát is gyógyítani mint amilyen állapotban a páciens van
 
 ### Próbák
 
