@@ -2,6 +2,7 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
 
+STUDY: [Papi mágia Gyógyítás](STUDY.magiatradicio.papimagia#gy%C3%B3gy%C3%ADt%C3%A1s-szf%C3%A9ra-var%C3%A1zslatai)
 
 ## Általános kérdések
 
