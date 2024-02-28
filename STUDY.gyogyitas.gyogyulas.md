@@ -31,11 +31,11 @@ Gyógyítás szféra formulái:
 
 ### Próbák
 
-- Könnyű (6): Fejfájás elmúlasztása; apró sebek vérzésének elállítása (max 1S nagyságú sebek)
-- Átlagos (9): Vérzés elállítása, stabilizálás; 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT)
-- Nehéz (12): 2 S kategóriát begyógyítani (ÉP → KT)
-- Nagyon nehéz (15): 3 S kategóriát begyógyítani (ÉP → KT)
-- Rendkívül nehéz (18): 4 S kategóriát begyógyítani (ÉP → KT)
+- Könnyű (6): Fejfájás elmúlasztása; 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT)
+- Átlagos (9): Vérzés elállítása, stabilizálás; 2 S kategóriát begyógyítani (ÉP → KT)
+- Nehéz (12): 3 S kategóriát begyógyítani (ÉP → KT)
+- Nagyon nehéz (15): 4 S kategóriát begyógyítani (ÉP → KT)
+- Rendkívül nehéz (18): -
 - Emberfeletti (21): Halottfeltámasztás (több napos ceremónia); Visszafiatalitani valakit. 1 nap gyógyitas == 1 évvel fiatalitás. Ha félbehagyja, megáll. Fizikai komponensek kellenek. Unikornisháj, stb.
 
 
