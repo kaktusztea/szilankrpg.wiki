@@ -23,6 +23,18 @@ Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fi
 - A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak. Az arányok a szféra szintjétől függjenek?
 
 ---
+## Papi gyógyítás
+
+Ez a referencia.
+
+Követelmény:
+- Tradíció - Papi mágia (Átfogó képzettség)
+- Szféra: Gyógyítás (Átfogó képzettség)
+  - ez alatt van a Gyógyítás formula (rituálé?)
+
+
+
+---
 ## Gyógyítás képzettség (Átfogó)
 - Kultúrkörhöz kötött (kuruzslók, stb).
 - A Nem lehet hatékonyabb a papi gyógyításnál.
