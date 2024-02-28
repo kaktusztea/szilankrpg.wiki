@@ -23,7 +23,7 @@ Gyógyítás szféra formulái:
 
 ### Szabályok
 
-- Szakrális gyógyításkor a páciens ÉP sebei KT ponttá alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el (1KT / óra). A seb kategóriákban lassan lépdel felfelé. Ezzel a modellel a karakter nem lesz magatehetetlen, nem szorul folyton pátyolgatásra - csak gyenge - így em hátráltatja a csapatot.
+- Szakrális gyógyításkor a páciens ÉP sebei KT ponttá alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el (1KT / óra). A seb kategóriákban lassan lépdel felfelé. Ezzel a modellel a karakter nem lesz magatehetetlen, nem szorul folyton pátyolgatásra - csak gyenge - így nem hátráltatja a csapatot.
 - a gyógyítás minden sebre egyszerre hat. Ha nem gyógyítottuk be az összeset, akkor is mindegyik "kisebb", kevásbé súlyos lesz
 - Sebesülés KATEGÓRIÁKAT gyógyítunk. Minél több kategóriát, annál nagyobb a Próba nehézsége.
 - A gyógyítással szerzett KT nem "tolja" maga előtt az új ÉP sebeket, hanem ezek a KT-k alakulnak ÉP-vé (fentről lefele).
