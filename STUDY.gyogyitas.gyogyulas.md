@@ -21,14 +21,14 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ### Próbák
 
-- Könnyű (6): -
-- Átlagos (9): Vérzés elállítása, stabilizálás; 1 S kategóriát (az aktuálisat) kitisztítani (ÉP→KT)
-- Nehéz (12): 2 S kategóriát kitisztítani (ÉP→KT)
-- Nagyon nehéz (15): 3 S kategóriát kitisztítani (ÉP→KT)
-- Rendkívül nehéz (18): 4 S kategóriát kitisztítani (ÉP→KT)
+- Könnyű (6): Fejfájás elmúlasztása; apró sebek vérzésének elállítása (max 1S nagyságú sebek)
+- Átlagos (9): Vérzés elállítása, stabilizálás; 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT)
+- Nehéz (12): 2 S kategóriát begyógyítani (ÉP → KT)
+- Nagyon nehéz (15): 3 S kategóriát begyógyítani (ÉP → KT)
+- Rendkívül nehéz (18): 4 S kategóriát begyógyítani (ÉP → KT)
 - Emberfeletti (21): halottfeltámasztás
 
-## Kérdések
+### Kérdések
 
 - mennyi ideig tartson a gyógyítás?
 - milyen hatása legyen a gyógyítóra? (1 S-kategória ugrás = 1 KT)
