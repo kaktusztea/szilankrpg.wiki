@@ -4,33 +4,37 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
 
 STUDY: [Papi mágia Gyógyítás](STUDY.magiatradicio.papimagia#gy%C3%B3gy%C3%ADt%C3%A1s-szf%C3%A9ra-var%C3%A1zslatai)
 
-## Általános kérdések
+## Papi gyógyítás: Gyógyítás szféra / Sebgyógyítás 
 
-- Gyógyítási módszerek:
-  - Gyógyítás képzettség
-  - Papi gyógyítás
-
-- Próbadobás nehézségek: a legnagyobb seb (ÉP táblázatból) értékével kéne egy arány-képlet ezekre:
-  - vérzés elállítás
-  - gyógyítás sebességének gyorsítása
-  - azonnali (mágikus) gyógyítás
-    - sima Gyógyítás képzettségnél hányadik szinttől tudja ezt és milyen mértékben? A Papi gyógyítást kéne "eltolni" **X** szinttel.
-    - X = 3? 6? 9?
-
-Mágikus gyógyításkor a páciens ÉP sebei KT-vé alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé. Így nem magatehetetlen, csak gyenge és nem hátráltatja a csapatot.
-
-- A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
-- A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak. Az arányok a szféra szintjétől függjenek?
-
----
-## Papi gyógyítás
-
-Ez a referencia.
-
-Követelmény:
+### Követelmény
 - Tradíció - Papi mágia (Átfogó képzettség)
 - Szféra: Gyógyítás (Átfogó képzettség)
   - ez alatt van a Gyógyítás formula (rituálé?)
+
+### Szabályok
+- Szakrális gyógyításkor a páciens ÉP sebei KT ponttá alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé (1KT / óra). Így a karakter nem magatehetetlen, csak gyenge és nem hátráltatja a csapatot.
+
+- a gyógyítás minden sebre egyszerre hat. Ha nem gyógyítottuk be az összeset, akkor is mindegyik "kisebb", kevásbé súlyos lesz
+
+- Sebesülés KATEGÓRIÁT gyógyít.  S4 → S3, vagy S3→ S1  (Próba!)
+
+- A gyógyítással szerzett KT nem "tolja" maga előtt az új ÉP sebeket, hanem ezek a KT-k alakulnak ÉP-vé.
+
+### Próbák
+
+- Könnyű (6): -
+- Átlagos (9): Vérzés elállítása, stabilizálás; 1 S kategóriát kitisztítani (ÉP→KT)
+- Nehéz (12): 2 S kategóriát kitisztítani (ÉP→KT)
+- Nagyon nehéz (15): 3 S kategóriát kitisztítani (ÉP→KT)
+- Rendkívül nehéz (18): 4 S kategóriát kitisztítani (ÉP→KT)
+- Emberfeletti (21): halottfeltámasztás
+
+## Kérdések
+
+- gyógyulás sebességének gyorsítása
+- A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
+- A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak. Az arányok a szféra szintjétől függjenek?
+- A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
 
 
 ---
