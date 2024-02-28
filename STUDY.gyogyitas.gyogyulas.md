@@ -1,24 +1,23 @@
 Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
-Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
+→ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
 
-STUDY: [Papi mágia Gyógyítás](STUDY.magiatradicio.papimagia#gy%C3%B3gy%C3%ADt%C3%A1s-szf%C3%A9ra-var%C3%A1zslatai)
+→ STUDY: [Papi mágia Gyógyítás](STUDY.magiatradicio.papimagia#gy%C3%B3gy%C3%ADt%C3%A1s-szf%C3%A9ra-var%C3%A1zslatai)
 
 ## Papi gyógyítás: Gyógyítás szféra / Sebgyógyítás 
 
 ### Követelmény
+
 - Tradíció - Papi mágia (Átfogó képzettség)
 - Szféra: Gyógyítás (Átfogó képzettség)
-  - ez alatt van a Gyógyítás formula (rituálé?)
+  - ez alatt van a Sebgyógyítás formula (rituálé?)
 
 ### Szabályok
+
 - Szakrális gyógyításkor a páciens ÉP sebei KT ponttá alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el. Seb kategóriákban lassan lépdel felfelé (1KT / óra). Így a karakter nem magatehetetlen, csak gyenge és nem hátráltatja a csapatot.
-
 - a gyógyítás minden sebre egyszerre hat. Ha nem gyógyítottuk be az összeset, akkor is mindegyik "kisebb", kevásbé súlyos lesz
-
-- Sebesülés KATEGÓRIÁT gyógyít.  S4 → S3, vagy S3→ S1  (Próba!)
-
-- A gyógyítással szerzett KT nem "tolja" maga előtt az új ÉP sebeket, hanem ezek a KT-k alakulnak ÉP-vé.
+- Sebesülés KATEGÓRIÁKAT gyógyítunk. Minél több kategóriát, annál nagyobb a Próba nehézsége.
+- A gyógyítással szerzett KT nem "tolja" maga előtt az új ÉP sebeket, hanem ezek a KT-k alakulnak ÉP-vé (fentről lefele).
 
 ### Próbák
 
