@@ -32,10 +32,10 @@ Gyógyítás szféra formulái:
 ### Próbák
 
 - Könnyű (6): Fejfájás elmúlasztása; 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT)
-- Átlagos (9): Vérzés elállítása, stabilizálás; 2 S kategóriát begyógyítani (ÉP → KT)
+- Átlagos (9): 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
 - Nehéz (12): 3 S kategóriát begyógyítani (ÉP → KT)
-- Nagyon nehéz (15): 4 S kategóriát begyógyítani (ÉP → KT)
-- Rendkívül nehéz (18): -
+- Nagyon nehéz (15): 4 S kategóriát begyógyítani (ÉP → KT); Csonkolt végtag helyreillesztése
+- Rendkívül nehéz (18): Csonkolt végtag újranövesztése (rituálé; ritka fizikai komponensek)
 - Emberfeletti (21): Halottfeltámasztás (több napos ceremónia); Visszafiatalitani valakit. 1 nap gyógyitas == 1 évvel fiatalitás. Ha félbehagyja, megáll. Fizikai komponensek kellenek. Unikornisháj, stb.
 
 
