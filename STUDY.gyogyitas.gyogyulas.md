@@ -30,10 +30,15 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ## Kérdések
 
+- mennyi ideig tartson a gyógyítás?
+- milyen hatása legyen a gyógyítóra? (1 S-kategória ugrás = 1 KT)
 - gyógyulás sebességének gyorsítása
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
 - A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak. Az arányok a szféra szintjétől függjenek?
 - A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
+- meg kéne akadályozni, hogy így menjen a gyógyítás S4→S3, S3→S2, S2→S1
+  - csak akkor lehet újra gyógyítani ha az "átalakult" KT-k eltűntek. Ez egyfajta átnemesítés, amíg ez a mágia munkál a páciensben, addig nem lehet újra gyógyítani KIVÉVE ha Aura vs Aura ellenpróbát tesz a Gyógyító1 és Gyógyító2
+  - egyelőre ezt félretesszük. A manamentes varázslás az alapprobléma.
 
 
 ---
