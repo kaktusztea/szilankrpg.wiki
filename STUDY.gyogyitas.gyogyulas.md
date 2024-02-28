@@ -33,8 +33,10 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 ### Kérdések
 
 - mennyi ideig tartson a gyógyítás?
-- milyen hatása legyen a gyógyítóra? (1 S-kategória ugrás = 1 KT)
-- gyógyulás sebességének gyorsítása
+- milyen hatása legyen a gyógyítóra?
+  - a.) 1 S-kategória ugrás = 1 KT
+  - b1.) 1 gyógyítás = 1 KT
+  - b2.) 1 gyógyítás Rizikó-dobás esetén = 2  KT
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
 - A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak. Az arányok a szféra szintjétől függjenek?
 - A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
@@ -46,6 +48,8 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 ---
 ---
 ## (Világi) Gyógyítás képzettség (Átfogó)
+
+- gyógyulás sebességének gyorsítása
 - Kultúrkörhöz kötött (kuruzslók, stb).
 - A Nem lehet hatékonyabb a papi gyógyításnál
 - csonkolást tud gyógyitani, de heg marad és csak ha megvan a végtag, visszanöveszteni nem tud.
