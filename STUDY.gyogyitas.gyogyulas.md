@@ -22,7 +22,7 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 ### Próbák
 
 - Könnyű (6): -
-- Átlagos (9): Vérzés elállítása, stabilizálás; 1 S kategóriát kitisztítani (ÉP→KT)
+- Átlagos (9): Vérzés elállítása, stabilizálás; 1 S kategóriát (az aktuálisat) kitisztítani (ÉP→KT)
 - Nehéz (12): 2 S kategóriát kitisztítani (ÉP→KT)
 - Nagyon nehéz (15): 3 S kategóriát kitisztítani (ÉP→KT)
 - Rendkívül nehéz (18): 4 S kategóriát kitisztítani (ÉP→KT)
