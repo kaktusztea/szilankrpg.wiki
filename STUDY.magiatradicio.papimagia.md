@@ -1,29 +1,19 @@
 # Papi mágia
 
-Itt kerülnek megvitatásra a mágiát érintő kidolgozandók,  problémák.
-Nyers ötletek, workbench 🚧
+## Általánosságok, TODO
+
+- Papi mágia tradíciók
+  - Be kell illeszteni az egyes pantheonokat a mágiarendszerbe.
+  - Minél hasonlatosabbá válsz istenedhez, annál magasabb a Tradició szinted.
+  - 4.szint minimum: mint a többi mágia tradíciónál, varázsolni itt is csak a szféra 4. képzettség szintjétől lehet. Alatta a tudás csak lexikális (ráadásul felületes is :).
+
+  - Bónusz-Hátterek: 
+    - `15.szint`: eléri az adott vallás megvilágosodását (??)
+- Harci combat varázslatok visszaszorítása (?). A pap ne csatai tényező legyen.
+- Sámánmágia: Papi mágia alá tartozzon vagy külön Tradíció?
 
 ---
-## Papi mágia tradíciók
-
-Be kell illeszteni az egyes pantheonokat a mágiarendszerbe.
-
-Minél hasonlatosabbá válsz istenedhez, annál magasabb a Tradició szinted.
-
-### Bónusz-Hátterek
-
-- `15.szint`: eléri az adott vallás megvilágosodását (??)
-
-
----
-
-### Harci combat varázslatok kiiktatása
-
-A pap ne csatai tényező legyen.
-
----
-  
-### Papi varázslási rendszer
+## Papi varázslási rendszer
 
 Vagy:
 
@@ -35,24 +25,9 @@ Vagy:
 - **Itt fokozottan probléma: varázslatok erősítésének kérdése!**
 - Mana pontos módszer
 
----
-
-## Sámánmágia
-
-Papi mágia alá tartozzon?
-
-  
----
----
-
-# Papi Mágia
 
 ## Papi mágia alapjai
 
-```diff
-- Hogy legyen a papi varázslás? Mi a mágikus világképe?
-- Papi varázslási rendszer – TODO PAP #2.
-```
 
 1. Nincs Mana, nincs Kegy, van egy Papi tradíció (50 KP) és varázslat-szférák, mint mágia iskolák (képzettségek).
    
@@ -69,10 +44,7 @@ Például Ranagol papja a „Lelki utak” szféra alatti nem anyagi síkokra va
 
 ---
 
-#### 4.szint minimum
-
-Mint a többi mágia tradíciónál, varázsolni itt is csak a szféra 4. képzettség szintjétől lehet. Alatta a tudás csak lexikális (ráadásul felületes is :).
-
+#### 
 
 ### Istenek, befolyásuk és szféráik
 
@@ -88,37 +60,9 @@ Kategória: -(5) - (+14). Egy erős isten 0-s. A gyengébbeknek magasabb érték
 
 Istenek kategorizálása: 4-14. Ezen a képzettség szinten kezdhetne csak el varázsolni. Erős isten: 4‑es, gyengébbek magasabb értékűek.
 
----
-
-### Ceremoniális mágia
-
-Az alapeset, hogy egy papi varázslat _nem_ hajtható végre ceremoniális formában. Ahol igen, ott ezt külön jelezzük.
-
-Azon varázslatokra, amelyek végrehajthatóak ceremoniális formában, az alábbi szabályok érvényesek:
-
-⭕TODO⭕
-
----
-
-### Közös rituálé
-
-Több pap egyesíti erejét egy közös szertartásban.
-
-TODO: milyen varázslatokra, hogyan, stb.
-
-  
----
-
-### Papi fortélyok
-
-⭕Legyenek?⭕
-
-Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az „Igaz szó” és „Egyéválás” varázslatokban található.
 
 ---
 ## **Papi szférák**
-
-→
 
 Átfogó képzettségek. Témában összetartozó varázslatok gyűjtőcsoportjai. Gyakorlatilag a mágiaiskoláknak feleltethetőek meg.
 
@@ -129,32 +73,31 @@ Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az �
 - Idézés szféra
 - Űzés szféra (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
 - Lelki utak szféra (mentál, asztrál, Antyss)
-- Érzékelés szféra (ezt szét kéne bontani, mert tápos)
+- [Érzékelés szféra](STUDY.papimagia.szfera.erzekeles)
 - Természet szféra
 - ⭕TODO⭕
 
----
-
-## **Papi szférák részletes bemutatása**
-
-⭕**TODO: kifejtőt írni**⭕
-
-### Érzékelés szféra varázslatai
-
-### Sztornó
-
-- ~~Veszély érzékelése: helyette 6. érzék~~
-- ~~Asztrál pillantás: NE LEGYEN. Pszíben Asztrálszem.~~
-- ~~Mentál pillantás: NE LEGYEN. Pszíben Mentálszem.~~
-- ~~Átokérzékelés: Átok iskola alá~~
-
-### Formulák
-- Igaz szó: csak növeli az Emberismeretet, nem tuti, Követelmény: 5.szint
-- Egyéválás: ceremóniális. Képek villannak be, nem 1:1-ben látsz mindent. Megérzések villannak be. ⭕Esetleg kitenni fortélyba.⭕
-- Életérzékelés: ⭕TODO⭕
-- Jellemérzékelés: ez is csak Emberismeretet növel. Követelmény: 3.szint
-
 
 ---
-### Áldás szféra varázslatai
+### Ceremoniális mágia
 
+Az alapeset, hogy egy papi varázslat _nem_ hajtható végre ceremoniális formában. Ahol igen, ott ezt külön jelezzük.
+
+Azon varázslatokra, amelyek végrehajthatóak ceremoniális formában, az alábbi szabályok érvényesek:
+
+⭕TODO⭕
+
+---
+### Közös rituálé
+
+Több pap egyesíti erejét egy közös szertartásban.
+
+TODO: milyen varázslatokra, hogyan, stb.
+
+  
+---
+### Papi fortélyok
+
+⭕Legyenek?⭕
+
+Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az „Igaz szó” és „Egyéválás” varázslatokban található.
