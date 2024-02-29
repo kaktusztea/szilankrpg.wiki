@@ -1,5 +1,7 @@
 ## Papi mágia - Érzékelés szféra
 
+Ezt lehet, hogy szét kéne bontani, mert tápos?
+
 ### Sztornó
 
 - ~~Veszély érzékelése: helyette 6. érzék~~
