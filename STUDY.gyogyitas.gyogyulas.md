@@ -62,6 +62,8 @@ Módosítók:
 ---
 ## (Világi) Gyógyítás képzettség (Átfogó)
 
+→ [éles képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/gyogyitas.md)
+
 - gyógyulás sebességének gyorsítása
   - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapeset: `1 ÉP`/nap)
 - Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (ÉP → KT), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
@@ -71,49 +73,19 @@ Módosítók:
 - Kultúrkörhöz kötött (kuruzslók, stb).
 - ⭕egyes szintekhez rendelt **biztos tudás** képességek megállapítása⭕
 
-
-<br />
-
----
-#### (Világi) Gyógyítás
-
-**Próba:** dobható
-
-**Domináns Tulajdonságok**: Intelligencia, Érzékenység, Emlékezet
-
-**Kapcsolódó fortélyok**: ⭕xyz
-
-**Leírás**: ⭕xyz
-
-<br />
-
 > Biztos tudás, követelmények
 
-| Képzettség szint | Biztos tudás | Speciális <br /> <sub>(tanulható fortély, különleges képesség)</sub> | Követelmény |
-| :----- | :----- | :----- | :-----: |
-| Novícius (3) | Közepes seb (max 6 ÉP) vérzésének elállítása | | |
-| Kismester (6) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: `x2` | |
-| Mester (9) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: ⭕`x3` <br /> kézrátétellel képes gyógyítani. Naponta ⭕`3 ÉP`-t. | |
-| Nagymester (12) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: ⭕`x4` <br /> kézrátétellel képes gyógyítani. Naponta ⭕`6 ÉP`-t. | |
-| Élő legenda (15) | xyz <br /> **Példa**: x | Gyógyulási sebesség szorzó: ⭕`x5` <br /> kézrátétellel képes gyógyítani. Naponta ⭕`12 ÉP`-t. | |
+- Novícius (3): Közepes seb (max 6 ÉP) vérzésének elállítása
+- Kismester (6): Gyógyulási sebesség szorzó: `x2`
+- Mester (9): Gyógyulási sebesség szorzó: ⭕`x3`, kézrátétellel képes gyógyítani. Nehézség: Papi gyógyítás próba +9
+- Nagymester (12): Gyógyulási sebesség szorzó: ⭕`x4`
+- Élő legenda (15): Gyógyulási sebesség szorzó: ⭕`x5`
 
 <br />  
 
 > Próbák
 
-| Célszám | Példa |
-| :----------- | :----------- |
-| Könnyű (6) | Közepes seb (max 6 ÉP) vérzésének elállítása |
-| Átlagos (9) | |
-| Nehéz (12) | |
-| Nagyon nehéz (15) | |
-| Rendkívül nehéz (18) | |
-| Emberfeletti (21) | |
-
-<br />
-
-> Célszámot módosító körülmények
-- ⭕xyz
+Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9
 
 ---
 ---
