@@ -6,9 +6,11 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ---
 ---
-## (Világi) Gyógyítás képzettség (Átfogó)
+## Világi gyógyítás képzettség
 
-→ [éles képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/gyogyitas.md)
+→ [éles képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/vilagi_gyogyitas.md)
+
+(Átfogó vagy legyen Átlagos?)
 
 - gyógyulás sebességének gyorsítása
   - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapeset: `1 ÉP`/nap)
