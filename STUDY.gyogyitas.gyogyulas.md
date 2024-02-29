@@ -79,13 +79,11 @@ Módosítók:
 - Kismester (6): Gyógyulási sebesség szorzó: `x2`
 - Mester (9): Gyógyulási sebesség szorzó: ⭕`x3`, kézrátétellel képes gyógyítani. Nehézség: Papi gyógyítás próba +9
 - Nagymester (12): Gyógyulási sebesség szorzó: ⭕`x4`
-- Élő legenda (15): Gyógyulási sebesség szorzó: ⭕`x5`
-
-<br />  
+- Élő legenda (15): Gyógyulási sebesség szorzó: ⭕`x5`, ⭕⭕Ez nagyon táp, valahova máshova áttenni⭕⭕:Képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](../043_karma_hatterek.md) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
 
 > Próbák
 
-Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9
+- Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9
 
 ---
 ---
