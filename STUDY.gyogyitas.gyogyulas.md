@@ -33,13 +33,15 @@ Gyógyítás szféra formulái:
 
 ### Próbák
 
-- Könnyű (6): 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT); Fejfájás elmulasztása
-- Átlagos (9): 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
-- Nehéz (12): 3 S kategóriát begyógyítani (ÉP → KT)
-- Nagyon nehéz (15): 4 S kategóriát begyógyítani (ÉP → KT); Csonkolt végtag helyreillesztése
-- Rendkívül nehéz (18): Csonkolt végtag újranövesztése (rituálé; ritka fizikai komponensek)
-- Emberfeletti (21): Halottfeltámasztás (több napos ceremónia); Visszafiatalitani valakit. 1 nap gyógyitas == 1 évvel fiatalitás. Ha félbehagyja, megáll. Fizikai komponensek kellenek. Unikornisháj, stb.
+- Könnyű (`6`): 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT); Fejfájás elmulasztása
+- Átlagos (`9`): 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
+- Nehéz (`12`): 3 S kategóriát begyógyítani (ÉP → KT)
+- Nagyon nehéz (`15`): 4 S kategóriát begyógyítani (ÉP → KT); Csonkolt végtag helyreillesztése
+- Rendkívül nehéz (`18`): Csonkolt végtag újranövesztése (rituálé; ritka fizikai komponensek)
+- Emberfeletti (`21`): Halottfeltámasztás (több napos ceremónia); Visszafiatalitani valakit. 1 nap gyógyitas == 1 évvel fiatalitás. Ha félbehagyja, megáll. Fizikai komponensek kellenek. Unikornisháj, stb.
 
+Módosítók:
+- Csoportos gyógyítás: `+3` / fő: a pap és több sebesült kézen fogva kört alkotnak, a gyógyítás egyszerre, mindenkire hat.
 
 ### Kérdések
 
@@ -48,6 +50,7 @@ Gyógyítás szféra formulái:
   - a.) 1 S-kategória ugrás = 1 KT
   - b1.) 1 gyógyítás = 1 KT
   - b2.) 1 gyógyítás Rizikó-dobás esetén = 2  KT
+- A pap ha saját magát gyógyítja, olyankor mi van?
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
 - A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
 - meg kéne akadályozni, hogy így menjen a gyógyítás S4→S3, S3→S2, S2→S1
