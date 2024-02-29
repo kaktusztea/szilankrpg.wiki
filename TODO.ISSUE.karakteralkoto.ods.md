@@ -3,8 +3,9 @@
 ---
 ### Bónusz oszlop képzettségeknél
 
-→ ne számoljon KP-t (??)\
-→ Vajon miért lett így megcsinálva...?
+- jelenleg úgy csinálja, hogy a Bónusz értéket "betolja" alulra. Pl. Bónusz:3, ekkor az 1, 2 és 3. szint költségei ingyen voltak.
+- Össze KP költség: mintha a bónusz szintre ingyen eljutott volna és csak az onnan továbbtanulást kell csak kifizetnie.
+- ez maradjon így??
 
 ---
 Fegyverek: komment mező (pl Kétkezes kardnál sem jó a komment.)
