@@ -51,6 +51,13 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 - `4`: 4 S kategóriát begyógyít (ÉP → KT); Csonkolt végtag újra összenő a testtel
 - `5`: ???
 
+### TODO
+
+Készítésükhöz mi kell?
+- Világi gyógyítás / Papi Gyógyítás szféra szintjei
+- Vajákosság szintjei
+- spéci alapanyagok
+
 
 ---
 ---
