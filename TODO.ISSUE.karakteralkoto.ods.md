@@ -8,6 +8,12 @@
   - az egyiknek kötelezően a Közösnek kell legyen (?)
 
 ---
+### ÉP táblázat
+
+- még egy sor kéne
+- "Harcérték levonások" helyett TÉ levonás
+
+---
 ### Manőverek
 
 kevés hely van nekik. A Tartalék lapra betenni pár helyet.
