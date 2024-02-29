@@ -86,6 +86,17 @@ Módosítók:
 - Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9
 
 ---
+## Gyógyitalok
+
+→ Sebzés kategóriát gyógyit (ÉP- KT). Erősségtől függ:
+- `1`: 1 S kategóriát (az aktuálisat) begyógyít (ÉP → KT);
+- `2`: 2 S kategóriát begyógyít (ÉP → KT);
+- `3`: 3 S kategóriát begyógyít (ÉP → KT);
+- `4`: 4 S kategóriát begyógyít (ÉP → KT); Csonkolt végtag újra összenő a testtel
+- `5`: ???
+
+
+---
 ---
 ## Márk megjegyzései
 
