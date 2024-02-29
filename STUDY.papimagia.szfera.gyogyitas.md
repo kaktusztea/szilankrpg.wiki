@@ -7,10 +7,7 @@
 - Tradíció - Papi mágia (Átfogó képzettség)
 - Szféra: Gyógyítás (Átfogó képzettség)
 
-
-
-A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógyításban is, és így könnyebb lenne kitalálni, hogy a magasabb szinteken mi történik. 
-
+---
 ### Formulák
 - Sebgyógyítás
 - Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
