@@ -1,6 +1,12 @@
 ## Karakteralkotó ODS file
 
 ---
+### Manőverek
+
+kevés hely van nekik. A Tartalék lapra betenni pár helyet.
+
+
+---
 ### Bónusz oszlop képzettségeknél
 
 - jelenleg úgy csinálja, hogy a Bónusz értéket "betolja" alulra. Pl. Bónusz:3, ekkor az 1, 2 és 3. szint költségei ingyen voltak.
