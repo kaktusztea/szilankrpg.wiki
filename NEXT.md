@@ -6,6 +6,11 @@
 
 "Ha a KT túlcsordul az S4 végén, akkor "felülről" (S1 felöl átalakítja a KT-kat ÉP-vé)."
 
+---
+## Gyógyítás képzettség
+
+- új neve legyen: Világi gyógyítás
+- legyen újra Átlagos most hogy sokkal nehezebb vele gyógyítani
 
 ---
 ## Lovaglás képzettség 
