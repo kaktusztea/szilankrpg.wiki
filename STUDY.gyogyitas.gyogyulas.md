@@ -29,7 +29,7 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 - Kultúrkörhöz kötött (kuruzslók, stb).
 - ⭕egyes szintekhez rendelt **biztos tudás** képességek megállapítása⭕
 
-> Biztos tudás, követelmények
+#### Biztos tudás, követelmények(?)
 
 - Novícius (3): Közepes seb (max 6 ÉP) vérzésének elállítása
 - Kismester (6): Gyógyulási sebesség szorzó: `x2`
@@ -40,10 +40,12 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 **Speciális** (⭕Ez nagyon táp, valahova máshova áttenni⭕):
 - ⭕15. szint: képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](../043_karma_hatterek.md) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
 
-### Próbák
+#### Próbák
 
-- Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9
+Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9 (ez csak akkor ha a papi gyógyítás próbás lesz)
 
+<br />
+ 
 ---
 ## Gyógyitalok
 
