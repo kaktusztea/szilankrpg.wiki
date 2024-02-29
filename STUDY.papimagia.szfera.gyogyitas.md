@@ -24,7 +24,7 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 - A.) A Sebgyógyítás egy képesség, amit a pap istenétől kap, tehát a pap gyógyít, nem az isten. (???)
 - B.) Az isten gyógyít, ez egy isteni csoda
   
-### Szabályok
+##### Szabályok
 
 - Szakrális gyógyításkor a páciens ÉP sebei KT ponttá alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el (1KT / óra). A gyógyítás után a seb kategóriákban lassan lépdel felfelé, ahogy eltűnnek a KT pontjai. Ezzel a modellel a karakter nem lesz magatehetetlen, nem szorul folyton pátyolgatásra - csak gyenge - így nem hátráltatja a csapatot.
 - A pap Sebesülés KATEGÓRIÁKAT gyógyít. Minél több kategóriát, annál nagyobb a Próba nehézsége.
@@ -34,7 +34,7 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 - A gyógyítás előtt a páncienst stabilizálni kell, a vérzést el kell állítani. Ez egy külön (Átlagos(9)) próba.
 
 
-### Próbák
+##### Próbák
 
 - Könnyű (`6`): 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT); Fejfájás elmulasztása
 - Átlagos (`9`): 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
@@ -46,7 +46,7 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 Módosítók:
 - Csoportos gyógyítás: `+3` / fő: a pap és több sebesült kézen fogva kört alkotnak, a gyógyítás egyszerre, mindenkire hat.
 
-### Kérdések
+##### Kérdések
 
 - mennyi ideig tartson a gyógyítás?
 - milyen hatása legyen a gyógyítóra (kimerülés)?
