@@ -29,8 +29,16 @@ A Sebgyógyítás egy isteni csoda, amit az isten a papján keresztül közvetí
 - A gyógyítással szerzett KT nem "tolja" maga előtt az új ÉP sebeket, hanem ezek a KT-k alakulnak ÉP-vé (fentről lefele).
 - A gyógyítás előtt a páncienst stabilizálni kell, a vérzést el kell állítani. Ez egy külön (Átlagos(9)) próba.
 
+##### a.) Biztos tudásból
 
-##### Próbák
+- `3.szint`: 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT); Fejfájás elmulasztása
+- `6.szint`: 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
+- `9.szint`: 3 S kategóriát begyógyítani (ÉP → KT)
+- `12.szint`: 4 S kategóriát begyógyítani (ÉP → KT); Csonkolt végtag helyreillesztése, újranövesztése
+- `15.szint`: Halottfeltámasztás (több napos ceremónia); Visszafiatalitani valakit. 1 nap gyógyitas == 1 évvel fiatalitás. Ha félbehagyja, megáll. Fizikai komponensek kellenek. Unikornisháj, stb.
+
+
+##### B.) Próbákkal
 
 - Könnyű (`6`): 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT); Fejfájás elmulasztása
 - Átlagos (`9`): 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
@@ -46,9 +54,10 @@ Módosítók:
 
 - mennyi ideig tartson a gyógyítás?
 - milyen hatása legyen a gyógyítóra (kimerülés)?
-  - a.) 1 S-kategória ugrás = 1 KT
-  - b1.) 1 gyógyítás = 1 KT
-  - b2.) 1 gyógyítás Rizikó-dobás esetén = 2  KT
+  - a.) Gyógyítás szféra ideiglenes csökkenése. `-1` / gyógyítás?
+  - b.) 1 S-kategória ugrás = 1 KT
+  - c1.) 1 gyógyítás = 1 KT
+  - c2.) 1 gyógyítás Rizikó-dobás esetén = 2  KT
 - A pap ha saját magát gyógyítja, olyankor mi van?
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
 - A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
