@@ -67,7 +67,7 @@ Módosítók:
 - gyógyulás sebességének gyorsítása
   - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapeset: `1 ÉP`/nap)
 - Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (ÉP → KT), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
-  - 9. szinttől tudja elkezdeni
+  - `9.` szinttől tudja elkezdeni
   - S kategória gyógyítás próba nehézségei: mint a papi gyógyításnál `+9`.
 - csonkolást tud gyógyitani (próba: 21), de heg marad és csak ha megvan a végtag, visszanöveszteni nem tud.
 - Kultúrkörhöz kötött (kuruzslók, stb).
