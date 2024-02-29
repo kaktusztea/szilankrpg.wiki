@@ -10,7 +10,15 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 → [éles képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/vilagi_gyogyitas.md)
 
-(Átfogó vagy legyen Átlagos?)
+### TODO
+
+- Átfogó vagy legyen Átlagos?
+- "Betegségek kezelése" esetre
+  - biztos tudás
+  - próbák
+
+---
+### Általánosságok
 
 - gyógyulás sebességének gyorsítása
   - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapeset: `1 ÉP`/nap)
@@ -29,7 +37,7 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 - Nagymester (12): Gyógyulási sebesség szorzó: ⭕`x4`
 - Élő legenda (15): Gyógyulási sebesség szorzó: ⭕`x5`, ⭕⭕Ez nagyon táp, valahova máshova áttenni⭕⭕:Képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](../043_karma_hatterek.md) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
 
-> Próbák
+### Próbák
 
 - Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9
 
