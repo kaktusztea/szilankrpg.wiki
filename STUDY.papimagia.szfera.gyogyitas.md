@@ -1,6 +1,13 @@
 ## Papi mágia - Gyógyítás szféra
 
-→ Lásd [STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
+→ Lásd még [STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
+
+### Követelmény
+
+- Tradíció - Papi mágia (Átfogó képzettség)
+- Szféra: Gyógyítás (Átfogó képzettség)
+
+
 
 A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógyításban is, és így könnyebb lenne kitalálni, hogy a magasabb szinteken mi történik. 
 
@@ -14,36 +21,47 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 ---
 #### Sebgyógyítás
 
- A Gyógyítás egy képesség, amit a pap istenétől kap, tehát a pap gyógyít, nem az isten.
-##### Általános szabályok Gyógyításra
-
-→ Szinkronba hozni ezzel ⭕[STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
-
-A gyógyítás csak a sebet gyógyítja be, de ÉP-t nem ad vissza, a sebek KT-vé "alakulnak", így óránként 1 visszatér.
-```diff
--  Képzettségpróba vagy biztos tudás?
-- 
-```
+- A.) A Sebgyógyítás egy képesség, amit a pap istenétől kap, tehát a pap gyógyít, nem az isten. (???)
+- B.) Az isten gyógyít, ez egy isteni csoda
   
+### Szabályok
 
-##### Fizikai gyógyítás 🚧
+- Szakrális gyógyításkor a páciens ÉP sebei KT ponttá alakulnak. A seb beforr, fizikai roncsolódás meggyógyul, de a kábaság, gyengeség, vérhiány fokozatosan múlik el (1KT / óra). A gyógyítás után a seb kategóriákban lassan lépdel felfelé, ahogy eltűnnek a KT pontjai. Ezzel a modellel a karakter nem lesz magatehetetlen, nem szorul folyton pátyolgatásra - csak gyenge - így nem hátráltatja a csapatot.
+- A pap Sebesülés KATEGÓRIÁKAT gyógyít. Minél több kategóriát, annál nagyobb a Próba nehézsége.
+- Lehet kevesebb kategóriát is gyógyítani mint amilyen állapotban a páciens van - ilyenkor nem minden ÉP válik KT ponttá.
+- A gyógyítás minden sebre egyszerre hat. Ha nem gyógyítottuk be az összes ÉP-t, akkor is mindegyik seb "kisebb", kevésbé súlyos lesz.
+- A gyógyítással szerzett KT nem "tolja" maga előtt az új ÉP sebeket, hanem ezek a KT-k alakulnak ÉP-vé (fentről lefele).
+- A gyógyítás előtt a páncienst stabilizálni kell, a vérzést el kell állítani. Ez egy külön (Átlagos(9)) próba.
 
-- KT-ért cserébe tud gyógyítani. 
-- Alapeset: 1 KT = 1 ÉP
-- Nagyobb nehézségért több ÉP-t tud KT-vá alakítani.
 
-##### Ötlet 🚧
+### Próbák
 
-Ne automatice menjen a Gyógyítás.
+- Könnyű (`6`): 1 S kategóriát (az aktuálisat) begyógyítani (ÉP → KT); Fejfájás elmulasztása
+- Átlagos (`9`): 2 S kategóriát begyógyítani (ÉP → KT); Vérzés elállítása, stabilizálás
+- Nehéz (`12`): 3 S kategóriát begyógyítani (ÉP → KT)
+- Nagyon nehéz (`15`): 4 S kategóriát begyógyítani (ÉP → KT); Csonkolt végtag helyreillesztése
+- Rendkívül nehéz (`18`): Csonkolt végtag újranövesztése (rituálé; ritka fizikai komponensek)
+- Emberfeletti (`21`): Halottfeltámasztás (több napos ceremónia); Visszafiatalitani valakit. 1 nap gyógyitas == 1 évvel fiatalitás. Ha félbehagyja, megáll. Fizikai komponensek kellenek. Unikornisháj, stb.
 
-- Dobás `k10`-el (százalékdobás, mint a **Páncéldobás**)
-- Van egy alap esély %-ban a gyógyításra
-  - ha ez alá, vagy egyenlőt dob: az isten segít (gyógyít)
-- A % függ:
-  - A gyógyítandó karakter legutóbbi tettei + harmóniája az isten elveivel
-  - A pap hatalma
-  - A pap „státusza” istenénél (elveinek megfelelően él, esetleg épp haragszik rá az isten)
+Módosítók:
+- Csoportos gyógyítás: `+3` / fő: a pap és több sebesült kézen fogva kört alkotnak, a gyógyítás egyszerre, mindenkire hat.
 
+### Kérdések
+
+- mennyi ideig tartson a gyógyítás?
+- milyen hatása legyen a gyógyítóra (kimerülés)?
+  - a.) 1 S-kategória ugrás = 1 KT
+  - b1.) 1 gyógyítás = 1 KT
+  - b2.) 1 gyógyítás Rizikó-dobás esetén = 2  KT
+- A pap ha saját magát gyógyítja, olyankor mi van?
+- A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
+- A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
+- meg kéne akadályozni, hogy így menjen a gyógyítás S4→S3, S3→S2, S2→S1
+  - csak akkor lehet újra gyógyítani ha az "átalakult" KT-k eltűntek. Ez egyfajta átnemesítés, amíg ez a mágia munkál a páciensben, addig nem lehet újra gyógyítani KIVÉVE ha Aura vs Aura ellenpróbát tesz a Gyógyító1 és Gyógyító2
+  - egyelőre ezt félretesszük. A manamentes varázslás az alapprobléma.
+
+<br />
+<br />
 
 ---
 #### Betegségek gyógyítása / Méregsemlegesítés
