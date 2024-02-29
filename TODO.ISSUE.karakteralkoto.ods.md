@@ -1,10 +1,16 @@
 ## Karakteralkotó ODS file
 
 ---
+### Nyelvismeret
+
+- Most: Saját nyelv: `+9`, Közös: `6`
+- Erre: Elsődleges nyelv:  `+9`, Másodlagos nyelv: `6`
+  - az egyiknek kötelezően a Közösnek kell legyen (?)
+
+---
 ### Manőverek
 
 kevés hely van nekik. A Tartalék lapra betenni pár helyet.
-
 
 ---
 ### Bónusz oszlop képzettségeknél
