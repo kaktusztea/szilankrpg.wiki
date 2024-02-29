@@ -14,6 +14,7 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 ---
 #### Sebgyógyítás
 
+ A Gyógyítás egy képesség, amit a pap istenétől kap, tehát a pap gyógyít, nem az isten.
 ##### Általános szabályok Gyógyításra
 
 → Szinkronba hozni ezzel ⭕[STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
@@ -21,7 +22,7 @@ A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógy
 A gyógyítás csak a sebet gyógyítja be, de ÉP-t nem ad vissza, a sebek KT-vé "alakulnak", így óránként 1 visszatér.
 ```diff
 -  Képzettségpróba vagy biztos tudás?
--  A Gyógyítás egy képesség, amit a pap istenétől kap, tehát a pap gyógyít, nem az isten.
+- 
 ```
   
 
