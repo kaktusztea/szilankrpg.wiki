@@ -12,8 +12,8 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ### TODO
 
-- Átfogó vagy legyen Átlagos?
-- "Betegségek kezelése" esetre
+- Átfogó vagy legyen Átlagos? (most Átfogó)
+- Ez még hiányzik: "Betegségek kezelése"
   - biztos tudás
   - próbák
 
