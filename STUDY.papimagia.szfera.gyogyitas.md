@@ -18,8 +18,7 @@
 ---
 #### Sebgyógyítás
 
-- A.) A Sebgyógyítás egy képesség, amit a pap istenétől kap, tehát a pap gyógyít, nem az isten. (???)
-- B.) Az isten gyógyít, ez egy isteni csoda
+A Sebgyógyítás egy isteni csoda, amit az isten a papján keresztül közvetít.
   
 ##### Szabályok
 
