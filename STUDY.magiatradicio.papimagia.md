@@ -118,17 +118,19 @@ Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az �
 ---
 ## **Papi szférák**
 
+→
+
 Átfogó képzettségek. Témában összetartozó varázslatok gyűjtőcsoportjai. Gyakorlatilag a mágiaiskoláknak feleltethetőek meg.
 
-- Áldás
-- Átok
-- Gyógyítás
-- Rontás: a betegségek létrehozását fedi. A Gyógyítás "párja".
-- Idézés
-- Űzés (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
-- Lelki utak (mentál, asztrál, Antyss)
-- Érzékelés (ezt szét kéne bontani, mert tápos)
-- Természet
+- [Áldás szféra](STUDY.papimagia.szfera.aldas)
+- Átok szféra
+- [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
+- Rontás szféra: a betegségek létrehozását fedi. A Gyógyítás "párja".
+- Idézés szféra
+- Űzés szféra (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
+- Lelki utak szféra (mentál, asztrál, Antyss)
+- Érzékelés szféra (ezt szét kéne bontani, mert tápos)
+- Természet szféra
 - ⭕TODO⭕
 
 ---
@@ -156,73 +158,3 @@ Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az �
 ---
 ### Áldás szféra varázslatai
 
-- Átfogóbb dolog
-- Biztos tudásból megy csak (?) → Nehéz a skálázás és erősítés
-- Adott célra (Pl. "a mai csodához")
-- Hadjáratot megáldani: apróbb pluszok minden résztvevőnek
-  - Pl. Csábítás ellen +1
-  - Olyan kis dolgokra kis plusz, ami a célhoz kötheti
-    - pl. jókedv
-    - kis + mágiaellenállás
-- Cél "halmaz" kitejesztése: + szint követelménye.
-  - Pl. kardot megáldani: +0 nehézség
-  - Hadjáratot megáldani: +10 nehézség
- 	vagy/és mondjuk
-  - 5. szinten tárgyra
-  - 10.szinten emberekre (fanatizálás pl (Hősi lélek szerű))
-  - 12.szinten eszmékre
-- Méregdetektálásra NE legyen jó
-- Nem porosodik a tárgy: ez maradhat
-- Felszentelés
-  - Templomban napokon keresztül
-    - ekkor +2 "valami" bónusz
-  - 1 kör alatt elvarázsolva
-    - ekkor csak +1 "valami" bónusz
-- Erősítés: TODO
-
-  
----  
-
-### Gyógyítás szféra varázslatai
-
-→ Lásd [STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
-
-A sebek és a betegségek gyógyítása eléggé eltérő dolog a valódi gyógyításban is, és így könnyebb lenne kitalálni, hogy a magasabb szinteken mi történik. 
-
-#### Formulák
-- Sebgyógyítás
-- Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
-- Betegségek gyógyítása
-- Méregsemlegesítés
-- Fiatalítás
-- Lelki szenvedés enyhítése
-
-
-#### Általános szabályok Gyógyításra
-
-→ Szinkronba hozni ezzel ⭕[STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
-
-A gyógyítás csak a sebet gyógyítja be, de ÉP-t nem ad vissza, a sebek KT-vé "alakulnak", így óránként 1 visszatér.
-```diff
--  Képzettségpróba vagy biztos tudás?
--  A Gyógyítás egy képesség, amit a pap istenétől kap, tehát a pap gyógyít, nem az isten.
-```
-  
-
-#### Fizikai gyógyítás 🚧
-
-- KT-ért cserébe tud gyógyítani. 
-- Alapeset: 1 KT = 1 ÉP
-- Nagyobb nehézségért több ÉP-t tud KT-vá alakítani.
-
-#### Ötlet 🚧
-
-Ne automatice menjen a Gyógyítás.
-
-- Dobás `k10`-el (százalékdobás, mint a **Páncéldobás**)
-- Van egy alap esély %-ban a gyógyításra
-  - ha ez alá, vagy egyenlőt dob: az isten segít (gyógyít)
-- A % függ:
-  - A gyógyítandó karakter legutóbbi tettei + harmóniája az isten elveivel
-  - A pap hatalma
-  - A pap „státusza” istenénél (elveinek megfelelően él, esetleg épp haragszik rá az isten)
