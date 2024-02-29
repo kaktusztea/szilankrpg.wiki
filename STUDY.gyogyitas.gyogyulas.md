@@ -44,12 +44,11 @@ Gyógyítás szféra formulái:
 ### Kérdések
 
 - mennyi ideig tartson a gyógyítás?
-- milyen hatása legyen a gyógyítóra?
+- milyen hatása legyen a gyógyítóra (kimerülés)?
   - a.) 1 S-kategória ugrás = 1 KT
   - b1.) 1 gyógyítás = 1 KT
   - b2.) 1 gyógyítás Rizikó-dobás esetén = 2  KT
 - A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
-- A gyógyító/pap is kapjon KT-t gyógyításkor, így lesz súlya a dolognak. Az arányok a szféra szintjétől függjenek?
 - A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
 - meg kéne akadályozni, hogy így menjen a gyógyítás S4→S3, S3→S2, S2→S1
   - csak akkor lehet újra gyógyítani ha az "átalakult" KT-k eltűntek. Ez egyfajta átnemesítés, amíg ez a mágia munkál a páciensben, addig nem lehet újra gyógyítani KIVÉVE ha Aura vs Aura ellenpróbát tesz a Gyógyító1 és Gyógyító2
