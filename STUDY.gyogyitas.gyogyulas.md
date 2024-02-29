@@ -63,17 +63,14 @@ Módosítók:
 ## (Világi) Gyógyítás képzettség (Átfogó)
 
 - gyógyulás sebességének gyorsítása
+  - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapeset: `1 ÉP`/nap)
+- Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (ÉP → KT), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
+  - 9. szinttől tudja elkezdeni
+  - S kategória gyógyítás próba nehézségei: mint a papi gyógyításnál `+9`.
+- csonkolást tud gyógyitani (próba: 21), de heg marad és csak ha megvan a végtag, visszanöveszteni nem tud.
 - Kultúrkörhöz kötött (kuruzslók, stb).
-- A Nem lehet hatékonyabb a papi gyógyításnál
-- csonkolást tud gyógyitani, de heg marad és csak ha megvan a végtag, visszanöveszteni nem tud.
-- tudjon egyáltalán kézrátételt? Vagy inkább csak 9. szinttől és gyengébben, mint a pap.
+- ⭕egyes szintekhez rendelt **biztos tudás** képességek megállapítása⭕
 
-
-Számok:
-
-- egyes szintekhez rendelt **biztos tudás** képességek
-- egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapból `1 ÉP`/nap)
-- Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (javasasszonyok, gyógyítók behozása), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
 
 <br />
 
