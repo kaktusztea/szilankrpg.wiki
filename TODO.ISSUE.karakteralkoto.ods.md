@@ -1,7 +1,10 @@
 ## Karakteralkotó ODS file
 
 ---
-Bónusz oszlop: ne számoljon KP-t!! (??)
+### Bónusz oszlop képzettségeknél
+
+→ ne számoljon KP-t (??)\
+→ Vajon miért lett így megcsinálva...?
 
 ---
 Fegyverek: komment mező (pl Kétkezes kardnál sem jó a komment.)
