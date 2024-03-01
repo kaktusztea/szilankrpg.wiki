@@ -34,7 +34,7 @@ Lélek
 
 
 Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
-- Illúzió:  [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md), Hangmágia, Szagmágia   (elvont jelleg)
+- Illúzió:  [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md), Hangmágia (Csendmágia is) , Szagmágia   (elvont jelleg)
 - Természeti jelenségek: vihar, stb.  (anyagi jelleg)
 
 
@@ -82,55 +82,3 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - áldás
 - megkötés / titkos alkímia
 - szimpatikus mágia   (vagy inkább Metamágia alá??)
-
-<br />
-<br />
-
----
----
-## Archív
-
-Az összes létező mágiaiskola egy helyre gyűjtése - Tradíciók szerint NEM csoportosítva.
-
-A papi mágia nem képezi részét.
-
----
-
-- [Metamágia](./STUDY.magia.metamagia)
-<br />
-
-- [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
-- Természetes anyagok mágiája  //  Titkos Alkímia?? (CX)
-- Ideamágia (CX)
-<br />
-
-- Asztrálmágia
-- Mentálmágia
-<br />
-
-- [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md)
-- Dalmágia
-- Hangmágia (+ Csendmágia included)
-<br />
-
-- Időmágia
-- Térmágia
-- Nekromancia (CX Szellemtanból + Magus Boszmesterből, Mozaikmágiából)
-- Drágakőmágia
-<br />
-
-- Szellemtan (Idézés, Űzés. A Theurgia, Goécia rész: papi mágiába) (CX)
-- Természeti mágia (természeti erőket befolyásoló. Szellemtannal átfedés?)
-<br />
-
-- Lélekmágia (CX, nagyon high-level, átfedés: Ráolvasás, Átkok)
-  - Ráolvasás (átfedés: Lélekmágia?)
-  - Átkok (átfedés: Lélekmágia?)
-- Jelmágia (rúnák)
-- Maszkmágia
-- Bábúmágia (esetleg egybe a maszkmágiával)
-<br />
-
-- Rituális mágia
-- Ceremoniális mágiák (?)
-- Demonológia (lásd: Misztikus képzettségek)
