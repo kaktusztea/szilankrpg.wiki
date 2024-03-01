@@ -21,52 +21,50 @@ Mágia szféra
 
 Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
-- természetes anyagok mágiája: ideamágia is ide tartozik
+- Természetes anyagok mágiája: Tdeamágia (CX) is ide tartozik
 
 
 Lélek
-- asztrál
+- Asztrál
   - ide tartoznak pl. az átkok (sorsjellegű, jellemtorzítás)
   - asztrál-átoklevétel (magasmágus nem tudja ezeket pl)
-- mentál
+- Mentál
   - mentál-átkok
   - mentál-átoklevétel
 
 
 Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
 - Illúzió:  [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md), Hangmágia, Szagmágia   (elvont jelleg)
-- természeti jelenségek: vihar, stb.  (anyagi jelleg)
+- Természeti jelenségek: vihar, stb.  (anyagi jelleg)
 
 
 Téridő szféra
-- időmágia
-- térmágia
+- Időmágia
+- Térmágia
 
 
 Életerő szféra (élet-halál)
-- gyógyítás
-  - rontáslevétel
-- nekromancia
-  - rontás (betegség) 
-
+- Gyógyítás
+  - rontáslevétel is ide tartozik
+- Nekromancia
+  - rontás (betegség) is ide tartozik
 
 
 Idézés szféra
-- belső síkok lényei
+- Belső síkok lényeinek idézése
   - elementálok
   - ember lelkek / lelkekbol lehasadt szellemek
   - természeti szellemek
-- külső síkok lényei
+- Külső síkok lényeinek idézése
   - Demonológia
   - Theurgia
   - Goécia
-  - Isteni síkra távozott lelkek (feketemágia)
-
+  - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
 
 
 Sors szféra
-- érzékelés: jövendőmondás  /múltbatekintés
-- befolyásolás: lélekmágia (véletlenmágia) (CX)
+- Érzékelés: jövendőmondás / múltbatekintés
+- Befolyásolás: Lélekmágia (véletlenmágia) (CX)
 
 ---
 ### Módszerek
