@@ -45,7 +45,7 @@ Lélek
 Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
 - Illúzió: elvont jelleg
   - [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md)/Árnyékmágia
-  - Hangmágia/Csendmágia
+  - Hangmágia/[Csendmágia](https://github.com/kaktusztea/km100/wiki/RAW.magia#csendm%C3%A1gia)
   - Szagmágia
 - Természeti jelenségek: anyagi jelleg
   - időjárásbefolyásolás
@@ -97,7 +97,7 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - [fókuszok, emitterek](RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
 - dalmágia
 - drágakőmágia
-- rituális mágia
+- rituális/tánc mágia
 - jelmágia/rúnamágia
 - bábúmágia
 - gyertyamágia
