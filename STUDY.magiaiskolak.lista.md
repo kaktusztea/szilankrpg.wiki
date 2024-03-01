@@ -21,6 +21,8 @@ Mágia szféra
 
 Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
+  - Őselem idézése
+  - ...
 - Természetes anyagok mágiája
   - Ideamágia (CX)
   - ⭕ Méregmágia  ❓vagy Nekromancia❓
@@ -42,7 +44,7 @@ Lélek
 
 Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
 - Illúzió: elvont jelleg
-  - [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md)
+  - [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md)/Árnyékmágia
   - Hangmágia/Csendmágia
   - Szagmágia
 - Természeti jelenségek: anyagi jelleg
@@ -68,7 +70,7 @@ Téridő szféra
 
 - Nekromancia
   - rontás (betegség) is ide tartozik
-
+  - ⭕Méregmágia  ❓vagy Természetes anyagok mágiája❓
 
 Idézés szféra
 - Belső síkok lényeinek idézése
@@ -79,6 +81,7 @@ Idézés szféra
   - Demonológia
   - Theurgia
   - Goécia
+  - ⭕[Szeráfok, szerafisták](https://github.com/kaktusztea/km100/wiki/RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
   - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
 
 
@@ -91,11 +94,13 @@ Sors szféra
 
 A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 
+- [fókuszok, emitterek](RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
 - dalmágia
 - drágakőmágia
 - rituális mágia
-- jelmágia
+- jelmágia/rúnamágia
 - bábúmágia
+- gyertyamágia
 - maszkmágia
 - ceremoniális mágiák
 - átokmágia
