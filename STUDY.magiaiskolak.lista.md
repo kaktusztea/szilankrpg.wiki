@@ -1,3 +1,95 @@
+### Tradíciók
+
+Minden tradíció alá 2 lista:
+- milyen iskolák részhalmazai tartoznak alá
+- milyen módszereket tud használni
+
+---
+### Ősi nyelvek
+
+Annyi van, ahány mágiaiskola.
+
+---
+### Szférák
+
+Minden szféra alá 2 mágiaiskola tartozik.
+
+Mágia szféra
+- Metamágia
+- Mana
+
+
+Anyag szféra
+- elemi mágia
+- természetes anyagok mágiája: ideamágia is ide tartozik
+
+
+Lélek
+- asztrál
+  - ide tartoznak pl. az átkok (sorsjellegű, jellemtorzítás)
+  - asztrál-átoklevétel (magasmágus nem tudja ezeket pl)
+- mentál
+  - mentál-átkok
+  - mentál-átoklevétel
+
+
+Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
+- Illúzió:  fénymágia, hangmágia, szagmágia   (elvont jelleg)
+- természeti jelenségek: vihar, stb.  (anyagi jelleg)
+
+
+Téridő szféra
+- időmágia
+- térmágia
+
+
+Életerő szféra (élet-halál)
+- gyógyítás
+  - rontáslevétel
+- nekromancia
+  - rontás (betegség) 
+
+
+
+Idézés szféra
+- belső síkok lényei
+  - elementálok
+  - ember lelkek / lelkekbol lehasadt szellemek
+  - természeti szellemek
+- külső síkok lényei
+  - Demonológia
+  - Theurgia
+  - Goécia
+  - Isteni síkra távozott lelkek (feketemágia)
+
+
+
+Sors szféra
+- érzékelés: jövendőmondás  /múltbatekintés
+- befolyásolás: lélekmágia (véletlenmágia) (CX)
+
+---
+### Módszerek
+
+A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
+
+- dalmágia
+- drágakőmágia
+- rituális mágia
+- jelmágia
+- bábúmágia
+- maszkmágia
+- ceremoniális mágiák
+- átokmágia
+- áldás
+- megkötés / titkos alkímia
+- szimpatikus mágia   (vagy inkább Metamágia alá??)
+
+
+---
+---
+## Archív
+
 Az összes létező mágiaiskola egy helyre gyűjtése - Tradíciók szerint NEM csoportosítva.
 
 A papi mágia nem képezi részét.
