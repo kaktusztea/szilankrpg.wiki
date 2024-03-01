@@ -122,3 +122,18 @@ Ezeket "töltenénk fel" minden mágiaiskolában.
 - megszűntetés
 
 Az általános dolgok (rejtés, fürkészés, rákapcsolódás, időtartam, stb.) a metamágia alatt maradnának.
+
+---
+##  Biztos tudásnak is legyenek szintjei
+
+- anyagi komponenesek használatával már nem kell dobni
+- X szinttel később már nem kell anyagi konponenes sem.
+- Még x szinttel később már tisztán gondolattal is megy, nem kellenek varázsszavak.
+
+Ebbe a számításba a csak tisztán a képzettség számít bele, a tulajdonság nem. Így lehet hasznosabbá tenni magas szinten a gyenge varázslatokat. Itt nagymesterekről van szó, akik kezdő varázslatokat használnak.
+
+---
+## Komponensek
+
+- Hatalom Itala: biztos varázslatokhoz ez komponens, mindenképp meg kell inni előtte.\
+Amikor már rutinból is megy a varázslat, akkor már elhagyható, hogy ne kelljen nyakra-főre vedelni. (Az alkoholos változat az más tészta 😁 ) És nem is minden varázslatnál követelmény. Legyen a dolognak "esemény" jellege. Ne túl ritkán, de ne is túl sűrűn fogyasszák.
