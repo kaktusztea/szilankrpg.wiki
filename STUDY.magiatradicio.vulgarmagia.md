@@ -11,7 +11,7 @@ Legyenek jó-boszorkányok, javasasszonyok is.
 Ezek csak nyers ötletek, nincsenek beillesztve még a Mágiarendszer keretbe.
 
 - [Árnyékmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/arnyekmagia.md)
-- [Méregmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/meregmagia.mdd)
+- [Méregmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/meregmagia.md)
 - [Méregmágia szemita](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/meregmagia.szemita.md)
 - [Nekromancia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/nekromancia.md)
 - [Villámmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/villammagia.md)
