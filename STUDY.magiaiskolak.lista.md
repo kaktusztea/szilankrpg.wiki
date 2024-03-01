@@ -5,21 +5,21 @@ Minden tradíció alá 2 lista:
 - milyen módszereket tud használni
 
 ---
-### Ősi nyelvek
+## Ősi nyelvek
 
 Annyi van, ahány mágiaiskola.
 
 ---
-### Szférák
+## Szférák
 
 Minden szféra alá 2 mágiaiskola tartozik.
 
-Mágia szféra
+### Mágia szféra
 - [Metamágia](./STUDY.magia.metamagia)
 - Mana, ⭕Aura
 
 
-Anyag szféra
+### Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
   - Őselem idézése
   - ...
@@ -28,7 +28,7 @@ Anyag szféra
   - ⭕ Méregmágia  ❓vagy Nekromancia❓
 
 
-Lélek
+### Lélek
 - Asztrál
   - Hangulatmágia
   - Asztrális befolyás
@@ -36,13 +36,15 @@ Lélek
   - asztrál-átoklevétel (magasmágus nem tudja ezeket pl)
   - ⭕ Szexuálmágia
   - ⭕ Bájolások
-
 - Mentál
   - mentál-átkok
   - mentál-átoklevétel
 
 
-Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
+### Jelenségek szféra
+
+⭕CX Elemimágia formuláinak egy része ide jön⭕
+
 - Illúzió: elvont jelleg
   - [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md)/Árnyékmágia
   - Hangmágia/[Csendmágia](https://github.com/kaktusztea/km100/wiki/RAW.magia#csendm%C3%A1gia)
@@ -53,12 +55,12 @@ Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
   - ⭕Termékenységi Mágia  (vagy ❓Életerő-Gyógyítás❓)
 
 
-Téridő szféra
+### Téridő szféra
 - Időmágia
 - Térmágia
 
 
-Életerő szféra (élet-halál)
+### Életerő szféra (élet-halál)
 - Gyógyítás
   - Sebgyógyítás
   - Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
@@ -67,12 +69,11 @@ Téridő szféra
   - Fiatalítás
   - Lelki szenvedés enyhítése
   - Rontáslevétel
-
 - Nekromancia
   - rontás (betegség) is ide tartozik
   - ⭕Méregmágia  ❓vagy Természetes anyagok mágiája❓
 
-Idézés szféra
+### Idézés szféra
 - Belső síkok lényeinek idézése
   - elementálok
   - ember lelkek / lelkekbol lehasadt szellemek
@@ -85,12 +86,12 @@ Idézés szféra
   - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
 
 
-Sors szféra
+### Sors szféra
 - Érzékelés: jövendőmondás / múltbatekintés
 - Befolyásolás: Lélekmágia (véletlenmágia) (CX)
 
 ---
-### Módszerek
+## Módszerek
 
 A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 
