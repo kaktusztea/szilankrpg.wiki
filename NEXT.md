@@ -7,11 +7,6 @@
 "Ha a KT túlcsordul az S4 végén, akkor "felülről" (S1 felöl átalakítja a KT-kat ÉP-vé)."
 
 ---
-## Orvoslás képzettség
-
-- legyen újra Átlagos most hogy sokkal nehezebb vele gyógyítani?
-
----
 ## Lovaglás képzettség 
 
 A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) képzettség "próbák" szekciója alatt még Léglovaglás részek vannak!
