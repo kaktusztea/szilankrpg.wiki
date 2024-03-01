@@ -41,9 +41,10 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 <br/>
 
-- [Mágia - WORK](./STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)** • [Mágiaiskolák lista](STUDY.magiaiskolak.lista)
+- [Mágia - WORK](./STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)**
 - [Mágiaelmélet](./STUDY.magiaelmelet)
 - [Mágia - Alapszabályok](./STUDY.magia.alapszabalyok)
+- [Mágia - szférák, iskolák](STUDY.magia.szferak.iskolak)
 - [Mágia - Aura](./STUDY.magia.Aura)
 - [Mágia - Metamágia](./STUDY.magia.metamagia)
 - [Mágia - Fortélyok](./STUDY.magia.fortelyok)
