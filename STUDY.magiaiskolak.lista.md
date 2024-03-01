@@ -26,8 +26,12 @@ Anyag szféra
 
 Lélek
 - Asztrál
+  - Hangulatmágia
+  - Asztrális befolyás
   - ide tartoznak pl. az átkok (sorsjellegű, jellemtorzítás)
   - asztrál-átoklevétel (magasmágus nem tudja ezeket pl)
+
+
 - Mentál
   - mentál-átkok
   - mentál-átoklevétel
