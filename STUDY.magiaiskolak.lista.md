@@ -85,6 +85,8 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - megkötés / titkos alkímia
 - szimpatikus mágia   (vagy inkább Metamágia alá??)
 
+<br />
+<br />
 
 ---
 ---
