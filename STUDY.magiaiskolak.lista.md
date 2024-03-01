@@ -21,7 +21,9 @@ Mágia szféra
 
 Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
-- Természetes anyagok mágiája: Ideamágia (CX) is ide tartozik
+- Természetes anyagok mágiája
+  - Ideamágia (CX)
+  - Méregmágia  ❓vagy Nekromancia❓
 
 
 Lélek
@@ -30,7 +32,8 @@ Lélek
   - Asztrális befolyás
   - ide tartoznak pl. az átkok (sorsjellegű, jellemtorzítás)
   - asztrál-átoklevétel (magasmágus nem tudja ezeket pl)
-
+  - ⭕ Szexuálmágia
+  - ⭕ Bájolások
 
 - Mentál
   - mentál-átkok
@@ -38,8 +41,14 @@ Lélek
 
 
 Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
-- Illúzió:  [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md), Hangmágia (Csendmágia is) , Szagmágia   (elvont jelleg)
-- Természeti jelenségek: vihar, stb.  (anyagi jelleg)
+- Illúzió: elvont jelleg
+  - [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md)
+  - Hangmágia/Csendmágia
+  - Szagmágia
+- Természeti jelenségek: anyagi jelleg
+  - időjárásbefolyásolás
+  - villámmmágia
+  - ⭕Termékenységi Mágia  (vagy ❓Életerő-Gyógyítás❓)
 
 
 Téridő szféra
@@ -49,7 +58,14 @@ Téridő szféra
 
 Életerő szféra (élet-halál)
 - Gyógyítás
-  - rontáslevétel is ide tartozik
+  - Sebgyógyítás
+  - Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
+  - Betegségek gyógyítása
+  - Méregsemlegesítés
+  - Fiatalítás
+  - Lelki szenvedés enyhítése
+  - Rontáslevétel
+
 - Nekromancia
   - rontás (betegség) is ide tartozik
 
