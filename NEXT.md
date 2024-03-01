@@ -23,14 +23,12 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 - Próbák: méregérzékelés ⭕TODO⭕
   - Érzékenység-próba ?? Mi az alapeset?
   - Spec: szagtalan, stb.
-
-
----
-## Képzettség sablon
- 
-Összevonjuk ezt a két oszlopot?
-- Biztos tudás
-- Speciális (tanulható fortély, Bónusz-Háttér)
+- hány adagot tudjon kikeverni?
+  - Méreg szinttel ellentétesen arányos legyen. ⭕TODO: képlet
+- Ellenméreg: célszám a méreg szintje
+  - alkímia, élettan az azonosításhoz
+  - méregkeverés a kikeveréshez
+  - vajákosság az alapanyagokhoz
 
 
 ---
@@ -38,6 +36,7 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 
 → [STUDY](STUDY.gyogyitas.gyogyulas)
 
+Papi sebgyógyítás, világi Orvoslás.
 
 ---
 ## Mágia célzása
