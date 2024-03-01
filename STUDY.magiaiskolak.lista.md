@@ -90,6 +90,15 @@ Minden szféra alá 2 mágiaiskola tartozik.
 - Érzékelés: jövendőmondás / múltbatekintés
 - Befolyásolás: Lélekmágia (véletlenmágia) (CX)
 
+###  Titkos Szféra
+
+Ez a teremtés szférája. Csak az istenek rendelkeznek vele.
+
+- Élet Princípiumának a megteremtése
+- Lélekcsíra megteremtése
+
+<br />
+
 ---
 ## Módszerek
 
@@ -110,6 +119,9 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - átokmágia
 - szimpatikus mágia   (⭕vagy inkább Metamágia alá??)
 
+<br />
+
+
 ---
 ## Formula meta-kategóriák
 
@@ -123,6 +135,9 @@ Ezeket "töltenénk fel" minden mágiaiskolában.
 
 Az általános dolgok (rejtés, fürkészés, rákapcsolódás, időtartam, stb.) a metamágia alatt maradnának.
 
+<br />
+
+
 ---
 ##  Biztos tudásnak is legyenek szintjei
 
@@ -132,8 +147,21 @@ Az általános dolgok (rejtés, fürkészés, rákapcsolódás, időtartam, stb.
 
 Ebbe a számításba a csak tisztán a képzettség számít bele, a tulajdonság nem. Így lehet hasznosabbá tenni magas szinten a gyenge varázslatokat. Itt nagymesterekről van szó, akik kezdő varázslatokat használnak.
 
+<br />
+
+
 ---
 ## Komponensek
 
 - Hatalom Itala: biztos varázslatokhoz ez komponens, mindenképp meg kell inni előtte.\
 Amikor már rutinból is megy a varázslat, akkor már elhagyható, hogy ne kelljen nyakra-főre vedelni. (Az alkoholos változat az más tészta 😁 ) És nem is minden varázslatnál követelmény. Legyen a dolognak "esemény" jellege. Ne túl ritkán, de ne is túl sűrűn fogyasszák.
+
+<br />
+
+
+---
+## Papi mágia
+
+A papi varázslatok nem egy szférához tartoznak. Az istenek az ősmágiát használják mozaikokként, és azt küldik át.\
+Azaz például egy Nagy Áldás (vagy valami ilyesmi a neve), ami gyógyít is, meg harcértékeket is ad, az modjuk egy Lélek 8., Életerő 5. követelményű csoda.
+Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön teljesen máshogy egy varázslónál mint mondjuk egy boszorkánymesternél. Vagyis ne legyen ellentmondás mágia filozófiailag közöttük.
