@@ -23,7 +23,7 @@ Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
 - Természetes anyagok mágiája
   - Ideamágia (CX)
-  - Méregmágia  ❓vagy Nekromancia❓
+  - ⭕ Méregmágia  ❓vagy Nekromancia❓
 
 
 Lélek
