@@ -1,6 +1,6 @@
-### Tradíciók
+## Tradíciók
 
-Minden tradíció alá 2 lista:
+Minden tradíció alá 2 lista kell:
 - milyen iskolák részhalmazai tartoznak alá
 - milyen módszereket tud használni
 
