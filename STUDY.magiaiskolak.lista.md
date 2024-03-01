@@ -95,16 +95,17 @@ Minden szféra alá 2 mágiaiskola tartozik.
 
 A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 
+- ⭕formázás
+- megkötés / ⭕titkos alkímia?⭕
 - [fókuszok, emitterek](RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
 - dalmágia
 - drágakőmágia
 - rituális/tánc mágia
+- ceremoniális mágiák
 - jelmágia/rúnamágia
 - bábúmágia
-- gyertyamágia
 - maszkmágia
-- ceremoniális mágiák
-- átokmágia
+- gyertyamágia
 - áldás
-- megkötés / ⭕titkos alkímia?⭕
-- szimpatikus mágia   (vagy inkább Metamágia alá??)
+- átokmágia
+- szimpatikus mágia   (⭕vagy inkább Metamágia alá??)
