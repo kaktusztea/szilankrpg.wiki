@@ -15,12 +15,12 @@ Annyi van, ahány mágiaiskola.
 Minden szféra alá 2 mágiaiskola tartozik.
 
 Mágia szféra
-- Metamágia
+- [Metamágia](./STUDY.magia.metamagia)
 - Mana
 
 
 Anyag szféra
-- elemi mágia
+- [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
 - természetes anyagok mágiája: ideamágia is ide tartozik
 
 
@@ -34,7 +34,7 @@ Lélek
 
 
 Jelenségek szféra  - CX Elemimágia formuláinak egy része ide jön
-- Illúzió:  fénymágia, hangmágia, szagmágia   (elvont jelleg)
+- Illúzió:  [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md), Hangmágia, Szagmágia   (elvont jelleg)
 - természeti jelenségek: vihar, stb.  (anyagi jelleg)
 
 
