@@ -109,3 +109,16 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - áldás
 - átokmágia
 - szimpatikus mágia   (⭕vagy inkább Metamágia alá??)
+
+---
+## Formula meta-kategóriák
+
+Ezeket "töltenénk fel" minden mágiaiskolában.
+
+- detekciók
+- okozás
+- hangolás
+- védekezés
+- megszűntetés
+
+Az általános dolgok (rejtés, fürkészés, rákapcsolódás, időtartam, stb.) a metamágia alatt maradnának.
