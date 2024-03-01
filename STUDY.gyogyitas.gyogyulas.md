@@ -6,9 +6,11 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ---
 ---
-## Világi gyógyítás képzettség
+## Orvoslás képzettség
 
-→ [éles képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/vilagi_gyogyitas.md)
+Ez a világi gyógyítás.
+
+→ [éles képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md)
 
 ### TODO
 
