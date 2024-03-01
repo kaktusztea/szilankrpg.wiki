@@ -21,7 +21,7 @@ Mágia szféra
 
 Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
-- Természetes anyagok mágiája: Tdeamágia (CX) is ide tartozik
+- Természetes anyagok mágiája: Ideamágia (CX) is ide tartozik
 
 
 Lélek
