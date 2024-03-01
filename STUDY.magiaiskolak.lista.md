@@ -100,5 +100,5 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - ceremoniális mágiák
 - átokmágia
 - áldás
-- megkötés / titkos alkímia
+- megkötés / ⭕titkos alkímia?⭕
 - szimpatikus mágia   (vagy inkább Metamágia alá??)
