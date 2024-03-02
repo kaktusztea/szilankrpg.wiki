@@ -25,7 +25,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - ...
 - Természetes anyagok mágiája
   - Ideamágia (CX)
-  - ⭕ Méregmágia  ❓vagy Nekromancia❓
+  - ⭕ Méregmágia  ❓vagy Nekromancia alá❓
 
 
 ### Lélek
@@ -52,7 +52,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
 - Természeti jelenségek: anyagi jelleg
   - időjárásbefolyásolás
   - villámmmágia
-  - ⭕Termékenységi Mágia  (vagy ❓Életerő-Gyógyítás❓)
+  - ⭕Termékenységi Mágia  (vagy ❓Életerő-Gyógyítás alá❓)
 
 
 ### Téridő szféra
@@ -71,7 +71,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - Rontáslevétel
 - Nekromancia
   - rontás (betegség) is ide tartozik
-  - ⭕Méregmágia  ❓vagy Természetes anyagok mágiája❓
+  - ⭕Méregmágia  ❓vagy Természetes anyagok mágiája alá❓
 
 ### Idézés szféra
 - Belső síkok lényeinek idézése
