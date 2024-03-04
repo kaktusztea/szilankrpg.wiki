@@ -4,6 +4,15 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
 - [Papi mágia Gyógyítás szféra / Sebgyógyítás](STUDY.papimagia.szfera.gyogyitas#sebgy%C3%B3gy%C3%ADt%C3%A1s) (STUDY)
 - [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettség
 
+
+---
+## Papi gyógyítás
+
+- random nem sikerül
+- istennek nem tetsző alany, aura sötét foltokkal - nem sikerül
+
+
+
 ---
 ---
 ## [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettség
@@ -12,10 +21,14 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
   - "Betegségek kezelése"
   - próbák
 
+
+
 ### Általánosságok
 
 - Kultúrkörhöz kötött (kuruzslók, lápi javasasszony, stb).
 - ⭕egyes szintekhez rendelt **biztos tudás** képességek megállapítása⭕
+- saját energiát ad át - KT pontok
+- saját magát tudja gyógyítani?
 
 
 **Speciális** (⭕Ez nagyon táp, valahova máshova áttenni⭕):
