@@ -12,6 +12,11 @@
 A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) képzettség "próbák" szekciója alatt még Léglovaglás részek vannak!
 
 ---
+## Aura és Pszí hova menjen?
+
+Melyik Szféra/iskola alá?
+
+---
 ## Sebző taktika nem kell
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
@@ -23,7 +28,6 @@ A "Támadás erőből" szimplább, mint a **Sebző taktika** és fortély nélk�
 
 Én meghagynám az "Támadás erőből" fortélyt és a Pontra támadás manővert is.
 Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadással meg nincs értelme az Élettannak sem, mert a páncél véd.
-
 
 ---
 ## Méregkeverés
