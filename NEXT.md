@@ -16,6 +16,7 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
 - Van már [Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md#%EF%B8%8Fpontra-támadás) manőver
+  - ⭕A [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) most nem úgy működik, ahogy a "Pontra támadás"-nál említjük. ⭕Hozzáigazítani.
 
 A "Támadás erőből" szimplább, mint a **Sebző taktika** és fortély nélkül nem is megy. Viszont ott a lassabb, de erősebb csapás elve volt az elgondolás mögött, nem a pontra támadás.
 
