@@ -6,45 +6,21 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ---
 ---
-## Orvoslás képzettség
+## [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettség
 
-Ez a világi gyógyítás.
-
-→ [éles képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md)
-
-### TODO
-
-- Átfogó vagy legyen Átlagos? (most Átfogó)
-- Ez még hiányzik: "Betegségek kezelése"
-  - biztos tudás
+- Ez még hiányzik:
+  - "Betegségek kezelése"
   - próbák
 
----
 ### Általánosságok
 
-- gyógyulás sebességének gyorsítása
-  - egyes szintekhez rendelt gyógyulás gyorsító szorzók (alapeset: `1 ÉP`/nap)
-- Magas szinteken (`9+`) bejöhet a félmágikus ÉP gyógyítás kézrátétellel (ÉP → KT), ami a papi gyógyításhoz hasonlít, de ugyanazt a hatást csak sokkal magasabb szinten érheti el.
-  - `9.` szinttől tudja elkezdeni
-  - S kategória gyógyítás próba nehézségei: mint a papi gyógyításnál `+9`.
 - csonkolást tud gyógyitani (próba: 21), de heg marad és csak ha megvan a végtag, visszanöveszteni nem tud.
 - Kultúrkörhöz kötött (kuruzslók, stb).
 - ⭕egyes szintekhez rendelt **biztos tudás** képességek megállapítása⭕
 
-#### Biztos tudás, követelmények(?)
-
-- Novícius (3): Közepes seb (max 6 ÉP) vérzésének elállítása
-- Kismester (6): Gyógyulási sebesség szorzó: `x2`
-- Mester (9): Gyógyulási sebesség szorzó: ⭕`x3`, kézrátétellel képes gyógyítani. Nehézség: Papi gyógyítás próba +9
-- Nagymester (12): Gyógyulási sebesség szorzó: ⭕`x4`
-- Élő legenda (15): Gyógyulási sebesség szorzó: ⭕`x5`,
 
 **Speciális** (⭕Ez nagyon táp, valahova máshova áttenni⭕):
 - ⭕15. szint: képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](../043_karma_hatterek.md) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
-
-#### Próbák
-
-Kézrátételes gyógyítás Nehézsége: Papi gyógyítás próba +9 (ez csak akkor ha a papi gyógyítás próbás lesz)
 
 <br />
  
