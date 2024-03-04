@@ -1,8 +1,8 @@
 Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
-→ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
-
-→ STUDY: [Papi mágia Gyógyítás szféra / Sebgyógyítás](STUDY.papimagia.szfera.gyogyitas#sebgy%C3%B3gy%C3%ADt%C3%A1s)
+Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md)
+- [Papi mágia Gyógyítás szféra / Sebgyógyítás](STUDY.papimagia.szfera.gyogyitas#sebgy%C3%B3gy%C3%ADt%C3%A1s) (STUDY)
+- [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettség
 
 ---
 ---
@@ -14,8 +14,7 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 ### Általánosságok
 
-- csonkolást tud gyógyitani (próba: 21), de heg marad és csak ha megvan a végtag, visszanöveszteni nem tud.
-- Kultúrkörhöz kötött (kuruzslók, stb).
+- Kultúrkörhöz kötött (kuruzslók, lápi javasasszony, stb).
 - ⭕egyes szintekhez rendelt **biztos tudás** képességek megállapítása⭕
 
 
