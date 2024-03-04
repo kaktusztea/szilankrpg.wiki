@@ -30,14 +30,6 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
   - méregkeverés a kikeveréshez
   - vajákosság az alapanyagokhoz
 
-
----
-## Harcos elme
-
-→ [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#f%C3%A1jdalomt%C5%B1r%C3%A9s-harc-k%C3%B6zben)
-
-Jelenleg a Harcos elme a TÉ levonást is mérsékli. Szerintem ne, túl tápos.
-
 ---
 ## Mágia célzása
 
