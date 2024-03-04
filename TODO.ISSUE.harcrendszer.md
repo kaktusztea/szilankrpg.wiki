@@ -139,11 +139,6 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 [link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
 
 ---
-## Fájdalomtűrés harc közben
-
-- [Harcos elme fortély hatása](https://github.com/kaktusztea/km100/blob/master/md/061_eletero.md#f%C3%A1jdalomt%C5%B1r%C3%A9s-harc-k%C3%B6zben)
-
----
 ## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
 
 - [link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
