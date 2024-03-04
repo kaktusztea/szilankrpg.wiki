@@ -52,6 +52,10 @@ Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkr
 
 **Leírás**: xyz
 
+Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Tradíció megléte. Például:
+- [Amund tradíció](https://github.com/kaktusztea/km100/blob/master/md/054_02_amund_tradicio.md)
+- [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)
+
 <br />
 
 > Biztos tudás, követelmények
