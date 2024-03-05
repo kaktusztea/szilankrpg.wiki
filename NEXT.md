@@ -23,25 +23,6 @@ find . -type f -name "*.md" -print0 | xargs -0 sed -i '' -e 's/ISSUE.TODO/TODO.I
 
 A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) képzettség "próbák" szekciója alatt még Léglovaglás részek vannak!
 
-
----
-## Méregkeverés
-
-→ [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md) fejezet\
-→ [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md) képzettség
-
-- Legyen "Méregkeverés követelménye" (oszlop) az egyes tételeknek mint most, vagy ne?
-- méreg azonositása próba: Alkimia próba. Célszám: ???
-- Próbák: méregérzékelés ⭕TODO⭕
-  - Érzékenység-próba ?? Mi az alapeset?
-  - Spec: szagtalan, stb.
-- hány adagot tudjon kikeverni?
-  - Méreg szinttel ellentétesen arányos legyen. ⭕TODO: képlet
-- Ellenméreg: célszám a méreg szintje
-  - alkímia, élettan az azonosításhoz
-  - méregkeverés a kikeveréshez
-  - vajákosság az alapanyagokhoz
-
 ---
 ## Mágia todos, raw rendszerezni ezek alá
 
@@ -57,7 +38,6 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
-
 
 ---
 ## Halmazos képzettségek megszüntetése
