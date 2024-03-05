@@ -1,5 +1,13 @@
 # Következő lépések a fejlesztésben
 
+
+---
+## Cserélni a rossz linkeket
+
+```
+find . -type f -name "*.md" -print0 | xargs -0 sed -i '' -e 's/ISSUE.TODO/TODO.ISSUE/g'
+```
+
 ---
 ## Képzettséglista sync
 
