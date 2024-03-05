@@ -34,3 +34,15 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
+
+---
+### Pszí iskola
+
+Pszí iskola: szintje nem lehet alacsonyabb a Mágia tradíciónál
+- ez legyen?
+- papnál is legyen?
+
+---
+## Regényekből varázslók
+
+Szedjünk össze hangulatos mágiát használó regénybeli varázshasználókat. Ne csak az übermágusokat.
