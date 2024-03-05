@@ -17,7 +17,7 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 
 - Nem túl halálos az új rendszer (TE>=VÉ)?
 - hogy legyen? Mindig legyen VÉ csökk (mint most) vagy csak túldobott VÉ esetén? Ha az autóbbi, akkor pl. egy pajzsos embernek soha nem verik le a VÉ-jét.
-- sebző találatkor legyen kiskockás VÉ csökkentés **PLUSZ** az ÉB sebből jövő VÉ csökkentés?
+- sebző találatkor legyen kiskockás VÉ csökkentés **PLUSZ** az ÉP sebből jövő VÉ csökkentés?
   - Logikus lenne, hogy **mindkettő**, de lassít: kiskocka nézegetése, SP számolása, ÉP táblázat nézegetése
 
 ---
@@ -26,12 +26,6 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 
 (0; -10; -20; -30)
 → Ezekből lejön: (Önuralom + Fájdalomtűrés)
-
----
-
-### 1 HM/CM = 5 KP
-
-Jó ez az érték, vagy legyen inkább 4 KP?
 
 ---
 
