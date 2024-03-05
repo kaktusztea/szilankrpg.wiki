@@ -1,11 +1,14 @@
 # Agóra - átbeszélendők személyesen
 
 ---
-## Szférák, Mágiaiskolák
+## Szférák, Mágiaiskolák, Pszí
 
 - [Új formula-csoportok](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) megjelölve ⭕ jellel. Átbeszélni, hogy jók -e úgy.
 - Aura és Pszí melyik Szféra/iskola alá menjen?
 - A Pszí iskola szerintem maradjon külön - ne kelljen hozzá Tradíció, csak a [Pszí alkalmazás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/pszi_alkalmazas.md) fortély.
+- Pszí iskola szintje nem lehet alacsonyabb a Mágia tradíciónál
+  - ez legyen? (jelenleg így van)
+  - papnál is legyen?
 
 ---
 ## Sebző taktika nem kell
@@ -55,12 +58,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
----
-### Pszí iskola
-
-Pszí iskola: szintje nem lehet alacsonyabb a Mágia tradíciónál
-- ez legyen?
-- papnál is legyen?
 
 ---
 ## Regényekből varázslók
