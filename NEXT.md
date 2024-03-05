@@ -1,11 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Képzettséglista sync
-
-→ [021_kepzettseglista.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) frissítése, szinkronba hozása az aktuális képzettség .md állományokkal
-
----
 ## Sebesüléshez kiegészítés
 
 "Ha a KT túlcsordul az S4 végén, akkor "felülről" (S1 felöl átalakítja a KT-kat ÉP-vé)."
