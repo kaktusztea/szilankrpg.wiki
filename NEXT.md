@@ -1,5 +1,9 @@
 # Következő lépések a fejlesztésben
 
+---
+## Képzettséglista sync
+
+→ [021_kepzettseglista.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) frissítése, szinkronba hozása az aktuális képzettség .md állományokkal
 
 ---
 ## Sebesüléshez kiegészítés
@@ -48,6 +52,17 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - vajákosság az alapanyagokhoz
 
 ---
+## Mágia todos, raw rendszerezni ezek alá
+
+- Mágiaelmélet
+- Mágia alapszabályai
+- Aura
+- Mágia fortélyok
+- Mágia Tradíciók dolgai
+- Mágiaiskolák dolgai
+- Általános mágia ötletek
+
+---
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
@@ -59,50 +74,20 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 - [KÉ táblázat](https://github.com/kaktusztea/km100/blob/master/md/062_02_ke_te_ve_ce.md#kezdem%C3%A9nyez%C5%91-%C3%A9rt%C3%A9k) ✅
 - [Kezdeményezés a Harc menete során](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se) ✅
 
-
 ---
 ## Varázslások száma körönként - Rizikó varázslatnál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma-k%C3%B6r%C3%B6nk%C3%A9nt---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
-
 
 ---
 ## Halmazos képzettségek megszüntetése
 
 → [Link](TODO.ISSUE.kepzettsegek#halmazos-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
-
----
-##
-
-→ [021_kepzettseglist.md](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) frissítése, szinkronba hozása az aktuális képzettség .md állományokkal
-
----
-##  Teszt karakterek
-
-- méregkeverő késdobáló
-- kyr pusztitó
-- magas szintű gyógyitó boszorkány (mágia nélkül)
-- boszorkány
-
-
 ---
 ## Karakteralkotás manual step-by-step.
 
 Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-
-
----
-## Mágia todos, raw rendszerezni
-
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai
-- Mágiaiskolák dolgai
-- Általános mágia ötletek
-
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
@@ -120,21 +105,6 @@ Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás
 ## Metamágia formuláinak kidolgozása
 
 → [link](STUDY.magia.metamagia)
-
-
----
-## Gyógyítás Primer képzettség legyen
-
-Beírni, karakteralkotót is hozzáigazítani.
-
-A harci és mágikus/misztikus képzettségeken túl még ezek tartoznak a Primer képzettségek alá:
-- Észlelés
-- Összpontosítás
-- Fájdalomtűrés
-- Akrobatika
-- Lopakodás/Rejtőzés
-
-Kommentet link ezekhez az első sorba.
 
 ---
 ## Fortély tápkategóriák
