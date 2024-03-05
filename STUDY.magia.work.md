@@ -5,6 +5,29 @@ Első: Magasmágia - anyagmágia
 - Grimoire: Ideamágia, Természetes Anyagok mágiája
 - Ars Magícát is átolvasni hozzá
 
+## Defensis meditáció (CX)
+
+- Az új mágia [szféra/iskola](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) struktúrába?
+- Lehet, hogy ezeket mágikus fortélyba tenném ki.
+
+Formulák
+- defensor aura
+- aurapajzsok (mágiaiskolánként)
+- auravár
+- auraörvény
+
+
+## Mágikus jelenségek és az Aura
+
+### Légiesség
+- Aurapróba
+- Könnyűtől nehézig: sétálni; futni;  felvenni egy tárgyat;  átmenni egy ajtón, sebezni;  lebegni;  suhanni;  átmenni falon;  repülni;  átcsúszni padlón, menyezeten
+- Harc légies ellenféllel: Aura-ellenpróba
+  - `Aura+k10  vs  Légiesség ereje + k10`
+
+<br />
+
+---
 ## Vegyes mágia ötletek  - RAW alá?
 
 ### Erősség és Komplexitás próbák
