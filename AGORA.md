@@ -1,4 +1,4 @@
-# Átbeszélni személyesen
+# Agóra - átbeszélendők személyesen
 
 ---
 ## Aura és Pszí hova menjen?
