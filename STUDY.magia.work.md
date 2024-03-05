@@ -7,8 +7,6 @@ Első: Magasmágia - anyagmágia
 - Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
   - szétbontani, az új [szféra/iskola](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) struktúrába illeszteni.
 
-Szétbontani, betolni az új modellbe
-
 ---
 ## Defensis meditáció (CX)
 
@@ -21,7 +19,7 @@ Formulák
 - auravár
 - auraörvény
 
-
+---
 ## Mágikus jelenségek és az Aura
 
 ### Légiesség
