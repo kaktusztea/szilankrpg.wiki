@@ -3,9 +3,9 @@
 ---
 ## Szférák, Mágiaiskolák
 
-- [Új formula-csoportok](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak)
+- [Új formula-csoportok](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) megjelölve ⭕ jellel. Átbeszélni, hogy jók -e úgy.
 - Aura és Pszí melyik Szféra/iskola alá menjen?
-- A Pszí iskola maradjon külön - ne kelljen hozzá Tradíció, csak a Pszí használat fortély
+- A Pszí iskola maradjon külön - ne kelljen hozzá Tradíció, csak a [Pszí alkalmazás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/pszi_alkalmazas.md) fortély.
 
 ---
 ## Sebző taktika nem kell
