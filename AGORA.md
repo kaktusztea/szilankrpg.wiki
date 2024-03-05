@@ -1,9 +1,11 @@
 # Agóra - átbeszélendők személyesen
 
 ---
-## Aura és Pszí hova menjen?
+## Szférák, Mágiaiskolák
 
-Melyik Szféra/iskola alá?
+- [Új formula-csoportok](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak)
+- Aura és Pszí melyik Szféra/iskola alá menjen?
+- A Pszí iskola maradjon külön - ne kelljen hozzá Tradíció, csak a Pszí használat fortély
 
 ---
 ## Sebző taktika nem kell
