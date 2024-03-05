@@ -37,6 +37,13 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 → [Link](TODO.ISSUE.kepzettsegek#halmazos-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
 ---
+## Manőverek
+
+Átnézni őket, ami hiányos befejezni. Nyitott problémák:
+
+→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
+
+---
 ## Karakteralkotás manual step-by-step.
 
 Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
