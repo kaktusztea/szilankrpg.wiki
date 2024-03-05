@@ -4,7 +4,12 @@ Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, 
 Első: Magasmágia - anyagmágia
 - Grimoire: Ideamágia, Természetes Anyagok mágiája
 - Ars Magícát is átolvasni hozzá
+- Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
+  - szétbontani, az új [szféra/iskola](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) struktúrába illeszteni.
 
+Szétbontani, betolni az új modellbe
+
+---
 ## Defensis meditáció (CX)
 
 - Az új mágia [szféra/iskola](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) struktúrába?
