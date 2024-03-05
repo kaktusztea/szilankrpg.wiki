@@ -76,6 +76,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 <br/>
 
 - [Varázstárgyak](./STUDY.varazstargyak)
+- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
 <br/>
 
