@@ -19,6 +19,24 @@ A "Támadás erőből" szimplább, mint a **Sebző taktika** és fortély nélk�
 Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadással meg nincs értelme az Élettannak sem, mert a páncél véd.
 
 ---
+## Méregkeverés
+
+→ [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md) fejezet\
+→ [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/meregkeveres.md) képzettség
+
+- Legyen "Méregkeverés követelménye" (oszlop) az egyes tételeknek mint most, vagy ne?
+- méreg azonositása próba: Alkimia próba. Célszám: ???
+- Próbák: méregérzékelés ⭕TODO⭕
+  - Érzékenység-próba ?? Mi az alapeset?
+  - Spec: szagtalan, stb.
+- hány adagot tudjon kikeverni?
+  - Méreg szinttel ellentétesen arányos legyen. ⭕TODO: képlet
+- Ellenméreg: célszám a méreg szintje
+  - alkímia, élettan az azonosításhoz
+  - méregkeverés a kikeveréshez
+  - vajákosság az alapanyagokhoz
+
+---
 ## Varázslás Kezdeményezése
 
 - [Kezdeményezés varázsláskor - Harcos vs Varázshasználó](STUDY.magia.alapszabalyok#kezdem%C3%A9nyez%C3%A9s-var%C3%A1zsl%C3%A1skor---harcos-vs-var%C3%A1zshaszn%C3%A1l%C3%B3) - out-of-range, Rizikó varázsláskor ⭕
