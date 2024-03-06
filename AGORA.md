@@ -8,7 +8,7 @@
 
 B:
 - legyen Primer képzettség
-- Mentálmágia: `9.`szinttől, Komplexitás: `szint/3`
+- Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint/3` értékűnek számít
 - Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
 - `+1`: és akkor még ott van az Od/Ősmágia, ami iszonyú durva egy sima képzettséghez képest. Mágikus fortélyba tenném:
 - **Ősmágia használata**
@@ -20,7 +20,7 @@ B:
 
 M:
 - legyen Szekunder
-- azonnal adjon mentálmágiát, Komplexitás: `szint/3`
+- azonnal adjon mentálmágiát, Komplexitás, Erősségpróbánál: `szint/3` értékűnek számít
 - Így `1.`Tsz-en is fel lehet venni, akár `9.`szinten is → `3`-as komplexitású formulákat tudhat
 
 
