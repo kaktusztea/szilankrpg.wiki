@@ -10,6 +10,13 @@ B:
 - legyen Primer képzettség
 - Mentálmágia: `9.`szinttől, Komplexitás: `szint/3`
 - Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
+- `+1`: és akkor még ott van az Od/Ősmágia, ami iszonyú durva egy sima képzettséghez képest. Mágikus fortélyba tenném:
+- **Ősmágia használata**
+  - 1.fok: Korcs nyelv (Köv: Ősi nyelv ismerete - `6.`szint)
+  - 2.fok: Szolga nyelv (Köv: Ősi nyelv ismerete - `9`.szint)
+  - 3.fok: Nemes nyelv (Köv: Ősi nyelv ismerete - `12`.szint)
+  - 4.fok: Titkos nyelv (Köv: Ősi nyelv ismerete - `15`.szint)
+  - 5.fok: Kornya nyelv (?) (Köv: Ősi nyelv ismerete - `15`.szint)
 
 M:
 - legyen Szekunder
