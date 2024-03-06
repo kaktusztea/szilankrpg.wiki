@@ -1,5 +1,22 @@
 # Agóra - átbeszélendők személyesen
 
+
+---
+## Ősi nyelv ismerete képzettség
+
+→ [STUDY oldal](STUDY.osi.nyelv.ismerete)
+
+B:
+- legyen Primer képzettség
+- Mentálmágia: `9.`szinttől, Komplexitás: `szint/3`
+- Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
+
+M:
+- legyen Szekunder
+- azonnal adjon mentálmágiát, Komplexitás: `szint/3`
+- Így `1.`Tsz-en is fel lehet venni, akár `9.`szinten is → `3`-as komplexitású formulákat tudhat
+
+
 ---
 ## Szférák, Mágiaiskolák, Pszí
 
