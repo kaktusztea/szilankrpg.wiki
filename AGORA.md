@@ -4,7 +4,7 @@
 ---
 ## Ősi nyelv ismerete képzettség
 
-→ [STUDY oldal](STUDY.osi.nyelv.ismerete)
+→ [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
 
 B:
 - legyen Primer képzettség
