@@ -6,6 +6,11 @@
 "Ha a KT túlcsordul az S4 végén, akkor "felülről" (S1 felöl átalakítja a KT-kat ÉP-vé)."
 
 ---
+## Képzettségekhez jelölő
+
+Unicode karaktert találni annak jelölésére, hogy az adott képzettséget többször is fel lehet venni.
+
+---
 ## Lovaglás képzettség 
 
 A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) képzettség "próbák" szekciója alatt még Léglovaglás részek vannak!
