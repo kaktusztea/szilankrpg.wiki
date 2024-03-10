@@ -1,5 +1,24 @@
 # Következő lépések a fejlesztésben
 
+## Hosszútávú terv
+- `1.` Képzettségek kidolgozása egyenként
+  - Követelmények (legyenek Tulajdonságok és enyhék)
+  - Biztos tudás
+  - Próbák
+  - Bónusz hátterek
+- `2.` Hiányos fortélyok befejezése 🔺 jelölővel
+- `3.` Harcrendszer [maradék problémáinak](TODO.ISSUE.harcrendszer) kivasalása
+- `4.` Manőverek befejezése (nincs már sok)
+- `5.` Fegyverek hiányzó értékeinek kidolgozása
+
+
+Mágia
+- `1.` Mágiarendszer szférák, iskolák (arkánumok) véglegesítése
+- `2.` Mágia célzás, kezdeményezés, Rizikó-dobás véglegesítése
+- `3.` Legalább 1 arkánum kidolgozása tesztelés céljából
+
+
+---
 ---
 ## Képzettségekhez jelölő
 
