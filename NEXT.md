@@ -5,11 +5,6 @@
 
 Unicode karaktert találni annak jelölésére, hogy az adott képzettséget többször is fel lehet venni.
 
----
-### NJK karlap
-- TÉ levonások S kategóriáknál
-- több képzettség és manőver hely?
-
 
 ---
 ## Lovaglás képzettség 
