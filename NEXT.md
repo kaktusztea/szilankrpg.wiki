@@ -9,15 +9,14 @@
 - `2.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
   - [Fortély táp-kategóriák](#fort%C3%A9ly-t%C3%A1pkateg%C3%B3ri%C3%A1k) meghatározása
-- `3.` [Harcrendszer](TODO.ISSUE.harcrendszer) maradék problémáinak kivasalása
-- `4.` [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs már sok)
-- `5.` [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása
-
-
-Mágia
-- `1.` Mágiarendszer szférák, iskolák (arkánumok) véglegesítése
-- `2.` Mágia célzás, kezdeményezés, Rizikó-dobás véglegesítése
-- `3.` Legalább 1 arkánum kidolgozása tesztelés céljából
+- `3.` Harcrendszer
+  - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása
+  - [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs már sok)
+  - [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása
+- `4` Mágia
+  - [Mágiarendszer szférák, iskolák (arkánumok)](STUDY.magia.szferak.iskolak) véglegesítése
+  - Mágia célzás, kezdeményezés, Rizikó-dobás véglegesítése
+  - Legalább 1 arkánum kidolgozása tesztelés céljából
 
 <br />
 
