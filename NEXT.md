@@ -11,6 +11,12 @@
 Unicode karaktert találni annak jelölésére, hogy az adott képzettséget többször is fel lehet venni.
 
 ---
+### NJK karlap
+- TÉ levonások S kategóriáknál
+- több képzettség és manőver hely?
+
+
+---
 ## Lovaglás képzettség 
 
 A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) képzettség "próbák" szekciója alatt még Léglovaglás részek vannak!
