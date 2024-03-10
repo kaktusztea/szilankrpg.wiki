@@ -10,7 +10,7 @@
   - hiányos fortélyok befejezése (🔺 jelölővel)
   - [Fortély táp-kategóriák](#fort%C3%A9ly-t%C3%A1pkateg%C3%B3ri%C3%A1k) meghatározása
 - `3.` Harcrendszer
-  - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása
+  - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
   - [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs már sok)
   - [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása
 - `4` Mágia
