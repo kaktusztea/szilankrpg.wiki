@@ -6,8 +6,10 @@
   - Biztos tudás
   - Próbák
   - Bónusz hátterek
-- `2.` Hiányos [fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md) befejezése 🔺 jelölővel
-- `3.` Harcrendszer [maradék problémáinak](TODO.ISSUE.harcrendszer) kivasalása
+- `2.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
+  - hiányos fortélyok befejezése (🔺 jelölővel)
+  - [Fortély táp-kategóriák](#fort%C3%A9ly-t%C3%A1pkateg%C3%B3ri%C3%A1k) meghatározása
+- `3.` [Harcrendszer](TODO.ISSUE.harcrendszer) maradék problémáinak kivasalása
 - `4.` [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs már sok)
 - `5.` [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása
 
