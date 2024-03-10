@@ -1,7 +1,15 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
 
+## Térmágia
 
+Mágiacsapdák
+- pl. Teleportálás eltérítése épületen belül (jelmágiával (rúnák) / tegumentum)
+- elteleportálna a varázsló, de az épület börtöncellájába kerül, mert a tércsapda elkapja
+- épületek mágikus védelmeire kéne egy "framework"
+  - defensor aura mintájára arkánumonként?
+
+---
 ## Varázsló vs Harcos harci helyzet
 
 - Varázsló reakciója, kezdeményezése (fel tudja-e vonni a pajzsot pl. a dobótőr előtt)
