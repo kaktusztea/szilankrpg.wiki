@@ -33,7 +33,7 @@ Aura = 4 x 3 = 12
 🔆 Az Aura a mágikus akarat és a Mágiaellenállás is (Asztrál, Mentál, Fizikai)
 
 ---
-## Aurafejlesztés - Biztos tudás
+## Aurafejlesztés képzettség - Biztos tudás
 
 - 4: Szellemkéz kiterjesztés
 - 7: Zóna kiterjesztés
