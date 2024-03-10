@@ -17,6 +17,7 @@ Mágia
 - `2.` Mágia célzás, kezdeményezés, Rizikó-dobás véglegesítése
 - `3.` Legalább 1 arkánum kidolgozása tesztelés céljából
 
+<br />
 
 ---
 ---
