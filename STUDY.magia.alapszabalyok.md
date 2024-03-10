@@ -237,7 +237,7 @@ A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslato
 - Rizikó varázslatok: minusz KÉ (?)
 - ⭕Bálint: 10 méteren belül alap KÉ vs KÉ, azon kívül +1 KÉ / méter a varázslónak
 
-
+---
 ### Varázslások száma körönként - Rizikó varázslatnál
 
 - Rizikót max 1x?
