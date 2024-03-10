@@ -3,91 +3,56 @@
 ```diff
 - Codex Grimoire elolvasása előtte
 - Egységesíteni a Mágiaelmélet STUDY-val!
+- Aurafejlesztés: Átlagos vagy Átfogó legyen?
+- Aura képletbe betenni egy Tulajdonságot is..? Lehet h úgy túl nagy lesz a szórás, varázslók nagyobb előnyben.
 ```
 
-## MODELL-A
+## Aura értéke, jellemzői
+Mindenki rendelkezik Aurával, a tapasztalati szint emelkedésével ez automatikusan nő.
+
+Ugyanakkor lehetséges - védelmi, vagy mágikus célokból - ezt magától a fejleszteni. Ez az **Aurafejlesztés** (Átfogó) képzettség.
+
 ```
 Aura = szint  x  (3 + Aurafejlesztés képzettség)
-
-Aurafejlesztés: Átlagos vagy Átfogó legyen?
 ```
 
-A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek magas szinten azért rendelkezzenek számottető Mágiaellenállással.
+A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek magas szinten azért rendelkezzenek számottevő Mágiaellenállással.
 
->⚡ Példa: egy 5. Szintü karakter, Aurafejlesztés: 6.szint\
->  Aura = 5 x (3+6) = 45
+### ⚡ Példa-1
+Egy `5.` Szintü karakter, Aurafejlesztés: `6.szint`
+```
+  Aura = 5 x (3+6) = 45
+```
 
->⚡ Példa: egy 4. Szintü karakter, Aurafejlesztés nélkül (tapasztalt, átlagos NJK)\
-> Aura = 4 x 3 = 12
+### ⚡ Példa-2
+Egy `4.` Szintü karakter, Aurafejlesztés nélkül (tapasztalt, átlagos NJK)
+```
+Aura = 4 x 3 = 12
+```
 
 🔆 Az Aura a mágikus akarat és a Mágiaellenállás is (Asztrál, Mentál, Fizikai)
 
-**Aurafejlesztés** képzettség milyen bónuszokat adjon kiemelt szinteken?
+---
+## Aurafejlesztés - Biztos tudás
+
 - 4: Szellemkéz kiterjesztés
 - 7: Zóna kiterjesztés
 - ??: Aurarejtés/hamisítás
 - stb. ez már a Metamágia teritóriuma
 
-### Mágikus tárgyak készítése
-- Auramegkötés: bele kell kötnöm az Aurámból
-- Max. az Aurafejlesztés szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
-- szimpatikus viszonyba kerülsz velük
+---
+## Aura, mint mágikus akarat
+
+Varázsláskor ennek ereje feszül szembe az áldozat Aurájával.
 
 ---
-## MODELL-B
-
-Aura = Szint x (3 + Mágiaiskolák szintjeinek összege)?
-- Összpontosítás képzettség is bejátsszon??
-
-### Aura mint mágiaellenállás
+## Aura mint mágiaellenállás
 
 Egységes mágiaellenállást határoz meg. Nem külön asztrál/mentál pajzs. A/M sík azért van persze, de az Aura mindhárom síkon véd (asztrál/mentál/fizikai)
 
 Olyan lenne, mint a statikus pajzs, de nem kell építgetni, viszont változhat hangulatok, események hatására is (? csak kis mértékben ?)
 
 Akár csak bizonyos hatásokkal szemben gyengébb/erősebb lehet, stb.
-
----
----
-## Pszi fortély megmaradjon (?)
-Aura:
-- **képzettség** külön + (szint x 3??)
-- Tradíciósok Átlagosként fejleszthetik, mások Átfogóként (?)
-- Ez a mágikus akarat és Mágiaellenállás is. 
-- Mivel képzettség (ebben a modellben), ezért alacsony szám és intervallum (1-15). Mivel dobjunk rá? Tulajdonság beszámítson?
-
----
-
-## TODO: Átnézni a Codex Grimoire-t
- - Aura, mágikus akarat, ME
- - Mágiaiskolák
- - Hogyan integrálható km100-ba?
-
-## Tegumentum
-
-Épületek Aurája! Legyen.
-
----
-
-## Mana pontot vegyünk vagy Aurát?
-- Külső Erő, Belső Erő
-- Papok? (külső erős?)
-
----
-
-## Aurára ható és nem aurára ható varázslatok
-
-(Gyulladj meg (aurára ható, az véd is), rálövök (nem aurára ható))
-→ Aurára ható: tovább tart varázsolni
-
----
-
-## Fizikai ellenállás átalakítással szemben
-
-Fizikai ellenállásba mi számítson bele és számítson-e a pszí-pajzs / Aura?
-
----
-## Mágiaellenállás
 
 A Mágiaellenállás nem statikus, körülménytől függően változhat:
 - Meglepődés / Harc / Érzelmi sokk / másra koncentrálás közben ideiglenesen csökkenhet a Mágiaellenállás, mivel egy időben nehezebb védekezni a fizikai és a felsőbb síkokon. Esetleg **Összpontosítás** próba, hogy csökken-e, vagy nem.
@@ -99,9 +64,46 @@ A Mágiaellenállás nem statikus, körülménytől függően változhat:
 Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiák ellen alacsonyabb legyen az AME, hiszen a hatást ne csak úgy tekintsük, mint valami ami "be akar jutni", hanem, hogy mennyire elfogadható az számunkra.\
 Vagy legyen alacsonyabb a manaigény?? (Ez kicsit Codexes... de nekem tetszik)
 
-<br />
+---
+## Fizikai ellenállás átalakítással szemben
+
+Fizikai ellenállásba mi számítson bele az Aurán kívül? Edzettség szorzata...?
 
 ---
+## Aurára ható és nem aurára ható varázslatok
+
+(Gyulladj meg (aurára ható, az véd is), rálövök (nem aurára ható))
+→ Aurára ható: tovább tart varázsolni
+
+---
+## Tegumentum
+
+Épületek Aurája! Legyen.
+
+
+---
+## Fizikai hatás távoli létrehozása ⭕Ezt inkább a varázsláshoz⭕
+
+Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, hogy hatékonyabb/ésszerűbb, mi értelme lenne távolról „rálőni” az áldozatra - mint ahogy azt "kéne" :)?
+
+**Megoldás**: minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
+
+
+---
+### Mágikus tárgyak készítése ⭕Ezt inkább a varázsláshoz⭕
+- Auramegkötés: bele kell kötnöm az Aurámból
+- Max. az Aurafejlesztés szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
+- szimpatikus viszonyba kerülsz velük
+
+
+<br />
+
+
+
+---
+---
+# ARCHÍV
+
 ## Varázslat Akarata
 ```diff
 -- Elavult, de ötlet lehet benne
@@ -128,8 +130,3 @@ Hogy ennek mi értelme van?
 Tehát (ez nagyon fontos!): a mágiaellenállásban a pszi pajzsok dominánsabbak lennének, de finomítana a T.SZ. 
 Szerintem a fentiek jól ötvözik a Codex Aura szerű rendszerének előnyét és a pszi-pajzsos világot (kiküszöbölve a Codex „nem tudom erősíteni” problémáját).
 
-## Fizikai hatás távoli létrehozása
-
-Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, hogy hatékonyabb/ésszerűbb, mi értelme lenne távolról „rálőni” az áldozatra - mint ahogy azt "kéne" :)?
-
-**Megoldás**: minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
