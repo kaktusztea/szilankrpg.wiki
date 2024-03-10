@@ -64,6 +64,8 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - alkímia, élettan az azonosításhoz
   - méregkeverés a kikeveréshez
   - vajákosság az alapanyagokhoz
+- légméreg
+  - újabb módosító: szabad téren is hat ha nincs nagy szél (nagyobb adag): +??⭕
 
 ---
 ## Varázslás Kezdeményezése
