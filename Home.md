@@ -11,7 +11,7 @@
 
 - [Képzettségek](./TODO.ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.ISSUE.fortelyok)
 
-- [Harcrendszer](./TODO.ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./TODO.ISSUE.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.ISSUE.vertek.pancelok)⛔
+- [Harcrendszer](./TODO.ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./TODO.ISSUE.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.ISSUE.vertek.pancelok)
 
 - [Tradíciók](./TODO.ISSUE.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./TODO.ISSUE.magia)⛔&nbsp; - &nbsp; [Pszí](./TODO.ISSUE.pszi)⛔&nbsp; - &nbsp; [Slan](./TODO.ISSUE.slan)⛔
 
