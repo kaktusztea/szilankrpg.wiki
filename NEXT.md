@@ -27,7 +27,7 @@
 
 Unicode karaktert találni annak jelölésére, hogy az adott képzettséget többször is fel lehet venni.
 
-❎ 🔷
+🔁 ⏫ ❎ 🔷
 
 ---
 ## Halmazos képzettségek megszüntetése
