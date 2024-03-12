@@ -23,13 +23,6 @@
 
 ---
 ---
-## Képzettségekhez jelölő
-
-Unicode karaktert találni annak jelölésére, hogy az adott képzettséget többször is fel lehet venni.
-
-🔁 ⏫ ❎ 🔷
-
----
 ## Halmazos képzettségek megszüntetése
 
 → [Link](TODO.ISSUE.kepzettsegek#halmazos-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
