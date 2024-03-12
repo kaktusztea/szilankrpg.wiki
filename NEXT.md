@@ -1,7 +1,6 @@
 # Következő lépések a fejlesztésben
 
-
-<br />
+→ [Hosszútávú terv](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
 ---
