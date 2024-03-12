@@ -1,23 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Hosszútávú terv
-- `1.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) kidolgozása egyenként
-  - Követelmények (legyenek Tulajdonságok és enyhék)
-  - Biztos tudás
-  - Próbák
-  - Bónusz hátterek
-- `2.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
-  - hiányos fortélyok befejezése (🔺 jelölővel)
-  - [Fortély táp-kategóriák](#fort%C3%A9ly-t%C3%A1pkateg%C3%B3ri%C3%A1k) meghatározása
-- `3.` Harcrendszer
-  - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
-  - [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs sok)
-  - [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása
-  - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése, [Pajzsok](STUDY.pajzsok.pajzshasznalat) értékeinek véglegesítése
-- `4` Mágia
-  - [Mágiarendszer szférák, iskolák (arkánumok)](STUDY.magia.szferak.iskolak) véglegesítése
-  - Mágia célzás, kezdeményezés, Rizikó-dobás véglegesítése
-  - Legalább 1 arkánum kidolgozása tesztelés céljából
 
 <br />
 
@@ -103,3 +85,24 @@ https://drive.google.com/file/d/1NSchdyNRE-7L-ujmJ-r7JuDkqsgNQIJP/view?usp=shari
 
 ### Principia Apocrypha
 https://drive.google.com/file/d/1aMYKImjTJYW9fgu_xzeuagBDxsI59eFM/view?usp=sharing
+
+---
+---
+## Hosszútávú terv
+- `1.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) kidolgozása egyenként
+  - Követelmények (legyenek Tulajdonságok és enyhék)
+  - Biztos tudás
+  - Próbák
+  - Bónusz hátterek
+- `2.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
+  - hiányos fortélyok befejezése (🔺 jelölővel)
+  - [Fortély táp-kategóriák](#fort%C3%A9ly-t%C3%A1pkateg%C3%B3ri%C3%A1k) meghatározása
+- `3.` Harcrendszer
+  - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
+  - [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs sok)
+  - [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása
+  - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése, [Pajzsok](STUDY.pajzsok.pajzshasznalat) értékeinek véglegesítése
+- `4` Mágia
+  - [Mágiarendszer szférák, iskolák (arkánumok)](STUDY.magia.szferak.iskolak) véglegesítése
+  - Mágia célzás, kezdeményezés, Rizikó-dobás véglegesítése
+  - Legalább 1 arkánum kidolgozása tesztelés céljából
