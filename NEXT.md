@@ -51,9 +51,9 @@ Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás
 ---
 ## Fortély tápkategóriák
 
-- [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. ([STUDY: Táp kategóriák](STUDY.Fortelyok.Tap.kategoriai))
-- Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
-- [STUDY: Fortélyok táp-kategóriái](./STUDY.Fortelyok.Tap.kategoriai)
+- [STUDY: Fortélyok táp-kategóriái](STUDY.Fortelyok.Tap.kategoriai)
+- [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
+
 
 ---
 ## nem encode-olt anchor linkek (in-document)
