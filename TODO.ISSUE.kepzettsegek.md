@@ -23,11 +23,9 @@ Szüntessük meg őket.
 Ha megvagyunk, ezt törölni a [010_karakteralkotas.md](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md)-ből:\
 "Egy Átlagos, vagy Specializáció képzettség legfeljebb 3-al lehet magasabb, mint az őt magába foglaló Átfogó, vagy Átlagos képzettség. Ha nincs fölé tartozó képzettség (pl. Nyelvismeret esetén), akkor természetesen nincs felső korlát."
 
-Vallásismeret
-- Vallásismeret (adott hitvilág)
-
 Irodalom
 - Irodalom ismeret (adott régió)
+- Legyen Átlagos és Bónusz-Háttérként ingyenes kultúrköröket lehet felvenni.
 
 Hadászat
 - Taktika
