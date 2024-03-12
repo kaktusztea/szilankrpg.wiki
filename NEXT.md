@@ -35,6 +35,11 @@ Unicode karaktert találni annak jelölésére, hogy az adott képzettséget tö
 A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lovaglas.md) képzettség "próbák" szekciója alatt még Léglovaglás részek vannak!
 
 ---
+## Halmazos képzettségek megszüntetése
+
+→ [Link](TODO.ISSUE.kepzettsegek#halmazos-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
+
+---
 ## Mágia todos, raw rendszerezni ezek alá
 
 - Mágiaelmélet
@@ -49,11 +54,6 @@ A [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/lo
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
-
----
-## Halmazos képzettségek megszüntetése
-
-→ [Link](TODO.ISSUE.kepzettsegek#halmazos-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
 
 ---
 ## Manőverek
