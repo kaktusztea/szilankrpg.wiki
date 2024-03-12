@@ -1,21 +1,6 @@
 # TODO
 
 ---
-## Végigmenni az összes képzettségen
-
-Kidolgozni őket.
-
----
-##  Képzettség szint bónuszok fixen
-
-9, 12, 15 szinteken jöjjenek. Beírni. 
-
----
-## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
-
-- [Link](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
-
----
 ## Halmazos képzettségek listája
 
 Szüntessük meg őket.
@@ -31,6 +16,20 @@ Hadászat
 - Taktika
 - Stratégia
 
+---
+## Végigmenni az összes képzettségen
+
+Kidolgozni őket.
+
+---
+##  Képzettség szint bónuszok fixen
+
+9, 12, 15 szinteken jöjjenek. Beírni. 
+
+---
+## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
+
+- [Link](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
 
 ---
 
