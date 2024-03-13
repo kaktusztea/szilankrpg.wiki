@@ -129,7 +129,7 @@ Halottbeszéltetés (testbe visszaidézve könnyebb)
 ## Elemi mágia kitörés
 
 - Távolság plusz szegmenseket ad hozzá
-- Erősség plusz szegmenseket ad hozzá ÉS sz elemtől függő mellékhatásokat. Pl. nagy tűzkitörés: több idő és látványosan szivárognak tűzszálak a varázslótól abba a pontba.
+- Erősség plusz szegmenseket ad hozzá ÉS az elemtől függő mellékhatásokat. Pl. nagy tűzkitörés: több idő és látványosan szivárognak tűzszálak a varázslótól abba a pontba.
 
 ---
 ## Teleport
