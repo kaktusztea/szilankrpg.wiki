@@ -3,11 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
-## Halmazos képzettségek megszüntetése
-
-→ [Link](TODO.ISSUE.kepzettsegek#halmazos-k%C3%A9pzetts%C3%A9gek-list%C3%A1ja)
-
----
 ## Karakteralkotó
 
 A Spec/Könnyű képzettségek szekció átalakítása.
