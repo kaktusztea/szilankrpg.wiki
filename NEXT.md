@@ -3,15 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
-## Karakteralkotó
-
-A Spec/Könnyű képzettségek szekció átalakítása.
-
-- Történelemismeret - spec. kezelése: eddig könnyű/spec volt, most **Átlagos** lett. 
-- Vallásismeret - spec. kezelése: eddig könnyű/spec volt, most **Átlagos** lett. 
-- Irodalom:  - spec. kezelése: eddig könnyű/spec volt, most **Könnyű** lett. 
-
----
 ## Mágia todos, raw rendszerezni ezek alá
 
 - Mágiaelmélet
