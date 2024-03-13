@@ -1,18 +1,6 @@
 # TODO
 
 ---
-## Halmazos képzettségek listája
-
-Szüntessük meg őket.
-
-Ha megvagyunk, ezt törölni a [010_karakteralkotas.md](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md)-ből:\
-"Egy Átlagos, vagy Specializáció képzettség legfeljebb 3-al lehet magasabb, mint az őt magába foglaló Átfogó, vagy Átlagos képzettség. Ha nincs fölé tartozó képzettség (pl. Nyelvismeret esetén), akkor természetesen nincs felső korlát."
-
-Hadászat
-- Taktika
-- Stratégia
-
----
 ## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
