@@ -110,9 +110,9 @@ Erő megnöveléséhez medvekarom, stb.
 
 Pl. egy elégetett levél helyreállítása hamuból.
 
-• Komponensek
-• helyszín: ahol tönkretették (pl. elégetés)
-• személy, aki tönkretette
+- Komponensek
+- helyszín: ahol tönkretették (pl. elégetés)
+- személy, aki tönkretette
 
 ---
 
