@@ -16,7 +16,12 @@
 
 ## Ellenfél páncéljának hatása belharci Manőverekre
 
-Például Kéztörés. Nehezítsen.
+Nehezítsen.
+
+Például
+- Kéztörés
+- Nyaktörés
+
 
 <br />
 
