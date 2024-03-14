@@ -1,5 +1,7 @@
 # TODO
 
+→ [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md)
+
 ## Minden manővnél meghatározni
 
 - A Végrehajtás követelményét
