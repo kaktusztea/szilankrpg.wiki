@@ -6,8 +6,10 @@
 
 → [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
 
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
+
 B:
-- legyen Primer képzettség
+- legyen Primer képzettség (mágikus hatása van és táp)
 - Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint/3` értékűnek számít
 - Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
 - `+1`: és akkor még ott van az Od/Ősmágia, ami iszonyú durva egy sima képzettséghez képest. Mágikus fortélyba tenném:
@@ -20,7 +22,7 @@ B:
 
 M:
 - legyen Szekunder
-- azonnal adjon mentálmágiát, Komplexitás, Erősségpróbánál: `szint/3` értékűnek számít
+- azonnal adjon Mentálmágiát, amelynél Komplexitás-próbánál és Erősség-próbánál: `szint/3` értékűnek számít
 - Így `1.`Tsz-en is fel lehet venni, akár `9.`szinten is → `3`-as komplexitású formulákat tudhat
 
 
