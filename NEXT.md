@@ -3,6 +3,19 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
+## Manőverek
+
+Átnézni őket, ami hiányos befejezni. Nyitott problémák:
+
+→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
+→ Az ingame segédletbe beírni őket
+
+---
+## Fortélyokon végigmenni
+
+https://github.com/kaktusztea/km100/blob/master/md/033_altalanos_fortelyok.md
+
+---
 ## Mágia todos, raw rendszerezni ezek alá
 
 - Mágiaelmélet
@@ -18,13 +31,6 @@
 
 → [befejezni, beírni](STUDY.magia.celzasa)
 
----
-## Manőverek
-
-Átnézni őket, ami hiányos befejezni. Nyitott problémák:
-
-→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
-→ Az ingame segédletbe beírni őket
 
 ---
 ## Karakteralkotás manual step-by-step.
