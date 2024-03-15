@@ -11,9 +11,9 @@
 → Az ingame segédletbe beírni őket
 
 ---
-## Fortélyokon végigmenni
+## Általános fortélyokon végigmenni
 
-https://github.com/kaktusztea/km100/blob/master/md/033_altalanos_fortelyok.md
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/033_altalanos_fortelyok.md)
 
 ---
 ## Mágia todos, raw rendszerezni ezek alá
