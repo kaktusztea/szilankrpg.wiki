@@ -2,6 +2,12 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
+
+---
+## Fegyverek harcértékeit véglegesíteni
+
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+
 ---
 ## Manőverek
 
