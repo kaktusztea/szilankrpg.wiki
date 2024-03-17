@@ -10,6 +10,12 @@
 - kígyókardnál
 
 ---
+## Szálfegyveres közrefogása
+
+Szálfegyverest ha közrefogják z 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
+
+
+---
 ## Primer KP limit tesztelése
 
 KP Alap + (Szint x (KP/Szint + Szint))   - hibás képlet!! Nem exponenciális, minden KP-t megkap.
