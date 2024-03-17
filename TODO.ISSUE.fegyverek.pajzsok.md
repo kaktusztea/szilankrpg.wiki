@@ -1,28 +1,34 @@
 # TODO
 
-##### Fegyverek minősége
+## Fegyverek minősége
 
- 
 | Fegyverek minősége | Módosítók   |
 | :---: | :---                     |
 | +1-es | KÉ,TÉ,VÉ:+5, SP:+1       |
 | -1-es |-5 KÉ, TÉ, VÉ, -1 sebzés  |
 | -2-es |-10 KÉ,TÉ, VÉ, -3 sebzés? |
 
-
 → Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
+
+---
+## Fegyverméretek, szálfegyverek
+
+Elnevezések:
+- rövid:         0,3 méterig
+- 0,5 penge: 0,4 - 0,7 méter
+- 1  penge:   0,8 méter
+
+Pengehosszok
+- kard:        0,75 - 0,9 méter   (0,8 méter)  - 1 penge, HI: 1 penge
+- alabárd:   1,8   - 2,5 méter  (2,1 méter)   - 2,5 penge, HI: 3 penge
+- lándzsa:   1,8   - 3,5 méter  (2,6 méter)  - 3 penge, HI: 4 penge
+- pika:          4   -   7,0 méter  (5,5 méter)  - 7 penge, HI: 8 penge
 
 ---
 ## Közelharcos fegyverek meghatározása
 
 → 0,5 pengénél rövidebb fegyverek? Ez jó így?
 
----
-
-### Jatagán
-Márk észrevétele:  a Jatagán 0,5 pengés.
-
-jatagán =/= handzsár
 
 ---
 ### Garott használat
