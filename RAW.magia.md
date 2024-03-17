@@ -1,6 +1,11 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
 
+## Mágiaérzékelés
+
+Hova tartozik, mi a menete? Metamágia formula? Aurafejlesztés próba?
+
+
 ## Térmágia
 
 Mágiacsapdák
