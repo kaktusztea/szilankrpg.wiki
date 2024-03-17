@@ -2,19 +2,22 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
-
-
 ---
 Primer KP limit tesztelése
 
 KP Alap + (Szint x (KP/Szint + Szint))   - hibás képlet!! Nem exponenciális, minden KP-t megkap.
 - nehéz képletbe foglalni
 
-
 ---
 ## Fegyverek harcértékeit véglegesíteni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+
+---
+## Karakteralkotó
+- Akrobatika beszámítása / nem beszámítása jelenjen meg külön
+- Rövid íj: Erőbónusz max: `+2`
+- Hosszú íj: Erőbónusz max: `+3`
 
 ---
 ## Manőverek
