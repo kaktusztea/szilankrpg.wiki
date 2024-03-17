@@ -1,5 +1,11 @@
 # Agóra - átbeszélendők személyesen
 
+---
+## Zenélés
+
+Adott hangszercsoporta.
+
+Legyen Könnyű? 🙂
 
 ---
 ## Ősi nyelv ismerete képzettség
