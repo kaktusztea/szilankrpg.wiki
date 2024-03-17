@@ -3,7 +3,14 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
-Primer KP limit tesztelése
+## Fegyverek - KF: frissíteni a definíciót
+- van ahol még kell: "Tradíció: fejvadász: 6.szint"
+- fejvadász kardnál
+- lagossnál
+- kígyókardnál
+
+---
+## Primer KP limit tesztelése
 
 KP Alap + (Szint x (KP/Szint + Szint))   - hibás képlet!! Nem exponenciális, minden KP-t megkap.
 - nehéz képletbe foglalni
