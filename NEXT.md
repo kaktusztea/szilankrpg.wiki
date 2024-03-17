@@ -4,10 +4,16 @@
 
 ---
 ## Fegyverek - KF: frissíteni a definíciót
-- van ahol még kell: "Tradíció: fejvadász: 6.szint"
-- fejvadász kardnál
-- lagossnál
-- kígyókardnál
+
+Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
+
+Érintett fegyverek:
+- fejvadász kard
+- pugoss
+- lagoss
+- sequor
+- mara sequor
+- kígyókard
 
 ---
 ## Szálfegyveres közrefogása
