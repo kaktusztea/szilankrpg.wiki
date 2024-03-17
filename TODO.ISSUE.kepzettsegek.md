@@ -6,6 +6,13 @@
 Kidolgozni őket.
 
 ---
+## Egyensúlyozás, kötéltánc
+
+- Ügyességpróba?
+- Mászás képzettségpróba?
+- Akrobatika besegít?
+
+---
 ##  Képzettség szint bónuszok fixen
 
 9, 12, 15 szinteken jöjjenek. Beírni. 
