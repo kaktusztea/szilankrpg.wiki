@@ -17,6 +17,11 @@
 → Az ingame segédletbe beírni őket
 
 ---
+## Lista Tulajdonságokról
+
+Melyik milyen bónuszt ad.
+
+---
 ## Általános fortélyokon végigmenni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/033_altalanos_fortelyok.md)
