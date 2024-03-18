@@ -26,6 +26,7 @@ Szálfegyverest ha közrefogják z 1 pengével kisebb fegyverű ellenfelek, akko
 
 KP Alap + (Szint x (KP/Szint + Szint))   - hibás képlet!! Nem exponenciális, minden KP-t megkap.
 - nehéz képletbe foglalni
+- minden szinten kapja meg pluszban az adott szint értékét?
 
 ---
 ## Fegyverek harcértékeit véglegesíteni
