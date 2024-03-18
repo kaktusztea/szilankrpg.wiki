@@ -1,3 +1,3 @@
 ## Karakteralkotó ODS file
 
--
+\-
