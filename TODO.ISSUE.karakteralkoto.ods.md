@@ -1,13 +1,6 @@
 ## Karakteralkotó ODS file
 
 ---
-### Nyelvismeret
-
-- Most: Saját nyelv: `+9`, Közös: `6`
-- Erre: Elsődleges nyelv:  `+9`, Másodlagos nyelv: `6`
-  - az egyiknek kötelezően a Közösnek kell legyen (?)
-
----
 ### Fortélyok választása
 
 Mehetnének legördülő menübe (külön harci, mágikus, meg egyéb)
