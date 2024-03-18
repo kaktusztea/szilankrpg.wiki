@@ -29,15 +29,19 @@ KP Alap + (Szint x (KP/Szint + Szint))   - hibás képlet!! Nem exponenciális, 
 - minden szinten kapja meg pluszban az adott szint értékét?
 
 ---
+## Íjak erőbónuszai
+
+- Rövid íj: Erőbónusz max: `+2`
+- Hosszú íj: Erőbónusz max: `+3`
+
+Beírni
+- éles anyag fegyverek fejezetbe
+- karakteralkotó fegyvertáblázat megjegyzés mezőbe
+
+---
 ## Fegyverek harcértékeit véglegesíteni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
-
----
-## Karakteralkotó
-- Akrobatika beszámítása / nem beszámítása jelenjen meg külön
-- Rövid íj: Erőbónusz max: `+2`
-- Hosszú íj: Erőbónusz max: `+3`
 
 ---
 ## Manőverek
