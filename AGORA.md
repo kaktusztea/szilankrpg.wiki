@@ -8,41 +8,6 @@ Adott hangszercsoporta.
 Legyen Könnyű? 🙂
 
 ---
-## Ősi nyelv ismerete képzettség
-
-→ [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
-
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
-
-B:
-- legyen Primer képzettség (mágikus hatása van és táp)
-- Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint/3` értékűnek számít
-- Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
-- `+1`: és akkor még ott van az Od/Ősmágia, ami iszonyú durva egy sima képzettséghez képest. Mágikus fortélyba tenném:
-- **Ősmágia használata**
-  - 1.fok: Korcs nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `6.`szint)
-  - 2.fok: Szolga nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `9`.szint)
-  - 3.fok: Nemes nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `12`.szint)
-  - 4.fok: Titkos nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `15`.szint)
-  - 5.fok: Kornya nyelv (?) (Köv: Ősi faj, Ősi nyelv ismerete - `15`.szint)
-
-M:
-- legyen Szekunder
-- azonnal adjon Mentálmágiát, amelynél Komplexitás-próbánál és Erősség-próbánál: `szint/3` értékűnek számít
-- Így `1.`Tsz-en is fel lehet venni, akár `9.`szinten is → `3`-as komplexitású formulákat tudhat
-
-
----
-## Szférák, Mágiaiskolák, Pszí
-
-- [Új formula-csoportok](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) megjelölve ⭕ jellel. Átbeszélni, hogy jók -e úgy.
-- Aura és Pszí melyik Szféra/iskola alá menjen?
-- A Pszí iskola szerintem maradjon külön - ne kelljen hozzá Tradíció, csak a [Pszí alkalmazás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/pszi_alkalmazas.md) fortély.
-- Pszí iskola szintje nem lehet alacsonyabb a Mágia tradíciónál
-  - ez legyen? (jelenleg így van)
-  - papnál is legyen?
-
----
 ## Sebző taktika nem kell
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
@@ -74,6 +39,40 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - vajákosság az alapanyagokhoz
 - légméreg
   - újabb módosító: szabad téren is hat ha nincs nagy szél (nagyobb adag): +??⭕
+
+---
+## Ősi nyelv ismerete képzettség
+
+→ [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
+
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
+
+B:
+- legyen Primer képzettség (mágikus hatása van és táp)
+- Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint/3` értékűnek számít
+- Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
+- `+1`: és akkor még ott van az Od/Ősmágia, ami iszonyú durva egy sima képzettséghez képest. Mágikus fortélyba tenném:
+- **Ősmágia használata**
+  - 1.fok: Korcs nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `6.`szint)
+  - 2.fok: Szolga nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `9`.szint)
+  - 3.fok: Nemes nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `12`.szint)
+  - 4.fok: Titkos nyelv (Köv: Ősi faj, Ősi nyelv ismerete - `15`.szint)
+  - 5.fok: Kornya nyelv (?) (Köv: Ősi faj, Ősi nyelv ismerete - `15`.szint)
+
+M:
+- legyen Szekunder
+- azonnal adjon Mentálmágiát, amelynél Komplexitás-próbánál és Erősség-próbánál: `szint/3` értékűnek számít
+- Így `1.`Tsz-en is fel lehet venni, akár `9.`szinten is → `3`-as komplexitású formulákat tudhat
+
+---
+## Szférák, Mágiaiskolák, Pszí
+
+- [Új formula-csoportok](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) megjelölve ⭕ jellel. Átbeszélni, hogy jók -e úgy.
+- Aura és Pszí melyik Szféra/iskola alá menjen?
+- A Pszí iskola szerintem maradjon külön - ne kelljen hozzá Tradíció, csak a [Pszí alkalmazás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/pszi_alkalmazas.md) fortély.
+- Pszí iskola szintje nem lehet alacsonyabb a Mágia tradíciónál
+  - ez legyen? (jelenleg így van)
+  - papnál is legyen?
 
 ---
 ## Varázslás Kezdeményezése
