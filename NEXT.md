@@ -3,6 +3,18 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
+## KP/Szint, Primer KP limit tesztelése
+
+Ez most a legfontosabb.
+
+Alacsony szinten túl sok a KP, magas szinten kevés (ha 15. szint a max)
+
+KP Alap + (Szint x (KP/Szint + Szint))   - hibás képlet!! Nem exponenciális, minden KP-t megkap.
+- nehéz képletbe foglalni
+- minden szinten kapja meg pluszban az adott szint értékét?
+
+
+---
 ## Fegyverek - KF: frissíteni a definíciót
 
 Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
@@ -19,14 +31,6 @@ Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
 ## Szálfegyveres közrefogása
 
 Szálfegyverest ha közrefogják z 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
-
-
----
-## Primer KP limit tesztelése
-
-KP Alap + (Szint x (KP/Szint + Szint))   - hibás képlet!! Nem exponenciális, minden KP-t megkap.
-- nehéz képletbe foglalni
-- minden szinten kapja meg pluszban az adott szint értékét?
 
 ---
 ## Íjak erőbónuszai
