@@ -49,9 +49,9 @@ Beírni
 Melyik milyen bónuszt ad.
 
 ---
-## Általános fortélyokon végigmenni
+## Harci fortélyokon végigmenni
 
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/033_altalanos_fortelyok.md)
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)
 
 ---
 ## Mágia todos, raw rendszerezni ezek alá
