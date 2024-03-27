@@ -9,6 +9,14 @@ https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
 
 Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
 
+
+---
+## Tradíciók vs Faj Tradíciók
+
+Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
+
+→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/km100/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
+
 ---
 ## Fajok érzékei
 
