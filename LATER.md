@@ -2,7 +2,8 @@
 
 
 ## km20 teszt
-- Kipróbálni egy új branch-en.
+- k100 helyett k20 dobás harcnál
+- Kipróbálni egy új branch-en
 - Mínusz 80 esetleg 100 VÉ?
 - Mf: leoszt 3-mal (nem 5-tel)!
 - Támadás: k20
