@@ -1,5 +1,14 @@
 # Later
 
+
+## km20 teszt
+- Kipróbálni egy új branch-en.
+- Mínusz 80 esetleg 100 VÉ?
+- Mf: leoszt 3-mal (nem 5-tel)!
+- Támadás: k20
+- VÉ csökk??
+
+---
 ## nem encode-olt anchor linkek (in-document)
 
 - python script: [ekezet_encode.py](https://github.com/kaktusztea/km100/blob/master/code/ekezet_encode.py)
