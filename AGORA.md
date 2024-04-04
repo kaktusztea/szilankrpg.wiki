@@ -1,6 +1,18 @@
 # Agóra - átbeszélendők személyesen
 
 ---
+## Páncéldobás
+
+`k10`-el, vagy `k100`-zal dobjuk és legyen jobban lebontva, legyen részletesebb (felkar-alkar, lábszár-comb külön)?
+
+Jelenleg `k10`-el kell és a matematikai modell is erre van kitalálva.
+
+#### Nehézségek
+A modell `10% / vérttag` esetre lett kitalálva (ez az MGT számítást érinti). Felezni kéne a számokat, de túl kicsik, hogy ne legyen tört.\
+→ [link](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md#vért-kidolgozottsága-csatolt-elemek-száma)
+
+
+---
 ## Zenélés
 
 Adott hangszercsoporta.
