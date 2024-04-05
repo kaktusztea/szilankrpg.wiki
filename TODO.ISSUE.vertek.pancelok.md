@@ -16,6 +16,8 @@
   - data/konstansok.yaml
   - data/skeletons/vertezet.yaml
   - md/fortelyok.harci/vertviselet.md
+- Energia SFÉ
+ - Villám ellen a fém páncélok a CÉ dobást könnyítik (magukhoz vonzzák a villámot)
 
 ---
 ## Kutatott anyagok
