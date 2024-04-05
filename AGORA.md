@@ -1,16 +1,9 @@
 # Agóra - átbeszélendők személyesen
 
----
-## Páncéldobás
+## Belharc bónusz, Mf bónusz
+Legyen nagyobb? `TÉ/VÉ: +5/+5`... ?
 
-`k10`-el, vagy `k100`-zal dobjuk és legyen jobban lebontva, legyen részletesebb (felkar-alkar, lábszár-comb külön)?
-
-Jelenleg `k10`-el kell és a matematikai modell is erre van kitalálva.
-
-#### Nehézségek
-A modell `10% / vérttag` esetre lett kitalálva (ez az MGT számítást érinti). Felezni kéne a számokat, de túl kicsik, hogy ne legyen tört.\
-→ [link](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md#vért-kidolgozottsága-csatolt-elemek-száma)
-
+Tartsuk fejben, hogy `1 HM = 5KP` és a VÉ csökkentés is ott van.
 
 ---
 ## Zenélés
@@ -18,6 +11,24 @@ A modell `10% / vérttag` esetre lett kitalálva (ez az MGT számítást érinti
 Adott hangszercsoporta.
 
 Legyen Könnyű? 🙂
+
+---
+## Vadászat és Erdőjárás
+
+Legyenek egyben?
+
+---
+## "Akció" fogalmának bevezetése
+
+Hogy definiáljuk?
+
+---
+## Alternatív Sebzés típusok
+- Villám
+- Égési seb
+- Fagy seb
+
+Szerintem legyen ugyanaz a szabály Égésre és Fagyra is.
 
 ---
 ## Sebző taktika nem kell
