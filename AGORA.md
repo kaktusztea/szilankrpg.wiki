@@ -18,6 +18,18 @@ Legyen Könnyű? 🙂
 Legyenek egyben?
 
 ---
+## Rúnamágia: fegyver és páncél
+
+- Fegyver Átütés és Páncél SFÉ: ezekre ugyanaz a képlet
+  - `+SFÉ    = célszám - 10` (lehet más is ez a mínusz)
+  - `+Átütés = célszám - 10` (lehet más is ez a mínusz)
+
+- Fegyver Sebzés
+- Fegyver harcértékek
+- Fegyver Manőverre ad bónuszt
+- Fegyver alternatív, vagy kiegészítő sebzéstípusokat is be tud vinni. Pl sikeres támadás (és sebzés) esetén okoz még pluszban égési sebet vagy fagysebet.
+
+---
 ## "Akció" fogalmának bevezetése
 
 Hogy definiáljuk?
