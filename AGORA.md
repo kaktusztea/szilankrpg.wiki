@@ -74,6 +74,14 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - vajákosság az alapanyagokhoz
 - légméreg
   - újabb módosító: szabad téren is hat ha nincs nagy szél (nagyobb adag): +??⭕
+- Fajok:
+  - Emberekre alap erősség
+  - Alapból ember +kap `3` ingyenes fajt Háttér fortélyként
+  - Háttér fortély ritka fajokra: "Mérgezés: Goblin"
+     - amíg ez nincs meg: +3 nehézség arra a fajra - HA kifinomult méregről van szó
+  - Ismeretlen faj esetén: random-dobás: hogy hat rá? Semennyire, sokkal durvábban, stb.
+
+
 
 ---
 ## Ősi nyelv ismerete képzettség
