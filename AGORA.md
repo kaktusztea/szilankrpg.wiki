@@ -1,5 +1,12 @@
 # Agóra - átbeszélendők személyesen
 
+---
+
+MGT bünti hatása képzettségpróbákra
+
+A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
+
+---
 ## Belharc bónusz, Mf bónusz
 Legyen nagyobb? `TÉ/VÉ: +5/+5`... ?
 
