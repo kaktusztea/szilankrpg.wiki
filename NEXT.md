@@ -18,7 +18,7 @@ Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
 ---
 ## Szálfegyveres közrefogása
 
-Szálfegyverest ha közrefogják z 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
+Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
 
 ---
 ## Íjak erőbónuszai
