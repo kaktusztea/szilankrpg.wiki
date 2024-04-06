@@ -70,7 +70,7 @@ A varázslótól indul, vagy egy szellemkézzel elért pontból.
 
 Osztó: alapból 1
 - Nehézség növeléssel lehet növelni 4-ig (vagy fortéllyal, lásd lenn)
-
+- Fém páncélokra villám: mágikus lövedéknél az Osztó érték növekszik (+1/+2??) , mert a fém odavonzza a villámot.
 
 ### Fortélyok
 
