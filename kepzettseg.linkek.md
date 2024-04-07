@@ -18,6 +18,39 @@
 
 [Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/magikus_loveszet.md)
 
+[Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/aurafejlesztes.md)
+
+Tradíció
+
+---
+## Primer Átlagos
+
+...
+
+
+
+---
+## Szekunder Átfogó
+
+...
+
+---
+## Szekunder Átlagos
+
+...
+
+
+
+
+
+🔵[Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md)
+
+🔵Pszí iskolák
+
+🔴[Asztrológia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md)*
+
+🔴[Demonológia*](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/demonologia.md) (80%)
+
 
 
 ## Fizikai képzettségek
@@ -113,7 +146,7 @@
 
 [Építészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/epiteszet.md)
 
-[Térképészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/terkepeszet.md
+[Térképészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/terkepeszet.md)
 
 [Ősi kultúrák ismerete](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osi_kulturak_ismerete.md)
 
