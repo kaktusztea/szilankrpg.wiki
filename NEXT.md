@@ -2,7 +2,6 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
-
 ---
 ## Vértek/páncélok
 
