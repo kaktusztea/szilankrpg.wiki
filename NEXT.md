@@ -2,6 +2,12 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
+
+---
+## Vértek/páncélok
+
+Anyagminőség (SFÉ) és kidolgozottság (MGT) egyértelműsítése.
+
 ---
 ## Fegyverek - KF: frissíteni a definíciót
 
@@ -34,6 +40,10 @@ Beírni
 ## Fegyverek harcértékeit véglegesíteni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+
+- Zúzófegyverek harcértékeinek kidolgozásához
+  - jobbak a páncélok ellen! (Alacsonyabb SFÉ)
+  - kisebb sebzés...?
 
 ---
 ## Manőverek
