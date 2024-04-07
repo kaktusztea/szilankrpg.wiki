@@ -1,5 +1,10 @@
 # TODO
 
+## Észrevétlen támadás
+
+A többszörös túlütés hogy legyen?
+
+---
 ## Fegyverek minősége
 
 | Fegyverek minősége | Módosítók   |
@@ -32,7 +37,6 @@ Pengehosszok
 
 ---
 ### Garott használat
-`PROB_HARC_#11.`
 
 - Csak Közelharc harcmodorban lehet használni
 - Követelmény: Orvtámadás fortély  (1.fok) + Észrevétlen támadás
