@@ -1,6 +1,12 @@
 # Later
 
 
+## Képzettség sablon
+
+- Táblázatlanítással hogy nézne ki?
+- Pl. Kétkezes harc
+
+---
 ## km20 teszt
 - k100 helyett k20 dobás harcnál
 - Kipróbálni egy új branch-en
