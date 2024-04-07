@@ -16,6 +16,11 @@ Alakzatharc fortélyhoz
 Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://github.com/kaktusztea/km100/blob/master/md/055_01_harci_helyzetek.md).
 
 ---
+### Észrevétlen támadás
+
+A többszörös túlütés hogy legyen?
+
+---
 ### Rávetődés hátulról
 
 - Követelmény: Meglepetés, vagy Észrevétlen támadás kell hozzá (Sikeres Lopakodás)
