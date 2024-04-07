@@ -1,8 +1,8 @@
 # TODO
 
-## Észrevétlen támadás
+## Nagyobb szálfegyverek
 
-A többszörös túlütés hogy legyen?
+Legyen MGT értékük?
 
 ---
 ## Fegyverek minősége
