@@ -13,6 +13,12 @@ Legyen nagyobb? `TÉ/VÉ: +5/+5`... ?
 Tartsuk fejben, hogy `1 HM = 5KP` és a VÉ csökkentés is ott van.
 
 ---
+## Belharc fortély - adott fegyverre
+
+Legyen inkább általános??
+
+
+---
 ## Zenélés
 
 Adott hangszercsoporta.
