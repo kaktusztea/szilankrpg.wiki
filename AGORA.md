@@ -1,8 +1,16 @@
 # Agóra - átbeszélendők személyesen
 
----
 
-MGT bünti hatása képzettségpróbákra
+---
+## Helyismeret
+
+Most Spec/Könnyű.
+
+Háttér lehetne, de azok fortély rendszerben működnek.
+
+
+---
+## MGT bünti hatása képzettségpróbákra
 
 A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
 
