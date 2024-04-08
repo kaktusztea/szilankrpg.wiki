@@ -45,6 +45,12 @@ Beírni
   - kisebb sebzés...?
 
 ---
+## Aura képlet most nem jó
+
+→ [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
+
+
+---
 ## Manőverek
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák:
