@@ -1,5 +1,9 @@
 # Agóra - átbeszélendők személyesen
 
+---
+## Pusztítás neve
+
+Legyen "Zúzás" inkább?
 
 ---
 ## Helyismeret
