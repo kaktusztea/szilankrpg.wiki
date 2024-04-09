@@ -1,8 +1,6 @@
 ## Karakteralkotó ODS file
 
-- Fortélyok, képzettségek: dropdown és ott URL linkkel, hogy kattintható legyen
-- Duplikátumok ellenőrzése (képzettség, fortély)
-https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
+- Sok beágyazott IF helyett `ISBLANK()` használata
 - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Belharc
   - Belharc fortély Közelharc követelménye check
@@ -14,3 +12,5 @@ https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se
 - TÉ levonások beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
+- Duplikátumok ellenőrzése (képzettség, fortély)
+https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
