@@ -5,7 +5,9 @@
 ---
 ## Karakteralkotó
 
-Fortélyok legördülő menüből.
+Avenir font beágyazása.\
+Valamiért csomó más fontot is elment vele.\
+Új, üres doksiba átmásolni minden tab-ot?
 
 ---
 ## Vértek/páncélok
