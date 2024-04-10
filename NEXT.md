@@ -3,13 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
-## Karakteralkotó
-
-Avenir font beágyazása.\
-Valamiért csomó más fontot is elment vele.\
-Új, üres doksiba átmásolni minden tab-ot?
-
----
 ## Vértek/páncélok
 
 Anyagminőség (SFÉ) és kidolgozottság (MGT) egyértelműsítése.
