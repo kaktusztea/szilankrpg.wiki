@@ -46,7 +46,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Mágia - Aura](STUDY.magia.Aura)
 - [Mágia - Metamágia](STUDY.magia.metamagia)
 - [Mágia - Fortélyok](STUDY.magia.fortelyok)
-- [Mágia - WORK](STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)**
+- 🛠️[Mágia - WORK](STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)** 🛠️
 
 <br/>
 
