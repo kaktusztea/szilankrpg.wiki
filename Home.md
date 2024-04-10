@@ -32,57 +32,57 @@
 
 Nagy, átfogó struktúrális tervek, modellek.
 
-- [Gyógyítás, Gyógyulás](./STUDY.gyogyitas.gyogyulas)
-- [Lovasharc](./STUDY.lovasharc)
-- [Pajzsok, pajzshasználat](./STUDY.pajzsok.pajzshasznalat)
-- [Mágia célzása](./STUDY.magia.celzasa)
-- [Harci alakzatok](./STUDY.harci.alakzatok)
+- [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
+- [Lovasharc](STUDY.lovasharc)
+- [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
+- [Mágia célzása](STUDY.magia.celzasa)
+- [Harci alakzatok](STUDY.harci.alakzatok)
 
 <br/>
 
-- [Mágia - WORK](./STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)**
-- [Mágiaelmélet](./STUDY.magiaelmelet)
-- [Mágia - Alapszabályok](./STUDY.magia.alapszabalyok)
+- [Mágiaelmélet](STUDY.magiaelmelet)
+- [Mágia - Alapszabályok](STUDY.magia.alapszabalyok)
 - [Mágia - szférák, iskolák](STUDY.magia.szferak.iskolak)
-- [Mágia - Aura](./STUDY.magia.Aura)
-- [Mágia - Metamágia](./STUDY.magia.metamagia)
-- [Mágia - Fortélyok](./STUDY.magia.fortelyok)
+- [Mágia - Aura](STUDY.magia.Aura)
+- [Mágia - Metamágia](STUDY.magia.metamagia)
+- [Mágia - Fortélyok](STUDY.magia.fortelyok)
+- [Mágia - WORK](STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)**
 
 <br/>
 
-- [Mágia Tradíció - Magasmágia](./STUDY.magiatradicio.magasmagia)
-- [Mágia Tradíció - Vulgármágia](./STUDY.magiatradicio.vulgarmagia)
-- [Mágia Tradíció - Godoni Tűzmágia](./STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
-- [Mágia Tradíció - Bárdmágia](./STUDY.magiatradicio.bardmagia)
-- [Mágia Tradíció - Sámánmágia](./STUDY.magiatradicio.samanmagia)
-- [Mágia Tradíció - Ork énekmondói](./STUDY.magiatradicio.ork.enekmondo)
-- [Mágia Tradíció - Rituális](./STUDY.magiatradicio.ritualis)
-- [Mágia Tradíció - Papi mágia](./STUDY.magiatradicio.papimagia)
+- [Mágia Tradíció - Magasmágia](STUDY.magiatradicio.magasmagia)
+- [Mágia Tradíció - Vulgármágia](STUDY.magiatradicio.vulgarmagia)
+- [Mágia Tradíció - Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Mágia Tradíció - Bárdmágia](STUDY.magiatradicio.bardmagia)
+- [Mágia Tradíció - Sámánmágia](STUDY.magiatradicio.samanmagia)
+- [Mágia Tradíció - Ork énekmondói](STUDY.magiatradicio.ork.enekmondo)
+- [Mágia Tradíció - Rituális](STUDY.magiatradicio.ritualis)
+- [Mágia Tradíció - Papi mágia](STUDY.magiatradicio.papimagia)
   - [Áldás szféra](STUDY.papimagia.szfera.aldas)
   - [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
   - [Érzékelés szféra](STUDY.papimagia.szfera.erzekeles)
 
 <br/>
 
-- [Tradíciók](./STUDY.tradiciok)
-  - [Slan Tradíció](./STUDY.slan)
-  - [Fejvadász Tradíció](./STUDY.fejvadasz.tradicio)
+- [Tradíciók](STUDY.tradiciok)
+  - [Slan Tradíció](STUDY.slan)
+  - [Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 
 <br/>
 
-- [Pszí](./STUDY.pszi) • [Pszí diszciplínák](./STUDY.pszi.diszciplinak) • **[Raw pszí](./RAW.pszi)**
+- [Pszí](./STUDY.pszi) • [Pszí diszciplínák](STUDY.pszi.diszciplinak) • **[Raw pszí](./RAW.pszi)**
 
 <br/>
 
-- [Varázstárgyak](./STUDY.varazstargyak)
+- [Varázstárgyak](STUDY.varazstargyak)
 - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
 <br/>
 
-- [Szituációk](./STUDY.szituaciok)
-- [Fortélyok táp-kategóriái](./STUDY.fortelyok.tap.kategoriai)
+- [Szituációk](STUDY.szituaciok)
+- [Fortélyok táp-kategóriái](STUDY.fortelyok.tap.kategoriai)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
-- [Bestiárium](./STUDY.bestiarium)
+- [Bestiárium](STUDY.bestiarium)
 
 ---
 ## Harcszimulációk
