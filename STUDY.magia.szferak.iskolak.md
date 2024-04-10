@@ -131,7 +131,7 @@ Ezeket "töltenénk fel" minden mágiaiskolában.
 - okozás
 - hangolás
 - védekezés
-- megszűntetés
+- megszüntetés
 
 Az általános dolgok (rejtés, fürkészés, rákapcsolódás, időtartam, stb.) a metamágia alatt maradnának.
 
