@@ -5,6 +5,8 @@
 
 Legyen "Zúzás" inkább?
 
+Nem szeretném a "Zúzó fegyverek", "Rövid fegyverek" neveket használni képzettség névben, mert félreérthetőek és nem elég jellegzetesek sem.
+
 ---
 ## Helyismeret
 
