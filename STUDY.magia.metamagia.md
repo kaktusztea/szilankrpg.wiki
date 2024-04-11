@@ -36,6 +36,7 @@ A Metamágia Arkánum (mágiaiskola) azonos a Mágia-tradíció (Átfogó) képz
 - [Varázslat rejtjelezése](#var%C3%A1zslat-rejtjelez%C3%A9se)
 - [Random](#random)
 - [Hatás-kötés](#hat%C3%A1s-k%C3%B6t%C3%A9s)
+- Szimpatikus mágia
 
 ---
 ### Mágia kitartása
