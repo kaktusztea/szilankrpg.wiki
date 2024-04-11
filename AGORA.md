@@ -12,11 +12,15 @@ Most Spec/Könnyű.
 
 Háttér lehetne, de azok fortély rendszerben működnek.
 
-
 ---
 ## MGT bünti hatása képzettségpróbákra
 
 A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
+
+---
+## Energia SFÉ
+
+Kitalálni értékeket.
 
 ---
 ## Belharc bónusz, Mf bónusz
