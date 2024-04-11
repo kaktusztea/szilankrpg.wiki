@@ -12,7 +12,7 @@ Nem szeretném a "Zúzó fegyverek", "Rövid fegyverek" neveket használni képz
 
 Most Spec/Könnyű.
 
-Háttér lehetne, de azok fortély rendszerben működnek.
+Háttér lehetne, de azok fortély rendszerben működnek. Viszont ez tényleg ad bónuszt, nem csak szinesít.
 
 ---
 ## Vértek: MGT bünti hatása Képzettségpróbákra, Tulajdonságpróbákra
