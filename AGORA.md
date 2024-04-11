@@ -24,6 +24,8 @@ A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
 
 Kitalálni értékeket.
 
+[Link](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md#p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k-anyagmin%C5%91s%C3%A9g)
+
 ---
 ## Belharc bónusz, Mf bónusz
 Legyen nagyobb? `TÉ/VÉ: +5/+5`... ?
