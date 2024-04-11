@@ -3,11 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
-## Vértek/páncélok
-
-Anyagminőség (SFÉ) és kidolgozottság (MGT) egyértelműsítése.
-
----
 ## Fegyverek - KF: frissíteni a definíciót
 
 Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
