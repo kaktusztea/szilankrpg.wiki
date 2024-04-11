@@ -15,9 +15,15 @@ Most Spec/Könnyű.
 Háttér lehetne, de azok fortély rendszerben működnek.
 
 ---
-## MGT bünti hatása képzettségpróbákra
+## Vértek: MGT bünti hatása képzettségpróbákra
 
 A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
+
+---
+## Vértek: egyértelmüsítések
+- a +/- SFÉ értékek az **Anyagminőség** különbözőségétől függenek.
+- Az abbit, mithrill, stb **ezen felül** lesz?
+- Lehet egyáltalán rossz mithril ötvözetet csinálni?
 
 ---
 ## Energia SFÉ
