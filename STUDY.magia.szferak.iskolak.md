@@ -103,11 +103,12 @@ Ez a teremtés szférája. Csak az istenek rendelkeznek vele.
 
 A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 
-- ⭕formázás
+- formázás
 - megkötés / ⭕titkos alkímia? (CX)⭕
 - [fókuszok, emitterek](RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
 - dalmágia
 - drágakőmágia
+- litánia, rituálé
 - rituális/tánc mágia
 - ceremoniális mágiák
 - jelmágia/rúnamágia
@@ -116,7 +117,7 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - gyertyamágia
 - áldás
 - átokmágia
-- szimpatikus mágia   (⭕vagy inkább Metamágia alá??)
+
 
 <br />
 
