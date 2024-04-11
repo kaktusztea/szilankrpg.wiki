@@ -16,7 +16,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
 
 ### Mágia szféra
 - [Metamágia](./STUDY.magia.metamagia)
-- Mana, ⭕Aura
+- Mana, Aura
 
 
 ### Anyag szféra
@@ -25,7 +25,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - ...
 - Természetes anyagok mágiája
   - Ideamágia (CX)
-  - ⭕ Méregmágia  ❓vagy Nekromancia alá❓
+  - Méregmágia
 
 
 ### Lélek
@@ -34,8 +34,8 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - Asztrális befolyás
   - ide tartoznak pl. az átkok (sorsjellegű, jellemtorzítás)
   - asztrál-átoklevétel (magasmágus nem tudja ezeket pl)
-  - ⭕ Szexuálmágia
-  - ⭕ Bájolások
+  - Szexuálmágia
+  - Bájolások
 - Mentál
   - mentál-átkok
   - mentál-átoklevétel
@@ -52,7 +52,6 @@ Minden szféra alá 2 mágiaiskola tartozik.
 - Természeti jelenségek: anyagi jelleg
   - időjárásbefolyásolás
   - villámmmágia
-  - ⭕Termékenységi Mágia  (vagy ❓Életerő-Gyógyítás alá❓)
 
 
 ### Téridő szféra
@@ -69,9 +68,9 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - Fiatalítás
   - Lelki szenvedés enyhítése
   - Rontáslevétel
+  - Termékenységi Mágia
 - Nekromancia
   - rontás (betegség) is ide tartozik
-  - ⭕Méregmágia  ❓vagy Természetes anyagok mágiája alá❓
 
 ### Idézés szféra
 - Belső síkok lényeinek idézése
@@ -82,7 +81,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - Demonológia
   - Theurgia
   - Goécia
-  - ⭕[Szeráfok, szerafisták](https://github.com/kaktusztea/km100/wiki/RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
+  - [Szeráfok, szerafisták](https://github.com/kaktusztea/km100/wiki/RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
   - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
 
 
