@@ -15,8 +15,10 @@ Annyi van, ahány mágiaiskola.
 Minden szféra alá 2 mágiaiskola tartozik.
 
 ### Mágia szféra
-- [Metamágia](./STUDY.magia.metamagia)
-- Mana, Aura
+- Mana
+  - [Metamágia](./STUDY.magia.metamagia)
+- Aura
+  - Pszí
 
 
 ### Anyag szféra
