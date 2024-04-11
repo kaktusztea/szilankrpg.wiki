@@ -15,7 +15,7 @@ Most Spec/Könnyű.
 Háttér lehetne, de azok fortély rendszerben működnek.
 
 ---
-## Vértek: MGT bünti hatása képzettségpróbákra
+## Vértek: MGT bünti hatása Képzettségpróbákra, Tulajdonságpróbákra
 
 A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
 
@@ -24,13 +24,6 @@ A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
 - a +/- SFÉ értékek az **Anyagminőség** különbözőségétől függenek.
 - Az abbit, mithrill, stb **ezen felül** lesz?
 - Lehet egyáltalán rossz mithril ötvözetet csinálni?
-
----
-## Energia SFÉ
-
-Kitalálni értékeket.
-
-[Link](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md#p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k-anyagmin%C5%91s%C3%A9g)
 
 ---
 ## Belharc bónusz, Mf bónusz
@@ -47,14 +40,34 @@ Legyen inkább általános??
 ---
 ## Zenélés
 
-Adott hangszercsoporta.
+Adott hangszercsoportra.
 
 Legyen Könnyű? 🙂
+
+[Zenélés link](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md)
 
 ---
 ## Vadászat és Erdőjárás
 
 Legyenek egyben?
+
+---
+## Energia SFÉ
+
+- Villám
+- Égési seb
+- Fagy seb
+
+Kitalálni értékeket.
+
+[Link](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md#p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k-anyagmin%C5%91s%C3%A9g)
+
+Szerintem legyen ugyanaz a szabály Égésre és Fagyra is.
+
+---
+## "Akció" fogalmának bevezetése
+
+Hogy definiáljuk?
 
 ---
 ## Rúnamágia: fegyver és páncél
@@ -67,19 +80,6 @@ Legyenek egyben?
 - Fegyver harcértékek
 - Fegyver Manőverre ad bónuszt
 - Fegyver alternatív, vagy kiegészítő sebzéstípusokat is be tud vinni. Pl sikeres támadás (és sebzés) esetén okoz még pluszban égési sebet vagy fagysebet.
-
----
-## "Akció" fogalmának bevezetése
-
-Hogy definiáljuk?
-
----
-## Alternatív Sebzés típusok
-- Villám
-- Égési seb
-- Fagy seb
-
-Szerintem legyen ugyanaz a szabály Égésre és Fagyra is.
 
 ---
 ## Sebző taktika nem kell
