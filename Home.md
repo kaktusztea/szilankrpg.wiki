@@ -35,7 +35,6 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Lovasharc](STUDY.lovasharc)
 - [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
-- [Mágia célzása](STUDY.magia.celzasa)
 - [Harci alakzatok](STUDY.harci.alakzatok)
 
 <br/>
@@ -43,6 +42,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia - Alapszabályok](STUDY.magia.alapszabalyok)
 - [Mágia - szférák, iskolák](STUDY.magia.szferak.iskolak)
+- [Mágia célzása](STUDY.magia.celzasa)
 - [Mágia - Aura](STUDY.magia.Aura)
 - [Mágia - Metamágia](STUDY.magia.metamagia)
 - [Mágia - Fortélyok](STUDY.magia.fortelyok)
