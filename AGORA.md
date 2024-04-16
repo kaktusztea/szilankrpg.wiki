@@ -1,25 +1,5 @@
 # Agóra - átbeszélendők személyesen
 
-
----
-## Belharc bónusz, Mf bónusz
-Legyen nagyobb? `TÉ/VÉ: +5/+5`... ?
-
-Tartsuk fejben, hogy `1 HM = 5KP` és a VÉ csökkentés is ott van.
-
----
-## Energia SFÉ
-
-- Villám
-- Égési seb
-- Fagy seb
-
-Kitalálni értékeket.
-
-[Link](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md#p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k-anyagmin%C5%91s%C3%A9g)
-
-Szerintem legyen ugyanaz a szabály Égésre és Fagyra is.
-
 ---
 ## Rúnamágia: fegyver és páncél
 
@@ -71,8 +51,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
      - amíg ez nincs meg: +3 nehézség arra a fajra - HA kifinomult méregről van szó
   - Ismeretlen faj esetén: random-dobás: hogy hat rá? Semennyire, sokkal durvábban, stb.
 
-
-
 ---
 ## Ősi nyelv ismerete képzettség
 
@@ -97,15 +75,6 @@ M:
 - azonnal adjon Mentálmágiát, amelynél Komplexitás-próbánál és Erősség-próbánál: `szint/3` értékűnek számít
 - Így `1.`Tsz-en is fel lehet venni, akár `9.`szinten is → `3`-as komplexitású formulákat tudhat
 
----
-## Szférák, Mágiaiskolák, Pszí
-
-- [Új formula-csoportok](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) megjelölve ⭕ jellel. Átbeszélni, hogy jók -e úgy.
-- Aura és Pszí melyik Szféra/iskola alá menjen?
-- A Pszí iskola szerintem maradjon külön - ne kelljen hozzá Tradíció, csak a [Pszí alkalmazás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/pszi_alkalmazas.md) fortély.
-- Pszí iskola szintje nem lehet alacsonyabb a Mágia tradíciónál
-  - ez legyen? (jelenleg így van)
-  - papnál is legyen?
 
 ---
 ## Varázslás Kezdeményezése
