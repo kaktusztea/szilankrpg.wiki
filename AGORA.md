@@ -1,56 +1,11 @@
 # Agóra - átbeszélendők személyesen
 
----
-## Pusztítás neve
-
-Legyen "Zúzás" inkább?
-
-Nem szeretném a "Zúzó fegyverek", "Rövid fegyverek" neveket használni képzettség névben, mert félreérthetőek és nem elég jellegzetesek sem.
-
----
-## Helyismeret
-
-Most Spec/Könnyű.
-
-Háttér lehetne, de azok fortély rendszerben működnek. Viszont ez tényleg ad bónuszt, nem csak szinesít.
-
----
-## Vértek: MGT bünti hatása Képzettségpróbákra, Tulajdonságpróbákra
-
-A Vértviselet fortély fokai erre is hassanak (mérsékeljék)?
-
----
-## Vértek: egyértelmüsítések
-- a +/- SFÉ értékek az **Anyagminőség** különbözőségétől függenek.
-- Az abbit, mithrill, stb **ezen felül** lesz?
-- Lehet egyáltalán rossz mithril ötvözetet csinálni?
 
 ---
 ## Belharc bónusz, Mf bónusz
 Legyen nagyobb? `TÉ/VÉ: +5/+5`... ?
 
 Tartsuk fejben, hogy `1 HM = 5KP` és a VÉ csökkentés is ott van.
-
----
-## Belharc fortély - adott fegyverre
-
-Legyen inkább általános??
-
-
----
-## Zenélés
-
-Adott hangszercsoportra.
-
-Legyen Könnyű? 🙂
-
-[Zenélés link](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md)
-
----
-## Vadászat és Erdőjárás
-
-Legyenek egyben?
-
 ---
 ## Energia SFÉ
 
@@ -63,11 +18,6 @@ Kitalálni értékeket.
 [Link](https://github.com/kaktusztea/km100/blob/master/md/068_vertek_pancelok.md#p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k-anyagmin%C5%91s%C3%A9g)
 
 Szerintem legyen ugyanaz a szabály Égésre és Fagyra is.
-
----
-## "Akció" fogalmának bevezetése
-
-Hogy definiáljuk?
 
 ---
 ## Rúnamágia: fegyver és páncél
