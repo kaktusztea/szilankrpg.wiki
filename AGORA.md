@@ -59,9 +59,6 @@ B:
 
 M:
 - legyen Szekunder
-- azonnal adjon Mentálmágiát, amelynél Komplexitás-próbánál és Erősség-próbánál: `szint/3` értékűnek számít
-- Így `1.`Tsz-en is fel lehet venni, akár `9.`szinten is → `3`-as komplexitású formulákat tudhat
-
 
 ---
 ## Varázslás Kezdeményezése
