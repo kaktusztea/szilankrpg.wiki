@@ -28,26 +28,32 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 A pszí tömören a következőképpen épül fel:
 - **Pszí-alkalmazás**: 4 fokú Fortély, meghatározza a pszí használatának fokát. Kire, kikre, milyen kiterjedésben képes hatni az alkalmazó.
 - **Pszí használat** képzettség: Ez adja a konkrét alkalmazott ismereteket (diszciplínák formájában). Átlagos típusú képzettség, vagy Tradícióból "ingyen" kapott extra diszciplínák összessége. Az alap "iskola" a "pyarroni". Egyes "iskolák" pluszban ⭕Fortélyként (⭕vagy Háttérként??) felvehetőek.\
-Pl. "Elf pszí", "Kráni pszi"
+Pl. "Elf pszí", "Kráni pszi".
+
+Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
 
 ---
 ## Pszí iskolák
 
 - Pyarroni pszí
-	- Átlagos képzettség
-	- általános, elterjedt, átlagember számára tanulható mentális út
+  - Átlagos képzettség
+  - általános, elterjedt, átlagember számára tanulható mentális út
+- Dzsenn pszí
+  - "Faj: Dzsenn" Háttér követelmény
+  - "Tradíció: Dzsenn" képzettség követelmény
+  - A "Pyarroni" pszí használat (Átlagos) a része, de fel kell venni KP-ból külön (Pszí-használat) és nem lehet alacsonyabb, mint a "Tradíció: Dzsenn" képzettség.
 - Kyr pszí
-	- Magasmágia tradíció képzettség része (adja ingyen)
-	- Pyarroni pszí iskola (Átlagos) a Kyr pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Magasmágia képzettség!
-	- Spéci, varázslói diszciplínákat ad: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
+  - Magasmágia tradíció képzettség része (adja ingyen)
+  - A "Pyarroni" **Pszí-használat** (Átlagos) a Kyr pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Magasmágia képzettség!
+  - Spéci, varázslói diszciplínákat ad: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
 - Slan pszí
-	- Slan tradíció képzettség része (adja ingyen)
-	- Pyarroni pszí iskola (Átlagos) a Slan pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Slan képzettség!
-	- Spéci, Slan diszciplínákat ad
+  - Slan tradíció képzettség része (adja ingyen)
+  - A "Pyarroni" **Pszí-használat** (Átlagos) a Slan pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Slan képzettség!
+  - Spéci, Slan diszciplínákat ad
 - Siopa pszí
-	- Siopa tradíció képzettség része (adja ingyen)
-	- Pyarroni pszí iskola (Átlagos) a Siopa pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Siopa képzettség!
-	- Spéci, Siopa diszciplínákat ad
+  - Siopa tradíció képzettség része (adja ingyen)
+  - A "Pyarroni" **Pszí-használat** (Átlagos) a Siopa pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Siopa képzettség!
+  - Spéci, Siopa diszciplínákat ad
 
 
 ## Fajok pszí képességei
