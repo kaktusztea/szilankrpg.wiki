@@ -55,7 +55,8 @@ Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
   - Siopa tradíció képzettség része (adja ingyen)
   - A "Pyarroni" **Pszí-használat** (Átlagos) a Siopa pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Siopa képzettség!
   - Spéci, Siopa diszciplínákat ad
-- Elf pszi: itt is varázslói tradició kell hozzá
+- Elf pszi
+  - itt is varázslói tradició kell hozzá
 
 
 ## Fajok pszí képességei
