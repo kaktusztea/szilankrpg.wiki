@@ -6,6 +6,7 @@
 Legyen nagyobb? `TÉ/VÉ: +5/+5`... ?
 
 Tartsuk fejben, hogy `1 HM = 5KP` és a VÉ csökkentés is ott van.
+
 ---
 ## Energia SFÉ
 
