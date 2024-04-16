@@ -18,6 +18,21 @@ VAGY
 
 - unlimited (nem akarnám)
 
+
+#### Rúnamágia varázslás nehézségek: fegyver és páncél
+
+- Fegyver Átütés és Páncél SFÉ: ezekre ugyanaz a képlet
+  - `+SFÉ    = célszám - 10` (lehet más is ez a mínusz)
+  - `+Átütés = célszám - 10` (lehet más is ez a mínusz)
+
+Továbbá kell ezekre is:
+- Fegyver Sebzés
+- Fegyver harcértékek
+- Fegyver Manőverre ad bónuszt
+- Fegyver alternatív, vagy kiegészítő sebzéstípusokat is be tud vinni. Pl sikeres támadás (és sebzés) esetén okoz még pluszban égési sebet vagy fagysebet.
+
+<br />
+
 ---
 ### [Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/km100/blob/master/md/110_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 
@@ -32,6 +47,8 @@ Lehet személyiségük, elvárásaik.
 - ereklyének számítanak
 - Csak a hatókörében aktiválódnak a felrúnázott tárgyak.
 - Lehet elvárása, pl. csak Kyr vérű hordozhatja. Ha ez nem teljesül, nem bocsájtja ki az aktiváló hatást.
+
+<br />
 
 ---
 ### [Szellem által megszállt tárgyak](https://github.com/kaktusztea/km100/blob/master/md/110_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
