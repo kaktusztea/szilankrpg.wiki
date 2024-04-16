@@ -1,5 +1,12 @@
 # Agóra - átbeszélendők személyesen
 
+
+## Vértviselet fortély
+
+Képzettségpróbáknál is csökkenjen a büntetés a foktól függően?
+
+
+---
 ## Sebző taktika nem kell
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
