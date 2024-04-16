@@ -240,5 +240,4 @@ A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslato
 ---
 ### Varázslások száma körönként - Rizikó varázslatnál
 
-- Rizikót max 1x?
-- lehessen olyat h 1 at-will, 1 próbás?
+Ugyanannyi legyen, mint At-Will-nél.
