@@ -61,6 +61,8 @@ Nagy, átfogó struktúrális tervek, modellek.
   - [Áldás szféra](STUDY.papimagia.szfera.aldas)
   - [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
   - [Érzékelés szféra](STUDY.papimagia.szfera.erzekeles)
+- [Varázstárgyak](STUDY.varazstargyak)
+- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
 <br/>
 
@@ -71,11 +73,6 @@ Nagy, átfogó struktúrális tervek, modellek.
 <br/>
 
 - [Pszí](./STUDY.pszi) • [Pszí diszciplínák](STUDY.pszi.diszciplinak) • **[Raw pszí](./RAW.pszi)**
-
-<br/>
-
-- [Varázstárgyak](STUDY.varazstargyak)
-- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
 <br/>
 
