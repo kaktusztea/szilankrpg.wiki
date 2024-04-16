@@ -27,7 +27,7 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 
 A pszí tömören a következőképpen épül fel:
 - **Pszí-alkalmazás**: 4 fokú Fortély, meghatározza a pszí használatának fokát. Kire, kikre, milyen kiterjedésben képes hatni az alkalmazó.
-- **Pszí használat** képzettség: Ez adja a konkrét alkalmazott ismereteket (diszciplínák formájában). Átlagos típusú képzettség, vagy Tradícióból "ingyen" kapott extra diszciplínák összessége. Az alap "iskola" a "pyarroni". Egyes "iskolák" pluszban ⭕Fortélyként (⭕vagy Háttérként??) felvehetőek.\
+- **Pszí iskola** képzettség: Ez adja a konkrét alkalmazott ismereteket (diszciplínák formájában). Átfogó képzettség, vagy Tradícióból "ingyen" kapott extra diszciplínák összessége. Az alap "iskola" a "pyarroni". Egyes "iskolák" pluszban ⭕Fortélyként (⭕vagy Háttérként??) felvehetőek.\
 Pl. "Elf pszí", "Kráni pszi".
 
 Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
@@ -36,24 +36,24 @@ Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
 ## Pszí iskolák
 
 - Pyarroni pszí
-  - Átlagos képzettség
+  - Átfogó képzettség
   - általános, elterjedt, átlagember számára tanulható mentális út
 - Dzsenn pszí
   - "Faj: Dzsenn" Háttér követelmény
   - "Tradíció: Dzsenn" képzettség követelmény
-  - A "Pyarroni" pszí használat (Átlagos) a része, de fel kell venni KP-ból külön (Pszí-használat) és nem lehet alacsonyabb, mint a "Tradíció: Dzsenn" képzettség.
+  - A "Pyarroni" pszí iskola (Átfogó ) a része, de fel kell venni KP-ból külön (Pszí-iskola) és nem lehet alacsonyabb, mint a "Tradíció: Dzsenn" képzettség.
 - Kyr pszí
-  - A "Pyarroni" **Pszí-használat** (Átlagos) a Kyr pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Magasmágia képzettség!
-  - Magasmágia tradíció képzettség részei a spéci pszi diszciplínákat == a tradició szintjével, amik nem részei az alap Pszí-használat képzettségnek.
+  - A "Pyarroni" **Pszí-iskola** (Átfogó) a Kyr pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Magasmágia képzettség!
+  - Magasmágia tradíció képzettség részei a spéci pszi diszciplínákat == a tradició szintjével, amik nem részei az alap Pszí-iskola képzettségnek.
     - Spéci, varázslói diszciplínákat ad?: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
-  - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí-használat" képzettség) minimum 6.szinten, **akkor nem tud a karakter varázsolni!**
+  - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí-iskola" képzettség) minimum 6.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
   - Slan tradíció képzettség része (adja ingyen)
-  - A "Pyarroni" **Pszí-használat** (Átlagos) a Slan pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Slan képzettség!
+  - A "Pyarroni" **Pszí-iskola** (Átfogó) a Slan pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Slan képzettség!
   - Spéci, Slan diszciplínákat ad
 - Siopa pszí
   - Siopa tradíció képzettség része (adja ingyen)
-  - A "Pyarroni" **Pszí-használat** (Átlagos) a Siopa pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Siopa képzettség!
+  - A "Pyarroni" **Pszí-iskola** (Átfogó) a Siopa pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Siopa képzettség!
   - Spéci, Siopa diszciplínákat ad
 - Elf pszi
   - itt is varázslói tradició kell hozzá
