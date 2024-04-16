@@ -27,7 +27,8 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 
 A pszí tömören a következőképpen épül fel:
 - **Pszí-alkalmazás**: 4 fokú Fortély, meghatározza a pszí használatának fokát. Kire, kikre, milyen kiterjedésben képes hatni az alkalmazó.
-- Pszí iskolák: Ezek adják a konkrét alkalmazott ismereteket (diszciplínák formájában). Átlagos típusú képzettségek, vagy ehhez hozzákapcsolva Tradícióból "ingyen" kapott extra diszciplínák összessége. 
+- **Pszí használat** képzettség: Ez adja a konkrét alkalmazott ismereteket (diszciplínák formájában). Átlagos típusú képzettség, vagy Tradícióból "ingyen" kapott extra diszciplínák összessége. Az alap "iskola" a "pyarroni". Egyes "iskolák" pluszban ⭕Fortélyként (⭕vagy Háttérként??) felvehetőek.\
+Pl. "Elf pszí", "Kráni pszi"
 
 ---
 ## Pszí iskolák
