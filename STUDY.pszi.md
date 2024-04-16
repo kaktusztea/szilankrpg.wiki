@@ -43,9 +43,9 @@ Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
   - "Tradíció: Dzsenn" képzettség követelmény
   - A "Pyarroni" pszí használat (Átlagos) a része, de fel kell venni KP-ból külön (Pszí-használat) és nem lehet alacsonyabb, mint a "Tradíció: Dzsenn" képzettség.
 - Kyr pszí
-  - Magasmágia tradíció képzettség része (adja ingyen)
   - A "Pyarroni" **Pszí-használat** (Átlagos) a Kyr pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Magasmágia képzettség!
-  - Spéci, varázslói diszciplínákat ad: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
+  - Magasmágia tradíció képzettség részei a spéci pszi diszciplínákat == a tradició szintjével, amik nem részei az alap Pszí-használat képzettségnek.
+    - Spéci, varázslói diszciplínákat ad?: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
   - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí-használat" képzettség) minimum 6.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
   - Slan tradíció képzettség része (adja ingyen)
@@ -55,6 +55,7 @@ Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
   - Siopa tradíció képzettség része (adja ingyen)
   - A "Pyarroni" **Pszí-használat** (Átlagos) a Siopa pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Siopa képzettség!
   - Spéci, Siopa diszciplínákat ad
+- Elf pszi: itt is varázslói tradició kell hozzá
 
 
 ## Fajok pszí képességei
