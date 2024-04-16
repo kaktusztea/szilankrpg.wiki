@@ -39,7 +39,7 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 - hány adagot tudjon kikeverni?
   - Méreg szinttel ellentétesen arányos legyen. ⭕TODO: képlet
 - Ellenméreg: célszám a méreg szintje
-  - alkímia, élettan az azonosításhoz
+  - alkímia, élettan (vigyázat, lehet, hogy fortély lesz!) az azonosításhoz
   - méregkeverés a kikeveréshez
   - vajákosság az alapanyagokhoz
 - légméreg
@@ -82,11 +82,6 @@ M:
 - [Kezdeményezés varázsláskor - Harcos vs Varázshasználó](STUDY.magia.alapszabalyok#kezdem%C3%A9nyez%C3%A9s-var%C3%A1zsl%C3%A1skor---harcos-vs-var%C3%A1zshaszn%C3%A1l%C3%B3) - out-of-range, Rizikó varázsláskor ⭕
 - [KÉ táblázat](https://github.com/kaktusztea/km100/blob/master/md/062_02_ke_te_ve_ce.md#kezdem%C3%A9nyez%C5%91-%C3%A9rt%C3%A9k) ✅
 - [Kezdeményezés a Harc menete során](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se) ✅
-
----
-## Varázslások száma körönként - Rizikó varázslatnál
-
-→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma-k%C3%B6r%C3%B6nk%C3%A9nt---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
