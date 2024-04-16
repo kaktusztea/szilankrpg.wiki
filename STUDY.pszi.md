@@ -46,6 +46,7 @@ Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
   - Magasmágia tradíció képzettség része (adja ingyen)
   - A "Pyarroni" **Pszí-használat** (Átlagos) a Kyr pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Magasmágia képzettség!
   - Spéci, varázslói diszciplínákat ad: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
+  - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí-használat" képzettség) minimum 6.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
   - Slan tradíció képzettség része (adja ingyen)
   - A "Pyarroni" **Pszí-használat** (Átlagos) a Slan pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Slan képzettség!
