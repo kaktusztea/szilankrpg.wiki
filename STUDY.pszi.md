@@ -57,7 +57,8 @@ Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
   - Spéci, Siopa diszciplínákat ad
 - Elf pszi
   - itt is varázslói tradició kell hozzá
-
+- Godoni pszí tűzvarázslóknál
+  - ⭕️ezzel mi legyen?
 
 ## Fajok pszí képességei
 
