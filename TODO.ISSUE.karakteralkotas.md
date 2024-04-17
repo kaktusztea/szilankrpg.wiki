@@ -11,6 +11,13 @@ Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karak
 
 
 ---
+## Mágiaellenállás
+
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#m%C3%A1giaellen%C3%A1ll%C3%A1s)
+
+Beírni, ha kész.
+
+---
 ## Tradíciók vs Faj Tradíciók
 
 Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
