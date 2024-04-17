@@ -5,6 +5,28 @@
 
 Képzettségpróbáknál is csökkenjen a büntetés a foktól függően?
 
+---
+##  Kultúrkör Háttér
+
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kultúrkör)
+
+- Legyen inkább fortély? (1, 2, 3 fokú?)
+- Legyen Háttér, de 1, 2, 3 fokú? Jelenleg 1 fokú.
+
+Mi lesz a pyarroni tudóssal, aki nem járt Toronban, de mindent elolvasott róla?
+
+- bekötni máshova is
+  - Történelemismeret
+     - Nem biztos h kell erre is
+     - Vagy ha mégis akkor: legyen Átfogó, Kultúrkör hivatkozással
+  - Irodalomismeret: Legyen Átlagos, Kultúrkör hivatkozással
+- legyen többfokú? 1.szinten 3 pontot kap.
+  - 0.fok: képzettség bünti: -6
+  - 1.fok: képzettség bünti: -4  (x db kaland)
+  - 2.fok: képzettség bünti: -2  (y db kaland)
+  - 3.fok: képzettség bünti: 0   (z db kaland)
+- eltöltött X időt ott
+
 
 ---
 ## Sebző taktika nem kell
