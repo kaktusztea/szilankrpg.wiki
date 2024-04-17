@@ -100,6 +100,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 ## Archív
 
 - [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
+- [Archive - Sebző taktika](x%5BAR%5D.sebzo.taktika)
 - [Archive - Mágia - MODELL-B](x%5BAR%5D.study.magia.modell.b)
 - [Archive - Képzettségek - peszudo kategóriák](x%5BAR%5D.kepzettsegek_pszeudo.kategoriak) (képzettségek halmazolásához)
 - [Karakteralkotáshoz táblázatok v6.4 (PDF)](https://github.com/kaktusztea/km100/raw/master/segedlet/km100_segedlet_karakteralkotas_v6.4.pdf?raw=true)
