@@ -1,12 +1,18 @@
 ## Karakteralkotó ODS file
 
+- Nyelveknek hely (legördülő miatt gond)
+- többször felvehető képzettségeknek plusz infó hely
+- Sans betű kiirtása
+- Manőverek legördülőből
+- Képletek egyszerűsítése CharGPT-vel
 - Sok beágyazott IF helyett `ISBLANK()` használata
 - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Belharc
+  - általános lett! Nem fegyverfüggő már!
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
-- Vértviselet fortély MGT csökk fok alapján hozzáad
+- Vértviselet fortély MGT csökk. fok alapján hozzáad
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
 - TÉ levonások beleszámítsanak a harcértékekbe
