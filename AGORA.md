@@ -49,10 +49,11 @@ Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adna
 
 ---
 ## Varázslás sebesség, varázslások száma / kör
-- [Formula-Sebesség](#formula-sebess%C3%A9g)-ben a "fegyver-sebességet"
+- [Formula-Sebesség](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama__akcio__mozgas.md#formula-sebess%C3%A9g)-ben a "fegyver-sebességet"
   - MODELL-A: `4 + Varázslat Erőssége` (most van ez)
   - MODELL-B: Összes formula közül a legmagasabb Komplexitás + legmagasabb Erősség értékek összeadása (ez elég frankó szerintem)
   - MODELL-C: a varázslatban használt Arkánumok közül a legmagasabb **Erősség** szint adja az értéket
+  - Mivel ez az egész varázslatra vonatkozik, lehet hogy át kéne nevezni "Varázslat-sebességre"
 
 → **M**: Lassabb varázslás, de magasabb nehézségre is tudok at-will-t (ezzel is lehet trükközni)\
 → **B**: Ezt nem támogatom, mert akkor nyugisabb környezetben simán lehet sokkal nehezebb varázslatokat ellőni, a skála pedig nem től széles, hogy ez beleférjen
