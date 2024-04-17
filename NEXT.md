@@ -9,13 +9,13 @@
 
 ---
 ## Varázslás sebesség
-- Ezeket még beilleszteni a meglevő szövegbe
-- A "Harcmodort" a varázslatban használt Arkánumok közül a legalacsonyabb szintű adja.
-- Varázslások száma:
-  - a Varázslás Sebesség értékét "tekergethesse"
-  - Sebesség vs. Komplexitás
-  - Sebesség vs. Erősség?
-  - lassabb varázslás, de magasabb nehézségre is tudok at-will-t (ezzel is lehet trükközni)
+- [Formula-Sebesség](#formula-sebess%C3%A9g)-ben a "fegyver-sebességet"
+  - MODELL-A: `4 + Varázslat Erőssége` (most van ez)
+  - MODELL-B: Összes formula közül a legmagasabb Komplexitás + legmagasabb Erősség értékek összeadása (ez elég frankó szerintem)
+  - MODELL-C: a varázslatban használt Arkánumok közül a legmagasabb **Erősség** szint adja az értéket
+
+→ **M**: Lassabb varázslás, de magasabb nehézségre is tudok at-will-t (ezzel is lehet trükközni)\
+→ **B**: Ezt nem támogatom, mert akkor nyugisabb környezetben simán lehet sokkal nehezebb varázslatokat ellőni, a skála pedig nem től széles, hogy ez beleférjen
 
 ---
 ## Sebző taktika nem kell
