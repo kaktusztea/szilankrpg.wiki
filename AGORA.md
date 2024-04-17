@@ -51,9 +51,9 @@ Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adna
 ## Varázslás sebesség, varázslások száma / kör
 - [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama__akcio__mozgas.md#t%C3%A1mad%C3%A1sok-sz%C3%A1ma-var%C3%A1zsl%C3%A1skor)
   - **MODELL-Z** (jelenlegi): `"Varázskeret" = Mágia Tradíció szint + ⭕Gyorsaság⭕ tulajdonság`
-  - **MODELL-Y**: az **Összpontosítás** képzettséget is valahogy belevenni...?
-    - Ha összeadjuk őket, az táp a harcosokkal szemben
-    - De lehet, hogy mégse táp, mert a lenti **MODELL-B**-nél hamar el lehet érni elég nagy értékeket.
+  - **MODELL-Y**: `Mágia Tradíció szint + Összpontosítás szint**
+    - Ellenérv: Ha összeadjuk őket, az táp a harcosokkal szemben
+    - Pro érv: De lehet, hogy mégse táp, mert a lenti **MODELL-B**-nél hamar el lehet érni elég nagy értékeket.
 
 - [Formula-Sebesség](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama__akcio__mozgas.md#t%C3%A1mad%C3%A1sok-sz%C3%A1ma-var%C3%A1zsl%C3%A1skor), ami a **Fegyver-sebességnek** felel meg hogy határozzuk meg?
   - **MODELL-A**: `4 + Varázslat Erőssége` (most van ez)
