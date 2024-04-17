@@ -30,6 +30,8 @@ Mi lesz a pyarroni tudóssal, aki nem járt Toronban, de mindent elolvasott ról
 ---
 ## Élettan fortély
 
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
+
 Legyen 3 fokú (2 helyett)?
 
 ---
