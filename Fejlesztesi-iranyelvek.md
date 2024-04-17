@@ -26,13 +26,6 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 - papi mágiában igencsak számít az adott isten aktuális "befolyása" a világon, a papok hatalom tekintetében nem tekinthetőek egyenlőnek
 - egyes varázslatok fizikailag is kimerítőek lehetnek, mágikus fáradás
 
----
-
-## Szabályok kifejtéséhez
-
-Minden fejezet legelején pár nagyon sűrű táblázat, ami összefoglalja, amit utána kifejtünk részletesen. Így játék közben nem kell túrni.
-
-Ezeket a táblázatokat aztán a [Tömör](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_tomor_v6.1.pdf?raw=true) doksiba betenni.
 
 ---
 
@@ -65,35 +58,32 @@ Amit ki kell dolgozni minden képzettségnél:
 ---
 ## Fortélyok létrehozásához, leírásához
 
-- Nincs szükség +500db D20-ból átemelt fortélyra, csak nagyon indokolt esetben. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Jellem Háttér ](https://github.com/kaktusztea/km100/blob/master/md/045_szarmazas_jellem_kullem_hatterek.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma Háttérként](https://github.com/kaktusztea/km100/blob/master/md/043_karma_hatterek.md). Tehát D20-hoz képest **sokkal kevesebb** Fortély legyen.
+- Nincs szükség +500db máshonnan átemelt fortélyra. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Jellem Háttér ](https://github.com/kaktusztea/km100/blob/master/md/045_szarmazas_jellem_kullem_hatterek.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma Háttérként](https://github.com/kaktusztea/km100/blob/master/md/043_karma_hatterek.md). Tehát nem kell, hogy sok Fortély legyen.
 
 - Nem csak reformálás szempontjából kell végigmenni a fortélyokon, hanem az „Én felvenném -e”, illetve az „Egy NJK-nak a KM felvenné -e” típusú gondolatmenetet. Ami felesleges, vagy életképtelen, azt szüntessük meg.
 
 - Kellenének sablon követelmény kategóriák (pl. 6.szint v.melyik képzettségben, stb), hogy ne hasra ütés szerűek legyenek a követelmények. Egységes rendszert használni a fortélyok Követelményeinél.
 
-- A Fortélyok nem kerülnek sok KP-ba (15KP), de soknak van követelménye. Pl. a Kobratánc csak Gorviki iskolában tanuló fejvadász számára hozzáférhető, Összpontosítás, és Kardvívás (képzettség) és Kétkezes harc (fortély) követelményei vannak (értékeket nem írok, mert még változhat)
+- A Fortélyok nem kerülnek sok KP-ba (15KP/fok), de soknak van követelménye.
 
-- Az azonos területet tápoló fortélyok által adott típusú harcérték módosítók közül csak a nagyobbik számít!
-
-- Egy szinten nem vehető fel két olyan Fortély, amelyek ugyanazt a jellemzőt/képzettséget, stb módosítják. Sőt a Fortélyok ne is nagyon tápoljanak konkrét számértékeket, inkább speciális képességeket, lehetőségeket adjanak. Pl. Kobratánc
+- A Fortélyok lehetőleg ne is nagyon tápoljanak konkrét számértékeket, inkább speciális képességeket, lehetőségeket adjanak.
 
 ---
 
 ## Alapelvek fortélyok kidolgozásához, Fortély „Táp kategóriák”
 
-→ Lásd [STUDY: Fortélyok Táp kategóriái oldalt!](./STUDY.Fortelyok.Tap.kategoriai)
+→ Lásd [STUDY: Fortélyok Táp kategóriái oldalt!](STUDY.Fortelyok.Tap.kategoriai)
 
 ---
 
 ## Fegyverek megalkotásához
 
-- Esetleges követelményeket beírni a leírásba. Például:
-  - Erő követelmény, Előtörténet, Klán, stb.
+- Esetleges követelményeket beírni a leírásba. Például: Erő követelmény, Előtörténet, Klán, stb.
 - A karakter döntheti el, hogy egy vagy két kézre fogva forgatja a fegyvert.
 
 ## SP → ÉP átváltó táblázat
 
 Miért használjuk?
 
-Mindenképpen kell mapping a VÉ csökkenéshez, viszont így jobban tudunk skálázni nagyobb sebesüléseket. Exponenciális a felső tartomány.\
+Mindenképpen kell mapping a VÉ csökkenéshez, viszont így jobban tudunk skálázni apró és nagyobb sebesüléseket. Exponenciális a felső tartomány.\
 Az alsóbb traktus kisebbet sebez, a felsőbb nagyobbat. A k20-al dobni támadást pedig gyorsabb.
