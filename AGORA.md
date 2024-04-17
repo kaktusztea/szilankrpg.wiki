@@ -46,6 +46,18 @@ Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adna
   - `1. fok`: Erő:`+1`
   - `2. fok`: Erő:`+2`
 
+
+---
+## Varázslás sebesség, varázslások száma / kör
+- [Formula-Sebesség](#formula-sebess%C3%A9g)-ben a "fegyver-sebességet"
+  - MODELL-A: `4 + Varázslat Erőssége` (most van ez)
+  - MODELL-B: Összes formula közül a legmagasabb Komplexitás + legmagasabb Erősség értékek összeadása (ez elég frankó szerintem)
+  - MODELL-C: a varázslatban használt Arkánumok közül a legmagasabb **Erősség** szint adja az értéket
+
+→ **M**: Lassabb varázslás, de magasabb nehézségre is tudok at-will-t (ezzel is lehet trükközni)\
+→ **B**: Ezt nem támogatom, mert akkor nyugisabb környezetben simán lehet sokkal nehezebb varázslatokat ellőni, a skála pedig nem től széles, hogy ez beleférjen
+
+
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
