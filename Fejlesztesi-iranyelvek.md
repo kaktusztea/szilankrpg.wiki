@@ -86,4 +86,4 @@ Amit ki kell dolgozni minden képzettségnél:
 Miért használjuk?
 
 Mindenképpen kell mapping a VÉ csökkenéshez, viszont így jobban tudunk skálázni apró és nagyobb sebesüléseket. Exponenciális a felső tartomány.\
-Az alsóbb traktus kisebbet sebez, a felsőbb nagyobbat. A k20-al dobni támadást pedig gyorsabb.
+Az alsóbb traktus kisebbet sebez, a felsőbb nagyobbat. Egységesen k20-al dobni támadást pedig gyorsabb.
