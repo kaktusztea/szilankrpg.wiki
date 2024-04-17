@@ -47,17 +47,15 @@ Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adna
   - `2. fok`: Erő:`+2`
 
 ---
-## Sebző taktika nem kell
+## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
-- Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
-- [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) nem úgy működik most, mint ahogy a
-  - [Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md#%EF%B8%8Fpontra-támadás) manővernél leírtuk. ⭕Hozzáigazítani
-  - [Orvtámadás](https://github.com/kaktusztea/km100/blob/master/md/065_02_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) harci taktikánál említjük. ⭕Hozzáigazítani.
+→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
-A "Támadás erőből" szimplább, mint a **Sebző taktika** és fortély nélkül nem is megy. Viszont ott a lassabb, de erősebb csapás elve volt az elgondolás mögött, nem a pontra támadás.
+---
+## Regényekből varázslók
 
-Én meghagynám az "Támadás erőből" fortélyt és a Pontra támadás manővert is.
-Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadással meg nincs értelme az Élettannak sem, mert a páncél véd.
+Szedjünk össze hangulatos mágiát használó regénybeli varázshasználókat. Ne csak az übermágusokat.
+
 
 ---
 ## Méregkeverés
@@ -106,13 +104,3 @@ B:
 
 M:
 - legyen Szekunder
-
----
-## Varázslás utáni kimerülés - Rizikó varázslatoknál
-
-→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
-
----
-## Regényekből varázslók
-
-Szedjünk össze hangulatos mágiát használó regénybeli varázshasználókat. Ne csak az übermágusokat.
