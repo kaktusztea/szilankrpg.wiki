@@ -37,7 +37,7 @@ Ezeket a táblázatokat aztán a [Tömör](https://github.com/kaktusztea/km100/b
 ---
 
 ## Képzettségek leírásához
-→ [Képzettség sablon](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/_kepzettseg_sablon.md)
+→ [Képzettség template](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/_kepzettseg_template.md)
 
 Amit ki kell dolgozni minden képzettségnél:
 
