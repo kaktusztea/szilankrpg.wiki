@@ -27,6 +27,22 @@ Mi lesz a pyarroni tudóssal, aki nem járt Toronban, de mindent elolvasott ról
   - 3.fok: képzettség bünti: 0   (z db kaland)
 - eltöltött X időt ott
 
+---
+## Élettan fortély
+
+Legyen 3 fokú (2 helyett)?
+
+---
+## Fortélyok általános szerepe, Jogismeret (K), Pénzügyek (F) (Márk)
+
+Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adnak, hanem opciókat nyitnak meg több képzettségben. Például könyvelést átnézni Nyomozással csak akkor lehet, ha van Pénzügyek fortély, egyébként nem mondanak semmit a számok. Viszont a Pénzügyeknek kéne lennie más felhasználásának is a Nyomozáson kívül, mert különben csak a Nyomozás Kp költségének a növelésére való játéktechnikailag. Lehetne akár egy Írnok képzettség, ami egy szakma. Alapból udvari adminisztrátori feladatokra alkalmas valaki a képzettséggel, de ha van Pénzügyek fortélya, akkor már könyvelő is, ha van Jogismerete, akkor jogász stb."
+
+---
+## Támadás erőből (fortély)
+- Közelharcban ne??? A könnyű fegyvereknek alacsony a sebzése. Még átgondolni.
+- Vagy lehessen, de legyen rájuk egy maximum KH-ban?
+  - `1. fok`: Erő:`+1`
+  - `2. fok`: Erő:`+2`
 
 ---
 ## Sebző taktika nem kell
