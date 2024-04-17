@@ -3,6 +3,33 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
+## Varázslás sebesség
+- Ezeket még beilleszteni a meglevő szövegbe
+- A "Harcmodort" a varázslatban használt Arkánumok közül a legalacsonyabb szintű adja.
+- Varázslások száma:
+  - a Varázslás Sebesség értékét "tekergethesse"
+  - Sebesség vs. Komplexitás
+  - Sebesség vs. Erősség?
+  - lassabb varázslás, de magasabb nehézségre is tudok at-will-t (ezzel is lehet trükközni)
+
+
+---
+## Harci Anatómia
+https://github.com/kaktusztea/km100/wiki/AGORA#sebz%C5%91-taktika-nem-kell
+- Sebző taktika: megszűnt, a hivatkozásokat törölni rá
+- Újragondolni az egész Harci Anatómiát
+- Update erre: 
+064_01_02_harc_menete_osszefoglalas.md:**Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!
+
+Ezt ne így! Páncél nélkül talált területnél hasson csak.
+
+
+---
+## Képzettségpróba példa update
+- Változtak a képzettségek / fortélyok
+https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal
+
+---
 ## Fegyverek - KF: frissíteni a definíciót
 
 Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
