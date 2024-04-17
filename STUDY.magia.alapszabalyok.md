@@ -231,11 +231,9 @@ A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslato
 ---
 ### Kezdeményezés varázsláskor - Harcos vs Varázshasználó
 
-⭕Attila: ha range-en belül van a, sima KÉ döntsön, ha azon kívül, akkor a varázslóé a KÉ.
-
-- At-will varázslatok: 1 szegmens alatt, egy fegyveres csapásnak megfelelő sebességgel
-- Rizikó varázslatok: minusz KÉ (?)
-- ⭕Bálint: 10 méteren belül alap KÉ vs KÉ, azon kívül +1 KÉ / méter a varázslónak
+- Ha `Max Mozgás` hatókörön belül van a harcos, akkor sima Kezdeményezés dönt
+- Ha `Max Mozgás x 2` hatókörön belül van a harcos, akkor a szokásos Roham és max `1` db támadás
+- Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
 
 ---
 ### Varázslások száma körönként - Rizikó varázslatnál
