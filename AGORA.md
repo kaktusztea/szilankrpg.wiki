@@ -10,7 +10,7 @@ Képzettségpróbáknál is csökkenjen a büntetés a foktól függően?
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kultúrkör)
 
-- Legyen inkább fortély? (1, 2, 3 fokú?)
+- Legyen inkább fortély? (1, 2, 3 fokú?) - ez megoldja a tudós karakter problémát, aki alig, vagy nem járt ott, de sokat tanult róla otthon
 - Legyen Háttér, de 1, 2, 3 fokú? Jelenleg 1 fokú.
 
 Mi lesz a pyarroni tudóssal, aki nem járt Toronban, de mindent elolvasott róla?
