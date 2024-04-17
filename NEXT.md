@@ -3,6 +3,11 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
 
 ---
+## Karakteralkotó tennivalók
+
+→ [Link](TODO.ISSUE.karakteralkoto.ods)
+
+---
 ## Varázslás sebesség
 - Ezeket még beilleszteni a meglevő szövegbe
 - A "Harcmodort" a varázslatban használt Arkánumok közül a legalacsonyabb szintű adja.
