@@ -31,6 +31,16 @@ Formulák
 <br />
 
 ---
+## Buff hogyan működjön
+
+Ne direktben harcértékeket tápoljon!
+
+Freevo:
+- "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
+- Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
+- "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
+
+---
 ## Vegyes mágia ötletek  - RAW alá?
 
 ### Erősség és Komplexitás próbák
