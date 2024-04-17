@@ -55,6 +55,12 @@ Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adna
   - **MODELL-C**: a varázslatban használt Arkánumok közül a legmagasabb **Erősség** szint adja az értéket
   - Mivel ez az egész varázslatra vonatkozik, lehet hogy át kéne nevezni "Varázslat-sebességre"
 
+- "Varázskeret"
+  - **MODELL-Z** (jelenlegi): `"Varázskeret" = Mágia Tradíció szint + ⭕Gyorsaság⭕ tulajdonság`
+  - **MODELL-Y**: az **Összpontosítás** képzettséget is valahogy belevenni...?
+    - Ha összeadjuk őket, az táp a harcosokkal szemben
+    - De lehet, hogy mégse táp, mert a **MODELL-B**-nél hamar el lehet érni elég nagy értékeket.
+
 → **M**: Lassabb varázslás, de magasabb nehézségre is tudok at-will-t (ezzel is lehet trükközni)\
 → **B**: Ezt nem támogatom, mert akkor nyugisabb környezetben simán lehet sokkal nehezebb varázslatokat ellőni, a skála pedig nem től széles, hogy ez beleférjen
 
