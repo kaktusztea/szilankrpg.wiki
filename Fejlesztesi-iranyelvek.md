@@ -54,7 +54,7 @@ Amit ki kell dolgozni minden képzettségnél:
 - Példákat írni az egyes képzettségpróba-nehézségekre
 - Az adott szinteken mit tud biztos tudásból a karakter
 - Képzettségek egyes szintjei által adott speciális bónuszok
-  - Ezek lehetnek tanulandó fortélyok (`15 KP`) vagy ingyenes [Háttér fortélyok](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md)
+  - Ezek lehetnek tanulandó fortélyok (`15 KP`) vagy ingyenes [Bónusz Hátterek](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md)
   - Ne adjanak hatalmas tápot, legyen sokkal fontosabb a hangulatosos, misztikus, "élmény" vonal
   - Példa: Lopózás/rejtőzés `12.szint` vagy `15.szint`(?): nem hagy nyomot a hóban (lásd mortelek). 
   - esetleg az adott szintekhez oda lehet írni, hogy az a szint melyik fortély (egyik) követelménye
