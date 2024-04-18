@@ -9,6 +9,29 @@
 
 
 ---
+## Képzettségpróba példa update
+- Változtak a képzettségek / fortélyok
+https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal
+
+---
+## Fegyverek - KF: frissíteni a definíciót
+
+Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
+
+Érintett fegyverek:
+- fejvadász kard
+- pugoss
+- lagoss
+- sequor
+- mara sequor
+- kígyókard
+
+---
+## Szálfegyveres közrefogása
+
+Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
+
+---
 ## Sebző taktika nem kell
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
@@ -33,28 +56,6 @@ https://github.com/kaktusztea/km100/wiki/AGORA#sebz%C5%91-taktika-nem-kell
 Ezt ne így! Páncél nélkül talált területnél hasson csak.
 
 
----
-## Képzettségpróba példa update
-- Változtak a képzettségek / fortélyok
-https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal
-
----
-## Fegyverek - KF: frissíteni a definíciót
-
-Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
-
-Érintett fegyverek:
-- fejvadász kard
-- pugoss
-- lagoss
-- sequor
-- mara sequor
-- kígyókard
-
----
-## Szálfegyveres közrefogása
-
-Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
 
 ---
 ## Íjak erőbónuszai
