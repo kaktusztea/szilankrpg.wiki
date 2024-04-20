@@ -18,5 +18,6 @@
 - TÉ levonások beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
+- Varázslás KÉ külön
 - Duplikátumok ellenőrzése (képzettség, fortély)
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
