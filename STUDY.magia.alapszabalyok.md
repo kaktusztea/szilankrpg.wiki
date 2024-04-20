@@ -1,5 +1,16 @@
 ## Mágia alapszabályok
 
+### Varázslások száma
+
+→ Az [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama__akcio__mozgas.md) nagy része megvan, itt a bizonytalan részek kitárgyalását végezzük.
+
+Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
+- "Sebesség-bünti": +X   VAGY
+- "Non-combat / ceremoniális": harcban nem is lehet
+- valami rendes nevet kitalálni a fenti kettőre (Sebesseg-teher?, Plusz Sebesség?)
+- ez statikusan hozzáadódna a formula-sebességhez
+
+
 ### Tradíciók
 
 - **Átfogó** primer képzettség (`szint+3` határig növelhető)
