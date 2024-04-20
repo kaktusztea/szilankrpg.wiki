@@ -9,8 +9,9 @@ Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
 - "Non-combat / ceremoniális": harcban nem is lehet
 - valami rendes nevet kitalálni a fenti kettőre (Sebesseg-teher?, Plusz Sebesség?)
 - ez statikusan hozzáadódna a formula-sebességhez
+<br />
 
-
+---
 ### Tradíciók
 
 - **Átfogó** primer képzettség (`szint+3` határig növelhető)
