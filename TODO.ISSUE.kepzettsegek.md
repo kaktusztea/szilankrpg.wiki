@@ -1,21 +1,6 @@
 # TODO
 
 ---
-## Alternatív 
-
-Ha a 6 helyett 9-es skála lenne (2-es "réssel"), az így nézne ki:
-```
-6-8-10-12-14-16-18-20-22
-```
-(itt az istencsászár is elronthatja 10%-ban a legnehezebb próbát)
-
-VAGY
-
-```
-5-7-9-11-13-15-17-19-21
-```
-
----
 ## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
@@ -49,11 +34,6 @@ Kidolgozni őket.
 # ISSUE
 
 ---
-## Méregkeverés képzettség
-
-### Inkonzisztencia
-Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
-Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
 
 ### Hosszabb elkészítés bónuszai
 
