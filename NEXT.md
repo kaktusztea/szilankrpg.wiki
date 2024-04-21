@@ -7,6 +7,14 @@
 
 → [Link](TODO.ISSUE.karakteralkoto.ods)
 
+——-
+
+## Méregkeverés képzettség
+
+### Inkonzisztencia
+Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
+Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
+
 
 ---
 ## Képzettségpróba példa update
