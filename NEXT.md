@@ -14,6 +14,13 @@
 - 1.szinten: 3 pont Helyismeret Háttérre
 
 ---
+## Nyelvismeret limit
+
+Nyelvismeretre [ne legyen felső limit](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#nyelvismeretekre-nincs-fels%C5%91-korl%C3%A1t).
+  
+
+
+---
 ## Méregkeverés képzettség
 
 ### AGÓRA tapasztalatok
