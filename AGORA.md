@@ -25,7 +25,7 @@ Ez jó lenne, mert így a tudós problémáját is tudjuk kezelni. Plusz korlát
 
 Eddig, amíg külön volt "Történelemismeret - adott régió", mindenki kapott ingyé' 3 szintet arra a régióra, ahonnan származik.
 
-Viszont most már van Kultúrkör és Helyismeret. Szerintem  NE járjon egyáltalán Történelemismeret - főleg hogy már Átfogó és csak 1 van belőle.
+Viszont most már van [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kult%C3%BArk%C3%B6r-adott-kult%C3%BArk%C3%B6r-3) és [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3) Bónusz Háttér. Szerintem így NE járjon egyáltalán Történelemismeret ingyé - főleg hogy már Átfogó képzettség lett és csak 1 van belőle.
 
 
 ---
