@@ -10,7 +10,8 @@
 ---
 ## Méregkeverés képzettség
 
-### AGÓRA tapasztalatok
+### AGÓRA tapasztalatok
+
 Ezeket beírni
 
 ### Inkonzisztencia
