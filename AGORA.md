@@ -48,6 +48,13 @@ Maradjon így? A Nyelvismeretet én nem tenném ingyenessé, jó, ha tanulni kel
 
 Ez is k20+X. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
 
+---
+## Méregkeverés
+
+Hosszabb elkészítés bónuszai, Passzív méregismeret, másodlagos hatás, stb:
+
+[Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#hosszabb-elk%C3%A9sz%C3%ADt%C3%A9s-b%C3%B3nuszai)
+
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
