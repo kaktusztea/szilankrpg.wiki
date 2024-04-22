@@ -31,9 +31,9 @@ Viszont most már van [Kultúrkör](https://github.com/kaktusztea/km100/blob/mas
 ---
 ## Könnyű képzettségek
 
-Már csak a Nyelvismeret és a Zenélés (hangszercsoport), ami Könnyű, a többiből Háttér lett.
+Már csak a [Nyelvismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyelvismeret.md) és a [Zenélés (hangszercsoport)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md), ami Könnyű, a többiből Háttér lett.
 
-Maradjon így? A [Nyelvismeretet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyelvismeret.md) és a [Zenélést](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md) sem tenném ingyenessé, jó, ha tanulni kell.
+Maradjon így? Egyiket sem tenném ingyenessé, jó, ha tanulni kell őket.
 
 ---
 ## Sebzés és VÉ csökk
