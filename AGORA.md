@@ -17,8 +17,7 @@ Ez jó lenne, mert így a tudós problémáját is tudjuk kezelni. Plusz korlát
 
 - Beolvasszuk valamibe?
 - Legyen ennek is Kultúrkör függősége?
-
-- [Vallásismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/vallasismeret.md)
+- [Vallásismeret link](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/vallasismeret.md)
 
 
 ---
