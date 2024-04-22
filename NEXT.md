@@ -15,6 +15,10 @@
 Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
 Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
 
+---
+## Varázslások száma beír
+
+→ [Link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
 ---
 ## Képzettségpróba példa update
