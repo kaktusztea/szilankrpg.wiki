@@ -7,8 +7,7 @@
 
 → [Link](TODO.ISSUE.karakteralkoto.ods)
 
-——-
-
+---
 ## Méregkeverés képzettség
 
 ### Inkonzisztencia
