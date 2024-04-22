@@ -20,6 +20,15 @@ Ez jó lenne, mert így a tudós problémáját is tudjuk kezelni. Plusz korlát
 
 - [Vallásismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/vallasismeret.md)
 
+
+---
+## Ingyenes 3 szint Történelemismeret képzettségre
+
+Eddig, amíg külön volt "Történelemismeret - adott régió", mindenki kapott ingyé' 3 szintet arra a régióra, ahonnan származik.
+
+Viszont most már van Kultúrkör és Helyismeret. Szerintem  NE járjon egyáltalán Történelemismeret.
+
+
 ---
 ## Könnyű képzettségek
 
