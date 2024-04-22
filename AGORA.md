@@ -37,6 +37,13 @@ Már csak a Nyelvismeret és a Zenélés (hangszercsoport), ami Könnyű, a töb
 Maradjon így? A Nyelvismeretet én nem tenném ingyenessé, jó, ha tanulni kell.
 
 ---
+## Sebzés és VÉ csökk
+
+- [Sebzés leírása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#sebz%C3%A9s)
+- Probléma: Ha találat van ÉS levédi a páncél az SP-t, akkor nincs VÉ csökkenés (sebzésnél nincs kis/nagykocka), míg ha nincs sebzés, akkor van... Erre kitalálni valami nem bonyolított megoldást.
+
+
+---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
