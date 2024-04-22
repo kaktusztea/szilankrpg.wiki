@@ -13,6 +13,12 @@ Indokoltnak kell lennie, KM-nek rá kell bólintani (előtörténet, eddigi kala
 Ez jó lenne, mert így a tudós problémáját is tudjuk kezelni. Plusz korlátot szabunk az esztelen tápolásnak (beírok 50 várost, meg az össze kultúrkört), illetve lehet egy 5.szinten indított karakternek is több ilyen ismerete, akkor is, ha a KM-mel ez az első kalandja. 
 
 ---
+## Kultúrkörök listája
+
+→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#kult%C3%BArk%C3%B6r-lista)
+
+
+---
 ## Vallásismeret képzettség
 
 - Beolvasszuk valamibe?
