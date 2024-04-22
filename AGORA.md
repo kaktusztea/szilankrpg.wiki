@@ -3,7 +3,7 @@
 ---
 ## Szabad pontok szintenként
 
-Ebből [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kult%C3%BArk%C3%B6r-adott-kult%C3%BArk%C3%B6r-3) VAGY [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3) Bónsuz Háttérre lehet költeni (mindkettő 3 fokú).
+Ebből [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kult%C3%BArk%C3%B6r-adott-kult%C3%BArk%C3%B6r-3) VAGY [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3) Bónusz Háttérre lehet költeni (mindkettő 3 fokú).
 
 - `1.Tsz`: `3 pont` Kultúrkörre, `3 pont` Helyismeretre.
 - Minden további szinten: `2 pont`, ami bármire költhető.
