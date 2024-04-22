@@ -3,7 +3,10 @@
 ---
 ## Szabad pontok szintenként
 
-Ebből [Kultúrkörre](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kult%C3%BArk%C3%B6r-adott-kult%C3%BArk%C3%B6r-3) VAGY [Helyismeretre](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3) lehet költeni. `2 pont / szint`?
+Ebből [Kultúrkörre](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kult%C3%BArk%C3%B6r-adott-kult%C3%BArk%C3%B6r-3) VAGY [Helyismeretre](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3) lehet költeni.
+
+- `1.Tsz`: `3 pont` Kultúrkörre, `3 pont` Helyismeretre.
+- Minden további szinten: `2 pont`, ami bármire költhető.
 
 Indokoltnak kell lennie, KM-nek rá kell bólintani (előtörténet, eddigi kalandok), vagy néha meg is szabhatja, mire kell költeni.
 
