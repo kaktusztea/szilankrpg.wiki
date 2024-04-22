@@ -19,17 +19,57 @@
 Nyelvismeretre [ne legyen felső limit](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#nyelvismeretekre-nincs-fels%C5%91-korl%C3%A1t).
   
 
-
 ---
 ## Méregkeverés képzettség
 
-### AGÓRA tapasztalatok
+### AGÓRA tapasztalatok - beírni
 
-Ezeket beírni
+- Félrevezető tünetek: +3/+6
+- méreg azonosítás. Fix célszám
+  - alap: 9 (átlagos)
+  - ha félrevezető: +3/+6
+- Élettan fortély ad bónusz (+2/+4)
+- Méregkeverés képz. (??)
 
-### Inkonzisztencia
-Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
-Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
+
+#### Méregérzékelés
+- Érzékenység tulajdonságpróba
+ - alap: 4 (átlagos)
+ - plusz hordozónként: mindegyikre külön próba. Ha természetes a komponens, akkor arra nem.
+ - kis (fél) mennyiség: +1
+ - dupla mennyiség: -1
+ - szagtalan/ színtelen: +1
+
+Akinek van Méregérzékelése, az képzettségpróbát IS dobhat.
+Először ezt dobjuk.
+
+
+#### Méregkeverés szint spec módosítók alá: természetes komponens az összes komp. kivéve 1.
+Ez is plusz nehézség: +3
+- ez a példa mérget (Múló évszakok) is módosítja
+
+
+#### Adagok
+- Normál adag
+- Kis adag: -50% lefele kerekítve (erősség változás)
+- Nagy adag: + 50% lefele kerekítve (erősség változás)
+
+#### Hány adagot lehet készíteni?
+Közönséges mérgekből bármennyi. Alapanyagtól függ. Aminek nagyon spéci alapanyagai vannak, az még kaland alap is lehet.
+
+
+#### Ellenméreg
+Ugyanazok a képzettségek mint a keverésnél.
+
+
+#### Légméreg, ami nem oszlik el
+Olyan fizikai közvetítő kell, ami ezt megoldja: egy labdacs, ami látványosan okádja a füstöt. Nincs nehézség módosító.
+
+#### Fajok
+Ne legyen differenciálás csak "Különleges Faj"-nál.
+
+### Inkonzisztencia !
+Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗ Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
 
 ### [Méregkeverés TODO](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
 - Hosszabb elkészítés bónuszai
