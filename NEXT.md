@@ -10,9 +10,17 @@
 ---
 ## Méregkeverés képzettség
 
+### AGÓRA tapasztalatok
+Ezeket beírni
+
 ### Inkonzisztencia
 Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗
 Módosító még: másodlagos hatás erősítése. Hatás szintenként: +3?
+
+### [Méregkeverés TODO](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
+- Hosszabb elkészítés bónuszai
+- Passzív méregismeret: ő simán felveszi alacsony szinten a Méregkeverést. Úgy is 2 próba dobható.
+- Mérgek hatása
 
 ---
 ## Varázslások száma beír
@@ -67,6 +75,10 @@ https://github.com/kaktusztea/km100/wiki/AGORA#sebz%C5%91-taktika-nem-kell
 Ezt ne így! Páncél nélkül talált területnél hasson csak.
 
 
+---
+## Elemi Mágia adaptálása Varázskerethez
+
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
 
 ---
 ## Íjak erőbónuszai
