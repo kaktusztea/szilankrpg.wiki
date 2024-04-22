@@ -40,12 +40,7 @@ Kidolgozni őket.
 
 Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát egy 29-es (max) nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható. Mennyi legyen a max?
 
-### Passzív méregismeret
-
-Legyen ilyen passzív ismeretet adó képzettség? Pl. jellegzetes szagok, anyagok feismerése (pl. testőr, ételkóstoló számára)?
-
-
-### Mérgek
+### Mérgek hatása
 
 - Másodlagos hatása
 - Hatás időtartama
