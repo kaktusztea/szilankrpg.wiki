@@ -32,8 +32,6 @@ Maradjon így? A Nyelvismeretet én nem tenném ingyenessé, jó, ha tanulni kel
 
 Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adnak, hanem opciókat nyitnak meg több képzettségben.
 
-Például könyvelést átnézni Nyomozással csak akkor lehet, ha van Pénzügyek fortély, egyébként nem mondanak semmit a számok.
-
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
