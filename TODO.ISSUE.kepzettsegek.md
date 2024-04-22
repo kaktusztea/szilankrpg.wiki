@@ -34,6 +34,7 @@ Kidolgozni őket.
 # ISSUE
 
 ---
+## Méregkeverés
 
 ### Hosszabb elkészítés bónuszai
 
