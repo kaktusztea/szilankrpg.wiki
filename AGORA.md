@@ -28,12 +28,6 @@ Már csak a Nyelvismeret és a Zenélés (hangszercsoport), ami Könnyű, a töb
 Maradjon így? A Nyelvismeretet én nem tenném ingyenessé, jó, ha tanulni kell.
 
 ---
-## Fortélyok általános szerepe, Jogismeret (K), Pénzügyek (F) (Márk)
-
-Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adnak, hanem opciókat nyitnak meg több képzettségben.
-
-
----
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
