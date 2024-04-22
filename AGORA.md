@@ -74,6 +74,6 @@ Szedjünk össze hangulatos mágiát használó regénybeli varázshasználókat
 
 Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
 
-- legyen Primer képzettség (mágikus hatása van és táp)
+- legyen Primer képzettség az Ősi nyelv IS (mágikus hatása van és táp)
 - Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint-8`-nak számít.
 - Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
