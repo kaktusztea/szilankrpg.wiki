@@ -26,7 +26,7 @@ Ez jó lenne, mert így a tudós problémáját is tudjuk kezelni. Plusz korlát
 
 Eddig, amíg külön volt "Történelemismeret - adott régió", mindenki kapott ingyé' 3 szintet arra a régióra, ahonnan származik.
 
-Viszont most már van Kultúrkör és Helyismeret. Szerintem  NE járjon egyáltalán Történelemismeret.
+Viszont most már van Kultúrkör és Helyismeret. Szerintem  NE járjon egyáltalán Történelemismeret - főleg hogy már Átfogó és csak 1 van belőle.
 
 
 ---
