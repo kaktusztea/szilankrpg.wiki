@@ -62,12 +62,6 @@ Számítson, hogy mennyivel lett meg?
 Számítson, ha biztos tudásból van meg?
 
 ---
-
-## Összpontosítás képzettség
-
-Legyen egyáltalán? (Márk)
-
----
 ## Nyelvismeretekre nincs felső korlát
 
 Már 1. szinten is fel lehet venni őket bármilyen szinten.
