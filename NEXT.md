@@ -8,6 +8,12 @@
 → [Link](TODO.ISSUE.karakteralkoto.ods)
 
 ---
+## Karakteralkotáshoz beírni
+
+- 1.szinten: 3 pont Kultúrkör Háttérre
+- 1.szinten: 3 pont Helyismeret Háttérre
+
+---
 ## Méregkeverés képzettség
 
 ### AGÓRA tapasztalatok
