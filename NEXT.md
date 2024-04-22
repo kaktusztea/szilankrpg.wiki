@@ -120,7 +120,8 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 
 ---
 ## Harci Anatómia
-https://github.com/kaktusztea/km100/wiki/AGORA#sebz%C5%91-taktika-nem-kell
+- https://github.com/kaktusztea/km100/wiki/AGORA#sebz%C5%91-taktika-nem-kell
+- https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#harci-anat%C3%B3mia-fort%C3%A9ly
 - Sebző taktika: megszűnt, a hivatkozásokat törölni rá
 - Újragondolni az egész Harci Anatómiát
 - Update erre: 
