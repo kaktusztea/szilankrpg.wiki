@@ -53,7 +53,7 @@ Ez is k20+X. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktuszt
 
 Hosszabb elkészítés bónuszai, Passzív méregismeret, másodlagos hatás, stb:
 
-[Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek)
+[Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
 
 
 ---
