@@ -1,6 +1,30 @@
 # Agóra - átbeszélendők személyesen
 
 ---
+## Szabad pontok szintenként
+
+Ebből Kultúrkörre VAGY Helyismeretre lehet költeni. `2 pont / szint`?
+
+Indokoltnak kell lennie, KM-nek rá kell bólintani (előtörténet, eddigi kalandok), vagy néha meg is szabhatja, mire kell költeni.
+
+Ez jó lenne, mert így a tudós problémáját is tudjuk kezelni. Plusz korlátot szabunk az esztelen tápolásnak (beírok 50 várost, meg az össze kultúrkört), illetve lehet egy 5.szinten indított karakternek is több ilyen ismerete, akkor is, ha a KM-mel ez az első kalandja. 
+
+---
+## Vallásismeret képzettség
+
+- Beolvasszuk valamibe?
+- Legyen ennek is Kultúrkör függősége?
+
+- [Vallásismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/vallasismeret.md)
+
+---
+## Könnyű képzettségek
+
+Már csak a Nyelvismeret és a Zenélés (hangszercsoport), ami Könnyű, a többiből Háttér lett.
+
+Maradjon így? A Nyelvismeretet én nem tenném ingyenessé, jó, ha tanulni kell.
+
+---
 ## Fortélyok általános szerepe, Jogismeret (K), Pénzügyek (F) (Márk)
 
 Márk: "Szerintem az is opció lehet, hogy bizonyos fortélyok nem bónuszt adnak, hanem opciókat nyitnak meg több képzettségben.
@@ -27,6 +51,5 @@ Szedjünk össze hangulatos mágiát használó regénybeli varázshasználókat
 Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
 
 - legyen Primer képzettség (mágikus hatása van és táp)
-- Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint/3` értékűnek számít
+- Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint-8`-nak számít.
 - Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
-
