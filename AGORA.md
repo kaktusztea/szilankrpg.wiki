@@ -44,6 +44,12 @@ Maradjon így? A Nyelvismeretet én nem tenném ingyenessé, jó, ha tanulni kel
 
 
 ---
+## Zuhanás, megégés, zúzódásból adódó sebesülések
+
+Ez is k20+X. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
+
+
+---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
