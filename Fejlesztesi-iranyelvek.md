@@ -68,6 +68,9 @@ Amit ki kell dolgozni minden képzettségnél:
 
 - A Fortélyok lehetőleg ne is nagyon tápoljanak konkrét számértékeket, inkább speciális képességeket, lehetőségeket adjanak.
 
+- Az is opció lehet, hogy bizonyos fortélyok nem bónuszt adnak, hanem opciókat nyitnak meg több képzettségben.
+
+
 ---
 
 ## Alapelvek fortélyok kidolgozásához, Fortély „Táp kategóriák”
