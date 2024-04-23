@@ -276,8 +276,9 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 
 [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
 
-Pl. zuhanás, megégés, zúzódás, varázslatok sebzése. Ezeket hogy dobjuk?\
-Ezeknek is meghatározzunk sebzést, mint a fegyvereknek (+`x+k20`)?
+Természetesen nem csak fegyverek okozhatnak sérülést, hanem egy mágikus tűzgolyó, zuhanás a tetőről, stb. A mágikus hatások sebzéseit a [Mágia](090_magiarendszer.md) fejezetben tárgyaljuk, bővebben lásd ott.
+
+Zuhanás, zúzódás, egyéb fizikai sérülések esetén a KM meghatároz egy sebzés értéket ugyanúgy, akár egy fegyver esetében. Pl. `K20+5`. Az **SFÉ** ilyen esetekben legtöbbször nem számít, vagy csak igen mérsékelten. Ha számít, akkor általában a **zúzó SFÉ** értéket használjuk, de KM dönt, mivel ahány eset annyiféle.
 
 ---
 ## Példák sebzésre
