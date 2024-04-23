@@ -36,7 +36,7 @@ Konkrétan ezek szintjei mit adjanak és hogy viszonyuljanak a Vakharchoz. Ebben
 
 ## Mágikus tradíciók későbbi tanulása ötlet
 
-Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 6. szinttől "aktívak".\ 
+Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 6. szinttől "aktívak".\
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
 
 
