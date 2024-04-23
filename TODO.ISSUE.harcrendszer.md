@@ -273,9 +273,8 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 
 ---
 ## Nem harci sebződések
-`PROB_HARC_#57.`
 
-- [link](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
+[Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
 
 Pl. zuhanás, megégés, zúzódás, varázslatok sebzése. Ezeket hogy dobjuk?\
 Ezeknek is meghatározzunk sebzést, mint a fegyvereknek (+`x+k20`)?
