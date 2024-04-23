@@ -10,7 +10,7 @@ Ebből [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/042_bonu
 
 Indokoltnak kell lennie, KM-nek rá kell bólintani (előtörténet, eddigi kalandok), vagy néha meg is szabhatja, mire kell költeni.
 
-Ez jó lenne, mert így a tudós problémáját is tudjuk kezelni. Plusz korlátot szabunk az esztelen tápolásnak (beírok 50 várost, meg az össze kultúrkört), illetve lehet egy 5.szinten indított karakternek is több ilyen ismerete, akkor is, ha a KM-mel ez az első kalandja. 
+Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni. Plusz korlátot szabunk az esztelen tápolásnak (beírok 50 várost, meg az össze kultúrkört), illetve lehet egy 5.szinten indított karakternek is több ilyen ismerete, akkor is, ha a KM-mel ez az első kalandja. 
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
