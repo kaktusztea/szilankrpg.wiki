@@ -1,9 +1,13 @@
 # TODO
 
 ---
-## Új fortélyok kidolgozása
+## Új művészeti Fortélyok?
 
-képzettség-kapcsoltak, kérdés, hogy mennyi kell?
+- Mint az [Irodalmár](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irodalmar.md).
+- Ide tartozik, a [Zeneszerző](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneszerzo.md) is? Ami viszont képzettség!!
+- A többire is 1-1 fortély, amiben az alkotóság is benne van.
+- Műveltség képzettség követelmény??
+- Most van "Festő" nüansz Háttér
 
 ---
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
