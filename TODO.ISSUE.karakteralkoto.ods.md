@@ -3,7 +3,7 @@
 - Új szekciók
   - Helyismeret
   - Kultúrkör (A Hátterek közé jó?)
-  - Nyelvismeret (Könnyű helyett?)
+  - Nyelvismeret (Könnyű helyett?). Nyelvismeretre nem vonatkozik a szint limit.
 - Nyelveknek hely (legördülő miatt gond)
 - többször felvehető képzettségeknek plusz infó hely
 - Manőverek legördülőből
