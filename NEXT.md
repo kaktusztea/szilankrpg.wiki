@@ -8,18 +8,6 @@
 → [Link](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Karakteralkotáshoz beírni
-
-- 1.szinten: 3 pont Kultúrkör Háttérre
-- 1.szinten: 3 pont Helyismeret Háttérre
-
----
-## Nyelvismeret limit
-
-Nyelvismeretre [ne legyen felső limit](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#nyelvismeretekre-nincs-fels%C5%91-korl%C3%A1t).
-  
-
----
 ## Méregkeverés képzettség
 
 ### AGÓRA tapasztalatok - beírni
@@ -75,6 +63,13 @@ Méreg erőssége, ❗nem szintje!!❗ (Táblázat) Javítani❗ Módosító mé
 - Hosszabb elkészítés bónuszai
 - Passzív méregismeret: ő simán felveszi alacsony szinten a Méregkeverést. Úgy is 2 próba dobható.
 - Mérgek hatása
+
+---
+## Karakteralkotáshoz beírni
+
+- 1.szinten: 3 pont Kultúrkör Háttérre
+- 1.szinten: 3 pont Helyismeret Háttérre
+
 
 ---
 ## Varázslások száma beír
