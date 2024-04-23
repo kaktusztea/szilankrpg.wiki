@@ -1,10 +1,12 @@
 ## Karakteralkotó ODS file
 
+- Új szekciók
+  - Helyismeret
+  - Kultúrkör (A Hátterek közé jó?)
+  - Nyelvismeret (Könnyű helyett?)
 - Nyelveknek hely (legördülő miatt gond)
 - többször felvehető képzettségeknek plusz infó hely
-- Sans betű kiirtása
 - Manőverek legördülőből
-- Képletek egyszerűsítése CharGPT-vel
 - Sok beágyazott IF helyett `ISBLANK()` használata
 - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Belharc
@@ -21,3 +23,4 @@
 - Varázslás KÉ külön
 - Duplikátumok ellenőrzése (képzettség, fortély)
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
+- Sans betű kiirtása
