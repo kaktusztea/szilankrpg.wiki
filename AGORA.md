@@ -16,7 +16,7 @@ Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni
 ## Szabad pontok II.
 
 A fenti, Szabad Pontok (`SzP`) megoldást ki lehetne terjeszteni másra is.\
-Márk ötlete alapján, "unlock"-olhatunk egy képzettségek alapból nem használható al-területeit.
+Márk ötlete alapján, "unlock"-olhatunk egyes képzettségek alapból nem használható al-területeit.
 A változtatás, hogy ezt (ingyenes) `SzP` költésével lehetne megtenni.\
 **Könnyű képzettség egyedül a Nyelvismeret maradna.**
 
@@ -31,9 +31,9 @@ Például:
 
 Igen, nekem is eszembe jutott, hogy a "Szekunder KP"-kat találtam fel újra 🙂.
 
-DE! Valójában a "**Könnyű**" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos.
+DE! Valójában a "**Könnyű**" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos. Nem véletlen, hogy "Speciális/Könnyű" volt régen a "legolcsóbb" képzettség típus neve. A Speciális jelleg megjelenik az egyes képzettségek "tuningolásában".
 
-Emellett a múltkor kitalált Háttérek (Helyismeret, Kultúrkör) keretet kapnának.
+Emellett a múltkor kitalált Háttérek (Helyismeret, Kultúrkör) is keretet kapnának.
 
 Ismeretek **táp** szerint legerősebbtől leggyengébbig:
 - **Primer ismeretek** (Harci, mágikus, erős világi képzettségek, fortélyok, HM)
