@@ -89,11 +89,25 @@ Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktus
 ---
 ## Méregkeverés
 
-- [Hosszabb elkészítés bónuszai, Passzív méregismeret, másodlagos hatás, stb:](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
+[TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
 
-- "Alvás": melyik "Hatás" kategóriába tartozzon? Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint pl. bódulatot...?
+### Hosszabb elkészítés bónuszai
 
-- [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat értékei jók?
+Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát egy 29-es (max) nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható. Mennyi legyen a max?
+
+### Mérgek hatása
+
+- Másodlagos hatás: A mérgeknek lehet ún. **Másodlagos hatása**, amely a sikeres próba esetén következik be. Ennek hatása legfeljebb a rendes hatásnál 1-el ⭕(2-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕))
+- Hatás időtartama: ??
+- Fájdalom mértéke (a fájdalmat okozó mérgeknél): ??
+
+### "Alvás": melyik "Hatás" kategóriába tartozzon?
+
+Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint pl. bódulatot...?
+
+### [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
+
+Jók az értékei?
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
