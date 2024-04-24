@@ -16,7 +16,7 @@ Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni
 ## Szabad pontok II.
 
 A fenti, Szabad Pontok (`SzP`) megoldást ki lehetne terjeszteni másra is.\
-Márk ötlete alapján, "unlock"-olhatunk egyes képzettségek alapból nem használható al-területeit. Egyfajta "parazita-ismereteknek" is felfogható, mert meglevő képzettség nélkül nem alkalmazható. Lehet szint követelménye is, ha nagyon akarjuk.
+Márk ötlete alapján, "unlock"-olhatunk velük egyes képzettségek alapból nem használható al-területeit. Egyfajta "parazita-ismereteknek" is felfoghatóak, mert meglevő képzettség nélkül nem alkalmazhatóak. Lehet szint követelményük is, ha nagyon akarjuk.
 
 A változtatás, hogy ezt a kiterjesztést (ingyenes) `SzP` költésével lehetne megtenni.\
 **Könnyű képzettség egyedül a Nyelvismeret maradna.**
