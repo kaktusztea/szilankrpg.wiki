@@ -13,6 +13,25 @@ Indokoltnak kell lennie, KM-nek rá kell bólintani (előtörténet, eddigi kala
 Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni. Plusz korlátot szabunk az esztelen tápolásnak (beírok 50 várost, meg az össze kultúrkört), illetve lehet egy 5.szinten indított karakternek is több ilyen ismerete, akkor is, ha a KM-mel ez az első kalandja. 
 
 ---
+## Szabad pontok II.
+
+A fenti, Szabad Pontok bekezdést ki lehetne terjeszteni másra is.\
+Márk ötlete alapján, "unlock"-olhatunk egy képzettség alapból nem használható al-területét.
+A változtatás, hogy ezt (ingyenes) SzP költésével lehetne megtenni.\
+**Könnyű képzettség egyedül a Nyelvismeret maradna.**
+
+Az SzP-ket (ingyen járna szintenként `2`) különböző Szabad Hátterekre lehessen költeni.
+
+Például:
+- **Zenélés** képzettség megint Átlagos lenne
+  - SzP-t lehetne költeni: "Hangszercsoport" Szabad Háttérre (2 fok).
+  - 0.fokon: -4 levonás, 1.fokon: -2 levonás, 2. fokon: nincs levonás a Zenélés képzettségpróbára
+
+Igen, nekem is eszembe jutott, hogy a "Szekunder KP"-kat találtam fel újra 🙂.
+
+DE! Valójában a "Könnyű" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos.
+
+---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
 → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#kult%C3%BArk%C3%B6r-lista)
