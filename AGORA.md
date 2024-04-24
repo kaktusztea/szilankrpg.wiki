@@ -15,31 +15,35 @@ Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni
 ---
 ## Szabad pontok II.
 
-A fenti, Szabad Pontok megoldást ki lehetne terjeszteni másra is.\
+A fenti, Szabad Pontok (`SzP`) megoldást ki lehetne terjeszteni másra is.\
 Márk ötlete alapján, "unlock"-olhatunk egy képzettségek alapból nem használható al-területeit.
-A változtatás, hogy ezt (ingyenes) SzP költésével lehetne megtenni.\
+A változtatás, hogy ezt (ingyenes) `SzP` költésével lehetne megtenni.\
 **Könnyű képzettség egyedül a Nyelvismeret maradna.**
 
-Az SzP-ket (ingyen járna szintenként `2`) különböző Szabad Hátterekre lehessen költeni.
+Az `SzP`-ket (ingyen járna szintenként `2`) különböző Szabad Hátterekre lehessen költeni.
 
 Például:
-- **Zenélés** képzettség megint Átlagos lenne
-  - SzP-t lehetne költeni: "Hangszercsoport" Szabad Háttérre (2 fok).
-  - 0.fokon: -4 levonás, 1.fokon: -2 levonás, 2. fokon: nincs levonás a Zenélés képzettségpróbára
+- **Zenélés** képzettség megint Átlagos lenne, 
+- `SzP`-t lehetne költeni: "Hangszercsoport" Szabad Háttérre (2 fok).
+  - `0.fokon`: `-4`
+  - `1.fokon`: `-2`
+  - `2.fokon`: nincs levonás a Zenélés képzettségpróbára
 
 Igen, nekem is eszembe jutott, hogy a "Szekunder KP"-kat találtam fel újra 🙂.
 
-DE! Valójában a "Könnyű" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos.
+DE! Valójában a "**Könnyű**" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos.
 
-Táp szerint legerősebbtől leggyengébbig:
-- Primer ismeretek
-- Szekunder ismeretek
-- Bónusz Hátterek (9, 12, 15 szinten kapott félmágikus extrák)
-- Szabad Hátterek (Szabad Pontokból vehető fel, képzettségeket egészít ki)
-- Összes többi Háttér
+Emellett a múltkor kitalált Háttérek (Helyismeret, Kultúrkör) keretet kapnának.
+
+Ismeretek **táp** szerint legerősebbtől leggyengébbig:
+- **Primer ismeretek** (Harci, mágikus, erős világi képzettségek, fortélyok, HM)
+- **Szekunder ismeretek** (minden egyéb ismeret, ami KP-ba kerül)
+- **Bónusz Hátterek** (9, 12, 15 szinten kapott félmágikus extrák)
+- **Szabad Hátterek** (Szabad Pontokból vehető fel, képzettségeket egészít ki)
+- **Összes többi Háttér**
   - Faj
   - Karma
-  - Nüansz/művészeti
+  - Nüansz/művészeti (ezeket beolvasztanám a Szabad Hátterek alá)
   - Származás
   - Jellem
   - Küllem
