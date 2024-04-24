@@ -14,15 +14,10 @@
 Ugyanazok a képzettségek mint a keverésnél.
 
 
-### [Méregkeverés TODO](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
-- Hosszabb elkészítés bónuszai
-
-
 ---
-## Karakteralkotáshoz beírni
-
-- 1.szinten: 3 pont Kultúrkör Háttérre
-- 1.szinten: 3 pont Helyismeret Háttérre
+## Képzettségpróba példa update
+- Változtak a képzettségek / fortélyok
+https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal
 
 
 ---
@@ -30,10 +25,6 @@ Ugyanazok a képzettségek mint a keverésnél.
 
 → [Link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
----
-## Képzettségpróba példa update
-- Változtak a képzettségek / fortélyok
-https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal
 
 ---
 ## Fegyverek - KF: frissíteni a definíciót
