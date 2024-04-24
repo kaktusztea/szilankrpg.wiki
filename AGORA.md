@@ -39,7 +39,7 @@ Emellett a múltkor kitalált Háttérek (Helyismeret, Kultúrkör) is keretet k
 Ismeretek **táp** szerint legerősebbtől leggyengébbig:
 - **Primer ismeretek** (Harci, mágikus, erős világi képzettségek, fortélyok, HM)
 - **Szekunder ismeretek** (minden egyéb ismeret, ami KP-ba kerül)
-- **Bónusz Hátterek** (9, 12, 15 szinten kapott félmágikus extrák)
+- **Bónusz Hátterek** (9, 12, 15 szinten ingyen kapott félmágikus extrák)
 - **Szabad Hátterek** (Szabad Pontokból vehető fel, képzettségeket egészít ki)
 - **Összes többi Háttér**
   - Faj
