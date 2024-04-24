@@ -27,12 +27,13 @@ Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni
 
 
 ---
-## Ingyenes 3 szint Történelemismeret képzettségre
+## Ingyenes 3 szint Történelemismeret és Vallásimseret képzettségre
 
-Eddig, amíg külön volt "Történelemismeret - adott régió", mindenki kapott ingyé' 3 szintet arra a régióra, ahonnan származik.
+Eddig, amíg külön volt "Történelemismeret - adott régió", mindenki kapott ingyé' 3 szintet arra a régióra (1.Tsz-en), ahonnan származik.
 
 Viszont most már van [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kult%C3%BArk%C3%B6r-adott-kult%C3%BArk%C3%B6r-3) és [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3) Bónusz Háttér. Szerintem így NE járjon egyáltalán Történelemismeret ingyé - főleg hogy már Átfogó képzettség lett és csak 1 van belőle.
 
+Vallásismeret még van külön-külön panteonokra (Átlagos), de annak a bónuszát is megszűntetném.
 
 ---
 ## Könnyű képzettségek
