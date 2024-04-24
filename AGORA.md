@@ -89,10 +89,11 @@ Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktus
 ---
 ## Méregkeverés
 
-Hosszabb elkészítés bónuszai, Passzív méregismeret, másodlagos hatás, stb:
+- [Hosszabb elkészítés bónuszai, Passzív méregismeret, másodlagos hatás, stb:](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
 
-[Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
+- "Alvás": melyik "Hatás" kategóriába tartozzon? Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint pl. bódulatot...?
 
+- [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat értékei jók?
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
