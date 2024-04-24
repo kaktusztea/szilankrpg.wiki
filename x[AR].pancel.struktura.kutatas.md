@@ -1,4 +1,4 @@
-## Kutatott anyagok
+## Páncélok, páncél struktúrák kutatott anyagai
 
 ### Fegyverkabát
 
