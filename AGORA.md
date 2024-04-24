@@ -31,6 +31,19 @@ Igen, nekem is eszembe jutott, hogy a "Szekunder KP"-kat találtam fel újra �
 
 DE! Valójában a "Könnyű" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos.
 
+Táp szerint legerősebbtől leggyengébbig:
+- Primer ismeretek
+- Szekunder ismeretek
+- Bónusz Hátterek (9, 12, 15 szinten kapott félmágikus extrák)
+- Szabad Hátterek (Szabad Pontokból vehető fel, képzettségeket egészít ki)
+- Összes többi Háttér
+  - Faj
+  - Karma
+  - Nüansz/művészeti
+  - Származás
+  - Jellem
+  - Küllem
+
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
