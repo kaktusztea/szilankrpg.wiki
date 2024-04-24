@@ -15,7 +15,7 @@ Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni
 ---
 ## Szabad pontok II.
 
-A fenti, Szabad Pontok bekezdést ki lehetne terjeszteni másra is.\
+A fenti, Szabad Pontok megoldást ki lehetne terjeszteni másra is.\
 Márk ötlete alapján, "unlock"-olhatunk egy képzettség alapból nem használható al-területét.
 A változtatás, hogy ezt (ingyenes) SzP költésével lehetne megtenni.\
 **Könnyű képzettség egyedül a Nyelvismeret maradna.**
