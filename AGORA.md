@@ -32,7 +32,7 @@ Például:
 
 Igen, nekem is eszembe jutott, hogy a "Szekunder KP"-kat találtam fel újra 🙂.
 
-DE! Valójában a "**Könnyű**" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos. Nem véletlen, hogy "Speciális/Könnyű" volt régen a "legolcsóbb" képzettség típus neve. A Speciális jelleg megjelenik az egyes képzettségek "tuningolásában".
+DE! Valójában a "**Könnyű**" képzettségek KP igényét tennénk ingyenessé. Ez azért jó, mert hiába az alacsony KP igény, a közvetlen hasznot nem hajtó ismeretekre nem fog kevés KP-t sem költeni a játékos. Nem véletlen, hogy "Speciális/Könnyű" volt régen a "legolcsóbb" képzettség típus neve. A Speciális jelleg most megjelenne az egyes képzettségek "tuningolásában".
 
 Emellett a múltkor kitalált Háttérek (Helyismeret, Kultúrkör) is keretet kapnának.
 
