@@ -27,7 +27,7 @@ Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni
 
 
 ---
-## Ingyenes 3 szint Történelemismeret és Vallásimseret képzettségre
+## Ingyenes 3 szint Történelemismeret és Vallásismeret képzettségre
 
 Eddig, amíg külön volt "Történelemismeret - adott régió", mindenki kapott ingyé' 3 szintet arra a régióra (1.Tsz-en), ahonnan származik.
 
