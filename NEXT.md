@@ -12,14 +12,6 @@
 
 ### AGÓRA tapasztalatok - beírni
 
-- Félrevezető tünetek: +3/+6
-- méreg azonosítás. Fix célszám
-  - alap: 9 (átlagos)
-  - ha félrevezető: +3/+6
-- Élettan fortély ad bónusz (+2/+4)
-- Méregkeverés képz. (??)
-
-
 #### Méregérzékelés
 - Érzékenység tulajdonságpróba
  - alap: 4 (átlagos)
