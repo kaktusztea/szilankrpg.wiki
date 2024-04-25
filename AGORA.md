@@ -114,6 +114,8 @@ Megmaradjanak képzettségnek, vagy legyenek "Szabad Hátterek" a [Műveltség ]
 
 Ellenérv: A **Műveltség** passzív ismeret, ezek aktívak.
 
+Alternatíva: Legyen egy "**Művész**" képzettség, ezek pedig annak a Szabad Hátterei (1 fok elég?)
+
 - 🔵[Ének](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/enek.md)
 - 🔵[Festészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/festeszet.md)
 - 🔵[Kalligráfia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/kalligrafia.md)
