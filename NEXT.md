@@ -116,7 +116,8 @@ Melyik milyen bónuszt ad.
 ---
 ## Harci fortélyokon végigmenni
 
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)\
+→ Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
 
 ---
 ## Mágia todos, raw rendszerezni ezek alá
