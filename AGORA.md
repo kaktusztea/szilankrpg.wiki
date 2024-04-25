@@ -49,7 +49,7 @@ Ismeretek **táp** szerint legerősebbtől leggyengébbig:
 
 ### Szabad Hátterek listája
 
-A Hangszercsoport kivételével a többi most Bónusz Háttér, de azt a kategóriát meghagynánk a `9, 12, 15. szint` félmágikus bónuszainak
+A Hangszercsoport kivételével a többi most Bónusz Háttér, de azt a kategóriát meghagynánk a képzettségek `9, 12, 15. szint` félmágikus bónuszainak.
 
 - Hangszercsoport (Zenélés képzettséghez)
 - [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3)
