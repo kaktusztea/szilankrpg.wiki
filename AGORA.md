@@ -13,7 +13,7 @@ Indokoltnak kell lennie, KM-nek rá kell bólintani (előtörténet, eddigi kala
 Ez jó lenne, mert így az otthonülő a tudós problémáját is tudjuk kezelni. Plusz korlátot szabunk az esztelen tápolásnak (beírok 50 várost, meg az össze kultúrkört), illetve lehet egy 5.szinten indított karakternek is több ilyen ismerete, akkor is, ha a KM-mel ez az első kalandja. 
 
 ---
-## Szabad pontok II.
+## Szabad pontok II; Szabad Hátterek
 
 A fenti, Szabad Pontok (`SzP`) megoldást ki lehetne terjeszteni másra is.\
 Márk ötlete alapján, "unlock"-olhatunk velük egyes képzettségek alapból nem használható al-területeit. Egyfajta "parazita-ismereteknek" is felfoghatóak, mert meglevő képzettség nélkül nem alkalmazhatóak. Lehet szint követelményük is, ha nagyon akarjuk.
@@ -21,7 +21,7 @@ Márk ötlete alapján, "unlock"-olhatunk velük egyes képzettségek alapból n
 A változtatás, hogy ezt a kiterjesztést (ingyenes) `SzP` költésével lehetne megtenni.\
 **Könnyű képzettség egyedül a Nyelvismeret maradna.**
 
-Az `SzP`-ket (ingyen járna szintenként `2`) különböző Szabad Hátterekre lehessen költeni.
+Az `SzP`-ket (ingyen járna szintenként `2`) különböző **Szabad Hátterekre** lehessen költeni.
 
 Például:
 - **Zenélés** képzettség megint Átlagos lenne, 
@@ -46,6 +46,18 @@ Ismeretek **táp** szerint legerősebbtől leggyengébbig:
   - Karma: kaland során kaphatod, meglátszik az Aurán
   - Leíró (Származás, Jellem, Küllem)
   - Nüansz/művészeti (ezeket beolvasztanám a Szabad Hátterek alá)
+
+### Szabad Hátterek listája
+
+A Hangszercsoport kivételével a többi most Bónusz Háttér, de azt a kategóriát meghagynánk a `9, 12, 15. szint` félmágikus bónuszainak
+
+- Hangszercsoport (Zenélés képzettséghez)
+- [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-helyismeret-v%C3%A1rosnyi-ter%C3%BClet-3)
+- [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kult%C3%BArk%C3%B6r-adott-kult%C3%BArk%C3%B6r-3)
+- [Boncolás](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-boncol%C3%A1s-faj-neve)
+- [Lénylovas](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-l%C3%A9nylovas-faj-neve)
+- [Tánc: speciális/belső stílus](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#t%C3%A1nc-speci%C3%A1lisbels%C5%91-st%C3%ADlus)
+
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
