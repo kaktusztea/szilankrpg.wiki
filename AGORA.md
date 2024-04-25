@@ -43,9 +43,9 @@ Ismeretek **táp** szerint legerősebbtől leggyengébbig:
 - **Szabad Hátterek** (Szabad Pontokból vehető fel, képzettségeket egészít ki)
 - **Összes többi Háttér**
   - Faj
-  - Karma
-  - Nüansz/művészeti (ezeket beolvasztanám a Szabad Hátterek alá)
+  - Karma: kaland során kaphatod, meglátszik az Aurán
   - Leíró (Származás, Jellem, Küllem)
+  - Nüansz/művészeti (ezeket beolvasztanám a Szabad Hátterek alá)
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
