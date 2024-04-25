@@ -49,6 +49,8 @@ Ismeretek **táp** szerint legerősebbtől leggyengébbig:
 
 ### Szabad Hátterek listája
 
+Ez még csak egy kezdemény, végigmehetünk a képzettségeken és kitalálhatunk még csomó ilyen "képzettség-kiegészítő" ismeretet. Ne túl sokat, de adjanak "ízt". Persze a `SzP/szint` javadalmazást lehet, hogy fel-l kell vizsgálni - meglátjuk.
+
 A Hangszercsoport kivételével a többi most Bónusz Háttér, de azt a kategóriát meghagynánk a képzettségek `9, 12, 15. szint` félmágikus bónuszainak.
 
 - Hangszercsoport (Zenélés képzettséghez)
