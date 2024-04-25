@@ -60,6 +60,9 @@ A Hangszercsoport kivételével a többi most Bónusz Háttér, de azt a kategó
 - [Lénylovas](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-l%C3%A9nylovas-faj-neve)
 - [Tánc: speciális/belső stílus](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#t%C3%A1nc-speci%C3%A1lisbels%C5%91-st%C3%ADlus)
 
+### Hátránya (?)
+
+Kicsit kevésbé dinamikusan tudna a KM "jutalmazni", például egy "Helyismeret" fokot a kaland végén, vagy egy "spontán" [Boncolás](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-boncol%C3%A1s-faj-neve) elvégzése után ha épp nincs szabad `SzP`, akkor mi van (mondjuk a KM előírhatja, hogy következő szintlépésnél arra kell költeni).
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
