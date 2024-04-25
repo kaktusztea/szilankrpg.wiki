@@ -21,6 +21,25 @@ Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
 Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
 
 ---
+## Íjak erőbónuszai
+
+- Rövid íj: Erőbónusz max: `+2`
+- Hosszú íj: Erőbónusz max: `+3`
+
+Beírni
+- éles anyag fegyverek fejezetbe
+- karakteralkotó fegyvertáblázat megjegyzés mezőbe
+
+---
+## Fegyverek harcértékeit véglegesíteni
+
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+
+- Zúzófegyverek harcértékeinek kidolgozásához
+  - jobbak a páncélok ellen! (Alacsonyabb SFÉ)
+  - kisebb sebzés...?
+
+---
 ## Sebző taktika nem kell
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
@@ -56,25 +75,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - gyengébb hatású, mint a direkt mágia
 - Ősi fajoknak választunk Arkánumot. Azon a nyelven beszélnek.
 - Od-ot nem modellezzük, teljesen más skála. Mesélési techikákkal.
-
----
-## Íjak erőbónuszai
-
-- Rövid íj: Erőbónusz max: `+2`
-- Hosszú íj: Erőbónusz max: `+3`
-
-Beírni
-- éles anyag fegyverek fejezetbe
-- karakteralkotó fegyvertáblázat megjegyzés mezőbe
-
----
-## Fegyverek harcértékeit véglegesíteni
-
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
-
-- Zúzófegyverek harcértékeinek kidolgozásához
-  - jobbak a páncélok ellen! (Alacsonyabb SFÉ)
-  - kisebb sebzés...?
 
 ---
 ## Aura képlet most nem jó
