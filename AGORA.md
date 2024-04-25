@@ -75,7 +75,7 @@ Ezeket átnézni, hogy mely - jelenleg többször felvehető képzettségek - al
 - Értékbecslés
   - Lehet, hogy simán Műveltséghez kéne kötni és csak 1x felvehető legyen?
 - Etikett (Udvari, Polgári, Alvilági)
-  - ez maradjon így
+  - ez maradjon így? Vagy mehessen Szabad Háttérből a fenti 3 kategória is? Megfontolni, mert ezek elég komoly bónuszt adhatnak szociális helyzetekben.
   - Kiterjeszthető Kultúrkör Szabad Háttérrel
 - Idomítás (Hátasok,  Madarak-Hüllők (egyben), Háziállatok)
   - itt mehetne az átalakítás
@@ -94,7 +94,8 @@ Ezeket átnézni, hogy mely - jelenleg többször felvehető képzettségek - al
 
 #### Könnyű
 - Zenélés
-  - x
+  - legyen Átlagos
+  - "Hangszercsoport" Szabad Háttérrel kiterjeszthető  (fúvós, pengetős, ütős)
 
 
 ### Szabad Hátterek és Pontok Hátránya (?)
