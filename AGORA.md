@@ -75,7 +75,16 @@ Vallásismeret még van külön-külön panteonokra (Átlagos), de annak a bónu
 
 Már csak a [Nyelvismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyelvismeret.md) és a [Zenélés (hangszercsoport)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md), ami Könnyű, a többiből Háttér lett.
 
-A Zenélést Átlagossá tenném, a hangszercsoportokat pedig Szabad Pontból (`SzP`) felvehető "Szabad Háttérré" tenném.
+### Zenélés
+Átlagossá tenném, a hangszercsoportokat pedig Szabad Pontból (`SzP`) felvehető "Szabad Háttérré" tenném.
+
+### Nyelvismeret
+
+- **A.)** Vagy marad az egyetlen Könnyű képzettség
+- **B.)** Vagy `3 fokú` "Szabad Háttér" lesz
+  - Probléma-1: Így nem lehet rá próbát dobni.
+  - Probléma-2: `3 fok` szerintem kell a megfelelő differenciáláshoz (rosszul, átlagosam, szuper jó szint), viszont ahhoz meg nagyon "drága" (`3 SzP`)
+
 
 
 ---
