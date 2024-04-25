@@ -44,8 +44,7 @@ Ismeretek **táp** szerint legerősebbtől leggyengébbig:
 - **Összes többi Háttér**
   - Faj
   - Karma: kaland során kaphatod, meglátszik az Aurán
-  - Leíró (Származás, Jellem, Küllem)
-  - Nüansz/művészeti (ezeket beolvasztanám a Szabad Hátterek alá)
+  - Leíró (Származás, Jellem, Küllem, Nüansz, Művészeti)
 
 ### Szabad Hátterek listája
 
