@@ -75,7 +75,7 @@ Vallásismeret még van külön-külön panteonokra (Átlagos), de annak a bónu
 
 Már csak a [Nyelvismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyelvismeret.md) és a [Zenélés (hangszercsoport)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md), ami Könnyű, a többiből Háttér lett.
 
-A Zenélést Átlagossá tenném, a hangszercsoportokat pedig Szabad Pontból (`SzP`) felvehetővé tenném.
+A Zenélést Átlagossá tenném, a hangszercsoportokat pedig Szabad Pontból (`SzP`) felvehető "Szabad Háttérré" tenném.
 
 
 ---
