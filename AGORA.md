@@ -71,22 +71,30 @@ Ezeket átnézni, hogy mely - jelenleg többször felvehető képzettségek - al
 
 #### Átlagos
 - Ősi kultúrák ismerete
+  - Ez maradjon külön-külön
 - Értékbecslés
+  - Lehet, hogy simán Műveltséghez kéne kötni és csak 1x felvehető legyen?
 - Etikett (Udvari, Polgári, Alvilági)
   - ez maradjon így
   - Kiterjeszthető Kultúrkör Szabad Háttérrel
-- Idomítás
+- Idomítás (Hátasok,  Madarak-Hüllők (egyben), Háziállatok)
+  - itt mehetne az átalakítás
 - Jogismeret
-- Stratégia
+  - ez átalakítható szerintem - a Történelemismeret mintájára Kultúrkör Szabad Háttérrel 
+- Stratégia (Csatatervezés, Hadtáp)
+  - Lehet, hogy elég önmagában, 1x-esen felvenni, amiben benne van minden
 - Szakma
-- Taktika
+  - maradjon, ahogy van
+- Taktika (Nehézlovas taktika, Falanx taktika, Íjász taktika, Fejvadászok vezetése, Testőrség vezetése, Útonállás/Rajtaütés)
+  - ez konkrét harci előnyt ad, ami Primer ismeret, szóval nagyon csínján ezzel, mert Szabad Pontokkal harci előnyt adhatna - ez táp
 - Természetjárás (dzsungel, sivatag, magaslati (sarkvidék), erdős)
   - itt meggondolnám az átalakítást
 - Vallásismeret
-  - ez átalakítható szerintem - a Történelemismeret mintájára
+  - ez átalakítható szerintem - a Történelemismeret mintájára Kultúrkör Szabad Háttérrel 
 
 #### Könnyű
 - Zenélés
+  - x
 
 
 ### Szabad Hátterek és Pontok Hátránya (?)
