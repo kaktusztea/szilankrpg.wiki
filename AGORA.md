@@ -126,6 +126,12 @@ Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktus
 
 [TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
 
+### Ellenméreg készítése
+
+Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
+
+A célszám == a méreg szintjével és ennyi?
+
 ### Hosszabb elkészítés bónuszai
 
 Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy 30-as nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható és úgy már nagyobb az esély, hogy sikerül.
