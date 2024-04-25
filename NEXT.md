@@ -4,8 +4,8 @@
 
 ---
 ## Képzettségpróba példa update
-- Változtak a képzettségek / fortélyok
-https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal
+
+Változtak a képzettségek / fortélyok: [link](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal)
 
 
 ---
