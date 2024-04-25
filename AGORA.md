@@ -68,6 +68,17 @@ Kicsit kevésbé dinamikusan tudna a KM "jutalmazni", például egy "Helyismeret
 
 → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#kult%C3%BArk%C3%B6r-lista)
 
+---
+### "Gyenge" képzettségek
+
+Megmaradjanak képzettségnek, vagy legyenek "Szabad Hátterek" a [Műveltség ](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveltseg.md) képzettség "kiterjesztéseként"?
+
+Ellenérv: A **Műveltség** passzív ismeret, ezek aktívak.
+
+- 🔵[Ének](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/enek.md)
+- 🔵[Festészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/festeszet.md)
+- 🔵[Kalligráfia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/kalligrafia.md)
+- 🔵[Szobrászat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/szobraszat.md)
 
 ---
 ## Vallásismeret képzettség
@@ -155,3 +166,4 @@ Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://githu
 - legyen Primer képzettség az Ősi nyelv IS (mágikus hatása van és táp)
 - Mentálmágia: `9.`szinttől, Komplexitás, Erősségpróbánál: `szint-8`-nak számít.
 - Így leghamarabb `6.`Tsz-en tud mentálmágikus formulákat haszálni
+
