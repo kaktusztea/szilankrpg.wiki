@@ -47,6 +47,15 @@ Ismeretek **táp** szerint legerősebbtől leggyengébbig:
   - Karma: kaland során kaphatod, meglátszik az Aurán
   - Leíró (Származás, Jellem, Küllem, Nüansz, Művészeti)
 
+### Fokok, követelmények, képzettségpróba-nehézség büntetések
+
+Mi legyen, ha nincs meg a szükséges Szabad Háttér?
+
+- hány fokúak legyenek az egyes Szabad Hátterek - táptól függjön?
+- hogy legyenek a követelmények? Van, ahol 1 fok kell, van, ahol 2?
+- 1 ugrásnyi, azaz `+3` bünti a nehézségre **fokonként**?
+- ahol `2. fok` a követelmény, ott `-6` a bünti, ha nincs meg egyáltalán a szükséges Szabad Háttér?
+
 ### Szabad Hátterek listája
 
 Ez még csak egy kezdemény, végigmehetünk a képzettségeken és kitalálhatunk még csomó ilyen "képzettség-kiegészítő" ismeretet. Ne túl sokat, de adjanak "ízt". Persze a `SzP/szint` javadalmazást lehet, hogy fel-l kell vizsgálni - meglátjuk.
