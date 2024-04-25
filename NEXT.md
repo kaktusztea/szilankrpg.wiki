@@ -7,13 +7,6 @@
 
 Változtak a képzettségek / fortélyok: [link](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal)
 
-
----
-## Varázslások száma beír
-
-→ [Link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
-
-
 ---
 ## Fegyverek - KF: frissíteni a definíciót
 
@@ -69,12 +62,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 - Ősi fajoknak választunk Arkánumot. Azon a nyelven beszélnek.
 - Od-ot nem modellezzük, teljesen más skála. Mesélési techikákkal.
 
-
----
-## Elemi Mágia adaptálása Varázskerethez
-
-Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
-
 ---
 ## Íjak erőbónuszai
 
@@ -118,6 +105,16 @@ Melyik milyen bónuszt ad.
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)\
 → Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
+
+---
+## Elemi Mágia adaptálása Varázskerethez
+
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
+
+---
+## Varázslások száma beír
+
+→ [Link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
 ---
 ## Mágia todos, raw rendszerezni ezek alá
