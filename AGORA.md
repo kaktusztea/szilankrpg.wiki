@@ -106,6 +106,16 @@ Ezeket átnézni, hogy mely - jelenleg többször felvehető képzettségek - al
   - legyen Átlagos
   - "Hangszercsoport" Szabad Háttérrel kiterjeszthető  (fúvós, pengetős, ütős)
 
+### Fortélyok
+
+Az alábbi fortélyok is hasonló "kiterjesztő" funkciót látnak el, nem? Vagy inkább bónuszt - amit a fortélyok szerepe amúgy.
+
+Én hagynám őket fortélyként.
+
+- [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
+- [Keresés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses.md)
+
+Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér".
 
 ### Szabad Hátterek és Pontok Hátránya (?)
 
