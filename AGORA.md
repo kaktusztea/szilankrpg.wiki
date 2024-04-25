@@ -29,6 +29,7 @@ Például:
   - `0.fokon`: `-4`
   - `1.fokon`: `-2`
   - `2.fokon`: nincs levonás a Zenélés képzettségpróbára
+- Alapból "jár" 1 választott Hangszercsoport.
 
 Igen, nekem is eszembe jutott, hogy a "Szekunder KP"-kat találtam fel újra 🙂.
 
