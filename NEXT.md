@@ -1,18 +1,7 @@
 # Következő lépések a fejlesztésben
 
-→ [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)
-
----
-## Karakteralkotó tennivalók
-
-→ [Link](TODO.ISSUE.karakteralkoto.ods)
-
----
-## Méregkeverés képzettség
-
-#### Ellenméreg
-Ugyanazok a képzettségek mint a keverésnél.
-
+→ [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv)\
+→ [Karakteralkotó tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
 ## Képzettségpróba példa update
