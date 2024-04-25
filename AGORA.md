@@ -98,7 +98,7 @@ Már csak a [Nyelvismeret](https://github.com/kaktusztea/km100/blob/master/md/ke
 ### Nyelvismeret
 
 - **A.)** Vagy marad az egyetlen Könnyű képzettség
-- **B.)** Vagy `3 fokú` "Szabad Háttér" lesz
+- **B.)** Vagy `3 fokú` "Szabad Háttér" lesz (a Könnyű képzettségek végleg megszűnnek)
   - Probléma-1: Így nem lehet rá próbát dobni.
   - Probléma-2: `3 fok` szerintem kell a megfelelő differenciáláshoz (rosszul, átlagosam, szuper jó szint), viszont ahhoz meg nagyon "drága" (`3 SzP`)
 
