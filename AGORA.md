@@ -60,7 +60,36 @@ A Hangszercsoport kivételével a többi most Bónusz Háttér, de azt a kategó
 - [Lénylovas](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-l%C3%A9nylovas-faj-neve)
 - [Tánc: speciális/belső stílus](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#t%C3%A1nc-speci%C3%A1lisbels%C5%91-st%C3%ADlus)
 
-### Hátránya (?)
+### Többször felvehető képzettségek
+
+Ezeket átnézni, hogy mely - jelenleg többször felvehető képzettségek - alakíthatóak át a Történelemismerethez hasonlóan:
+- 1x lehet felvenni
+- Szabad Hátterekkel lehet kiterjeszteni
+
+#### Átfogó
+- Ősi nyelv ismerete
+
+#### Átlagos
+- Ősi kultúrák ismerete
+- Értékbecslés
+- Etikett (Udvari, Polgári, Alvilági)
+  - ez maradjon így
+  - Kiterjeszthető Kultúrkör Szabad Háttérrel
+- Idomítás
+- Jogismeret
+- Stratégia
+- Szakma
+- Taktika
+- Természetjárás (dzsungel, sivatag, magaslati (sarkvidék), erdős)
+  - itt meggondolnám az átalakítást
+- Vallásismeret
+  - ez átalakítható szerintem - a Történelemismeret mintájára
+
+#### Könnyű
+- Zenélés
+
+
+### Szabad Hátterek és Pontok Hátránya (?)
 
 Kicsit kevésbé dinamikusan tudna a KM "jutalmazni", például egy "Helyismeret" fokot a kaland végén, vagy egy "spontán" [Boncolás](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-boncol%C3%A1s-faj-neve) elvégzése után ha épp nincs szabad `SzP`, akkor mi van (mondjuk a KM előírhatja, hogy következő szintlépésnél arra kell költeni).
 
