@@ -3,11 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Képzettségpróba példa update
-
-Változtak a képzettségek / fortélyok: [link](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#p%C3%A9lda-1-nyomolvas%C3%A1s-%C3%B6sszhangokkal)
-
----
 ## Fegyverek - KF: frissíteni a definíciót
 
 Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
