@@ -48,14 +48,14 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 
 ---
 ## Harci Anatómia
-- https://github.com/kaktusztea/km100/wiki/AGORA#sebz%C5%91-taktika-nem-kell
-- https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#harci-anat%C3%B3mia-fort%C3%A9ly
+- [Fortély link](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
 - Sebző taktika: megszűnt, a hivatkozásokat törölni rá
 - Újragondolni az egész Harci Anatómiát
-- Update erre: 
-064_01_02_harc_menete_osszefoglalas.md:**Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!
-
-Ezt ne így! Páncél nélkül talált területnél hasson csak.
+  - Hogyan működik?
+  - Milyen esetben adja a bónuszokat?
+  - mikor jár a +SP?
+- Update erre: [Harc menete összefoglaló](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_osszefoglalas.md): **Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!
+  - Ezt ne így! Páncél nélkül talált területnél hasson csak.
 
 ---
 ## Ősi nyelv STUDY-ba beírni
