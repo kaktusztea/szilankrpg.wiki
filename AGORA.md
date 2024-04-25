@@ -45,9 +45,7 @@ Ismeretek **táp** szerint legerősebbtől leggyengébbig:
   - Faj
   - Karma
   - Nüansz/művészeti (ezeket beolvasztanám a Szabad Hátterek alá)
-  - Származás
-  - Jellem
-  - Küllem
+  - Leíró (Származás, Jellem, Küllem)
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
