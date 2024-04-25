@@ -35,9 +35,14 @@ Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
 ---
 ## Pszí iskolák
 
+A lenti 
+
 - Pyarroni pszí
   - Átfogó képzettség
   - általános, elterjedt, átlagember számára tanulható mentális út
+
+A többi a fenti "kiterjesztése". Kezeljük őket "Bónusz Háttérként", ami "összefogja" a követelményeiket.
+
 - Dzsenn pszí
   - "Faj: Dzsenn" Háttér követelmény
   - "Tradíció: Dzsenn" képzettség követelmény
