@@ -27,14 +27,6 @@ Pl.  Szablya; Közelharc, stb
 Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
 
 ---
-
-## [Harci anatómia fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
-
-- Hogyan működik?
-- Milyen esetben adja a bónuszokat?
-- mikor jár a +SP?
-
----
 ## Karma Hátterek
 
 Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/master/md/043_karma_hatterek.md)
