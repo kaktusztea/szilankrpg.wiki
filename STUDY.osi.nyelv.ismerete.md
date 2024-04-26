@@ -1,14 +1,16 @@
 ## Ősi nyelv ismerete (by Márk)
 
-Mind mágikus nyelvek, mágiát használni velük:
-- a.) Od ponttal
-- b.) nem Od-dal. 9. szinttől használhatod csak.
-  - Erősség: `Képzettség szint - 8`
-  - így maximum `7.szintű` formulákat használhat
-  - beszélni, magyarázni kell a hatáshoz, nem varázsolni
-  - 18 ősi nyelv lesz (a 18 Arkánum nyelve)
-  - Komplexitás próba alapból megvan, mert ösztönből megy.
-  - Átütés: saját Aura értéked számit.
+Átfogó, 18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
+
+Hogy elkezdhesd tanulni, ahhoz kell az alap nyelvet ismerni "Udvari fokon" (2).
+
+Mágiát használni velük  9. szinttől lehet csak:
+- Erősség: `Képzettség szint - 8`
+- így maximum `7.szintű` formulákat használhat
+- beszélni, magyarázni kell a hatáshoz, nem varázsolni
+- 18 ősi nyelv lesz (a 18 Arkánum nyelve)
+- Komplexitás próba alapból megvan, mert ösztönből megy.
+- Átütés: saját Aura értéked számit.
 
 Nem kell Auraérintés, mindenkire hat, aki hallja. Ha halk, akkor gyengül az **Átütés**.\
 Ha érti az olvasó az irott nyelvet, akkor írásban is kifejti a hatását MINDIG.
