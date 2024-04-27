@@ -3,6 +3,7 @@
 - Hátterek táblázat átalakít
   - SzP bevezetése: CSAK itt költhető a Szabad Pont!!
     - "Ráköltött SzP" új oszlop
+    - A 1.Tsz `6 SzP`-t ne számolja az összesítettbe. Valahogy hangsúlyozni, hogy az a 6 pont külön van.
   - A Típus tartalmától függő source lista
 - Manőverek legördülőből
 - Sok beágyazott IF helyett `ISBLANK()` használata
