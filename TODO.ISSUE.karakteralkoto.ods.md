@@ -3,9 +3,9 @@
 - Új szekciók
   - Helyismeret
   - Kultúrkör (A Hátterek közé jó?)
-  - Nyelvismeret (Könnyű helyett?). Nyelvismeretre nem vonatkozik a szint limit.
-- Nyelveknek hely (legördülő miatt gond)
-- többször felvehető képzettségeknek plusz infó hely
+- Hátterek
+  - Típus legördülő előre
+  - A Típus tartalmától függő source lista
 - Manőverek legördülőből
 - Sok beágyazott IF helyett `ISBLANK()` használata
 - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
