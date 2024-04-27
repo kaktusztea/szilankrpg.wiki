@@ -1,12 +1,8 @@
 ## Karakteralkotó ODS file
 
-- Kultúrkör Háttér külön táblázat
-- Helyismeret Háttér külön táblázat
 - Hátterek táblázat átalakít
-  - SzP bevezetése
-  - vlookup táblázatra
-  - fok kezelés
-  - Típus legördülő előre
+  - SzP bevezetése: CSAK itt költhető a Szabad Pont!!
+  - vlookup táblázatra, fok kezelés
   - A Típus tartalmától függő source lista
 - Manőverek legördülőből
 - Sok beágyazott IF helyett `ISBLANK()` használata
