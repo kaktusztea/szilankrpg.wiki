@@ -9,7 +9,7 @@ Legyen inkább 2 fokú fortély?
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
-→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#kult%C3%BArk%C3%B6r-lista)
+→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
 
 ---
 ### Asztrológia képzettség (Átfogó)
