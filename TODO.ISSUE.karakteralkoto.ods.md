@@ -2,7 +2,7 @@
 
 - Hátterek táblázat átalakít
   - SzP bevezetése: CSAK itt költhető a Szabad Pont!!
-  - vlookup táblázatra, fok kezelés
+    - "Ráköltött SzP" új oszlop
   - A Típus tartalmától függő source lista
 - Manőverek legördülőből
 - Sok beágyazott IF helyett `ISBLANK()` használata
