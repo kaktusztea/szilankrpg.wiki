@@ -65,7 +65,8 @@ Mik legyenek?
 ### [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md)
 **ÉSZAKON**: ... lista
 ⭕Ezeket szinkronba hozni a Kultúrkörökkel⭕
-- Ezt a [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md) listához
+
+Ezt a [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md) listához
 
 
 ---
