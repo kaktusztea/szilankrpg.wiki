@@ -6,7 +6,8 @@ Hogy elkezdhesd tanulni, ahhoz kell az alap nyelvet ismerni "Udvari fokon" (2).
 
 Mágiát használni velük  9. szinttől lehet csak:
 - Erősség: `Képzettség szint - 8`
-- így maximum `7.szintű` formulákat használhat
+- Komplexitás: `Képzettség szint - 8`
+- így maximum `7.szintű` és `7-es Erősségű` formulákat használhat
 - beszélni, magyarázni kell a hatáshoz, nem varázsolni
 - 18 ősi nyelv lesz (a 18 Arkánum nyelve)
 - Komplexitás próba alapból megvan, mert ösztönből megy.
