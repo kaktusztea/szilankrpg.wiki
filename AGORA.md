@@ -29,7 +29,7 @@ Van olyan, ami több képzettséghez is beköthető?
 - hány fokúak legyenek az egyes Szabad Hátterek - táptól függjön?
 - Mi legyen a képzettségpróbánál, ha nincs meg a kapcsolódó, szükséges Szabad Háttér?
 - hogy legyenek a követelmények? Van, ahol `1` fok kell, van, ahol `2`, vagy `3`?
-- 1 ugrásnyi, azaz `+3` bünti a nehézségre **fokonként** vagy `2`?
+- 1 ugrásnyi, azaz `+3` bünti a képzettségpróba nehézségére **fokonként** vagy `2`?
 - ahol `2. fok` a követelmény, ott `-6` (vagy `4`) a bünti, ha nincs meg egyáltalán a szükséges Szabad Háttér?
 
 .
