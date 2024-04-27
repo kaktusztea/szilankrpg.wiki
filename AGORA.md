@@ -5,6 +5,7 @@
 
 → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#kult%C3%BArk%C3%B6r-lista)
 
+---
 ### Asztrológia képzettség (Átfogó)
 - Legyen továbbra is?
 - Ha igen, mit adjon?
