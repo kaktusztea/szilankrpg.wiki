@@ -19,9 +19,10 @@ Legyen inkább 2 fokú fortély?
 ---
 ## Bónusz hátterek
 
-Nem kell kitenni őket külön, elég beírni a képzettségbe és szűnjenek meg?
+Mi lenne, ha nem tennénk ki őket külön "Bónusz Háttérbe", hanem simán beírnánk a képzettségek leírásába?
+A "Bónusz Háttér" fejezet szűnjön meg.
 
-Van olyan, ami több képzettséghez is beköthető?
+Van olyan B.H., ami több képzettséghez is beköthető?
 - [Állat Testvér](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md#-%C3%A1llat-testv%C3%A9r)
 - [Harci láz 3](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md#-harci-l%C3%A1z-3)   (Háttér ez egyáltalán?)
 
@@ -46,13 +47,12 @@ Van olyan, ami több képzettséghez is beköthető?
   - Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
 
 
-
-
 ### Irodalmár fortéllyal mi legyen?
 - https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irodalmar.md
 - Legyen Szabad Háttér - Művész képzettség kiterjesztéssel?
 
 ### "Titkos szervezeti kultúra" Szabad Háttér
+- Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ???
 
 ### Nyomozás képzettség szabad háttérei
@@ -116,12 +116,6 @@ Jók az értékek a táblázatban?
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
-
----
-## Regényekből varázslók
-
-Szedjünk össze hangulatos mágiát használó regénybeli varázshasználókat. Ne csak az übermágusokat.
-
 
 ---
 ## Ősi nyelv ismerete képzettség
