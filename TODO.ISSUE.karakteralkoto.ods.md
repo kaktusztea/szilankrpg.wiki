@@ -1,8 +1,7 @@
 ## Karakteralkotó ODS file
 
-- Új szekciók
-  - Helyismeret
-  - Kultúrkör (A Hátterek közé jó?)
+- Kultúrkör Háttér külön táblázat
+- Helyismeret Háttér külön táblázat
 - Hátterek
   - Típus legördülő előre
   - A Típus tartalmától függő source lista
