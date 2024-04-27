@@ -1,5 +1,11 @@
 # Agóra - átbeszélendők személyesen
 
+
+---
+## Szexuális kultúra képzettség
+
+Legyen inkább 2 fokú fortély?
+
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
