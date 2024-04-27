@@ -2,7 +2,10 @@
 
 - Kultúrkör Háttér külön táblázat
 - Helyismeret Háttér külön táblázat
-- Hátterek
+- Hátterek táblázat átalakít
+  - SzP bevezetése
+  - vlookup táblázatra
+  - fok kezelés
   - Típus legördülő előre
   - A Típus tartalmától függő source lista
 - Manőverek legördülőből
