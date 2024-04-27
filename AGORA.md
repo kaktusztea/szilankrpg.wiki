@@ -47,9 +47,10 @@ Van olyan B.H., ami több képzettséghez is beköthető?
   - Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
 
 
-### Irodalmár fortéllyal mi legyen?
-- https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irodalmar.md
-- Legyen Szabad Háttér - Művész képzettség kiterjesztéssel?
+### [Irodalmár fortéllyal](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irodalmar.md) mi legyen?
+
+Legyen Szabad Háttér - Művész képzettség kiterjesztéssel?
+
 
 ### "Titkos szervezeti kultúra" Szabad Háttér
 - Valami rendes név kéne neki
@@ -64,7 +65,7 @@ Mik legyenek?
 ### [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md)
 **ÉSZAKON**: ... lista
 ⭕Ezeket szinkronba hozni a Kultúrkörökkel⭕
-- Ezt a Kultúrkör listához
+- Ezt a [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md) listához
 
 
 ---
