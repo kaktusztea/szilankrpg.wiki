@@ -2,13 +2,6 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
-
----
-## Képzettség template átalakítás
-- Kapcsolódó Fortélyok: xyz
-- Kapcsolódó Bónusz Hátterek: (lehet h ezt nem kéne a header-be??)
-- Kapcsolódó Szabad Hátterek: xyz
-
 ---
 ## Taktika: megszűnt
 Ezeket a harci fortélyokat létrehozni:
