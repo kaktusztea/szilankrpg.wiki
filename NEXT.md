@@ -4,7 +4,7 @@
 
 
 ---
-## Fortély template átalakítás
+## Képzettség template átalakítás
 - Kapcsolódó Fortélyok: xyz
 - Kapcsolódó Bónusz Hátterek: (lehet h ezt nem kéne a header-be??)
 - Kapcsolódó Szabad Hátterek: xyz
