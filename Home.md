@@ -7,7 +7,7 @@
 ---
 ## TODO, ISSUES
 
-- [Karakteralkotás](./TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.ISSUE.karakteralkoto.ods) &nbsp; - &nbsp; [Karakteralkotás manual](./TODO.ISSUE.karakteralkoto.manual)
+- [Karakteralkotás](./TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.ISSUE.karakteralkoto.ods) &nbsp; - &nbsp; [Karakteralkotás manual](./TODO.ISSUE.karakteralkotas.manual)
 
 - [Képzettségek](./TODO.ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.ISSUE.fortelyok)
 
