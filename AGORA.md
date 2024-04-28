@@ -2,20 +2,29 @@
 
 
 ---
-## Szexuális kultúra képzettség
+## Képzettségek
+
+### Szexuális kultúra képzettség
 
 Legyen inkább 2 fokú fortély?
 
----
 ## Tánc képzettség
 
 - Tánc képzettség: megszűnt mint képzettség és Szabad Háttér lett a Művész képzettség alatt. Legyen mégis külön képzettség?
 - [Tánc Szabad Háttér](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/tanc.md)
 
----
 ## Zsonglőrködés képzettség
 
-- Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
+Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
+
+## Építészet
+
+Maradjon? Vagy fortélyba?
+
+## Zsonglőrködés
+
+Maradjon? Vagy fortélyba?
+
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
