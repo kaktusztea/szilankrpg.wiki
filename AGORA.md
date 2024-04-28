@@ -7,6 +7,17 @@
 Legyen inkább 2 fokú fortély?
 
 ---
+## Tánc képzettség
+
+- Tánc képzettség: megszűnt mint képzettség és Szabad Háttér lett a Művész képzettség alatt. Legyen mégis külön képzettség?
+- [Tánc Szabad Háttér](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/tanc.md)
+
+---
+## Zsonglőrködés képzettség
+
+- Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
+
+---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
 → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
