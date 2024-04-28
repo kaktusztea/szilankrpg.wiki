@@ -3,16 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Taktika: megszűnt
-Ezeket a harci fortélyokat létrehozni:
-- taktika_nehezlovas
-- taktika_falanx
-- taktika_ijasz
-- taktika_fejvadaszok_vezetese
-- taktika_testorseg
-- taktika_utonallas_rajtautes
-
----
 ## Fegyverek - KF: frissíteni a definíciót
 
 Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
