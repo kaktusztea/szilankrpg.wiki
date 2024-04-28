@@ -19,7 +19,7 @@ Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
 
 ## Építészet
 
-Maradjon? Vagy fortélyba?
+Maradjon? Vagy fortélyba? (arra nem dobható próba)
 
 ## Zsonglőrködés
 
