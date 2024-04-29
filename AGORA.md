@@ -51,6 +51,8 @@ Könnyű képzettség volt.
 
 Mi legyen vele? Menjen Szabad Háttérbe? Ahhoz talán túl táp.
 
+Egyelőre Átlagos képzettség lett: [link](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/hamisitas.md)
+
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
