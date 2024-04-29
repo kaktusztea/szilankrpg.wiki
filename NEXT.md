@@ -76,11 +76,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 Maradék hiányzó részt kidolgozni.
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
-
-Maradék hiányzó részt kidolgozni.
-
----
 ## Aura képlet most nem jó
 
 → [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
@@ -113,6 +108,11 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
 ## Varázslások száma beír
 
 → [Link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
+
+---
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+
+Maradék hiányzó részt kidolgozni.
 
 ---
 ## Mágia todos, raw rendszerezni ezek alá
