@@ -18,20 +18,18 @@ Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
 
 Szerintem elég fortélyba. Talán 1 fokú is elég. Ügyesség követelmény.
 
-
 ### Építészet
 
 Maradjon? Vagy fortélyba? (arra nem dobható próba)
+
+### Asztrológia képzettség (Átfogó)
+- Legyen továbbra is?
+- Ha igen, mit adjon?
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
 → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
-
----
-### Asztrológia képzettség (Átfogó)
-- Legyen továbbra is?
-- Ha igen, mit adjon?
 
 ---
 ## Bónusz hátterek
