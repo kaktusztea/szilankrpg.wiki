@@ -3,10 +3,6 @@
 ---
 ## Képzettségek
 
-### Szexuális kultúra képzettség
-
-Legyen inkább 2 fokú fortély?
-
 ### Tánc képzettség
 
 - Tánc képzettség: megszűnt mint képzettség és Szabad Háttér lett a Művész képzettség alatt. Legyen mégis külön képzettség?
@@ -25,6 +21,22 @@ Maradjon? Vagy fortélyba? (arra nem dobható próba)
 ### Asztrológia képzettség (Átfogó)
 - Legyen továbbra is?
 - Ha igen, mit adjon?
+
+### Szexuális kultúra képzettség
+
+Legyen inkább 2 fokú fortély?
+
+### [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md)
+**ÉSZAKON**: ... lista
+⭕Ezeket szinkronba hozni a Kultúrkörökkel⭕
+
+Ezt a [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md) listához
+
+### [Műveltség képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveltseg.md)
+- Ez művészet-ismeret igazából, talán valami más nevet adni neki
+- humán, kultúrát érinti
+- bábszínház, árnyjátékok
+ - átírni: Nyelvismeret
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
@@ -74,22 +86,6 @@ Legyen Szabad Háttér - Művész képzettség kiterjesztéssel?
 ### Nyomozás képzettség szabad háttérei
 
 Mik legyenek?
-
-
----
-### [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md)
-**ÉSZAKON**: ... lista
-⭕Ezeket szinkronba hozni a Kultúrkörökkel⭕
-
-Ezt a [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md) listához
-
-
----
-### [Műveltség képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveltseg.md)
-- Ez művészet-ismeret igazából, talán valami más nevet adni neki
-- humán, kultúrát érinti
-- bábszínház, árnyjátékok
- - átírni: Nyelvismeret
 
 
 ---
