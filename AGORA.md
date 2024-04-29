@@ -5,7 +5,7 @@
 
 - Próbánál mi van, ha magasabb a Művész? Akkor az számít?
 - Ekkor nem éri meg felvenni a Művészetismeretet.
-- Megoldás: a **Művész**-nek legyen magasabb Érzékenység követelmény.
+- Megoldás: a **Művész** képzettségnek legyen magasabb Érzékenység követelménye.
 
 ---
 ## Képzettségek
