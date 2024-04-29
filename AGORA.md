@@ -4,7 +4,11 @@
 
 ### [Tánc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tanc.md)
 
-Újra képzettség lett (Átlagos)
+Újra képzettség lett (Átlagos).
+
+Indoklás:
+- itt van interakció
+- ez nem-tech világban a kultúrális érintkezés és szórakozás nagy részét a tánc és zene teszi ki.
 
 Tánc ismerete alapból benne van a Művészetismeretben.
 
