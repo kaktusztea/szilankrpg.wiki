@@ -16,6 +16,8 @@ Tánc ismerete alapból benne van a Művészetismeretben.
 
 Újra képzettség lett (Átlagos)
 
+Indoklás: lásd a Tánc képzettségnél.
+
 1 hangszercsoportot (Szabad Háttér) megkap ingyen, a többi felvehető további Szabad Háttérként.
 
 
