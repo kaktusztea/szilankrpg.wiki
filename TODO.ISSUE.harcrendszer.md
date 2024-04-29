@@ -156,25 +156,25 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 ---
 ### Harcértékek elemei oldal
 
-- [Harci Tulajdonságok](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harci-tulajdons%C3%A1gok) link
-- [Harcmodor képzettségek](https://github.com/kaktusztea/km100/blob/master/md/052_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek)
+- [Harci Tulajdonságok](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harci-tulajdons%C3%A1gok) link
+- [Harcmodor képzettségek](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek)
   - "Közelharc: közelharci ⭕**(legfeljebb 0,5 penge hosszú)**⭕ fegyverek"
 
 ---
 ### A harc menete
 
-- [Támadások sorrendje](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#a-harc-menete--r%C3%A9szletes-le%C3%ADr%C3%A1s)
+- [Támadások sorrendje](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#a-harc-menete--r%C3%A9szletes-le%C3%ADr%C3%A1s)
   - "A támadások leadása: sorban – felváltva! – mindenki leadja a támadásait, aztán, akinek marad, az leadja a 'maradékot'"
-- [Harci kör hány szegmens](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#harci-k%C3%B6r)
-- [VÉ csökk páncél esetén](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#sebz%C3%A9s)
+- [Harci kör hány szegmens](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#harci-k%C3%B6r)
+- [VÉ csökk páncél esetén](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#sebz%C3%A9s)
   - "Ha levédi a páncél az SP-t, akkor nincs VÉ csökkenés, míg ha nincs sebzés, akkor van... Erre kitalálni valami nem bonyolított megoldást."
-- [Élőholtak VÉ regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#%C3%A9l%C5%91holtak-sebz%C3%A9se)
-- [Védő érték regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
+- [Élőholtak VÉ regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#%C3%A9l%C5%91holtak-sebz%C3%A9se)
+- [Védő érték regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
 
 ---
 ### Belharci szituáció
 
-Tisztázni a kérdéses részeket ([link](https://github.com/kaktusztea/km100/blob/master/md/055_02_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3))
+Tisztázni a kérdéses részeket ([link](https://github.com/kaktusztea/km100/blob/master/md/065_02_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3))
 
 <br />
 
