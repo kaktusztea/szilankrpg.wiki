@@ -108,7 +108,7 @@ Többen harcolnak egy ellenféllel. A társ hogyan fér hozzá az ellenfélhez, 
 ---
 ## Védő Érték regenerálódása, tartós VÉ csökkenés
 
-→ [Védő Érték regenerálódása fejezet](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
+→ [Védő Érték regenerálódása fejezet](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
 
 🔆Először el kell dönteni, hogy mennyire heroikus/realisztikus világképet akarunk! A pár ÉP-vel tengődő harcos képes legyen-e számottevő harci teljesítményt nyújtani, vagy már egy goblin is könnyen levágja?
 
