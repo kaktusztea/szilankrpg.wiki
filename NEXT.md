@@ -81,11 +81,12 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - Ezt ne így! Páncél nélkül talált területnél hasson csak.
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
 
-## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
+---
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
 
