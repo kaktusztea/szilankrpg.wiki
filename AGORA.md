@@ -106,12 +106,6 @@ Mik legyenek?
 
 
 ---
-## Zuhanás, megégés, zúzódásból adódó sebesülések
-
-Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
-
-
----
 ## Méregkeverés
 
 [TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
@@ -141,6 +135,11 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 ### [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 Jók az értékek a táblázatban?
+
+---
+## Zuhanás, megégés, zúzódásból adódó sebesülések
+
+Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
