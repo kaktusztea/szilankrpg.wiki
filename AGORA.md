@@ -1,6 +1,5 @@
 # Agóra - átbeszélendők személyesen
 
-
 ---
 ## Képzettségek
 
@@ -17,14 +16,12 @@ Legyen inkább 2 fokú fortély?
 
 Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
 
+Szerintem elég fortélyba. Talán 1 fokú is elég. Ügyesség követelmény.
+
+
 ### Építészet
 
 Maradjon? Vagy fortélyba? (arra nem dobható próba)
-
-### Zsonglőrködés
-
-Maradjon? Vagy fortélyba?
-
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
