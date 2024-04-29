@@ -3,10 +3,20 @@
 ---
 ## Képzettségek
 
-### Tánc képzettség
+### Tánc: legyen újra képzettség
+
+Kiterjeszti:
+- Kultúrkör SZH
+- Tánc: speciális belső/titos stílus SZH
 
 - Tánc képzettség: megszűnt mint képzettség és Szabad Háttér lett a Művész képzettség alatt. Legyen mégis külön képzettség?
 - [Tánc Szabad Háttér](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/tanc.md)
+
+Szerintem maradjon képzettség
+- kiterjeszti:
+  - Kultúrkör
+  - Tánc: speciális belső/titos stílus
+
 
 ### Zsonglőrködés képzettség
 
