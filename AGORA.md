@@ -1,22 +1,24 @@
 # Agóra - átbeszélendők személyesen
 
 ---
+##
+Művész, Művészetismeret
+
+- Próbánál mi van, ha magasabb a Művész? Akkor az számít?
+- Ekkor nem éri meg felvenni a Művészetismeretet.
+- Megoldás: a **Művész**-nek legyen magasabb Érzékenység követelmény.
+
+
+---
 ## Képzettségek
 
-### Tánc: legyen újra képzettség
+### Tánc: újra képzettség lett
 
-Kiterjeszti:
-- Kultúrkör SZH
-- Tánc: speciális belső/titos stílus SZH
+Tánc ismerete alapból benne van a Művészetismeretben.
 
-- Tánc képzettség: megszűnt mint képzettség és Szabad Háttér lett a Művész képzettség alatt. Legyen mégis külön képzettség?
-- [Tánc Szabad Háttér](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/tanc.md)
+### Zenélés: újra képzettség lett (Átlagos)
 
-Szerintem maradjon képzettség
-- kiterjeszti:
-  - Kultúrkör
-  - Tánc: speciális belső/titos stílus
-
+1 hangszercsoportot (Szabad Háttér) megkap ingyen, a többi felvehető további Szabad Háttérként.
 
 ### Zsonglőrködés képzettség
 
