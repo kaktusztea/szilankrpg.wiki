@@ -1,8 +1,7 @@
 # Agóra - átbeszélendők személyesen
 
 ---
-##
-Művész, Művészetismeret
+## Művész, Művészetismeret (ex-Műveltség) képzettségek
 
 - Próbánál mi van, ha magasabb a Művész? Akkor az számít?
 - Ekkor nem éri meg felvenni a Művészetismeretet.
