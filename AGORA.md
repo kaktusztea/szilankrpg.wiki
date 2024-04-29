@@ -1,9 +1,5 @@
 # Agóra - átbeszélendők személyesen
 
----
-
-
----
 ## Képzettségek
 
 ### [Tánc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tanc.md)
@@ -45,7 +41,7 @@ Ha igen, mit adjon?
 
 ### Szexuális kultúra képzettség
 
-Legyen inkább "Csábítás" a neve?
+Legyen inkább "Csábítás" a neve? Ha igen, akkor jól belőni, hogy ne lehessen vele mágia-szintű hatásokat elérni.
 
 Vagy legyen inkább 2 fokú fortély?
 
