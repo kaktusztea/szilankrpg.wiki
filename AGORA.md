@@ -1,11 +1,7 @@
 # Agóra - átbeszélendők személyesen
 
 ---
-## Művész, Művészetismeret (ex-Műveltség) képzettségek
 
-- Próbánál mi van, ha magasabb a Művész? Akkor az számít?
-- Ekkor nem éri meg felvenni a Művészetismeretet.
-- Megoldás: a **Művész** képzettségnek legyen magasabb Érzékenység követelménye.
 
 ---
 ## Képzettségek
@@ -21,6 +17,13 @@ Tánc ismerete alapból benne van a Művészetismeretben.
 Újra képzettség lett (Átlagos)
 
 1 hangszercsoportot (Szabad Háttér) megkap ingyen, a többi felvehető további Szabad Háttérként.
+
+
+### [Művész](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muvesz.md), [Művészetismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveszetismeret.md) (ex-Műveltség) képzettségek
+
+- Próbánál mi van, ha magasabb a Művész? Akkor az számít?
+- Ekkor nem éri meg felvenni a Művészetismeretet.
+- Megoldás: a **Művész** képzettségnek legyen magasabb Érzékenység követelménye.
 
 ### Zsonglőrködés képzettség
 
