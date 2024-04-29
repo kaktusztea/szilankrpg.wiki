@@ -45,6 +45,12 @@ Legyen inkább "Csábítás" a neve? Ha igen, akkor jól belőni, hogy ne lehess
 
 Vagy legyen inkább 2 fokú fortély?
 
+## Hamisítás
+
+Könnyű képzettség volt.
+
+Mi legyen vele? Menjen Szabad Háttérbe? Ahhoz talán túl táp.
+
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
