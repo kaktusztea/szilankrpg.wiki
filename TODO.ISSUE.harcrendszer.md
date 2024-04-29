@@ -1,5 +1,12 @@
 # TODO
 
+---
+## Közrefogás
+
+- Kidolgozni
+- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
+
+---
 ## Nagy méretű lények
 
 Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés, stb.
