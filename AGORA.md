@@ -45,7 +45,9 @@ Ha igen, mit adjon?
 
 ### Szexuális kultúra képzettség
 
-Legyen inkább 2 fokú fortély?
+Legyen inkább "Csábítás" a neve?
+
+Vagy legyen inkább 2 fokú fortély?
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
