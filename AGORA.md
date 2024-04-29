@@ -14,18 +14,21 @@ Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
 
 Szerintem elég fortélyba. Talán 1 fokú is elég. Ügyesség követelmény.
 
-### Építészet
+### Építészet képzettség
 
-Maradjon? Vagy fortélyba? (arra nem dobható próba)
+Maradjon meg? Vagy menjen fortélyba?  (arra nem dobható próba)
+
+Jellemző rá a dobható próba?
 
 ### Asztrológia képzettség (Átfogó)
-- Legyen továbbra is?
-- Ha igen, mit adjon?
+
+Legyen továbbra is?
+
+Ha igen, mit adjon?
 
 ### Szexuális kultúra képzettség
 
 Legyen inkább 2 fokú fortély?
-
 
 ### [Műveltség képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveltseg.md)
 - Ez művészet-ismeret igazából, talán valami más nevet adni neki
