@@ -7,6 +7,8 @@
 
 Művészeti képzettségek bevezető szöveget adaptálni.
 
+Leírni, hogy a Művész az alkotó, a Műveltség a passzív ismeret.
+
 ---
 ## Fegyverek - KF: frissíteni a definíciót
 
