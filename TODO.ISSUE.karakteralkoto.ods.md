@@ -1,5 +1,8 @@
 ## Karakteralkotó ODS file
 
+- Nyelvismeret listába
+  - Harci/Klán nyelvek
+  - Speciális nyelvek, például ide tartozik a Kendőnyelv ismerete is
 - Hátterek táblázat átalakít
   - SzP bevezetése: CSAK itt költhető a Szabad Pont!!
     - "Ráköltött SzP" új oszlop
