@@ -11,11 +11,11 @@
 ---
 ## Képzettségek
 
-### Tánc: újra képzettség lett (Átlagos)
+### [Tánc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tanc.md): újra képzettség lett (Átlagos)
 
 Tánc ismerete alapból benne van a Művészetismeretben.
 
-### Zenélés: újra képzettség lett (Átlagos)
+### [Zenélés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md): újra képzettség lett (Átlagos)
 
 1 hangszercsoportot (Szabad Háttér) megkap ingyen, a többi felvehető további Szabad Háttérként.
 
