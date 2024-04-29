@@ -12,7 +12,7 @@ Művész, Művészetismeret
 ---
 ## Képzettségek
 
-### Tánc: újra képzettség lett
+### Tánc: újra képzettség lett (Átlagos)
 
 Tánc ismerete alapból benne van a Művészetismeretben.
 
