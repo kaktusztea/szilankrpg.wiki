@@ -26,11 +26,6 @@ Maradjon? Vagy fortélyba? (arra nem dobható próba)
 
 Legyen inkább 2 fokú fortély?
 
-### [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md)
-**ÉSZAKON**: ... lista
-⭕Ezeket szinkronba hozni a Kultúrkörökkel⭕
-
-Ezt a [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md) listához
 
 ### [Műveltség képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveltseg.md)
 - Ez művészet-ismeret igazából, talán valami más nevet adni neki
@@ -42,6 +37,8 @@ Ezt a [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
 → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
+
+### [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕
 
 ---
 ## Bónusz hátterek
