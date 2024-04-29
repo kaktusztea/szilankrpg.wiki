@@ -207,15 +207,6 @@ KÉ:+2,  TÉ:+3,  VÉ:+3,  SP:+1
 
 Jó így, ami fokonkért jár, vagy emeljünk rajta?
 
-
----
-## Védő taktika + manőver táp
-
-Probléma: átmegy full Védő taktikába (+20VÉ, -40 TÉ) és elkezd manővereket dobálni
-- Megoldás 1: amennyivel mínuszba ment a VÉ-vel, annak a tizedével csökken a manőver dobás értéke
-(-20 VÉ → -2 a manőverdobásra). Felfele kerekítve!
-- 🟢Megoldás 2: Védő taktikában ne lehessen manőverezni csak Kibontakozást?? (én inkább ezt támogatnám)
-
 ---
 ## Harcmodorok elnevezése
 
