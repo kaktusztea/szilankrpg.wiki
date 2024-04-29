@@ -99,21 +99,18 @@ Többen harcolnak egy ellenféllel. A társ hogyan fér hozzá az ellenfélhez, 
 
 ---
 ## Átlagemberek szintje, értékei
-`TODO_HARC_#18.`
 
 - Harcértékeket be kellene lőni.
 - Közemberek harcértékei : Példákat írni majd (városőr, paraszt, veterán katona, stb)
 
 ---
 ## Megterheltség, kimerültség
-`TODO_HARC_#20.`
 
 - Kidolgozni
 - A "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
 
 ---
 ## Védő Érték regenerálódása, tartós VÉ csökkenés
-`TODO_HARC_#60.`
 
 → [Védő Érték regenerálódása fejezet](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
 
