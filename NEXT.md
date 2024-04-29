@@ -3,13 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Képzettséglista oldal
-
-Művészeti képzettségek bevezető szöveget adaptálni.
-
-Leírni, hogy a Művész az alkotó, a Műveltség a passzív ismeret.
-
----
 ## Fegyverek - KF: frissíteni a definíciót
 
 Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
