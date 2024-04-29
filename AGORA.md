@@ -7,15 +7,18 @@
 - Ekkor nem éri meg felvenni a Művészetismeretet.
 - Megoldás: a **Művész**-nek legyen magasabb Érzékenység követelmény.
 
-
 ---
 ## Képzettségek
 
-### [Tánc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tanc.md): újra képzettség lett (Átlagos)
+### [Tánc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tanc.md)
+
+Újra képzettség lett (Átlagos)
 
 Tánc ismerete alapból benne van a Művészetismeretben.
 
-### [Zenélés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md): újra képzettség lett (Átlagos)
+### [Zenélés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md)
+
+Újra képzettség lett (Átlagos)
 
 1 hangszercsoportot (Szabad Háttér) megkap ingyen, a többi felvehető további Szabad Háttérként.
 
@@ -40,12 +43,6 @@ Ha igen, mit adjon?
 ### Szexuális kultúra képzettség
 
 Legyen inkább 2 fokú fortély?
-
-### [Műveltség képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveltseg.md)
-- Ez művészet-ismeret igazából, talán valami más nevet adni neki
-- humán, kultúrát érinti
-- bábszínház, árnyjátékok
- - átírni: Nyelvismeret
 
 ---
 ## Kultúrkörök lehetséges listáját kidolgozni/befejezni
