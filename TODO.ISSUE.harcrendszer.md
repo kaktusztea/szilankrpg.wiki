@@ -64,10 +64,6 @@ A többszörös túlütés hogy legyen?
 ---
 ### Mögékerülés
 
-```diff
-- PROB_HARC_#51.
-```
-
 ⭕ Belharc?
 
 Többen harcolnak egy ellenféllel. A társ hogyan fér hozzá az ellenfélhez, hogyan tud hátába kerülni** ⭕Mögékerülés (Manőver???)⭕
@@ -166,9 +162,6 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 - [Támadások sorrendje](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#a-harc-menete--r%C3%A9szletes-le%C3%ADr%C3%A1s)
   - "A támadások leadása: sorban – felváltva! – mindenki leadja a támadásait, aztán, akinek marad, az leadja a 'maradékot'"
 - [Harci kör hány szegmens](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#harci-k%C3%B6r)
-- [VÉ csökk páncél esetén](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#sebz%C3%A9s)
-  - "Ha levédi a páncél az SP-t, akkor nincs VÉ csökkenés, míg ha nincs sebzés, akkor van... Erre kitalálni valami nem bonyolított megoldást."
-- [Élőholtak VÉ regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#%C3%A9l%C5%91holtak-sebz%C3%A9se)
 - [Védő érték regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
 
 ---
@@ -182,59 +175,13 @@ Tisztázni a kérdéses részeket ([link](https://github.com/kaktusztea/km100/bl
 ---
 # ISSUE
 
-## Külső linkek mindegyik oldalon
-
-Jelölése: ⭕link⭕
-
 ---
-## HM
+## Támadás erőből nem éri meg
 
-Harcérték Módosító (HM) fejezet / HM korlát alfejezet:
-"szintenként legfeljebb 3-al több HM-et lehet költeni, mint a másikra!"
-→ Ez aktuális?
+A többszörös túlütés van olyan jó.
 
-- [Katarteralkotás: KP elosztása](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa)
-  - ⭕max 5 HM/szint tehető egy harcértékre⭕. Ez aktuális?
+Beta megoldás: helyette legyen ez alapból egy harci taktika ("Támadás erőből") és lehessen fortéllyal rátápolni (??)
 
----
-## Mesterfegyver fortély bónuszai
-
-→ [lásd a Harcrendszernél](./TODO.ISSUE.harcrendszer#mesterfegyver-fort%C3%A9ly-b%C3%B3nuszai)
-
-```
-KÉ:+2,  TÉ:+3,  VÉ:+3,  SP:+1
-```
-
-Jó így, ami fokonkért jár, vagy emeljünk rajta?
-
----
-## Harcmodorok elnevezése
-
-Egyértelművé tenni, hogy ez fegyver-kategóriákkal való bánást jelenti
-
-→ Lehet h Pusztítás helyett "Zúzófegyverek" és Közelharc helyett "Rövid fegyverek" kéne...?
-
-Lándzsavívás helyett "Szálfegyverek"... Kardvívás helyett "Pengés fegyverek"?
-
----
-## VÉ csökkentés
-
-Hogy menjen?
-
-### 0.) random ötlet gyorsításra
-
-Mindig `5 VÉ` legyen konstans (nem kell kiskockát nézni, gyorsít); +/-1 (előnyös hátrányos)
-   
-
----
-## Sebzésnél mi legyen a VÉ csökkentéssel?
-
-Ha mindent felfog a páncél, olyankor nincs VÉ csökk egyáltalán! 
-- Beta megoldás 1: a VÉ csökkentés az SFÉ nélküli sebzéshez tartozó VÉ csökkentés legyen. Bonyolít...
-- Beta megoldás 2: Sebző találat alapból 5 VÉ csökk mindig. Ehhez jön a sebzésből adódó VÉ csökk. Egyszerűbb, de kevébé realisztikus.
-
-Támadás erőből nem éri meg, a többszörös túlütés van olyan jó.
-- Beta megoldás: helyette legyen ez alapból egy harci taktika ("Támadás erőből") és lehessen fortéllyal rátápolni (??)
 
 ---
 ## Kezdeményezés
@@ -255,7 +202,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 
 ---
 ## 00-ás dobás
-`PROB_HARC_#50`
 
 - tuti találat is legyen? Vagy CSAK 3 SP?
   - Beta megoldás: Szerintem legyen tuti találat.
@@ -285,6 +231,7 @@ Zuhanásnál az Akrobatika képzettség csökkentse a sebzést.
 ## Támadó taktika
 
 Alkalmazható legyen Meglepetés szituációban?
+
 (Észrevétlen támadásnál nem alkalmazható)
 
 ---
