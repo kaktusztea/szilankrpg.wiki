@@ -17,7 +17,6 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 Alakzatharc fortélyhoz
 
 ---
----
 ## Harci helyzetek
 
 Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://github.com/kaktusztea/km100/blob/master/md/055_01_harci_helyzetek.md).
