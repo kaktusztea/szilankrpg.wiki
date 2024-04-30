@@ -3,6 +3,15 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
+## Fegyverek harcértékeit véglegesíteni
+
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+
+- Zúzófegyverek harcértékeinek kidolgozásához
+  - jobbak a páncélok ellen! (Alacsonyabb SFÉ)
+  - kisebb sebzés...?
+
+---
 ## Fegyverek - KF: frissíteni a definíciót
 
 Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
@@ -26,13 +35,15 @@ Beírni
 - karakteralkotó fegyvertáblázat megjegyzés mezőbe
 
 ---
-## Fegyverek harcértékeit véglegesíteni
+## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+Maradék hiányzó részt kidolgozni.
 
-- Zúzófegyverek harcértékeinek kidolgozásához
-  - jobbak a páncélok ellen! (Alacsonyabb SFÉ)
-  - kisebb sebzés...?
+---
+## Aura képlet most nem jó
+
+→ [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
+
 
 ---
 ## Ősi nyelv STUDY-ba beírni
@@ -70,15 +81,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 - Update erre: [Harc menete összefoglaló](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_osszefoglalas.md): **Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!
   - Ezt ne így! Páncél nélkül talált területnél hasson csak.
 
----
-## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
-
-Maradék hiányzó részt kidolgozni.
-
----
-## Aura képlet most nem jó
-
-→ [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
 
 ---
 ## Manőverek
