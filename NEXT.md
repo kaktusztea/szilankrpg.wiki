@@ -7,20 +7,7 @@
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
 
-- Hajító szálfegyverek
-
----
-## Fegyverek - KF: frissíteni a definíciót
-
-Van ahol ki kell egészíteni: "Tradíció: fejvadász: 6.szint"
-
-Érintett fegyverek:
-- fejvadász kard
-- pugoss
-- lagoss
-- sequor
-- mara sequor
-- kígyókard
+- Lovas kopják
 
 ---
 ## Íjak erőbónuszai
