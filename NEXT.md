@@ -7,7 +7,6 @@
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
 
-- Fejvadász fegyverek harcértékei
 - Hajító szálfegyverek
 
 ---
