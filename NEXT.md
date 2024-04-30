@@ -7,9 +7,7 @@
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
 
-- Zúzófegyverek harcértékeinek kidolgozásához
-  - jobbak a páncélok ellen! (Alacsonyabb SFÉ)
-  - kisebb sebzés...?
+- Hajító szálfegyverek
 
 ---
 ## Fegyverek - KF: frissíteni a definíciót
@@ -40,12 +38,6 @@ Beírni
 Maradék hiányzó részt kidolgozni.
 
 ---
-## Aura képlet most nem jó
-
-→ [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
-
-
----
 ## Ősi nyelv STUDY-ba beírni
 
 Ősi nyelvek (primer)
@@ -56,6 +48,12 @@ Maradék hiányzó részt kidolgozni.
   - gyengébb hatású, mint a direkt mágia
 - Ősi fajoknak választunk Arkánumot. Azon a nyelven beszélnek.
 - Od-ot nem modellezzük, teljesen más skála. Mesélési techikákkal.
+
+---
+## Aura képlet most nem jó
+
+→ [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
+
 
 ---
 ## Sebző taktika nem kell
