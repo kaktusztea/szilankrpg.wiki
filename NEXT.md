@@ -8,6 +8,8 @@
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
 
 - Lovas kopják
+  - beírni az angol megfelelőt is?
+  - 2 kopja: sima, nehézlovas
 
 ---
 ## Íjak erőbónuszai
