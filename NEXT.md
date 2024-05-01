@@ -12,16 +12,6 @@
   - 2 kopja: sima, nehézlovas
 
 ---
-## Íjak erőbónuszai
-
-- Rövid íj: Erőbónusz max: `+2`
-- Hosszú íj: Erőbónusz max: `+3`
-
-Beírni
-- éles anyag fegyverek fejezetbe
-- karakteralkotó fegyvertáblázat megjegyzés mezőbe
-
----
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
