@@ -25,18 +25,6 @@ Beírni
 Maradék hiányzó részt kidolgozni.
 
 ---
-## Ősi nyelv STUDY-ba beírni
-
-Ősi nyelvek (primer)
-- sima beszéd mód - itt nincs mágikus hatás
-- varázs-mód: valóságformáló hatás. Nem Od!
-  - hosszú, kifinomult beszéd
-  - non combat
-  - gyengébb hatású, mint a direkt mágia
-- Ősi fajoknak választunk Arkánumot. Azon a nyelven beszélnek.
-- Od-ot nem modellezzük, teljesen más skála. Mesélési techikákkal.
-
----
 ## Aura képlet most nem jó
 
 → [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
