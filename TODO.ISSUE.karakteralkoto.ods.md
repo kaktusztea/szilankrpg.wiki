@@ -4,12 +4,10 @@
   - Harci/Klán nyelvek
   - Speciális nyelvek, például ide tartozik a Kendőnyelv ismerete is
 - Hátterek táblázat átalakít
-  - SzP bevezetése: CSAK itt költhető a Szabad Pont!!
-    - "Ráköltött SzP" új oszlop
-    - A 1.Tsz `6 SzP`-t ne számolja az összesítettbe. Valahogy hangsúlyozni, hogy az a 6 pont külön van.
   - A Típus tartalmától függő source lista
 - Manőverek legördülőből
 - Sok beágyazott IF helyett `ISBLANK()` használata
+- Fegyverek SP mezőjében a képlet egyszerűsítése
 - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Belharc
   - általános lett! Nem fegyverfüggő már!
