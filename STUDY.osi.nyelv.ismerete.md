@@ -1,8 +1,18 @@
 ## Ősi nyelv ismerete (by Márk)
 
-Átfogó, 18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
+Átfogó, Primer.\
+18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
 
 Hogy elkezdhesd tanulni, ahhoz kell az alap nyelvet ismerni "Udvari fokon" (2).
+
+2 beszéd "mód" van:
+- sima beszéd mód - itt nincs mágikus hatás
+- varázs-mód: valóságformáló hatás. Nem Od!
+  - hosszú, kifinomult beszéd, magyarázás
+  - non combat, mert hosszú
+  - gyengébb hatású, mint a direkt mágia
+- Ősi fajoknak választunk Arkánumot. Azon a nyelven beszélnek.
+- Od-ot nem modellezzük, teljesen más skála. Mesélési techikákkal.
 
 Mágiát használni velük  9. szinttől lehet csak:
 - Erősség: `Képzettség szint - 8`
@@ -35,13 +45,7 @@ Először is ez a képzettség az anyanyelvi használó számára olyan, mint eg
 
 Az Ősi nyelvek úgymond "vannak", a Teremtésből származnak, nem kifejlődtek. Csak leromlani tudnak. Szinte azonnal kivált belőlük a hétköznapi beszéd. A Kyr császár is csak akkor beszélt őskyrül, amikor annak rituális jelentősége volt, amúgy a kyr Nyelvismeret 12+ szintjét használta.
 
-Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkrét főneveket, igéket, nyelvtani kivétel szabályokat titkolnak a többiek elől, így akadályozva meg, hogy azok jobban varázsoljanak.  Ez a többi fajnál nem jellemző. A szabály mindegyik "Odos"  ősi nyelvre azonos, az Emlékezet feltétel meg az összesre.
-
-- `3. szint`: Korcs Nyelv, `1` Od, követelmény: Emlékezet:`+1`
-- `6. szint`: Szolga Nyelv, `2` Od, követelmény: Emlékezet:`+2`
-- `9. szint`: Nemes Nyelv, `3` Od, követelmény: Emlékezet:`+3`
-- `12. szint`: Titkos Nyelv, `4` Od, követelmény: Emlékezet:`+4`
-- `15. szint`: Kornya Nyelv, `5` Od, követelmény: Emlékezet:`+5` (Ezek azok a aquirok például, akik csak ragadványnévvel szerepelnek a Summáriumban, például a Könnytelen Öreg)
+Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkrét főneveket, igéket, nyelvtani kivétel szabályokat titkolnak a többiek elől, így akadályozva meg, hogy azok jobban varázsoljanak. Ez a többi fajnál nem jellemző.
 
 És ami az Ősi nyelvek második legnagyobb ereje (a hatalomszavak használata után), hogy a használók ereje összeadódik! Azaz hiába tud csak gyenge varázslatokat létrehozni egy Ősi nyelv beszélő, ha sokan vannak gigászi mágiákat mozgatnak meg. Így építkeztek például a Crantaiak. Ők óriási kőépítményeket emeltek, tömeges kántálással.
 
