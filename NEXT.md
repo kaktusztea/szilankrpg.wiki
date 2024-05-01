@@ -46,7 +46,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 - Update erre: [Harc menete összefoglaló](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_osszefoglalas.md): **Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!
   - Ezt ne így! Páncél nélkül talált területnél hasson csak.
 
-
 ---
 ## Manőverek
 
@@ -61,12 +60,6 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 Melyik milyen bónuszt ad.
 
 ---
-## Harci fortélyokon végigmenni
-
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)\
-→ Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
-
----
 ## Elemi Mágia adaptálása Varázskerethez
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
@@ -75,6 +68,19 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
 ## Varázslások száma beír
 
 → [Link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
+
+---
+## Mágia célzása
+
+→ [befejezni, beírni](STUDY.magia.celzasa)
+
+
+---
+## Harci fortélyokon végigmenni
+
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)\
+→ Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
+
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
@@ -92,19 +98,10 @@ Maradék hiányzó részt kidolgozni.
 - Mágiaiskolák dolgai
 - Általános mágia ötletek
 
----
-## Mágia célzása
-
-→ [befejezni, beírni](STUDY.magia.celzasa)
 
 
 ---
-## Karakteralkotás manual step-by-step.
-
-Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-
----
-## Képzettségeken végigmenni és kidolgozni
+## Képzettség: következő 2
 
 - [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
 - [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
@@ -115,10 +112,11 @@ Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás
 → [link](STUDY.magia.metamagia)
 
 
-
 ---
 ---
 ## Hosszútávú terv
+- `0.` Karakteralkotás manual step-by-step
+  - Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `1.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) kidolgozása egyenként
   - Követelmények (legyenek Tulajdonságok és enyhék)
   - Biztos tudás
@@ -128,7 +126,6 @@ Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás
   - hiányos fortélyok befejezése (🔺 jelölővel)
   - [STUDY: Fortélyok táp-kategóriái](STUDY.Fortelyok.Tap.kategoriai) meghatározása
   - [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
-
 - `3.` Harcrendszer
   - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
   - [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs sok)
