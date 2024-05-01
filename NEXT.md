@@ -114,11 +114,6 @@ Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás
 
 → [link](STUDY.magia.metamagia)
 
----
-## Fortély tápkategóriák
-
-- [STUDY: Fortélyok táp-kategóriái](STUDY.Fortelyok.Tap.kategoriai)
-- [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
 
 
 ---
@@ -131,7 +126,9 @@ Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás
   - Bónusz hátterek
 - `2.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
-  - [Fortély táp-kategóriák](#fort%C3%A9ly-t%C3%A1pkateg%C3%B3ri%C3%A1k) meghatározása
+  - [STUDY: Fortélyok táp-kategóriái](STUDY.Fortelyok.Tap.kategoriai) meghatározása
+  - [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
+
 - `3.` Harcrendszer
   - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
   - [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) befejezése (nincs sok)
