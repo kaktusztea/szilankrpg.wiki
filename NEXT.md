@@ -11,6 +11,7 @@
 - Lovas kopják (lance)
   - beírni az angol megfelelőt is?
   - 2 kopja: sima, nehézlovas
+  - általában eltört/beletört találatkor
 
 ---
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
