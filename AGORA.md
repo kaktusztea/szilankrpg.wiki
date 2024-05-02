@@ -119,6 +119,19 @@ Vagy adjanak ezek? Igy már lehet, hogy túl bonyolult...
 - Zenélés
 - Tánc
 
+
+---
+## Lánzsda, Lovas kopják harcértékei
+
+→ [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)\
+→ [Lovas harc éles anyag](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohartol.md)\
+→ [Lovas harc kidolgozandók](STUDY.lovasharc)
+
+- Lándzsa (spear)
+- Lovas kopják (lance)
+  - 2 fajta kopja legyen: sima, nehézlovas
+  - általában eltört/beletört találatkor
+
 ---
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
