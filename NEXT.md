@@ -88,6 +88,11 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
 Maradék hiányzó részt kidolgozni.
 
 ---
+## Szöveggondozás
+
+Átolvasni a kész fejezeteket
+
+---
 ## Mágia todos, raw rendszerezni ezek alá
 
 - Mágiaelmélet
