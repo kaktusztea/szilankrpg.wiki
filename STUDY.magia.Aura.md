@@ -25,9 +25,9 @@ A varázsló és a védekező fél is Aurafejlesztés képzettségpróbát dob a
 
 ```
 Ha sikerül, akkor az aktuális Aura:
-    Aurafejlesztés + Önuralom + AuraErő
+    T.Sz + Önuralom + AuraErő
 Ha nem sikerül:
-    Aurafejlesztés + Önuralom
+    T.Sz + Önuralom
 ```
 
 ### MODELL-B
