@@ -48,7 +48,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
 
 ⭕CX Elemimágia formuláinak egy része ide jön⭕
 
-- Illúzió: elvont jelleg
+- Illúziók: elvont jelleg
   - [Fénymágia](https://github.com/kaktusztea/km100/blob/master/md/magia.bard/fenymagia.md) / [Árnyékmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/arnyekmagia.md)
   - Hangmágia/[Csendmágia](https://github.com/kaktusztea/km100/wiki/RAW.magia#csendm%C3%A1gia)
   - Szagmágia
