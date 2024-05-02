@@ -1,16 +1,36 @@
 ## Aura
 
-```diff
-- Codex Grimoire elolvasása előtte
-- Egységesíteni a Mágiaelmélet STUDY-val!
-- Aurafejlesztés: Átlagos vagy Átfogó legyen?
-- Aura képletbe betenni egy Tulajdonságot is..? Lehet h úgy túl nagy lesz a szórás, varázslók nagyobb előnyben.
-```
+
 
 ## Aura értéke, jellemzői
 Mindenki rendelkezik Aurával, a tapasztalati szint emelkedésével ez automatikusan nő.
 
 Ugyanakkor lehetséges - védelmi, vagy mágikus célokból - ezt magától a fejleszteni. Ez az **Aurafejlesztés** (Átfogó) képzettség.
+
+### MODELL-A
+
+**Varázslás vs Mágiaellenállás**
+
+A varázsló és a védekező fél is Aurafejlesztés képzettségpróbát dob az **általa önként kiválasztott Nehézségre**.
+
+| Aurafejlesztés Próba | AuraErő |
+|:--------------------:|:-------:|
+|          6           |    5    |
+|          9           |   10    |
+|          12          |   15    |
+|          15          |   20    |
+|          18          |   25    |
+|          21          |   30    |
+
+
+```
+Ha sikerül, akkor az aktuális Aura:
+    Aurafejlesztés + Önuralom + AuraErő
+Ha nem sikerül:
+    Aurafejlesztés + Önuralom
+```
+
+### MODELL-B
 
 ```
 Aura = szint  x  (3 + Aurafejlesztés képzettség)
