@@ -112,6 +112,11 @@ Mik legyenek?
 
 
 ---
+## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
+
+Maradék hiányzó részt kidolgozni.
+
+---
 ## Méregkeverés
 
 [TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
