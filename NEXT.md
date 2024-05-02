@@ -3,12 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Aura képlet most nem jó
-
-→ [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
-
-
----
 ## Sebző taktika nem kell
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
