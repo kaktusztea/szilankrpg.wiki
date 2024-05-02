@@ -111,6 +111,14 @@ Legyen Szabad Háttér - Művész képzettség kiterjesztéssel?
 Mik legyenek?
 
 
+### Kultúrkör és a Helyismeret full független legyen az SzP-től?
+
+Történelemismeret minden szintje ad 1 pont Kultúrkört? Nem biztos, hogy ez jó, hogy kizárólag ez ad pontot.
+Vagy adjanak ezek? Igy már lehet, hogy túl bonyolult...
+- Történelemismeret
+- Zenélés
+- Tánc
+
 ---
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
