@@ -7,7 +7,8 @@
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
 
-- Lovas kopják
+- Lándzsa (spear)
+- Lovas kopják (lance)
   - beírni az angol megfelelőt is?
   - 2 kopja: sima, nehézlovas
 
