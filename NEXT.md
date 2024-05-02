@@ -3,16 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Fegyverek harcértékeit véglegesíteni
-
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
-
-- Lándzsa (spear)
-- Lovas kopják (lance)
-  - 2 fajta kopja legyen: sima, nehézlovas
-  - általában eltört/beletört találatkor
-
----
 ## Aura képlet most nem jó
 
 → [Aura.keplet.ods](https://github.com/kaktusztea/km100/blob/master/work/Aura.keplet.ods?raw=true) tervező
