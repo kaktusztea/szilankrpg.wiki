@@ -3,9 +3,11 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## 064_02_peldaharc
+## Doksi frissítés
 
-064_02_peldaharc: átnézni, frissíteni
+064_01_02_harc_menete_reszletes.md: [Támadás, Védő Érték csökkentése](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#t%C3%A1mad%C3%A1s-v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-cs%C3%B6kkent%C3%A9se)
+
+064_02_peldaharc.md: átnézni, frissíteni
 
 ---
 ## Belharcos Manőverek
