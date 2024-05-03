@@ -1,5 +1,14 @@
 # Agóra - átbeszélendők személyesen
 
+## VÉ csökkentés
+
+1. `kiskocka/nagykocka`: így játszottuk eddig
+
+VAGY
+
+2. `kiskocka-1`, `kiskocka+1`: így van a doksiban
+
+---
 ## Képzettségek
 
 ### [Tánc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tanc.md)
