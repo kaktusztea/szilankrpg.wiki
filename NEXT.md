@@ -3,6 +3,11 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
+## 064_02_peldaharc
+
+064_02_peldaharc: átnézni, frissíteni
+
+---
 ## Belharcos Manőverek
 
 Külön csoportosítani a Belharcos Manővereket.
