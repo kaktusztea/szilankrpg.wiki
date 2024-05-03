@@ -1,5 +1,7 @@
 ## Karakteralkotó ODS file
 
+- Aura alap: `Tsz + Önuralom`
+- AuraErő táblázat
 - Nyelvismeret listába
   - Harci/Klán nyelvek
   - Speciális nyelvek, például ide tartozik a Kendőnyelv ismerete is
