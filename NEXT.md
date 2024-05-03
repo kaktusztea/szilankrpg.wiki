@@ -47,6 +47,11 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - Ezt ne így! Páncél nélkül talált területnél hasson csak.
 
 ---
+## Támadás erőből fortély
+
+Ha végleges lett, akkor a @Harc menete összefoglaló" és "Harc menete részletes" oldalakon beírni a Fegyver SP részhez.
+
+---
 ## Manőverek
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák:
