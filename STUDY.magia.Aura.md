@@ -21,6 +21,9 @@ A varázsló és a védekező fél is Aurafejlesztés képzettségpróbát dob a
 |          15          |   20    |
 |          18          |   25    |
 |          21          |   30    |
+|          24          |   35    |
+|          27          |   40    |
+|          30          |   45    |
 
 
 ```
