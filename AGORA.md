@@ -119,6 +119,15 @@ Vagy adjanak ezek? Igy már lehet, hogy túl bonyolult...
 - Zenélés
 - Tánc
 
+---
+## Képzettségpróba próba
+
+21 fölé is tenni próbát??
+
+Általában legyen 21 felett próba?
+
+Ez az AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
+
 
 ---
 ## Lánzsda, Lovas kopják harcértékei
