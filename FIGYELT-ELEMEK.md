@@ -17,3 +17,16 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 
 (0; -10; -20; -30)
 → Ezekből lejön: (Önuralom + Fájdalomtűrés)
+
+---
+## VÉ csökkentés - MODELL-B
+
+Jelenleg a kiskocka/nagykocka módszer működik. Ez az alternatív verzió:
+
+Legalább `1` penge fegyverméret különbségnél:
+  - Előnyös helyzetű támadó: (`kiskocka+1`)-el csökkent (`k100`)
+  - Hátrányos helyzetű támadó: (`kiskocka-1`)-el csökkent (`k100`)
+
+`2` penge, vagy nagyobb méretkülönbségnél:
+  - Előnyös helyzetű támadó: (`kiskocka+2`)-vel csökkent (`k100`)
+  - Hátrányos helyzetű támadó: (`kiskocka-1`)-el csökkent (`k100`)
