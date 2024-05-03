@@ -49,7 +49,7 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
 ---
 ## Támadás erőből fortély
 
-Ha végleges lett, akkor a @Harc menete összefoglaló" és "Harc menete részletes" oldalakon beírni a Fegyver SP részhez.
+Ha végleges lett, akkor a "Harc menete összefoglaló" és "Harc menete részletes" oldalakon beírni a Fegyver SP részhez.
 
 ---
 ## Manőverek
