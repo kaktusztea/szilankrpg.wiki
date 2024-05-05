@@ -5,9 +5,6 @@
 ---
 ## Doksi frissítés
 
-064_01_02_harc_menete_reszletes.md: [Támadás, Védő Érték csökkentése](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#t%C3%A1mad%C3%A1s-v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-cs%C3%B6kkent%C3%A9se)
-- táblázatot itt is átalakítani sima szöveggé, mint a tömör oldalon?
-
 064_02_peldaharc.md: átnézni, frissíteni
 
 ---
