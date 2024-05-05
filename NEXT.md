@@ -2,10 +2,6 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
----
-## Doksi frissítés
-
-064_02_peldaharc.md: átnézni, frissíteni
 
 ---
 ## Belharcos Manőverek
