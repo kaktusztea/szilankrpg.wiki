@@ -150,6 +150,18 @@ Ez az AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
   - 2 fajta kopja legyen: sima, nehézlovas
   - általában eltört/beletört találatkor
 
+
+---
+## Manőverek csoportjai
+
+[Link](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md)
+
+Jelenleg vannak
+- Belharcos (no MFP)
+- Nem fejleszthető (no MFP)
+- Fejleszthető (MFP költhető)
+
+
 ---
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
