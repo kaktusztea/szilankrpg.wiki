@@ -120,7 +120,7 @@ Vagy adjanak ezek? Igy már lehet, hogy túl bonyolult...
 - Tánc
 
 ---
-## Képzettségpróba próba
+## Képzettségpróba
 
 21 fölé is tenni próbát??
 
