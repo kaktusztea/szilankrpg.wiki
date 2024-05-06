@@ -3,29 +3,25 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Sebző taktika nem kell
+## [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
 
-- Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
-- [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) nem úgy működik most, mint ahogy a
-  - [Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md#-pontra-t%C3%A1mad%C3%A1s) manővernél leírtuk. ⭕Hozzáigazítani
-  - [Orvtámadás](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) harci taktikánál említjük. ⭕Hozzáigazítani.
+- Sebző taktikát kiszedni belőle
+  - [Harci anatómia korábbi verziója](https://github.com/kaktusztea/km100/blob/a9f9208ed45a3675d0f121259d8dd7cdb44ce9f3/md/fortelyok.harci/harci_anatomia.md)
+- Újragondolni az egész Harci Anatómiát
+  - Hogyan működik?
+  - Milyen esetben adja a bónuszokat?
+  - mikor jár a +SP?
+- [Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md#-pontra-t%C3%A1mad%C3%A1s) manőverrel összehangolni
+- [Orvtámadás](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) harci taktikánál említjük. Hozzáigazítani.
+- [Harc menete összefoglaló](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_osszefoglalas.md) update kell: `**Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!`
+  - Ezt ne így! Páncél nélkül talált területnél hasson csak.
+- [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély hasonló. Összehangolni.
+
 
 A "Támadás erőből" szimplább, mint a **Sebző taktika** és fortély nélkül nem is megy. Viszont ott a lassabb, de erősebb csapás elve volt az elgondolás mögött, nem a pontra támadás.
 
 Én meghagynám az "Támadás erőből" fortélyt és a Pontra támadás manővert is.
 Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadással meg nincs értelme az Élettannak sem, mert a páncél véd.
-
----
-## Harci Anatómia
-- [Fortély link](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
-- Sebző taktika: megszűnt, a hivatkozásokat törölni rá
-- Újragondolni az egész Harci Anatómiát
-  - Hogyan működik?
-  - Milyen esetben adja a bónuszokat?
-  - mikor jár a +SP?
-- Update erre: [Harc menete összefoglaló](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_osszefoglalas.md): **Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!
-  - Ezt ne így! Páncél nélkül talált területnél hasson csak.
-- [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély hasonló. Összehangolni.
 
 ---
 ## Támadás erőből fortély
