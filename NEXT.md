@@ -25,6 +25,7 @@ Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadássa
   - mikor jár a +SP?
 - Update erre: [Harc menete összefoglaló](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_osszefoglalas.md): **Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!
   - Ezt ne így! Páncél nélkül talált területnél hasson csak.
+- [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély hasonló. Összehangolni.
 
 ---
 ## Támadás erőből fortély
