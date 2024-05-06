@@ -160,6 +160,19 @@ Jelenleg vannak
 
 Maradék hiányzó részt kidolgozni.
 
+
+---
+## Aura/Pszí arkánum
+
+Átnevezni valami jobb névre
+- Aura/Pszí  == ??
+- Legyenek Aurát módosító varázslatok is? Ez már nagyon meta.
+
+--
+## Szimpatikus mágia hova menjen?
+
+Sors befolyásolás alá?
+
 ---
 ## Méregkeverés
 
