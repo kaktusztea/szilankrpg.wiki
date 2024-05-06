@@ -8,9 +8,8 @@
 - Sebző taktikát kiszedni belőle
   - [Harci anatómia korábbi verziója](https://github.com/kaktusztea/km100/blob/a9f9208ed45a3675d0f121259d8dd7cdb44ce9f3/md/fortelyok.harci/harci_anatomia.md)
 - Újragondolni az egész Harci Anatómiát
-  - Hogyan működik?
-  - Milyen esetben adja a bónuszokat?
-  - mikor jár a +SP?
+  - Hogyan működik? Milyen esetben adja a bónuszokat? Mikor jár a +SP?
+  - MODELL-A: ha páncéllal NEM fedett területet találsz el Sebzéskor, akkor ...
 - [Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md#-pontra-t%C3%A1mad%C3%A1s) manőverrel összehangolni
 - [Orvtámadás](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) harci taktikánál említjük. Hozzáigazítani.
 - [Harc menete összefoglaló](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_osszefoglalas.md) update kell: `**Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon!`
