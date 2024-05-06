@@ -7,8 +7,8 @@
 
 - Van már [Támadás Erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) (2) és ki van rakva fortélyba.
 - [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) nem úgy működik most, mint ahogy a
-  - [Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md#%EF%B8%8Fpontra-támadás) manővernél leírtuk. ⭕Hozzáigazítani
-  - [Orvtámadás](https://github.com/kaktusztea/km100/blob/master/md/065_02_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) harci taktikánál említjük. ⭕Hozzáigazítani.
+  - [Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md#%EF%B8%8Fpontra-támadás) manővernél leírtuk. ⭕Hozzáigazítani
+  - [Orvtámadás](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) harci taktikánál említjük. ⭕Hozzáigazítani.
 
 A "Támadás erőből" szimplább, mint a **Sebző taktika** és fortély nélkül nem is megy. Viszont ott a lassabb, de erősebb csapás elve volt az elgondolás mögött, nem a pontra támadás.
 
