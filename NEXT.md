@@ -2,12 +2,6 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
-
----
-## Belharcos Manőverek
-
-Külön csoportosítani a Belharcos Manővereket.
-
 ---
 ## Arkánumok főoldal, Szférák főoldal
 
