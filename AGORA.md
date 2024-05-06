@@ -128,6 +128,8 @@ Vagy adjanak ezek? Igy már lehet, hogy túl bonyolult...
 
 Ez az AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
 
+Méregkeverésnél is van 30-ig.
+
 
 ---
 ## Lánzsda, Lovas kopják harcértékei
