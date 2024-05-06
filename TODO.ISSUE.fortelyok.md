@@ -1,13 +1,10 @@
 # TODO
 
 ---
-## Új művészeti Fortélyok?
+## Művészeti Fortélyokkal mi legyen?
 
-- Mint az [Irodalmár](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irodalmar.md).
-- Ide tartozik, a [Zeneszerző](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneszerzo.md) is? Ami viszont képzettség!!
-- A többire is 1-1 fortély, amiben az alkotóság is benne van.
-- Műveltség képzettség követelmény??
-- Most van "Festő" nüansz Háttér
+- [Irodalmár](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irodalmar.md).
+- Műveltség képzettség követelményei??
 
 ---
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
@@ -42,6 +39,11 @@ Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/maste
 - [Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#kh%C3%A1l) fortély (Khál) kidolgozása
 
 <br />
+
+---
+## Mágikus fortélyok
+
+A Tradíciókhoz rendeljük őket, vagy az Arkánumokhoz?
 
 ---
 ---
@@ -121,9 +123,3 @@ Legyen?
 Követelmény:
 - 1.fok: Fogékonyság: x
 - 2.fok: Fogékonyság: y
-
----
-## Nyelvtehetség fortély
-
-Legyen?
-Hatása: esetleg kevesebb KP-ért tanulhatna nyelveket...
