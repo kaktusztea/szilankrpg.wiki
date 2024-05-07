@@ -8,7 +8,7 @@
 
 Indoklás:
 - itt van interakció
-- ez nem-tech világban a kultúrális érintkezés és szórakozás nagy részét a tánc és zene teszi ki.
+- egy nem-tech világban a kultúrális érintkezés és szórakozás nagy részét a tánc és zene teszi ki.
 
 Tánc ismerete alapból benne van a Művészetismeretben.
 
