@@ -17,16 +17,6 @@
 - [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély hasonló. Összehangolni.
 
 
-A "Támadás erőből" szimplább, mint a **Sebző taktika** és fortély nélkül nem is megy. Viszont ott a lassabb, de erősebb csapás elve volt az elgondolás mögött, nem a pontra támadás.
-
-Én meghagynám az "Támadás erőből" fortélyt és a Pontra támadás manővert is.
-Ez utóbbi szerintem tipikusan manőver (nem taktika) és nem pontra támadással meg nincs értelme az Élettannak sem, mert a páncél véd.
-
----
-## Támadás erőből fortély
-
-Ha végleges lett, akkor a "Harc menete összefoglaló" és "Harc menete részletes" oldalakon beírni a Fegyver SP részhez.
-
 ---
 ## Manőverek
 
