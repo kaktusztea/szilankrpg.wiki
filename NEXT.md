@@ -2,6 +2,15 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
+
+---
+## Elemi Mágia adaptálása Varázskerethez
+
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
+
+Félig megvan.
+
+
 ---
 ## [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
 
@@ -24,13 +33,6 @@
 
 → [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 → Az ingame segédletbe beírni őket
-
----
-## Elemi Mágia adaptálása Varázskerethez
-
-Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
-
-Félig megvan.
 
 
 ---
