@@ -59,12 +59,6 @@ Mi legyen vele? Menjen Szabad Háttérbe? Ahhoz talán túl táp.
 
 Egyelőre Átlagos képzettség lett: [link](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/hamisitas.md)
 
----
-## Kultúrkörök lehetséges listáját kidolgozni/befejezni
-
-→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
-
-A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
 ---
 ## Bónusz hátterek
@@ -153,6 +147,13 @@ Jelenleg vannak
 - Belharcos (no MFP)
 - Nem fejleszthető (no MFP)
 - Fejleszthető (MFP költhető)
+
+---
+## Kultúrkörök lehetséges listáját kidolgozni/befejezni
+
+→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
+
+A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
 
 ---
