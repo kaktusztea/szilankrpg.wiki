@@ -36,14 +36,12 @@ Ha végleges lett, akkor a "Harc menete összefoglaló" és "Harc menete részle
 → Az ingame segédletbe beírni őket
 
 ---
-## Lista Tulajdonságokról
-
-Melyik milyen bónuszt ad.
-
----
 ## Elemi Mágia adaptálása Varázskerethez
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
+
+Félig megvan.
+
 
 ---
 ## Varázslások száma beír
