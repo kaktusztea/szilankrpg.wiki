@@ -10,6 +10,8 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
 
 Félig megvan.
 
+Nehézség cseréje: Komplexitás
+
 
 ---
 ## [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
