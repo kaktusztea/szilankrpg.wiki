@@ -85,6 +85,8 @@ Maradék hiányzó részt kidolgozni.
 
 → [link](STUDY.magia.metamagia)
 
+<br />
+<br />
 
 ---
 ---
