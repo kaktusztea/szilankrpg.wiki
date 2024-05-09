@@ -105,7 +105,7 @@ Legyen Szabad Háttér - Művész képzettség kiterjesztéssel?
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ???
 
-### Nyomozás képzettség szabad háttérei
+### [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
 
 Mik legyenek?
 
@@ -144,9 +144,7 @@ Méregkeverésnél is van 30-ig.
 
 
 ---
-## Manőverek csoportjai
-
-[Link](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md)
+## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
 
 Jelenleg vannak
 - Belharcos (no MFP)
