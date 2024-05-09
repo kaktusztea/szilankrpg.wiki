@@ -27,31 +27,31 @@ Indoklás: lásd a Tánc képzettségnél.
 - Ekkor nem éri meg felvenni a Művészetismeretet.
 - Megoldás: a **Művész** képzettségnek legyen magasabb Érzékenység követelménye.
 
-### Zsonglőrködés képzettség
+### [Zsonglőrködés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zsonglorkodes.md)
 
 Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
 
 Szerintem elég fortélyba. Talán 1 fokú is elég. Ügyesség követelmény.
 
-### Építészet képzettség
+### [Építészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/epiteszet.md)
 
 Maradjon meg? Vagy menjen fortélyba?  (arra nem dobható próba)
 
 Jellemző rá a dobható próba?
 
-### Asztrológia képzettség (Átfogó)
+### [Asztrológia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/asztrologia.md) (Átfogó)
 
 Legyen továbbra is?
 
 Ha igen, mit adjon?
 
-### Szexuális kultúra képzettség
+### [Szexuális kultúra](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/szexualis_kultura.md)
 
 Legyen inkább "Csábítás" a neve? Ha igen, akkor jól belőni, hogy ne lehessen vele mágia-szintű hatásokat elérni.
 
 Vagy legyen inkább 2 fokú fortély?
 
-### Hamisítás
+### [Hamisítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/hamisitas.md)
 
 Könnyű képzettség volt.
 
