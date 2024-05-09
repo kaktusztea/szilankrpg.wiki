@@ -8,6 +8,7 @@
 - Hátterek táblázat átalakít
   - A Típus tartalmától függő source lista
 - Manőverek legördülőből
+  - Képlet: RANGE függvény használata (max fok listához)
 - Sok beágyazott IF helyett `ISBLANK()` használata
 - Fegyverek SP mezőjében a képlet egyszerűsítése
 - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
