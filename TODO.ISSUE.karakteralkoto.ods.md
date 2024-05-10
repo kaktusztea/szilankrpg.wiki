@@ -9,7 +9,7 @@
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
   - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Képletek
-  - Sok beágyazott IF helyett `ISBLANK()` használata
+  - Sok beágyazott IF helyett `ISBLANK()` és `IFNA()`használata
   - Fegyverek SP mezőjében a képlet egyszerűsítése
 - Belharc
   - általános lett! Nem fegyverfüggő már!
