@@ -17,7 +17,6 @@
 - Nyelvismeret listába
   - Harci/Klán nyelvek
   - Speciális nyelvek, például ide tartozik a Kendőnyelv ismerete is
-
 - Manőverek legördülőből
   - Képlet: RANGE függvény használata (max fok listához)
 - Sok beágyazott IF helyett `ISBLANK()` használata
