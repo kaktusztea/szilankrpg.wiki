@@ -1,13 +1,10 @@
 ## Karakteralkotó ODS file
 
-- Hátterek fok és SzP tördelése nagyon félreérthető
-- Hátterek táblázat átalakít
-  - A Típus tartalmától függő source lista
-- Hátterek Fok oszlop allign center
 - Vértviselet MGT értékek (3) automatizálása, "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
-- Manőverek 
+- Manőverek
+  - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
   - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Képletek
@@ -18,7 +15,7 @@
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
-- TÉ levonások beleszámítsanak a harcértékekbe
+- TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
 - Varázslás KÉ külön
