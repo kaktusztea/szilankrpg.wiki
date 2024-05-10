@@ -69,7 +69,7 @@ Vajh, mi lehet? 🙂 🤔
 ## Bónusz hátterek
 
 Mi lenne, ha nem tennénk ki őket külön "Bónusz Háttérbe", hanem simán beírnánk a képzettségek leírásába?
-A "Bónusz Háttér" fejezet szűnjön meg.
+A "Bónusz Háttér" fejezet szűnjön meg, simán "Képzettség bónuszok"-ként hivatkozzunk rá.
 
 Van olyan B.H., ami több képzettséghez is beköthető?
 - [Állat Testvér](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md#-%C3%A1llat-testv%C3%A9r)
