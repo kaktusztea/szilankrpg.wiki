@@ -64,6 +64,9 @@ Egyelőre Átlagos képzettség lett: [link](https://github.com/kaktusztea/km100
 
 Vajh, mi lehet? 🙂 🤔
 
+## KT javaslat - by Márk
+
+Az izgalom fokozódik...
 
 ---
 ## Bónusz hátterek
@@ -117,6 +120,11 @@ Vagy adjanak ezek? Igy már lehet, hogy túl bonyolult...
 - Történelemismeret
 - Zenélés
 - Tánc
+
+### Helyismeret 3 szintje
+1. Város
+2. Régió
+3. Ország
 
 ---
 ## Képzettségpróba
