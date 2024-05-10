@@ -1,8 +1,6 @@
 ## Karakteralkotó ODS file
 
 - Vértviselet MGT értékek (3) automatizálása
-  - SFÉ értékek kitöltése
-    - "Bőr" opciónál nem olvassa ki!!
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
