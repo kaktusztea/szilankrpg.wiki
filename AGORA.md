@@ -77,22 +77,19 @@ Kérdés:
 ---
 ## Szabad Hátterek
 
-- Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér".
+A. Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér". Lásd: "Táp-kategóriák" fenn.
 
-.
+B. Mi legyen a képzettségpróbánál, ha nincs meg a kapcsolódó, szükséges Szabad Háttér?
+- `+3` bünti a képzettségpróba nehézségére? Az az "1 ugrásnyi".
+- ahol **Kultúrkör** követelmény van, ami viszont `3 fokú`, ott mi legyen?
+  - van, ahol **Kultúrkör** `1.fok` kell, van, ahol `2.fok`, vagy `3.fok`? A bünti hogy legyen?
 
-- hány fokúak legyenek az egyes Szabad Hátterek - táptól függjön?
-- Mi legyen a képzettségpróbánál, ha nincs meg a kapcsolódó, szükséges Szabad Háttér?
-- hogy legyenek a követelmények? Van, ahol `1` fok kell, van, ahol `2`, vagy `3`?
-- 1 ugrásnyi, azaz `+3` bünti a képzettségpróba nehézségére **fokonként** vagy `2`?
-- ahol `2. fok` a követelmény, ott `-6` (vagy `4`) a bünti, ha nincs meg egyáltalán a szükséges Szabad Háttér?
 
-.
 
-- Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.⭕
-  - van, ahol ez OK, van, ahol nem
+C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.⭕
+- van, ahol ez OK, van, ahol nem
 - Hogy ne "csontozzuk ki" a képzettségeket? Kell egy "mag", ami a nagy része és a Szabad Hátterek csak kiterjesztik.
-  - Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
+- Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
 
 
 ### "Titkos szervezeti kultúra" Szabad Háttér
@@ -106,11 +103,7 @@ Mik legyenek?
 
 ### Kultúrkör és a Helyismeret full független legyen az SzP-től?
 
-Történelemismeret minden szintje ad 1 pont Kultúrkört? Nem biztos, hogy ez jó, hogy kizárólag ez ad pontot.
-Vagy adjanak ezek? Igy már lehet, hogy túl bonyolult...
-- Történelemismeret
-- Zenélés
-- Tánc
+Hm?
 
 ### Helyismeret 3 szintje
 1. Város
