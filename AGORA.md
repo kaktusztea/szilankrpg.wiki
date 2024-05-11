@@ -120,8 +120,8 @@ Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan 
   - viszont sokszor kell a magas fok mint követelmény.
   - vagy legyünk engedékenyebbek?
 - nagyon fontos ismeret, ha a KM komolyan veszi, de nem fontos, ha a KM nem veszi komolyan. Így KP-ért mégsem fogja felvenni senki valszeg.
-- probléma-2: bár fontos, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, lutri, hogy mi
-  - mivel sok kultúrkör van, ha valaki fontosnak ítéli, akkor csak erre költi a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
+- probléma-2: bár fontos, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, teljes lutri, hogy melyik bukkan fel a kalandok során.
+  - mivel sok kultúrkör van, ha valaki fontosnak ítéli ezt a Szabad Hátteret, akkor csak erre költi majd a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
 
 Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
