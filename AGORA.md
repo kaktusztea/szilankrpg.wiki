@@ -1,69 +1,25 @@
 # Agóra - átbeszélendők személyesen
 
-## Képzettségek
+## Összhangok
 
-### [Tánc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tanc.md)
+Erős összhang (1/3), Gyenge Összhang (1/5).
 
-Újra képzettség lett (Átlagos).
+- Legyen csak 1 fajta?
 
-Indoklás:
-- itt van interakció
-- egy nem-tech világban a kultúrális érintkezés és szórakozás nagy részét a tánc és zene teszi ki.
+- Megmaradjanak egyáltalán most hogy bejöttek a Szabad Hátterek? Van még értelmük?
 
-Tánc ismerete alapból benne van a Művészetismeretben.
-
-### [Zenélés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zeneles.md)
-
-Újra képzettség lett (Átlagos)
-
-Indoklás: lásd a Tánc képzettségnél.
-
-1 hangszercsoportot (Szabad Háttér) megkap ingyen, a többi felvehető további Szabad Háttérként.
-
-
-### [Művész](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muvesz.md), [Művészetismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/muveszetismeret.md) (ex-Műveltség) képzettségek
-
-- Próbánál mi van, ha magasabb a Művész? Akkor az számít?
-- Ekkor nem éri meg felvenni a Művészetismeretet.
-- Megoldás: a **Művész** képzettségnek legyen magasabb Érzékenység követelménye.
-
-### [Zsonglőrködés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zsonglorkodes.md)
-
-Jelenleg létezik. Menjen fortélyba inkább, vagy Szabad Háttérbe?
-
-Szerintem elég fortélyba. Talán 1 fokú is elég. Ügyesség követelmény.
-
-### [Építészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/epiteszet.md)
-
-Maradjon meg? Vagy menjen fortélyba?  (arra nem dobható próba)
-
-Jellemző rá a dobható próba?
-
-### [Asztrológia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/asztrologia.md) (Átfogó)
-
-Legyen továbbra is?
-
-Ha igen, mit adjon?
-
-### [Szexuális kultúra](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/szexualis_kultura.md)
-
-Legyen inkább "Csábítás" a neve? Ha igen, akkor jól belőni, hogy ne lehessen vele mágia-szintű hatásokat elérni.
-
-Vagy legyen inkább 2 fokú fortély?
-
-### [Hamisítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/hamisitas.md)
-
-Könnyű képzettség volt.
-
-Mi legyen vele? Menjen Szabad Háttérbe? Ahhoz talán túl táp.
-
-Egyelőre Átlagos képzettség lett: [link](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/hamisitas.md)
 
 ---
 ## HM javaslat - by Márk
 
-Vajh, mi lehet? 🙂 🤔
+**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege**
 
+A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol a `3.szint` a `0` pont.
+
+B.) minden pont számítson: egyszerűbb sokkal
+
+
+---
 ## KT javaslat - by Márk
 
 Az izgalom fokozódik...
