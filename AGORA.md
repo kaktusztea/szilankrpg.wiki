@@ -123,6 +123,12 @@ Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan 
 - probléma-2: bár fontos, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, lutri, hogy mi
   - mivel sok kultúrkör van, ha valaki fontosnak ítéli, akkor csak erre költi a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
 
+Kultúrkörök lehetséges listáját kidolgozni/befejezni
+
+→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
+
+A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
+
 
 ---
 ## Képzettségpróba
@@ -156,13 +162,6 @@ Jelenleg vannak
 - Belharcos (no MFP)
 - Nem fejleszthető (no MFP)
 - Fejleszthető (MFP költhető)
-
----
-## Kultúrkörök lehetséges listáját kidolgozni/befejezni
-
-→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
-
-A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
 
 ---
