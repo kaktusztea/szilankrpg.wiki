@@ -48,6 +48,7 @@ Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket
 Az **Átfogó** és **Átlagos** a tudás kiterjedtségét, a tudásanyag nagyságát jelenti, nem a táposságot!
 
 ### Nem próbás ismeretek
+- Fortély 4 fokú
 - Fortély 3 fokú
 - Fortély 2 fokú
 - Fortély 1 fokú
