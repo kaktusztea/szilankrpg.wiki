@@ -111,6 +111,19 @@ Hm?
 2. Régió
 3. Ország
 
+### Kultúrkör
+
+Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan kilóg és "mindenhova" beleszámít.
+
+- skálázni kéne (most 3 fokú)
+- probléma-1: gyors tanulása nem realisztikus, 3. fok nehezen megmagyarázható fejlődés közben
+  - viszont sokszor kell a magas fok mint követelmény.
+  - vagy legyünk engedékenyebbek?
+- nagyon fontos ismeret, ha a KM komolyan veszi, de nem fontos, ha a KM nem veszi komolyan. Így KP-ért mégsem fogja felvenni senki valszeg.
+- probléma-2: bár fontos, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, lutri, hogy mi
+  - mivel sok kultúrkör van, ha valaki fontosnak ítéli, akkor csak erre költi a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
+
+
 ---
 ## Képzettségpróba
 
