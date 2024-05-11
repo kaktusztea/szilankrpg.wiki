@@ -115,13 +115,13 @@ Hm?
 
 Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan kilóg és "mindenhova" beleszámít.
 
-- skálázni kéne (most 3 fokú)
+- skálázni kéne (most 3 fokú), miközben a többi Szabad Háttér mind 1 fokú.
 - probléma-1: gyors tanulása nem realisztikus, 3. fok nehezen megmagyarázható fejlődés közben
   - viszont sokszor kell a magas fok mint követelmény.
   - vagy legyünk engedékenyebbek?
 - nagyon fontos ismeret, ha a KM komolyan veszi, de nem fontos, ha a KM nem veszi komolyan. Így KP-ért mégsem fogja felvenni senki valszeg.
-- probléma-2: bár fontos, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, teljes lutri, hogy melyik bukkan fel a kalandok során.
-  - mivel sok kultúrkör van, ha valaki fontosnak ítéli ezt a Szabad Hátteret, akkor csak erre költi majd a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
+- probléma-2: bár fontos imseret, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, teljes lutri, hogy melyik bukkan fel a kalandok során.
+probléma-2 mésik megközelítés: mivel sok kultúrkör van, ha valaki mégis fontosnak ítéli ezt a Szabad Hátteret, akkor csak erre költi majd a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
 
 Kultúrkörök lehetséges listáját kidolgozni/befejezni
 
