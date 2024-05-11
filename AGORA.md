@@ -35,6 +35,46 @@ Van olyan B.H., ami több képzettséghez is beköthető?
 - [Harci láz 3](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md#-harci-l%C3%A1z-3)   (Háttér ez egyáltalán?)
 
 ---
+## Táp kategóriák
+
+Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
+
+[Táp kategória oldal](https://github.com/kaktusztea/km100/wiki/STUDY.Fortelyok.Tap.kategoriai): a korábbi oldal. Az elvek megismerésére még mindig jó.
+
+### Skálázandó, próbára tehető ismeretek
+- Primer képzettség
+- Szekunder képzettség
+
+Az **Átfogó** és **Átlagos** a tudás kiterjedtségét, a tudásanyag nagyságát jelenti, nem a táposságot!
+
+### Nem próbás ismeretek
+- Fortély 3 fokú
+- Fortély 2 fokú
+- Fortély 1 fokú
+- Szabad Háttér (mindig 1 fokú legyen, ne bonyolítsunk)
+
+Kérdés:
+- a próbás és nem-próbás kategóriák egymáshoz hogyan viszonyulnak? Van köztük táp-hierarchia összefüggés?
+- a KP igényt is nézzük!
+  - 15 KP:
+    - `1.fokú` fortély
+    - Átfogó:`3.szint`
+    - Átlagos:`4-5.szint` között
+  - 30 KP:
+    - `2.fokú` fortély
+    - Átfogó:`5.szint`
+    - Átlagos:`7.szint`
+  - 45 KP:
+    - `3.fokú` fortély
+    - Átfogó:`6.szint`
+    - Átlagos:`9.szint`
+  - 60 KP:
+    - `4.fokú` fortély
+    - Átfogó:`7.szint`
+    - Átlagos:`10.szint`
+
+
+---
 ## Szabad Hátterek
 
 - Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér".
