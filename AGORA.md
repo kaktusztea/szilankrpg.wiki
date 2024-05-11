@@ -51,7 +51,7 @@ Az **Átfogó** és **Átlagos** a tudás kiterjedtségét, a tudásanyag nagys�
 - Fortély 3 fokú
 - Fortély 2 fokú
 - Fortély 1 fokú
-- Szabad Háttér (mindig 1 fokú legyen, ne bonyolítsunk)
+- Szabad Háttér (mindig 1 fokú legyen, ne bonyolítsunk. Ami több, az legyen fortély. Kivéve: Kultúrkör, Helyismeret, Nyelvismeret)
 
 Kérdés:
 - a Próbára-tehető és Nem-próbás kategóriák elemei egymáshoz hogyan viszonyulnak? Van köztük táp-hierarchia összefüggés?
