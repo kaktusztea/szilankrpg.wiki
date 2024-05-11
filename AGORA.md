@@ -41,7 +41,7 @@ Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket
 
 [Táp kategória oldal](https://github.com/kaktusztea/km100/wiki/STUDY.Fortelyok.Tap.kategoriai): a korábbi oldal. Az elvek megismerésére még mindig jó.
 
-### Skálázandó, próbára tehető ismeretek
+### Próbára tehető, jól skálázandó ismeretek
 - Primer képzettség
 - Szekunder képzettség
 
@@ -54,7 +54,7 @@ Az **Átfogó** és **Átlagos** a tudás kiterjedtségét, a tudásanyag nagys�
 - Szabad Háttér (mindig 1 fokú legyen, ne bonyolítsunk)
 
 Kérdés:
-- a próbás és nem-próbás kategóriák egymáshoz hogyan viszonyulnak? Van köztük táp-hierarchia összefüggés?
+- a Próbára-tehető és Nem-próbás kategóriák elemei egymáshoz hogyan viszonyulnak? Van köztük táp-hierarchia összefüggés?
 - a KP igényt is nézzük!
   - 15 KP:
     - `1.fokú` fortély
