@@ -29,30 +29,11 @@ A varázsló és a védekező fél is Aurafejlesztés képzettségpróbát dob a
 
 ```
 Ha sikerül, akkor az aktuális Aura:
-    T.Sz + Önuralom + AuraErő
+    (2x T.Sz) + AuraErő
 Ha nem sikerül:
-    T.Sz + Önuralom
+    (2x T.Sz)
 ```
 
-### MODELL-B
-
-```
-Aura = szint  x  (3 + Aurafejlesztés képzettség)
-```
-
-A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek magas szinten azért rendelkezzenek számottevő Mágiaellenállással.
-
-### ⚡ Példa-1
-Egy `5.` Szintü karakter, Aurafejlesztés: `6.szint`
-```
-  Aura = 5 x (3+6) = 45
-```
-
-### ⚡ Példa-2
-Egy `4.` Szintü karakter, Aurafejlesztés nélkül (tapasztalt, átlagos NJK)
-```
-Aura = 4 x 3 = 12
-```
 
 🔆 Az Aura a mágikus akarat és a Mágiaellenállás is (Asztrál, Mentál, Fizikai)
 
