@@ -99,6 +99,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 ---
 ## Archív
 
+- [Archive - Aura: Modell-B](x[AR].aura.modell.b)
 - [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
 - [Archive - Páncélok, páncél struktúrák kutatott anyagai](x%5BAR%5D.pancel.struktura.kutatas)
 - [Archive - Sebző taktika](x%5BAR%5D.sebzo.taktika)
