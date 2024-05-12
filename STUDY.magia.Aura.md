@@ -67,7 +67,17 @@ A Mágiaellenállás nem statikus, körülménytől függően változhat:
   - A szélsőséges érzelmek, a kiszolgáltatottság az ADOTT PILLANATBAN csökkentsék az AME-t! Ha épp meghalt a karakter kedvese és iszonyúan szenved, akkor egy boszorkány gonoszul lecsaphat rá kihasználva a meggyengült védelmet. Ez szerintem nagyon passzol hangulatilag.
 - Meglevő érzelmek (Asztrálmágia vs. AME):\
 Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiák ellen alacsonyabb legyen az AME, hiszen a hatást ne csak úgy tekintsük, mint valami ami "be akar jutni", hanem, hogy mennyire elfogadható az számunkra.\
-Vagy legyen alacsonyabb a manaigény?? (Ez kicsit Codexes... de nekem tetszik)
+
+
+|       Hatás, esemény        |           Aura Alap diff            |
+|:---------------------------:|:-----------------------------------:|
+|    Érzelmi sokk             |    -3  (Asztrális)                  |
+|    Kiégettség               |   +1-3 (Asztrális)                  |
+|    Erős koncentrálás másra  |   Összpontosítás próba: [6-9-12-15] Ha nincs meg, -3 Akt.Aura |
+|    xyz               |   +x (xy)                  |
+
+
+
 
 ---
 ## Fizikai ellenállás átalakítással szemben
