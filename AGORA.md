@@ -122,9 +122,11 @@ Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan 
 - probléma-2: bár fontos ismeret, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, teljes lutri, hogy melyik bukkan fel a kalandok során.
 - probléma-2 másik megközelítéssel: mivel sok kultúrkör van, ha valaki mégis fontosnak ítéli ezt a Szabad Hátteret, akkor csak erre költi majd a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
 
-Kultúrkörök lehetséges listáját kidolgozni/befejezni
+#### Lehetséges MODELL:
+- Kultúrkör: 1 fokú, minden Tsz ad 1-et. Össz. 21 közeli kultúrkör legyen. Kicsit több.
 
-→ [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
+#### Kultúrkörök lehetséges listája
+Kidolgozni/befejezni → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
 
 A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
