@@ -1,9 +1,15 @@
 ## Karakteralkotó ODS file
 
+- "Boncolás erre a fajra:"
+- Szabad háttér oszlop: "Kiterjeszti: xyz, zxy képz"
+  - új oszlop a Szabad Háttereknél: mit terjeszt ki az adott képzettség
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
+- Páncéloknál hint szövegek 
+  - SFÉ-be számít be
+  - MGT-be számít be
 - Átrendezni a karakteralkotót:
   - Képzettségek (+Tulajdonságok) - összes képzettség hardcode-olva
   - Fortélyok - összes fortély hardcode-olva (de vannak többször felvehetőek!!), Mf statisztika itt legyen
