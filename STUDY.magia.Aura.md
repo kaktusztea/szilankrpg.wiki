@@ -1,15 +1,22 @@
 ## Aura
 
-
-
 ## Aura értéke, jellemzői
+
+🔆 Az Aura a mágikus akarat és a Mágiaellenállás is (Asztrál, Mentál, Fizikai)
+
 Mindenki rendelkezik Aurával, a tapasztalati szint emelkedésével ez automatikusan nő.
 
 Ugyanakkor lehetséges - védelmi, vagy mágikus célokból - ezt magától a fejleszteni. Ez az **Aurafejlesztés** (Átfogó) képzettség.
 
-### MODELL-A
+## Mágikus akarat vs Mágiaellenállás
 
-**Varázslás vs Mágiaellenállás**
+```
+Aura Alap == Tsz x 2
+
+AuraErő: Önuralom + Aurafejlesztés képzettségpróba a táblázatos célszámokra
+
+Akt. Aura = Aura alap + Aura Erő - Aura kiterjesztés
+```
 
 A varázsló és a védekező fél is Aurafejlesztés képzettségpróbát dob az **általa önként kiválasztott Nehézségre**.
 
@@ -34,8 +41,13 @@ Ha nem sikerül:
     (2x T.Sz)
 ```
 
+TME: Aura Alap + Af biztos tudás
 
-🔆 Az Aura a mágikus akarat és a Mágiaellenállás is (Asztrál, Mentál, Fizikai)
+Ha az Af dobás rizikó ÉS elrontja:
+- további negatív hatások. Ez azért jó, mert különben a maxot kockáztatja mindig mindenki, hiszen ha nincs meg, akkor tök mindegy, mennyivel nincs meg.
+- Varázsló: 1 kör kimarad
+- Védekező: 1 körig csak az Alap Aurája számít, nem dobhat (TME beszámítson, vagy csak a Tszx2)? Utóbbi.
+
 
 ---
 ## Aurafejlesztés képzettség - Biztos tudás
@@ -75,8 +87,6 @@ Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiá
 |    Kiégettség               |   +1-3 (Asztrális)                  |
 |    Erős koncentrálás másra  |   Összpontosítás próba: [6-9-12-15] Ha nincs meg, -3 Akt.Aura |
 |    xyz               |   +x (xy)                  |
-
-
 
 
 ---
