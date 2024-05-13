@@ -8,7 +8,33 @@ Mindenki rendelkezik Aurával, a tapasztalati szint emelkedésével ez automatik
 
 Ugyanakkor lehetséges - védelmi, vagy mágikus célokból - ezt magától a fejleszteni. Ez az **Aurafejlesztés** (Átfogó) képzettség.
 
+## Aurafejlesztés képzettség - Biztos tudás
+
+- 4: Szellemkéz kiterjesztés
+- 7: Zóna kiterjesztés
+- ??: Aurarejtés/hamisítás
+- stb. ez már a Metamágia teritóriuma
+
+---
+## Aura, mint mágikus akarat
+
+Varázsláskor ennek ereje feszül szembe az áldozat Aurájával.
+
+---
 ## Mágikus akarat vs Mágiaellenállás
+
+Az aktuális Aura érték egységes mágiaellenállást határoz meg. Nem külön asztrál/mentál pajzs. A/M sík azért van persze, de az Aura mindhárom síkon véd (asztrál/mentál/fizikai). Bizonyos hatásokkal szemben gyengébb/erősebb lehet.
+
+A Mágiaellenállás nem statikus, körülménytől hangulattól függően, események hatására kis mértékben változhat. Meglepődés / Harc / Érzelmi sokk / másra koncentrálás közben ideiglenesen csökkenhet a Mágiaellenállás, mivel egy időben nehezebb védekezni a fizikai és a felsőbb síkokon. Esetleg **Összpontosítás** próba, hogy csökken-e, vagy nem.
+
+|       Hatás, esemény        |           Aura Alap diff            |
+|:---------------------------:|:-----------------------------------:|
+| Érzelmi sokk             |    -3  (Asztrális)                  |
+| Kiégettség               |   +1-3 (Asztrális)                  |
+| Erős koncentrálás másra  |   Összpontosítás próba: [6-9-12-15] Ha nincs meg, -3 Akt.Aura |
+| Harci láz                |   +3 Asztrál/Mentál hatások ellen   |
+| Olyan érzelmi befolyás, ami kedvére van a célpontnak  |   -3 ilyen Asztrál hatás ellen   |
+
 
 ```
 Aura Alap == Tsz x 2
@@ -49,44 +75,8 @@ Ha az Af dobás rizikó ÉS elrontja:
 - Védekező: 1 körig csak az Alap Aurája számít, nem dobhat (TME beszámítson, vagy csak a Tszx2)? Utóbbi.
 
 
----
-## Aurafejlesztés képzettség - Biztos tudás
-
-- 4: Szellemkéz kiterjesztés
-- 7: Zóna kiterjesztés
-- ??: Aurarejtés/hamisítás
-- stb. ez már a Metamágia teritóriuma
-
----
-## Aura, mint mágikus akarat
-
-Varázsláskor ennek ereje feszül szembe az áldozat Aurájával.
-
----
 ## Aura mint mágiaellenállás
 
-Egységes mágiaellenállást határoz meg. Nem külön asztrál/mentál pajzs. A/M sík azért van persze, de az Aura mindhárom síkon véd (asztrál/mentál/fizikai)
-
-Olyan lenne, mint a statikus pajzs, de nem kell építgetni, viszont változhat hangulatok, események hatására is (? csak kis mértékben ?)
-
-Akár csak bizonyos hatásokkal szemben gyengébb/erősebb lehet, stb.
-
-A Mágiaellenállás nem statikus, körülménytől függően változhat:
-- Meglepődés / Harc / Érzelmi sokk / másra koncentrálás közben ideiglenesen csökkenhet a Mágiaellenállás, mivel egy időben nehezebb védekezni a fizikai és a felsőbb síkokon. Esetleg **Összpontosítás** próba, hogy csökken-e, vagy nem.
-- Egyes speciális helyzetek növelhetik is. Például:
-  - Asztrál ME nő kiégettség esetében.
-  - AME (vagy/és MME?) Harci lázban, vagy őrjöngésben emelkedjen.
-  - A szélsőséges érzelmek, a kiszolgáltatottság az ADOTT PILLANATBAN csökkentsék az AME-t! Ha épp meghalt a karakter kedvese és iszonyúan szenved, akkor egy boszorkány gonoszul lecsaphat rá kihasználva a meggyengült védelmet. Ez szerintem nagyon passzol hangulatilag.
-- Meglevő érzelmek (Asztrálmágia vs. AME):\
-Ha már megvan egy érzelem, akkor az ezzel kapcsolatos (ezt erősítő) mágiák ellen alacsonyabb legyen az AME, hiszen a hatást ne csak úgy tekintsük, mint valami ami "be akar jutni", hanem, hogy mennyire elfogadható az számunkra.\
-
-
-|       Hatás, esemény        |           Aura Alap diff            |
-|:---------------------------:|:-----------------------------------:|
-|    Érzelmi sokk             |    -3  (Asztrális)                  |
-|    Kiégettség               |   +1-3 (Asztrális)                  |
-|    Erős koncentrálás másra  |   Összpontosítás próba: [6-9-12-15] Ha nincs meg, -3 Akt.Aura |
-|    xyz               |   +x (xy)                  |
 
 
 ---
