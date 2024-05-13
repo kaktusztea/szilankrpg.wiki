@@ -4,6 +4,10 @@
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
+- Átrendezni a karakteralkotót:
+  - Képzettségek (+Tulajdonságok) - összes képzettség hardcode-olva
+  - Fortélyok - összes fortély hardcode-olva (de vannak többször felvehetőek!!), Mf statisztika itt legyen
+  - Harcértékek - Manővereket át ide
 - Ha a képzettség értéke 0, akkor szörkébb legyen a szám (Conditional formatting)
 - Manőverek
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
