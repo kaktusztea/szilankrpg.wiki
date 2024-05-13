@@ -1,5 +1,6 @@
 ## Karakteralkotó ODS file
 
+- MGT csökk ne vigye mínuszba az Akt. MGT értéket
 - "Boncolás erre a fajra:"
 - Szabad háttér oszlop: "Kiterjeszti: xyz, zxy képz"
   - új oszlop a Szabad Háttereknél: mit terjeszt ki az adott képzettség
