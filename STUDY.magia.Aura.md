@@ -25,17 +25,6 @@ Varázsláskor ennek ereje feszül szembe az áldozat Aurájával.
 
 Az aktuális Aura érték egységes mágiaellenállást határoz meg. Nem külön asztrál/mentál pajzs. A/M sík azért van persze, de az Aura mindhárom síkon véd (asztrál/mentál/fizikai). Bizonyos hatásokkal szemben gyengébb/erősebb lehet.
 
-A Mágiaellenállás nem statikus, körülménytől hangulattól függően, események hatására kis mértékben változhat. Meglepődés / Harc / Érzelmi sokk / másra koncentrálás közben ideiglenesen csökkenhet a Mágiaellenállás, mivel egy időben nehezebb védekezni a fizikai és a felsőbb síkokon. Esetleg **Összpontosítás** próba, hogy csökken-e, vagy nem.
-
-|       Hatás, esemény        |           Aura Alap diff            |
-|:---------------------------:|:-----------------------------------:|
-| Érzelmi sokk             |    -3  (Asztrális)                  |
-| Kiégettség               |   +1-3 (Asztrális)                  |
-| Erős koncentrálás másra  |   Összpontosítás próba: [6-9-12-15] Ha nincs meg, -3 Akt.Aura |
-| Harci láz                |   +3 Asztrál/Mentál hatások ellen   |
-| Olyan érzelmi befolyás, ami kedvére van a célpontnak  |   -3 ilyen Asztrál hatás ellen   |
-
-
 ```
 Aura Alap == Tsz x 2
 
@@ -74,10 +63,17 @@ Ha az Af dobás rizikó ÉS elrontja:
 - Varázsló: 1 kör kimarad
 - Védekező: 1 körig csak az Alap Aurája számít, nem dobhat (TME beszámítson, vagy csak a Tszx2)? Utóbbi.
 
+A Mágiaellenállás nem statikus, körülménytől hangulattól függően, események hatására kis mértékben változhat. Meglepődés / Harc / Érzelmi sokk / másra koncentrálás közben ideiglenesen csökkenhet a Mágiaellenállás, mivel egy időben nehezebb védekezni a fizikai és a felsőbb síkokon. Esetleg **Összpontosítás** próba, hogy csökken-e, vagy nem.
 
-## Aura mint mágiaellenállás
+|       Hatás, esemény        |           Aura Alap diff            |
+|:---------------------------:|:-----------------------------------:|
+| Érzelmi sokk             |    -3  (Asztrális)                  |
+| Kiégettség               |   +1-3 (Asztrális)                  |
+| Erős koncentrálás másra  |   Összpontosítás próba: [6-9-12-15] Ha nincs meg, -3 Akt.Aura |
+| Harci láz                |   +3 Asztrál/Mentál hatások ellen   |
+| Olyan érzelmi befolyás, ami kedvére van a célpontnak  |   -3 ilyen Asztrál hatás ellen   |
 
-
+<br />
 
 ---
 ## Fizikai ellenállás átalakítással szemben
