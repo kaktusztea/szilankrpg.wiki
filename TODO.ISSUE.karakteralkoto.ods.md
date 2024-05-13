@@ -13,6 +13,7 @@
   - MGT-be számít be
 - Átrendezni a karakteralkotót:
   - Képzettségek (+Tulajdonságok) - összes képzettség hardcode-olva
+    - Lehet, hogy kevésbé lenne áttekinthető!!!
   - Fortélyok - összes fortély hardcode-olva (de vannak többször felvehetőek!!), Mf statisztika itt legyen
   - Harcértékek - Manővereket át ide
 - Ha a képzettség értéke 0, akkor szörkébb legyen a szám (Conditional formatting)
