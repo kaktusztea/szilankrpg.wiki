@@ -84,8 +84,7 @@ B. Mi legyen a képzettségpróbánál, ha nincs meg a kapcsolódó, szükséges
 - `+3` bünti a képzettségpróba nehézségére? Az az "1 ugrásnyi".
 - ahol **Kultúrkör** követelmény van, ami viszont `3 fokú`, ott mi legyen?
   - van, ahol **Kultúrkör** `1.fok` kell, van, ahol `2.fok`, vagy `3.fok`? A bünti hogy legyen?
-
-
+- Honnan tudjuk h egy képz. hasznalatakor nem épp egy SZH kellene?
 
 C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.⭕
 - van, ahol ez OK, van, ahol nem
