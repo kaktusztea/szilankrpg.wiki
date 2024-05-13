@@ -71,6 +71,7 @@ A Mágiaellenállás nem statikus, körülménytől hangulattól függően, esem
 | Kiégettség               |   +1-3 (Asztrális)                  |
 | Erős koncentrálás másra  |   Összpontosítás próba: [6-9-12-15] Ha nincs meg, -3 Akt.Aura |
 | Harci láz                |   +3 Asztrál/Mentál hatások ellen   |
+| Papi védeő áldás         |   +X adott hatások ellen            |
 | Olyan érzelmi befolyás, ami kedvére van a célpontnak  |   -3 ilyen Asztrál hatás ellen   |
 
 <br />
