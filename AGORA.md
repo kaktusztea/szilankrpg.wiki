@@ -1,5 +1,9 @@
 # Agóra - átbeszélendők személyesen
 
+## [1 fajta képzettségtípus](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#1-k%C3%A9pzetts%C3%A9gt%C3%ADpus)
+
+Mi legyen?
+
 ## Összhangok
 
 Erős összhang (1/3), Gyenge Összhang (1/5).
