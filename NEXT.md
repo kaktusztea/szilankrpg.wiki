@@ -29,6 +29,7 @@ Nehézség cseréje: Komplexitás
   - 1.fok: +6 SP  ??
   Gond-1: Minél fedettebb páncéllal az áldozat, annál kevesebb vitális szabad pont van.
 
+...
 - 1-9: páncéllal nem fedett területre támadni
   - ne járjon a +20!! (Páncélszúrásból átvenni elemeket)
 - 8: egy adott végtagra
@@ -36,6 +37,7 @@ Nehézség cseréje: Komplexitás
   - Harci anatómia és Kínokozás is csak itt használható
 - 12: szemkiszúrás
 
+...
 - Beírni Harci Anatómia referenciát
 - Beírni Kínokozás referenciát
 
