@@ -330,6 +330,8 @@ Vegyes ötletek.
 - Hangulat
   - Nem érzelmet ébreszt valami iránt, hanem egy hangulatot idéz elő, természetesen változtatható erősséggel. Ha az célpont ellentétes hangulatban van, akkor nehezebb.
   - Ehhez lehetne követelmény valamilyen alacsonyabb szintű művészet
+- Alacsony szinten a varázslón is átmegy gyengén az érzelem, amit kiváltani akar. ??
+
 
 ---
 ### Mentálmágia
