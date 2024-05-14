@@ -2,6 +2,10 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
+---
+## Karakteralkotó TODO
+
+[link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkoto.ods)
 
 ---
 ## Elemi Mágia adaptálása Varázskerethez
