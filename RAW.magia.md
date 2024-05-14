@@ -1,6 +1,15 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+## Mágikus fortélyok
 
+Elemi mágia: alapból 1 elemet (pl. tűz) kap. Fortély a többi. 
+
+A nagyon durva, ritka varázslatok mehetnének mágikus fortélyba.
+Név: Mágiakarc - xyz formula név
+
+1x használható varázslatok??
+
+---
 ## Mágiaérzékelés
 
 Hova tartozik, mi a menete? Metamágia formula? Aurafejlesztés próba?
