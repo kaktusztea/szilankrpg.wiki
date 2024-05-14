@@ -4,7 +4,8 @@
 
 Mi legyen?
 
-## Összhangok
+---
+## [Összhangok](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#%C3%B6sszhangok)
 
 Erős összhang (1/3), Gyenge Összhang (1/5).
 
