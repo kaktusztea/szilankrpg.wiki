@@ -1,7 +1,11 @@
 # TODO
 
+## Erőből és Ügyességből forgatott fegyverek
+ - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
+ - Karakteralkotóban SP-hez komment?
+
+---
 ## Hajítófegyverek
-`TODO_HARC_#32.`
 
 ### Nem hajításra készített tárgyaknál
 
