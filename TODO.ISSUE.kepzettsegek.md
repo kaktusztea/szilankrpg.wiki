@@ -10,7 +10,7 @@ Szűnjön meg az Átfogó, Átlagos halmaz, legyen 1 típusú képzettség csak 
 - a "gyenge" képzettségeket Szabad Háttérbe, vagy Fortélyokba tudtuk kiszervezni, ezzel nem csak a Könnyű/Spec képzettségek szűntek meg, hanem az Átlagos képzettségek is "erősödtek", közelebb kerültek az Átfogókhoz
 - egy-egy nagyon erős képzettségek tudunk "gyengíteni", ha több Szabad-Hátteret rendelünk hozzá (ezzel csak csínján, ne "csontozzuk ki" azért őket).
 - a Szekunder-Átfogó és Primer-Átlagos képzettségekből elég kevés van (kb.13%-a az össze képzettségnek), ennyinél már megéri egyszerűsíteni
-- sokat egyszerűsít
+- egyszerűbb karakteralkotás
 
 Csináltam egy karakteralkotót, amit szinkronban tartok a "main" verzióval, csak a képzettségek 2 halmazban vannak 4 helyett és más a KP javadalmazás.
 
