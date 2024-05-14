@@ -1,5 +1,6 @@
 ## Karakteralkotó ODS file
 
+- AuraErő próba 6 alatt rosszul számol
 - MGT csökk ne vigye mínuszba az Akt. MGT értéket
 - "Boncolás erre a fajra:"
 - Szabad háttér oszlop: "Kiterjeszti: xyz, zxy képz"
