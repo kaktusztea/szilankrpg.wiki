@@ -1,6 +1,22 @@
 # TODO
 
 ---
+## 1 Képzettségtípus
+
+Szűnjön meg az Átfogó, Átlagos halmaz, legyen 1 típusú képzettség csak - az eddigi Átfogó KP táblázatát használjuk
+
+Érvek:
+- Primer/Szekunder KP-k külön vannak kezelve, így a javadalmazásukat is külön menedzselhetjük. A legtöbb Átlagos eddig Szekunder is volt, "hozzáemeljük" a KP javadalmazást az Átfogó igényhez. 
+- a "gyenge" képzettségeket Szabad Háttérbe, vagy Fortélyokba tudtuk kiszervezni, ezzel nem csak a Könnyű/Spec képzettségek szűntek meg, hanem az Átlagos képzettségek is "erősödtek", közelebb kerültek az Átfogókhoz
+- egy-egy nagyon erős képzettségek tudunk "gyengíteni", ha több Szabad-Hátteret rendelünk hozzá (ezzel csak csínján, ne "csontozzuk ki" azért őket).
+- a Szekunder-Átfogó és Primer-Átlagos képzettségekből elég kevés van (kb.13%-a az össze képzettségnek), ennyinél már megéri egyszerűsíteni
+- sokat egyszerűsít
+
+Összehasonlításként:
+- [Karakteralkotó v8.3.3 beta - RÉGI](https://github.com/kaktusztea/km100/raw/master/segedlet/karakteralkoto_v8.3.3beta.ods?raw=true)
+- [Karakteralkotó v8.3.3 beta - 1K](https://github.com/kaktusztea/km100/raw/master/work/karakteralkoto_v8.3.3__1K.ods?raw=true)
+
+---
 ## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
