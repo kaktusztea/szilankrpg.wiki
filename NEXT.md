@@ -184,6 +184,10 @@ A Háttér
 - kiterjeszt egy képzettséget
 - ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
 
+---
+## Sebzést k20-ról k10-re??
+
+Teszt
 
 ---
 ## Szöveggondozás
