@@ -20,6 +20,61 @@ Nehézség cseréje: Komplexitás
 ---
 ## [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
 
+Összevonjuk Pontra támadás  és  Páncélszúrás Manővereket => Pontra támadás
+- Alap hatás: fedetlen területet talál (nehézség a fedettségtől függ)
+- 1.fok: könnyít (2)
+- 2.fok: könnyít (4)
+- Harci Anatómia SP bónuszt ad HA sikeres a Manőver.
+  - 1.fok: +3 SP  ??
+  - 1.fok: +6 SP  ??
+  Gond-1: Minél fedettebb páncéllal az áldozat, annál kevesebb vitális szabad pont van.
+
+- 1-9: páncéllal nem fedett területre támadni
+  - ne járjon a +20!! (Páncélszúrásból átvenni elemeket)
+- 8: egy adott végtagra
+- 10: egy adott pontra (nagy érme méretű) támadás
+  - Harci anatómia és Kínokozás is csak itt használható
+- 12: szemkiszúrás
+
+- Beírni Harci Anatómia referenciát
+- Beírni Kínokozás referenciát
+
+
+### Harci Anatómia fortély
+Sikeres Pontra Támadás manőver (10) esetén bónusz SP.
+  - 1.fok: +2 SP
+  - 2.fok: +4 SP
+  - Csak vértmentes ponton
+- Leütés hátulról - harci taktika bónuszait átmozgatni ide, ott csak hivatkozás ide
+
+
+### Páncélszúrás manőver
+Megszűnik, beleolvad a Pontra támadás-ba.
+
+### Kínokozás fortély
+Sikeres Pontra Támadás manőver esetén: Fájdalomtűrés próba ??
+
+### Orvtámadás harci taktika
+Ha Észrevétlen támadást sikerül leadnod, akkor érvényesülnek a Harci anatómia fortélynál leírt bónuszok. VÉ értékét lásd az Észrevétlen támadás résznél.
+
+
+### Visszafogott csapás / Harc az ellenfél elfogásáért  - harci taktika
+https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#harci-taktikák-tisztázása
+- Kidolgozatlanok, de Harci Anatómia bejátszik
+- Harci Anatómiához beírni a bónuszokat, itt hivatkozni rá.
+
+
+### Leütés hátulról - harci taktika
+https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#leütés-hátulról-fejretarkóra
+
+- Aktualizálni
+- Harci anatómia fortély minden foka:
+  3-al emeli a Fájdalomtűrés célszámát
+  1 seb kategóriával kevesebb kell (Pl. 2.fokon már csak 3 ÉP sebzés elég)
+  K3 hatása 1 kategóriával csökken (Pl. 2.fokon már sosincs ÉP seb)
+- ezeket átmozgatni Harci Anatómia alá és csak hivatkozni rá
+
+#### Eredeti NEXT bejegyzés Harci Anatómiáról
 - Sebző taktikát kiszedni belőle
   - [Harci anatómia korábbi verziója](https://github.com/kaktusztea/km100/blob/a9f9208ed45a3675d0f121259d8dd7cdb44ce9f3/md/fortelyok.harci/harci_anatomia.md)
 - Újragondolni az egész Harci Anatómiát
