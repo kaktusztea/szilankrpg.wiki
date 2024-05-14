@@ -49,8 +49,6 @@ Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket
 - Primer képzettség
 - Szekunder képzettség
 
-Az **Átfogó** és **Átlagos** a tudás kiterjedtségét, a tudásanyag nagyságát jelenti, nem a táposságot!
-
 ### Nem próbás ismeretek
 - Fortély 4 fokú
 - Fortély 3 fokú
@@ -78,6 +76,26 @@ Kérdés:
     - Átfogó:`7.szint`
     - Átlagos:`10.szint`
 
+---
+## Megfélemlítés
+- Ez is Szabad Háttér lett a Befolyásolás képzettség alatt. Szerintem kerüljön vissza fortélynak, mert elég táp.
+- A Hazudozás, Szónoklás maradjon Szabad Háttér?
+
+---
+## Hamisítás képzettség
+- jelenleg fortély - szerintem maradjon is 1 fokú fortély
+- vagy SzH?
+- Kiterjeszti: Képzőművészet
+
+---
+## Értékbecslés végül megmaradt képzettségnek?
+
+Hm?
+
+---
+##  Helyismeret Szabad Háttér miket terjeszt ki?
+
+Miket?
 
 ---
 ## Szabad Hátterek
