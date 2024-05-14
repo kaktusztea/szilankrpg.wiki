@@ -8,8 +8,7 @@ Mi legyen?
 
 Erős összhang (1/3), Gyenge Összhang (1/5).
 
-- Legyen csak 1 fajta?
-
+- Legyen csak 1 fajta? (Erős?)
 - Megmaradjanak egyáltalán most hogy bejöttek a Szabad Hátterek? Van még értelmük?
 
 
