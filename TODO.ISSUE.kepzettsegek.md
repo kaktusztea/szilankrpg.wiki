@@ -12,9 +12,17 @@ Szűnjön meg az Átfogó, Átlagos halmaz, legyen 1 típusú képzettség csak 
 - a Szekunder-Átfogó és Primer-Átlagos képzettségekből elég kevés van (kb.13%-a az össze képzettségnek), ennyinél már megéri egyszerűsíteni
 - sokat egyszerűsít
 
-Összehasonlításként:
-- [Karakteralkotó v8.3.3 beta - RÉGI](https://github.com/kaktusztea/km100/raw/master/segedlet/karakteralkoto_v8.3.3beta.ods?raw=true)
+Csináltam egy karakteralkotót, amit szinkronban tartok a "main" verzióval, csak a képzettségek 2 halmazban vannak 4 helyett és más a KP javadalmazás.
+
+Karakteralkotó verziók:
+- [Karakteralkotó v8.3.3 beta - HAGYOMÁNYOS](https://github.com/kaktusztea/km100/raw/master/segedlet/karakteralkoto_v8.3.3beta.ods?raw=true)
+  - KP Alap: `150`, KP/Szint: `100`, Szekunder KP/Szint: `40`
 - [Karakteralkotó v8.3.3 beta - 1K](https://github.com/kaktusztea/km100/raw/master/work/karakteralkoto_v8.3.3__1K.ods?raw=true)
+  - KP Alap: `150`/`200`, KP/Szint: `110`/`120`, Szekunder KP/Szint: `50`  - még nem véglegesek az értékek, azért van "/" jel.
+
+JK tesztkarakterek
+- [link](https://github.com/kaktusztea/km100/tree/master/work/teszt_karakterek/2024-05-12_egytipusu_kepzettsegek)
+- NEM azonos a KP javadalmazásuk, még megy a kísérletezés! "Data" fülön lehet hangolni.`K7, K8, K9`mezőkön.
 
 ---
 ## Végigmenni az összes képzettségen
