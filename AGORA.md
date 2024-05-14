@@ -9,7 +9,7 @@ Mi legyen?
 
 Erős összhang (1/3), Gyenge Összhang (1/5).
 
-- Legyen csak 1 fajta? (Erős?)
+- Legyen csak 1 fajta? ("Erős"?)
 - Megmaradjanak egyáltalán most hogy bejöttek a Szabad Hátterek? Van még értelmük?
 
 
@@ -61,20 +61,16 @@ Kérdés:
 - a KP igényt is nézzük!
   - 15 KP:
     - `1.fokú` fortély
-    - Átfogó:`3.szint`
-    - Átlagos:`4-5.szint` között
+    - Képzettség:`3.szint`
   - 30 KP:
     - `2.fokú` fortély
-    - Átfogó:`5.szint`
-    - Átlagos:`7.szint`
+    - Képzettség:`5.szint`
   - 45 KP:
     - `3.fokú` fortély
-    - Átfogó:`6.szint`
-    - Átlagos:`9.szint`
+    - Képzettség:`6.szint`
   - 60 KP:
     - `4.fokú` fortély
-    - Átfogó:`7.szint`
-    - Átlagos:`10.szint`
+    - Képzettség:`7.szint`
 
 Probléma:
 - A Szabad Háttér definíciója, hogy "kiterjeszt" képzettségeket. Ha nincs meg, akkor `-3` levonással lehet rá dobni, vagy egyáltalán nem.
