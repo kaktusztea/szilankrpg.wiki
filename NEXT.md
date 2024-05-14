@@ -165,6 +165,16 @@ Maradék hiányzó részt kidolgozni.
 ---
 ## Bevezető fejezetet írni
 
+Konyhanyelven free textben elmagyarázni nagy vonalakban
+- karakteralkotás
+  - képzettségek, fortélyok, hátterek rendszer
+  - KP
+  - SzP
+- harc
+  - harci helyzetek
+  - harci taktikák
+  - manőverek
+
 Beírni ismertetőbe/bevezetőbe:
 A fortély
 - önálló biztos tudás valamiben   VAGY
