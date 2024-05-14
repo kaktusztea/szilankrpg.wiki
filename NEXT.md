@@ -7,14 +7,6 @@
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkoto.ods)
 
----
-## Elemi Mágia adaptálása Varázskerethez
-
-Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
-
-Félig megvan.
-
-Nehézség cseréje: Komplexitás
 
 
 ---
@@ -90,6 +82,51 @@ https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#leü
 
 
 ---
+## HM növelés pool alternatíva (by Márk)
+- Átírni doksiban
+- Karakteralkotót utánahúzni
+
+3.szint felett minden szint: +3 HM pool - szerintem legyen (1:1) x 3, nem kell a 3. szint limit - egyszerűbb
+
+Minden harci fortély fok: +3 HM pool.
+
+Ezek adnak pool pontot:
+- Közelharc
+- Kardvívás
+- Zúzás
+- Lándzsavívás
+
+## CM növelés pool alternatíva (by Márk)
+
+Ezek adnak pool pontot:
+- Hajítás
+- Íjászat
+- Lövészet
+- Ostromlövészet
+- Mágikus célzás
+
+---
+## Képzettség template átalakítása
+
+- Követelmények
+- Kiterjeszti ("Szabad Hátterek" helyett)
+  - minden képzettségben átírni
+- Bónuszt ad (jellemzően fortélyok)
+- Kapcsolódik (képzettség, fortély is lehet)
+- Összhangok - lehet h meg kéne szüntetni??
+
+
+---
+## Elemi Mágia adaptálása Varázskerethez
+
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
+
+Félig megvan.
+
+Nehézség cseréje: Komplexitás
+
+
+---
 ## Manőverek
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák:
@@ -124,6 +161,19 @@ https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#leü
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
+
+---
+## Bevezető fejezetet írni
+
+Beírni ismertetőbe/bevezetőbe:
+A fortély
+- önálló biztos tudás valamiben   VAGY
+- tápol egy képzettséget (+2/fok)
+
+A Háttér
+- kiterjeszt egy képzettséget
+- ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
+
 
 ---
 ## Szöveggondozás
