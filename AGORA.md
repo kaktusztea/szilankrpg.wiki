@@ -75,6 +75,15 @@ Kérdés:
     - Átfogó:`7.szint`
     - Átlagos:`10.szint`
 
+Probléma:
+- A Szabad Háttér definíciója, hogy "kiterjeszt" képzettségeket. Ha nincs meg, akkor `-3` levonással lehet rá dobni, vagy egyáltalán nem.
+- A Fortély **bónuszt** ad (1 fok jellemzően `+2`-t), viszont van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud). Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön?
+
+---
+## Élettan
+
+Most 2 fokú fortély. Legyen ez is Szabad Háttér inkább? Elég táp.
+
 ---
 ## Megfélemlítés
 - Ez is Szabad Háttér lett a Befolyásolás képzettség alatt. Szerintem kerüljön vissza fortélynak, mert elég táp.
