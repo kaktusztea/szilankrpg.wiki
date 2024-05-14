@@ -134,6 +134,7 @@ Nehézség cseréje: Komplexitás
 → [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 → Az ingame segédletbe beírni őket
 
+Manőverek anchor linkjeinek fixálása!
 
 ---
 ## Varázslások száma beír
