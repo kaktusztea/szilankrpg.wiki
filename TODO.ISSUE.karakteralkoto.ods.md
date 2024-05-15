@@ -1,7 +1,7 @@
 ## Karakteralkotó ODS file
 
 - KP javadalmazás 1K Karakteralkotóban
-- HM/Szint kalkuláció: Márk módszerét bevezetnni
+- HM/Szint kalkuláció: Márk módszerét bevezetni
 - AuraErő próba 6 alatt rosszul számol
 - MGT csökk ne vigye mínuszba az Akt. MGT értéket
 - "Boncolás erre a fajra:"
