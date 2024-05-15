@@ -72,11 +72,16 @@ Kérdés:
     - `4.fokú` fortély
     - Képzettség:`7.szint`
 
-Probléma:
+Szitu:
 - A Szabad Háttér definíciója: "kiterjeszt" képzettségeket. Ha nincs meg a kapcsolódó SzH, akkor `-3` levonással lehet a képzettségre dobni, vagy egyáltalán nem.
 - A Fortély definíciója
   - a.) Statikus, nem-próbás, "biztos-tudásos" ismeretet ad
-  - b.) **bónuszt** ad (1 fok jellemzően `+2`-t). Na nincs meg, nem ad büntit. VISZONT van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud) egy képzettségre. Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön?
+  - b.) **bónuszt** ad (1 fok jellemzően `+2`-t). Na nincs meg, nem ad büntit.
+
+Problémák:
+- VISZONT van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud) egy képzettségre. Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön? Példa: [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
+- Mi van ha egy Háttér egy fortélyt terjeszt ki?
+- Mi van, ha két fortély van kapcsolatban? [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md), [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
 
 ---
 ## [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
