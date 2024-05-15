@@ -22,7 +22,7 @@ Karakteralkotó verziók:
 - [Karakteralkotó v8.3.3 beta - HAGYOMÁNYOS](https://github.com/kaktusztea/km100/raw/master/segedlet/karakteralkoto_v8.3.3beta.ods?raw=true)
   - KP Alap: `150`, KP/Szint: `100`, Szekunder KP/Szint: `40`
 - [Karakteralkotó v8.3.3 beta - 1K](https://github.com/kaktusztea/km100/raw/master/work/karakteralkoto_v8.3.3__1K.ods?raw=true)
-  - Main: KP Alap: `150`/`200`, KP/Szint: `110`, Szekunder KP/Szint: `50` 
+  - Main: KP Alap: `150`/`200`, KP/Szint: `110`, Szekunder KP/Szint: `50`   (Szekunder/Primer KP: 45%. A sz/p képzettség darab száma is 44%)
   - Tartalék: KP Alap: `150`/`200`, KP/Szint: `110`/`120`, Szekunder KP/Szint: `50`  - még nem véglegesek az értékek, azért van "/" jel.
 
 JK tesztkarakterek
