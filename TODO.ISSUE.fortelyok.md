@@ -1,12 +1,5 @@
 # TODO
 
----
-## Művészeti Fortélyokkal mi legyen?
-
-- [Irodalmár](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irodalmar.md).
-- Műveltség képzettség követelményei??
-
----
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
 
 A követelményeiket újra meghatározni enek megfelelően.
@@ -49,16 +42,16 @@ A Tradíciókhoz rendeljük őket, vagy az Arkánumokhoz?
 ---
 # ISSUE
 
----
-## Fortélyok doksiban Fárasztás elavult
-Márk észrevétele.
-
-Már nincs jelentősége a harcmodornak, pusztításban, azaz pl buzogánnyal is lehet fárasztani.
-
----
 ## Misztikus fortélyok
 
 [Felülvizsgálni majd](https://github.com/kaktusztea/km100/blob/master/md/035_misztikus_magia_fortelyok.md) ha a mágiával foglalkozunk.
+
+---
+## Kínokozás fortély
+
+Ellenfeled 🔵**Fájdalomtűrés** célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
+
+A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
 
 ---
 ## Harc mindhalálig
@@ -111,10 +104,6 @@ Megmaradjon?
 
 Legyen külön (fortély)? (Iván)
 
----
-## Távoltartás harci fortély
-
-Ez jelenleg Manőver. Legyen fortély?
 
 ---
 ## Jóslás fortély
