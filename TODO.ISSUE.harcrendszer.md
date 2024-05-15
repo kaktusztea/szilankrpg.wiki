@@ -255,7 +255,7 @@ A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes s
 ## Harci taktikák tisztázása
 
 - Visszafogott csapás / Harc az ellenfél elfogásáért
-  - Bónuszt ad: Harci anatómia fortély
+  - Bónuszt ad: [Harci anatómia fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
 - Mögékerülés, Rávetődés, Nyakba ugrás hátulról
 
 - Csoportos fejezés
