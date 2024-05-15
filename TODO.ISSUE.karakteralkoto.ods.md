@@ -4,6 +4,9 @@
 - MGT csökk ne vigye mínuszba az Akt. MGT értéket
 - Varázslás KÉ külön
 - "Boncolás erre a fajra:"
+- fortély check hibák
+  - Speciális diszciplínák, pszí fortélyok 🅿️
+  - Mágikus, misztikus fortélyok
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
