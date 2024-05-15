@@ -1,7 +1,6 @@
 ## Karakteralkotó ODS file
 
 - KP javadalmazás 1K Karakteralkotóban
-- Szabad Hátterek táblázatba: mit terjeszt ki - betenni automatikusan a "Kiterjeszti" oszlopba a dropdown mellé
 - HM/Szint kalkuláció: Márk módszerét bevezetnni
 - AuraErő próba 6 alatt rosszul számol
 - MGT csökk ne vigye mínuszba az Akt. MGT értéket
