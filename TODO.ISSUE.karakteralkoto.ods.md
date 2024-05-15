@@ -1,12 +1,9 @@
 ## Karakteralkotó ODS file
 
-- KP javadalmazás 1K Karakteralkotóban
-- HM/Szint kalkuláció: Márk módszerét bevezetni
 - AuraErő próba 6 alatt rosszul számol
 - MGT csökk ne vigye mínuszba az Akt. MGT értéket
+- Varázslás KÉ külön
 - "Boncolás erre a fajra:"
-- Szabad háttér oszlop: "Kiterjeszti: xyz, zxy képz"
-  - új oszlop a Szabad Háttereknél: mit terjeszt ki az adott képzettség
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
@@ -14,12 +11,7 @@
 - Páncéloknál hint szövegek 
   - SFÉ-be számít be
   - MGT-be számít be
-- Átrendezni a karakteralkotót:
-  - Képzettségek (+Tulajdonságok) - összes képzettség hardcode-olva
-    - Lehet, hogy kevésbé lenne áttekinthető!!!
-  - Fortélyok - összes fortély hardcode-olva (de vannak többször felvehetőek!!), Mf statisztika itt legyen
-  - Harcértékek - Manővereket át ide
-- Ha a képzettség értéke 0, akkor szörkébb legyen a szám (Conditional formatting)
+- Ha a képzettség értéke 0, akkor szürkébb legyen a szám (Conditional formatting)
 - Manőverek
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
@@ -35,7 +27,7 @@
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
-- Varázslás KÉ külön
 - Duplikátumok ellenőrzése (képzettség, fortély)
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
 - Sans betű kiirtása
+- HM/Szint kalkuláció: Márk módszerét bevezetni, ha végleges
