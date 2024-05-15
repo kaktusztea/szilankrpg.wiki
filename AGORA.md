@@ -14,7 +14,7 @@ Erős összhang (1/3), Gyenge Összhang (1/5).
 
 
 ---
-## HM javaslat - by Márk
+## [HM javaslat - by Márk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#hm-n%C3%B6vel%C3%A9s-pool-alternat%C3%ADva-by-m%C3%A1rk)
 
 **Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege**
 
