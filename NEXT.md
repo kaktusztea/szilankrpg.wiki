@@ -106,6 +106,22 @@ Ezek adnak pool pontot:
 - Mágikus célzás
 
 ---
+## Ütközés
+
+Alakzatharc (2)  vs Taktika: xyz  fortélyok
+
+---
+## km100 github organize
+
+Actions - markdown linter csere újra
+
+---
+## LibreOffice képletek
+
+Egyszerűsíteni őket.
+
+
+---
 ## Képzettség template átalakítása
 
 - Követelmények
