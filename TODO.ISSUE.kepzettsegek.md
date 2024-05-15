@@ -7,7 +7,7 @@ Szűnjön meg az Átfogó, Átlagos halmaz, legyen 1 típusú képzettség csak 
 
 Maradna:
 - "KP": bármire költhetsz belőle
-- "Szekunder KP": csak szekuner képzettségre és nem-harci/nem-misztikus fortélyra költheted
+- "Szekunder KP": csak szekunder képzettségre és nem-harci/nem-misztikus fortélyra költheted
 
 Érvek:
 - Primer/Szekunder KP-k külön vannak kezelve, így a javadalmazásukat is külön menedzselhetjük. A legtöbb Átlagos eddig Szekunder is volt, "hozzáemeljük" a KP javadalmazást az Átfogó igényhez. 
