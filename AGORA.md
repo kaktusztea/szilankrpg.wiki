@@ -29,7 +29,7 @@ B.) minden pont számítson: egyszerűbb sokkal
 Az izgalom fokozódik...
 
 ---
-## Bónusz hátterek
+## [Bónusz hátterek](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md)
 
 Mi lenne, ha nem tennénk ki őket külön "Bónusz Háttérbe", hanem simán beírnánk a képzettségek leírásába?
 A "Bónusz Háttér" fejezet szűnjön meg, simán "Képzettség bónuszok"-ként hivatkozzunk rá.
@@ -79,28 +79,28 @@ Probléma:
   - b.) **bónuszt** ad (1 fok jellemzően `+2`-t). Na nincs meg, nem ad büntit. VISZONT van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud) egy képzettségre. Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön?
 
 ---
-## Élettan
+## [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
 
 Most 2 fokú fortély. Legyen ez is Szabad Háttér inkább? Elég táp.
 
 ---
-## Megfélemlítés
+## [Megfélemlítés](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/megfelemlites.md)
 - Ez is Szabad Háttér lett a Befolyásolás képzettség alatt. Szerintem kerüljön vissza fortélynak, mert elég táp.
 - A Hazudozás, Szónoklás maradjon Szabad Háttér?
 
 ---
-## Hamisítás képzettség
+## [Hamisítás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hamisitas.md)
 - jelenleg fortély - szerintem maradjon is 1 fokú fortély
 - vagy SzH?
 - Kiterjeszti: Képzőművészet
 
 ---
-## Értékbecslés végül megmaradt képzettségnek?
+## [Értékbecslés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/ertekbecsles.md)
 
-Hm?
+Végül megmaradt képzettségnek?
 
 ---
-##  Helyismeret Szabad Háttér miket terjeszt ki?
+##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/helyismeret.md) Szabad Háttér miket terjeszt ki?
 
 Miket?
 
