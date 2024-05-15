@@ -121,7 +121,7 @@ C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok
 - Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
 
 
-### "Titkos szervezeti kultúra" Szabad Háttér
+### "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ???
 
