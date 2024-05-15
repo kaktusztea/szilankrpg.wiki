@@ -217,6 +217,14 @@ Maradék hiányzó részt kidolgozni.
 
 Sors befolyásolás alá?
 
+
+---
+## Arkánumok vs Tradíciók
+
+Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
+
+Az egyes halmazokra:formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
+
 ---
 ## Méregkeverés
 
