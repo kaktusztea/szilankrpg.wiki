@@ -30,3 +30,13 @@ Legalább `1` penge fegyverméret különbségnél:
 `2` penge, vagy nagyobb méretkülönbségnél:
   - Előnyös helyzetű támadó: (`kiskocka+2`)-vel csökkent (`k100`)
   - Hátrányos helyzetű támadó: (`kiskocka-1`)-el csökkent (`k100`)
+
+---
+## Statisztikák
+
+50 db Primer képzettség (Harci, Misztikus, Kiemelt)
+22 db Szekunder képzettség
+37 Általános fortély
+37 Harci fortély
+31 Szabad Háttér
+11 Faj Háttér
