@@ -198,6 +198,10 @@ Jelenleg vannak
 - Nem fejleszthető (no MFP)
 - Fejleszthető (MFP költhető)
 
+---
+## Manőver anchor linkek
+
+Nem fejleszthető manőverek még kimaradtak. Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
 
 ---
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
