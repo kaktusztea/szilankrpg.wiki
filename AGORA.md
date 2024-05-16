@@ -83,6 +83,8 @@ Problémák:
 - Mi van ha egy Háttér egy fortélyt terjeszt ki?
 - Mi van, ha két fortély van kapcsolatban? [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md), [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
 
+Ötlet irányelv: Primer képzettséget csak Fortély terjeszthessen ki, Szekundert Csak Szabad Háttér? Ez elég "merev" modell mondjuk.
+
 ---
 ## [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
 
