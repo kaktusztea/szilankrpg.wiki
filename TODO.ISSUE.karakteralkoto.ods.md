@@ -6,6 +6,7 @@
 - fortély check hibák
   - Speciális diszciplínák, pszí fortélyok 🅿️
   - Mágikus, misztikus fortélyok
+  - Legyen egységes, hogy melyik mező lesz piros. Az aktuális, vagy a mellette levő? Kitalálni.
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
