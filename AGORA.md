@@ -22,6 +22,10 @@ A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol 
 
 B.) minden pont számítson: egyszerűbb sokkal
 
+Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
+- Eddigi max: 60 HM
+- Felvett: 25 HM
+- Márk HM max: 21
 
 ---
 ## KT javaslat - by Márk
