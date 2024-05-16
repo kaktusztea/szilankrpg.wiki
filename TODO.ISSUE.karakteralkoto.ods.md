@@ -1,6 +1,5 @@
 ## Karakteralkotó ODS file
 
-- AuraErő próba 6 alatt rosszul számol
 - MGT csökk ne vigye mínuszba az Akt. MGT értéket
 - Varázslás KÉ külön
 - "Boncolás erre a fajra:"
