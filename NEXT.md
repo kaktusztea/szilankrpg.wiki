@@ -39,8 +39,6 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
 
 Félig megvan.
 
-Nehézség cseréje: Komplexitás
-
 ---
 ## Manőverek
 
