@@ -11,9 +11,6 @@
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
-- Páncéloknál hint szövegek 
-  - SFÉ-be számít be
-  - MGT-be számít be
 - Manőverek
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
@@ -22,14 +19,13 @@
   - Sok beágyazott IF helyett `ISBLANK()` és `IFNA()`használata
   - Fegyverek SP mezőjében a képlet egyszerűsítése
 - Belharc
-  - általános lett! Nem fegyverfüggő már!
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
-- Duplikátumok ellenőrzése (képzettség, fortély)
+- Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
 - Sans betű kiirtása
 - HM/Szint kalkuláció: Márk módszerét bevezetni, ha végleges
