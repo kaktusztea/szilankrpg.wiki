@@ -85,7 +85,10 @@ Szitu:
   - b.) **bónuszt** ad (1 fok jellemzően `+2`-t). Na nincs meg, nem ad büntit.
 
 Problémák:
-- VISZONT van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud) egy képzettségre. Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön? Példa: [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
+- VISZONT van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud) egy képzettségre. Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön?\
+Példa:
+  - [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
+  - [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)
 - Mi van ha egy Háttér egy fortélyt terjeszt ki?
 - Mi van, ha két fortély van kapcsolatban? [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md), [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
 
