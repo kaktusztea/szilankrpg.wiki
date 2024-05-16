@@ -14,7 +14,6 @@
 - Páncéloknál hint szövegek 
   - SFÉ-be számít be
   - MGT-be számít be
-- Ha a képzettség értéke 0, akkor szürkébb legyen a szám (Conditional formatting)
 - Manőverek
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
