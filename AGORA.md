@@ -25,7 +25,9 @@ B.) minden pont számítson: egyszerűbb sokkal
 Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
 - Eddigi max: 60 HM
 - Felvett: 25 HM
-- Márk HM max: 21
+- Márk HM max: 23
+
+Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
 
 ---
 ## KT javaslat - by Márk
