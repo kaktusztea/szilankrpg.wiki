@@ -12,13 +12,32 @@ Fejvadász Tradíciót nem csak embereknek dolgoztak ki, ellentétben a Slannal.
 - Plusz KÉ az alábbi Tradíció szinteken: `6`, `8`, `10`, `12`, `14`
 
 
-## Magas szintek Bónusz-Hátterei
+## Képzettség Bónuszok
 
 ### 1. Kobratánc
 
-- [Kobratánc](https://github.com/kaktusztea/km100/blob/master/md/042_bonusz_hatterek.md#-kobrat%C3%A1nc)
+Legendás és rettegett gorviki fejvadász stílus, amely jellemzően végtagokat, hasat és lehetőleg kis, páncéltalan részeket támad.
+
+##### Követelmény
+- Gorviki fejvadászklán
+- Kivívott tisztelet, előtörténet
+- Mester, aki tanítja
+- Fejvadász Tradíció - `9.szint`
+- Összpontosítás - `9.szint`
+- Kétkezes harc - `2.fok`
+- Kardvívás - `9.szint`
+
+##### Hatás
 - Harci transz, ⭕(kizökkenéshez mi kell?)⭕
 - VÉ: `+10`⭕??
+- Sebzés: `k20+2 SP`, de max `6`ÉP
+- Erőbónusz, Mesterfegyver és más **SP** bónuszok nem számítanak
+- TÉ: "Fejvadász Tradíció" szintje `1:1` hozzáadódik
+- VÉ: "Fejvadász Tradíció" szintje `1:1` hozzáadódik
+- [Kijelölt testrészre támadás](060_11_harci_taktikak.md#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s) harci taktikát `TÉ` levonás nélkül tudja alkalmazni.
+- Támadás/kör: pont annyi, amennyi az ellenfél(felek) támadásainak száma az alkalmazó felé összesen, mivel ő csak reagál a támadásokra.
+- Minden felé irányuló támadás előtt a kobratáncos dob először egy kivételes, **megelőző** támadást. Ha az sikeres (sebző), akkor az ellenfél elveszíti a támadását.
+
 
 ### 2. Speciális fegyverhasználat
 
