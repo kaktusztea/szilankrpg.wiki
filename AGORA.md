@@ -148,6 +148,19 @@ Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
 
 Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
 
+---
+## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
+
+Jelenleg vannak
+- Belharcos (no MFP)
+- Nem fejleszthető (no MFP)
+- Fejleszthető (MFP költhető)
+
+---
+## Manőver anchor linkek
+
+Nem fejleszthető manőverek még kimaradtak. Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
+
 
 ---
 ## Képzettségpróba
@@ -175,20 +188,6 @@ Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás,
 - Lovas kopják (lance)
   - 2 fajta kopja legyen: sima, nehézlovas
   - általában eltört/beletört találatkor
-
-
----
-## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
-
-Jelenleg vannak
-- Belharcos (no MFP)
-- Nem fejleszthető (no MFP)
-- Fejleszthető (MFP költhető)
-
----
-## Manőver anchor linkek
-
-Nem fejleszthető manőverek még kimaradtak. Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
 
 ---
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
