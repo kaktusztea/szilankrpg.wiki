@@ -1,48 +1,20 @@
 # Agóra - átbeszélendők személyesen
 
-## [1 fajta képzettségtípus](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#1-k%C3%A9pzetts%C3%A9gt%C3%ADpus)
 
-Mi legyen?
+## Szabad Hátterek
 
----
-## [Összhangok](https://github.com/kaktusztea/km100/blob/master/md/020_kepzettsegrendszer.md#%C3%B6sszhangok)
+A. Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér". Lásd: "Táp-kategóriák" fenn.
 
-Erős összhang (1/3), Gyenge Összhang (1/5).
+B. Mi legyen a képzettségpróbánál, ha nincs meg a kapcsolódó, szükséges Szabad Háttér?
+- `+3` bünti a képzettségpróba nehézségére? Az az "1 ugrásnyi".
+- ahol **Kultúrkör** követelmény van, ami viszont `3 fokú`, ott mi legyen?
+  - van, ahol **Kultúrkör** `1.fok` kell, van, ahol `2.fok`, vagy `3.fok`? A bünti hogy legyen?
+- Honnan tudjuk h egy képz. hasznalatakor nem épp egy SZH kellene?
 
-- Legyen csak 1 fajta? ("Erős"?)
-- Megmaradjanak egyáltalán most hogy bejöttek a Szabad Hátterek? Van még értelmük?
-
-
----
-## [HM javaslat - by Márk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#hm-n%C3%B6vel%C3%A9s-pool-alternat%C3%ADva-by-m%C3%A1rk)
-
-**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege (Mf is!!)**
-
-A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol a `3.szint` a `0` pont.
-
-B.) minden pont számítson: egyszerűbb sokkal
-
-Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
-- Eddigi max: 60 HM
-- Felvett: 25 HM
-- Márk HM max: 23
-
-Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
-
----
-## KT javaslat - by Márk
-
-Az izgalom fokozódik...
-
----
-## [Bónusz hátterek](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md)
-
-Mi lenne, ha nem tennénk ki őket külön "Bónusz Háttérbe", hanem simán beírnánk a képzettségek leírásába?
-A "Bónusz Háttér" fejezet szűnjön meg, simán "Képzettség bónuszok"-ként hivatkozzunk rá.
-
-Van olyan B.H., ami több képzettséghez is beköthető?
-- [Állat Testvér](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md#-%C3%A1llat-testv%C3%A9r)
-- [Harci láz 3](https://github.com/kaktusztea/km100/blob/master/md/043_bonusz_hatterek.md#-harci-l%C3%A1z-3)   (Háttér ez egyáltalán?)
+C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.⭕
+- van, ahol ez OK, van, ahol nem
+- Hogy ne "csontozzuk ki" a képzettségeket? Kell egy "mag", ami a nagy része és a Szabad Hátterek csak kiterjesztik.
+- Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
 
 ---
 ## Táp kategóriák
@@ -122,22 +94,6 @@ Végül megmaradt képzettségnek?
 Miket?
 
 ---
-## Szabad Hátterek
-
-A. Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér". Lásd: "Táp-kategóriák" fenn.
-
-B. Mi legyen a képzettségpróbánál, ha nincs meg a kapcsolódó, szükséges Szabad Háttér?
-- `+3` bünti a képzettségpróba nehézségére? Az az "1 ugrásnyi".
-- ahol **Kultúrkör** követelmény van, ami viszont `3 fokú`, ott mi legyen?
-  - van, ahol **Kultúrkör** `1.fok` kell, van, ahol `2.fok`, vagy `3.fok`? A bünti hogy legyen?
-- Honnan tudjuk h egy képz. hasznalatakor nem épp egy SZH kellene?
-
-C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.⭕
-- van, ahol ez OK, van, ahol nem
-- Hogy ne "csontozzuk ki" a képzettségeket? Kell egy "mag", ami a nagy része és a Szabad Hátterek csak kiterjesztik.
-- Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
-
-
 ### "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ???
@@ -147,11 +103,11 @@ C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok
 Mik legyenek?
 
 
-### Kultúrkör és a Helyismeret full független legyen az SzP-től?
+### Helyismeret full független legyen az SzP-től?
 
 Hm?
 
-### Helyismeret 3 szintje
+Helyismeret 3 szintje lehetne (by Márk)
 1. Város
 2. Régió
 3. Ország
@@ -175,6 +131,22 @@ Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan 
 Kidolgozni/befejezni → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
 
 A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
+
+---
+## [HM javaslat - by Márk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#hm-n%C3%B6vel%C3%A9s-pool-alternat%C3%ADva-by-m%C3%A1rk)
+
+**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege (Mf is!!)**
+
+A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol a `3.szint` a `0` pont.
+
+B.) minden pont számítson: egyszerűbb sokkal
+
+Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
+- Eddigi max: 60 HM
+- Felvett: 25 HM
+- Márk HM max: 23
+
+Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
 
 
 ---
