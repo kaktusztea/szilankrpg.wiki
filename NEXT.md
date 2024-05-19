@@ -77,6 +77,14 @@ Manőverek anchor linkjeinek fixálása!
 Maradék hiányzó részt kidolgozni.
 
 ---
+## Redundanciák megszűntetése
+
+- Karakteralkotás 010
+- Képzettségrendszer 020
+
+Képzettséges rész 2x van benne. Értékekkel.
+
+---
 ## Bevezető fejezetet írni
 
 Konyhanyelven free textben elmagyarázni nagy vonalakban
