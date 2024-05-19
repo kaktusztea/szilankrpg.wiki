@@ -102,6 +102,10 @@ A fortély
 - önálló biztos tudás valamiben   VAGY
 - tápol egy képzettséget (+2/fok)
 
+Mit tudsz harcban csinálni?
+- taktikázni, manőverezni
+- figyelj a fegyverhosszra és a páncélodra!
+
 A Háttér
 - kiterjeszt egy képzettséget
 - ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
