@@ -1,5 +1,16 @@
 ## Karakteralkotó ODS file
 
+- Maradt KP számolása
+  (Világi) Képzettségekre költött KP - ez nem számolja be a misztikus KP-kat
+  - beszámolja?
+  - a statisztika táblázathoz mi lenne jobb?
+- Fortélyra költött KP számolása
+  - itt beleszámít a misztikus is
+- Egységesíteni kéne h beszámít / nem számít be
+  - legyen Primer Képzettségre költött, Szekunder Képzettségre költött
+  - legyen Primer fortélyra költött, Szekunder fortélyra költött
+- Primer táblázat aktualizálása
+- Manőver lista legördülőből
 - MGT csökk ne vigye mínuszba az Akt. MGT értéket
 - Varázslás KÉ külön
 - "Boncolás erre a fajra:"
