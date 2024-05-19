@@ -148,6 +148,7 @@ Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
 
 Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
 
+
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
 
