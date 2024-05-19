@@ -148,6 +148,16 @@ Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
 
 Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
 
+---
+## Faj: Dzsenn
+
+A "Tradíció: Dzsenn" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk indítani.
+
+---
+## "Tradíció: Dzsenn"
+
+Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja + pszíből varászlást.
+
 
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
