@@ -8,6 +8,47 @@
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkoto.ods)
 
 ---
+Kiemelt Hátterek
+- Nyelvismeret (Alap, Udvari)
+- Kultúrkör (1 fokú, 2 tsz-enként 1)
+- Helyismeret
+
+------
+Kultúrkör: 1 fokú legyen
+1 pont / minden 2.szinten
+
+
+---
+## Védekező harcban:
+
+Változtatás: kiskockával megy a VÉ csökk a védekező ellen. De CSAK HA tud folyamatosan hátrálni.
+
+
+---
+## Kibontakozás
+
+- először: E
+- ha sikerült, akkor tuti sikerült kibontakozni és utána még jön egy M az ellen részéről, de az már nem tart a harcban.
+- Védekező harcban lehessen kibontakozni
+
+
+---
+## Összhangok: csak 1 (Erős) marad
+
+
+---
+## KT gyógyulásnál sebek előről induljanak.
+
+Csekkolni, hogy be van -e írva? 🤔
+
+---
+## Tartalomjegyzék
+
+- szekciókra bontás címsorokkal?
+- úgy talán áttekinthetőbb
+
+
+---
 ## Ütközés
 
 Alakzatharc (2)  vs Taktika: xyz  fortélyok
