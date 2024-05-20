@@ -7,16 +7,6 @@
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkoto.ods)
 
----
-## Kiemelt Hátterek
-- Nyelvismeret (Alap, Udvari)
-- Kultúrkör (1 fokú, 2 tsz-enként 1)
-- Helyismeret
-
-------
-## Kultúrkör: 1 fokú legyen
-1 pont / minden 2.szinten
-
 
 ---
 ## Védekező harcban:
