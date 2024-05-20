@@ -39,6 +39,29 @@ Csekkolni, hogy be van -e írva? 🤔
 
 
 ---
+## Kiemelt hátterek 
+- említése követelményeknél:
+hogy csináljuk? Most a Szabad Hátterek alatt van.
+Simán "Háttér követelmények"...?
+
+"Kultúrkör követelmény: Van"
+
+Vagy legyen a "követelmények"-nél?
+
+"Követelmények" vs "Kiterjesztik" képzettségeknél.
+Egységesíteni.
+
+
+---
+## Természetjárás, Nyomolvasás
+
+Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
+- melyik képzettséget mikor használjuk
+
+Nyomolvasás vs Nyomozás??
+
+
+---
 ## Ütközés
 
 Alakzatharc (2)  vs Taktika: xyz  fortélyok
