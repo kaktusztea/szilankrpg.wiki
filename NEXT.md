@@ -4,12 +4,6 @@
 
 
 ---
-## Védekező harcban
-
-Változtatás: kiskockával megy a VÉ csökk a védekező ellen. De CSAK HA tud folyamatosan hátrálni.
-
-
----
 ## Kibontakozás
 
 - először: E
