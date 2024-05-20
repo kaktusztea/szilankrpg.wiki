@@ -12,12 +12,6 @@
 
 
 ---
-## Összhangok
-
-Csak 1 (Erős) marad
-
-
----
 ## KT gyógyulásnál sebek előről induljanak.
 
 Csekkolni, hogy be van -e írva? 🤔
