@@ -12,7 +12,9 @@
 
 
 ---
-## Összhangok: csak 1 (Erős) marad
+## Összhangok
+
+Csak 1 (Erős) marad
 
 
 ---
