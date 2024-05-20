@@ -16,6 +16,11 @@ C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok
 - Hogy ne "csontozzuk ki" a képzettségeket? Kell egy "mag", ami a nagy része és a Szabad Hátterek csak kiterjesztik.
 - Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
 
+D. Jelenleg nagyon kiegyenlítetlen, túlsúlyosan humán ismeretek széles kiterjesztését végzi.
+- legyenek másfélék is? Harci, mágikus? (ne)
+- Kéne egy keret, elv, hogy mire/mikre terjedjenek ki
+- Primer és Szekunder képzettségeknek is lehessenek Szabad Hátterei?
+
 ---
 ## Táp kategóriák
 
@@ -67,21 +72,25 @@ Példa:
 
 Ötlet irányelv: Primer képzettséget csak Fortély terjeszthessen ki, Szekundert Csak Szabad Háttér? Ez elég "merev" modell mondjuk.
 
+
 ---
 ## [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
 
 Most 2 fokú fortély. Legyen ez is Szabad Háttér inkább? Elég táp.
+
 
 ---
 ## [Megfélemlítés](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/megfelemlites.md)
 - Ez is Szabad Háttér lett a Befolyásolás képzettség alatt. Szerintem kerüljön vissza fortélynak, mert elég táp.
 - A Hazudozás, Szónoklás maradjon Szabad Háttér?
 
+
 ---
 ## [Hamisítás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hamisitas.md)
 - jelenleg fortély - szerintem maradjon is 1 fokú fortély
 - vagy SzH?
 - Kiterjeszti: Képzőművészet
+
 
 ---
 ## [Értékbecslés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/ertekbecsles.md)
@@ -103,6 +112,7 @@ Miket?
 Mik legyenek?
 
 
+---
 ### Helyismeret full független legyen az SzP-től?
 
 Hm?
@@ -112,6 +122,8 @@ Helyismeret 3 szintje lehetne (by Márk)
 2. Régió
 3. Ország
 
+
+---
 ### Kultúrkör
 
 Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan kilóg és "mindenhova" beleszámít.
@@ -132,10 +144,13 @@ Kidolgozni/befejezni → [Link itt](https://github.com/kaktusztea/km100/blob/mas
 
 A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
+
 ---
 ## [HM javaslat - by Márk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#hm-n%C3%B6vel%C3%A9s-pool-alternat%C3%ADva-by-m%C3%A1rk)
 
-**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege (Mf is!!)**
+**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege (Mf is!!)  `x 3` 
+
+Így meg túl magas.
 
 A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol a `3.szint` a `0` pont.
 
@@ -148,6 +163,18 @@ Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
 
 Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
 
+
+---
+## Történelemismeret és Tudományok
+
+Kapcsolatuk, határvonal köztük.
+
+
+---
+## Lehessen Védekező Harcban Fárasztás taktikát csinálni?
+
+Egyre inkább hajlok rá, hogy ne.
+
 ---
 ## Faj: Dzsenn
 
@@ -157,6 +184,21 @@ A "Tradíció: Dzsenn" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk
 ## "Tradíció: Dzsenn"
 
 Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja + pszíből varászlást.
+
+
+---
+## Taktika fortélyok
+
+Ha nem ad konkrét bónuszt, akkor töröljük?
+
+"NJK Háttér" legyen. Legyen egy ilyen "pool", hogy "NJK Hátterek".
+
+DE! Pl. védhető tábor építése esetén jó lehet.
+
+---
+## Legyenek olyan Primer fortélyok...
+
+amik nem harci vagy misztikusak?
 
 
 ---
