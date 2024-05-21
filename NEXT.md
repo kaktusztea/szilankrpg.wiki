@@ -2,6 +2,41 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
+
+## Redundanciák megszűntetése
+
+- Karakteralkotás 010
+- Képzettségrendszer 020
+
+Képzettséges rész 2x van benne. Értékekkel.
+
+---
+## Bevezető fejezetet írni
+
+Konyhanyelven free textben elmagyarázni nagy vonalakban
+- karakteralkotás
+  - képzettségek, fortélyok, hátterek rendszer
+  - KP
+  - SzP
+- harc
+  - harci helyzetek
+  - harci taktikák
+  - manőverek
+
+Beírni ismertetőbe/bevezetőbe:
+A fortély
+- önálló biztos tudás valamiben   VAGY
+- tápol egy képzettséget (+2/fok)
+
+Mit tudsz harcban csinálni?
+- taktikázni, manőverezni
+- figyelj a fegyverhosszra és a páncélodra!
+
+A Háttér
+- kiterjeszt egy képzettséget
+- ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
+
+
 ---
 ## Tartalomjegyzék
 
@@ -101,39 +136,6 @@ Manőverek anchor linkjeinek fixálása!
 
 Maradék hiányzó részt kidolgozni.
 
----
-## Redundanciák megszűntetése
-
-- Karakteralkotás 010
-- Képzettségrendszer 020
-
-Képzettséges rész 2x van benne. Értékekkel.
-
----
-## Bevezető fejezetet írni
-
-Konyhanyelven free textben elmagyarázni nagy vonalakban
-- karakteralkotás
-  - képzettségek, fortélyok, hátterek rendszer
-  - KP
-  - SzP
-- harc
-  - harci helyzetek
-  - harci taktikák
-  - manőverek
-
-Beírni ismertetőbe/bevezetőbe:
-A fortély
-- önálló biztos tudás valamiben   VAGY
-- tápol egy képzettséget (+2/fok)
-
-Mit tudsz harcban csinálni?
-- taktikázni, manőverezni
-- figyelj a fegyverhosszra és a páncélodra!
-
-A Háttér
-- kiterjeszt egy képzettséget
-- ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
 
 ---
 ## Sebzést k20-ról k10-re??
@@ -155,8 +157,6 @@ Teszt
 - Mágia Tradíciók dolgai
 - Mágiaiskolák dolgai
 - Általános mágia ötletek
-
-
 
 ---
 ## Képzettség: következő 2
