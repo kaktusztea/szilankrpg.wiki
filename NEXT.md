@@ -2,15 +2,6 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
-
----
-## Kibontakozás
-
-- először: E
-- ha sikerült, akkor tuti sikerült kibontakozni és utána még jön egy M az ellen részéről, de az már nem tart a harcban.
-- Védekező harcban lehessen kibontakozni
-
-
 ---
 ## KT gyógyulásnál sebek előről induljanak.
 
