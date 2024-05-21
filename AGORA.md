@@ -202,6 +202,13 @@ amik nem harci vagy misztikusak?
 
 
 ---
+## KT, sebesülés rész
+
+[link](https://github.com/kaktusztea/km100/blob/master/md/060_01_eletero.md#val%C3%B3s-%C3%A9p-seb-elszenved%C3%A9se-k%C3%A1bulat-%C3%A9p-ut%C3%A1n)
+
+Márk szerint vannak ellentmondások és bonyolult.
+
+---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
 
 Jelenleg vannak
