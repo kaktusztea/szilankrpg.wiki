@@ -3,6 +3,13 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 
+---
+## Tartalomjegyzék
+
+- szekciókra bontás címsorokkal?
+- úgy talán áttekinthetőbb
+
+---
 ## Redundanciák megszűntetése
 
 - Karakteralkotás 010
@@ -35,13 +42,6 @@ Mit tudsz harcban csinálni?
 A Háttér
 - kiterjeszt egy képzettséget
 - ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
-
-
----
-## Tartalomjegyzék
-
-- szekciókra bontás címsorokkal?
-- úgy talán áttekinthetőbb
 
 
 ---
