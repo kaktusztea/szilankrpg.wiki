@@ -169,6 +169,8 @@ Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot sz�
 
 Kapcsolatuk, határvonal köztük.
 
+Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek.
+
 
 ---
 ## Lehessen Védekező Harcban Fárasztás taktikát csinálni?
