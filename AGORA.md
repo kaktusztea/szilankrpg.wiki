@@ -185,7 +185,7 @@ A "Tradíció: Dzsenn" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk
 ---
 ## "Tradíció: Dzsenn"
 
-Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja + pszíből varászlást.
+Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja + pszíből varázslást.
 
 
 ---
