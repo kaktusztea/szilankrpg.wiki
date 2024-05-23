@@ -191,6 +191,13 @@ A "Tradíció: Dzsenn" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk
 
 Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja + pszíből varázslást.
 
+---
+## Természetjárás, Nyomolvasás
+
+Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
+- melyik képzettséget mikor használjuk
+
+Nyomolvasás vs Nyomozás??
 
 ---
 ## Taktika fortélyok
