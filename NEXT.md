@@ -57,16 +57,6 @@ Vagy legyen a "követelmények"-nél?
 "Követelmények" vs "Kiterjesztik" képzettségeknél.
 Egységesíteni.
 
-
----
-## Természetjárás, Nyomolvasás
-
-Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
-- melyik képzettséget mikor használjuk
-
-Nyomolvasás vs Nyomozás??
-
-
 ---
 ## Ütközés
 
