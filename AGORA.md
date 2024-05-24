@@ -337,3 +337,10 @@ Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktus
 Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
 
 A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
+
+## Segítés és csapatmunka - ráér megbeszélni sok idő múlva
+
+Hogyan dobjunk, ha egy karakter besegít egy másiknak? 
+Hogyan működjön, ha a csapat valamit közösen csinál? Pl. "group stealth"
+
+TODO: Nézni kell rá példákat más játékokból
