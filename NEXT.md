@@ -46,7 +46,8 @@ A Háttér
 
 ---
 ## Kiemelt hátterek 
-- említése követelményeknél:
+említése követelményeknél:
+
 hogy csináljuk? Most a Szabad Hátterek alatt van.
 Simán "Háttér követelmények"...?
 
