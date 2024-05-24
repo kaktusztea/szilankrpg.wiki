@@ -2,21 +2,6 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
-
----
-## Tartalomjegyzék
-
-- szekciókra bontás címsorokkal?
-- úgy talán áttekinthetőbb
-
----
-## Redundanciák megszűntetése
-
-- Karakteralkotás 010
-- Képzettségrendszer 020
-
-Képzettséges rész 2x van benne. Értékekkel.
-
 ---
 ## Bevezető fejezetet írni
 
