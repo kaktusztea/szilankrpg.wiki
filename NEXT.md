@@ -79,6 +79,7 @@ Félig megvan.
 → Az ingame segédletbe beírni őket
 
 Manőverek anchor linkjeinek fixálása!
+(Belharcosok külön vannak)
 
 ---
 ## Varázslások száma beír
