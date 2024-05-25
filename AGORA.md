@@ -338,6 +338,8 @@ Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://githu
 
 A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
+→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+
 ## Segítés és csapatmunka - ráér megbeszélni sok idő múlva
 
 Hogyan dobjunk, ha egy karakter besegít egy másiknak? 
