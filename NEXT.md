@@ -44,6 +44,27 @@ Vagy legyen a "követelmények"-nél?
 Egységesíteni.
 
 ---
+## 010_karakteralkotas.md
+
+csak bevezető szöveg ide!!
+
+---
+## 012
+
+Beszúrni egy gyorstalpalót karakteralkotással
+
+
+---
+## Progress bar
+
+Annak, aminek nincs, de kéne
+
+---
+## Spártai fortély (by Márk)
+
+Megcsinálni. Neve? "Vasember"??
+
+---
 ## km100 github organize
 
 Actions - markdown linter csere újra
