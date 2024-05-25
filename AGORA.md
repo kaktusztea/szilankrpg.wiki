@@ -208,6 +208,10 @@ Ha nem ad konkrét bónuszt, akkor töröljük?
 
 DE! Pl. védhető tábor építése esetén jó lehet.
 
+### Ütközés
+
+Alakzatharc (2)  vs Taktika: xyz  fortélyok
+
 ---
 ## Legyenek olyan Primer fortélyok...
 
