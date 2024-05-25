@@ -182,6 +182,15 @@ A spártaiak annyira "spártai" körülmények között készültek a háborúz�
 Egyre inkább hajlok rá, hogy ne.
 
 ---
+## Összhangok
+
+Jelenleg ennyi Összhang van össz. Legyen még, vagy szűnjenek meg?
+- Emberismeret - Nyomozás
+- Mászás - Akrobatika
+- Orvoslás - Méregkeverés
+- Vajákosság - Természetjárás
+
+---
 ## Faj: Dzsenn
 
 A "Tradíció: Dzsenn" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk indítani.
