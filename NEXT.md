@@ -65,6 +65,11 @@ Annak, aminek nincs, de kéne
 Megcsinálni. Neve? "Vasember"??
 
 ---
+## Out of sync
+
+[link](OUT-OF-SYNC)
+
+---
 ## km100 github organize
 
 Actions - markdown linter csere újra
