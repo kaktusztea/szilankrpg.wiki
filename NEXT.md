@@ -44,11 +44,6 @@ Vagy legyen a "követelmények"-nél?
 Egységesíteni.
 
 ---
-## Ütközés
-
-Alakzatharc (2)  vs Taktika: xyz  fortélyok
-
----
 ## km100 github organize
 
 Actions - markdown linter csere újra
