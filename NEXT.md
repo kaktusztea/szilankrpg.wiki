@@ -23,6 +23,7 @@ Konyhanyelven
 
 Bevezető fejezetet írni
 
+- tulajdonságok
 - képzettségek
 - fortélyok
   - önálló biztos tudás valamiben   VAGY
