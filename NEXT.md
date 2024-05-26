@@ -3,20 +3,9 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## 010_karakteralkotas.md, 012
+## 010_karakteralkotas.md
 
-Beszúrni egy gyorstalpalót karakteralkotással
-
-- tulajdonságok
-- képzettségek
-- fortélyok
-  - önálló biztos tudás valamiben   VAGY
-  - tápol egy képzettséget (+2/fok)
-- hátterek rendszer
-  - kiterjeszt egy képzettséget
-  - ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
-- KP
-- SzP
+Befejezni a gyorstalpalót
 
 
 ---
