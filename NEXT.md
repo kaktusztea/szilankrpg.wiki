@@ -54,11 +54,6 @@ Vagy legyen a "követelmények"-nél?
 Egységesíteni.
 
 ---
-## Progress bar
-
-Annak, aminek nincs, de kéne
-
----
 ## Spártai fortély (by Márk)
 
 Megcsinálni. Neve? "Vasember"??
