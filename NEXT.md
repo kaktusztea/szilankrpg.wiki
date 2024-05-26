@@ -69,15 +69,7 @@ Megcsinálni. Neve? "Vasember"??
 
 [link](OUT-OF-SYNC)
 
----
-## km100 github organize
 
-Actions - markdown linter csere újra
-
----
-## LibreOffice képletek
-
-Egyszerűsíteni őket.
 
 ---
 ## Képzettség template átalakítása
@@ -166,6 +158,12 @@ Teszt
 ## Metamágia formuláinak kidolgozása
 
 → [link](STUDY.magia.metamagia)
+
+---
+## km100 github organize
+
+Actions - markdown linter csere újra
+
 
 <br />
 <br />
