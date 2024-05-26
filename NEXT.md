@@ -18,6 +18,17 @@ Beszúrni egy gyorstalpalót karakteralkotással
 - KP
 - SzP
 
+
+---
+## Képzettség template átalakítása
+
+- Követelmények
+- Kiterjeszti ("Szabad Hátterek" helyett)
+  - minden képzettségben átírni
+- Bónuszt ad (jellemzően fortélyok)
+- Kapcsolódik (képzettség, fortély is lehet)
+- Összhangok - lehet h meg kéne szüntetni??
+
 ---
 ## Kiemelt hátterek 
 említése követelményeknél:
@@ -41,16 +52,6 @@ Megcsinálni. Neve? "Vasember"??
 ## Out of sync
 
 [link](OUT-OF-SYNC)
-
----
-## Képzettség template átalakítása
-
-- Követelmények
-- Kiterjeszti ("Szabad Hátterek" helyett)
-  - minden képzettségben átírni
-- Bónuszt ad (jellemzően fortélyok)
-- Kapcsolódik (képzettség, fortély is lehet)
-- Összhangok - lehet h meg kéne szüntetni??
 
 ---
 ## Elemi Mágia adaptálása Varázskerethez
