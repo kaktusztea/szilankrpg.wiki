@@ -3,31 +3,41 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Bevezető fejezetet írni
+## 000_bevezeto.md
 
-Konyhanyelven free textben elmagyarázni nagy vonalakban
-- karakteralkotás
-  - képzettségek, fortélyok, hátterek rendszer
-  - KP
-  - SzP
-- harc
-  - harci helyzetek
-  - harci taktikák
-  - manőverek
+Konyhanyelven
+- Karakteralkotás
+- Harcrendszer
+  - Mit tudsz harcban csinálni?
+    - taktikázni, manőverezni
+    - figyelj a fegyverhosszra és a páncélodra!
+- Pszí és Mágiarendszer
+- Gyógyítás, gyógyulás
+- Méregrendszer, Mérgek
+- Érzékelés, Észlelés
+- Szituációk
 
-Beírni ismertetőbe/bevezetőbe:
-A fortély
-- önálló biztos tudás valamiben   VAGY
-- tápol egy képzettséget (+2/fok)
 
-Mit tudsz harcban csinálni?
-- taktikázni, manőverezni
-- figyelj a fegyverhosszra és a páncélodra!
+---
+## 010_karakteralkotas.md
 
-A Háttér
-- kiterjeszt egy képzettséget
-- ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
+Bevezető fejezetet írni
 
+- képzettségek
+- fortélyok
+  - önálló biztos tudás valamiben   VAGY
+  - tápol egy képzettséget (+2/fok)
+
+- hátterek rendszer
+  - kiterjeszt egy képzettséget
+  - ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
+- KP
+- SzP
+
+---
+## 012
+
+Beszúrni egy gyorstalpalót karakteralkotással
 
 ---
 ## Kiemelt hátterek 
@@ -42,17 +52,6 @@ Vagy legyen a "követelmények"-nél?
 
 "Követelmények" vs "Kiterjesztik" képzettségeknél.
 Egységesíteni.
-
----
-## 010_karakteralkotas.md
-
-csak bevezető szöveg ide!!
-
----
-## 012
-
-Beszúrni egy gyorstalpalót karakteralkotással
-
 
 ---
 ## Progress bar
