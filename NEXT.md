@@ -3,25 +3,9 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## 000_bevezeto.md
+## 010_karakteralkotas.md, 012
 
-Konyhanyelven
-- Karakteralkotás
-- Harcrendszer
-  - Mit tudsz harcban csinálni?
-    - taktikázni, manőverezni
-    - figyelj a fegyverhosszra és a páncélodra!
-- Pszí és Mágiarendszer
-- Gyógyítás, gyógyulás
-- Méregrendszer, Mérgek
-- Érzékelés, Észlelés
-- Szituációk
-
-
----
-## 010_karakteralkotas.md
-
-Bevezető fejezetet írni
+Beszúrni egy gyorstalpalót karakteralkotással
 
 - tulajdonságok
 - képzettségek
@@ -34,11 +18,6 @@ Bevezető fejezetet írni
   - ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
 - KP
 - SzP
-
----
-## 012
-
-Beszúrni egy gyorstalpalót karakteralkotással
 
 ---
 ## Kiemelt hátterek 
