@@ -42,8 +42,6 @@ Megcsinálni. Neve? "Vasember"??
 
 [link](OUT-OF-SYNC)
 
-
-
 ---
 ## Képzettség template átalakítása
 
@@ -93,17 +91,10 @@ Manőverek anchor linkjeinek fixálása!
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)\
 → Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
 
-
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
-
-
----
-## Sebzést k20-ról k10-re??
-
-Teszt
 
 ---
 ## Szöveggondozás
