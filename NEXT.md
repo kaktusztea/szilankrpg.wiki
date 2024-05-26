@@ -12,7 +12,6 @@ Beszúrni egy gyorstalpalót karakteralkotással
 - fortélyok
   - önálló biztos tudás valamiben   VAGY
   - tápol egy képzettséget (+2/fok)
-
 - hátterek rendszer
   - kiterjeszt egy képzettséget
   - ha megvan, akkor a képzettséggel már azon a területen is lehet levonás (-3) nélkül dobni
