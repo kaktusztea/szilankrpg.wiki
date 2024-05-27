@@ -250,12 +250,6 @@ Jelenleg vannak
 - Fejleszthető (MFP költhető)
 
 ---
-## Manőver anchor linkek
-
-Nem fejleszthető manőverek még kimaradtak. Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
-
-
----
 ## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
 
 21 fölé is tenni próbát??
