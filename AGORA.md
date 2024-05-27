@@ -143,7 +143,7 @@ Végül megmaradt képzettségnek?
 Miket?
 
 ---
-### "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
+## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ???
 
