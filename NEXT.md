@@ -3,7 +3,7 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Manőverek
+## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md)
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák:
 
