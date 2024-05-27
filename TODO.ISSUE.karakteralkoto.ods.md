@@ -11,7 +11,6 @@
   - legyen Primer fortélyra költött, Szekunder fortélyra költött
 - Primer táblázat aktualizálása
 - Manőver lista legördülőből
-- MGT csökk ne vigye mínuszba az Akt. MGT értéket
 - Varázslás KÉ külön
 - "Boncolás erre a fajra:"
 - fortély check hibák
