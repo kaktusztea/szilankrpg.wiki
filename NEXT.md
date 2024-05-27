@@ -3,11 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Spártai fortély (by Márk)
-
-Megcsinálni. Neve? "Vasember"??
-
----
 ## Out of sync
 
 [link](OUT-OF-SYNC)
