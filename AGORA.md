@@ -1,6 +1,46 @@
 # Agóra - átbeszélendők személyesen
 
+---
+### [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
+A lenti infók fontos aspektusokat adnak, VISZONT azóta változás volt:\
+```
+- 1 fokú
+- 1.Tapasztalati Szinttől kezdve
+  minden 2. TSz-en kapsz egyet.
+```
+
+Szerintem ez így elég egyszerű és jó. Ha mégse, akkor ezeket olvassátok el:
+
+Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan kilóg és "mindenhova" beleszámít.
+
+- skálázni kéne (most 3 fokú), miközben a többi Szabad Háttér mind 1 fokú.
+- probléma-1: gyors tanulása nem realisztikus, 3. fok nehezen megmagyarázható fejlődés közben
+  - viszont sokszor kell a magas fok mint követelmény.
+  - vagy legyünk engedékenyebbek?
+- nagyon fontos ismeret, ha a KM komolyan veszi, de nem fontos, ha a KM nem veszi komolyan. Így KP-ért mégsem fogja felvenni senki valszeg.
+- probléma-2: bár fontos ismeret, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, teljes lutri, hogy melyik bukkan fel a kalandok során.
+- probléma-2 másik megközelítéssel: mivel sok kultúrkör van, ha valaki mégis fontosnak ítéli ezt a Szabad Hátteret, akkor csak erre költi majd a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
+
+#### Kultúrkörök lehetséges listája
+
+Kidolgozni/befejezni → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
+
+A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
+
+
+---
+### Helyismeret full független legyen az SzP-től?
+
+Hm?
+
+Helyismeret 3 szintje lehetne (by Márk)
+1. Város
+2. Régió
+3. Ország
+
+
+---
 ## Szabad Hátterek
 
 A. Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér". Lásd: "Táp-kategóriák" fenn.
@@ -110,39 +150,6 @@ Miket?
 ### [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
 
 Mik legyenek?
-
-
----
-### Helyismeret full független legyen az SzP-től?
-
-Hm?
-
-Helyismeret 3 szintje lehetne (by Márk)
-1. Város
-2. Régió
-3. Ország
-
-
----
-### Kultúrkör
-
-Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan kilóg és "mindenhova" beleszámít.
-
-- skálázni kéne (most 3 fokú), miközben a többi Szabad Háttér mind 1 fokú.
-- probléma-1: gyors tanulása nem realisztikus, 3. fok nehezen megmagyarázható fejlődés közben
-  - viszont sokszor kell a magas fok mint követelmény.
-  - vagy legyünk engedékenyebbek?
-- nagyon fontos ismeret, ha a KM komolyan veszi, de nem fontos, ha a KM nem veszi komolyan. Így KP-ért mégsem fogja felvenni senki valszeg.
-- probléma-2: bár fontos ismeret, de nagyon sok kultúrkör van. Túl sok, hogy "megérje" felvenni, teljes lutri, hogy melyik bukkan fel a kalandok során.
-- probléma-2 másik megközelítéssel: mivel sok kultúrkör van, ha valaki mégis fontosnak ítéli ezt a Szabad Hátteret, akkor csak erre költi majd a SzP-it, így ez "ledominálja" a többi Szabad Hátteret.
-
-#### Lehetséges MODELL:
-- Kultúrkör: 1 fokú, minden Tsz ad 1-et. Össz. 21 közeli kultúrkör legyen. Kicsit több.
-
-#### Kultúrkörök lehetséges listája
-Kidolgozni/befejezni → [Link itt](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista)
-
-A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulturkor.md#kult%C3%BArk%C3%B6r-lista) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
 
 ---
