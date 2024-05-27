@@ -3,30 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Képzettség template átalakítása
-
-- Követelmények
-- Kiterjeszti ("Szabad Hátterek" helyett)
-  - minden képzettségben átírni
-- Bónuszt ad (jellemzően fortélyok)
-- Kapcsolódik (képzettség, fortély is lehet)
-- Összhangok - lehet h meg kéne szüntetni??
-
----
-## Kiemelt hátterek 
-említése követelményeknél:
-
-hogy csináljuk? Most a Szabad Hátterek alatt van.
-Simán "Háttér követelmények"...?
-
-"Kultúrkör követelmény: Van"
-
-Vagy legyen a "követelmények"-nél?
-
-"Követelmények" vs "Kiterjesztik" képzettségeknél.
-Egységesíteni.
-
----
 ## Spártai fortély (by Márk)
 
 Megcsinálni. Neve? "Vasember"??
