@@ -3,7 +3,7 @@
 ---
 ### [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
-A lenti infók fontos aspektusokat adnak, VISZONT azóta változás volt:\
+A lenti infók fontos aspektusokat adnak, VISZONT azóta változás volt, bekerült egy változat a doksiba:
 ```
 - 1 fokú
 - 1.Tapasztalati Szinttől kezdve
