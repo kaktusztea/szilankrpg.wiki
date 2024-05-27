@@ -185,12 +185,14 @@ Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a T
 A spártaiak annyira "spártai" körülmények között készültek a háborúzásra, hogy amikor hadba vonultak nem vittek magukkal felszerelést, mert napogik nem kellett nekik enniük és simán a földön aludtak, csak a köpenyüket magukra terítve. Emiatt nagyon mobilak voltak, és nem kellettek melléjük logisztikai egységek. Inni a sáros pocsolyából ittak, ha kellett. Maga a fortély azt adná, hogy bárhol is alszik a karakter, az "full rest", és hetekig nincs levonás éhezés miatt (igen, hetekig, mert aki gyakran böjtöl, az simán bírja akár 30+ napig megerőltetés nélkül). Lehet több fokú is, bár nem tudom van-e annyira táp.
 
 ---
-## Lehessen Védekező Harcban Fárasztás taktikát csinálni?
+## [Fárasztás taktika](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#f%C3%A1raszt%C3%A1s)
 
-Egyre inkább hajlok rá, hogy ne.
+- Lehessen Védekező Harcban csinálni?
+  - Egyre inkább hajlok rá, hogy ne.
+- Jelenleg: ⭕Előnyös helyzet szükséges (pengehossz különbség kisebb 0,5 pengénél)
 
 ---
-## Összhangok
+## [Összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok)
 
 Jelenleg ennyi Összhang van össz. Legyen még, vagy szűnjenek meg?
 - Emberismeret - Nyomozás
@@ -201,23 +203,21 @@ Jelenleg ennyi Összhang van össz. Legyen még, vagy szűnjenek meg?
 ---
 ## Faj: Dzsenn
 
-A "Tradíció: Dzsenn" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk indítani.
+A "[Tradíció: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk indítani.
 
 ---
-## "Tradíció: Dzsenn"
+## "[Tradíció: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)"
 
 Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja + pszíből varázslást.
 
 ---
-## Természetjárás, Nyomolvasás
+## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md)
 
 Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 - melyik képzettséget mikor használjuk
 
-Nyomolvasás vs Nyomozás??
-
 ---
-## Taktika fortélyok
+## [Taktika fortélyok](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/taktika_falanx.md)
 
 Ha nem ad konkrét bónuszt, akkor töröljük?
 
@@ -225,18 +225,17 @@ Ha nem ad konkrét bónuszt, akkor töröljük?
 
 DE! Pl. védhető tábor építése esetén jó lehet.
 
-### Ütközés
+Itt van egy Ütközés jelenleg egy másik fortéllyal:
 
-Alakzatharc (2)  vs Taktika: xyz  fortélyok
+[Alakzatharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/alakzatharc.md) (2)  vs Taktika: xyz  fortélyok
 
 ---
 ## Legyenek olyan Primer fortélyok...
 
 amik nem harci vagy misztikusak?
 
-
 ---
-## KT, sebesülés rész
+## [KT](https://github.com/kaktusztea/km100/blob/master/md/060_01_eletero.md#k%C3%A1bulat-%C3%A9leter%C5%91-pont-kt), sebesülés rész
 
 [link](https://github.com/kaktusztea/km100/blob/master/md/060_01_eletero.md#val%C3%B3s-%C3%A9p-seb-elszenved%C3%A9se-k%C3%A1bulat-%C3%A9p-ut%C3%A1n)
 
@@ -257,7 +256,7 @@ Nem fejleszthető manőverek még kimaradtak. Ha megvannak a csoportok (valszeg 
 
 
 ---
-## Képzettségpróba
+## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
 
 21 fölé is tenni próbát??
 
@@ -272,7 +271,7 @@ FONTOS: EZT NAGYON fontoljuk meg. Az elv a Nehézségek belövésénél ez volt:
 Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás, szinte lehetetlen szint. Nincs hova fokozni.
 
 ---
-## Lánzsda, Lovas kopják harcértékei
+## [Lánzsda, Lovas kopják harcértékei](https://github.com/kaktusztea/km100/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
 
 → [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)\
 → [Lovas harc éles anyag](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohartol.md)\
@@ -290,7 +289,7 @@ Maradék hiányzó részt kidolgozni.
 
 
 ---
-## Aura/Pszí arkánum
+## [Aura/Pszí arkánum](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/aura_pszi.md)
 
 Átnevezni valami jobb névre
 - Aura/Pszí  == ??
@@ -303,14 +302,14 @@ Sors befolyásolás alá?
 
 
 ---
-## Arkánumok vs Tradíciók
+## [Arkánumok](https://github.com/kaktusztea/km100/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/km100/blob/master/md/050_tradiciok.md)
 
 Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 
 Az egyes halmazokra:formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
 
 ---
-## Méregkeverés
+## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md)
 
 [TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
 
