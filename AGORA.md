@@ -147,7 +147,8 @@ Miket?
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ???
 
-### [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
+---
+## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
 
 Mik legyenek?
 
