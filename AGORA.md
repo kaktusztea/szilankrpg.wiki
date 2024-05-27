@@ -214,7 +214,8 @@ Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja 
 ## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md)
 
 Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
-- melyik képzettséget mikor használjuk
+
+Melyik képzettséget mikor használjuk?
 
 ---
 ## [Taktika fortélyok](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/taktika_falanx.md)
