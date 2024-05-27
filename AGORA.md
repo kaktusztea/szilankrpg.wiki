@@ -335,6 +335,11 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 Jók az értékek a táblázatban?
 
 ---
+## Fegyverek
+
+Tőrkard és Rapír: ugyanaz? Jelenleg mindkettő van.
+
+---
 ## Zuhanás, megégés, zúzódásból adódó sebesülések
 
 Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
