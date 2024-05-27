@@ -3,13 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Elemi Mágia adaptálása Varázskerethez
-
-Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
-
-Félig megvan.
-
----
 ## Manőverek
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák:
@@ -20,6 +13,13 @@ Félig megvan.
 Manőverek anchor linkjeinek fixálása! Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
 
 (Belharcosok külön vannak)
+
+---
+## Elemi Mágia adaptálása Varázskerethez
+
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
+
+Félig megvan.
 
 ---
 ## Varázslások száma beír
