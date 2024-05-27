@@ -25,9 +25,6 @@
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
   - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
-- Képletek
-  - Sok beágyazott IF helyett `ISBLANK()` és `IFNA()`használata
-  - Fegyverek SP mezőjében a képlet egyszerűsítése
 - Belharc
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
