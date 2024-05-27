@@ -17,7 +17,8 @@ Félig megvan.
 → [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 → Az ingame segédletbe beírni őket
 
-Manőverek anchor linkjeinek fixálása!
+Manőverek anchor linkjeinek fixálása! Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
+
 (Belharcosok külön vannak)
 
 ---
