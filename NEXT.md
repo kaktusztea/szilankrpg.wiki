@@ -3,12 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## 010_karakteralkotas.md
-
-Befejezni a gyorstalpalót
-
-
----
 ## Képzettség template átalakítása
 
 - Követelmények
