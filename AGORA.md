@@ -369,8 +369,7 @@ Hogyan működjön, ha a csapat valamit közösen csinál? Pl. "group stealth"
 
 TODO: Nézni kell rá példákat más játékokból
 ---
-## Papi varázslatok - Domvik
-#Vitaindító
+## Papi varázslatok - Domvik @vitaindító
 
 - Az Egyetlen kutató szeme
 	- felméri a célpont alapvető értékeit: törvény, halál, élet, hűség, elkötelezettség, öncélúság, önzés
