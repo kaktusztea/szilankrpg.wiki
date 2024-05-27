@@ -14,7 +14,7 @@ Szerintem ez így elég egyszerű és jó. Ha mégse, akkor ezeket olvassátok e
 
 Ez lett a legkiemeltebb Szabad Háttér és a legspeciálisabb is. Mindenhonnan kilóg és "mindenhova" beleszámít.
 
-- skálázni kéne (most 3 fokú), miközben a többi Szabad Háttér mind 1 fokú.
+- ha skálázni akarnánk (pl 3 fokú) miközben a többi Szabad Háttér mind 1 fokú akkor kilóg
 - probléma-1: gyors tanulása nem realisztikus, 3. fok nehezen megmagyarázható fejlődés közben
   - viszont sokszor kell a magas fok mint követelmény.
   - vagy legyünk engedékenyebbek?
