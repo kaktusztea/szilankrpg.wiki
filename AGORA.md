@@ -30,18 +30,18 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 
 
 ---
-### Helyismeret full független legyen az SzP-től?
+### [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/helyismeret.md)
 
-Hm?
+Full független legyen az SzP-től?
 
-Helyismeret 3 szintje lehetne (by Márk)
+Három szintje lehetne (by Márk)
 1. Város
 2. Régió
 3. Ország
 
 
 ---
-## Szabad Hátterek
+## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
 
 A. Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér". Lásd: "Táp-kategóriák" fenn.
 
