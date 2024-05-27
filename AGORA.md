@@ -1,7 +1,7 @@
 # Agóra - átbeszélendők személyesen
 
 ---
-### [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
+## [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 A lenti infók fontos aspektusokat adnak, VISZONT azóta változás volt, bekerült egy változat a doksiba:
 ```
@@ -30,7 +30,7 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 
 
 ---
-### [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/helyismeret.md)
+## [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/helyismeret.md)
 
 Full független legyen az SzP-től?
 
