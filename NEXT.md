@@ -9,8 +9,6 @@
 
 A Manővereket az ingame segédletbe beírni
 
-Külső anchor linkek, mint pl. Harci Anatómia, stb. Backlink ellenőrzés.
-
 ---
 ## Belharci szituáció
 
