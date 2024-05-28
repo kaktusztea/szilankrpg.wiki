@@ -246,9 +246,10 @@ Márk szerint vannak ellentmondások és bonyolult.
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
 
 Jelenleg vannak
-- Belharcos (no MFP)
-- Nem fejleszthető (no MFP)
-- Fejleszthető (MFP költhető)
+- Általános
+- Belharcos
+
+[TODO/ISSUE Manőverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 
 ---
 ## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
