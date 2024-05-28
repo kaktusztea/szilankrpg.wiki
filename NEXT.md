@@ -12,6 +12,8 @@
 
 Manőverek anchor linkjeinek fixálása! Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
 
+Külső anchor linkek, mint pl. Harci Anatómia, stb. Backlink ellenőrzés.
+
 (Belharcosok külön vannak)
 
 ---
