@@ -5,16 +5,11 @@
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md)
 
-Átnézni őket, ami hiányos befejezni. Nyitott problémák:
+Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 
-→ [Link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
-→ Az ingame segédletbe beírni őket
-
-Manőverek anchor linkjeinek fixálása! Ha megvannak a csoportok (valszeg változtak az anchor linkek), adaptálni.
+A Manővereket az ingame segédletbe beírni
 
 Külső anchor linkek, mint pl. Harci Anatómia, stb. Backlink ellenőrzés.
-
-(Belharcosok külön vannak)
 
 ---
 ## Belharci szituáció
