@@ -17,6 +17,11 @@ Külső anchor linkek, mint pl. Harci Anatómia, stb. Backlink ellenőrzés.
 (Belharcosok külön vannak)
 
 ---
+## Belharci szituáció
+
+[Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
+
+---
 ## Elemi Mágia adaptálása Varázskerethez
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
@@ -32,11 +37,6 @@ Félig megvan.
 ## Mágia célzása
 
 → [befejezni, beírni](STUDY.magia.celzasa)
-
----
-## Belharci szituáció
-
-[Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
 
 ---
 ## Harci fortélyokon végigmenni
