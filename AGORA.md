@@ -323,6 +323,8 @@ Hogyan működjön, ha a csapat valamit közösen csinál? Pl. "group stealth"
 
 TODO: Nézni kell rá példákat más játékokból
 
+Bálint: legalacsonyabb Lopakodásra dobunk (a partiból).
+
 ---
 ## Papi varázslatok - Domvik @vitaindító
 
