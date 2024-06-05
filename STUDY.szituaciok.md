@@ -10,6 +10,13 @@ KÉ dobás, vagy Gyorsaságpróba?
 ⭕Kidolgozni.⭕
 
 ---
+### Térkép rajzolás
+
+Tudomány képzettség
+- Helyismeret - város követelmény
+- Térképészet SzH (nélküle a szokásos -3 bünti)
+
+---
 ### Rejtett dolgok keresése
 
 - Észlelés képzettség
