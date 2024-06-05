@@ -170,23 +170,6 @@ Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 
 Melyik képzettséget mikor használjuk?
 
----
-## [Taktika fortélyok](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/taktika_falanx.md)
-
-Ha nem ad konkrét bónuszt, akkor töröljük?
-
-"NJK Háttér" legyen. Legyen egy ilyen "pool", hogy "NJK Hátterek".
-
-DE! Pl. védhető tábor építése esetén jó lehet.
-
-Itt van egy Ütközés jelenleg egy másik fortéllyal:
-
-[Alakzatharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/alakzatharc.md) (2)  vs Taktika: xyz  fortélyok
-
----
-## Legyenek olyan Primer fortélyok...
-
-amik nem harci vagy misztikusak?
 
 ---
 ## [KT](https://github.com/kaktusztea/km100/blob/master/md/060_01_eletero.md#k%C3%A1bulat-%C3%A9leter%C5%91-pont-kt), sebesülés rész
