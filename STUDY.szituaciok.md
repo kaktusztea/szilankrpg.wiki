@@ -12,7 +12,7 @@ KÉ dobás, vagy Gyorsaságpróba?
 ---
 ### Térkép rajzolás
 
-Tudomány képzettség
+[Tudományok](kepzettsegek/tudomanyok.md) képzettség
 - Helyismeret - város követelmény
 - Térképészet SzH (nélküle a szokásos -3 bünti)
 
