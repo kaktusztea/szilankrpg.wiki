@@ -138,14 +138,6 @@ Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a T
 A spártaiak annyira "spártai" körülmények között készültek a háborúzásra, hogy amikor hadba vonultak nem vittek magukkal felszerelést, mert napogik nem kellett nekik enniük és simán a földön aludtak, csak a köpenyüket magukra terítve. Emiatt nagyon mobilak voltak, és nem kellettek melléjük logisztikai egységek. Inni a sáros pocsolyából ittak, ha kellett. Maga a fortély azt adná, hogy bárhol is alszik a karakter, az "full rest", és hetekig nincs levonás éhezés miatt (igen, hetekig, mert aki gyakran böjtöl, az simán bírja akár 30+ napig megerőltetés nélkül). Lehet több fokú is, bár nem tudom van-e annyira táp.
 
 ---
-## [Fárasztás taktika](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#f%C3%A1raszt%C3%A1s)
-
-- Lehessen Védekező Harcban csinálni?
-  - Egyre inkább hajlok rá, hogy ne.
-- Jelenleg: ⭕Előnyös helyzet szükséges (pengehossz különbség kisebb 0,5 pengénél)
-
-
----
 ## Faj: Dzsenn
 
 A "[Tradíció: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)" ne legyen kötelező CSAK ha tisztavérű dzsennt akarunk indítani.
