@@ -144,14 +144,6 @@ A spártaiak annyira "spártai" körülmények között készültek a háborúz�
   - Egyre inkább hajlok rá, hogy ne.
 - Jelenleg: ⭕Előnyös helyzet szükséges (pengehossz különbség kisebb 0,5 pengénél)
 
----
-## [Összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok)
-
-Jelenleg ennyi Összhang van össz. Legyen még, vagy szűnjenek meg?
-- Emberismeret - Nyomozás
-- Mászás - Akrobatika
-- Orvoslás - Méregkeverés
-- Vajákosság - Természetjárás
 
 ---
 ## Faj: Dzsenn
