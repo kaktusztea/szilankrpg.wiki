@@ -1,16 +1,15 @@
 ## Karakteralkotó ODS file
 
 - Manőver lista legördülőből
+  - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
+  - legördülőből: Képlet: RANGE függvény használata (max fok listához)
+  - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Varázslás KÉ külön
 - "Boncolás erre a fajra:"
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
-- Manőverek
-  - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
-  - legördülőből: Képlet: RANGE függvény használata (max fok listához)
-  - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - Belharc
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
