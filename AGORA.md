@@ -5,6 +5,22 @@
 
 Most 2 fokú. Legyen 1?
 
+## Szabad Háttér kiterjesztések
+
+Térképészet SzH kiterjeszti: Tudományok
+- Tudományok nélkül nem lehet Térképészni?
+- Lehet h ez OK, mert ez a térképrajzolás
+
+
+Stratégia SzH mit terjesszen még ki?
+- Történelemismeret
+- Tudományok
+
+---
+## Észlelés képzettség
+
+Keresés fortély nélkül hogy működjön?
+
 ---
 ## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md)
 
@@ -27,6 +43,20 @@ Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 
 - Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
 - 1 ingyenes csak a képzettség 3. szintjétől??
 - Ha 2 képzettség azonos SzH-t adhat, akkor az 1-1 ingyenesnek ugyanannak kelljen lennie (hm?)
+
+---
+## Fortély követelmény
+
+Hard követelmény: nem is dobhat.
+
+Legyen soft is? (-6)
+
+---
+## Dávid javaslat
+
+Akrobatika alapból legyen felvéve mindenkinek alacsony szinten
+
+Mászás alapból legyen felvéve mindenkinek alacsony szinten
 
 ---
 ## Táp kategóriák
@@ -122,6 +152,10 @@ Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja 
 Jelenleg vannak
 - Általános
 - Belharcos
+
+Erő különbség
+- Belharcos manőverek: emberméret diff számítson (Erő diff?)
+- Terelés manőver: emberméret diff számítson (Erő diff?)
 
 [TODO/ISSUE Manőverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 
