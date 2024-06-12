@@ -21,7 +21,7 @@ Most 2 fokú. Legyen 1?
 Keresés fortély nélkül hogy működjön?
 
 ---
-## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md)
+## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
 
 Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 
