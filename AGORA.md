@@ -1,23 +1,22 @@
 # Agóra - átbeszélendők személyesen
 
-
 ## [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
 
 Most 2 fokú. Legyen 1?
 
+---
 ## Szabad Háttér kiterjesztések
 
-Térképészet SzH kiterjeszti: Tudományok
+[Térképészet](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/terkepeszet.md) SzH kiterjeszti: Tudományok
 - Tudományok nélkül nem lehet Térképészni?
 - Lehet h ez OK, mert ez a térképrajzolás
 
-
-Stratégia SzH mit terjesszen még ki?
+[Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
 - Történelemismeret
 - Tudományok
 
 ---
-## Észlelés képzettség
+## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md) képzettség
 
 Keresés fortély nélkül hogy működjön?
 
