@@ -68,14 +68,6 @@ Példa:
 
 Ötlet irányelv: Primer képzettséget csak Fortély terjeszthessen ki, Szekundert Csak Szabad Háttér? Ez elég "merev" modell mondjuk.
 
-
----
-## [Hamisítás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hamisitas.md)
-- jelenleg fortély - szerintem maradjon is 1 fokú fortély
-- vagy SzH?
-- Kiterjeszti: Képzőművészet
-
-
 ---
 ##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/helyismeret.md) Szabad Háttér miket terjeszt ki?
 
@@ -116,7 +108,7 @@ Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot sz�
 
 Kapcsolatuk, határvonal köztük.
 
-Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek.
+Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek. Nem biztos h ez jó.
 
 ---
 ## Spártai fortély
