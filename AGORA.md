@@ -13,23 +13,9 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 ---
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
 
-A. Meg kéne találni a "választóvonalat", hogy mikor legyen valami fortély és mikor "Szabad Háttér". Lásd: "Táp-kategóriák" fenn.
-
-B. Mi legyen a képzettségpróbánál, ha nincs meg a kapcsolódó, szükséges Szabad Háttér?
-- `+3` bünti a képzettségpróba nehézségére? Az az "1 ugrásnyi".
-- ahol **Kultúrkör** követelmény van, ami viszont `3 fokú`, ott mi legyen?
-  - van, ahol **Kultúrkör** `1.fok` kell, van, ahol `2.fok`, vagy `3.fok`? A bünti hogy legyen?
-- Honnan tudjuk h egy képz. hasznalatakor nem épp egy SZH kellene?
-
-C. Terv: Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.⭕
+Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.
 - van, ahol ez OK, van, ahol nem
-- Hogy ne "csontozzuk ki" a képzettségeket? Kell egy "mag", ami a nagy része és a Szabad Hátterek csak kiterjesztik.
-- Például a Műveltség képzettség "magja" mi legyen? Most teljesen szétdaraboltuk Szabad Hátterekre. Vagy ez jó így?
-
-D. Jelenleg nagyon kiegyenlítetlen, túlsúlyosan humán ismeretek széles kiterjesztését végzi.
-- legyenek másfélék is? Harci, mágikus? (ne)
-- Kéne egy keret, elv, hogy mire/mikre terjedjenek ki
-- Primer és Szekunder képzettségeknek is lehessenek Szabad Hátterei?
+- Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
 
 ---
 ## Táp kategóriák
