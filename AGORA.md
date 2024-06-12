@@ -42,7 +42,7 @@ Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 
 - Ha 2 képzettség azonos SzH-t adhat, akkor az 1-1 ingyenesnek ugyanannak kelljen lennie (hm?)
 
 ---
-## Fortély követelmény
+## [Képzettség Fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
 
 Hard követelmény: nem is dobhat.
 
