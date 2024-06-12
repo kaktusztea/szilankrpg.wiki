@@ -27,6 +27,10 @@ Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 
 Melyik képzettséget mikor használjuk?
 
+---
+## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
+
+Mik legyenek?
 
 ---
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
@@ -111,11 +115,6 @@ Miket?
 ## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
-
----
-## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
-
-Mik legyenek?
 
 ---
 ## Történelemismeret és Tudományok
