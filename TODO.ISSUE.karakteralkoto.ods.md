@@ -1,5 +1,6 @@
 ## Karakteralkotó ODS file
 
+- Leíró Hátterek táblázat beillesztése. A Karakteralkotóban a listák benne vannak, de nem lehet választani. A tartalék táblázatok kárára mehet.
 - Manőver lista legördülőből
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
