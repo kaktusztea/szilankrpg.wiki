@@ -1,5 +1,17 @@
 # Agóra - átbeszélendők személyesen
 
+
+## [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
+
+Most 2 fokú. Legyen 1?
+
+---
+## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md)
+
+Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
+
+Melyik képzettséget mikor használjuk?
+
 ---
 ## [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
@@ -7,15 +19,14 @@
 
 A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
-
----
-
 ---
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
 
 Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.
 - van, ahol ez OK, van, ahol nem
 - Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
+- 1 ingyenes csak a képzettség 3. szintjétől??
+- Ha 2 képzettség azonos SzH-t adhat, akkor az 1-1 ingyenesnek ugyanannak kelljen lennie (hm?)
 
 ---
 ## Táp kategóriák
@@ -38,16 +49,16 @@ Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket
 Kérdés:
 - a Próbára-tehető és Nem-próbás kategóriák elemei egymáshoz hogyan viszonyulnak? Van köztük táp-hierarchia összefüggés?
 - a KP igényt is nézzük!
-  - 15 KP:
+  - 6 KP:
     - `1.fokú` fortély
     - Képzettség:`3.szint`
-  - 30 KP:
+  - 12 KP:
     - `2.fokú` fortély
     - Képzettség:`5.szint`
-  - 45 KP:
+  - 18 KP:
     - `3.fokú` fortély
     - Képzettség:`6.szint`
-  - 60 KP:
+  - 24 KP:
     - `4.fokú` fortély
     - Képzettség:`7.szint`
 
@@ -76,32 +87,12 @@ Miket?
 ---
 ## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
 - Valami rendes név kéne neki
-- Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ???
+- Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
 
 ---
 ## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
 
 Mik legyenek?
-
-
----
-## [HM javaslat - by Márk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#hm-n%C3%B6vel%C3%A9s-pool-alternat%C3%ADva-by-m%C3%A1rk)
-
-**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege (Mf is!!)  `x 3` 
-
-Így meg túl magas.
-
-A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol a `3.szint` a `0` pont.
-
-B.) minden pont számítson: egyszerűbb sokkal
-
-Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
-- Eddigi max: 60 HM
-- Felvett: 25 HM
-- Márk HM max: 23
-
-Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
-
 
 ---
 ## Történelemismeret és Tudományok
@@ -126,21 +117,6 @@ A "[Tradíció: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_0
 Ugyanannyiba kerül, mint a Magasmágia Tradíció és közben ugyanazt megadja + pszíből varázslást.
 
 ---
-## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md)
-
-Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
-
-Melyik képzettséget mikor használjuk?
-
-
----
-## [KT](https://github.com/kaktusztea/km100/blob/master/md/060_01_eletero.md#k%C3%A1bulat-%C3%A9leter%C5%91-pont-kt), sebesülés rész
-
-[link](https://github.com/kaktusztea/km100/blob/master/md/060_01_eletero.md#val%C3%B3s-%C3%A9p-seb-elszenved%C3%A9se-k%C3%A1bulat-%C3%A9p-ut%C3%A1n)
-
-Márk szerint vannak ellentmondások és bonyolult.
-
----
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
 
 Jelenleg vannak
@@ -163,6 +139,24 @@ Méregkeverésnél is van 30-ig.
 FONTOS: EZT NAGYON fontoljuk meg. Az elv a Nehézségek belövésénél ez volt: 15(max képzettség) +5 (alap max Tulajdonság) értékekkel rendelkező karakter 1-es k10 dobással, tehát BIZTOS TUDÁSBÓL pont meg tudja csinálni a legdurvább próbát. ha e fölé megyünk, az boríthatja ezt a belőtt skálát.
 
 Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás, szinte lehetetlen szint. Nincs hova fokozni.
+
+---
+## [HM javaslat - by Márk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#hm-n%C3%B6vel%C3%A9s-pool-alternat%C3%ADva-by-m%C3%A1rk)
+
+**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege (Mf is!!)  `x 3` 
+
+Így meg túl magas.
+
+A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol a `3.szint` a `0` pont.
+
+B.) minden pont számítson: egyszerűbb sokkal
+
+Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
+- Eddigi max: 60 HM
+- Felvett: 25 HM
+- Márk HM max: 23
+
+Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
 
 ---
 ## [Lánzsda, Lovas kopják harcértékei](https://github.com/kaktusztea/km100/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
