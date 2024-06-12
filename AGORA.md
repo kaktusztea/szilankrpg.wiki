@@ -182,6 +182,12 @@ Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot sz�
 A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
 ---
+## Tőrkard és Rapír
+
+Ugyanaz? Jelenleg mindkettő van.
+
+
+---
 ## [Lánzsda, Lovas kopják harcértékei](https://github.com/kaktusztea/km100/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
 
 → [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)\
@@ -249,11 +255,6 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 ### [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 Jók az értékek a táblázatban?
-
----
-## Fegyverek
-
-Tőrkard és Rapír: ugyanaz? Jelenleg mindkettő van.
 
 ---
 ## Zuhanás, megégés, zúzódásból adódó sebesülések
