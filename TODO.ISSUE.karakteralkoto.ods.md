@@ -1,6 +1,5 @@
 ## Karakteralkotó ODS file
 
-- Leíró Hátterek táblázat beillesztése. A Karakteralkotóban a listák benne vannak, de nem lehet választani. A tartalék táblázatok kárára mehet.
 - Misztikus fortélyok legördülőbe (belső, külső síkok többszörösen)
 - Manőver lista legördülőből
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
