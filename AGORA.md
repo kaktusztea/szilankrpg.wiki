@@ -124,11 +124,6 @@ Kapcsolatuk, határvonal köztük.
 Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek. Nem biztos h ez jó.
 
 ---
-## Spártai fortély
-
-A spártaiak annyira "spártai" körülmények között készültek a háborúzásra, hogy amikor hadba vonultak nem vittek magukkal felszerelést, mert napogik nem kellett nekik enniük és simán a földön aludtak, csak a köpenyüket magukra terítve. Emiatt nagyon mobilak voltak, és nem kellettek melléjük logisztikai egységek. Inni a sáros pocsolyából ittak, ha kellett. Maga a fortély azt adná, hogy bárhol is alszik a karakter, az "full rest", és hetekig nincs levonás éhezés miatt (igen, hetekig, mert aki gyakran böjtöl, az simán bírja akár 30+ napig megerőltetés nélkül). Lehet több fokú is, bár nem tudom van-e annyira táp.
-
----
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
 
 Jelenleg vannak
