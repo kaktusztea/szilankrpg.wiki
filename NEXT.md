@@ -15,21 +15,23 @@ A Manővereket az ingame segédletbe beírni
 [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
 
 ---
-## Elemi Mágia adaptálása Varázskerethez
+## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
 
-Hogy legyen egy példa Arkánum, amivel tudunk tesztelni.
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan.
 
 Félig megvan.
+
+Rendesen átformázni.
 
 ---
 ## Varázslások száma beír
 
-→ [Link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
+→ [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
 ---
-## Mágia célzása
+## [Mágia célzása](STUDY.magia.celzasa)
 
-→ [befejezni, beírni](STUDY.magia.celzasa)
+Bbefejezni, beírni.
 
 ---
 ## Harci fortélyokon végigmenni
