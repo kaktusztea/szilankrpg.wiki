@@ -14,11 +14,10 @@ Annyi van, ahány mágiaiskola.
 
 Minden szféra alá 2 mágiaiskola tartozik.
 
-### Mágia szféra
-- Mana
-  - [Metamágia](./STUDY.magia.metamagia)
-- Aura
-  - Pszí
+### Belső szféra
+
+- Aura arkánum (Aurafejlesztés képzettség): tradíció nélkül is felvehető
+- Pszí arkánum (Pszi iskola képzettség)tradíció nélkül is felvehető
 
 
 ### Anyag szféra
@@ -92,12 +91,13 @@ Minden szféra alá 2 mágiaiskola tartozik.
 - Érzékelés: jövendőmondás / múltbatekintés
 - Befolyásolás: Lélekmágia (véletlenmágia) (CX)
 
-###  Titkos Szféra
+###  Mágia Szféra
 
-Ez a teremtés szférája. Csak az istenek rendelkeznek vele.
-
-- Élet Princípiumának a megteremtése
-- Lélekcsíra megteremtése
+- Mana
+  - [Metamágia](./STUDY.magia.metamagia)
+- Teremtés arkánum: Ez a teremtés titkos szférája. Csak az istenek rendelkeznek vele.
+  - Élet Princípiumának a megteremtése
+  - Lélekcsíra megteremtése
 
 <br />
 
