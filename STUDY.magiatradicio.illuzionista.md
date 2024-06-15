@@ -1,4 +1,4 @@
-## Illúzionista
+## Illuzionista
 
 ### Arkánumai
 
