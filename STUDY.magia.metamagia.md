@@ -82,16 +82,16 @@ Ha a varázsláshoz szükséges komponens hiányzik
 - beszéd
 - fizikai kellék
 
-| Leírás                                          | **Hatás**             |
-|:----------------------------------------------- |:--------------------- |
-| 1 db komponens hiánya                             | +3 szint nehézség     |
+| Leírás                                          | **Hatás**              |
+|:----------------------------------------------- |:---------------------- |
+| 1 db komponens hiánya                             | +3 szint Komplexitás |
 
 ---
 ### Varázslási komponens túltelítése
 
-| Leírás                                          | **Hatás**             |
-|:----------------------------------------------- |:--------------------- |
-| Üvöltve varázsol, mániákus mutogatás            | -(1-3) szint nehézség |
+| Leírás                                          | **Hatás**                |
+|:----------------------------------------------- |:------------------------ |
+| Üvöltve varázsol, mániákus mutogatás            | -(1-3) szint Komplexitás |
 
 
 ---
