@@ -14,7 +14,7 @@ Annyi van, ahány mágiaiskola.
 
 Minden szféra alá 2 mágiaiskola tartozik.
 
-### Belső szféra
+### Belső szféra: most nincs olyan isten, amelynek ez a Szférája megvan
 
 - Aura arkánum (Aurafejlesztés képzettség): tradíció nélkül is felvehető
 - Pszí arkánum (Pszi iskola képzettség)tradíció nélkül is felvehető
