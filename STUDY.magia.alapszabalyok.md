@@ -2,7 +2,7 @@
 
 ### Varázslások száma
 
-→ Az [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/063_03_tamadasok_szama__akcio__mozgas.md) nagy része megvan, itt a bizonytalan részek kitárgyalását végezzük.
+→ Az [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/063_02_tamadasok_szama__akcio__mozgas.md) nagy része megvan, itt a bizonytalan részek kitárgyalását végezzük.
 
 Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
 - "Sebesség-bünti": +X   VAGY
