@@ -11,19 +11,35 @@ Miben térjenek el?
 - ⭕?
 
 ---
-## Magasmágia-iskolák
-
-- [Metamágia](./STUDY.magia.metamagia)
+## Magasmágia arkánumok
+- (([Metamágia](./STUDY.magia.metamagia)))
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
 - Természetes anyagok mágiája
+  - Ideamágia
 - Asztrálmágia
 - Mentálmágia
-- Ideamágia
-- Fénymágia
-- Csendmágia
 - Időmágia
 - Térmágia
-- Nekromancia
+- Illúziók
+  - Fénymágia
+  - Csendmágia
+- Belső síkok lényeinek idézése
+  - könnyebben tud idézni kísértetet, de nem tudja az életerejét manipulálni
+- Külső síkok lényeinek idézése 
+  - elementálok (tűzet nehezebben, mint egy tűzvarázsló)
+  - kísértetek
+  - !!NE: természeti szellemeket: NE!!
+- Külső síkok lényeinek idézése
+  - Demonológia
+  - Dzsinnek
+  - [Szeráfok, szerafisták](https://github.com/kaktusztea/km100/wiki/RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
+  - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
+    - nagyon nehéz
+- Sors Érzékelés
+- Sors Befolyásolás
+
+
+## Módszerek
 - Drágakőmágia
 - Rúnamágia (?)
 - ⭕Idézés (szellemek) (Codexből)
