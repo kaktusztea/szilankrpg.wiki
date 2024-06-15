@@ -71,14 +71,15 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - Lelki szenvedés enyhítése
   - Rontáslevétel
   - Termékenységi Mágia
-- Nekromancia
-  - rontás (betegség) is ide tartozik
+- Rontások
+  - betegség is ide tartozik
 
 ### Idézés szféra
 - Belső síkok lényeinek idézése
   - elementálok
   - ember lelkek / lelkekbol lehasadt szellemek
   - természeti szellemek
+  - Nekromancia
 - Külső síkok lényeinek idézése
   - Demonológia
   - Theurgia
