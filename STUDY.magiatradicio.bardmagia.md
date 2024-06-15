@@ -13,7 +13,8 @@ Követelmény:
 - Asztrálmágia
 - Mentálmágia
 - Sors Érzékelés
-
+- Elemi mégia
+  - Fókuszált fény: ez az 1 formula van benne.
 
 
 ## Bárd varázslatok táblázat
