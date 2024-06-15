@@ -11,6 +11,7 @@ Követelmény:
 
 - Illúziók
 - Asztrálmágia
+- MEntálmágia
 - Sors Érzékelés
 
 
