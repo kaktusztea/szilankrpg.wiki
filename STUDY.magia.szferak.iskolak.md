@@ -90,8 +90,8 @@ Minden szféra alá 2 mágiaiskola tartozik.
 
 
 ### Sors szféra
-- Érzékelés: jövendőmondás / múltbatekintés
-- Befolyásolás: Lélekmágia (véletlenmágia) (CX)
+- Sors Érzékelés: jövendőmondás / múltbatekintés
+- Sors Befolyásolás: Lélekmágia (véletlenmágia) (CX)
 
 ###  Mágia Szféra
 
