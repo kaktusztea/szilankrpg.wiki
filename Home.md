@@ -54,6 +54,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Mágia Tradíció - Bárdmágia](STUDY.magiatradicio.bardmagia)
 - [Mágia Tradíció - Illúzionista](STUDY.magiatradicio.illuzionista)
 - [Mágia Tradíció - Természeti mágia](STUDY.magiatradicio.termeszeti)
+- [Mágia Tradíció - Drágakőmágia](STUDY.magiatradicio.dragakomagia)
 - [Mágia Tradíció - Sámánmágia](STUDY.magiatradicio.samanmagia)
 - [Mágia Tradíció - Ork énekmondói](STUDY.magiatradicio.ork.enekmondo)
 - [Mágia Tradíció - Rituális](STUDY.magiatradicio.ritualis)
