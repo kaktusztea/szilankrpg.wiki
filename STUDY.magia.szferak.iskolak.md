@@ -112,6 +112,7 @@ A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 - [fókuszok, emitterek](RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
 - dalmágia
 - drágakőmágia
+- bájitalok
 - litánia, rituálé
 - rituális/tánc mágia
 - ceremoniális mágiák
