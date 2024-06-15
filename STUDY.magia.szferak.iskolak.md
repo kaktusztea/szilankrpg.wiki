@@ -73,7 +73,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - Termékenységi Mágia
 - Rontások
   - betegség is ide tartozik
-  - életerő szívása
+  - életerő szívása és átadása (holtnak és élőnek is)
 
 ### Idézés szféra
 - Belső síkok lényeinek idézése
