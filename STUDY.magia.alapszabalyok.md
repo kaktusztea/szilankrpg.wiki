@@ -154,7 +154,7 @@ A mágia időtartamának kitolása a mágia Erősségét növeli.
 
 🚧Előnye: így nem lehet például egy 15. szintűre Erősített tűzvihart sokáig kitartani.🚧
 
-🚧⭕Probléma: az 5. szintű (Erősségű) tűzvihar időben (+1 perc: +3 szint) kitolva 5+3=8. szintű (Erősségű) lesz. Biztos jó ez? Igazából ez egy 5. Erősségű mágia, csak ki lett tolva a hatóideje ⭕🚧
+🚧⭕Probléma: az 5. szintű (Erősségű) tűzvihar időben (+1 perc: +3 szint) kitolva 5+3=8. szintű (Erősségű) lesz. Biztos jó ez? Igazából ez egy 5. Erősségű mágia, csak ki lett tolva a hatóideje. Mire vonatkozzon a Destruálás nehézsége? ⭕🚧
 
 ⭕A Mágia időtartam kitolás nem csak Erősség növeléssel lehet hanem páldául egy külső ereklyével, ami időmágikus.⭕
 
