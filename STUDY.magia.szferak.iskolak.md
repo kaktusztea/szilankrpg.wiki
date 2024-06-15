@@ -107,21 +107,20 @@ Minden szféra alá 2 mágiaiskola tartozik.
 
 A Tradíció adja meg, hogy ezekből melyeket ismer a karakter.
 
-- formázás
-- megkötés / ⭕titkos alkímia? (CX)⭕
-- [fókuszok, emitterek](RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
-- dalmágia
-- drágakőmágia
-- bájitalok
-- litánia, rituálé
-- rituális/tánc mágia
-- ceremoniális mágiák
-- jelmágia/rúnamágia
-- bábúmágia
-- maszkmágia
-- gyertyamágia
-- áldás
-- átokmágia
+- formázás: magas, 
+- megkötés / ⭕titkos alkímia? (CX)⭕: magas
+- [fókuszok, emitterek](RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek): magas, papi, illuzionista
+- dalmágia: bárd
+- bájitalok: vulgár, pap
+- litánia, rituálé: pap
+- rituális/tánc mágia: vulgár, pap, bárd, természeti, sámán, rituális
+- ceremoniális mágiák: pap, természeti, sámán
+- jelmágia/rúnamágia: magas
+- bábúmágia: vulgár, sámán, rituális
+- maszkmágia: vulgár, sámán, 
+- gyertyamágia: vulgár,
+- áldás: pap, természeti, rituális, 
+- átokmágia: vulgár, pap
 
 
 <br />
