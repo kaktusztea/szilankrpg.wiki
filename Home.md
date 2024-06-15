@@ -52,6 +52,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Mágia Tradíció - Vulgármágia](STUDY.magiatradicio.vulgarmagia)
 - [Mágia Tradíció - Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 - [Mágia Tradíció - Bárdmágia](STUDY.magiatradicio.bardmagia)
+- [Mágia Tradíció - Illúzionista](STUDY.magiatradicio.illuzionista)
 - [Mágia Tradíció - Természeti mágia](STUDY.magiatradicio.termeszeti)
 - [Mágia Tradíció - Sámánmágia](STUDY.magiatradicio.samanmagia)
 - [Mágia Tradíció - Ork énekmondói](STUDY.magiatradicio.ork.enekmondo)
