@@ -89,7 +89,8 @@ Actions - markdown linter csere újra
   - Követelmények (legyenek Tulajdonságok és enyhék)
   - Biztos tudás
   - Próbák
-  - Bónusz hátterek
+  - Szabad hátterek (mint kiterjesztés)
+  - Fortélyok (mint kiterjesztés és mint bónusz)
 - `2.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
   - [STUDY: Fortélyok táp-kategóriái](STUDY.Fortelyok.Tap.kategoriai) meghatározása
