@@ -120,6 +120,8 @@ A manafókuszba húzott mágikus energia nagyságát adja meg az Erősség ért�
 
 Az Erősségnek nincs köze a formulák komplexitásához. Lehet egy gyenge (alacsony Erősség), de szofisztikált (magas komplexitású) varázslat is. Az egyes formuláknak **nincs alap Erősségük**, amit növelnie kéne a mágiatudónak. A varázslatban minden mozaiknak/formulának saját Erőssége van és a mágia létrehozója dönti el, hogy ezek mekkora szintűek legyenek. Az **Erősség** növelésének nem csak romboló varázslatoknál van értelme, pédául ha egy mentálvarázslatot jól felerősítek, nehezebb lesz azt destruálni és a természetes lebomlása is tovább tart.
 
+Az Erősséget a kiszámolt Erősségen felül önkényesen is tovább erősítheti a varázsló a változtató/romboló erőt nem növelve - pusztán a mágia későbbi nehezebb destruálása végett. Ezt hívjuk "**Megerősítés**nek".
+
 Amennyiben a játékos nem adja meg az Erősséget, akkor az egyes mozaikok automatikusan
 - ⭕a. 1-es Erősségüek lesznek
 VAGY
