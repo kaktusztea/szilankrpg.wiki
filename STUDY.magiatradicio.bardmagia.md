@@ -1,7 +1,4 @@
-Bármágia tradíció.
-
-> 🚧ALPHA DRAFT🚧
-
+## Bármágia Tradíció
 
 
 Követelmény: 
