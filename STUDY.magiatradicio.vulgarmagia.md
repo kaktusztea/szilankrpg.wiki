@@ -1,32 +1,31 @@
-🚧ALPHA DRAFT🚧
-
-Tradíció (50 KP)
+## Vulgármágia
 
 Ide tartoznak a **Boszorkány** és **Boszorkánymesteri** mágiák.
 
 Legyenek jó-boszorkányok, javasasszonyok is.
 
-## Vulármágia-iskolák
 
-Ezek csak nyers ötletek, nincsenek beillesztve még a Mágiarendszer keretbe.
 
-- [Árnyékmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/arnyekmagia.md)
-- [Méregmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/meregmagia.md)
-- [Méregmágia szemita](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/meregmagia.szemita.md)
-- [Nekromancia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/nekromancia.md)
-- [Villámmágia](https://github.com/kaktusztea/km100/blob/master/md/magia.vulgar/villammagia.md)
-- Asztrálmágia
-- Mentálmágia
-- Termékenységi mágia
-- Rontások+Átkok
-- Betegségmágia: Fogfájás, Szag manipuláló varázslatok (szag leplezés, változtatás, máshova helyezés)
-- Szexuálmágia (bájolások is)
-- Tűzmágia
-- Gyertyamágia
-- Bábúmágia
-- Rituálék
-- ⭕Bájitalok (???)
-- ⭕Ceremoniális mágiák (???)
+## Vulármágia arkánumok
 
----
-
+- [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
+- Természetes anyagok mágiája
+  - Méregmágia
+  - Anyagpusztítás, stb...
+- Asztrál
+- Mentál
+- Természeti jelenségek
+  - Villámmágia
+  - Időjárásbefolyásolás
+- Időmágia ??
+- Térmágia
+- Rontások
+- Belső síkok lényeinek idézése 
+  - Nekromancia
+    - Alapból nehezebben idéz evilági halott szellemeket (kísértet), alacsonyabb ÉP-je lesz
+    - Viszont tud bele életerőt pakolni
+  - Demonológia?
+- Külső síkok lényeinek idézése 
+  - Demonológia
+- Sors Érzékelés
+- Sors befolyásolás
