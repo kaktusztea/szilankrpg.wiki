@@ -17,11 +17,11 @@ A Manővereket az ingame segédletbe beírni
 ---
 ## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
 
-Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan.
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
 
-Félig megvan.
-
-Rendesen átformázni.
+Őselem idézése - Komplexitás
+- lövedék gyorsításokat enyhíteni (3-6-9... helyett 2-4-6...).
+- Áttenni a mágikus célzás alá?
 
 ---
 ## Varázslások száma beír
