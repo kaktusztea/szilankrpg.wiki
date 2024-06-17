@@ -129,7 +129,8 @@ xyz
 ---
 ### Destrukció
 
-xyz
+Destruálás 2x olyan nehezebb, mint létrehozni (Erősség).
+
 
 ---
 ### Hamis leplezés
