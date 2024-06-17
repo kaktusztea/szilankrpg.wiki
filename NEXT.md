@@ -8,6 +8,11 @@
 Más ikont mint a sima mágia ikon. Most ott van egy fortély gömb is.
 
 ---
+## Fortélyok
+
+Formázás: táblázat megszűntetése, tördelés rövid sorokba
+
+---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md)
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
