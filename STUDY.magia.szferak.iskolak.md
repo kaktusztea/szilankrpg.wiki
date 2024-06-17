@@ -4,6 +4,9 @@ Minden tradíció alá 2 lista kell:
 - milyen iskolák részhalmazai tartoznak alá
 - milyen módszereket tud használni
 
+Tradíciónként lesznek csoportosítva a varázslatok
+- Alatta Formulánként le lesz írva, hogy az adott formula melyik Arkánum alá tartozik.
+
 ---
 ## Ősi nyelvek
 
