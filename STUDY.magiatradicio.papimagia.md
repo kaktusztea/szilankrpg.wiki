@@ -2,18 +2,14 @@
 
 ## **Papi szférák**
 
-Átfogó képzettségek. Témában összetartozó varázslatok gyűjtőcsoportjai. Gyakorlatilag a mágiaiskoláknak feleltethetőek meg.
+A papok teljes Szférákat kapnak meg (amelyek technikailag 2 Arkánumot tartalmaznak).
 
-- [Áldás szféra](STUDY.papimagia.szfera.aldas)
-- Átok szféra
-- [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
-- Rontás szféra: a betegségek létrehozását fedi. A Gyógyítás "párja".
-- Idézés szféra
-- Űzés szféra (⭕Attila szerint mehetne egybe az Idézés és Űzés⭕)
-- Lelki utak szféra (mentál, asztrál, Antyss)
-- [Érzékelés szféra](STUDY.papimagia.szfera.erzekeles)
-- Természet szféra
-- ⭕TODO⭕
+
+## Pap túlvilági lények űzése
+
+- komplexitás próba
+- ellenpróba Erősség ellen
+
 
 ---
 ## Általánosságok, TODO
