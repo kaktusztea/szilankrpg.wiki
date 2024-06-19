@@ -10,17 +10,6 @@ KÉ dobás, vagy Gyorsaságpróba?
 ⭕Kidolgozni.⭕
 
 ---
-## Rejtett dolgok keresése
-
-- Észlelés képzettség
-- Bónuszt ad: Keresés fortély
-
-## Nyomok keresése iratokban
-
-- Nyomozás képzettség
-- Bónuszt ad: Keresés fortély
-
----
 ## Ajtóstul nekirontani az ajtónyitó embernek
 
 Ez milyen szitu?
