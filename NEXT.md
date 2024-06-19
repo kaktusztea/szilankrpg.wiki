@@ -3,14 +3,11 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Varázslási Módszerekre
-
-Más ikont mint a sima mágia ikon. Most ott van egy fortély gömb is.
-
----
 ## Fortélyok
 
-Formázás: táblázat megszűntetése, tördelés rövid sorokba
+Formázás: táblázat megszűntetése, tördelés rövid sorokba.
+
+Teszt: Kétkezes harc fortéllyal - az talán a legzsúfoltabb.
 
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md)
