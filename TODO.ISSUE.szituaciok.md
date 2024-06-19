@@ -29,6 +29,10 @@ Hogy megy a KÉ?
 - Mi az alapeset?? Azaz mikor dobnak ellenpróbát a felek módosító nélkül?
   (Fényes nappal, vagy szürkületben? Tömegben, vagy kihalt utcán? Recsegő avaron, vagy sima talajon?)
 
+---
+## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
+
+Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa leírást.
 
 ---
 ---
