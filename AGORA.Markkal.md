@@ -1,4 +1,4 @@
-## Felvetéseim 2. alkalomra
+# AGÓRA Márkkal - 2. alkalomra
 
 ## 1️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
 
@@ -49,14 +49,14 @@ Most a max Varázskeret: 51 (21 + 15 + 15)
 
 
 ---
-### 3️⃣ Arkánum képzettségpróba
+## 3️⃣ Arkánum képzettségpróba
 
 - Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
 - Lehet, hogy az Erősség és Komplexitás közül a magasabbra kelljen csak próbát dobni?
 
 
 ---
-### 4️⃣ Orvoslás == Gyógyítás Arkánum
+## 4️⃣ Orvoslás == Gyógyítás Arkánum
 
 Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
 Ugyanaz, ami most az Orvoslás, csak besoroljuk a széférák alá.
