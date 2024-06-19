@@ -5,6 +5,12 @@
 Most 2 fokú. Legyen 1?
 
 ---
+## Milyen játékstílust akarunk?
+
+- [A Quick Primer for Old School Gaming](https://drive.proton.me/urls/S9ZWHND2S4#jZ2jr5xLo9nZ)
+- Saját vélemény: játékos központú, DE a játékosnak a karakter értékeinek megfelelően kell játszania.
+
+---
 ## Szabad Háttér kiterjesztések
 
 [Térképészet](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/terkepeszet.md) SzH kiterjeszti: Tudományok
