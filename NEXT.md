@@ -38,7 +38,7 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 ---
 ## [Mágia célzása](STUDY.magia.celzasa)
 
-Bbefejezni, beírni.
+Befejezni, beírni.
 
 ---
 ## Harci fortélyokon végigmenni
