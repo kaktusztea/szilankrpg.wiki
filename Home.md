@@ -1,6 +1,6 @@
 # km100 work
 
-→ [NEXT](NEXT) • [AGÓRA](AGORA) • [LATER](LATER) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC)
+→ [NEXT](NEXT) • [AGÓRA](AGORA) • [AGÓRA Márkkal](AGORA.Markkal) • [LATER](LATER) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC)
 
 → [Fejlesztési irányelvek](Fejlesztesi-iranyelvek) • [Software tervek](Software)
 
