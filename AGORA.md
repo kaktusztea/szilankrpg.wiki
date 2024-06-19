@@ -9,7 +9,7 @@ Most 2 fokú. Legyen 1?
 
 [Térképészet](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/terkepeszet.md) SzH kiterjeszti: Tudományok
 - Tudományok nélkül nem lehet Térképészni?
-- Lehet h ez OK, mert ez a térképrajzolás
+- Lehet h ez OK, mert ez a térkép készítés
 
 [Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
 - Történelemismeret
@@ -47,13 +47,6 @@ Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 
 Hard követelmény: nem is dobhat.
 
 Legyen soft is? (-6)
-
----
-## Dávid javaslat
-
-Akrobatika alapból legyen felvéve mindenkinek alacsony szinten
-
-Mászás alapból legyen felvéve mindenkinek alacsony szinten
 
 ---
 ## Táp kategóriák
