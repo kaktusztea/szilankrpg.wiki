@@ -42,11 +42,6 @@ A Tradíciókhoz rendeljük őket, vagy az Arkánumokhoz?
 ---
 # ISSUE
 
-## Misztikus fortélyok
-
-[Felülvizsgálni majd](https://github.com/kaktusztea/km100/blob/master/md/035_misztikus_magia_fortelyok.md) ha a mágiával foglalkozunk.
-
----
 ## Kínokozás fortély
 
 Ellenfeled 🔵**Fájdalomtűrés** célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
