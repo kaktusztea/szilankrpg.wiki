@@ -53,14 +53,14 @@ Gyakori eset, hogy a karaktert át akarják verni. Lehet, hogy ezzel még a ját
 ---
 ### „Mit tudok/tudhatok róla?”
 
-Gyakori kérdés a fenti akár emberre, akár szervezetre – és még sorolhatnánk, mire – vonatkoztatva. A fenti probléma szorosan kapcsolódik több értékhez, illetve az karakter eddigi történetéhez, ezért kockadobással nem meghatározható. Ilyenkor a KM megnézi, mennyi a karakter kapcsolódó **Helyismeret** képzettsége, valamint figyelembe veszi a karakterrel idáig történt eseményeket, azaz: volt -e kapcsolata az adott személy ismerőseivel, hozzá kapcsolódó hatalmi csoportokkal, családokkal, stb. amiből ráláthat a dolgokra.
+Gyakori kérdés a fenti akár emberre, akár szervezetre – és még sorolhatnánk, mire – vonatkoztatva. A fenti probléma szorosan kapcsolódik több értékhez, illetve az karakter eddigi történetéhez, ezért kockadobással nem meghatározható. Ilyenkor a KM megnézi, van -e a karakternek kapcsolódó **Helyismeret** Háttere, valamint figyelembe veszi a karakterrel idáig történt eseményeket, azaz: volt -e kapcsolata az adott személy ismerőseivel, hozzá kapcsolódó hatalmi csoportokkal, családokkal, stb. amiből ráláthat a dolgokra.
 
 Figyelembe veheti továbbá – ha van – az aktuális kultúrkörre vonatkozó Etikett értékét. Végül a fentiek fényében dönt, és mondja meg, hogy tud-e bizonyos dolgokat, amikre kíváncsi a karakter:
 
 ⚡Példa:
 ```
 JK: - Ismerem ezt az XY-t?
-KM: - Igen, ő a Ekkorin család vezetője. Úgy hírlik, kapzsi és gyáva is.
+KM: - Igen, ő az Ekkorin család vezetője. Úgy hírlik, kapzsi és gyáva is.
 ```
 
 ---
