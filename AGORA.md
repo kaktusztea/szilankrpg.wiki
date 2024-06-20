@@ -9,6 +9,9 @@ Most 2 fokú. Legyen 1?
 
 - [A Quick Primer for Old School Gaming](https://drive.proton.me/urls/S9ZWHND2S4#jZ2jr5xLo9nZ)
 - Saját vélemény: játékos központú, DE a játékosnak a karakter értékeinek megfelelően kell játszania.
+- A Harcrendszer sem mondható el, hogy "40% tudás, 60% szerencse", mert nem 1 támadásra kell nézni, hanem mint folyamat.
+  - több támadás egy körben: magasabb szinten több van - így a VÉ csökkentés erősebb
+  - előnyös/hátrányos helyzet: különböző VÉ csökkentés
 
 ---
 ## Szabad Háttér kiterjesztések
