@@ -8,7 +8,7 @@ Most 2 fokú. Legyen 1?
 ## Milyen játékstílust akarunk?
 
 - [A Quick Primer for Old School Gaming](https://drive.proton.me/urls/S9ZWHND2S4#jZ2jr5xLo9nZ)
-- Saját vélemény: játékos központú, DE a játékosnak a karakter értékeinek megfelelően kell játszania.
+- Saját vélemény: játékos központú, DE a játékosnak a karakter értékeinek megfelelően kell játszania. Ha alacsony az Intelligenciája, akkor butaságokat csinál, ha vakmerő, akkor nem gyanakszik mindenhol csapdára, stb. Lásd Kelin a Syle, aki meggondolatlanul, azonnal reagál szinte mindig.
 
 - Csapda megtalálás, hatástalanítás
   - itt is vegyes az én módszerem.
