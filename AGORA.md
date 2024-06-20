@@ -22,6 +22,10 @@ Most 2 fokú. Legyen 1?
   - manővereknél nagyon erős a biztos tudás (Harcmodor szintje)
   - ha bazi magas szintű vagyok, lazán megengedhetem magamnak a max Támadó Taktikát, mert magas a Védő Értékem is. Így nagyon lecsökken a véletlen mértéke.
 
+- Old style:
+  - Batman not Superman
+  - Én nagyon ezt támogatom.
+
 ---
 ## Szabad Háttér kiterjesztések
 
