@@ -82,7 +82,7 @@ Slan tradíció: mint a harcmodor ad bónuszt csak gyengébben?
 Max Harcos (21 TSz, Handzsár, max Harci Akrobatika)
 
 
-### RÉGI MODELL-1: Max HM: (6+Ügy) x TSz  (2 x 168)
+### ⚜️ RÉGI MODELL-1: Max HM: (6+Ügy) x TSz  (2 x 168)
 
 Ügyesség itt bejátszik.
 
@@ -92,12 +92,12 @@ VÉ 337+15 = 352
 ```
 [Teszt karakter](https://github.com/kaktusztea/km100/raw/master/work/teszt_karakterek/maxharcos_v8.6.5beta_21szint.ods?raw=true)
 
-### RÉGI MODELL-2: Max HM: 6 x Tsz   (2 x 115)
+### ⚜️ RÉGI MODELL-2: Max HM: 6 x Tsz   (2 x 115)
 ```
 TÉ 216+15 = 231  (Harci Akrobatikával)
 VÉ 305+15 = 320
 ```
 
-### Márk modell
+### ⚜️ MÁRK MODELL
 
 [link](https://github.com/kaktusztea/km100/wiki/AGORA#hm-javaslat---by-m%C3%A1rk)
