@@ -40,7 +40,7 @@ A papok teljes Szférákat kapnak meg (amelyek technikailag 2 Arkánumot tartalm
   - **Itt fokozottan probléma: varázslatok erősítésének kérdése!**
    
 - C.) Átfogó képzettség: pl. „Vallásgyakorlat – Domvik”
-  - alatta szférák átlagos képzettségként
+  - alatta Szférák képzettségként
  
 ---
 
