@@ -23,6 +23,13 @@ Minden szféra alá 2 mágiaiskola tartozik.
 - Pszí arkánum (Pszi iskola képzettség)tradíció nélkül is felvehető
 
 
+###  Mágia Szféra
+- Mana
+  - [Metamágia](./STUDY.magia.metamagia)
+- Teremtés arkánum: Ez a teremtés titkos szférája. Csak az istenek rendelkeznek vele.
+  - Élet Princípiumának a megteremtése
+  - Lélekcsíra megteremtése
+
 ### Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
   - Őselem idézése
@@ -95,13 +102,6 @@ Minden szféra alá 2 mágiaiskola tartozik.
 - Sors Érzékelés: jövendőmondás / múltbatekintés
 - Sors Befolyásolás: Lélekmágia (véletlenmágia) (CX)
 
-###  Mágia Szféra
-
-- Mana
-  - [Metamágia](./STUDY.magia.metamagia)
-- Teremtés arkánum: Ez a teremtés titkos szférája. Csak az istenek rendelkeznek vele.
-  - Élet Princípiumának a megteremtése
-  - Lélekcsíra megteremtése
 
 <br />
 
