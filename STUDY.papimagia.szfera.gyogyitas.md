@@ -10,6 +10,7 @@
 ---
 ### Formulák
 - Sebgyógyítás
+- Regeneráció (harc közben 1 ÉP gyógyul)
 - Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
 - Betegségek gyógyítása / Méregsemlegesítés
 - Fiatalítás
