@@ -5,7 +5,7 @@
 ### Követelmény
 
 - Tradíció - Papi mágia (Átfogó képzettség)
-- Szféra: Gyógyítás (Átfogó képzettség)
+- Szféra: Életerő
 
 ---
 ### Formulák
