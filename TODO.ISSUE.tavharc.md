@@ -5,6 +5,13 @@
  - Karakteralkotóban SP-hez komment?
 
 ---
+## Távolsági támadások
+
+Itt is legyen -10 levonás támadásonként?
+
+`-10CÉ, -20CÉ, -30CÉ,...`
+
+---
 ## Hajítófegyverek
 
 ### Nem hajításra készített tárgyaknál
