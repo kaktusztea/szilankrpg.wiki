@@ -84,13 +84,15 @@ Max Harcos (21 TSz, Handzsár, max Harci Akrobatika)
 
 ### ⚜️ RÉGI MODELL-1: Max HM: (6+Ügy) x TSz  (2 x 168)
 
-Ügyesség itt bejátszik.
+Ügyesség itt bejátszik a max HM-be.
+
+🔺 **[Teszt karakter](https://github.com/kaktusztea/km100/raw/master/work/teszt_karakterek/maxharcos_v8.6.5beta_21szint.ods?raw=true)**
 
 ```
 TÉ 269+15 = 284  (Harci Akrobatikával)
 VÉ 337+15 = 352
 ```
-[Teszt karakter](https://github.com/kaktusztea/km100/raw/master/work/teszt_karakterek/maxharcos_v8.6.5beta_21szint.ods?raw=true)
+
 
 ### ⚜️ RÉGI MODELL-2: Max HM: 6 x Tsz   (2 x 115)
 ```
