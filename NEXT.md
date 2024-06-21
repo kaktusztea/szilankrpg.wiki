@@ -3,13 +3,6 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
-## Fortélyok
-
-Formázás: táblázat megszűntetése, tördelés rövid sorokba.
-
-Teszt: Kétkezes harc fortéllyal - az talán a legzsúfoltabb.
-
----
 ## Irányelvek manifesztum oldal
 
 Old School Gaming vs/and Modern gaming.
