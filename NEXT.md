@@ -10,6 +10,24 @@ Formázás: táblázat megszűntetése, tördelés rövid sorokba.
 Teszt: Kétkezes harc fortéllyal - az talán a legzsúfoltabb.
 
 ---
+## Tervezésnapló bevezetése
+
+[Template ADR](https://github.com/adr/madr/blob/develop/template/adr-template.md)
+
+Az ADR-ek röviden a "miért-napló"-k. Amikor egy terméket, projektet tervezünk meg, csomó döntést meghozunk, sokszor A, B, C, D opciók között választva.
+
+Elsősorban ilyen, architekturális szintű, de néha részletesebb, implementációs szintű döntéseket is meghozunk, mint hogy pl. "úgy döntöttünk, hogy az adatokat JSON-ben tároljuk el, mert nem fogjuk soha queryzni őket".
+
+Egy ADR az lényegében egy szabályos formátumnak megfelelően kitöltött, szabadszöveges dokumentum: Cím, Résztvevők, Dátum, Státusz, Kontextus és Probléma felvetése, Felmerült lehetőségek, Döntés, Következmények. 
+
+Alatta esetleg ki lehet fejteni a Felmerült lehetőségek pro és kontráit, hogy később is érthető legyen, miért született az a döntés, ami. 
+
+Továbbá mivel ledokumentáljátok a Következményeket is, ezeket is észben lehet tartani a későbbiekben. A Következmények alatt olyanra kell gondolni, hogy "most az olcsóbb megoldást választottuk, de folyamatosan figyelni kell a rendszer terhelését, hogy jól skálázódik-e", Ezekhez lehet embert rendelni, akinek a felelőssége az action itemet ticketesíteni, trackelni, végigcsinálni, ownolni, akármi.
+
+A Státusz azt írja le, hogy meg lett-e már hozva a döntés, vagy még csak a probléma van felvetve, esetleg azt hogy a döntést felülírta-e egy újabb ADR.
+
+
+---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md)
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
