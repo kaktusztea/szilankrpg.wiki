@@ -24,8 +24,7 @@ Minden szféra alá 2 mágiaiskola tartozik.
 
 
 ###  Mágia Szféra
-- Mana
-  - [Metamágia](./STUDY.magia.metamagia)
+- Mana == Minden Tradíció [Metamágiája](./STUDY.magia.metamagia) == Tradíció képzettség
 - Teremtés arkánum: Ez a teremtés titkos szférája. Csak az istenek rendelkeznek vele.
   - Élet Princípiumának a megteremtése
   - Lélekcsíra megteremtése
