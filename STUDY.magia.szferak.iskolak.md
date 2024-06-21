@@ -86,6 +86,8 @@ Minden szféra alá 2 mágiaiskola tartozik.
 
 ### Idézés szféra
 - Belső síkok lényeinek idézése
+  - állatok (alacsony szintű)
+  - szörnyek (kicsit magasabb)
   - elementálok
   - Nekromancia: kísértetek (ember lelkek / lelkekbol lehasadt szellemek) idézése
   - természeti szellemek
