@@ -20,7 +20,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 ---
 ## 2️⃣ Varázskeret
 
-## Előző alkalom
+## ⚜️ 1. megbeszélés
 
 Kör elején megkérdezni h "akar valaki" varázsolni?
 - ha igen, akkor 
@@ -29,24 +29,24 @@ Kör elején megkérdezni h "akar valaki" varázsolni?
   - 🔺 ez jó
   - Pl. Kitörés így könnyebben elkerülhető. Könnyebb kitérés/elfutás
 
-
 At-Will
 - az 1. a körben hiába lóg át, akkor is rögtön létrejön
 - a 2. varázslat nem mehet át a köv körbe, nem lehet 2-nak naggyal trükközni
 - ha átlóg akkor is resetelődik a Varázskeret
 
 
-## 🔺2. alkalom
+## ⚜️ 2. megbeszélére
 - Mi lenne, ha max akkora varázslatot lehetne harcban ellőni, ami belefér a Varázskeretbe
-- Át lehetne pakolni Aurafejlesztés képzettség pontokból Varázskeretbe. 1:1 ?
+- Át lehetne pakolni Aurafejlesztés képzettség pontokból Varázskeretbe. 1:1 ? 🔺B: ezt ne🔺
 
 Most a max Varázskeret: 51 (21 + 15 + 15)
 
 
-### Erős varázslat ellővésének módjai
+### Erős varázslat ellövésének módjai
 1. nagyobb erősség
 2. bevállalok +1 varázslási időt: +X Erősség
 
+Ne legyen bonyolult és sok számolás.
 
 ---
 ## 3️⃣ Arkánum képzettségpróba
