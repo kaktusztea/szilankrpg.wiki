@@ -1,5 +1,7 @@
 ## Aura
 
+→ [Aura, Mágia Átütése, Mágiaellenállás](https://github.com/kaktusztea/km100/blob/master/md/094_aura_atutes_magiaellenallas.md)
+
 ## Aurafejlesztés képzettség - Biztos tudás
 
 - 4: Szellemkéz kiterjesztés
