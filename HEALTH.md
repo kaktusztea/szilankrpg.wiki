@@ -1,3 +1,5 @@
+Az alábbi eszközök felügyelik, biztosítják a dokumentáció jó állapotát.
+
 ## Orphan nodes
 
 Obsidian editor Dataview, ami ellenőrzi, hogy vannak -e gazdátlan, nem linkelt oldalak.
