@@ -1,7 +1,7 @@
 ## Papi Általános varázslatok
 
 
-### NE LEGYEN
+### 🛑 NE LEGYEN 🛑
 - Isteni áldás
 - Hazatérés
 - Fiatalítás
