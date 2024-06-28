@@ -15,6 +15,9 @@ Ezt egy Github Workflow Action ellenőrzi minden `git push` alkalmával: az `md`
 - Action: https://github.com/kaktusztea/km100/actions/workflows/linkspector.yml
 - Config: https://github.com/kaktusztea/km100/blob/master/.linkspector.yml
 
+km100.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue ticketet](https://github.com/UmbrellaDocs/linkspector/issues/68).
+
+
 <br />
 
 ## Helyesírás ellenőrzés
