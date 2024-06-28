@@ -7,6 +7,8 @@
 
 ---
 ---
+## ✨ Általános papi varázslatok ✨
+
 ## Gyógyítás
 Szféra: Életerő
 
@@ -201,7 +203,18 @@ Hulla harcképtelenné tétele: 1 kör
 A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
 
 ---
-## Domvik 7 arca - varázslatok
+## A Mindenség kapuja
+
+Általános vagy Darton
+- Átkos béklyó elsöprését beolvasztani ide (bebörtönzött lélek kiszabadítása. Kell lélekcsapda érintése. A lélek visszatérhet a körfogásba?)
+- Hatás: max 1 órája halottat megérint, átsegíti a túlvilágra a lelket, hogy tudják megidézni, bebörtönözni, stb.
+
+
+<br />
+
+---
+---
+## ✨Domvik 7 arca - varázslatok ✨
 
 ### 1. arc: "Élet teremtője"
 
@@ -315,3 +328,14 @@ A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
   - szent kisugárzása csökkenti az ellenség Mágiaellenállását Tsz pontnyival
   - varázsolni ebben az állapotban nem tud
 - Hatóidő: A fegyver a harc idejére jelenik meg. Akkor tűnik el, amikor a forgatója már nincs közvetlen harci szituációban, vagy veszélyben és Védő Értéke elkezd visszatöltődni - ekkor a fegyver eltűnik.
+
+
+<br />
+
+---
+## ✨Ellana pap varázslatai ✨
+
+## Ellana Termékenysége
+
+Zónában gyógyítja a terméketlenséget
+
