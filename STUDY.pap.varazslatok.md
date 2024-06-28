@@ -152,7 +152,7 @@ Szférák:
 - antyss lényei: Idézés, Lélek (Morgena, Noir only)
 - élőholtak: Idézés, Lélek
 
-- Szakrálminimum
+- Kisszféra
   - 3.szint: 
   - 6.szint: 
   - 9.szint: 
@@ -171,7 +171,7 @@ A varázslat lejártakor a lélek eltávozik, a test összeomlik. Egyszerre csak
 
 Meddig marad itt? 1 napig.
 
-- Szakrálminimum
+- Kisszféra
   - 5.szint: mászni, kúszni, lassan lépkedni tud, ész nélküli csoszogó zombi.
   - 7.szint: TODO
   - 9.szint: 
@@ -188,15 +188,15 @@ Az összes holttestet megeleveníti. A papnak folyamatosan koncentrálnia kell.
 Alap harcérték: TODO
 HM: TODO
 
-- Szakrálminimum
-  - 5.szint: Harcmodor == Szakrálminimum
+- Kisszféra
+  - 5.szint: Harcmodor == Kisszféra
   - 7.szint: 
   - 9.szint: 
   - 11.szint:
   - 11.szint:
   - 15.szint: 
 
-ÉP = Szakrálminimum x 2
+ÉP = Kisszféra x 2
 
 Hulla harcképtelenné tétele: 1 kör
 
