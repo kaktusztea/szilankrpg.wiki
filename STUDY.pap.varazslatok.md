@@ -113,9 +113,9 @@ Varázslás ideje: Ceremoniális
 Sogronitál működik csak. Máglyán felgyújtja és a tűz meggyógyítja.
 
 ---
-## Szférák zenéje ##########################
-Szféra: Életerő
+## Szférák zenéje
 
+Szféra: Életerő
 Hatótáv: Közvetlen
 Varázslás ideje: Ceremoniális
 
