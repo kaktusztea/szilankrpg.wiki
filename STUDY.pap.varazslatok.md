@@ -7,7 +7,7 @@
 
 ---
 ---
-## Gyógyítás ###########################################
+## Gyógyítás
 Szféra: Életerő
 
 3.szint: minden seb begyógyul (ms), KT megmaradnak + S2-ből jár Kábultság/Bódultság
@@ -28,7 +28,7 @@ Akkor lehet, ha új ÉP
 - vagy S4-ből visszahozásnál is?
 
 ---
-## Méregsemlegesítés #######################################
+## Méregsemlegesítés
 Szféra: Anyag, Életerő
 
 Varázslás ideje: Nyugalmi
@@ -40,7 +40,7 @@ Ezt lehet h pl. Ranagol vagy Darton pap csinálja, de "Betegség gyógyítását
 Méreg
 
 ---
-## Betegség gyógyítás #######################################
+## Betegség gyógyítás
 Szféra: Életerő
 
 Varázslás ideje: Nyugalmi
@@ -52,7 +52,7 @@ Hatótáv: Érintés
 - rossz izület, öreg problémák is ide jönnek.
 
 ---
-## Regeneráció ###############################################
+## Regeneráció
 Szféra: Életerő
 
 1.) Harci
@@ -73,7 +73,7 @@ Körönként x ÉP (kör legvégén) visszatér.
 15.szint: 5 ÉP / kör 
 
 ---
-## Életerő szipolyozása, átadása ############################################
+## Életerő szipolyozása, átadása
 Szféra: Életerő
 
 Varázslás ideje: Nyugalmi
@@ -88,7 +88,7 @@ Aurán látszik, mert feketemágia.
 
 
 ---
-## Vámpír fegyver ############################################
+## Vámpír fegyver
 Szféra: Életerő
 
 Hatótáv: Érintés
@@ -104,7 +104,7 @@ Követelmény: halál istenek
 
 
 ---
-## Gyógyító tűz ##############################
+## Gyógyító tűz
 Szféra: Életerő, Anyag / Jelenségek
 
 Hatótáv: Közvetlen
@@ -124,18 +124,19 @@ Szférák zenáje szerű. Órákat vesz igénybe. Nagymise.
 Az összes KT eltűnik.
 
 ---
-## Feltámasztás #############################
+## Feltámasztás
 
 Ereklyét fel kell áldozni
 
 
 ---
-## Villámcsapás #############################
+## Villámcsapás
 
 k100 méterre csap be 
 
 ---
-## Belső síkok lényeinek megidézése ###################################
+## Belső síkok lényeinek megidézése
+
 Szférák:
 - elementál: Idézés, Anyag
 - asztrál/mentál: Idézés, Lélek
@@ -151,7 +152,7 @@ Szférák:
   - 15.szint: 
 
 ---
-## Élőholt teremtése #############################
+## Élőholt teremtése
 Szférák: Idézés, Életerő
 
 Hatótáv: Érintés
@@ -171,7 +172,7 @@ Meddig marad itt? 1 napig.
   - 15.szint: 
 
 ---
-## Holtak megelevenítése #################################
+## Holtak megelevenítése
 Szférák: Anyag, Életerő
 
 Az összes holttestet megeleveníti. A papnak folyamatosan koncentrálnia kell.
