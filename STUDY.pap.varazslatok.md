@@ -6,6 +6,7 @@
 - Hazatérés
 - Fiatalítás
 
+---
 
 ### Asztrálpillantás
  - Szféra: Lélek
@@ -13,7 +14,7 @@
  - Asztrálsíkra bepillantasz. Ilyenkor 
 
 
-
+---
 ### Asztrál átok
 Rácsimpaszkodtatsz egy Asztál lényt az áldozatra
  - Szféra: Lélek, Idézés
@@ -21,6 +22,7 @@ Rácsimpaszkodtatsz egy Asztál lényt az áldozatra
  - Asztrállény erőssége: Szakrálminimum
 
 
+---
 ### Evilági állat/lény idézése/szólítása
  - Szféra: Idézés, Lélek
  - VR: 2
@@ -48,94 +50,6 @@ Rácsimpaszkodtatsz egy Asztál lényt az áldozatra
   - drágakő
   - szakrális tárgy, stb.
 
-
-### Engedelmesség: állatok
-Egy előtted levő állat/lény végrehajt 1 db parancsot.
- - Szféra: Lélek (állatok)
- - Szakrálminimum
-  - 3.szint:
-
-
-### Engedelmesség: növények
-  - Szféra: Jelenségek
-  - Szakrálminimum
-    - 3.szint: ne robbanjon fel a pöffeteg
-    - 6.szint:
-    - 9.szint: fa odacsap az ágaival
-    - 12.szint:
-    - 15.szint:
-
-
-### Időjárás befolyásolása
-  - Szféra: Jelenségek
-  - Szakrálminimum
-    - 3.szint: feltámad a szél, szellő
-    - 6.szint: elered az eső
-    - 9.szint: 
-    - 12.szint: hurrikán
-    - 15.szint:
-
-
-### Természeti katasztrófa
-  - Szféra: Jelenségek
-  - Szakrálminimum
-    - 3.szint: feltámad a szél, szellő
-    - 6.szint: elered az eső
-    - 9.szint: vihar, villám lecsap 100 méteren belül (k100 méter)
-    - 12.szint: földrengés
-    - 15.szint: vulkánkitörés (csak Sogron)
-
-
-
-### Túlvilági lény idézése   - TODO
- - Szféra: Idézés
- - VR: 2
- - Szakrálminimum
-  - 3.szint: 
-  - 6.szint:  
-  - 9.szint: 
-  - 12.szint: Sárkánygyík
-
-
-### Gólem teremtése
-A Papnak kell elkészítenie. Bármilyen anyagból készül, kézzel kell formázni (mágikusan). Angyali/ördögi lényt idéz bele a pap. A beléidézett lényhez _hasonló_ lesz a kinézete. Pl. Domviké egy páncélos, szőke lovag-szerű (de nem pont olyan). Ranagolé szarvakkal, stb.
- - VR: 3
- - Szféra: Idézés, Anyag
- - Követelmény:
-   - Élettan fortély
-   - Képzőművészet + Szobrászat SzH
-   - komponens: drágakő? (TODO)
- - Szakrálminimum
-  - 8.szint: Agyaggólem
-    - komponens: xy (TODO)
-  - 10.szint: Kőgólem
-    - komponens: xy (TODO)
-  - 12.szint: Vasgólem
-    - komponens: xy (TODO)
-  - 15.szint: Mágikus fémekből készül gólem
-    - komponens: megfelelő fém
-
-
-
-### Arel-only spéci varázslatok #####################
-
-#### Sólyommá változás 
-A pap sólyommá alakul
-- Szféra: Anyag
-- VR: 2
-- 6.szint: ruháid nem változnak át, de szent szimbólumod igen
-- 8.szint: felszerelésestül átváltozol, kivéve mágikus tárgyak
-- 10.szint: felszerelésestül átváltozol (minden)
-- Időtartam: amíg akarod
-
-#### Állathoz hasonulás
-- Sólyomlátás (látás 2x távolabbra)
-- Szarvasugrás (2x nagyobbat tud ugrani)
-
-
-#### Szent fegyver - Arel spec ######################
-
-Arel képes szent visszacsapó íjjal is felruházni.
 
 
 
@@ -167,31 +81,6 @@ Akkor lehet, ha új ÉP
 Tesztelni:
 - 0 ÉP-ről visszahozás: a kaland végéig 1 ÉP-vel kevesebbje van ideiglenesen
 - vagy S4-ből visszahozásnál is?
-
-
-## Testrész visszanövesztése ################################
-Szféra: Anyag, Életerő
-Hatótáv: Érintés
-Varázslás ideje: Ceremoniális
-
-9.szint: visszanő
-
-
-
-## Lelki szenvedés enyhítése ##############################
-Szféra: Lélek, Életerő
-
-Hatótáv: Érintés
-Varázslás ideje: Ceremoniális. Beszélgetés, együtt töltött idő.
-
-3.szint: Szomorúság
-5.szint: Letargia, gyász
-7.szint: Depresszió
-9.szint: xx
-12.szint: Skizofrénia, Dühöngő őrület
-13.szint: Pszichopata lelkiismeretet kap
-
-
 
 
 ## Méregsemlegesítés #######################################
@@ -336,6 +225,7 @@ Meddig marad itt? 1 napig.
   - 11.szint:
   - 15.szint: 
 
+---
 ## Holtak megelevenítése #################################
 Szférák: Anyag, Életerő
 
@@ -357,3 +247,117 @@ HM: TODO
 Hulla harcképtelenné tétele: 1 kör
 
 A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
+
+
+
+---
+## Domvik 7 arca - varázslatok
+
+1. arc: "Élet teremtője"
+   - Szféra: Anyag, Jelenségek
+   - Varázslás ideje: Ceremoniális
+   - Hatótáv: Tömeg
+   - Kisszféra: 6.szint
+     - Termékenység varázslat
+     - ami az alap Szertartás varázslatban ÉS (Domvik) bőségesebbé is teszi a termést (kb. 2x)
+     - a nők sok könnyebben teherbe esnek
+     - állatok sokkal könnyebben lesznek vemhesek.
+     - Aki terméketlen arra nem hat, arra Gyógyítás kell.
+     - minél magasabb szintű a varázslat, annál erősebb a hatás (ikerterhesség, stb)
+
+
+---
+2. arc: "A Hit védelmezője"
+  - Széfa: Lélek (+Anyag)
+  - Hatótáv: Közvetlen
+  - Varázslás ideje: ceremoniális
+  - Hatás:
+    - AME VAGY MME (elég a Lélek)
+    - VAGY fizikai átalakítás ellen (Lélek ÉS Anyag)
+  - Kisszféra
+    - 5.szint: alacsony szint: önmagára
+    - 7.szint: 1 emberre (magára vagy másra)
+    - 9.szint: magára +1 ember
+    - 11.szint: egész kis csoportra
+
+
+---
+3. arc: "A jóság forrása"
+   - Szféra: Lélek
+   - Varázslás ideje: Nyugalmi
+   - Hatótáv: Közvetlen
+   - Kisszféra:
+   - Hatás: Empátiát plántál a szent szimbólumot látó emberekbe mikor egy elesett, segítségre szoruló személyt látnak. A pap szóban is megerősítheti a kérést, hogy segítsenek rajta, fogadják be, lássák el, stb.
+   - Erőssége = Kisszféra
+
+
+---
+4. arc: "A Gyógyító"
+  - Szféra: Életerő
+  - Hatótáv: Közvetlen
+  - Varázslás ideje: Nyugalmi
+  - Hatás:
+    - Mint a "Gyógyítás" és "Betegség gyógyítás" varázslatok, de egyszerre, egyben hatnak
+    - nem kell érintés a gyógyításhoz (Közvetlen).
+    - 1 célpontra
+
+
+---
+5. arc: "A Tanító"
+  - Szféra: Lélek, Mágia(Tradíció)
+  - Hatótáv: Tömeg
+  - Varázslás ideje: Ceremoniális
+  - Kisszféra: 3.szinttől
+  - Hatás:
+    - Prédikáció Domvik nevében. Ha elrontja a ME-t a pap Mágia Átütése ellen, akkor
+        - a prédikáció szövege bevésődik a hallgatóság, a még be nem a avatottak elméjébe
+        - érdeklődést vált ki a hallgatóságban
+    - 1.alkalommal: Kisszféra napig hat. 
+    - 2.alkalommal: 2x Kisszféra napig hat. 
+    - 3.alkalommal: végleges.
+    - 1 napnak el kell telnie 2 alkalom között.
+
+---
+6. arc: "Az Eretnekek ostora"
+  - Szféra: Lélek, Idézés, Mágia(Tradíció)
+  - Hatótáv: Érintés (személyre) VAGY Közvetlen (területre)
+  - Varázslás ideje: Nyugalmi
+  - Hatás:
+    - feketemágiát érzékel 2x Tsz sugarú körben, ami aktív és nem leplezett
+    - ártó entitásokat
+    - személyre alkalmazott befolyásolás érzékelése: ideje, módszer (Átok, Bűbáj vagy Csókmágia), jelleg: Mentál, Asztrál, Betegség, Megszállás
+    - Kisszféra: 
+      4.szint: jelleget meg tudja mondani: Mentál, Asztrál, Betegség, megszállás
+          - nem tudja h mi, csak hogy van
+          - Átlát 4.szintű leplezésen is átlát (csak feketemágia ellen)
+          - befolyásolás: VAN befolyásolás, de hogy mi azt nem tudja
+
+      5.szint: jelleget is tudja: Mentál, Asztrál, Betegség, Megszállás
+      6.szint:
+          - Mértéket is tudja. Ranagolita dolgokat is érzékel
+          - Átlát 6.szintű leplezésen is átlát (csak feketemágia ellen
+          - befolyásolás: Megmondja a Tradíciót (Vulgármágia)
+
+      9.szint:
+          - Be tudja azonosítani a csoportot (démon, vagy mi)
+          - Átlát 9.szintű leplezésen is átlát (csak feketemágia ellen)
+              - ha van kapcsolódó ismerete
+              (pl. Tudomományok +SzH(Belső síkok ismerete: elementálok)), akkor be is tudja azonosítani
+
+---
+7. arc: "A Fekete Angyal"
+  - Szféra: Idézés, Anyag, Mágia(Tradíció)
+  - Hatótáv: Önmaga (csak!)
+  - Varázslás ideje: Harci
+  - Kisszféra: 7. szint
+  - Leírás: A pap kimondja Exterminust. Egy gonosz lényt el lehet távolítani az életből, megváltja, hogy ne tudjon a jövőben bűnözni. Ismernie kell a bűnös illető hátterét, bűnei lajstromát.
+  - Hatás:
+    - A pap egy sötét angyalhoz hasonlatossá válik. Arca szoborszerűvé válik, ruhája is átalakul, fekete, de csillogó vért jelenik meg rajta, teste enyhe fényt áraszt. 
+    - a pap fegyvere Szent fegyverré alakul (lásd Szent fegyver). A Szent fegyver harcértékei:
+      - mint a forgató eredeti harcértékei ezzel a fegyverrel
+      - bónusz harcértékek: plusz TÉ/VÉ == Kisszféra
+    - szent pajzs: a pap pajzsa átalakul, vagy választott pajzs jelenik meg. Úgy forgatja, ahogy tudja.
+    - szent páncél: a pap páncélja átalakul SFÉ: (5 + Kisszféra)
+    - szent kisugárzása csökkenti az ellenség Mágiaellenállását Tsz pontnyival
+    - varázsolni ebben az állapotban nem tud
+  - Hatóidő: A fegyver a harc idejére jelenik meg. Akkor tűnik el, amikor a forgatója már nincs közvetlen harci szituációban, vagy veszélyben és Védő Értéke elkezd visszatöltődni - ekkor a fegyver eltűnik.
