@@ -19,4 +19,12 @@ Ezt egy Github Workflow Action ellenőrzi minden `git push` alkalmával: az `md`
 
 ## Helyesírás ellenőrzés
 
-TBD
+- Hunspell: https://github.com/nytud/hunspellpy
+- aff, dic files (nem tudom, kell -e): [innen](http://hlt.sztaki.hu/resources/hunspell/Hungarian/)
+```
+import hunspellpy.hunspellpy as hunspell
+h = hunspell.HunspellPy()
+h.spell('működik')    # Returns if word spelleed correctly or not?
+(((True)))
+```
+
