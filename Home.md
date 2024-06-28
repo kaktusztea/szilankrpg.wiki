@@ -66,7 +66,8 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Mágia Tradíció - Papi mágia](STUDY.magiatradicio.papimagia)
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
   - [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
-  - [Érzékelés szféra](STUDY.papimagia.szfera.erzekeles)
+
+### Mágikus tárgyak
 - [Varázstárgyak](STUDY.varazstargyak)
 - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
