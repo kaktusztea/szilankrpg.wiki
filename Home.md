@@ -46,7 +46,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 - [Mágia - Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia - Alapszabályok](STUDY.magia.alapszabalyok)
-- [Mágia - szférák, iskolák](STUDY.magia.szferak.iskolak)
+- [Mágia - Szférák, Arkánumok](STUDY.magia.szferak.arkanumok)
 - [Mágia - Aura](STUDY.magia.Aura)
 - [Mágia - Metamágia](STUDY.magia.metamagia)
 - [Mágia - Fortélyok](STUDY.magia.fortelyok)
