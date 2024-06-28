@@ -57,7 +57,6 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Mágia Tradíció - Drágakőmágia](STUDY.magiatradicio.dragakomagia)
 - [Mágia Tradíció - Sámánmágia](STUDY.magiatradicio.samanmagia)
 - [Mágia Tradíció - Ork énekmondói](STUDY.magiatradicio.ork.enekmondo)
-- [Mágia Tradíció - Rituális](STUDY.magiatradicio.ritualis)
 - [Mágia Tradíció - Papi mágia](STUDY.magiatradicio.papimagia)
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
   - [Áldás szféra](STUDY.papimagia.szfera.aldas)
