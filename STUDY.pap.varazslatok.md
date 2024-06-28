@@ -7,7 +7,6 @@
 
 ---
 ---
-
 ## Gyógyítás ###########################################
 Szféra: Életerő
 
@@ -24,13 +23,11 @@ Nem lehet újrapróbálni.
 Akkor lehet, ha új ÉP
 
 
-
-
-Tesztelni:
+!Tesztelni:
 - 0 ÉP-ről visszahozás: a kaland végéig 1 ÉP-vel kevesebbje van ideiglenesen
 - vagy S4-ből visszahozásnál is?
 
-
+---
 ## Méregsemlegesítés #######################################
 Szféra: Anyag, Életerő
 
@@ -42,7 +39,7 @@ Ezt lehet h pl. Ranagol vagy Darton pap csinálja, de "Betegség gyógyítását
 
 Méreg
 
-
+---
 ## Betegség gyógyítás #######################################
 Szféra: Életerő
 
@@ -54,7 +51,7 @@ Hatótáv: Érintés
 
 - rossz izület, öreg problémák is ide jönnek.
 
-
+---
 ## Regeneráció ###############################################
 Szféra: Életerő
 
@@ -75,7 +72,7 @@ Körönként x ÉP (kör legvégén) visszatér.
 12.szint: 4 ÉP / kör
 15.szint: 5 ÉP / kör 
 
-
+---
 ## Életerő szipolyozása, átadása ############################################
 Szféra: Életerő
 
@@ -90,7 +87,7 @@ Aurán látszik, mert feketemágia.
 6.szint: meg tudod csinálni a varázslatot
 
 
-
+---
 ## Vámpír fegyver ############################################
 Szféra: Életerő
 
@@ -106,7 +103,7 @@ Akinek a fegyverére varázsol, az sebzéskor a seb egy részét átáramoltatja
 Követelmény: halál istenek
 
 
-
+---
 ## Gyógyító tűz ##############################
 Szféra: Életerő, Anyag / Jelenségek
 
@@ -115,7 +112,7 @@ Varázslás ideje: Ceremoniális
 
 Sogronitál működik csak. Máglyán felgyújtja és a tűz meggyógyítja.
 
-
+---
 ## Szférák zenéje ##########################
 Szféra: Életerő
 
@@ -126,18 +123,18 @@ Szférák zenáje szerű. Órákat vesz igénybe. Nagymise.
 
 Az összes KT eltűnik.
 
-
+---
 ## Feltámasztás #############################
 
 Ereklyét fel kell áldozni
 
 
-
+---
 ## Villámcsapás #############################
 
 k100 méterre csap be 
 
-
+---
 ## Belső síkok lényeinek megidézése ###################################
 Szférák:
 - elementál: Idézés, Anyag
@@ -153,7 +150,7 @@ Szférák:
   - 12.szint:
   - 15.szint: 
 
-
+---
 ## Élőholt teremtése #############################
 Szférák: Idézés, Életerő
 
@@ -195,8 +192,6 @@ HM: TODO
 Hulla harcképtelenné tétele: 1 kör
 
 A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
-
-
 
 ---
 ## Domvik 7 arca - varázslatok
