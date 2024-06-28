@@ -3,6 +3,12 @@
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
 ---
+## Pap varázslatok feldolgozása
+
+A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
+
+
+---
 ## Irányelvek manifesztum oldal
 
 Old School Gaming vs/and Modern gaming.
