@@ -201,37 +201,40 @@ A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
 ---
 ## Domvik 7 arca - varázslatok
 
-1. arc: "Élet teremtője"
-   - Szféra: Anyag, Jelenségek
-   - Varázslás ideje: Ceremoniális
-   - Hatótáv: Tömeg
-   - Kisszféra: 6.szint
-     - Termékenység varázslat
-     - ami az alap Szertartás varázslatban ÉS (Domvik) bőségesebbé is teszi a termést (kb. 2x)
-     - a nők sok könnyebben teherbe esnek
-     - állatok sokkal könnyebben lesznek vemhesek.
-     - Aki terméketlen arra nem hat, arra Gyógyítás kell.
-     - minél magasabb szintű a varázslat, annál erősebb a hatás (ikerterhesség, stb)
+### 1. arc: "Élet teremtője"
+
+- Szféra: Anyag, Jelenségek
+- Varázslás ideje: Ceremoniális
+- Hatótáv: Tömeg
+- Kisszféra: 6.szint
+  - Termékenység varázslat
+  - ami az alap Szertartás varázslatban ÉS (Domvik) bőségesebbé is teszi a termést (kb. 2x)
+  - a nők sok könnyebben teherbe esnek
+  - állatok sokkal könnyebben lesznek vemhesek.
+  - Aki terméketlen arra nem hat, arra Gyógyítás kell.
+  - minél magasabb szintű a varázslat, annál erősebb a hatás (ikerterhesség, stb)
 
 
 ---
-2. arc: "A Hit védelmezője"
-  - Széfa: Lélek (+Anyag)
-  - Hatótáv: Közvetlen
-  - Varázslás ideje: ceremoniális
-  - Hatás:
-    - AME VAGY MME (elég a Lélek)
-    - VAGY fizikai átalakítás ellen (Lélek ÉS Anyag)
-  - Kisszféra
-    - 5.szint: alacsony szint: önmagára
-    - 7.szint: 1 emberre (magára vagy másra)
-    - 9.szint: magára +1 ember
-    - 11.szint: egész kis csoportra
+### 2. arc: "A Hit védelmezője"
+
+- Széfa: Lélek (+Anyag)
+- Hatótáv: Közvetlen
+- Varázslás ideje: ceremoniális
+- Hatás:
+  - AME VAGY MME (elég a Lélek)
+  - VAGY fizikai átalakítás ellen (Lélek ÉS Anyag)
+- Kisszféra
+  - 5.szint: alacsony szint: önmagára
+  - 7.szint: 1 emberre (magára vagy másra)
+  - 9.szint: magára +1 ember
+  - 11.szint: egész kis csoportra
 
 
 ---
-3. arc: "A jóság forrása"
-   - Szféra: Lélek
+### 3. arc: "A jóság forrása"
+
+- Szféra: Lélek
    - Varázslás ideje: Nyugalmi
    - Hatótáv: Közvetlen
    - Kisszféra:
@@ -240,72 +243,73 @@ A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
 
 
 ---
-4. arc: "A Gyógyító"
-  - Szféra: Életerő
-  - Hatótáv: Közvetlen
-  - Varázslás ideje: Nyugalmi
-  - Hatás:
-    - Mint a "Gyógyítás" és "Betegség gyógyítás" varázslatok, de egyszerre, egyben hatnak
-    - nem kell érintés a gyógyításhoz (Közvetlen).
-    - 1 célpontra
-
+### 4. arc: "A Gyógyító"
+- Szféra: Életerő
+- Hatótáv: Közvetlen
+- Varázslás ideje: Nyugalmi
+- Hatás:
+  - Mint a "Gyógyítás" és "Betegség gyógyítás" varázslatok, de egyszerre, egyben hatnak
+  - nem kell érintés a gyógyításhoz (Közvetlen).
+  - 1 célpontra
 
 ---
-5. arc: "A Tanító"
-  - Szféra: Lélek, Mágia(Tradíció)
-  - Hatótáv: Tömeg
-  - Varázslás ideje: Ceremoniális
-  - Kisszféra: 3.szinttől
-  - Hatás:
-    - Prédikáció Domvik nevében. Ha elrontja a ME-t a pap Mágia Átütése ellen, akkor
-        - a prédikáció szövege bevésődik a hallgatóság, a még be nem a avatottak elméjébe
-        - érdeklődést vált ki a hallgatóságban
-    - 1.alkalommal: Kisszféra napig hat. 
-    - 2.alkalommal: 2x Kisszféra napig hat. 
-    - 3.alkalommal: végleges.
-    - 1 napnak el kell telnie 2 alkalom között.
+### 5. arc: "A Tanító"
+
+- Szféra: Lélek, Mágia(Tradíció)
+- Hatótáv: Tömeg
+- Varázslás ideje: Ceremoniális
+- Kisszféra: 3.szinttől
+- Hatás:
+  - Prédikáció Domvik nevében. Ha elrontja a ME-t a pap Mágia Átütése ellen, akkor
+      - a prédikáció szövege bevésődik a hallgatóság, a még be nem a avatottak elméjébe
+      - érdeklődést vált ki a hallgatóságban
+  - 1.alkalommal: Kisszféra napig hat. 
+  - 2.alkalommal: 2x Kisszféra napig hat. 
+  - 3.alkalommal: végleges.
+  - 1 napnak el kell telnie 2 alkalom között.
 
 ---
 6. arc: "Az Eretnekek ostora"
-  - Szféra: Lélek, Idézés, Mágia(Tradíció)
-  - Hatótáv: Érintés (személyre) VAGY Közvetlen (területre)
-  - Varázslás ideje: Nyugalmi
-  - Hatás:
-    - feketemágiát érzékel 2x Tsz sugarú körben, ami aktív és nem leplezett
-    - ártó entitásokat
-    - személyre alkalmazott befolyásolás érzékelése: ideje, módszer (Átok, Bűbáj vagy Csókmágia), jelleg: Mentál, Asztrál, Betegség, Megszállás
-    - Kisszféra: 
-      4.szint: jelleget meg tudja mondani: Mentál, Asztrál, Betegség, megszállás
-          - nem tudja h mi, csak hogy van
-          - Átlát 4.szintű leplezésen is átlát (csak feketemágia ellen)
-          - befolyásolás: VAN befolyásolás, de hogy mi azt nem tudja
 
-      5.szint: jelleget is tudja: Mentál, Asztrál, Betegség, Megszállás
-      6.szint:
-          - Mértéket is tudja. Ranagolita dolgokat is érzékel
-          - Átlát 6.szintű leplezésen is átlát (csak feketemágia ellen
-          - befolyásolás: Megmondja a Tradíciót (Vulgármágia)
+- Szféra: Lélek, Idézés, Mágia(Tradíció)
+- Hatótáv: Érintés (személyre) VAGY Közvetlen (területre)
+- Varázslás ideje: Nyugalmi
+- Hatás:
+  - feketemágiát érzékel 2x Tsz sugarú körben, ami aktív és nem leplezett
+  - ártó entitásokat
+  - személyre alkalmazott befolyásolás érzékelése: ideje, módszer (Átok, Bűbáj vagy Csókmágia), jelleg: Mentál, Asztrál, Betegség, Megszállás
+  - Kisszféra: 
+    - 4.szint: jelleget meg tudja mondani: Mentál, Asztrál, Betegség, megszállás
+        - nem tudja h mi, csak hogy van
+        - Átlát 4.szintű leplezésen is átlát (csak feketemágia ellen)
+        - befolyásolás: VAN befolyásolás, de hogy mi azt nem tudja
 
-      9.szint:
-          - Be tudja azonosítani a csoportot (démon, vagy mi)
-          - Átlát 9.szintű leplezésen is átlát (csak feketemágia ellen)
-              - ha van kapcsolódó ismerete
-              (pl. Tudomományok +SzH(Belső síkok ismerete: elementálok)), akkor be is tudja azonosítani
+    - 5.szint: jelleget is tudja: Mentál, Asztrál, Betegség, Megszállás
+    - 6.szint:
+      - Mértéket is tudja. Ranagolita dolgokat is érzékel
+      - Átlát 6.szintű leplezésen is átlát (csak feketemágia ellen
+      - befolyásolás: Megmondja a Tradíciót (Vulgármágia)
+
+    - 9.szint:
+      - Be tudja azonosítani a csoportot (démon, vagy mi)
+      - Átlát 9.szintű leplezésen is átlát (csak feketemágia ellen)
+        - ha van kapcsolódó ismerete\
+         (pl. Tudomományok +SzH(Belső síkok ismerete: elementálok)), akkor be is tudja azonosítani
 
 ---
-7. arc: "A Fekete Angyal"
-  - Szféra: Idézés, Anyag, Mágia(Tradíció)
-  - Hatótáv: Önmaga (csak!)
-  - Varázslás ideje: Harci
-  - Kisszféra: 7. szint
-  - Leírás: A pap kimondja Exterminust. Egy gonosz lényt el lehet távolítani az életből, megváltja, hogy ne tudjon a jövőben bűnözni. Ismernie kell a bűnös illető hátterét, bűnei lajstromát.
-  - Hatás:
-    - A pap egy sötét angyalhoz hasonlatossá válik. Arca szoborszerűvé válik, ruhája is átalakul, fekete, de csillogó vért jelenik meg rajta, teste enyhe fényt áraszt. 
-    - a pap fegyvere Szent fegyverré alakul (lásd Szent fegyver). A Szent fegyver harcértékei:
-      - mint a forgató eredeti harcértékei ezzel a fegyverrel
-      - bónusz harcértékek: plusz TÉ/VÉ == Kisszféra
-    - szent pajzs: a pap pajzsa átalakul, vagy választott pajzs jelenik meg. Úgy forgatja, ahogy tudja.
-    - szent páncél: a pap páncélja átalakul SFÉ: (5 + Kisszféra)
-    - szent kisugárzása csökkenti az ellenség Mágiaellenállását Tsz pontnyival
-    - varázsolni ebben az állapotban nem tud
-  - Hatóidő: A fegyver a harc idejére jelenik meg. Akkor tűnik el, amikor a forgatója már nincs közvetlen harci szituációban, vagy veszélyben és Védő Értéke elkezd visszatöltődni - ekkor a fegyver eltűnik.
+### 7. arc: "A Fekete Angyal"
+- Szféra: Idézés, Anyag, Mágia(Tradíció)
+- Hatótáv: Önmaga (csak!)
+- Varázslás ideje: Harci
+- Kisszféra: 7. szint
+- Leírás: A pap kimondja Exterminust. Egy gonosz lényt el lehet távolítani az életből, megváltja, hogy ne tudjon a jövőben bűnözni. Ismernie kell a bűnös illető hátterét, bűnei lajstromát.
+- Hatás:
+  - A pap egy sötét angyalhoz hasonlatossá válik. Arca szoborszerűvé válik, ruhája is átalakul, fekete, de csillogó vért jelenik meg rajta, teste enyhe fényt áraszt. 
+  - a pap fegyvere Szent fegyverré alakul (lásd Szent fegyver). A Szent fegyver harcértékei:
+    - mint a forgató eredeti harcértékei ezzel a fegyverrel
+    - bónusz harcértékek: plusz TÉ/VÉ == Kisszféra
+  - szent pajzs: a pap pajzsa átalakul, vagy választott pajzs jelenik meg. Úgy forgatja, ahogy tudja.
+  - szent páncél: a pap páncélja átalakul SFÉ: (5 + Kisszféra)
+  - szent kisugárzása csökkenti az ellenség Mágiaellenállását Tsz pontnyival
+  - varázsolni ebben az állapotban nem tud
+- Hatóidő: A fegyver a harc idejére jelenik meg. Akkor tűnik el, amikor a forgatója már nincs közvetlen harci szituációban, vagy veszélyben és Védő Értéke elkezd visszatöltődni - ekkor a fegyver eltűnik.
