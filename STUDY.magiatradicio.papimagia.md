@@ -94,7 +94,7 @@ Istenek kategorizálása: 4-14. Ezen a képzettség szinten kezdhetne csak el va
 ---
 ### Ceremoniális mágia
 
-Kidolgozni a hozzávalókat.
+Misényi, 1 nagy varázslat. Óráktól, napokig terjedhet.
 
 
 ---
