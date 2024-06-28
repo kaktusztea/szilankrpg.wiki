@@ -41,10 +41,9 @@ Itt is meg kell válaszolni, hogy magasabb szinteken hogyan unlockolódnak a sz�
 
 **Még egy megjegyzés: **Ezzel az egész manaháló kérdéssel kapcsolatban egy picit még megkockáztatnám, hogy hátrébb is léphetnénk, és beismerhetnénk, hogy az ynevi mágia nagyon direktben lenyúlja a D&D lore-ját, csak ott nem manaháló, hanem Weave van. Én azt mondom, hogy ha meg lehet tenni anélkül, hogy ellentmondásba keverednénk a magus könyvekkel, akkor gondolkodjunk el rajta, hogy valami kreatívat, sajátot találunk ki a manaháló helyett. 
 
-## **Papi szférák**
 
-A papok teljes Szférákat kapnak meg (amelyek technikailag 2 Arkánumot tartalmaznak).
-
+---
+---
 
 ## Pap túlvilági lények űzése
 
@@ -54,6 +53,9 @@ A papok teljes Szférákat kapnak meg (amelyek technikailag 2 Arkánumot tartalm
 
 ---
 ## Általánosságok, TODO
+
+- spamming, folyamatos varázslás gátja
+- AuraErő táblázat: ne 3, hanem 2-es bontás legyen
 
 - Papi mágia tradíciók
   - 4.szint minimum: mint a többi mágia tradíciónál, varázsolni itt is csak a szféra 4. képzettség szintjétől lehet. Alatta a tudás csak lexikális (ráadásul felületes is :).
@@ -65,24 +67,6 @@ A papok teljes Szférákat kapnak meg (amelyek technikailag 2 Arkánumot tartalm
 - Minden istennél fel van sorolva, hogy mely szférákat ural, valamint ki van fejtve, hogy az egyes szférákat papja milyen egyedi módon tudja alkalmazni. Például Ranagol papja a „Lelki utak” szféra alatti nem anyagi síkokra való gondolati utazások közül csak a mentálsíkra tehet látogatást, míg Noir papja például az Antyss-ra.
 - Sámánmágia: Papi mágia alá tartozzon vagy külön Tradíció?
 
-
----
-## Papi mágia alapjai (MODELLEK)
-
-- A.) Kegy pont legyen
-  - képzettségpróbás szférákkal (mágiaiskolák (átlagos képz))
-  - biztos tudásos szférákkal (mágiaiskolák (átlagos képz))
-  - **Probléma: varázslatok erősítésének kérdése!**
-
-- B.) Nincs Mana, nincs Kegy, van egy Papi tradíció (Átfogó) és varázslat-szférák, mint mágia iskolák (képzettségek)
-  - Tápos dolgok fortélyba
-  - A varázslatoknak Szféra szint követelménye van és **Biztos tudás szükséges**! (?)
-  - Pont nélkül biztos tudásból
-  - **Itt fokozottan probléma: varázslatok erősítésének kérdése!**
-   
-- C.) Átfogó képzettség: pl. „Vallásgyakorlat – Domvik”
-  - alatta Szférák képzettségként
- 
 ---
 
 ### Istenek, befolyásuk és szféráik
@@ -103,11 +87,8 @@ Istenek kategorizálása: 4-14. Ezen a képzettség szinten kezdhetne csak el va
 ---
 ### Ceremoniális mágia
 
-Az alapeset, hogy egy papi varázslat _nem_ hajtható végre ceremoniális formában. Ahol igen, ott ezt külön jelezzük.
+Kidolgozni a hozzávalókat.
 
-Azon varázslatokra, amelyek végrehajthatóak ceremoniális formában, az alábbi szabályok érvényesek:
-
-⭕TODO⭕
 
 ---
 ### Közös rituálé
