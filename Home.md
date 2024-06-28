@@ -50,7 +50,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 - [Mágia - Aura](STUDY.magia.Aura)
 - [Mágia - Metamágia](STUDY.magia.metamagia)
 - [Mágia - Fortélyok](STUDY.magia.fortelyok)
-- [Mágia - célzása](STUDY.magia.celzasa)
+- [Mágia - Mágikus célzás](STUDY.magikus.celzas)
 
 <br/>
 
