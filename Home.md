@@ -30,6 +30,7 @@
 
 Nagy, átfogó struktúrális tervek, modellek.
 
+### STUDY - NEXT
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Lovasharc](STUDY.lovasharc)
 - [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
@@ -37,17 +38,20 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 <br/>
 
+### STUDY - Mágiarendszer
+- [Mágia - WORK](STUDY.magia.work)🛠️
+- [RAW mágia ötletek](./RAW.magia) 🛠️
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia - Alapszabályok](STUDY.magia.alapszabalyok)
 - [Mágia - szférák, iskolák](STUDY.magia.szferak.iskolak)
-- [Mágia - célzása](STUDY.magia.celzasa)
 - [Mágia - Aura](STUDY.magia.Aura)
 - [Mágia - Metamágia](STUDY.magia.metamagia)
 - [Mágia - Fortélyok](STUDY.magia.fortelyok)
-- 🛠️[Mágia - WORK](STUDY.magia.work) • **[RAW mágia ötletek](./RAW.magia)** 🛠️
+- [Mágia - célzása](STUDY.magia.celzasa)
 
 <br/>
 
+### STUDY - Mágiatradíciók
 - [Mágia Tradíció - Magasmágia](STUDY.magiatradicio.magasmagia)
 - [Mágia Tradíció - Vulgármágia](STUDY.magiatradicio.vulgarmagia)
 - [Mágia Tradíció - Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
@@ -65,24 +69,31 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 <br/>
 
+### STUDY - Szellemi tradíciók
 - [Tradíciók](STUDY.tradiciok)
-  - [Slan Tradíció](STUDY.slan)
-  - [Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
+- [Slan Tradíció](STUDY.slan)
+- [Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 
 <br/>
 
-- [Pszí](./STUDY.pszi) • [Pszí diszciplínák](STUDY.pszi.diszciplinak) • **[Raw pszí](./RAW.pszi)**
+### STUDY - Pszí
+- [Raw pszí](./RAW.pszi)
+- [Pszí](./STUDY.pszi)
+- [Pszí diszciplínák ömlesztve](STUDY.pszi.diszciplinak)
 
 <br/>
 
+### STUDY - Rendszerhangolás
 - [Fortélyok táp-kategóriái](STUDY.fortelyok.tap.kategoriai)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Bestiárium](STUDY.bestiarium)
 
+<br/>
+
 ---
 ## Harcszimulációk
 
-- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](./HARC.01)
+[Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](./HARC.01)
 
 ---
 ## Karakteralkotó eszközök, segédletek
