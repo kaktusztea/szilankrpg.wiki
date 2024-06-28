@@ -1,3 +1,5 @@
+Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
+
 ## TODO: Varázslatok
 Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
 
