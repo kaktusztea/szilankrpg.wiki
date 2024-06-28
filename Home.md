@@ -39,7 +39,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 <br/>
 
 ### STUDY - Mágiarendszer
-- [Mágia - WORK](STUDY.magia.work)🛠️
+- [Mágia - NEXT](STUDY.magia.next)🛠️
 - [RAW mágia ötletek](./RAW.magia) 🛠️
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia - Alapszabályok](STUDY.magia.alapszabalyok)
