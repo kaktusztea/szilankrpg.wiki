@@ -128,9 +128,8 @@ Az összes KT eltűnik.
 
 Ereklyét fel kell áldozni
 
-
 ---
-## Villámcsapás
+## Villámcsapás
 
 k100 méterre csap be 
 
