@@ -1,5 +1,4 @@
-## Papi Általános varázslatok
-
+## Papi varázslatok
 
 ### 🛑 NE LEGYEN 🛑
 - Isteni áldás
@@ -7,58 +6,7 @@
 - Fiatalítás
 
 ---
-
-### Asztrálpillantás
- - Szféra: Lélek
- - VR: 2
- - Asztrálsíkra bepillantasz. Ilyenkor 
-
-
 ---
-### Asztrál átok
-Rácsimpaszkodtatsz egy Asztál lényt az áldozatra
- - Szféra: Lélek, Idézés
- - VR: 2
- - Asztrállény erőssége: Szakrálminimum
-
-
----
-### Evilági állat/lény idézése/szólítása
- - Szféra: Idézés, Lélek
- - VR: 2
- - Szakrálminimum
-  - 3.szint: kis lények (madár, rágcsálók, denevér  (max 1 csoportnyi)).
-     - Ha konkrét állat fajtát akarok, akkor
-        - `+3` szint szükséges
-        - állati komponens kell. Pl. medvéhez egy medvefog.   
-  - 6.szint: ragadozó jön, veszélyességük kb. ugyanakkora, hogy melyik, az random
-     - 2 farkas, 1 medve, 3 róka, 2 delfin, 1 bálna (csak tengeren), 1 ocsány
-     - Ha konkrét állat fajtát akarok, akkor
-        - `+3` szint szükséges
-        - állati komponens kell. Pl. medvéhez egy medvefog.
-  - 9.szint: gyengébb szörny (medvehéja, Panthal-massza, Káosz-lények, Kráni harcikutya)
-  - 12.szint: erős szörny (Sárkánygyík, Kékgyík)
-  - 15.szint: Legendás szörny (Legtáposabb állati intelligenciájú állat a Bestiáriumból akár tengerből is. Krák, Tengeri kígyó, Jégdémon.)
-- Megidézel/szólítasz egy állati intelligenciájú lényt. Csak olyat tudsz, amely istenednek tetsző, vagy semleges lény.
-- Ha véletlenül van ilyen lény a környéken (szitufüggő, KM dönt), akkor `-6` követelményre és akkor nem odateleportál(nak), hanem odajön(nek).
-- A lénynek 1 db parancsot adhatsz. Pl. támadjon rá ellenfeleidre, ússzon át a folyón.
-- Öngyilkos parancsot nem adhatsz.
-- A lénynek a pappal semleges a viszonya, alapból nem támadja meg, de visszatámad, ha rátámadsz.
-- Csak olyan lényt tud idézni, amely életképes marad a helyszínen.
-- Ami nem normális állat, hanem ritka/mágikus lény (9.szint+), ott Komponens szükséges a varázslathoz.
-  - Az adott lény egy testrésze
-  - drágakő
-  - szakrális tárgy, stb.
-
-
-
-
-
-## TODO Papi mágia ####################################
-- spamming, folyamatos varázslás gátja
-- AuraErő táblázat: ne 3, hanem 2-es bontás legyen
-
-
 
 ## Gyógyítás ###########################################
 Szféra: Életerő
