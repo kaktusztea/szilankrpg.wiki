@@ -50,6 +50,13 @@ Itt is meg kell válaszolni, hogy magasabb szinteken hogyan unlockolódnak a sz�
 - komplexitás próba
 - ellenpróba Erősség ellen
 
+## Formulák
+- Igaz szó: csak növeli az Emberismeretet, nem tuti, Követelmény: 5.szint
+- Egyéválás: ceremoniális. Képek villannak be, nem 1:1-ben látsz mindent. Megérzések villannak be. ⭕Esetleg kitenni fortélyba.⭕
+- Életérzékelés: ⭕TODO⭕
+- Jellemérzékelés: ez is csak Emberismeretet növel. Követelmény: 3.szint
+
+
 
 ---
 ## Általánosságok, TODO
