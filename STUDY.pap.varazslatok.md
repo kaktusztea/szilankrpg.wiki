@@ -1,9 +1,8 @@
 ## Papi varázslatok
 
-### 🛑 NE LEGYEN 🛑
-- Isteni áldás
-- Hazatérés
-- Fiatalítás
+### 🛑 NE LEGYENEK 🛑
+
+[link](https://github.com/kaktusztea/km100/wiki/x%5BAR%5D.papi.magia#ne-legyenek-var%C3%A1zslatok)
 
 ---
 ---
