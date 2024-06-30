@@ -27,11 +27,9 @@
 - [Hátterek](https://github.com/kaktusztea/km100/blob/master/md/020_hattererek.md)
 
 ---
-## STUDY
-
-Nagy, átfogó struktúrális tervek, modellek.
-
 ### STUDY - NEXT
+
+Ezzel kéne legközelebb foglalkozni.
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Lovasharc](STUDY.lovasharc)
 - [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
