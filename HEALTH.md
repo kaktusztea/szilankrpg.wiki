@@ -22,6 +22,8 @@ km100.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue ticke
 
 ## Helyesírás ellenőrzés
 
+Ez még nem aktív, de ezt a python libraryt érdemes majd használni.
+
 - Hunspell: https://github.com/nytud/hunspellpy
 - aff, dic files (nem tudom, kell -e): [innen](http://hlt.sztaki.hu/resources/hunspell/Hungarian/)
 ```
