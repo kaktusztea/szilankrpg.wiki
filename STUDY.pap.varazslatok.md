@@ -75,15 +75,15 @@ Vegyük külön 2 varázslatba.
 
 Körönként x ÉP (kör legvégén) visszatér.
 
-5. szint: 1 ÉP / kör
+**5. szint**: 1 ÉP / kör
 
-7. szint: 2 ÉP / kör
+**7. szint**: 2 ÉP / kör
 
-10.szint: 3 ÉP / kör
+**10.szint**: 3 ÉP / kör
 
-12.szint: 4 ÉP / kör
+**12.szint**: 4 ÉP / kör
 
-15.szint: 5 ÉP / kör 
+**15.szint**: 5 ÉP / kör 
 
 ---
 ## Életerő szipolyozása, átadása
@@ -112,11 +112,11 @@ Varázslás ideje: Harci
 
 Akinek a fegyverére varázsol, az sebzéskor a seb egy részét átáramoltatja a forgatójába.
 
-5. szint: 1 ÉP-t szív el (max)
+**5. szint**: 1 ÉP-t szív el (max)
 
-7. szint: 2 ÉP-t szív el (max)
+**7. szint**: 2 ÉP-t szív el (max)
 
-10.szint: 3 ÉP-t szív el (max)
+**10.szint**: 3 ÉP-t szív el (max)
 
 Követelmény: halál istenek
 
