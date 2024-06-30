@@ -4,13 +4,13 @@ Mágia
 - Ordani (godoni?) Tűzmágia
 - Bárdmágia
 - Sámánmágia
-- Ork Énekmondói mágia
-- Rituális mágia
+  - Ork Énekmondói mágia
+  - Rituális mágia
 
 Szakrális
 - Papi mágia
 
-Misztikus
+Szellemi
 - Slan
 - Fejvadász
 - Dzsenn tradíció
