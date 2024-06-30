@@ -55,17 +55,18 @@ Nagy, átfogó struktúrális tervek, modellek.
 <br/>
 
 ### STUDY - Mágiatradíciók
-- [Mágia Tradíció - Magasmágia](STUDY.magiatradicio.magasmagia)
-- [Mágia Tradíció - Vulgármágia](STUDY.magiatradicio.vulgarmagia)
-- [Mágia Tradíció - Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
-- [Mágia Tradíció - Bárdmágia](STUDY.magiatradicio.bardmagia)
-- [Mágia Tradíció - Illuzionista](STUDY.magiatradicio.illuzionista)
-- [Mágia Tradíció - Természeti mágia](STUDY.magiatradicio.termeszeti)
-- [Mágia Tradíció - Sámánmágia](STUDY.magiatradicio.samanmagia)
-- [Mágia Tradíció - Drágakőmágia](STUDY.magiatradicio.dragakomagia)
-- [Mágia Tradíció - Papi mágia](STUDY.magiatradicio.papimagia)
+
+- [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
   - [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
+- [Magasmágia](STUDY.magiatradicio.magasmagia)
+- [Vulgármágia](STUDY.magiatradicio.vulgarmagia)
+- [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Bárdmágia](STUDY.magiatradicio.bardmagia)
+- [Illuzionista](STUDY.magiatradicio.illuzionista)
+- [Természeti mágia](STUDY.magiatradicio.termeszeti)
+- [Sámánmágia](STUDY.magiatradicio.samanmagia)
+- [Drágakőmágia](STUDY.magiatradicio.dragakomagia)
 
 <br/>
 
