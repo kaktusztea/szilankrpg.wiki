@@ -59,7 +59,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 - [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
-  - [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
+  - [Gyógyítás szféra](STUDY.papimagia.eletero.gyogyitas)
 - [Magasmágia](STUDY.magiatradicio.magasmagia)
 - [Vulgármágia](STUDY.magiatradicio.vulgarmagia)
 - [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
