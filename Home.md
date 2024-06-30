@@ -44,13 +44,13 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 &#8203;
 
-- [Mágia - Mágiaelmélet](STUDY.magiaelmelet)
-- [Mágia - Alapszabályok](STUDY.magia.alapszabalyok)
-- [Mágia - Szférák, Arkánumok](STUDY.magia.szferak.arkanumok)
-- [Mágia - Aura](STUDY.magia.Aura)
-- [Mágia - Metamágia](STUDY.magia.metamagia)
-- [Mágia - Fortélyok](STUDY.magia.fortelyok)
-- [Mágia - Mágikus célzás](STUDY.magikus.celzas)
+- [Mágiaelmélet](STUDY.magiaelmelet)
+- [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
+- [Mágikus Szférák, Arkánumok](STUDY.magia.szferak.arkanumok)
+- [Aura](STUDY.magia.Aura)
+- [Metamágia](STUDY.magia.metamagia)
+- [Misztikus Fortélyok](STUDY.misztikus.fortelyok)
+- [Mágikus célzás](STUDY.magikus.celzas)
 
 <br/>
 
