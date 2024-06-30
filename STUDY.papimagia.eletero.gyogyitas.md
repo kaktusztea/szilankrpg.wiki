@@ -1,4 +1,4 @@
-## Papi mágia - Gyógyítás szféra
+## Papi mágia - Életerő szféra - Gyógyítás formula
 
 → Lásd még [STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
 
