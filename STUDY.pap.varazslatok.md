@@ -40,6 +40,7 @@ Akkor lehet, ha új ÉP sebet kap.
 Szféra: Anyag, Életerő
 
 Varázslás ideje: Nyugalmi
+
 Hatótáv: Érintés
 
 Mint anyagot eltűntet. De a méreg által okozott betegséget nem. Azt a Betegség gyógyítás csinálja.
@@ -75,9 +76,13 @@ Vegyük külön 2 varázslatba.
 Körönként x ÉP (kör legvégén) visszatér.
 
 5. szint: 1 ÉP / kör
+
 7. szint: 2 ÉP / kör
+
 10.szint: 3 ÉP / kör
+
 12.szint: 4 ÉP / kör
+
 15.szint: 5 ÉP / kör 
 
 ---
@@ -88,8 +93,11 @@ Varázslás ideje: Nyugalmi
 Hatótáv: Érintés
 
 Lefogni az áldozatot.
+
 Életerőt leszív az áldozattól és átadja magának, vagy egy választott célpontnak.
+
 Annyi ÉP szívható el, amennyi maradt az áldozatban. KT-t nem okoz.
+
 Aurán látszik, mert feketemágia.
 
 6.szint: meg tudod csinálni a varázslatot
@@ -105,7 +113,9 @@ Varázslás ideje: Harci
 Akinek a fegyverére varázsol, az sebzéskor a seb egy részét átáramoltatja a forgatójába.
 
 5. szint: 1 ÉP-t szív el (max)
+
 7. szint: 2 ÉP-t szív el (max)
+
 10.szint: 3 ÉP-t szív el (max)
 
 Követelmény: halál istenek
@@ -113,18 +123,22 @@ Követelmény: halál istenek
 
 ---
 ## Gyógyító tűz
+
 Szféra: Életerő, Anyag / Jelenségek
 
 Hatótáv: Közvetlen
+
 Varázslás ideje: Ceremoniális
 
-Sogronitál működik csak. Máglyán felgyújtja és a tűz meggyógyítja.
+Sogronitál működik csak. Máglyán felgyújtja az alanyt és a tűz meggyógyítja.
 
 ---
 ## Szférák zenéje
 
 Szféra: Életerő
+
 Hatótáv: Közvetlen
+
 Varázslás ideje: Ceremoniális
 
 Szférák zenáje szerű. Órákat vesz igénybe. Nagymise.
@@ -163,6 +177,7 @@ Szférák:
 Szférák: Idézés, Életerő
 
 Hatótáv: Érintés
+
 Varázslás ideje: Nyugalmi
 
 Hulla kell hozzá. Az isten küld egy lelket, aki beleköltözik a holttestbe és mozgatni kezdi.
@@ -180,11 +195,13 @@ Meddig marad itt? 1 napig.
 
 ---
 ## Holtak megelevenítése
+
 Szférák: Anyag, Életerő
 
 Az összes holttestet megeleveníti. A papnak folyamatosan koncentrálnia kell.
 
 Alap harcérték: TODO
+
 HM: TODO
 
 - Kisszféra
@@ -337,4 +354,3 @@ A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
 ## Ellana Termékenysége
 
 Zónában gyógyítja a terméketlenséget
-
