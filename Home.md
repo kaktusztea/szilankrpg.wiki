@@ -74,7 +74,6 @@ Nagy, átfogó struktúrális tervek, modellek.
 <br/>
 
 ### STUDY - Szellemi tradíciók
-- [Tradíciók](STUDY.tradiciok)
 - [Slan Tradíció](STUDY.slan)
 - [Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 
@@ -113,6 +112,7 @@ Nagy, átfogó struktúrális tervek, modellek.
 ## Archív
 
 - [Archive - Papi mágia](x[AR].papi.magia)
+- [Archive - Tradíciók](x[AR].study.tradiciok)
 - [Archive - Aura: Modell-B](x[AR].aura.modell.b)
 - [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
 - [Archive - Páncélok, páncél struktúrák kutatott anyagai](x%5BAR%5D.pancel.struktura.kutatas)
