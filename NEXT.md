@@ -12,7 +12,14 @@
 RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
 
 ---
-## Dzsenn tradíció:
+## Game sheets
+
+Nyomtatható.
+
+ÉP táblázat, VÉ mező
+
+---
+## Dzsenn tradíció
 
 Ha van Magasmágia Tradíciója IS, akkor megkapja a "Dzsenn Tradíció" szintjével egyező Mentálmágiát.
 
