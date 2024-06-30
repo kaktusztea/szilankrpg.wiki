@@ -69,7 +69,7 @@ Szféra: Életerő
 - Érintéssel harc előtt, harc alatt tart
 
 2.) Egész csapatra. Ez is Harci.
-Folyamatos fenn kell tartani és a pap nem tud sétálni tud max. Harcolni nem tud.
+Folyamatos fenn kell tartani és a pap sétálni tud max. Harcolni, mást varázsolni nem tud.
 
 Vegyük külön 2 varázslatba.
 
