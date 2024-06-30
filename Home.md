@@ -20,8 +20,9 @@
 ---
 ## Progress: Képzettségek, Fortélyok, Hátterek
 
+- [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
+
 - [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/031_kepzettseglista.md)
-  - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
 - [Általános, Érzék, alvilági és fizikai fortélyok](https://github.com/kaktusztea/km100/blob/master/md/041_altalanos_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp;[Harci, távharc és lovas fortélyok](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)&nbsp;&nbsp;-&nbsp;&nbsp; [Misztikus és mágia fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_misztikus_magia_fortelyok.md) 
 - [Hátterek](https://github.com/kaktusztea/km100/blob/master/md/020_hattererek.md)
 
