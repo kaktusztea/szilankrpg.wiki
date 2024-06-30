@@ -2,6 +2,21 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
+## Papi Gyógyítás varázslat
+
+[link](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok#gy%C3%B3gy%C3%ADt%C3%A1s)
+
+---
+## STUDY oldal minden Szférának, Arkánumnak
+
+RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
+
+---
+## Dzsenn tradíció:
+
+Ha van Magasmágia Tradíciója IS, akkor megkapja a "Dzsenn Tradíció" szintjével egyező Mentálmágiát.
+
+
 ---
 ## Pap varázslatok feldolgozása
 
