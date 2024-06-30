@@ -1,6 +1,12 @@
 # Agóra - átbeszélendők személyesen
 
+---
+## Varázslók Mágikus Akarata
 
+Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
+Márk szerint ne, maradjon az Af.
+
+---
 ## Asztrálvilág lények, varázslás
 
 Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző hatások felhívhatják ránk az ott élő lények figyelmét. Akkor képesek hatni ránk.
