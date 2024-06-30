@@ -1,5 +1,20 @@
 # Agóra - átbeszélendők személyesen
 
+
+## Asztrálvilág lények, varázslás
+
+Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző hatások felhívhatják ránk az ott élő lények figyelmét. Akkor képesek hatni ránk.
+
+- Rossz passzban van: könyebben ráakadnak az asztrállények
+- Mentális fáradtság egész napos könyvelés: könyebben ráakadnak a mentállények
+- Asztrál idézés/átok: a varázsló felhívja a figyelmet az áldozatra az Asztrálsíkon és ráidéz egy asztrállényt.
+  - Asztrállény megszáll, egy boldogságlény is megszállhat. Bárgyú boldogság hatása.
+- Mentál idézés/átok: a varázsló felhívja a figyelmet az áldozatra a Mentálsíkon és ráidéz egy mentállényt.
+
+Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsíkon és könnyen rájuk akadnak asztrállények. Hely Aura vs JK Aura.
+
+
+---
 ## [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
 
 Most 2 fokú. Legyen 1?
