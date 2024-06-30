@@ -106,9 +106,8 @@ Nagy, átfogó struktúrális tervek, modellek.
 
 → /segedletek és /work könyvtárakban
 
-- [karakteralkoto_v8.6.1.ods](https://github.com/kaktusztea/km100/blob/master/segedlet/karakteralkoto_v8.6.1.ods?raw=true)
-- [km100_NJK_karlap_v1.2.odt](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.2.odt?raw=true) • [PDF](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.2.pdf?raw=true), [kétoldalas ODT](https://github.com/kaktusztea/km100/blob/master/segedlet/km100_NJK_karlap_v1.1_ketoldalas.odt?raw=true)
-- [Study: Sebzés és VÉ csökkentés lépések száma](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
+- [Karakterlakotó](https://github.com/kaktusztea/km100/blob/master/md/start.md#karakteralkot%C3%B3)
+- [NJK karakterlap odt](https://github.com/kaktusztea/km100/blob/master/md/start.md#seg%C3%A9dletek-gyakori-oldalak)
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
 
 ---
