@@ -28,7 +28,7 @@ Szféra: Életerő
 **12.szint**: ms, 4 kat. KT is
 
 Nem lehet újrapróbálni.
-Akkor lehet, ha új ÉP
+Akkor lehet, ha új ÉP sebet kap.
 
 
 !Tesztelni:
