@@ -64,6 +64,12 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 Befejezni, beírni.
 
 ---
+## Képzettség template átalakítása
+
+A heading egyel kijjebb lesz.
+
+
+---
 ## Harci fortélyokon végigmenni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/034_harci_fortelyok.md)\
