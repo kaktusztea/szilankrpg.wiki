@@ -67,15 +67,17 @@ Nagy, átfogó struktúrális tervek, modellek.
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
   - [Gyógyítás szféra](STUDY.papimagia.szfera.gyogyitas)
 
-### Mágikus tárgyak
-- [Varázstárgyak](STUDY.varazstargyak)
-- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
-
 <br/>
 
 ### STUDY - Szellemi tradíciók
 - [Slan Tradíció](STUDY.slan)
 - [Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
+
+<br/>
+
+### Mágikus tárgyak
+- [Varázstárgyak](STUDY.varazstargyak)
+- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
 <br/>
 
