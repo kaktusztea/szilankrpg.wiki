@@ -7,7 +7,14 @@
 ## ✨ Általános papi varázslatok ✨
 
 ## Gyógyítás
-Szféra: Életerő
+
+https://github.com/kaktusztea/km100/wiki/STUDY.papimagia.eletero.gyogyitas
+
+**Szféra**: Életerő
+
+**Varázslás ideje**: Nyugalmi
+
+**Hatótáv**: Érintés
 
 **3.szint**: minden seb begyógyul (ms), KT megmaradnak + S2-ből jár Kábultság/Bódultság
 
@@ -35,11 +42,11 @@ Akkor lehet, ha új ÉP sebet kap.
 
 ---
 ## Méregsemlegesítés
-Szféra: Anyag, Életerő
+**Szféra**: Anyag, Életerő
 
-Varázslás ideje: Nyugalmi
+**Varázslás ideje**: Nyugalmi
 
-Hatótáv: Érintés
+**Hatótáv**: Érintés
 
 Mint anyagot eltűntet. De a méreg által okozott betegséget nem. Azt a Betegség gyógyítás csinálja.
 Ezt lehet h pl. Ranagol vagy Darton pap csinálja, de "Betegség gyógyítását" nem.
@@ -48,10 +55,11 @@ Méreg
 
 ---
 ## Betegség gyógyítás
-Szféra: Életerő
+**Szféra**: Életerő
 
-Varázslás ideje: Nyugalmi
-Hatótáv: Érintés
+**Varázslás ideje**: Nyugalmi
+
+**Hatótáv**: Érintés
 
 - Ez is: Méreg által okozott betegség gyógyítása. Ez ideiglenesen gyógyít, utána a méreg megint hat.
 - A Betegségeknél a Mérgek modelljét használjuk.
@@ -60,8 +68,11 @@ Hatótáv: Érintés
 
 ---
 ## Regeneráció
-Szféra: Életerő
-- Varázslás ideje: Harci VAGY Folyamatos
+**Szféra**: Életerő
+
+**Varázslás ideje**: Harci VAGY Folyamatos
+
+**Hatótáv**: Közvetlen
 
 1.) Harci
 
@@ -85,10 +96,11 @@ Körönként x ÉP (kör legvégén) visszatér.
 
 ---
 ## Életerő szipolyozása, átadása
-Szféra: Életerő
+**Szféra**: Életerő
 
-Varázslás ideje: Nyugalmi
-Hatótáv: Érintés
+**Varázslás ideje**: Nyugalmi
+
+**Hatótáv**: Érintés
 
 Lefogni az áldozatot.
 
@@ -103,10 +115,12 @@ Aurán látszik, mert feketemágia.
 
 ---
 ## Vámpír fegyver
-Szféra: Életerő
 
-Hatótáv: Érintés
-Varázslás ideje: Harci
+**Szféra**: Életerő
+
+**Varázslás ideje**: Harci
+
+**Hatótáv**: Érintés
 
 Akinek a fegyverére varázsol, az sebzéskor a seb egy részét átáramoltatja a forgatójába.
 
@@ -122,18 +136,18 @@ Követelmény: halál istenek
 ---
 ## Gyógyító tűz
 
-Szféra: Életerő, Anyag / Jelenségek
+**Szféra**: Életerő, Anyag / Jelenségek
 
-Hatótáv: Közvetlen
+**Hatótáv**: Közvetlen
 
-Varázslás ideje: Ceremoniális
+**Varázslás ideje**: Ceremoniális
 
 Sogronitál működik csak. Máglyán felgyújtja az alanyt és a tűz meggyógyítja.
 
 ---
 ## Szférák zenéje
 
-Szféra: Életerő
+**Szféra**: Életerő
 
 Hatótáv: Közvetlen
 
