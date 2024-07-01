@@ -1,5 +1,40 @@
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
+## Tradíciók egyedi jellemzői
+
+Pár szavas 
+
+### Papi mágia
+
+- nem kell varázslatait koncentrációval fenntartania
+
+### Magasmágia
+
+- xyz
+
+### Vulgármágia
+- xyz
+
+### Ordani Tűzmágia
+- xyz
+
+### Bárdmágia
+- xyz
+
+### Illuzionista
+- xyz
+
+### Természeti mágia
+- xyz
+
+### Sámánmágia
+- xyz
+
+### Drágakőmágia
+- xyz
+
+
+---
 ## TODO: Varázslatok
 Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
 
