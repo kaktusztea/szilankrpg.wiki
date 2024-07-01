@@ -63,15 +63,15 @@ Hatótáv: Érintés
 ---
 ## Regeneráció
 Szféra: Életerő
+- Varázslás ideje: Harci VAGY Folyamatos
 
 1.) Harci
 
 - Érintéssel harc előtt, harc alatt tart
 
-2.) Egész csapatra. Ez is Harci.
-Folyamatos fenn kell tartani és a pap sétálni tud max. Harcolni, mást varázsolni nem tud.
+2.) Egész csapatra. Ez is Harci, de a varázslás folyamatos, addig tart a hatás, amíg a pap varázsol. Ez alatt a pap legfeljebb sétálni tud, harcolni, mást varázsolni nem.
 
-Vegyük külön 2 varázslatba.
+Vegyük külön 2 varázslatba?
 
 Körönként x ÉP (kör legvégén) visszatér.
 
