@@ -29,7 +29,8 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 - xyz
 
 ### Sámánmágia
-- xyz
+- állat alakban nem kell koncentrálnia az alak fenntartásához
+- állat alakban is tud varázsolni ??
 
 ### Drágakőmágia
 - xyz
