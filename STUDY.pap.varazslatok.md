@@ -361,6 +361,80 @@ A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
 <br />
 
 ---
+## ✨Krad pap varázslatai ✨
+
+### Múltbatekintés
+
+**Szféra**: Sors, Téridő
+
+**Hatótáv**: Érintés/Közvetlen(?)
+
+**Varázslás ideje**: Ceremoniális
+
+- Látomás
+- Mit
+  - Helyszín
+  - Tárgy
+  - Helyszín ÉS Tárgy: ha mindkettő megvan, akkor ez adja a legpontosabb látomást
+- Krad szemszögén keresztül látja a múltat. Ha pl. egy orwellánus jót tett, akkor azt is gonoszságnak ábrázolja.
+- Nem konkrét, vízió szerű. Szimbólumok is megjelennek. Nagyon szubjektív az esemény.
+- Történelmi esemény lehet; tárgy keletkezése (alkotó ilyenkor tuti ott lesz); fontos esemény, amit végrehajtottak vele; használat módja; tárgy jelentős gazdái
+  - a múltban is véd a fürkészéstől az Aura. Aurapróba, akit lenyom, azt látja.
+  - Pap Varázslat vs múltbéli áldozat
+  - Ha a múltbéli áldozat nyer, akkor érzékel egy láthatatlan entitást és varázsolhat rá.
+  - Ha a múltbélinek van idő arkánuma, akkor dobhat Téridő/Időmágia képzettségpróbát   vs   pap Téridő képzettség ekkor azt is tudja, hogy a jövőből lesnek.
+    - ha a múltbéli nyer, akkor "visszanéz" és varázsolhat is rá egyet (Harcit). Sőt, hatalomszavat is! 
+  - elég rizikós lehet pl. ereklyék keletkezésére visszanézni
+- Gyilkos fegyverre nem muxik, hogy "ki tette", hanem a fegyver keletkezését, vagy fontos történelmi eseményt mutat, amiben részt vett. Egy toll, amiverl aláírták a békét.
+  - mikortól lesz valami történelmi esemény? Minimum 1 év.
+- távoli
+- legendás történéseket a kollektív tudat torzítja, legendásabbá teszi. A valós esemény megpillantásához magas szint kell.
+- A legendának, eseményeknek is legyen Aurája. Minél többen emlékeznek rá, annál erősebb.
+  - ha ezt áttöri a pap, lenyomja az esemény auráját, akkor látja a valóságot
+  - ha nem töri át, nem érzi, hogy nem valós volt az esemény és nem is kételkedik. Ekkor a kollektív tudat emlékezetének megfelelő eseményt, a legendát látja.
+  - ha közelíti az Aurát, de még nem üti át, akkor lásson a valós eseményből is bevillanásokat
+  - pl. Excalibur: le kell győzni az Auráját ÉS az eseményt is (pl. tó tündére adta át)
+
+Egy tárgyhoz csak történelmi, jelentős eseményre lehet visszatekinteni. Vagy egy más tekintetből fontos emlékre.
+
+Egy tárgyhoz kötött emlékeknek egyre erősebb a múltbeli aurája.
+
+Pl. 2. korból egy kőkanál, amivel egy elf tábornok evett vele (pl fontos csata napja). Ha erre a 2. kori eseményre nagyon magas az Aura.
+
+Ha ez egy fontos esemény volt, amire sokan emlékeznek (pl fontos csata napja), akkor még magasabb az Aura.
+
+Ugyanennek a 100 évvel ezelőtti eseménynek az Auraája szinte semmi.
+
+Visszatekinteni csak kiemelt eseményekre tudsz visszatekinteni. Minimum: családi legendárium része legyen. Vagy egy kalandozócsapat sztorizik a saját kalandjairól.
+
+Jelentősség:
+- vagy sokan emlékeznek rá
+- vagy sok embert érintett a múltban. Pl. tömeges faluirtás, amire senki nem emlékszik, akkor is jelentős.
+
+
+Utazás ez a varázslat. Kérdez-felelek (KM).
+
+
+3.szint: hetedkor előtti vagy nem
+
+5.szint: max ötödkori vagy előtte
+
+7.szint: max harmadkor vagy előtte
+
+9.szint: konkrét kort meg tudja mondani
+
+10: 
+
+11.szint: 
+
+12.szint: 1.korba visszanézni
+
+13.szint: 
+
+
+<br />
+
+---
 ## ✨Ellana pap varázslatai ✨
 
 ## Ellana Termékenysége
