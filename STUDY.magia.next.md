@@ -71,7 +71,7 @@ Hatalom italából is sok van.
 
 - valami korlát kell, hogy ne legyen túl erős tűzzel irtó "gép"
 
-- Sogron 
+- Sogron náluk valójában egy tűz síkúr, csak nem tudják. Szerafisták.
 
 
 ### Bárdmágia
