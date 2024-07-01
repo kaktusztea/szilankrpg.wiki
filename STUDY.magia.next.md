@@ -17,7 +17,7 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 - xyz
 
 ### Ordani Tűzmágia
-- xyz
+- tűzokozta sebei nyom nélkül képesek begyógyulni
 
 ### Bárdmágia
 - xyz
