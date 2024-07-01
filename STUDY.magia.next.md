@@ -7,14 +7,29 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 
 ### Papi mágia
 
-- nem kell varázslatait koncentrációval fenntartania
+- nem koncentrációval kell varázslatait fenntartania, tehát nem törik meg a varázslat, ha megzavarják. Ha következő cselekedete a folytatás, akkor tudja.
+
+- Hátrány:
+  - legkevesebb visszajelzést kapja a pap, hogy sikerült-nem sikerült. Nincs visszacsatolás.
+  - nincsenek megérzések, mert a csodát terjeszti ki
+
 
 ### Magasmágia
 
-- xyz
+- legtudományosabb
+- Tudományos ismeretanyagot ad, a konkrét arkánumok ismeret képzettségként is funkcionálnak. Sok tudományos ismerete van a mágiáról. "Sokat olvastam a haragról." - Asztrálmágus
+- Jellegeket érzékel (9, 12, 15. szintek spéciei)
+  - Pl. Asztrálmágus hangulatokat érez az Aurájával. Ezek iskolánként vannak.
+  - "Valami nem stimmel az idővel" - 
+  - szuper jó térérzéke van - magas szintű Térmágus
+
+
 
 ### Vulgármágia
-- xyz
+
+- Hátrány: sok a komponens, vannak mágiák, amik nélküle nem is mennek
+
+
 
 ### Ordani Tűzmágia
 - tűzokozta sebei nyom nélkül képesek begyógyulni
