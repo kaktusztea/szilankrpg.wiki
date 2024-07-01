@@ -17,18 +17,41 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 ### Magasmágia
 
 - legtudományosabb
+- legkevésbé itt kellnek a komponensek. Nagyon magasszintűeknél lehet, de azok drágák.
 - Tudományos ismeretanyagot ad, a konkrét arkánumok ismeret képzettségként is funkcionálnak. Sok tudományos ismerete van a mágiáról. "Sokat olvastam a haragról." - Asztrálmágus
 - Jellegeket érzékel (9, 12, 15. szintek spéciei)
   - Pl. Asztrálmágus hangulatokat érez az Aurájával. Ezek iskolánként vannak.
   - "Valami nem stimmel az idővel" - 
   - szuper jó térérzéke van - magas szintű Térmágus
-
+- neki van a legerősebb visszacsatolása a mágiáról
 
 
 ### Vulgármágia
 
-- Hátrány: sok a komponens, vannak mágiák, amik nélküle nem is mennek
+- Hátrány:
+  - sok a komponens, vannak mágiák, amik nélküle nem is mennek
 
+- Előny: 
+  - viszont nem operál durva komponensekkel magasabb szintteken sem. Pl. akasztott ember zsírja drágakő helyett.
+
+Hatalom italából is sok van.
+
+- Hatalom itala legyen I.
+  - túl is használhatja (Kiégeti): plusz szintet ad, ekkor kell még egy hatalom itala
+  - van, amihez kifejezetten kell
+
+- Hatalom itala legyen II.
+  - KT-t okoz
+
+- Kímélő hatalom itala (III.)
+  - feles
+  - ez nem okoz Egészség minuszt
+
+- Szuper hatalom itala (IV).
+  - nem okoz semmi gondot
+  - k. drága
+  - pl. unikornisvérből
+  - pl. királyi vérből
 
 
 ### Ordani Tűzmágia
