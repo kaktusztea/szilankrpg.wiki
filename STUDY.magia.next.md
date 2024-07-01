@@ -31,6 +31,10 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 - Hátrány:
   - sok a komponens, vannak mágiák, amik nélküle nem is mennek
 
+- Közép:
+  - Olyan erőkkel játszanak, amiket nem feltétlenül értenek
+  - Vannak detektálós varázslataik (jobb, mint a pap), de alap megérzéseik nincsenek varázslás nélkül (rosszabb, mint a Magaasmágia)
+
 - Előny: 
   - viszont nem operál durva komponensekkel magasabb szintteken sem. Pl. akasztott ember zsírja drágakő helyett.
 
@@ -54,8 +58,15 @@ Hatalom italából is sok van.
   - pl. királyi vérből
 
 
-### Ordani Tűzmágia
+### Ordani Tűzmágia (Tűzvarázsló)
+
 - tűzokozta sebei nyom nélkül képesek begyógyulni
+- elemi mágia tűz erősebben hat
+
+- Hátrány: Godoni pszít is kell venni (TODO)
+
+- valami korlát kell, hogy ne legyen túl erős tűzzel irtó "gép"
+
 
 ### Bárdmágia
 - xyz
