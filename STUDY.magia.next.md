@@ -13,6 +13,9 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
   - legkevesebb visszajelzést kapja a pap, hogy sikerült-nem sikerült. Nincs visszacsatolás.
   - nincsenek megérzések, mert a csodát terjeszti ki
 
+- Domviknál működik a "jogászkodás".
+- Lingua Domini: Mágia Szférához tartozó ősi nyelv
+  - Ha lenne valaki, aki Od-dal is rendelkezik és 15.szinten beszéli a Lingua Dominit, ő képes lenne lelket teremteni.
 
 ### Magasmágia
 
@@ -63,9 +66,12 @@ Hatalom italából is sok van.
 - tűzokozta sebei nyom nélkül képesek begyógyulni
 - elemi mágia tűz erősebben hat
 
-- Hátrány: Godoni pszít is kell venni (TODO)
+- Hátrány:
+  - Godoni pszít is kell venni (TODO)
 
 - valami korlát kell, hogy ne legyen túl erős tűzzel irtó "gép"
+
+- Sogron 
 
 
 ### Bárdmágia
