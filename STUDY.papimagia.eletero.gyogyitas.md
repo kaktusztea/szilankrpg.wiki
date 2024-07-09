@@ -1,11 +1,6 @@
-## Papi mágia - Életerő szféra - Gyógyítás formula
+## Papi mágia - Életerő szféra
 
 → Lásd még [STUDY: Gyógyítás, gyógyulás](STUDY.gyogyitas.gyogyulas)
-
-### Követelmény
-
-- Tradíció - Papi mágia (Átfogó képzettség)
-- Szféra: Életerő
 
 ---
 ### Formulák
