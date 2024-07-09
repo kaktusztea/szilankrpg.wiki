@@ -98,11 +98,15 @@ Misényi, 1 nagy varázslat. Óráktól, napokig terjedhet.
 
 
 ---
-### Közös rituálé
+### Közös rituálé, csoportos varázslás
 
 Több pap egyesíti erejét egy közös szertartásban.
 
-TODO: milyen varázslatokra, hogyan, stb.
+Kisszféra: `+1` / fő: a pap és több sebesült kézen fogva kört alkotnak, a varázslat egyszerre, mindenkire hat. Csak Ceremoniális formában megvalósítható. (??)
+
+Kisszféra követelmény a résztvevőktől: csak az számít be +1-ként, akinek eléri Kisszférája a varázslat Erősségét.
+
+Az egyes varázslatoknál külön jelezzük amennyiben végrehajtható csoportos formában.
 
   
 ---
