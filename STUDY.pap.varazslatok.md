@@ -6,41 +6,7 @@
 ---
 ## ✨ Általános papi varázslatok ✨
 
-## Gyógyítás
 
-https://github.com/kaktusztea/km100/wiki/STUDY.papimagia.eletero.gyogyitas
-
-**Szféra**: Életerő
-
-**Varázslás ideje**: Nyugalmi
-
-**Hatótáv**: Érintés
-
-**3.szint**: minden seb begyógyul (ms), KT megmaradnak + S2-ből jár Kábultság/Bódultság
-
-**4.szint**: ms, S3-ból jár csak bódultság
-
-**5.szint**: ms, S4-ből jár csak bódultság
-
-**6.szint**: ms, minden seb begyógyul, KT megmaradnak
-
-**7.szint**: ms, 1 kat. KT is
-
-**8.szint**: ms, 2 kat. KT is, levágott végtag visszaillesztése azonnal, mielőtt rohadni kezdene
-
-**10.szint**: ms, 3 kat. KT is
-
-**12.szint**: ms, 4 kat. KT is
-
-Nem lehet újrapróbálni.
-Akkor lehet, ha új ÉP sebet kap.
-
-
-!Tesztelni:
-- 0 ÉP-ről visszahozás: a kaland végéig 1 ÉP-vel kevesebbje van ideiglenesen
-- vagy S4-ből visszahozásnál is?
-
----
 ## Méregsemlegesítés
 **Szféra**: Anyag, Életerő
 
