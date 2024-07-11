@@ -33,34 +33,6 @@ Méreg
 - rossz izület, öreg problémák is ide jönnek.
 
 ---
-## Regeneráció
-**Szféra**: Életerő
-
-**Varázslás ideje**: Harci VAGY Folyamatos
-
-**Hatótáv**: Közvetlen
-
-1.) Harci
-
-- Érintéssel harc előtt, harc alatt tart
-
-2.) Egész csapatra. Ez is Harci, de a varázslás folyamatos, addig tart a hatás, amíg a pap varázsol. Ez alatt a pap legfeljebb sétálni tud, harcolni, mást varázsolni nem.
-
-Vegyük külön 2 varázslatba?
-
-Körönként x ÉP (kör legvégén) visszatér.
-
-**5. szint**: 1 ÉP / kör
-
-**7. szint**: 2 ÉP / kör
-
-**10.szint**: 3 ÉP / kör
-
-**12.szint**: 4 ÉP / kör
-
-**15.szint**: 5 ÉP / kör 
-
----
 ## Életerő szipolyozása, átadása
 **Szféra**: Életerő
 
