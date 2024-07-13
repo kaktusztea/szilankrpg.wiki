@@ -7,32 +7,6 @@
 ## ✨ Általános papi varázslatok ✨
 
 
-## Méregsemlegesítés
-**Szféra**: Anyag, Életerő
-
-**Varázslás ideje**: Nyugalmi
-
-**Hatótáv**: Érintés
-
-Mint anyagot eltűntet. De a méreg által okozott betegséget nem. Azt a Betegség gyógyítás csinálja.
-Ezt lehet h pl. Ranagol vagy Darton pap csinálja, de "Betegség gyógyítását" nem.
-
-Méreg
-
----
-## Betegség gyógyítás
-**Szféra**: Életerő
-
-**Varázslás ideje**: Nyugalmi
-
-**Hatótáv**: Érintés
-
-- Ez is: Méreg által okozott betegség gyógyítása. Ez ideiglenesen gyógyít, utána a méreg megint hat.
-- A Betegségeknél a Mérgek modelljét használjuk.
-
-- rossz izület, öreg problémák is ide jönnek.
-
----
 ## Életerő szipolyozása, átadása
 **Szféra**: Életerő
 
