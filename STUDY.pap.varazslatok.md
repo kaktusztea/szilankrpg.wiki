@@ -72,7 +72,7 @@ A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
 
 Általános vagy Darton
 - Átkos béklyó elsöprését beolvasztani ide (bebörtönzött lélek kiszabadítása. Kell lélekcsapda érintése. A lélek visszatérhet a körfogásba?)
-- Hatás: max 1 órája halottat megérint, átsegíti a túlvilágra a lelket, hogy tudják megidézni, bebörtönözni, stb.
+- Hatás: max 1 órája halottat megérint, átsegíti a túlvilágra a lelket, hogy ne tudják megidézni, bebörtönözni, stb.
 
 
 <br />
