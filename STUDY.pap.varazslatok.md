@@ -5,11 +5,6 @@
 ---
 ---
 
-## Feltámasztás
-
-Ereklyét fel kell áldozni
-
----
 ## Belső síkok lényeinek megidézése
 
 Szférák:
