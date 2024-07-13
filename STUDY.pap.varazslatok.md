@@ -154,7 +154,7 @@ A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
   - 1 napnak el kell telnie 2 alkalom között.
 
 ---
-6. arc: "Az Eretnekek ostora"
+### 6. arc: "Az Eretnekek ostora"
 
 - Szféra: Lélek, Idézés, Mágia(Tradíció)
 - Hatótáv: Érintés (személyre) VAGY Közvetlen (területre)
