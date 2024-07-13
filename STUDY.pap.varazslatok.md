@@ -4,19 +4,8 @@
 
 ---
 ---
-## ✨ Általános papi varázslatok ✨
 
-## Gyógyító tűz
 
-**Szféra**: Életerő, Anyag / Jelenségek
-
-**Hatótáv**: Közvetlen
-
-**Varázslás ideje**: Ceremoniális
-
-Sogronitál működik csak. Máglyán felgyújtja az alanyt és a tűz meggyógyítja.
-
----
 ## Szférák zenéje
 
 **Szféra**: Életerő
