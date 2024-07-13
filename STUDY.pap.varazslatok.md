@@ -6,27 +6,6 @@
 ---
 ## ✨ Általános papi varázslatok ✨
 
-
-## Vámpír fegyver
-
-**Szféra**: Életerő
-
-**Varázslás ideje**: Harci
-
-**Hatótáv**: Érintés
-
-Akinek a fegyverére varázsol, az sebzéskor a seb egy részét átáramoltatja a forgatójába.
-
-**5. szint**: 1 ÉP-t szív el (max)
-
-**7. szint**: 2 ÉP-t szív el (max)
-
-**10.szint**: 3 ÉP-t szív el (max)
-
-Követelmény: halál istenek
-
-
----
 ## Gyógyító tűz
 
 **Szféra**: Életerő, Anyag / Jelenségek
