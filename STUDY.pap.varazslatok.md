@@ -5,28 +5,9 @@
 ---
 ---
 
-
-## Szférák zenéje
-
-**Szféra**: Életerő
-
-Hatótáv: Közvetlen
-
-Varázslás ideje: Ceremoniális
-
-Szférák zenáje szerű. Órákat vesz igénybe. Nagymise.
-
-Az összes KT eltűnik.
-
----
 ## Feltámasztás
 
 Ereklyét fel kell áldozni
-
----
-## Villámcsapás
-
-k100 méterre csap be 
 
 ---
 ## Belső síkok lényeinek megidézése
