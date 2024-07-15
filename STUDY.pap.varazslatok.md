@@ -4,24 +4,6 @@
 
 ---
 ---
-
-## Belső síkok lényeinek megidézése
-
-Szférák:
-- elementál: Idézés, Anyag
-- asztrál/mentál: Idézés, Lélek
-- természetszellem: Idézés, Jelenségek
-- antyss lényei: Idézés, Lélek (Morgena, Noir only)
-- élőholtak: Idézés, Lélek
-
-- Kisszféra
-  - 3.szint: 
-  - 6.szint: 
-  - 9.szint: 
-  - 12.szint:
-  - 15.szint: 
-
----
 ## Élőholt teremtése
 Szférák: Idézés, Életerő
 
