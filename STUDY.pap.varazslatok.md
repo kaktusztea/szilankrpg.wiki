@@ -4,25 +4,7 @@
 
 ---
 ---
-## Élőholt teremtése
-Szférák: Idézés, Életerő
 
-Hatótáv: Érintés
-
-Varázslás ideje: Nyugalmi
-
-Hulla kell hozzá. Az isten küld egy lelket, aki beleköltözik a holttestbe és mozgatni kezdi.
-A varázslat lejártakor a lélek eltávozik, a test összeomlik. Egyszerre csak 1 ilyen "ideiglenes" csapattagot készíteni. Ugyanazt a lelket 2x nem küldi.
-
-Meddig marad itt? 1 napig.
-
-- Kisszféra
-  - 5.szint: mászni, kúszni, lassan lépkedni tud, ész nélküli csoszogó zombi.
-  - 7.szint: TODO
-  - 9.szint: 
-  - 11.szint:
-  - 11.szint:
-  - 15.szint: 
 
 ---
 ## Holtak megelevenítése
