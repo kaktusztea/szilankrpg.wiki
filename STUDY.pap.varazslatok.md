@@ -16,21 +16,6 @@
 ---
 ## ✨Domvik 7 arca - varázslatok ✨
 
-### 1. arc: "Élet teremtője"
-
-- Szféra: Anyag, Jelenségek
-- Varázslás ideje: Ceremoniális
-- Hatótáv: Tömeg
-- Kisszféra: 6.szint
-  - Termékenység varázslat
-  - ami az alap Szertartás varázslatban ÉS (Domvik) bőségesebbé is teszi a termést (kb. 2x)
-  - a nők sok könnyebben teherbe esnek
-  - állatok sokkal könnyebben lesznek vemhesek.
-  - Aki terméketlen arra nem hat, arra Gyógyítás kell.
-  - minél magasabb szintű a varázslat, annál erősebb a hatás (ikerterhesség, stb)
-
-
----
 ### 2. arc: "A Hit védelmezője"
 
 - Széfa: Lélek (+Anyag)
