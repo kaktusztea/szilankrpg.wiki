@@ -3,35 +3,6 @@
 ⛔ [Ezek a varázslatok](https://github.com/kaktusztea/km100/wiki/x%5BAR%5D.papi.magia#ne-legyenek-var%C3%A1zslatok) ne legyenek.
 
 ---
----
-
-
----
-## Holtak megelevenítése
-
-Szférák: Anyag, Életerő
-
-Az összes holttestet megeleveníti. A papnak folyamatosan koncentrálnia kell.
-
-Alap harcérték: TODO
-
-HM: TODO
-
-- Kisszféra
-  - 5.szint: Harcmodor == Kisszféra
-  - 7.szint: 
-  - 9.szint: 
-  - 11.szint:
-  - 11.szint:
-  - 15.szint: 
-
-ÉP = Kisszféra x 2
-
-Hulla harcképtelenné tétele: 1 kör
-
-A hulla teljesen szétvágva is próbál még mozogni. A belek is mozognak.
-
----
 ## A Mindenség kapuja
 
 Általános vagy Darton
