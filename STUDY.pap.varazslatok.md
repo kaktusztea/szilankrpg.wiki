@@ -16,22 +16,7 @@
 ---
 ## ✨Domvik 7 arca - varázslatok ✨
 
-### 2. arc: "A Hit védelmezője"
 
-- Széfa: Lélek (+Anyag)
-- Hatótáv: Közvetlen
-- Varázslás ideje: ceremoniális
-- Hatás:
-  - AME VAGY MME (elég a Lélek)
-  - VAGY fizikai átalakítás ellen (Lélek ÉS Anyag)
-- Kisszféra
-  - 5.szint: alacsony szint: önmagára
-  - 7.szint: 1 emberre (magára vagy másra)
-  - 9.szint: magára +1 ember
-  - 11.szint: egész kis csoportra
-
-
----
 ### 3. arc: "A jóság forrása"
 
 - Szféra: Lélek
