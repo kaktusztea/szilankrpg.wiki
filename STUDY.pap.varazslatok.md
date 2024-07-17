@@ -16,17 +16,6 @@
 ---
 ## ✨Domvik 7 arca - varázslatok ✨
 
-
-### 3. arc: "A jóság forrása"
-
-- Szféra: Lélek
-   - Varázslás ideje: Nyugalmi
-   - Hatótáv: Közvetlen
-   - Kisszféra:
-   - Hatás: Empátiát plántál a szent szimbólumot látó emberekbe mikor egy elesett, segítségre szoruló személyt látnak. A pap szóban is megerősítheti a kérést, hogy segítsenek rajta, fogadják be, lássák el, stb.
-   - Erőssége = Kisszféra
-
-
 ---
 ### 4. arc: "A Gyógyító"
 - Szféra: Életerő
