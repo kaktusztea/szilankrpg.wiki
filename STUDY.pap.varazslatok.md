@@ -13,31 +13,6 @@
 <br />
 
 ---
----
-## ✨Domvik 7 arca - varázslatok ✨
-
----
-### 7. arc: "A Fekete Angyal"
-- Szféra: Idézés, Anyag, Mágia(Tradíció)
-- Hatótáv: Önmaga (csak!)
-- Varázslás ideje: Harci
-- Kisszféra: 7. szint
-- Leírás: A pap kimondja Exterminust. Egy gonosz lényt el lehet távolítani az életből, megváltja, hogy ne tudjon a jövőben bűnözni. Ismernie kell a bűnös illető hátterét, bűnei lajstromát.
-- Hatás:
-  - A pap egy sötét angyalhoz hasonlatossá válik. Arca szoborszerűvé válik, ruhája is átalakul, fekete, de csillogó vért jelenik meg rajta, teste enyhe fényt áraszt. 
-  - a pap fegyvere Szent fegyverré alakul (lásd Szent fegyver). A Szent fegyver harcértékei:
-    - mint a forgató eredeti harcértékei ezzel a fegyverrel
-    - bónusz harcértékek: plusz TÉ/VÉ == Kisszféra
-  - szent pajzs: a pap pajzsa átalakul, vagy választott pajzs jelenik meg. Úgy forgatja, ahogy tudja.
-  - szent páncél: a pap páncélja átalakul SFÉ: (5 + Kisszféra)
-  - szent kisugárzása csökkenti az ellenség Mágiaellenállását Tsz pontnyival
-  - varázsolni ebben az állapotban nem tud
-- Hatóidő: A fegyver a harc idejére jelenik meg. Akkor tűnik el, amikor a forgatója már nincs közvetlen harci szituációban, vagy veszélyben és Védő Értéke elkezd visszatöltődni - ekkor a fegyver eltűnik.
-
-
-<br />
-
----
 ## ✨Krad pap varázslatai ✨
 
 ### Múltbatekintés
