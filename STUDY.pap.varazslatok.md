@@ -17,34 +17,6 @@
 ## ✨Domvik 7 arca - varázslatok ✨
 
 ---
-### 6. arc: "Az Eretnekek ostora"
-
-- Szféra: Lélek, Idézés, Mágia(Tradíció)
-- Hatótáv: Érintés (személyre) VAGY Közvetlen (területre)
-- Varázslás ideje: Nyugalmi
-- Hatás:
-  - feketemágiát érzékel 2x Tsz sugarú körben, ami aktív és nem leplezett
-  - ártó entitásokat
-  - személyre alkalmazott befolyásolás érzékelése: ideje, módszer (Átok, Bűbáj vagy Csókmágia), jelleg: Mentál, Asztrál, Betegség, Megszállás
-  - Kisszféra: 
-    - 4.szint: jelleget meg tudja mondani: Mentál, Asztrál, Betegség, megszállás
-        - nem tudja h mi, csak hogy van
-        - Átlát 4.szintű leplezésen is átlát (csak feketemágia ellen)
-        - befolyásolás: VAN befolyásolás, de hogy mi azt nem tudja
-
-    - 5.szint: jelleget is tudja: Mentál, Asztrál, Betegség, Megszállás
-    - 6.szint:
-      - Mértéket is tudja. Ranagolita dolgokat is érzékel
-      - Átlát 6.szintű leplezésen is átlát (csak feketemágia ellen
-      - befolyásolás: Megmondja a Tradíciót (Vulgármágia)
-
-    - 9.szint:
-      - Be tudja azonosítani a csoportot (démon, vagy mi)
-      - Átlát 9.szintű leplezésen is átlát (csak feketemágia ellen)
-        - ha van kapcsolódó ismerete\
-         (pl. Tudomományok +SzH(Belső síkok ismerete: elementálok)), akkor be is tudja azonosítani
-
----
 ### 7. arc: "A Fekete Angyal"
 - Szféra: Idézés, Anyag, Mágia(Tradíció)
 - Hatótáv: Önmaga (csak!)
