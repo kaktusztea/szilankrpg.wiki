@@ -17,32 +17,6 @@
 ## ✨Domvik 7 arca - varázslatok ✨
 
 ---
-### 4. arc: "A Gyógyító"
-- Szféra: Életerő
-- Hatótáv: Közvetlen
-- Varázslás ideje: Nyugalmi
-- Hatás:
-  - Mint a "Gyógyítás" és "Betegség gyógyítás" varázslatok, de egyszerre, egyben hatnak
-  - nem kell érintés a gyógyításhoz (Közvetlen).
-  - 1 célpontra
-
----
-### 5. arc: "A Tanító"
-
-- Szféra: Lélek, Mágia(Tradíció)
-- Hatótáv: Tömeg
-- Varázslás ideje: Ceremoniális
-- Kisszféra: 3.szinttől
-- Hatás:
-  - Prédikáció Domvik nevében. Ha elrontja a ME-t a pap Mágia Átütése ellen, akkor
-      - a prédikáció szövege bevésődik a hallgatóság, a még be nem a avatottak elméjébe
-      - érdeklődést vált ki a hallgatóságban
-  - 1.alkalommal: Kisszféra napig hat. 
-  - 2.alkalommal: 2x Kisszféra napig hat. 
-  - 3.alkalommal: végleges.
-  - 1 napnak el kell telnie 2 alkalom között.
-
----
 ### 6. arc: "Az Eretnekek ostora"
 
 - Szféra: Lélek, Idézés, Mágia(Tradíció)
