@@ -125,12 +125,6 @@ Maradék hiányzó részt kidolgozni.
 
 → [link](STUDY.magia.metamagia)
 
----
-## km100 github organize
-
-Actions - markdown linter csere újra
-
-
 <br />
 <br />
 
