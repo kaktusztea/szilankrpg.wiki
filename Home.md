@@ -75,7 +75,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 <br/>
 
-### Mágikus tárgyak
+### STUDY - Mágikus tárgyak
 - [Varázstárgyak](STUDY.varazstargyak)
 - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
