@@ -35,7 +35,7 @@ At-Will
 - ha átlóg akkor is resetelődik a Varázskeret
 
 
-## ⚜️ 2. megbeszélére
+## ⚜️ 2. megbeszélésre
 - Mi lenne, ha max akkora varázslatot lehetne harcban ellőni, ami belefér a Varázskeretbe
 - Át lehetne pakolni Aurafejlesztés képzettség pontokból Varázskeretbe. 1:1 ? 🔺B: ezt ne🔺
 
