@@ -141,14 +141,6 @@ Ez sehol nincs leírva. Kitalálni.
 - kiszámíthatatlansági tényezők
 
 ---
-## Migrálni
-
-⭕[RAW Mágia](./RAW.magia) elemeit az alábbi munkaoldalak alá:
-- Mágia alapok Study oldala (ez az oldal)
-- Metamágia Study oldala
-- Egyes mágiatradíciók Study oldala
-
----
 ## Input
 
 - Codex Grimoire elolvasása!!
