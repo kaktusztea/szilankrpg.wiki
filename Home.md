@@ -1,8 +1,8 @@
 # km100 work
 
-→ [NEXT](NEXT) • [AGÓRA](AGORA) • [AGÓRA Márkkal](AGORA.Markkal) • [LATER](LATER) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC) • [Health check](HEALTH)
+→ [NEXT](NEXT) • [Mágia NEXT](STUDY.magia.next) • [AGÓRA](AGORA) • [AGÓRA Márkkal](AGORA.Markkal)
 
-→ [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
+→ [LATER](LATER) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
 ---
 ## TODO, ISSUES
