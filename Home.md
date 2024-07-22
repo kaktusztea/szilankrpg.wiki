@@ -55,6 +55,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### STUDY - Mágiatradíciók
 
+- [Tradíciók egyedi jellemzői](STUDY.tradiciok.jellemzoi)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Istenek jellemzői](STUDY.istenek.jellemzoi)
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
