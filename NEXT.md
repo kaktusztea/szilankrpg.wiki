@@ -2,22 +2,7 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
-
-## STUDY oldal minden Szférának, Arkánumnak
-
-RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
-
----
-## Tradíciók jellemzői
-
-Meta-szabályok tradíciókra: egy része már megvan, folytatni.
-
----
-## Istenek 
-
-- pár szavas jellemzőik
-- befolyásuk
-- mi fölött őrködik
+→ [MÁGIA NEXT](STUDY.magia.next)
 
 
 ---
