@@ -17,13 +17,6 @@ Nyomtatható.
 
 Ha van Magasmágia Tradíciója IS, akkor megkapja a "Dzsenn Tradíció" szintjével egyező Mentálmágiát.
 
-
----
-## Pap varázslatok feldolgozása
-
-A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
-
-
 ---
 ## Irányelvek manifesztum oldal
 
