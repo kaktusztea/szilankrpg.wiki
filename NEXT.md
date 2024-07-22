@@ -34,29 +34,9 @@ A Manővereket az ingame segédletbe beírni
 [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
 
 ---
-## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
-
-Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
-
-Őselem idézése - Komplexitás
-- lövedék gyorsításokat enyhíteni (3-6-9... helyett 2-4-6...).
-- Áttenni a mágikus célzás alá?
-
----
-## Varázslások száma beír
-
-→ [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
-
----
-## [Mágia célzása](STUDY.magia.celzasa)
-
-Befejezni, beírni.
-
----
 ## Képzettség template átalakítása
 
 A heading egyel kijjebb lesz.
-
 
 ---
 ## Harci fortélyokon végigmenni
@@ -75,26 +55,11 @@ Maradék hiányzó részt kidolgozni.
 Átolvasni a kész fejezeteket
 
 ---
-## Mágia todos, raw rendszerezni ezek alá
-
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai
-- Mágiaiskolák dolgai
-- Általános mágia ötletek
-
----
 ## Képzettség: következő 2
 
 - [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
 - [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
 
----
-## Metamágia formuláinak kidolgozása
-
-→ [link](STUDY.magia.metamagia)
 
 <br />
 <br />
