@@ -1,6 +1,11 @@
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 ---
+## Pap varázslatok feldolgozása
+
+A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
+
+---
 ## STUDY oldal minden Szférának, Arkánumnak
 
 RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
