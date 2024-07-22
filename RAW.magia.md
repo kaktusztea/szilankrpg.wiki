@@ -1,5 +1,16 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+
+## Elemi mágia - Kitörés
+
+Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
+
+---
+## Élő gondolatolvasás harc közben
+
+bónuszt ad
+
+---
 ## Mágikus fortélyok
 
 Elemi mágia: alapból 1 elemet (pl. tűz) kap. Fortély a többi. 
