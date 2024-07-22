@@ -27,7 +27,20 @@ Befejezni, beírni.
 ---
 ## STUDY oldal minden Szférának, Arkánumnak
 
-RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
+Mgcsinálni.
+
+---
+## RAW mágia oldalt szétszórni közéjük "RAW" bekezdésbe
+
+- Szférának, Arkánumok
+- Mágiaelmélet
+- Mágia alapszabályai
+- Aura
+- Mágia fortélyok
+- Mágia Tradíciók dolgai
+- Mágiaiskolák dolgai
+- Általános mágia ötletek
+
 
 ---
 ## Istenek jellemzői
