@@ -14,7 +14,7 @@ Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
 ---
 ### Tradíciók
 
-- **Átfogó** primer képzettség (`szint+3` határig növelhető)
+- **Átfogó** primer képzettség (`TSz` határig növelhető)
 - Részét képezi a mágiatörténet, mágialegendák, kultúra
 - A **Metamágia** képzettség == **Tradíció** képzettséggel (ingyen)
 - `6.` szintű Tradíciótól (Metamágiától)
