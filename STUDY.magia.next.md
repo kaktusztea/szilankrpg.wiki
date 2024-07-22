@@ -1,6 +1,16 @@
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 ---
+## STUDY oldal minden Szférának, Arkánumnak
+
+RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
+
+---
+## Istenek jellemzői
+
+[link](https://github.com/kaktusztea/km100/wiki/STUDY.istenek.jellemzoi)
+
+---
 ## Tradíciók egyedi jellemzői
 
 Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának jellegét.
