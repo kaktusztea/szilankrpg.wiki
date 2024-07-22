@@ -18,13 +18,6 @@ Nyomtatható.
 Ha van Magasmágia Tradíciója IS, akkor megkapja a "Dzsenn Tradíció" szintjével egyező Mentálmágiát.
 
 ---
-## Irányelvek manifesztum oldal
-
-Old School Gaming vs/and Modern gaming.
-
-[Milyen játékstílust akarunk](https://github.com/kaktusztea/km100/wiki/AGORA#milyen-j%C3%A1t%C3%A9kst%C3%ADlust-akarunk)
-
----
 ## Tervezésnapló bevezetése
 
 [Template ADR](https://github.com/adr/madr/blob/develop/template/adr-template.md)
