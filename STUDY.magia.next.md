@@ -137,6 +137,10 @@ Hatalom italából is sok van.
 ### Drágakőmágia
 - xyz
 
+---
+## Metamágia formuláinak kidolgozása
+
+→ [link](STUDY.magia.metamagia)
 
 ---
 ## TODO: Varázslatok
