@@ -2,6 +2,12 @@
 
 ⛔ [Ezek a varázslatok](https://github.com/kaktusztea/km100/wiki/x%5BAR%5D.papi.magia#ne-legyenek-var%C3%A1zslatok) ne legyenek.
 
+
+---
+## Beszélgetés túlvilági lényekkel
+
+Kell a fortély hozzá (lények ismerete)
+
 ---
 ## A Mindenség kapuja
 
