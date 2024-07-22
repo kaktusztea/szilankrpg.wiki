@@ -5,7 +5,7 @@
 
 [link](STUDY.tradiciok.jellemzoi)
 
-
+---
 ## 1️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
 
 - komponensek
