@@ -8,6 +8,19 @@
 RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
 
 ---
+## Tradíciók jellemzői
+
+Meta-szabályok tradíciókra: egy része már megvan, folytatni.
+
+---
+## Istenek 
+
+- pár szavas jellemzőik
+- befolyásuk
+- mi fölött őrködik
+
+
+---
 ## Game sheets
 
 Nyomtatható.
