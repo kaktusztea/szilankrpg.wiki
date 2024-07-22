@@ -6,6 +6,25 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
 
 ---
+## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
+
+Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
+
+Őselem idézése - Komplexitás
+- lövedék gyorsításokat enyhíteni (3-6-9... helyett 2-4-6...).
+- Áttenni a mágikus célzás alá?
+
+---
+## Varázslások száma beír
+
+→ [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
+
+---
+## [Mágia célzása](STUDY.magia.celzasa)
+
+Befejezni, beírni.
+
+---
 ## STUDY oldal minden Szférának, Arkánumnak
 
 RAW mágia oldalt szétszórni közéjük "RAW" fejezetbe
