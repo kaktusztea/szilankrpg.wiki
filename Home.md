@@ -2,7 +2,7 @@
 
 → [NEXT](NEXT) • [AGÓRA](AGORA) • [AGÓRA Márkkal](AGORA.Markkal) • [LATER](LATER) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC) • [Health check](HEALTH)
 
-→ [Fejlesztési irányelvek](Fejlesztesi-iranyelvek) • [Software tervek](Software)
+→ [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](Software)
 
 ---
 ## TODO, ISSUES
