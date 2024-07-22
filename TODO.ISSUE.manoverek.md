@@ -23,12 +23,6 @@ Például
 - Nyaktörés
 
 
-<br />
-
----
----
-# ISSUE
-
 ## "Öklelés" és "Pajzzsal öklelés"
 
 Összevonjuk őket?
