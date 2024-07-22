@@ -13,11 +13,6 @@ Nyomtatható.
 ÉP táblázat, VÉ mező
 
 ---
-## Dzsenn tradíció
-
-Ha van Magasmágia Tradíciója IS, akkor megkapja a "Dzsenn Tradíció" szintjével egyező Mentálmágiát.
-
----
 ## Tervezésnapló bevezetése
 
 [Template ADR](https://github.com/adr/madr/blob/develop/template/adr-template.md)
