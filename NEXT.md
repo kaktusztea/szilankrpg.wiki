@@ -22,7 +22,7 @@ Továbbá mivel ledokumentáljátok a Következményeket is, ezeket is észben l
 A Státusz azt írja le, hogy meg lett-e már hozva a döntés, vagy még csak a probléma van felvetve, esetleg azt hogy a döntést felülírta-e egy újabb ADR.
 
 ---
-## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/060_14_manoverek.md)
+## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 
