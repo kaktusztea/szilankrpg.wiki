@@ -4,14 +4,6 @@
 
 → [MÁGIA NEXT](STUDY.magia.next)
 
-
----
-## Game sheets
-
-Nyomtatható.
-
-ÉP táblázat, VÉ mező
-
 ---
 ## Tervezésnapló bevezetése
 
