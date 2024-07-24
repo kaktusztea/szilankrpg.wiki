@@ -1,4 +1,5 @@
-## {Tartalom, probléma rövid leírása}
+##  Tervezésnapló: {Tartalom, probléma rövid címe}
+{Dátum}
 
 Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.
 
