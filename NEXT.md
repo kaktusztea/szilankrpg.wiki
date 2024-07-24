@@ -12,6 +12,11 @@
 A Manővereket az ingame segédletbe beírni
 
 ---
+## Archív lapokból ADR készítése
+
+[ADR](ADR)
+
+---
 ## Belharci szituáció
 
 [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
