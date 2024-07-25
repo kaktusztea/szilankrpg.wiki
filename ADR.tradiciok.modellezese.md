@@ -16,7 +16,7 @@ MODELL-A: Primer képzettség legyen.
 
 ### Következmények
 
-- Jó, mert nem kell külön szabály rájuk.
+Jó, mert nem kell külön szabály rájuk.
 
 ---
 ## Pro és kontra érvek az egyes modellek kapcsán
@@ -32,7 +32,7 @@ MODELL-A: Primer képzettség legyen.
 - Jó, mert illeszkedik a Képzettségrendszerbe
 
 ---
-### MODELL-B: 50 KP Tradíciók
+### MODELL-B: Minden Tradíció 50 KP
 
 #### Tradíciók és Féltradíciók (cél-tradíciók)
 
@@ -49,17 +49,17 @@ A mágia-tradíciók és a mágiaiskolák követelményeivel biztosítható, hog
   - nem erősíthető varázslatok
 - fejvadász (slan-light) (Durva követelmények!)
 
-
 #### Később felvehető Tradíciók
 
 Legyenek egyáltalán?
 
 Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP elköltése szintlépéskor nem okoz-e gondot...
 
-- Jó, mert {érv-1}
+#### Előny-hátrány
+- Jó, mert karakteralkotáskor rögtön egy nagy "csomag", egyfajta elk
 - Rossz, mert nem illeszkedik a képzettségrendszerbe.
 
-
+---
 ## Megjegyzések
 
 .
