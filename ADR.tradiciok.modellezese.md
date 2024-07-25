@@ -12,12 +12,11 @@ Hogy modellezzük a Tradíciókat? Nem csak mágikus, de más jellegű tradíci�
 ---
 ## Végeredmény
 
-MODELL-A: Primer képzettség legyen.˝
+MODELL-A: Primer képzettség legyen.
 
 ### Következmények
 
-- Jó, mert {pozitív hatások}
-- Rossz, mert {negatív hatások}
+- Jó, mert nem kell külön szabály rájuk.
 
 ---
 ## Pro és kontra érvek az egyes modellek kapcsán
@@ -32,19 +31,15 @@ MODELL-A: Primer képzettség legyen.˝
 #### Előny-hátrány
 - Jó, mert illeszkedik a Képzettségrendszerbe
 
-
-
+---
 ### MODELL-B: 50 KP Tradíciók
 
 #### Tradíciók és Féltradíciók (cél-tradíciók)
 
-- Tradíciókat is bontsuk fortélyra (4, vagy 5 fokú?)?
-- Meghatározná az alkalmazás fokát. Mint a pszínél. Bár kérdéses, hogy miben tudnánk differenciálni...
-
-#### Tradíciók (50 KP)
-
 A mágia-tradíciók és a mágiaiskolák követelményeivel biztosítható, hogy csak az tanulhasson bizonyos mágikus ismereteket, aki teljesíti azok feltételeit. Így lehetséges, hogy pl. egy varázsló nem képes egy bizonyos mágiaiskolát megtanulni (vagy magasabb szintet elérni belőle), mert nem képes teljesíteni annak követelményeit, továbbá az is kivédhető, hogy valaki csak úgy felvegyen egy „Kyr alapú Mozaikmágia” mágia tradíciót, hogy megkapja annak tápjait.
 
+- Tradíciókat is bontsuk fortélyra (4, vagy 5 fokú?)?
+- Meghatározná az alkalmazás fokát. Mint a pszínél. Bár kérdéses, hogy miben tudnánk differenciálni...
 
 #### Céltradíciók (25 KP)
 
@@ -60,9 +55,6 @@ A mágia-tradíciók és a mágiaiskolák követelményeivel biztosítható, hog
 Legyenek egyáltalán?
 
 Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP elköltése szintlépéskor nem okoz-e gondot...
-
-
-{példa, leírás}
 
 - Jó, mert {érv-1}
 - Rossz, mert nem illeszkedik a képzettségrendszerbe.
