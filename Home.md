@@ -114,6 +114,7 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## Archív
 
+- [ADR template](ADR)
 - [Archive - Papi mágia](x[AR].papi.magia)
 - [Archive - Tradíciók](x[AR].study.tradiciok)
 - [Archive - Aura: Modell-B](x[AR].aura.modell.b)
