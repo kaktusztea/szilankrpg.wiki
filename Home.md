@@ -121,7 +121,6 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## Archív
 
-- [Archive - Tradíciók](x[AR].study.tradiciok)
 - [Archive - Aura: Modell-B](x[AR].aura.modell.b)
 - [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
 - [Archive - Páncélok, páncél struktúrák kutatott anyagai](x%5BAR%5D.pancel.struktura.kutatas)
