@@ -56,7 +56,7 @@ Legyenek egyáltalán?
 Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP elköltése szintlépéskor nem okoz-e gondot...
 
 #### Előny-hátrány
-- Jó, mert karakteralkotáskor rögtön egy nagy "csomag", egyfajta elk
+- Jó, mert karakteralkotáskor rögtön egy nagy "csomag", egyfajta erős elkötelezettség.
 - Rossz, mert nem illeszkedik a képzettségrendszerbe.
 
 ---
