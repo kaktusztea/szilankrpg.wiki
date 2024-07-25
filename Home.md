@@ -115,8 +115,8 @@ Ezzel kéne legközelebb foglalkozni.
 ## ADR doksik
 
 - [ADR template](ADR)
-- [Tradíciók modellezése](ADR.tradiciok.modellezese)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
+- [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 ---
 ## Archív
