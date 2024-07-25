@@ -112,10 +112,14 @@ Ezzel kéne legközelebb foglalkozni.
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
 
 ---
-## Archív
+## ADR doksik
 
 - [ADR template](ADR)
-- [Archive - Papi mágia](x[AR].papi.magia)
+- [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
+
+---
+## Archív
+
 - [Archive - Tradíciók](x[AR].study.tradiciok)
 - [Archive - Aura: Modell-B](x[AR].aura.modell.b)
 - [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
