@@ -30,7 +30,7 @@ Jó, mert nem kell külön szabály rájuk.
 - Aurafejlesztést külön kell fejleszteni
 - Tradíció szint követelmények talán lehetnek
 
-#### Előny-hátrány
+#### 🌀Előny-hátrány
 - Jó, mert illeszkedik a Képzettségrendszerbe
 
 <br />
@@ -59,7 +59,7 @@ Legyenek egyáltalán?
 
 Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP elköltése szintlépéskor nem okoz-e gondot...
 
-#### Előny-hátrány
+#### 🌀Előny-hátrány
 - Jó, mert karakteralkotáskor rögtön egy nagy "csomag", egyfajta erős elkötelezettség.
 - Rossz, mert nem illeszkedik a képzettségrendszerbe.
 
