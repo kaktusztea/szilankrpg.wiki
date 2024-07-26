@@ -107,7 +107,7 @@ Aura = 4 x 3 = 12
 ---
 ### `MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
-[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/km100/raw/master/archive/Aura.keplet_modell.b.ods?raw=true)
+[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/km100/raw/master/archive/odt.work/Aura.keplet_modell.b.ods?raw=true)
 
 #### Előny-hátrány (C)
 
