@@ -74,11 +74,9 @@ Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kel
 
 #### Előny-hátrány (A)
 
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
+- Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
+- Jó, mert a magasabb TSz továbbra is erős Aura alapot ad
+- Rossz, mert számolgatósabb, nincs fix aktuális Aura érték
 
 <br />
 
@@ -104,6 +102,11 @@ Aura = 4 x 3 = 12
 ```
 <br />
 
+#### Előny-hátrány (B)
+
+- Jó, mert fix érték, nem kell számolgatni
+- Rossz, mert fix érték, nem lehet semmivel hangolni rajta, bevállalni.
+
 ---
 ### ⚜️`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
@@ -111,12 +114,10 @@ Aura = 4 x 3 = 12
 
 #### Előny-hátrány (C)
 
-- Jó, mert {érv-1}
-- Rossz, mert {érv-1}
-
+- Jó, mert fix érték, nem kell számolgatni
+- Rossz, mert fix érték, nem lehet semmivel hangolni rajta, bevállalni.
 
 <br />
-
 
 ---
 ## Megjegyzések
