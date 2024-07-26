@@ -107,6 +107,8 @@ Aura = 4 x 3 = 12
 - Jó, mert fix érték, nem kell számolgatni
 - Rossz, mert fix érték, nem lehet semmivel hangolni rajta, bevállalni.
 
+<br />
+
 ---
 ### ⚜️`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
