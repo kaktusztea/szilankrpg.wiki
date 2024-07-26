@@ -72,7 +72,7 @@ Aktuális Aura = (2x TSz)
 Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kell meghatározni.
 
 
-#### Előny-hátrány (A)
+#### 🌀Előny-hátrány (A)
 
 - Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
 - Jó, mert a magasabb TSz továbbra is erős Aura alapot ad
@@ -100,9 +100,8 @@ Egy `4.` Szintü karakter, Aurafejlesztés nélkül (tapasztalt, átlagos NJK)
 ```
 Aura = 4 x 3 = 12
 ```
-<br />
 
-#### Előny-hátrány (B)
+#### 🌀Előny-hátrány (B)
 
 - Jó, mert fix érték, nem kell számolgatni
 - Rossz, mert fix érték, nem lehet semmivel hangolni rajta, bevállalni.
@@ -114,7 +113,7 @@ Aura = 4 x 3 = 12
 
 [8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/km100/raw/master/archive/odt.work/Aura.keplet_modell.b.ods?raw=true)
 
-#### Előny-hátrány (C)
+#### 🌀Előny-hátrány (C)
 
 - Jó, mert fix érték, nem kell számolgatni
 - Rossz, mert fix érték, nem lehet semmivel hangolni rajta, bevállalni.
