@@ -114,7 +114,7 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## ADR doksik
 
-- [ADR template](ADR)
+- { [ADR template](ADR) }
 - [Aura](ADR.aura)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
