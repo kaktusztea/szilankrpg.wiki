@@ -25,7 +25,7 @@ Választott modell: MODELL-A, mert dinamikusabb,
 <br />
 
 ---
-## Pro és kontra érvek az egyes modellek kapcsán
+## Modellek bemutatása
 
 ### `1.` Aura Alap + dobás AuraErő célszámra
 
