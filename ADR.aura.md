@@ -7,8 +7,8 @@
 ---
 ## Megoldási modellek
 
-* MODELL-A: Aura Alap + dobás AuraErő célszámra
-* MODELL-B: 
+* ✅MODELL-A: Aura Alap + dobás AuraErő célszámra
+* ❌MODELL-B: 
 
 <br />
 
