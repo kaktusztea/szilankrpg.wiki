@@ -1,5 +1,5 @@
 ## Tervezésnapló: {Tartalom, probléma rövid címe}
-{Dátum}
+**{Dátum}**
 
 {Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
 
