@@ -28,7 +28,7 @@
 ---
 ## Modellek bemutatása
 
-### `MODELL-A`: Aura Alap + dobás AuraErő célszámra
+### ⚜️`MODELL-A`: Aura Alap + dobás AuraErő célszámra
 
 #### Aura Alap; AuraErő; Aktuális Aura kiszámolása
 
@@ -83,7 +83,7 @@ Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kel
 <br />
 
 ---
-### `MODELL-B`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+### ⚜️`MODELL-B`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
 
 ```
 Aura = szint  x  (3 + Aurafejlesztés képzettség)
@@ -105,7 +105,7 @@ Aura = 4 x 3 = 12
 <br />
 
 ---
-### `MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
+### ⚜️`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
 [8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/km100/raw/master/archive/odt.work/Aura.keplet_modell.b.ods?raw=true)
 
