@@ -1,5 +1,5 @@
 ## Tervezésnapló: Aura modell
-2024-04
+**2024-04**
 
 - Hogyan számoljuk az Aura értékét?
 - Hogyan számoljuk a Mágiaellenállást?
@@ -9,6 +9,7 @@
 
 * ✅MODELL-A: Aura Alap + dobás AuraErő célszámra
 * ❌MODELL-B: 
+- TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
 <br />
 
@@ -27,7 +28,7 @@
 ---
 ## Modellek bemutatása
 
-### `1.` Aura Alap + dobás AuraErő célszámra
+### `MODELL-A`: Aura Alap + dobás AuraErő célszámra
 
 #### Aura Alap; AuraErő; Aktuális Aura kiszámolása
 
@@ -71,7 +72,7 @@ Aktuális Aura = (2x TSz)
 Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kell meghatározni.
 
 
-#### Előny-hátrány
+#### Előny-hátrány (A)
 
 - Jó, mert {érv-1}
 - Jó, mert {érv-2}
@@ -79,12 +80,10 @@ Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kel
 - Rossz, mert {érv-1}
 - Rossz, mert {érv-2}
 
+<br />
+
 ---
-### MODELL-B
-
-[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/km100/raw/master/archive/Aura.keplet_modell.b.ods?raw=true)
-
-Ez volt az első modell, de nem jöttek ki a számok statikusan, így a próbadobásos módszer lett.
+### `MODELL-B`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
 
 ```
 Aura = szint  x  (3 + Aurafejlesztés képzettség)
@@ -103,12 +102,21 @@ Egy `4.` Szintü karakter, Aurafejlesztés nélkül (tapasztalt, átlagos NJK)
 ```
 Aura = 4 x 3 = 12
 ```
+<br />
 
+---
+### `MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
-#### Előny-hátrány
+[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/km100/raw/master/archive/Aura.keplet_modell.b.ods?raw=true)
+
+#### Előny-hátrány (C)
 
 - Jó, mert {érv-1}
 - Rossz, mert {érv-1}
+
+
+<br />
+
 
 ---
 ## Megjegyzések
