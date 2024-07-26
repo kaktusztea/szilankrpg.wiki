@@ -31,7 +31,7 @@
 
 {példa, leírás}
 
-#### Előny-hátrány
+#### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
 - Jó, mert {érv-2}
@@ -46,7 +46,7 @@
 
 {példa, leírás}
 
-#### Előny-hátrány
+#### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
 - Jó, mert {érv-2}
