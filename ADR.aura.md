@@ -23,6 +23,7 @@ Választott modell: MODELL-A, mert dinamikusabb,
 - Rossz, mert számolgatósabb.
 
 <br />
+
 ---
 ## Pro és kontra érvek az egyes modellek kapcsán
 
