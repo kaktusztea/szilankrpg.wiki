@@ -1,15 +1,8 @@
+## Tervezésnapló: Aura modell
+2024-04
 
-
-
-
-
-
-
-
-## Tervezésnapló: {Tartalom, probléma rövid címe}
-{Dátum}
-
-{Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
+- Hogyan számoljuk az Aura értékét?
+- Hogyan számoljuk a Mágiaellenállást?
 
 ---
 ## Megoldási modellek
