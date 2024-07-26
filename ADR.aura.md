@@ -7,9 +7,9 @@
 ---
 ## Megoldási modellek
 
-* ✅MODELL-A: Aura Alap + dobás AuraErő célszámra
-* ❌MODELL-B: 
-- TSz és Aurafejlesztés közti variált matematikai kapcsolat
+- ✅MODELL-A: Aura Alap + dobás AuraErő célszámra
+- ❌MODELL-B: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+- ❌MODELL-C: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
 <br />
 
