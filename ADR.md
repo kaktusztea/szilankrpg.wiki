@@ -55,6 +55,7 @@ Választott modell: x modell, mert {érvek felsorolása}
 - Rossz, mert {érv-2}
 
 <br />
+
 ---
 ## Megjegyzések
 
