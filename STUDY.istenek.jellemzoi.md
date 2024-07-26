@@ -4,9 +4,8 @@ Ide gyűjtjük, hogy melyek az egyes istenek jellemzői, mire van befolyásuk, m
 Hangulati elemeket is gyűjthetünk, regény-részletekre utalásokat, varázslat ötleteket.
 
 ## Arel
-
-a Harc és Természet istennője, az Eső, a Bátorság, a Hősiesség, Makacsság, Vakmerősség istennője
 a Sólyomasszony
+A Harc és Természet istennője, az Eső, a Bátorság, a Hősiesség, Makacsság, Vakmerősség istennője
 Szent állat: sólyom
 Az íjak, a lovaglás, a solymászat, a harc mesterei, általában a kötöttségeket nehezen tűrő, szabados, léha és vakmerő emberek. Ynev legnagyobb szélhámosai, de esztelen vállalkozásaikról, öngyilkos hőstetteikről éppúgy ismertek.
 A gyengéket, gyámoltalanokat megvédik. Az élet, a természet megújulását segítő káoszt igyekszenek fentartani, egyesek szerint.
