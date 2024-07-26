@@ -10,6 +10,8 @@
 * {második modell}
 * {harmadik modell}
 
+<br />
+
 ---
 ## Végeredmény
 
@@ -20,8 +22,10 @@ Választott modell: x modell, mert {érvek felsorolása}
 - Jó, mert {pozitív hatások}
 - Rossz, mert {negatív hatások}
 
+<br />
+
 ---
-## Pro és kontra érvek az egyes modellek kapcsán
+## Modellek bemutatása
 
 ### {első modell címe}
 
@@ -34,6 +38,8 @@ Választott modell: x modell, mert {érvek felsorolása}
 - Semleges, mert {érv-1}
 - Rossz, mert {érv-1}
 - Rossz, mert {érv-2}
+
+<br />
 
 ---
 ### {második modell címe}
@@ -48,6 +54,7 @@ Választott modell: x modell, mert {érvek felsorolása}
 - Rossz, mert {érv-1}
 - Rossz, mert {érv-2}
 
+<br />
 ---
 ## Megjegyzések
 
