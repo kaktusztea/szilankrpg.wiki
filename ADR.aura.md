@@ -13,9 +13,9 @@
 <br />
 
 ---
-## Végeredmény
+## Végeredmény, választott modell
 
-Választott modell: MODELL-A, mert dinamikusabb, 
+✅**MODELL-A**, mert dinamikusabb.
 
 ### Következmények
 
