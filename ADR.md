@@ -6,9 +6,9 @@
 ---
 ## Megoldási modellek
 
-- {első modell}
-- {második modell}
-- {harmadik modell}
+- ✅{első modell}
+- ❌{második modell}
+- ❌{harmadik modell}
 
 <br />
 
