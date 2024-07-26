@@ -5,6 +5,14 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
+## Firka lap
+
+Márk:
+- Aktuális harcértékek, felszerelések. Előfordulhat, hogy ezek harc közben is változnak, például fegyvert vált az illető (például dobófegyverről kardra).
+- Dobófegyverek, nyilak aktuális száma.
+- Több körös varázslatok nyomonkövetése, épp hol tart
+
+---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
