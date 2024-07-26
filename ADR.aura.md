@@ -7,24 +7,26 @@
 ---
 ## Megoldási modellek
 
-* {első modell}
-* {második modell}
-* {harmadik modell}
+* MODELL-A: Aura Alap + dobás AuraErő célszámra
+* MODELL-B: 
+
+<br />
 
 ---
 ## Végeredmény
 
-Választott modell: x modell, mert {érvek felsorolása}
+Választott modell: MODELL-A, mert dinamikusabb, 
 
 ### Következmények
 
-- Jó, mert {pozitív hatások}
-- Rossz, mert {negatív hatások}
+- Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
+- Rossz, mert számolgatósabb.
 
+<br />
 ---
 ## Pro és kontra érvek az egyes modellek kapcsán
 
-### {első modell címe}
+### `1.` Aura Alap + dobás AuraErő célszámra
 
 #### Aura Alap; AuraErő; Aktuális Aura kiszámolása
 
@@ -42,9 +44,31 @@ Aktuális Aura = Aura alap
               - Aura kiterjesztés
 ```
 
+Az AuraErő egy változó érték, amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurafejlesztés** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a biztos tudást, amit az `1`-es dobás (k10) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem (ez a "Biztos Átütés" a támadó felől, és a "Tudatalatti Mágiaellenállás" a védekező fél felől).
 
+| Aurafejlesztés Próba | AuraErő |
+|:--------------------:|:-------:|
+|          3   →       |    2    |
+|          6   →       |    5    |
+|          9   →       |   10    |
+|          12  →       |   15    |
+|          15  →       |   20    |
+|          18  →       |   25    |
+|          21  →       |   30    |
+|          24  →       |   35    |
+|          27  →       |   40    |
+|          30  →       |   45    |
 
-{példa, leírás}
+```
+Ha sikerül a próba:
+Aktuális Aura = (2x TSz) + AuraErő
+
+Ha nem sikerül a próba:
+Aktuális Aura = (2x TSz)
+```
+
+Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kell meghatározni.
+
 
 #### Előny-hátrány
 
