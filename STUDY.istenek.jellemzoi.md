@@ -34,7 +34,8 @@ Kolostorok: minden nagyobb településen
 Szent szimbólum: Varjú-szárny
 Ünnepek: Sikolyok napja, Csend napja, Kacaj napja
 
-Darton papok: komor, fanyar humorú emberek, az ortodox felekezet a halál elérését, feldolgozását segíti, temetőket vigyáznak és gondoznak, vezetik a temetéseket, boncnokok és halottkémek. Élet és rend védelmezői, belesimulnak a társadalomba. Akár vérmágiát is használhatnak, de élőholtakat nem idéznek soha. Magasabb szinteken nagy tudásúak lehetnek - túlvilági lények ismerete, nekromancia.
+Darton papok: komor, fanyar humorú emberek, az ortodox felekezet a halál elérését, feldolgozását segíti, temetőket vigyáznak és gondoznak, vezetik a temetéseket, boncnokok és halottkémek. Élet és rend védelmezői, belesimulnak a társadalomba.  
+Akár vérmágiát is használhatnak, de élőholtakat nem idéznek soha. Magasabb szinteken nagy tudásúak lehetnek - túlvilági lények ismerete, nekromancia.
 
 ## xyz
 
