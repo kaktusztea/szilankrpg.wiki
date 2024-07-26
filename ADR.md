@@ -27,7 +27,7 @@
 ---
 ## Modellek bemutatása
 
-### {első modell címe}
+### ⚜️`MODELL-A`: {első modell címe}
 
 {példa, leírás}
 
@@ -42,7 +42,7 @@
 <br />
 
 ---
-### {második modell címe}
+### ⚜️`MODELL-B`: {második modell címe}
 
 {példa, leírás}
 
