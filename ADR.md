@@ -13,9 +13,9 @@
 <br />
 
 ---
-## Végeredmény
+## Végeredmény, választott modell
 
-Választott modell: x modell, mert {érvek felsorolása}
+✅**MODELL-X**, mert {érvek felsorolása}
 
 ### Következmények
 
