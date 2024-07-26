@@ -17,8 +17,7 @@ Az alábbi varázslatokat **NEM** adaptáljuk a km100 rendszerébe, vagy egyes a
 
 ### Következmények
 
-- Jó, mert a papnak nem lesznek "kilógó" varázslatai, amik nehezen kezelhető, vagy ellentmondásos helyzeteket teremtenek.
-
+Jó, mert a papnak nem lesznek "kilógó" varázslatai, amik nehezen kezelhető, vagy ellentmondásos helyzeteket teremtenek.
 
 
 ## Megjegyzések
