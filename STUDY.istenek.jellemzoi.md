@@ -11,7 +11,7 @@ A Sólyomasszony
 
 Szent állat: sólyom
 
-Az íjak, a lovaglás, a solymászat, a harc mesterei, általában a kötöttségeket nehezen tűrő, szabados, léha és vakmerő emberek. 
+Az íjak, a lovaglás, a solymászat, a harc mesterei, általában a kötöttségeket nehezen tűrő, szabados, léha és vakmerő emberek.
 Ynev legnagyobb szélhámosai, de esztelen vállalkozásaikról, öngyilkos hőstetteikről éppúgy ismertek.
 A gyengéket, gyámoltalanokat megvédik. Az élet, a természet megújulását segítő káoszt igyekszenek fentartani, egyesek szerint.
 
