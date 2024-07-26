@@ -1,5 +1,7 @@
 ## Páncélok, páncél struktúrák kutatott anyagai
 
+✅ Az alábbiak pusztán kutatási anyagok, végül túl komplexnek bizonyultak hogy ilyen részletes bontásban jelenjenek meg a rendszerben. Több összevonás történt.
+
 ### Fegyverkabát
 
 Sok rétegnyi lenből/vászonból álló "páncél", ami a vágó fegyvertől tud némi védelmet adni, és talán picivel jobban véd zúzófegyverek ellen (képzeld el hogy egy párna van előtted, valaki azt megüti, az energia szétoszlik), de itt is számíthat az anyag minősége, talán a selyem jobban véd. Fém páncélok alá is hordják, hogy kipárnázzon. Mellesleg rohadt meleg lehet, és ha megázik megszívhatja magát vízzel (?).\
