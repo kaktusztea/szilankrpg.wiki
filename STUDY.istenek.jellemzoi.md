@@ -92,8 +92,10 @@ Zord, keménykötésű, félelmet nem ismerő, végtelenül kitartó harcosok.
 
  Betegségek, a Rontás és az Átok istennője
 
-## Három pyar igazság:
+## Három pyar igazság
 
-Az igazság és érvényesítése a pyarroni liturguában három égi hatalmasság – Uwel, Kyel és Dreina – befolyása alá tartozik.  
-Egyesek szerint a háromféle igazságszolgáltatás egy fejlődési folyamat három stációját testesíti meg. Uwel az archaikus „szemet szemért” elv érvényesítője, míg Kyel a kérlelhetetlen, következményeket nem mérlegelő igazság kifejezésre juttatója. Dreina igazsága hajlékonyabb, társadalmi szinten könnyebben alkalmazható, ugyanakkor közelebb áll a puszta jogszolgáltatáshoz, mint az erkölcsi alapú igazság egymás mellett élése a kezdetek óta számos konfliktus forrása, ugyanakkor nagyban hozzájárult a vallás gyors elterjedéséhez.  
+Az igazság és érvényesítése a pyarroni liturguában három égi hatalmasság – Uwel, Kyel és Dreina – befolyása alá tartozik. Egyesek szerint a háromféle igazságszolgáltatás egy fejlődési folyamat három stációját testesíti meg.
+
+Uwel az archaikus „szemet szemért” elv érvényesítője, míg Kyel a kérlelhetetlen, következményeket nem mérlegelő igazság kifejezésre juttatója. Dreina igazsága hajlékonyabb, társadalmi szinten könnyebben alkalmazható, ugyanakkor közelebb áll a puszta jogszolgáltatáshoz, mint az erkölcsi alapú igazság egymás mellett élése a kezdetek óta számos konfliktus forrása, ugyanakkor nagyban hozzájárult a vallás gyors elterjedéséhez.
+
 Ahogy a kissé rosszmájú – állítólag dzsad eredetű – mondás tartja: „Pyarronban mindenki megleli a maga igazságát”.
