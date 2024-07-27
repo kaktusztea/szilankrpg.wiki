@@ -116,6 +116,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 - { [ADR template](ADR) }
 - [Aura](ADR.aura)
+- [Belharc](ADR.belharc)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
@@ -123,7 +124,6 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## Archív
 
-- [Archive - Belharc, mint képzettség](x%5BAR%5D.belharc.mint.kepzettseg)
 - [Archive - Sebző taktika](x%5BAR%5D.sebzo.taktika)
 - [Archive - Mágia - MODELL-B](x%5BAR%5D.study.magia.modell.b)
 - [Archive - Képzettségek: törölt](x%5BAR%5D.kepzettsegek.torolt)
