@@ -79,7 +79,7 @@ Paplovagjai felfedezők, ereklyevadászok, valamely szakterület kutatói és tu
 
 ## Kyel
 
-Teremtés, Pusztítás és Sors istene
+Teremtés, Pusztítás és Sors istene\
 Szent szimbólum: ikerkör
 
 Kétarcú, vagy felemás arcú szobrokkal ábrázolják. Egyik arca a Mosolygó Arc, kortalan és derűs, a másik a Vak Arc, üres szemgödrű és kérlelhetetlen. Egyszerre testesíti meg az életet és az elmúlást. A három pyar igazság egyikét testesíti meg, kegyetlen, kemény és szélsőségesen következetes, ám igazságos.
@@ -88,14 +88,14 @@ Nem szívleli az álnok szándékot és a hazugságot. Papjai komor, büszke em
 
 ## Uwel
 
-Bosszú, Igazság és Fájdalom Istene
-Jelképe a kettős ököl
-Bosszúangyalok a köznépi elnevezésük
+Bosszú, Igazság és Fájdalom Istene\
+Jelképe a kettős ököl\
+Bosszúangyalok a köznépi elnevezésük\
 Zord, keménykötésű, félelmet nem ismerő, végtelenül kitartó harcosok.
 
 ## Orwella
 
- Betegségek, a Rontás és az Átok istennője
+Betegségek, a Rontás és az Átok istennője
 
 ## Három pyar igazság
 
