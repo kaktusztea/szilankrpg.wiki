@@ -42,12 +42,12 @@ Akár vérmágiát is használhatnak, de élőholtakat nem idéznek soha. Magasa
 
 ## Dreina
 
-Hatalom, Rend, Gazdagság, és a Hűség istenasszonya  
-Az Aranyúrnő  
-Szent növény: a zöldelő olajfa  
-Szent szimbólum: férfitenyér, közepén mindent látó női szem  
-Szent jelkép: ezüsttenyér, bőségszaru, aranyserpenyő, olajfaág  
-Ünnepei: Megújulás ünnepe, Pap- és templomszentelések, Nagy Böjtölés  
+Hatalom, Rend, Gazdagság, és a Hűség istenasszonya\
+Az Aranyúrnő\
+Szent növény: a zöldelő olajfa\
+Szent szimbólum: férfitenyér, közepén mindent látó női szem\
+Szent jelkép: ezüsttenyér, bőségszaru, aranyserpenyő, olajfaág\
+Ünnepei: Megújulás ünnepe, Pap- és templomszentelések, Nagy Böjtölés
 
 Dreina papok: gazdasági vezetők, politikusok, udvari tanácsnokok, birtokigazgatók, adóbiztosok, település szervezők, diplomaták, titkárok, bankházak vezetői ők  
 
