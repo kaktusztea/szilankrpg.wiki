@@ -128,7 +128,6 @@ Ezzel kéne legközelebb foglalkozni.
 
 - [Archive - Sebző taktika](x%5BAR%5D.sebzo.taktika)
 - [Archive - Mágia - MODELL-B](x%5BAR%5D.study.magia.modell.b)
-- [Karakteralkotáshoz táblázatok v6.4 (PDF)](https://github.com/kaktusztea/km100/raw/master/segedlet/km100_segedlet_karakteralkotas_v6.4.pdf?raw=true)
 - `/archive` könyvtár:
   - `archiv_torolt_fortelyok.odt`
   - `LEZART_prob_todo.odt`,  `NYITOTT_prob_todo.odt` (feldolgozva (md))
