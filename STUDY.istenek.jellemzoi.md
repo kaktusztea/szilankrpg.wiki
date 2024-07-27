@@ -6,9 +6,7 @@ Hangulati elemeket is gyűjthetünk, regény-részletekre utalásokat, varázsla
 ## Arel
 
 A Harc és Természet istennője, az Eső, a Bátorság, a Hősiesség, Makacsság, Vakmerősség istennője
-
 A Sólyomasszony
-
 Szent állat: sólyom
 
 Az íjak, a lovaglás, a solymászat, a harc mesterei, általában a kötöttségeket nehezen tűrő, szabados, léha és vakmerő emberek.  
