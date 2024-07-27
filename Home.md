@@ -108,7 +108,7 @@ Ezzel kéne legközelebb foglalkozni.
 → /segedletek és /work könyvtárakban
 
 - [Karakterlakotó](https://github.com/kaktusztea/km100/blob/master/md/start.md#karakteralkot%C3%B3)
-- [NJK karakterlap odt](https://github.com/kaktusztea/km100/blob/master/md/start.md#seg%C3%A9dletek-gyakori-oldalak)
+- [NJK karakterlap odt](https://github.com/kaktusztea/km100/blob/master/md/start.md#m%C3%A1sodlagos-karakterlapok)
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
 
 ---
