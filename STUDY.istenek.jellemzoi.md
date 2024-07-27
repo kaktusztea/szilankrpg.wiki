@@ -65,9 +65,7 @@ Nővérek: pyaronni titkos kémek
 
 Tudás, Bölcsesség, Tökéletesség, Felfedezők és Utazók istene  
 Minden Titkokat Ismerő, Örök Bölcs, Titkok tudója, Tudományok Atyja  
-
 Szent szimbólum: Fehér alapon nyugvó aranykör  
-
 Leghíresebb rend: Aranykör lovagrend  
 
 Krad helyesli, hogy tudós papjai sok tájat, országot bejárnak, folyvást gyarapítva tudásukat. Elvárja tőlük, hogy tapasztalataikat átgondolják és könyvekben rögzítsék. Az elmélkedést mindennél többre tartja; hirdeti az írott szó szeretetét, vallja, hogy a jónak el kell nyernie méltó jutalmát – és ekként cselekszik. Tanai szerint még a rossz tudást is meg kell őrizni.  
