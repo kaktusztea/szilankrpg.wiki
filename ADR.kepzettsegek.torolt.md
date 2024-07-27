@@ -1,3 +1,8 @@
+# Törölt képzettségek
+
+Az alábbi képzettségeket töröltük.
+
+
 ### Művészeti képzettségek
 Mivel talán itt számít leginkább a játékos beleélőképessége. Ha feltétlenül képzettségpróbát kell dobni, akkor a KM ne a karakter Tulajdonoságai közül válasszon egyet, hanem egy pszeudó tulajdonságot alkalmazzon, amelyenek értéke attól függ, hogy a karakter milyen lelkiállapotban van, illetve, hogy a játékos mennyire képes beleélni magát a helyzetbe, kijátszani, elmesélni az alkotás folyamatát.
 
