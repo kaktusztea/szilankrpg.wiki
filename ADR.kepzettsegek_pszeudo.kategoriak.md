@@ -1,6 +1,8 @@
-#### Pszeudo kategóriák: Gyógyítás, Vajákosság, Alkímia, Méregkeverés
+## Pszeudo kategóriák: Gyógyítás, Vajákosság, Alkímia, Méregkeverés
 
 Ezeket osztottuk szét a képzettségek között. DONE.
+
+Ez egy munkadokument volt.
 
 Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK számára előkerülhetnek. Ezek halmazokba rendezését, kapcsolatát, függőségét is állapítsuk meg és ha ez megvan, akkor lehet a **képzettség/fortély/háttér** rendszerbe illeszteni őket.
 - gyógyítás kézrátétellel
@@ -10,8 +12,6 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 - anyagok összetevőinek elemzése (Például: "mi ez az anyag itt a nemesúr holtteste mellett?")
 - kémiai kísérletek, prima matéria kutatása
 - fizikai mágikus komponensek létrehozása (szeretnék a nagyobb, rituális, szimpatikus, stb. varázslatokhoz anyagi komponenseket csatolni)
-
-
 
 ---
 ## Képzettség felbontás terv
