@@ -15,10 +15,10 @@ Az íjak, a lovaglás, a solymászat, a harc mesterei, általában a kötöttsé
 Ynev legnagyobb szélhámosai, de esztelen vállalkozásaikról, öngyilkos hőstetteikről éppúgy ismertek. A gyengéket, gyámoltalanokat megvédik. Az élet, a természet megújulását segítő káoszt igyekszenek fenntartani, egyesek szerint.
 
 Irányzatok:  
-* *sólyomcsőr*, amit délen és Pyarronban követnek legtöbben, 
-* *sólyomkarom*, ami Yllinorban elterjedt, 
-* *sólyomszív*, amit északon követnek sokan, 
-* *sólyomszárny*, ami Tiadlanban és a sinemossán számít elterjedtnek.
+- *sólyomcsőr*, amit délen és Pyarronban követnek legtöbben, 
+- *sólyomkarom*, ami Yllinorban elterjedt, 
+- *sólyomszív*, amit északon követnek sokan, 
+- *sólyomszárny*, ami Tiadlanban és a sinemossán számít elterjedtnek.
 
 ## Darton
 
@@ -27,8 +27,8 @@ Az Elmúlás, a Csend Istene
 
 Irányzatok:  
 
-* ortodox - ők a papok,  
-* szakadárok: paplovagok, az Airun Al Marem által alapított, és róla elnevezett maremiták, paplovagjait a nép csak varjúlovagokként emlegeti.
+- ortodox - ők a papok,  
+- szakadárok: paplovagok, az Airun Al Marem által alapított, és róla elnevezett maremiták, paplovagjait a nép csak varjúlovagokként emlegeti.
 
 Kolostorok: minden nagyobb településen
 Szent szimbólum: Varjú-szárny
