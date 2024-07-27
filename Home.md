@@ -97,6 +97,19 @@ Ezzel kéne legközelebb foglalkozni.
 
 <br/>
 
+
+---
+## ADR doksik
+
+- { [ADR template](ADR) }
+- [Aura](ADR.aura)
+- [Belharc](ADR.belharc)
+- [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
+- [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
+- [Képzettségek: peszudo kategóriák](ADR.kepzettsegek_pszeudo.kategoriak) (képzettségek halmazolásához)
+- [Képzettségek: törölt](ADR.kepzettsegek.torolt)
+- [Tradíciók modellezése](ADR.tradiciok.modellezese)
+
 ---
 ## Harcszimulációk
 
@@ -110,18 +123,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Karakterlakotó](https://github.com/kaktusztea/km100/blob/master/md/start.md#karakteralkot%C3%B3)
 - [NJK karakterlap odt](https://github.com/kaktusztea/km100/blob/master/md/start.md#m%C3%A1sodlagos-karakterlapok)
 - [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/work/vlookup_kepletek.txt)
-
----
-## ADR doksik
-
-- { [ADR template](ADR) }
-- [Aura](ADR.aura)
-- [Belharc](ADR.belharc)
-- [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
-- [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
-- [Képzettségek: peszudo kategóriák](ADR.kepzettsegek_pszeudo.kategoriak) (képzettségek halmazolásához)
-- [Képzettségek: törölt](ADR.kepzettsegek.torolt)
-- [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 ---
 ## Archív
