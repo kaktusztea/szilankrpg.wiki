@@ -5,10 +5,8 @@ Hangulati elemeket is gyűjthetünk, regény-részletekre utalásokat, varázsla
 
 ## Arel
 
-A Harc és Természet istennője, az Eső, a Bátorság, a Hősiesség, Makacsság, Vakmerősség istennője
-
-A Sólyomasszony
-
+A Harc és Természet istennője, az Eső, a Bátorság, a Hősiesség, Makacsság, Vakmerősség istennője\
+A Sólyomasszony\
 Szent állat: sólyom
 
 Az íjak, a lovaglás, a solymászat, a harc mesterei, általában a kötöttségeket nehezen tűrő, szabados, léha és vakmerő emberek.  
@@ -22,19 +20,16 @@ Irányzatok:
 
 ## Darton
 
-Halottak Ura, Lelkek Bírája, Sötét tréfák Ura, Örök Körforgás Őre, a Túlvilág Istene.
-
-Az Elmúlás, a Csend Istene  
+Halottak Ura, Lelkek Bírája, Sötét tréfák Ura, Örök Körforgás Őre, a Túlvilág Istene.\
+Az Elmúlás, a Csend Istene
 
 Irányzatok:  
 
 - ortodox - ők a papok,  
 - szakadárok: paplovagok, az Airun Al Marem által alapított, és róla elnevezett maremiták, paplovagjait a nép csak varjúlovagokként emlegeti.
 
-Kolostorok: minden nagyobb településen
-
-Szent szimbólum: Varjú-szárny
-
+Kolostorok: minden nagyobb településen\
+Szent szimbólum: Varjú-szárny\
 Ünnepek: Sikolyok napja, Csend napja, Kacaj napja
 
 Darton papok: komor, fanyar humorú emberek, az ortodox felekezet a halál elérését, feldolgozását segíti, temetőket vigyáznak és gondoznak, vezetik a temetéseket, boncnokok és halottkémek. Élet és rend védelmezői, belesimulnak a társadalomba.\
