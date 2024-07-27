@@ -18,7 +18,7 @@ Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK sz
 
 Végül ez volt a kiindulópont és ezt hangoltuk tovább.
 
-**Vajákosság** (Átlagos képzettség)
+**Vajákosság**
 - növényi anyagok ismerete
 - állati kivonatok ismerete
 - ásványok ismerete
@@ -27,7 +27,7 @@ Végül ez volt a kiindulópont és ezt hangoltuk tovább.
 - bájitalok készítése
 
 
-**Alkímia** (Átlagos képzettség)
+**Alkímia**
 - anyagok összetevőinek elemzése saját laboreszközökkel
 - kémiai kísérletek
 - ásványi alapú gyógyhatású készítmények előállítása, ezekkel való gyógyítás
@@ -35,7 +35,7 @@ Végül ez volt a kiindulópont és ezt hangoltuk tovább.
 - prima materia kutatása
 
 
-**Élettan** (Átlagos képzettség)
+**Élettan**
 - anatómiai ismeretek (emberek, állatok)
 - mágiához komponensek létrehozása, tárolása
 - méreganyag alapanyagok kinyerése állatokból
