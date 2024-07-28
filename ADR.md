@@ -6,21 +6,9 @@
 ---
 ## Megoldási modellek
 
-- ✅{első modell}
+- ✅{első modell}mert {érvek felsorolása}, {pozitív/negatív következmények felsorolása}
 - ❌{második modell}
 - ❌{harmadik modell}
-
-<br />
-
----
-## Végeredmény, választott modell
-
-✅**MODELL-X**, mert {érvek felsorolása}
-
-### Következmények
-
-- Jó, mert {pozitív hatások}
-- Rossz, mert {negatív hatások}
 
 <br />
 
