@@ -7,21 +7,11 @@
 ---
 ## Megoldási modellek
 
-- ✅MODELL-A: Aura Alap + dobás AuraErő célszámra
+- ✅MODELL-A: Aura Alap + dobás AuraErő célszámra, mert dinamikusabb.
+  - Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
+  - Rossz, mert számolgatósabb.
 - ❌MODELL-B: TSz és Aurafejlesztés közti fix matematikai kapcsolat
 - ❌MODELL-C: TSz és Aurafejlesztés közti variált matematikai kapcsolat
-
-<br />
-
----
-## Végeredmény, választott modell
-
-✅**MODELL-A**, mert dinamikusabb.
-
-### Következmények
-
-- Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
-- Rossz, mert számolgatósabb.
 
 <br />
 
