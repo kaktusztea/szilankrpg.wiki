@@ -7,18 +7,8 @@ Hogy modellezzük a Belharc ismeretét? Milyen előnöket adjon?
 ## Megoldási modellek
 
 - ✅MODELL-A: Belharc fortély
+  - Jó, mert egyszerűbb. Harcban könnyebben számolható.
 - ❌MODELL-B: Belharc mint képzettség
-
-<br />
-
----
-## Végeredmény, választott modell
-
-✅**MODELL-A**: Belharc fortély
-
-### Következmények
-
-Jó, mert egyszerűbb. Harcban könnyebben számolható.
 
 <br />
 
