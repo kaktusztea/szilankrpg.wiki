@@ -5,7 +5,7 @@ Vannak az ETK-ban és a Papok, Paplovagok kiadványokban olyan varázslatok, ami
 
 ## Végeredmény
 
-✅ Az alábbi varázslatokat **NEM** adaptáljuk a km100 rendszerébe, vagy egyes apró aspektusait máshogy/máshol használjuk fel.
+❌ Az alábbi varázslatokat **NEM** adaptáljuk a km100 rendszerébe, vagy egyes apró aspektusait máshogy/máshol használjuk fel.
 
 - Isteni áldás
 - Hazatérés
