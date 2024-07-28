@@ -1,6 +1,6 @@
 ## Páncélok, páncél struktúrák kutatott anyagai
 
-✅ Az alábbiak pusztán kutatási anyagok, végül túl komplexnek bizonyultak hogy ilyen részletes bontásban jelenjenek meg a rendszerben. Több összevonás történt.
+❌ Az alábbiak pusztán kutatási anyagok, végül túl komplexnek bizonyultak hogy ilyen részletes bontásban jelenjenek meg a rendszerben. Több összevonás történt.
 
 ### Fegyverkabát
 
