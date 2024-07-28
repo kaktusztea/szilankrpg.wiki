@@ -6,7 +6,10 @@
 ---
 ## Megoldási modellek
 
-- ✅{első modell}mert {érvek felsorolása}, {pozitív/negatív következmények felsorolása}
+- ✅{első modell}
+  - Ezt választottuk, mert {érvek felsorolása}
+  - Jó, mert {pozitív következmények felsorolása}
+  - Rossz, mert {negatív következmények felsorolása}
 - ❌{második modell}
 - ❌{harmadik modell}
 
