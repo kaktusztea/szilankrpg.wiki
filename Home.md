@@ -108,6 +108,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Képzettségek: peszudo kategóriák](ADR.kepzettsegek_pszeudo.kategoriak) (képzettségek halmazolásához)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
+- [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 ---
@@ -127,7 +128,6 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## Archív
 
-- [Archive - Sebző taktika](x%5BAR%5D.sebzo.taktika)
 - [Archive - Mágia - MODELL-B](x%5BAR%5D.study.magia.modell.b)
 - `/archive` könyvtár:
   - `archiv_torolt_fortelyok.odt`
