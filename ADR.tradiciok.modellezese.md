@@ -6,17 +6,9 @@ Hogy modellezzük a Tradíciókat? Nem csak mágikus, de más jellegű tradíci�
 ---
 ## Megoldási modellek
 
-* ✅MODELL-A: Primer képzettség legyen
-* ❌MODELL-B: Külön ismerettípus legyen, 50 KP-ért
-
----
-## Végeredmény
-
-✅MODELL-A: Primer képzettség legyen.
-
-### Következmények
-
-Jó, mert nem kell külön szabály rájuk.
+- ✅MODELL-A: Primer képzettség legyen
+  - Jó, mert nem kell külön szabály rájuk.
+- ❌MODELL-B: Külön ismerettípus legyen, 50 KP-ért
 
 <br />
 
