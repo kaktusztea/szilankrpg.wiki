@@ -1,6 +1,6 @@
 # Törölt képzettségek
 
-Az alábbi képzettségeket töröltük.
+❌Az alábbi képzettségeket töröltük.
 
 
 ### Művészeti képzettségek
