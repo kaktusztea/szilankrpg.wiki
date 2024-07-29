@@ -5,6 +5,12 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
+## Archív lapokból ADR készítése
+
+Ez van már csak hátra
+- [Mágia modellek](https://github.com/kaktusztea/km100/wiki/ADR.magia.modellek)
+
+---
 ## Firka lap
 
 Márk:
@@ -18,11 +24,6 @@ Márk:
 Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
 
 A Manővereket az ingame segédletbe beírni
-
----
-## Archív lapokból ADR készítése
-
-[ADR](ADR)
 
 ---
 ## Belharci szituáció
