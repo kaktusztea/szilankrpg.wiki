@@ -6,6 +6,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
 
 ---
+## Mágia alapszabályok
+
+Szerkeszteni, megfogalmazni, formázni.
+
+https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
+
+---
 ## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
