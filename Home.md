@@ -102,6 +102,7 @@ Ezzel kéne legközelebb foglalkozni.
 ## ADR doksik
 
 - { [ADR template](ADR) }
+- **[km100 alrendszerek](ADR.km100.alrendszerek)**
 - [Aura](ADR.aura)
 - [Belharc](ADR.belharc)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
@@ -110,6 +111,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
+
 
 ---
 ## Harcszimulációk
