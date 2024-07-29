@@ -1,3 +1,6 @@
+→ [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md)
+
+---
 ### Időtartam kitolás
 
 A mágia időtartamának kitolása a mágia Erősségét növeli.
