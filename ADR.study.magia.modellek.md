@@ -1,3 +1,40 @@
+## Tervezésnapló: Mágia modellek
+**2024-03**
+
+{Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
+
+---
+## Megoldási modellek
+
+- ✅{első modell}
+  - Ezt választottuk, mert {érvek felsorolása}
+  - Jó, mert {pozitív következmények felsorolása}
+  - Rossz, mert {negatív következmények felsorolása}
+- ❌{második modell}
+- ❌{harmadik modell}
+
+<br />
+
+---
+## Modellek bemutatása
+
+### ⚜️`MODELL-A`: {első modell címe}
+
+{példa, leírás}
+
+#### 🌀Előny-hátrány
+
+- Jó, mert {érv-1}
+- Jó, mert {érv-2}
+- Semleges, mert {érv-1}
+- Rossz, mert {érv-1}
+- Rossz, mert {érv-2}
+
+<br />
+
+---
+### ⚜️`MODELL-B`: {második modell címe}
+
 ## Mágia alapok - MODELL-B
 
 ---
@@ -92,3 +129,17 @@ Mindenesetre külön mozaik, amit hozzá kell fűzni a varázslathoz.
 - A mágiaiskolák képzettségpróbáinak célszáma ⭕X-el emelkedik.
 -  Meg kell határozni, hogy a varázslat manaigényének max mekkora részét lehessen külső forrásból fedezni
 
+#### 🌀Előny-hátrány
+
+- Jó, mert {érv-1}
+- Jó, mert {érv-2}
+- Semleges, mert {érv-1}
+- Rossz, mert {érv-1}
+- Rossz, mert {érv-2}
+
+<br />
+
+---
+## Megjegyzések
+
+{megjegyzéseket ide}
