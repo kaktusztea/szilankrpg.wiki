@@ -109,6 +109,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Képzettségek: peszudo kategóriák](ADR.kepzettsegek_pszeudo.kategoriak) (képzettségek halmazolásához)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
+- [Mágia modellek](ADR.magia.modellek)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
