@@ -16,13 +16,11 @@
 <br />
 
 ---
-## Modellek bemutatása
-
-### ⚜️`MODELL-A`: {első modell címe}
+## ⚜️`MODELL-A`: {első modell címe}
 
 {példa, leírás}
 
-#### 🌀Előny-hátrány
+### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
 - Jó, mert {érv-2}
@@ -33,12 +31,9 @@
 <br />
 
 ---
-### ⚜️`MODELL-B`: {második modell címe}
+## ⚜️`MODELL-B`: {második modell címe}
 
-## Mágia alapok - MODELL-B
-
----
-🔆Archiválva, a másik modellt használjuk🔆
+### Mágia alapok
 
 ---
 - Mágia tradíciók: 50KP ; Követelményeik vannak.
@@ -129,7 +124,7 @@ Mindenesetre külön mozaik, amit hozzá kell fűzni a varázslathoz.
 - A mágiaiskolák képzettségpróbáinak célszáma ⭕X-el emelkedik.
 -  Meg kell határozni, hogy a varázslat manaigényének max mekkora részét lehessen külső forrásból fedezni
 
-#### 🌀Előny-hátrány
+### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
 - Jó, mert {érv-2}
