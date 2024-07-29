@@ -122,7 +122,7 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## Karakteralkotó eszközök, segédletek
 
-→ /segedletek és /work könyvtárakban
+→ [/segedlet](https://github.com/kaktusztea/km100/tree/master/segedlet) és [/work](https://github.com/kaktusztea/km100/tree/master/work) könyvtárakban
 
 - [Karakterlakotó](https://github.com/kaktusztea/km100/blob/master/md/start.md#karakteralkot%C3%B3)
 - [NJK karakterlap odt](https://github.com/kaktusztea/km100/blob/master/md/start.md#m%C3%A1sodlagos-karakterlapok)
