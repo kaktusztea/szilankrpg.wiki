@@ -6,7 +6,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
 
 ---
-## Mágia alapszabályok
+## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni.
 
