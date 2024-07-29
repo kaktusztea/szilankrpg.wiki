@@ -16,13 +16,11 @@
 <br />
 
 ---
-## Modellek bemutatása
-
-### ⚜️`MODELL-A`: {első modell címe}
+## ⚜️`MODELL-A`: {első modell címe}
 
 {példa, leírás}
 
-#### 🌀Előny-hátrány
+### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
 - Jó, mert {érv-2}
@@ -33,11 +31,11 @@
 <br />
 
 ---
-### ⚜️`MODELL-B`: {második modell címe}
+## ⚜️`MODELL-B`: {második modell címe}
 
 {példa, leírás}
 
-#### 🌀Előny-hátrány
+### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
 - Jó, mert {érv-2}
