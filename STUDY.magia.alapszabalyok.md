@@ -21,6 +21,20 @@ A mágia időtartamának kitolása a mágia Erősségét növeli.
 
 ⭕TODO: hangolni a táblázatot⭕
 
+
+#### ⚡Példa-2
+Ugyanez a varázslat, de +1 perccel időben kitolva.
+
+**Mozaikok:**
+
+```
+- Elemi mágia - Őselem idézése (8. szint) + 3 (plusz 1 perc)
+   → Erősség: 11 (próba: 5 + Tulajdonság + k10   vs.  célszám: 11)
+- Fénymágia   - Mozgó Illúzió (4. szint)  + 3 (plusz 1 perc)
+   → Erősség: 7  (próba: 4 + Tulajdonság + k10   vs.  célszám: 7)
+```
+
+
 <br />
 
 ---
