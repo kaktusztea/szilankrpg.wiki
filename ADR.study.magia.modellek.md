@@ -11,7 +11,6 @@
   - Jó, mert {pozitív következmények felsorolása}
   - Rossz, mert {negatív következmények felsorolása}
 - ❌{második modell}
-- ❌{harmadik modell}
 
 <br />
 
