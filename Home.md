@@ -131,6 +131,7 @@ Ezzel kéne legközelebb foglalkozni.
 ## Archív
 
 - [Archive - Mágia - MODELL-B](x%5BAR%5D.study.magia.modell.b)
-- `/archive` könyvtár:
-  - `archiv_torolt_fortelyok.odt`
-  - `LEZART_prob_todo.odt`,  `NYITOTT_prob_todo.odt` (feldolgozva (md))
+
+[/archive` könyvtár](https://github.com/kaktusztea/km100/tree/master/archive):
+- [archiv_torolt_fortelyok.odt](github.com/kaktusztea/km100/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
+- [LEZART_prob_todo.odt](github.com/kaktusztea/km100/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](github.com/kaktusztea/km100/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva (md))
