@@ -1,5 +1,5 @@
 ## Tervezésnapló: {Tartalom, probléma rövid címe}
-**{Dátum}**
+**2024-{xx-yy}**
 
 {Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
 
