@@ -19,6 +19,11 @@ Márk:
 - Több körös varázslatok nyomonkövetése, épp hol tart
 
 ---
+## km100 Márkkal jegyzetek
+
+Feldolgozni.
+
+---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
