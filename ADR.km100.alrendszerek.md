@@ -1,6 +1,6 @@
 # km100 alrendszerek
 
-Egy átlátható struktúra, milyen alrendszerek "modulok" működnek a km100 alatt.
+Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 
 ## Általános
 - Életerő kategóriák
