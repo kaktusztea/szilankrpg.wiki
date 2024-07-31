@@ -8,10 +8,11 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 
 ## Harcrendszer
 - `k100` Támadás
-- `k20` sebzésmodell
+- `k20` sebzésdobás
+- (SP - SFÉ) → ÉP sebzésmodell
 - Harckeret + Sebesség → támadások száma
-  - érinti: Kétkezes harc
-  - érinti: Kétkezesség
+  - érinti: Kétkezes harc fortély
+  - érinti: Kétkezesség fortély
 - Fegyverméret kategóriák
 - Védő Érték csökkentése
 - Páncélmodell
