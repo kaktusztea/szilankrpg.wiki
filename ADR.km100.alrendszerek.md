@@ -6,7 +6,7 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 - Tulajdonságok: `[-5; +5]`
 - Képzettségek: `[0-15]`
 - Fortélyok: `1-4.` fokig terjedhetnek
-- Hátterek:
+- Hátterek: Kiemelt, Faj, Szabad, Leíró, Karma
 - Életerő kategóriák
 - Méregrendszer
 
