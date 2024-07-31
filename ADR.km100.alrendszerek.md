@@ -10,7 +10,7 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 - `k100` Támadás
 - `k20` sebzésdobás
 - (SP - SFÉ) → ÉP sebzésmodell
-- Harckeret  vs  Fegyver Sebesség → támadások száma
+- Harckeret  vs  Fegyver Sebesség → Támadások száma körönként
   - érinti: Kétkezes harc fortély
   - érinti: Kétkezesség fortély
 - Fegyverméret kategóriák
