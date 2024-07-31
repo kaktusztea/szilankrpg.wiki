@@ -3,12 +3,12 @@
 Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 
 ## Általános
-- Tulajdonságok: `[-5; +5]`
-- Képzettségek: `[0-15]`
-- Fortélyok: `1-4.` fokig terjedhetnek
+- Tulajdonságok: `[-5; +5]` + `k6` Tulajdonságpróba
+- Képzettségek: `[0-15]` + `k10` Képzettségpróba
+- Fortélyok: `1-4.` fokig terjedhetnek - statikus ismeretek, nincs próba
 - Hátterek: Kiemelt, Faj, Szabad, Leíró, Karma
-- Életerő kategóriák
-- Méregrendszer
+- Életerő kategóriák (**Edzettség** Tulajdonság függő)
+- Méregrendszer: méreg-generátor, mérgek működése, ellenállás
 - Tradíciók: Mágikus, Szellemi, Papi
 
 ## Harcrendszer
@@ -21,10 +21,10 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 - Fegyverméret kategóriák
 - Védő Érték csökkentése
 - Páncélmodell
-  - páncél alkotása, `4` féle SFÉ, MGT, Ár
-  - Vértviselet fortély
-- Manőverek
-- Harci fortélyok
+  - páncél generátor: `4` féle SFÉ; MGT; Ár
+  - Vértviselet fortély kapcsolat
+- Manőverek: Harcmodorok szintje és Össz HM mint input
+- Harci fortélyok: jellemzően statikus bónuszok
 - Harci taktikák
 - Harci helyzetek
 
