@@ -9,6 +9,7 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 - Hátterek: Kiemelt, Faj, Szabad, Leíró, Karma
 - Életerő kategóriák
 - Méregrendszer
+- Tradíciók: Mágikus, Szellemi, Papi
 
 ## Harcrendszer
 - `k100` Támadás
