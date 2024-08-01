@@ -10,7 +10,7 @@
 ### Komponens kategóriák
 
 - fizikai
-  - természetes: békaháj, denevérháj, unikornisszarv, arany
+  - természetes: békaháj, denevérháj, medvekarom, unikornisszarv, arany, ezüst
   - mágikus: mithrill, varázstárgyak, ritka ereklye
 - szimpatikus: legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)
   - fizikai: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), testvér, iker
