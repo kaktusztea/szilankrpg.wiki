@@ -7,7 +7,7 @@
 - Ez Vulgármágiánál legyen csak így vagy Magasmágiánál is?
 - Erő megnöveléséhez medvekarom, stb. 
 
-Komponens kategóriák:
+### Komponens kategóriák:
 -  fizikai:
   - természetes: békaháj, denevérháj, unikornisszarv, arany
   - mágikus: mithrill, varázstárgyak, ritka ereklye
