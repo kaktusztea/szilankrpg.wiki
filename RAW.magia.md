@@ -1,5 +1,27 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+## Mágikus Komponensek
+
+- Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
+- Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
+- Ez Vulgármágiánál legyen csak így vagy Magasmágiánál is?
+- Erő megnöveléséhez medvekarom, stb. 
+
+Komponens kategóriák:
+- természetes fizikai: békaháj, denevérháj, unikornisszarv, arany
+- mágikus fizikai: mithrill, varázstárgyak, ritka ereklye
+- szimpatikus: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb)
+- természeti jelenség: vihar, aszály
+- őselem sűrű jelenléte: nagy mocsár (víz), vulkán (tűz)
+- csillag együttállás
+- evilági lény jelenléte: szellemlény, uralkodó ház tagja, főpap
+- evilági lény áldozása: emberáldozat, állatáldozat, természetszellem
+- túlvilági lény jelenléte
+- túlvilági lény áldozása: élőhalott szellem, démon
+- érzelem, hangulat: aktuális érzelem(!) (pl. szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból)
+- fontos történelmi helyszín
+
+---
 
 ## Elemi mágia - Kitörés
 
@@ -100,19 +122,6 @@ Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
 Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni. Mennyire érződik a mana felvonása. Vagy ha nem felvonja hanem rögtön varázsol is.
 
 ---
-
-## Mágikus Komponensek
-
-- Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
-- Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
-- Ez Vulgármágiánál legyen csak így vagy Magasmágiánál is?
-- Erő megnöveléséhez medvekarom, stb. 
-
-
-Ömlesztve: békaháj, denevérháj, unikornisszarv, áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), arany, mithrill, varázstárgyak, ritka ereklye, aktuális érzelem(!) (pl. szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból), természeti jelenség, őselem sűrű jelenléte (pl. nagy mocsár (víz), vulkán (tűz)), csillag együttállás, szellemlény, fontos történelmi helyszín,
-
----
-
 ## Rekonstrukció mágia
 
 Pl. egy elégetett levél helyreállítása hamuból.
