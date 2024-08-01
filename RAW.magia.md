@@ -3,9 +3,16 @@
 ## Mágikus Komponensek
 
 - Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
+- Melyik Tradícióknál legyen?
+  - Vulgármágia
+  - Sámánmágiánál
+  - Papi mágia
+  - Magasmágiánál is?
+- Tradíció szint emelkedésével kevesebb komponens kell?
+
+### Példák
+- Erő megnöveléséhez medvekarom, stb.
 - Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
-- Ez Vulgármágiánál legyen csak így vagy Magasmágiánál is?
-- Erő megnöveléséhez medvekarom, stb. 
 
 ### Komponens kategóriák
 
