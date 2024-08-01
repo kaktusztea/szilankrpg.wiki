@@ -8,7 +8,8 @@
 - Erő megnöveléséhez medvekarom, stb. 
 
 ### Komponens kategóriák
--  fizikai:
+
+- fizikai
   - természetes: békaháj, denevérháj, unikornisszarv, arany
   - mágikus: mithrill, varázstárgyak, ritka ereklye
 - szimpatikus: legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)
