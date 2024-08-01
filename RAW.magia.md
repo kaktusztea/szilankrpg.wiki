@@ -30,7 +30,7 @@
   - megléte: nem tűnik el
   - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból)
 - fontos történelmi helyszín
-- Esemény: gyerek születése, házasság, bosszú beteljesülének pillanata, fontos művészeti műtárgy befejezése, koronázás, kivégzés
+- esemény: gyerek születése, házasság, bosszú beteljesülének pillanata, fontos művészeti műtárgy befejezése, koronázás, kivégzés
 
 
 **Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
