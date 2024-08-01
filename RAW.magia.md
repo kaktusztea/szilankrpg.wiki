@@ -8,20 +8,27 @@
 - Erő megnöveléséhez medvekarom, stb. 
 
 Komponens kategóriák:
-- természetes fizikai: békaháj, denevérháj, unikornisszarv, arany
-- mágikus fizikai: mithrill, varázstárgyak, ritka ereklye
-- szimpatikus: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb)
+-  fizikai:
+  - természetes: békaháj, denevérháj, unikornisszarv, arany
+  - mágikus: mithrill, varázstárgyak, ritka ereklye
+- szimpatikus: legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)
+  - fizikai: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), testvér, iker
+  - elvont: szerelem, gyűlölet mint szimpatikus híd
 - természeti jelenség: vihar, aszály
 - őselem sűrű jelenléte: nagy mocsár (víz), vulkán (tűz)
 - csillag együttállás
-- evilági lény jelenléte: szellemlény, uralkodó ház tagja, főpap
-- evilági lény áldozása: emberáldozat, állatáldozat, természetszellem
-- túlvilági lény jelenléte
-- túlvilági lény áldozása: élőhalott szellem, démon
-- érzelem, hangulat: aktuális érzelem(!) (pl. szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból)
+- evilági lény
+  - jelenléte: szellemlény, uralkodó ház tagja, főpap
+  - áldozása: emberáldozat, állatáldozat, természetszellem
+- túlvilági lény
+  - jelenléte: élőhalott szellem, démon
+  - áldozása: élőhalott szellem, démon
+- érzelem, hangulat:
+  - megléte: nem tűnik el
+  - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból)
 - fontos történelmi helyszín
 
-Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
+**Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
 
 ---
 
