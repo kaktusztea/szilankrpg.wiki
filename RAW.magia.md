@@ -103,14 +103,13 @@ Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni
 
 ## Mágikus Komponensek
 
-Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
+- Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
+- Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
+- Ez Vulgármágiánál legyen csak így vagy Magasmágiánál is?
+- Erő megnöveléséhez medvekarom, stb. 
 
-Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
 
-Ez Vulgármágiánál legyen csak így vagy Magasmágiánál is?
-
-Erő megnöveléséhez medvekarom, stb. 
-
+Ömlesztve: békaháj, denevérháj, unikornisszarv, áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), arany, mithrill, varázstárgyak, ritka ereklye, aktuális érzelem(!) (pl. szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból), természeti jelenség, őselem sűrű jelenléte (pl. nagy mocsár (víz), vulkán (tűz)), csillag együttállás, szellemlény, fontos történelmi helyszín,
 
 ---
 
