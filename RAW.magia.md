@@ -28,7 +28,7 @@
   - áldozása: élőhalott szellem, démon
 - érzelem, hangulat:
   - megléte: nem tűnik el
-  - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból)
+  - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból
 - fontos történelmi helyszín
 - esemény: gyerek születése, házasság, bosszú beteljesülének pillanata, fontos művészeti műtárgy befejezése, koronázás, kivégzés
 
