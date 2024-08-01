@@ -18,6 +18,8 @@
 - természeti jelenség: vihar, aszály
 - őselem sűrű jelenléte: nagy mocsár (víz), vulkán (tűz)
 - csillag együttállás
+  - történelmi esemény: államalapításkor aktuális csillagállással azonos együttállás
+  - misztikus együttállás
 - evilági lény
   - jelenléte: szellemlény, uralkodó ház tagja, főpap
   - áldozása: emberáldozat, állatáldozat, természetszellem
@@ -28,6 +30,7 @@
   - megléte: nem tűnik el
   - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból)
 - fontos történelmi helyszín
+- Esemény: akasztás, gyerek születése, 
 
 **Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
 
