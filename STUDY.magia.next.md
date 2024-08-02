@@ -1,6 +1,11 @@
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 ---
+## Mágikus komponensek, összhangok
+
+Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
+
+---
 ## Pap varázslatok feldolgozása
 
 A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
