@@ -1,7 +1,7 @@
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 ---
-## Mágikus komponensek, összhangok
+## [Mágikus komponensek, összhangok](RAW.magia#m%C3%A1gikus-komponensek)
 
 Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
 
