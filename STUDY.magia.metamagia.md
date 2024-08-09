@@ -30,7 +30,7 @@ A Metamágia Arkánum (mágiaiskola) azonos a Mágia-tradíció (Átfogó) képz
 - [Célpont-többszörözés](#c%C3%A9lpont-t%C3%B6bbsz%C3%B6r%C3%B6z%C3%A9s)
 - [Mágia megzavarása](#m%C3%A1gia-megzavar%C3%A1sa)
 - [Csoportos varázslás](#csoportos-var%C3%A1zsl%C3%A1s)
-- [Manaterelés/formázás](#manaterel%C3%A9sform%C3%A1z%C3%A1s)
+- [Manakontroll](#manakontroll)
 - [Manára varázslás](#man%C3%A1ra-var%C3%A1zsl%C3%A1s)
 - [Szipoly](#szipoly)
 - [Varázslat rejtjelezése](#var%C3%A1zslat-rejtjelez%C3%A9se)
@@ -48,7 +48,6 @@ Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a
 
 ---
 ### Mana felvonása
-`TODO_MÁGIA_#11.`
 
 Varázslás előtt „felhúzza” a manát, így gyorsabban varázsolhat (de csak azt, amit meghatározott..?)\
 Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a felvont mana 1/10-e (??) elszivárog.
@@ -172,11 +171,11 @@ Például alacsony hatalmú isten papjai. További papok bevonásával kitolhat�
 
 
 ---
-### Manaterelés/formázás
-(Manakontroll)
-  - Alacsonyabb szinten érzékelésre (mana áramlása), magasabb szinten a Mana áramoltatására, manipulálására lehet használni. FANTÁZIA!!
-  - Manaholt „buborékok” létrehozása például.  
-  - Ideiglenes manafókuszok létesítése (hosszabb, ceremoniális mágia inkább)
+### Manakontroll
+
+- Manaterelés: Alacsonyabb szinten érzékelésre (mana áramlása), magasabb szinten a Mana áramoltatására, formázására, manipulálására lehet használni. FANTÁZIA!!
+- Manatagadás: Manaholt „buborékok” létrehozása például.  
+- Manasűrítés: Ideiglenes manafókuszok létesítése (hosszabb, ceremoniális mágia inkább)
 
 
 A Manaháló nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-10 (0: holt, 10: nagyon gazdag) Alap: 5.
