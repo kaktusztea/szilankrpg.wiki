@@ -140,22 +140,22 @@ A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor 
 ---
 ### Célpont-többszörözés
 
-| **Próba nehézsége** | **Hatás/Bónusz** |
+| **Komplexitás**     | **Hatás/Bónusz** |
 |:-------------------:|:----------------:|
-|       6.szint       | xy               |
-|       9.szint       | +1 célpont       |
-|      12.szint       | +2 célpont       |
-|      15.szint       | +3 célpont       |
-|      18.szint       | +5 célpont       |
-|      21.szint       | +7 célpont       |
+|       6.szint       |      1           |
+|       9.szint       |   +1 célpont     |
+|      12.szint       |   +2 célpont     |
+|      15.szint       |   +3 célpont     |
+|      18.szint       |   +5 célpont     |
+|      21.szint       |   +7 célpont     |
 
-Ide tartozik a `TODO_MÁGIA_#12.` ticketből alternatív gondolatok:
+Alternatív gondolatok:
 
 **Összpontosítás** próba.
-- Külön Képesség felvehető (3 fok): Kiterjesztett varázslás - [mágiatípus]
+- "Kiterjesztett varázslás - [mágiatípus]" külön Fortély felvehető (3 fokú): 
   - +2 pont fokonként a próbára a 2. fokig
   - 3.fok: azokra is tud hatni, akiket nem lát és elvétik a mentőt ⭕X ellen
-- A nehézség attól függ, hány plusz célra tud hatni
+- A Komplexitás attól függ, hány plusz célra tud hatni
 
 
 ---
