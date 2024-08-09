@@ -32,6 +32,6 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 - Cella
 - Szorzó
 
-Mágia
+## Mágia
 - Aura
 - Varázskeret
