@@ -35,3 +35,17 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 ## Mágia
 - Aura
 - Varázskeret
+
+---
+
+## Legfontosabbak
+
+Azok, amelyek a km100 "egyedi DNS"-ét adják (legfontosabbtól visszafelé):
+
+- VÉ csökkentés
+- Távharc (Cella, Szorzó)
+- Páncélmodell, Páncél generátor
+- Fegyverméret kategóriák
+- (SP - SFÉ) → ÉP sebzésmodell
+- Manőverek
+- Méregrendszer
