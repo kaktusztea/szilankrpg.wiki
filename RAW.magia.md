@@ -1,48 +1,5 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
-## Mágikus Komponensek
-
-- Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
-- Melyik Tradícióknál legyen?
-  - Vulgármágia
-  - Sámánmágiánál
-  - Papi mágia
-  - Magasmágiánál is?
-- Tradíció szint emelkedésével kevesebb komponens kell?
-
-### Példák
-- Erő megnöveléséhez medvekarom, stb.
-- Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
-
-### Komponens kategóriák
-
-- fizikai
-  - természetes: békaháj, denevérháj, medvekarom, unikornisszarv, ásványok, arany, ezüst
-  - mágikus: mithrill, varázstárgyak, ritka ereklye
-- szimpatikus: legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)
-  - fizikai: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), testvér, iker
-  - elvont: szerelem, gyűlölet mint szimpatikus híd
-- természeti jelenség: vihar, aszály
-- őselem sűrű jelenléte: nagy mocsár (víz), vulkán (tűz)
-- csillag együttállás
-  - történelmi esemény: államalapításkor aktuális csillagállással azonos együttállás
-  - misztikus együttállás
-- evilági lény
-  - jelenléte: szellemlény, uralkodó ház tagja, főpap
-  - áldozása: emberáldozat, állatáldozat, természetszellem
-- túlvilági lény
-  - jelenléte: élőhalott szellem, démon
-  - áldozása: élőhalott szellem, démon
-- érzelem, hangulat:
-  - megléte: nem tűnik el
-  - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból
-- fontos történelmi helyszín
-- esemény: gyerek születése, házasság, bosszú beteljesülének pillanata, fontos művészeti műtárgy befejezése, koronázás, megvilágosodás, orgazmus, kivégzés
-
-
-**Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
-
----
 
 ## Elemi mágia - Kitörés
 
