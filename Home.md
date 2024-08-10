@@ -46,6 +46,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
 - [Mágikus Szférák, Arkánumok](STUDY.magia.szferak.arkanumok)
+- [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura](STUDY.magia.Aura)
 - [Metamágia](STUDY.magia.metamagia)
 - [Misztikus Fortélyok](STUDY.misztikus.fortelyok)
