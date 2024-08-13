@@ -14,7 +14,7 @@
 
 ---
 ### Jelleg szerint
-- együttállás
+- együttállás (ideiglenes, alkalmi)
 - elhasználás / feláldozás (pecsét, ami megsemmisül; érzelmet feláldoz)
 - folyamatos (pl. egy ereklye kisugárzása)
 
