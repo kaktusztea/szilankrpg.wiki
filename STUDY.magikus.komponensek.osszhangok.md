@@ -12,6 +12,12 @@
 - Erő megnöveléséhez medvekarom, stb.
 - Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
 
+### Jelleg szerint
+- együttállás
+- elhasználás / feláldozás (pecsét, ami megsemmisül; érzelmet feláldoz)
+- folyamatos (pl. egy ereklye kisugárzása)
+
+
 ### Komponens kategóriák
 
 - fizikai
