@@ -39,7 +39,7 @@ Befejezni, beírni.
 ---
 ## STUDY oldal minden Szférának, Arkánumnak
 
-Mgcsinálni.
+Megcsinálni.
 
 ---
 ## RAW mágia oldalt szétszórni közéjük "RAW" bekezdésbe
