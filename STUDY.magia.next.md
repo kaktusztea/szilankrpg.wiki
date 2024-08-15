@@ -13,7 +13,7 @@ A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksi
 ---
 ## Mágia alapszabályok újraírása
 
-Szerkeszteni, megfogalmazni, formázni.
+Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról.
 
 https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 
