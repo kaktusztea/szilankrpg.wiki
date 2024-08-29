@@ -8,7 +8,7 @@ A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, min
 
 - **Mágikus Célzás** harcmodor (Átfogó) használandó ilyenkor
   - CÉ alap + CM (Célzóérték Módosító) adandó hozzá
-- A Mágkikus célzás, mint "fegyver"
+- A Mágikus célzás, mint "fegyver"
   - Távolsági **Osztója**: `1` (Fortélyból lehessen növelni 4-ig (?)) - "Távmágia - 1-3. fok"
   - Mi legyen a CÉ-je?
   - Mesterfegyver fortély felvehető rá?
