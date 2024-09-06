@@ -105,3 +105,10 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 ### 19. **Színek és fények**
 - 19.a. Színek: Specifikus színek, szivárvány.
 - 19.b. Fény: Gyertyafény, napfény, holdfény.
+
+---
+## TODO-2
+
+Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
+- egyesíteni a munkadoksival
+- menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradíciónak külön metamágiája van.
