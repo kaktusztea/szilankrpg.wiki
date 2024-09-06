@@ -2,7 +2,7 @@
 
 ### Kérdések
 - Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
-- Melyik Tradícióknál legyen?
+- Melyik Tradícióknál legyen? MElyik operál vele a legyjobban?
   - Vulgármágia
   - Sámánmágiánál
   - Papi mágia
