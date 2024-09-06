@@ -5,6 +5,7 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 ## Általános
 - Tulajdonságok: `[-5; +5]` + `k6` Tulajdonságpróba
 - Képzettségek: `[0-15]` + `k10` Képzettségpróba
+- Képzettség-kiterjesztés Szabad-Hátterekkel
 - Fortélyok: `1-4.` fokig terjedhetnek - statikus ismeretek, nincs próba
 - Hátterek: Kiemelt, Faj, Szabad, Leíró, Karma
 - Életerő kategóriák (**Edzettség** Tulajdonság függő)
@@ -43,6 +44,7 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 Azok, amelyek a km100 "egyedi DNS"-ét adják (legfontosabbtól visszafelé):
 
 - VÉ csökkentés
+- Képzettség-kiterjesztés Szabad-Hátterekkel
 - Távharc (Cella, Szorzó)
 - Páncélmodell, Páncél generátor
 - Fegyverméret kategóriák
