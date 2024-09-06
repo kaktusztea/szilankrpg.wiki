@@ -58,6 +58,13 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
                        ((jelleg)): (Komponens kategória) (alkategória)
 ```
 
+---
+### Fizikai-természetes kategóriához
+Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szintezést
+- tábori felszerelés
+- saját labor
+- egyetemi labor (csúcs)
+
 
 ---
 ### Komponens kategóriák
