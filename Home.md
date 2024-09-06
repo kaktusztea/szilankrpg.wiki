@@ -51,6 +51,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Metamágia](STUDY.magia.metamagia)
 - [Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 - [Mágikus célzás](STUDY.magikus.celzas)
+- [Mágia sebzése](STUDY.magia.sebzese)
 
 <br/>
 
