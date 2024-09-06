@@ -8,7 +8,29 @@
   - Papi mágia
   - Magasmágiánál is?
 - Tradíció szint emelkedésével kevesebb komponens kell?
+- Bónuszok
+  - Lehessen halmozni a bónuszokat?
+  - Az egyes bónuszoknál a range [1-3] legyen, vagy változó? Mennyire ritka, stb.
+    - Első teszt során: max 3 bónuszt lehet összeszedni összesen.
+  - Mennyi legyen a max bónusz?
+  - Legyen max arány (hard limit) ? Pl. 6-ös Erősségű varázslatnak max az 50%-át (3) lehet megspórolni?
+  - Összeadódjanak a Komponens bónuszok és a csoportos varázslás bónuszai? - Igen, de legyen hard limit (?)
+- Mire járjon a bónusz?
+  - a.) Komplexitást könnyítse ??
+  - b.) Erősséget könnyítse ??
+  - c.) mindkettőt   - ez lenne egyelőre?
 
+---
+## TODO-2
+
+Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
+- egyesíteni a munkadoksival
+- menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradíciónak külön metamágiája van.
+
+---
+## TODO-3
+
+- Az Ereklyék aktiválási követelményét is totál lefedi ez. Megírni. 
 
 ---
 ### Példák
@@ -41,7 +63,7 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 ### Komponens kategóriák
 
 - fizikai
-  - természetes: békaháj, denevérháj, medvekarom, unikornisszarv, ásványok, arany, ezüst
+  - természetes: békaháj (1), denevérháj, medvekarom, medvekoponya (2), unikornisszarv (3), ásványok, arany, ezüst
   - mágikus: mithrill, varázstárgyak, ritka ereklye
 - szimpatikus: legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)
   - fizikai: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), testvér, iker
@@ -58,7 +80,6 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
   - B
   - Példák:
     - Őselemekhez érzelmek hozzáfűzése: esőben szomorúságot könnyebb; tűznél haragot könnyebb
-
 - csillag együttállás
   - történelmi esemény: államalapításkor aktuális csillagállással azonos együttállás
   - misztikus együttállás
@@ -71,8 +92,20 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 - érzelem, hangulat:
   - megléte: nem tűnik el
   - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból
+    - Példa-1: feláldozza a gátlásait:
+      - gonoszabbá teszi magát a varázsló
+      - ideiglenes
+      - nincs gátlás, DE Önuralom -1
+    - Példa-2: Dreina pap tárgyalás előtt feláldozza az érzelmeit
+      - Fogékonyság: -1/-2,....
+      - FONTOS: NE a CÉL==ESZKÖZ. Hátrányt adjon.
+    - Példa-3: Életerő áldozása
+    - Példa-4: Vidámság áldozása
 - fontos történelmi helyszín
+  - Példa: a legvidámabb esküvő volt itt 1000 éve - itt könnyebb gyógyítani, pozitív asztrális varázslatok
 - esemény: gyerek születése, házasság, bosszú beteljesülének pillanata, fontos művészeti műtárgy befejezése, koronázás, megvilágosodás, orgazmus, kivégzés
+  - kivégzés: életerő manipulációra bónusz
+  - születés: gyógyítás könnyebb
 
 
 **Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
@@ -118,15 +151,5 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 - 19.a. Színek: Specifikus színek, szivárvány.
 - 19.b. Fény: Gyertyafény, napfény, holdfény.
 
----
-## TODO-2
 
-Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
-- egyesíteni a munkadoksival
-- menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradíciónak külön metamágiája van.
-
----
-## TODO-3
-
-- Az Ereklyék aktiválási követelményét is totál lefedi ez. Megírni. 
 
