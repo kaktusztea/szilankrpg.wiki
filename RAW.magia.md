@@ -1,6 +1,12 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+## Manahasználat hatása
 
+- Valamelyik Tradíció legyen mana-junkie. Minél gyakrabban használja, annál nehezebben kontrollálja.
+- Manafertőzés (ugyanez, más mechanika)
+- "Channeling" képzettség vagy fortély: minél magasabb, annál tisztábban tudja átengedni magán a manát. Annál kevésbé rombolja a fizikai testét a mana.
+
+---
 ## Elemi mágia - Kitörés
 
 Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
