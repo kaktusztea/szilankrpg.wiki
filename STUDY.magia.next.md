@@ -11,6 +11,14 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
 
 ---
+## Aurarejtés
+
+Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
+
+Vagy Fortély legyen az Aurafejlesztés képzettséghez?
+
+
+---
 ## Pap varázslatok feldolgozása
 
 A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
