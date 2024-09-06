@@ -18,7 +18,17 @@ VAGY
 
 - unlimited (nem akarnám)
 
+#### Varázstárgyak elkészítése
 
+1. sok idő
+2. Felrúnázni egy kardot +4-re csak olyan minőségű kardot lehet, aminek az ideája is +4-es.
+  - az ideájának is azon a szinten kell lennie
+  - drága
+  - az alap +4 kevés pluszt harcértéket ad, a rúnázás sokat
+
+<br />
+
+---
 #### Rúnamágia varázslás nehézségek: fegyver és páncél
 
 - Fegyver Átütés és Páncél SFÉ: ezekre ugyanaz a képlet
