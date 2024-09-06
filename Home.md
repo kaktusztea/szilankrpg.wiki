@@ -62,6 +62,8 @@ Ezzel kéne legközelebb foglalkozni.
   - [Istenek jellemzői](STUDY.istenek.jellemzoi)
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
     - [Dreina pap varázslatai](STUDY.papvarazslat.dreina)
+    - [Ellana pap](STUDY.papvarazslat.ellana)
+    - [Krad pap](STUDY.papvarazslat.krad)
   - [Gyógyítás szféra](STUDY.papimagia.eletero.gyogyitas)
 - [Magasmágia](STUDY.magiatradicio.magasmagia)
 - [Vulgármágia](STUDY.magiatradicio.vulgarmagia)
