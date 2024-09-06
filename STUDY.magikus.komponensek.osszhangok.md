@@ -1,5 +1,6 @@
 ## Mágikus Komponensek
 
+### Kérdések
 - Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
 - Melyik Tradícióknál legyen?
   - Vulgármágia
@@ -8,6 +9,7 @@
   - Magasmágiánál is?
 - Tradíció szint emelkedésével kevesebb komponens kell?
 
+---
 ### Példák
 - Erő megnöveléséhez medvekarom, stb.
 - Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
@@ -18,7 +20,23 @@
 - elhasználás / feláldozás (pecsét, ami megsemmisül; érzelmet feláldoz)
 - folyamatos (pl. egy ereklye kisugárzása)
 
+---
+### Hatás szerint
+- könnyít (bónusz)
+- követelmény (e nélkül nem megy)
 
+TODO: hogy jelenítsük meg az adatlapon?
+
+---
+### Adatmező
+Minden varázslatnál lenne ilyen adatmező. Példa:
+```
+- Komponens/Összhang {bónusz/követelmény}: "együttállás: túlvilági lény jelenléte"
+                       ((jelleg)): (Komponens kategória) (alkategória)
+```
+
+
+---
 ### Komponens kategóriák
 
 - fizikai
