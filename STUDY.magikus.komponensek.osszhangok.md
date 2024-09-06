@@ -64,3 +64,44 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 
 
 **Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
+
+---
+---
+## TODO: kiválogatni, beolvasztani ezeket
+
+### 11. **Szimbolikus tárgyak és szimbólumok**
+- 11.a. Szimbólumok: Egyedi rúnák, pecsétek, szent jelek.
+- 11.b. Tárgyak: Szent relikviák, ősi pecsétgyűrűk, mágikus pecsétek, totemek.
+
+12. **Életenergia és lelki összhangok**
+- 12.a. Életenergia: A varázsló vagy célpont életereje, fiatalság, vitalitás.
+- 12.b. Lélek: Lélek töredéke, régi inkarnáció emléke, szellemi kapcsolat valakivel vagy valamivel.
+
+### 13. **Idő és időszak**
+- 13.a. Napszak: Napkelte, napnyugta, éjfél, delelő.
+- 13.b. Évszak: Tavasz, nyár, ősz, tél, a természet ciklusai.
+- 13.c. Holdciklus: Újhold, telihold, napfogyatkozás, holdfogyatkozás.
+
+### 14. **Földrajzi összhangok**
+- 14.a. Helyszínek: Szent hegy, mély szakadék, óceán mélye, barlang.
+- 14.b. Speciális földrajzi formák: Monolitok, geológiai formációk, óriási fák, szent ligetek.
+
+### 15. **Fizikai állapot és test**
+- 15.a. Állapot: Fáradtság, álmatlanság, sebzettség.
+- 15.b. Testi változások: Tetoválások, sebhelyek, transzformáció.
+
+### 16. **Kulturális és vallási elem**
+- 16.a. Kulturális: Hagyományok, szokások, tabuk.
+- 16.b. Vallási: Szent szövegek, imák, szertartások.
+
+### 17. **Hang és rezgés**
+- 17.a. Hang:** Ének, mantra, énekes szólamok.
+- 17.b. Rezgés:** Zenei hangszerek, hangvillák, kristályok rezonanciája.
+
+### 18. **Álombeli és tudatalatti összhangok**
+- 18.a. Álom: Álombeli helyszínek, álmokban megjelenő lények.
+- 18.b. Tudatalatti: Mély félelmek, vágyak, rejtett gondolatok.
+
+### 19. **Színek és fények**
+- 19.a. Színek: Specifikus színek, szivárvány.
+- 19.b. Fény: Gyertyafény, napfény, holdfény.
