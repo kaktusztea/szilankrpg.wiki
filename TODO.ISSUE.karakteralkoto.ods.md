@@ -1,11 +1,17 @@
 ## Karakteralkotó ODS file
 
+- [**BUG**] Misztikus - Speciális diszciplinák alatt rossz a Fok ellenőrzés!
+- Slan bónusz sor Harci Akrobatika bónusz alá
+- Varázslás KÉ mező Harcértékek fülre
+- Harcértékek fül:
+  "Mágkus célzás" - typo
+- Szféra / Arkánum lista frissítése a Karakteralkotóban
+  - a Belső (?) Szféra nem is kell oda
 - Misztikus fortélyok legördülőbe (belső, külső síkok többszörösen)
 - Manőver lista legördülőből
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
   - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
-- Varázslás KÉ külön
 - "Boncolás erre a fajra:"
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
