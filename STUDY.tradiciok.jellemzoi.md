@@ -40,16 +40,22 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 
 Hatalom italából is sok van.
 
-- Hatalom itala legyen I.
-  - túl is használhatja (Kiégeti): plusz szintet ad, ekkor kell még egy hatalom itala
+- Hatalom itala 0.
+??? Vagy ez az egyik a lentiek közül ???
+
+Standard, azonnal Mana, vs Egészség: Megissza minden reggel. Aznap tud varázsolni.
+
+- Hatalom itala I.
+  - túl is használhatja (kiégeti): plusz szintet ad, ekkor kell még egy hatalom itala
   - van, amihez kifejezetten kell
 
-- Hatalom itala legyen II.
+- Hatalom itala II.
   - KT-t okoz
 
 - Kímélő hatalom itala (III.)
   - feles
-  - ez nem okoz Egészség minuszt
+  - ez nem okoz Egészség mínuszt
+  - Gyengített. Lassan hat ???
 
 - Szuper hatalom itala (IV).
   - nem okoz semmi gondot
