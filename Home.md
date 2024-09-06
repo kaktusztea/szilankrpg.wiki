@@ -15,7 +15,7 @@
 
 - [Tradíciók](./TODO.ISSUE.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./TODO.ISSUE.magia)⛔&nbsp; - &nbsp; [Pszí](./TODO.ISSUE.pszi)⛔&nbsp; - &nbsp; [Slan](./TODO.ISSUE.slan)⛔
 
-- [Szituációk, Próbák](./TODO.ISSUE.szituaciok); &nbsp; [Méregrendszer](TODO.ISSUE.meregrendszer)
+- [Szituációk, Próbák](./TODO.ISSUE.szituaciok) &nbsp; - &nbsp; [Méregrendszer](TODO.ISSUE.meregrendszer)
 
 ---
 ## Progress: Képzettségek, Fortélyok, Hátterek
