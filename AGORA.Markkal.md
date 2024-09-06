@@ -1,6 +1,11 @@
 # AGÓRA Márkkal - 2. alkalomra
 
 
+## `-1` Feketemágia hatása Edzettségre
+- Max felső limit Edzettségre? Ez egyszerű
+- próbáljunk ne kivételszabályt csinálni
+
+---
 ## 0️⃣ Tradíciók jellemzői
 
 [link](STUDY.tradiciok.jellemzoi)
