@@ -9,6 +9,7 @@
   - Magasmágiánál is?
 - Tradíció szint emelkedésével kevesebb komponens kell?
 
+
 ---
 ### Példák
 - Erő megnöveléséhez medvekarom, stb.
@@ -44,9 +45,20 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
   - mágikus: mithrill, varázstárgyak, ritka ereklye
 - szimpatikus: legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)
   - fizikai: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), testvér, iker
-  - elvont: szerelem, gyűlölet mint szimpatikus híd
+  - elvont: szerelem, gyűlölet mint szimpatikus híd (ez jellemzően papi mágia legyen)
+    - Mit lehet min keresztül. Pl. asztrál/mentál hatást szerelmen keresztül. Betegséget, életerő manipuláció véren keresztül.
 - természeti jelenség: vihar, aszály
+  - A
+  - B
+  - Példák:
+    - Viharban nehezebb asztrális nyugalmat, de könnyebb felkorbácsolni.
+    - Viharban könnyebb villámmágiát.
 - őselem sűrű jelenléte: nagy mocsár (víz), vulkán (tűz)
+  - A
+  - B
+  - Példák:
+    - Őselemekhez érzelmek hozzáfűzése: esőben szomorúságot könnyebb; tűznél haragot könnyebb
+
 - csillag együttállás
   - történelmi esemény: államalapításkor aktuális csillagállással azonos együttállás
   - misztikus együttállás
@@ -112,3 +124,9 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
 - egyesíteni a munkadoksival
 - menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradíciónak külön metamágiája van.
+
+---
+## TODO-3
+
+- Az Ereklyék aktiválási követelményét is totál lefedi ez. Megírni. 
+
