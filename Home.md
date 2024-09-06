@@ -61,6 +61,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Istenek jellemzői](STUDY.istenek.jellemzoi)
   - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.pap.varazslatok)
+    - [Dreina pap varázslatai](STUDY.papvarazslat.dreina)
   - [Gyógyítás szféra](STUDY.papimagia.eletero.gyogyitas)
 - [Magasmágia](STUDY.magiatradicio.magasmagia)
 - [Vulgármágia](STUDY.magiatradicio.vulgarmagia)
