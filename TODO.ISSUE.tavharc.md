@@ -48,6 +48,12 @@ Kifejteni [itt](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi
 
 [Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
 
+---
+## Távolsági harc - szétbontani több aloldalra??
+Oka: a 2 módszer legyen külön kifejtve.
+- fegyveres
+- mágikus
+
 <br />
 
 ---
@@ -58,7 +64,7 @@ Kifejteni [itt](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi
 
 - Lövészet, Hajítás: halálosak. Talán túlságosan is.
 
-- Túl kicsi a fej szorzója
+- Túl kicsi a fej szorzója (vagy túl nagy???)
 - sima nyíl: átütés milyen legyen? Kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
 - 1.3.12 Lőfegyverek harcértékei (Harcrendszer dok)
     - A Sebzést és Átütést a nyílhegy is meghatározza! ⭕TODO⭕      
