@@ -41,7 +41,7 @@ Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből 
 ---
 ## Szorzó Méret
 
-[Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
+[Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/070_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
 
 ---
 ## Távolsági harc - szétbontani több aloldalra??
