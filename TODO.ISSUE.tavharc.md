@@ -39,11 +39,6 @@ Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből 
 → [STUDY: Mágia célzása](./STUDY.magia.celzasa)
 
 ---
-## Íjászat és Lövészet félképzetlen kapcsolatban vannak egymással.
-
-Kifejteni [itt](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#t%C3%A1vols%C3%A1gi-harcmodor-k%C3%A9pzetts%C3%A9gek).
-
----
 ## Szorzó Méret
 
 [Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/060_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
