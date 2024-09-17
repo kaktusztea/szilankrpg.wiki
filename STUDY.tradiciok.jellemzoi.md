@@ -2,6 +2,7 @@
 
 Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának jellegét.
 
+---
 ### Papi mágia
 
 - nem koncentrációval kell varázslatait fenntartania, tehát nem törik meg a varázslat, ha megzavarják. Ha következő cselekedete a folytatás, akkor tudja.
@@ -14,6 +15,7 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 - Lingua Domini: Mágia Szférához tartozó ősi nyelv
   - Ha lenne valaki, aki Od-dal is rendelkezik és 15.szinten beszéli a Lingua Dominit, ő képes lenne lelket teremteni.
 
+---
 ### Magasmágia
 
 - legtudományosabb
@@ -25,7 +27,7 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
   - szuper jó térérzéke van - magas szintű Térmágus
 - neki van a legerősebb visszacsatolása a mágiáról
 
-
+---
 ### Vulgármágia
 
 - Hátrány:
@@ -38,32 +40,7 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 - Előny: 
   - viszont nem operál durva komponensekkel magasabb szintteken sem. Pl. akasztott ember zsírja drágakő helyett.
 
-Hatalom italából is sok van.
-
-- Hatalom itala 0.
-??? Vagy ez az egyik a lentiek közül ???
-
-Standard, azonnal Mana, vs Egészség: Megissza minden reggel. Aznap tud varázsolni.
-
-- Hatalom itala I.
-  - túl is használhatja (kiégeti): plusz szintet ad, ekkor kell még egy hatalom itala
-  - van, amihez kifejezetten kell
-
-- Hatalom itala II.
-  - KT-t okoz
-
-- Kímélő hatalom itala (III.)
-  - feles
-  - ez nem okoz Egészség mínuszt
-  - Gyengített. Lassan hat ???
-
-- Szuper hatalom itala (IV).
-  - nem okoz semmi gondot
-  - k. drága
-  - pl. unikornisvérből
-  - pl. királyi vérből
-
-
+---
 ### Ordani Tűzmágia (Tűzvarázsló)
 
 - tűzokozta sebei nyom nélkül képesek begyógyulni
@@ -76,19 +53,23 @@ Standard, azonnal Mana, vs Egészség: Megissza minden reggel. Aznap tud varázs
 
 - Sogron náluk valójában egy tűz síkúr, csak nem tudják. Szerafisták.
 
-
+---
 ### Bárdmágia
 - xyz
 
+---
 ### Illuzionista
 - xyz
 
+---
 ### Természeti mágia
 - xyz
 
+---
 ### Sámánmágia
 - állat alakban nem kell koncentrálnia az alak fenntartásához
 - állat alakban is tud varázsolni ??
 
+---
 ### Drágakőmágia
 - xyz
