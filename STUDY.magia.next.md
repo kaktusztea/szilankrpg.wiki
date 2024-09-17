@@ -10,6 +10,9 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
 
+Mágikus karmák: összevonni a Komponensek/Összhangokkal??
+
+
 ---
 ## Aurarejtés
 
