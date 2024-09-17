@@ -10,9 +10,8 @@ Legyenek jó-boszorkányok, javasasszonyok is.
 Hatalom italából is sok fajta van.
 
 - Hatalom itala 0.
-??? Vagy ez az egyik a lentiek közül ???
-
-Standard, azonnal Mana, vs Egészség: Megissza minden reggel. Aznap tud varázsolni.
+  - ??? Vagy ez az egyik a lentiek közül ???
+  - Standard, azonnal Mana, vs Egészség: Megissza minden reggel. Aznap tud varázsolni.
 
 - Hatalom itala I.
   - túl is használhatja (kiégeti): plusz szintet ad, ekkor kell még egy hatalom itala
