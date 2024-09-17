@@ -106,35 +106,9 @@ Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
 Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni. Mennyire érződik a mana felvonása. Vagy ha nem felvonja hanem rögtön varázsol is.
 
 ---
-## Rekonstrukció mágia
-
-Pl. egy elégetett levél helyreállítása hamuból.
-
-- Komponensek
-- helyszín: ahol tönkretették (pl. elégetés)
-- személy, aki tönkretette
-
----
 
 ## Halottbeszéltetés
 Halottbeszéltetés (testbe visszaidézve könnyebb)
-
----
-## Felhőkreálás
-    - elemi mágia - víz
-    - Természetismeret
-
-
----
-## Elemi mágia kitörés
-
-- Távolság plusz szegmenseket ad hozzá
-- Erősség plusz szegmenseket ad hozzá ÉS az elemtől függő mellékhatásokat. Pl. nagy tűzkitörés: több idő és látványosan szivárognak tűzszálak a varázslótól abba a pontba.
-
----
-## Teleport
-- annál könnyebb,minél jobban ismert a cél.
-- van veszèlye h nem oda sikerül, vagy nem egyben érkezik meg a célba. Veszélyes.
 
 ---
 ## Tapadás/tapadósság mágia
@@ -279,16 +253,6 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
   - legyenek villámrúnák, amik felrajzolhatóak (kézre, testre, tárgyra(?))
 - Villám lövés után ózon szag terjenghet a varázsló körül. Esetleg ha magas szintű, akkor folyamatosan.
 
----
-### Boszorkánymesteri villámvarázs
-
-Villámvarázs
-- Van egy konkrét nehézsége (Villámmágia iskola képzettséggel szemben)
-- Forduló: +2 nehézség fordulónként
-- Visszaverődő: ???
-- CÉ növelés: +2 nehézség / +10CÉ
-
-Kérdés: ha nem biztos tudásból megy, hanem dobható próba, akkor melyik tulajdonsággal?
 
 ---
 ### Mágia sebzése
@@ -297,10 +261,7 @@ Noro:\
 "Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagyméretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az Fp-t, vagy erősíteni kell az Fp/Ép átváltást (pld kitörésnél minden 4 Fp után 1 Ép teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
 Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bármi mást feltételezni"
 
----
-### Lehallgatás távolról
 
-Hova passzol be? (mágiaiskola)
 
 ---
 ### Asztrálmágia
