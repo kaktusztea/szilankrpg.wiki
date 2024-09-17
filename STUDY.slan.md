@@ -12,11 +12,16 @@ A harc közben fenntartott diszciplináknál a három lenti képzettség közül
 - Összpontosítás
 - Pszí iskola
 
--------------------------------
-Diszciplinák legyenek fortélyok, amiket külön-külön fel kell venni
+---
+## Diszciplinák legyenek fortélyok
 
-- Chi-harc
-  - Max Mf kötelező hozzá
+Ezeket külön-külön fel kell venni
+
+- Chi-harc fortély
+  - Max Mf (ami elérhető) kötelező hozzá
+  - 1.fok: 5.szintig ad bónuszt (TÉ/VÉ: +5-ig)
+  - 2.fok: 10.szintig ad bónuszt (TÉ/VÉ: +10-ig)
+  - 3.fok: 15.szintig ad bónuszt (TÉ/VÉ: +15-ig)
 - Chi-sebzés
   - Slan Tradíció / 3 plusz SP
 - Aranyharang
