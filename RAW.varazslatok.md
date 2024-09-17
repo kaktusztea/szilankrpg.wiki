@@ -34,3 +34,44 @@ Ha nincs beleegyezés az "adó" részéről, dobhat Mágiaellenállást.
 ---
 ### 4.
 Élőholt feltámasztása
+
+
+---
+### 5. Rekonstrukció mágia
+
+Pl. egy elégetett levél helyreállítása hamuból.
+
+- Komponensek
+- helyszín: ahol tönkretették (pl. elégetés)
+- személy, aki tönkretette
+
+---
+## 6. Felhőkreálás
+- elemi mágia - víz
+- Természetismeret
+
+---
+## 7. Elemi mágia kitörés
+
+- Távolság plusz szegmenseket ad hozzá
+- Erősség plusz szegmenseket ad hozzá ÉS az elemtől függő mellékhatásokat. Pl. nagy tűzkitörés: több idő és látványosan szivárognak tűzszálak a varázslótól abba a pontba.
+
+---
+## 8. Teleport
+- annál könnyebb,minél jobban ismert a cél.
+- van veszèlye h nem oda sikerül, vagy nem egyben érkezik meg a célba. Veszélyes.
+
+---
+### 9.Boszorkánymesteri villámvarázs
+
+- Van egy konkrét nehézsége (Villámmágia iskola képzettséggel szemben)
+- Forduló: +2 nehézség fordulónként
+- Visszaverődő: ???
+- CÉ növelés: +2 nehézség / +10CÉ
+
+Kérdés: ha nem biztos tudásból megy, hanem dobható próba, akkor melyik tulajdonsággal?
+
+---
+### 10. Lehallgatás távolról
+
+Hova passzol be? (mágiaiskola)
