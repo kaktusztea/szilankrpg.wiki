@@ -107,10 +107,3 @@ Legyen?
 Követelmény:
 - 1.fok: Fogékonyság: x
 - 2.fok: Fogékonyság: y
-
----
-## Chi harc fortély
-
-- 1.fok: 5.szintig ad bónuszt (TÉ/VÉ: +5-ig)
-- 2.fok: 10.szintig ad bónuszt (TÉ/VÉ: +10-ig)
-- 3.fok: 15.szintig ad bónuszt (TÉ/VÉ: +15-ig)
