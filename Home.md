@@ -40,6 +40,7 @@ Ezzel kéne legközelebb foglalkozni.
 ### STUDY - Mágiarendszer
 - [Mágia - NEXT](STUDY.magia.next)
 - [RAW mágia ötletek](./RAW.magia) 🛠️
+- [RAW varázslatok](RAW.varazslatok) 🛠️
 
 &#8203;
 
