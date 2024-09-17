@@ -3,3 +3,7 @@
 - Ilyen még nincs, megcsinálni markdown-ban?
 - Képzettséges képet is beletehetjük.
 - Csinálni KM számára JK stat lapot
+
+Leírni freetext-ben a karakteralkotás javasolt menetét.
+
+Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokban a képzettségek kiterjesztéseként. Példák.
