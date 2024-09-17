@@ -4,28 +4,44 @@ Ide tartoznak a **Boszorkány** és **Boszorkánymesteri** mágiák.
 
 Legyenek jó-boszorkányok, javasasszonyok is.
 
+---
+## Hatalom itala
+
+Hatalom italából is sok fajta van.
+
+- Hatalom itala 0.
+??? Vagy ez az egyik a lentiek közül ???
+
+Standard, azonnal Mana, vs Egészség: Megissza minden reggel. Aznap tud varázsolni.
+
+- Hatalom itala I.
+  - túl is használhatja (kiégeti): plusz szintet ad, ekkor kell még egy hatalom itala
+  - van, amihez kifejezetten kell
+
+- Hatalom itala II.
+  - 4 KT-t okoz
+
+- Kímélő hatalom itala (III.)
+  - feles
+  - ez nem okoz Egészség mínuszt
+  - Gyengített. Lassan hat ???
+
+- Szuper hatalom itala (IV).
+  - nem okoz semmi gondot
+  - k. drága
+  - pl. unikornisvérből
+  - pl. királyi vérből
 
 
-## Vulármágia arkánumok
+---
+## Vulgármágia arkánumok - egyedi jellemzői
 
-- [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
 - Természetes anyagok mágiája
   - Méregmágia
   - Anyagpusztítás, stb...
-- Asztrál
-- Mentál
 - Természeti jelenségek
   - Villámmágia
   - Időjárásbefolyásolás
-- Időmágia ??
-- Térmágia
-- Rontások
-- Belső síkok lényeinek idézése 
-  - Nekromancia
-    - Alapból nehezebben idéz evilági halott szellemeket (kísértet), alacsonyabb ÉP-je lesz
-    - Viszont tud bele életerőt pakolni
-  - Demonológia?
-- Külső síkok lényeinek idézése 
-  - Demonológia
-- Sors Érzékelés
-- Sors befolyásolás
+- Nekromancia
+  - Alapból nehezebben idéz evilági halott szellemeket (kísértet), alacsonyabb ÉP-je lesz
+  - Viszont tud bele életerőt pakolni
