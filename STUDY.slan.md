@@ -3,6 +3,24 @@
 Itt a Slan út tárgyalásáról lesz szó. 
 A Slan Pszí alatt marad külön iskolaként talán „Belső út” néven.
 
+
+---
+## Chi harc
+
+- Olyan, mint Codex-ben a Khirin
+- Harci transz, nem "kikapcsolom-bekapcsolom" jellegű. Kijönni belőle se könnyű.
+- Fixen `KÉ:+5` és `TÉ/VÉ:+10` bónuszt ad.
+- Bódultság esetén nem használható, kábaság, súlyos sebesülés esetén Összpontosítás próbával növelhető.
+- A Chi harc mágiaellenállást is ad, mert transz-szerű állapot: +X ME
+
+---
+## Slan fegyverek
+
+1.szinten a karakter csak mesterkardot kapjon, Slan kardhoz már elismert harcművésznek kell lennie. Ok: az 1.szintű karakter nálunk nem kiemelkedő erősségű.
+A Slan kard fétis szerű tárgy legyen. Ha nincs meg, ne tudjon (vagy csak korlátozottan) slan technikákat használni. (??)
+
+
+
 ## Inputs
 
 1. Magyar Gergely cikkét átnézni (rpg.hu). Ha kész a rendszer megkeresni e-mailben, hogy hajlandó-e adaptálni az ő írását. Ad-e engedélyt, stb.
@@ -72,18 +90,3 @@ Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pr
     - Még nem tudni, melyik iskoláé lesz.
     - A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
     - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
-
----
-## Chi harc
-
-- Olyan, mint Codex-ben a Khirin
-- Harci transz, nem "kikapcsolom-bekapcsolom" jellegű. Kijönni belőle se könnyű.
-- Fixen `KÉ:+5` és `TÉ/VÉ:+10` bónuszt ad.
-- Bódultság esetén nem használható, kábaság, súlyos sebesülés esetén Összpontosítás próbával növelhető.
-- A Chi harc mágiaellenállást is ad, mert transz-szerű állapot: +X ME
-
----
-## Slan fegyverek
-
-1.szinten a karakter csak mesterkardot kapjon, Slan kardhoz már elismert harcművésznek kell lennie. Ok: az 1.szintű karakter nálunk nem kiemelkedő erősségű.
-A Slan kard fétis szerű tárgy legyen. Ha nincs meg, ne tudjon (vagy csak korlátozottan) slan technikákat használni. (??)
