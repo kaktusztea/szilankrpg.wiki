@@ -114,3 +114,9 @@ VÉ 305+15 = 320
 ### ⚜️ MÁRK MODELL
 
 [link](https://github.com/kaktusztea/km100/wiki/AGORA#hm-javaslat---by-m%C3%A1rk)
+
+---
+## 8️⃣ Legyen egyáltalán Mágia Komplexitás?
+
+??
+
