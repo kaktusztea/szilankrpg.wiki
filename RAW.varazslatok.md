@@ -1,17 +1,16 @@
-### 1.
-Őselemből (föld) kulcsmásolás. Nagyon részletes forma kreállása Föld őselemből. Egy meglevő kulcs lemásolása.
+### 1. Őselemből (föld) kulcsmásolás
+
+Nagyon részletes forma kreállása Föld őselemből. Egy meglevő kulcs lemásolása.
 - Kis Erősség
 - Magas Komplexitás
 
 ---
-### 2.
-Varázslat: feloldódás egy elemben, vagy akár sötétségben
+### 2. Feloldódás egy elemben, vagy akár sötétségben
 El lehet így ideiglenesen tűnni, de az érzékelés is nagyon korlátozott lesz.
 Alacsony szinten elkezd beleidomulni az adott elembe, magas szinten feloldódik benne. 
 
 ---
-### 3.
-Életerő átadás
+### 3. Életerő átadás
 - Tradíció:  Vulgármágia
 - Arkánum: Nekromancia
 
@@ -32,9 +31,9 @@ Komplexitás: 13 = 4 + 3 (2/1 ÉP) +6 (2 nem-érintett személy)
 Ha nincs beleegyezés az "adó" részéről, dobhat Mágiaellenállást.
 
 ---
-### 4.
-Élőholt feltámasztása
+### 4. Élőholt feltámasztása
 
+...
 
 ---
 ### 5. Rekonstrukció mágia
