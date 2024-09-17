@@ -5,6 +5,24 @@ A Slan Pszí alatt marad külön iskolaként talán „Belső út” néven.
 
 
 ---
+### Slan diszciplína szintje
+
+A harc közben fenntartott diszciplináknál a három lenti képzettség közül a kisebb szint számít
+- Slan Tradíció
+- Összpontosítás
+- Pszí iskola
+
+-------------------------------
+Diszciplinák legyenek fortélyok, amiket külön-külön fel kell venni
+
+- Chi-harc
+  - Max Mf kötelező hozzá
+- Chi-sebzés
+  - Slan Tradíció / 3 plusz SP
+- Aranyharang
+
+
+---
 ## Chi harc
 
 - Olyan, mint Codex-ben a Khirin
