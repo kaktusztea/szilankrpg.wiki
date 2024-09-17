@@ -31,6 +31,9 @@ Feldolgozni.
 A Manővereket az ingame segédletbe beírni
 
 ---
+Harci taktikák: a táblázatban a nevek legyenek anchor linkek
+
+---
 ## Belharci szituáció
 
 [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/060_11_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
