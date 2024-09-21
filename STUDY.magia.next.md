@@ -1,11 +1,6 @@
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 ---
-## Ellenőrzés
-
-3.szintű Tradíciótól lehet varázsolni! Csekkolni, hogy így van -e.
-
----
 ## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról.
