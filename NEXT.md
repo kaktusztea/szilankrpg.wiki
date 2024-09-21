@@ -11,14 +11,6 @@ Ez van már csak hátra
 - [Mágia modellek](https://github.com/kaktusztea/km100/wiki/ADR.magia.modellek)
 
 ---
-## Firka lap
-
-Márk:
-- Aktuális harcértékek, felszerelések. Előfordulhat, hogy ezek harc közben is változnak, például fegyvert vált az illető (például dobófegyverről kardra).
-- Dobófegyverek, nyilak aktuális száma.
-- Több körös varázslatok nyomonkövetése, épp hol tart
-
----
 ## km100 Márkkal jegyzetek
 
 Feldolgozni.
