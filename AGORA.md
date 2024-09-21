@@ -71,7 +71,7 @@ Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 Melyik képzettséget mikor használjuk?
 
 ---
-## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad háttérei
+## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad hátterei
 
 Mik legyenek?
 
