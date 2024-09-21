@@ -320,7 +320,7 @@ TODO: Nézni kell rá példákat más játékokból
 Bálint: legalacsonyabb Lopakodásra dobunk (a partiból).
 
 ---
-## Papi varázslatok - Domvik @vitaindító
+## Papi varázslatok - Domvik @vitaindító - mehet archívba
 
 - Az Egyetlen kutató szeme
 	- felméri a célpont alapvető értékeit: törvény, halál, élet, hűség, elkötelezettség, öncélúság, önzés
