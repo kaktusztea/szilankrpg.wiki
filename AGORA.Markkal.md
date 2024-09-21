@@ -1,17 +1,17 @@
 # AGÓRA Márkkal - 2. alkalomra
 
 
-## `-1` Feketemágia hatása Edzettségre
+## 1️⃣ Feketemágia hatása Edzettségre
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
 
 ---
-## 0️⃣ Tradíciók jellemzői
+## 2️⃣ Tradíciók jellemzői
 
 [link](STUDY.tradiciok.jellemzoi)
 
 ---
-## 1️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
+## 3️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
 
 - komponensek
 - rítus
@@ -29,7 +29,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 
 
 ---
-## 2️⃣ Varázskeret
+## 4️⃣ Varázskeret
 
 ## ⚜️ 1. megbeszélés
 
@@ -60,14 +60,14 @@ Most a max Varázskeret: 51 (21 + 15 + 15)
 Ne legyen bonyolult és sok számolás.
 
 ---
-## 3️⃣ Arkánum képzettségpróba
+## 5️⃣ Arkánum képzettségpróba
 
 - Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
 - Lehet, hogy az Erősség és Komplexitás közül a magasabbra kelljen csak próbát dobni?
 
 
 ---
-## 4️⃣ Orvoslás == Gyógyítás Arkánum
+## 6️⃣ Orvoslás == Gyógyítás Arkánum
 
 Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
 Ugyanaz, ami most az Orvoslás, csak besoroljuk a széférák alá.
@@ -75,20 +75,20 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 
 ---
-## 5️⃣ Slan
+## 7️⃣ Slan
 
 Slan tradíció: mint a harcmodor ad bónuszt csak gyengébben?
 
 
 ---
-## 6️⃣ Gyors kezdeményezés  (harci)
+##  Gyors kezdeményezés  (harci)
 1. fok követelmény: +2 gyors vagy +2 int.
 2. fok követelmény: +2 gyors ÉS +2 int
 - 2 fokú: +4, +8 KÉ
 🔺Szerintem ez túl táp.
 
 ---
-## 7️⃣ Max HM
+## 8️⃣ Max HM
 
 Max Harcos (21 TSz, Handzsár, max Harci Akrobatika)
 
@@ -116,7 +116,7 @@ VÉ 305+15 = 320
 [link](https://github.com/kaktusztea/km100/wiki/AGORA#hm-javaslat---by-m%C3%A1rk)
 
 ---
-## 8️⃣ Legyen egyáltalán Mágia Komplexitás?
+## 9️⃣ Legyen egyáltalán Mágia Komplexitás?
 
 ??
 
