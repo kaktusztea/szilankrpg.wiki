@@ -10,6 +10,8 @@ https://github.com/kaktusztea/km100/blob/master/md/views/note_health.md
 
 ## Broken markdown links checks
 
+Jelenleg megtalálja, de filterezni a találatokat. Nyitottam bug ticketet: [linkspector #85](https://github.com/UmbrellaDocs/linkspector/issues/85)
+
 Ezt egy Github Workflow Action ellenőrzi minden `git push` alkalmával: az `md` könyvtár összes ".md" állományát vizsgálja át a [Linkspector](https://github.com/UmbrellaDocs/linkspector) nevű Github project segítségével. Az anchor linkeket is ellenőrzi.
 
 - Action: https://github.com/kaktusztea/km100/actions/workflows/linkspector.yml
