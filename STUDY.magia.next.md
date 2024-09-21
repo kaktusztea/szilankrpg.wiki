@@ -6,6 +6,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 3.szintű Tradíciótól lehet varázsolni! Csekkolni, hogy így van -e.
 
 ---
+## Mágia alapszabályok újraírása
+
+Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról.
+
+https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
+
+---
 ## [Mágikus komponensek, összhangok](RAW.magia#m%C3%A1gikus-komponensek)
 
 Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
@@ -25,13 +32,6 @@ Vagy Fortély legyen az Aurafejlesztés képzettséghez?
 ## Pap varázslatok feldolgozása
 
 A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
-
----
-## Mágia alapszabályok újraírása
-
-Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról.
-
-https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 
 ---
 ## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
