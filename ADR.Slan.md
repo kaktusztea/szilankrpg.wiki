@@ -17,6 +17,8 @@
 ---
 ## MODELL-B
 
+A Slan Tradíció képzettség adja - szintekre szétszórva - az egyes különleges Slan diszciplínákat
+
 ### Diszciplinák legyenek fortélyok
 
 Ezeket külön-külön fel kell venni
