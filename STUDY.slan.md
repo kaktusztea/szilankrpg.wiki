@@ -44,7 +44,7 @@ képzettség szint = bónusz pont
 
 Aranyharang: + szint SFÉ és FME (Fizikai mágiaellenállás)
 Belső Idő:   + szint KÉ és Harckeret
-Kiáltás:     + szint SP
+Kiáltás:     + szint SP; ⭕Puszta kéz mágikus sebzése? Mikortól? on/off, vagy fokozatos?⭕ Vagy kössük ezt a Tradíció szinthez?⭕
 Sárkány ébredése: + szint TÉ/VÉ
 ```
 
