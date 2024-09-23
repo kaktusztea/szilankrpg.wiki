@@ -22,6 +22,7 @@ Primer képzettség, csak 1. szinten vehető fel
 
 - **Hatodik érzék-szerű hatása van**: mikor meglepetés szitu van a Slan alkalmazó ellen, ugyanúgy dob Észlelés ellenpróbát ÉS pluszban dobhat egy ugyanolyan ellenpróbát a Slan Tradícióval IS. Ha bármelyik sikerül, megvan a próba.
 - fel kell venni a Pszi alkalmazás képzettséget is hogy a Diszíciplínákat használhassuk
+- [Harcos elme](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harcos_elme.md) - `4.fok` követelmény: `9.szint`
 
 ---
 ## Slan Chi-harc
