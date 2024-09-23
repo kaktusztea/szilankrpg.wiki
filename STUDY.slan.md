@@ -40,7 +40,7 @@ képzettség szint = bónusz pont
 Aranyharang: + szint SFÉ
 Belső Idő:   + szint KÉ és Harckeret
 Kiáltás:     + szint SP
-Sárkány ébredése: + szint 
+Sárkány ébredése: + szint TÉ/VÉ
 ```
 
 ### Chi-harc használat - MODE-2: Kombinált
@@ -51,9 +51,9 @@ Ekkor több (minumum 2) technikát használ egyszerre a harcművész.
 képzettség szint = 1/3 bónusz pont
 
 Aranyharang: + (szint/3) SFÉ
-Belső Idő:   + (szint/3) KÉ és Harckeret
+Belső Idő:   + (szint/3) KÉ és (szint/⭕2) Harckeret/2
 Kiáltás:     + (szint/3) SP
-Sárkány ébredése: + szint 
+Sárkány ébredése: + (szint/3) TÉ/VÉ
 ```
 
 ---
