@@ -55,7 +55,7 @@ Ekkor több (minumum 2) technikát használ egyszerre a harcművész.
 képzettség szint = 1/3 bónusz pont
 
 Aranyharang: + (szint/3) SFÉ
-Belső Idő:   + (szint/3) KÉ és (szint/⭕2) Harckeret/2
+Belső Idő:   + (szint/3) KÉ és (szint/⭕2) Harckeret
 Kiáltás:     + (szint/3) SP
 Sárkány ébredése: + (szint/3) TÉ/VÉ
 ```
