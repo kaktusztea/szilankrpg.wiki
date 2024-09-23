@@ -5,6 +5,12 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
+## 076_tavharc_sotetben
+
+átdolgozni, frissíteni
+
+
+---
 ## Archív lapokból ADR készítése
 
 Ez van már csak hátra
