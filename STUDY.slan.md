@@ -1,6 +1,6 @@
 # Slan
 
-→ Lásd [Slan ADR](ADR.Slan)
+→ [Slan ADR](ADR.Slan) az alternatív ötletek gyűjtőhelye
 
 ## Slan fegyverek
 
