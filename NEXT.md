@@ -34,8 +34,9 @@ Ez van már csak hátra
 Feldolgozni.
 
 ---
-## Új harci képzettségek
+## Új (Slan) harci képzettségek
 
+Lásd: (Slan study](https://github.com/kaktusztea/km100/wiki/STUDY.slan)
 - Aranyharang (slan iskola/arkánum)
 - Belső Idő (slan iskola/arkánum)
 - Kiáltás (slan iskola/arkánum)
