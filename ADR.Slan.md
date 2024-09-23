@@ -23,6 +23,14 @@ A Slan Tradíció képzettség adja - szintekre szétszórva - az egyes különl
 
 Ezeket külön-külön fel kell venni
 
+### Chi harc
+
+- Olyan, mint Codex-ben a Khirin
+- Harci transz, nem "kikapcsolom-bekapcsolom" jellegű. Kijönni belőle se könnyű.
+- Fixen `KÉ:+5` és `TÉ/VÉ:+10` bónuszt ad.
+- Bódultság esetén nem használható, kábaság, súlyos sebesülés esetén Összpontosítás próbával növelhető.
+- A Chi harc mágiaellenállást is ad, mert transz-szerű állapot: +X ME
+
 - Chi-harc fortély
   - Max Mf (ami elérhető) kötelező hozzá
   - 1.fok: 5.szintig ad bónuszt (TÉ/VÉ: +5-ig)
@@ -32,10 +40,8 @@ Ezeket külön-külön fel kell venni
   - Slan Tradíció / 3 plusz SP
 - Aranyharang
 
-### Chi harc
 
-- Olyan, mint Codex-ben a Khirin
-- Harci transz, nem "kikapcsolom-bekapcsolom" jellegű. Kijönni belőle se könnyű.
-- Fixen `KÉ:+5` és `TÉ/VÉ:+10` bónuszt ad.
-- Bódultság esetén nem használható, kábaság, súlyos sebesülés esetén Összpontosítás próbával növelhető.
-- A Chi harc mágiaellenállást is ad, mert transz-szerű állapot: +X ME
+### Kiáltás
+- (Random ötlet: +5 VÉ csökkentést is okozzon.)
+- Ha Kiáltás diszciplínát alkalmaz a slan, képes lesz puszta kézzel fegyvert törni
+- Aranyharang: Növeli a Fizikai ellenállást! (FME)
