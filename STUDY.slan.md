@@ -5,7 +5,7 @@
 ## Slan fegyverek
 
 - A karakter 1. tapasztalati szinten csak mesterkardot kapjon
-- Slan kardhoz már elismert harcművésznek kell lennie. Ennek okda: az 1.TSz karakter nálunk nem kiemelkedő erősségű.
+- Slan kardhoz már elismert harcművésznek kell lennie. Ennek oka: az 1.TSz karakter nálunk nem kiemelkedő erősségű.
 - A Slan kard fétis szerű tárgy legyen. Ha nincs meg, ne tudjon (vagy csak korlátozottan) slan technikákat használni. (??)
 
 ---
