@@ -19,16 +19,20 @@ Primer képzettség, csak 1. szinten vehető fel
 - Pszí iskola képzettség megléte - nem lehet alacsonyabb, mint a Tradíció szintje
 
 ### Tradíció jellemzői
-- \6. érzék-szerű hatása van
-- mikor meglepetés szitu van a Slan alkalmazó ellen, ugyanúgy dob Észlelés ellenpróbát ÉS pluszban dobhat egy ugyanolyan ellenpróbát a Slan Tradícióval IS. Ha bármelyik sikerül, megvan a próba.
-- fel kell venni a Pszi használatot is hogy a Diszíciplínákat használhassuk
+
+- **Hatodik érzék-szerű hatása van**: mikor meglepetés szitu van a Slan alkalmazó ellen, ugyanúgy dob Észlelés ellenpróbát ÉS pluszban dobhat egy ugyanolyan ellenpróbát a Slan Tradícióval IS. Ha bármelyik sikerül, megvan a próba.
+- fel kell venni a Pszi alkalmazás képzettséget is hogy a Diszíciplínákat használhassuk
 
 ---
 ## Slan Chi-harc
 
 Az alábbi képzettségek összességét értjük Chi-harc alatt. Ezeket nem lehet magasabb szinten felvenni, mint a Slan Tradíció.
+
+Ez a 4, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket, elkülönülnek a Slan diszciplínától. Kétféle alkalmazásuk létezik: **Egyedi** és **Kombinált**.
+
 - Aranyharang (slan iskola/arkánum)
 - Belső Idő (slan iskola/arkánum)
+- Kiáltás (slan iskola/arkánum)
 - Sárkány ébredése (slan iskola/arkánum)
 
 ### Chi-harc használat - MODE-1: Egyedi
