@@ -41,7 +41,7 @@ Csak az egyik képzettség bónuszait használja a harcművész a fentiek közü
 ```
 képzettség szint = bónusz pont
 
-Aranyharang: + szint SFÉ
+Aranyharang: + szint SFÉ és FME (Fizikai mágiaellenállás)
 Belső Idő:   + szint KÉ és Harckeret
 Kiáltás:     + szint SP
 Sárkány ébredése: + szint TÉ/VÉ
@@ -65,14 +65,16 @@ Sárkány ébredése: + (szint/3) TÉ/VÉ
 
 Ezek nem technikák!
 
-- Élő fegyver: Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc puszta kézzel” fejezetét! Így a Puszta kéz harcértékei: `KÉ:0`, `TÉ:0`, `VÉ:0` lesz.
-- Slan stílusok
-  - Sien-su
-  - követelménye: Kétkezes harc - 3.fok
+#### Élő fegyver
 
-### 
+Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc puszta kézzel” fejezetét! Így a Puszta kéz harcértékei: `KÉ:0`, `TÉ:0`, `VÉ:0` lesz.
 
-Aranyharang: Növeli a Fizikai ellenállást! (FME)
+
+#### Slan stílusok
+
+- Sien-su
+- követelménye: Kétkezes harc - 3.fok
+
 
 ---
 ### Slan diszciplínák
