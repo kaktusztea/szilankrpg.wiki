@@ -34,6 +34,14 @@ Ez van már csak hátra
 Feldolgozni.
 
 ---
+## Új harci képzettségek
+
+- Aranyharang (slan iskola/arkánum)
+- Belső Idő (slan iskola/arkánum)
+- Kiáltás (slan iskola/arkánum)
+- Sárkány ébredése (slan iskola/arkánum)
+
+---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
