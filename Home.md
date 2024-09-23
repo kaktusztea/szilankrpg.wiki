@@ -118,6 +118,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - [Mágia modellek](ADR.magia.modellek)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
+- [Slan](https://github.com/kaktusztea/km100/wiki/ADR.Slan)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 
