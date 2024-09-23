@@ -75,9 +75,10 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 
 ---
-## 7️⃣ Slan
+## 7️⃣ Tradíciók egymás mellett
 
-Slan tradíció: mint a harcmodor ad bónuszt csak gyengébben?
+- Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
+- Mágiatradícióból 1-et vehetsz fel (?)
 
 
 ---
@@ -120,3 +121,31 @@ VÉ 305+15 = 320
 
 ??
 
+---
+## 🔟 Mentálfonál kialakítása fortély
+
+A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie
+
+Bálint: több fokú legyen
+- 1. fok: nagyon jól ismert másik fél kell, akivel már volt telepátia kapcsolat
+- 2. fok: tucatszor látott személy, akivel már volt telepátia kapcsolat
+- 3. fok: egyszer látott személy, akivel már volt telepátia kapcsolat
+
+---
+## 1️⃣1️⃣ Varázslók hatótávja
+
+`Aurafejlesztés képzettség x3 méter`
+
+- minden nem-pap
+- ezen kívül nem tudsz varázsolni
+- ezen belül nincs Mágia Akarata csökkenés (kinyúlsz az Aurával, de nem csökken az értéke)
+- Gömbben kiterjesztett Aura: csökken az AuraErő ennyivel: (sugár `x3`) vagy `x2`?
+
+- Sötétben Aura kinyúlás, másik Aura keresgélése: Észlelés próba
+  - Misztikus fortély: messzebbre tudsz kinyúlni
+    (szorzót növelje, vagy adjon fixen +métert??)
+
+---
+## 9️⃣9️⃣Vegyes kis kérdések
+
+- Sogron tüze melyik szféra? Anyag vagy Jelenségek?
