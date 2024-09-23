@@ -36,7 +36,7 @@ Feldolgozni.
 ---
 ## Új (Slan) harci képzettségek
 
-Lásd: [Slan study](https://github.com/kaktusztea/km100/wiki/STUDY.slan)
+Lásd: [Slan study](https://github.com/kaktusztea/km100/wiki/STUDY.slan#slan-chi-harc)
 - Aranyharang (slan iskola/arkánum)
 - Belső Idő (slan iskola/arkánum)
 - Kiáltás (slan iskola/arkánum)
