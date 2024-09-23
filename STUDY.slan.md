@@ -91,7 +91,7 @@ A harc közben fenntartott diszciplináknál a három lenti képzettség közül
 Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
 
 
-- Tulajdonság növelés:  tulajdonság-növelő pontot ad (NEM Tulajdonság pontot!)
+- Tulajdonság növelés:  tulajdonság-növelő pontot ad (NEM Tulajdonság pontot! - ezt bazi nehéz számolni játék közben)
 - Wuxia ("fejlesztett akrobatika" (ez a régi "Testsúlyváltoztatás")
   - Vizen fut, falon mászik
   - Mozdíthatatlanság
