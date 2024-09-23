@@ -9,6 +9,18 @@
 
 átdolgozni, frissíteni
 
+---
+## Pszí átnevezések
+
+Karakteralkotó ods-ben is átvezetni!!
+
+- 4 fokú fortély
+  - régi név: Pszí alkalmazás
+  - új név: Pszí technika
+
+- Képzettség
+  - régi név: Pszí iskola
+  - új név: Pszí használat  (Pszí alkalmazás? Pszí arkánum?)
 
 ---
 ## Archív lapokból ADR készítése
