@@ -2,21 +2,48 @@
 
 → Lásd [Slan ADR](ADR.Slan)
 
-
-## Slan Tradíció
-
-Primer képzettség, csak 1. szinten vehető fel
-
-Követelmények:
-- előtörténet, iskola, mester
-- ember faj (a Xing nem játszható faj 🙂)
-- Pszí iskola képzettség megléte - nem lehet alacsonyabb, mint a Tradíció szintje
-
----
 ## Slan fegyverek
 
 1.szinten a karakter csak mesterkardot kapjon, Slan kardhoz már elismert harcművésznek kell lennie. Ok: az 1.szintű karakter nálunk nem kiemelkedő erősségű.
 A Slan kard fétis szerű tárgy legyen. Ha nincs meg, ne tudjon (vagy csak korlátozottan) slan technikákat használni. (??)
+
+---
+## Slan Tradíció
+
+Primer képzettség, csak 1. szinten vehető fel
+
+### Követelmények
+- előtörténet, iskola, mester
+- ember faj (a Xing nem játszható faj 🙂)
+- Pszí iskola képzettség megléte - nem lehet alacsonyabb, mint a Tradíció szintje
+
+### Tradíció jellemzői
+- \6. érzék-szerű hatása van
+- mikor meglepetés szitu van a Slan alkalmazó ellen, ugyanúgy dob Észlelés ellenpróbát ÉS pluszban dobhat egy ugyanolyan ellenpróbát a Slan Tradícióval IS. Ha bármelyik sikerül, megvan a próba.
+- fel kell venni a Pszi használatot is hogy a Diszíciplínákat használhassuk
+
+---
+## Slan Chi-harc
+
+Az alábbi képzettségek összességét értjük Chi-harc alatt. Ezeket nem lehet magasabb szinten felvenni, mint a Slan Tradíció.
+- Aranyharang (slan iskola/arkánum)
+- Belső Idő (slan iskola/arkánum)
+- Sárkány ébredése (slan iskola/arkánum)
+
+### Chi-harc használat - MODE-1: Egyedi
+
+Csak az egyik képzettség bónuszait használja a harcművész a fentiek közül. Ilyenkor
+```
+képzettség szint = bónusz pont
+
+Aranyharang: + szint SFÉ
+Belső Idő:   + szint KÉ és Harckeret
+Sárkány ébredése: + szint 
+
+
+```
+
+### Chi-harc használat - MODE-2: Kombinált
 
 ---
 ### Speciális Slan fortélyok
