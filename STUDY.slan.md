@@ -88,6 +88,8 @@ Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc pu
 ---
 ### Slan diszciplínák listája
 
+Lásd még: [ömlesztett diszciplína-lista](STUDY.pszi.diszciplinak)
+
 Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
 
 
