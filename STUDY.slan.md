@@ -65,22 +65,21 @@ Sárkány ébredése: + (szint/3) TÉ/VÉ
 
 Ezek nem technikák!
 
-#### Élő fegyver
+#### ⭕Élő fegyver
 
 Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc puszta kézzel” fejezetét! Így a Puszta kéz harcértékei: `KÉ:0`, `TÉ:0`, `VÉ:0` lesz.
 
 
 #### Slan stílusok
 
-- Sien-su
-- követelménye: Kétkezes harc - 3.fok
+- ⭕Sien-su
+- követelménye: Kétkezes harc - `3.fok`
 
 
 ---
 ### Slan diszciplínák
 
-
-A harc közben fenntartott diszciplináknál a három lenti képzettség közül a kisebb szint számít
+⭕A harc közben fenntartott diszciplináknál a három lenti képzettség közül a kisebb szint számít
 - Slan Tradíció
 - Összpontosítás
 - Pszí iskola
