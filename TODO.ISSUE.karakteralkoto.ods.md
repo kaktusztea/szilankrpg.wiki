@@ -1,6 +1,9 @@
 ## Karakteralkotó ODS file
 
-- [**BUG**] Misztikus - Speciális diszciplinák alatt rossz a Fok ellenőrzés!
+### BUG!
+- Misztikus - Speciális diszciplinák alatt rossz a Fok ellenőrzés!
+
+### Improvement
 - Slan bónusz sor Harci Akrobatika bónusz alá
 - Varázslás KÉ mező Harcértékek fülre
 - Harcértékek fül:
@@ -28,3 +31,7 @@
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
 - Sans betű kiirtása
 - HM/Szint kalkuláció: Márk módszerét bevezetni, ha végleges
+
+### DEBUG
+
+- Harckeret hangoló külső adatcella (fejlesztéshez)
