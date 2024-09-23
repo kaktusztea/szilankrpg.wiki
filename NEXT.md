@@ -37,10 +37,10 @@ Feldolgozni.
 ## Új (Slan) harci képzettségek
 
 Lásd: [Slan study](https://github.com/kaktusztea/km100/wiki/STUDY.slan#slan-chi-harc)
-- Aranyharang (slan iskola/arkánum)
-- Belső Idő (slan iskola/arkánum)
-- Kiáltás (slan iskola/arkánum)
-- Sárkány ébredése (slan iskola/arkánum)
+- Chi harc: Aranyharang (slan iskola/arkánum)
+- Chi harc: Belső Idő (slan iskola/arkánum)
+- Chi harc: Kiáltás (slan iskola/arkánum)
+- Chi harc: Sárkány ébredése (slan iskola/arkánum)
 
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
