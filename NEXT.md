@@ -17,6 +17,7 @@ Karakteralkotó ods-ben is átvezetni!!
 - 4 fokú fortély
   - régi név: Pszí alkalmazás
   - új név: Pszí technika
+  - VAGY: legyen képzettség (Tradíció) ez is
 
 - Képzettség
   - régi név: Pszí iskola
