@@ -1,6 +1,11 @@
 # AGÓRA Márkkal - 2. alkalomra
 
+---
+## 0️⃣ Pszí
 
+Legyen a most fortély inkább (Tradíció) képzettség?
+
+---
 ## 1️⃣ Feketemágia hatása Edzettségre
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
