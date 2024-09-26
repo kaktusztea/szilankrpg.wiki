@@ -7,6 +7,9 @@ Legyenek jó-boszorkányok, javasasszonyok is.
 ---
 ## Hatalom itala
 
+Bizonyos varázslatokhoz ez komponens, mindenképp meg kell inni előtte.\
+Amikor már rutinból is megy a varázslat, akkor már elhagyható, hogy ne kelljen nyakra-főre vedelni. (Az alkoholos változat az más tészta 😁 ) És nem is minden varázslatnál követelmény. Legyen a dolognak "esemény" jellege. Ne túl ritkán, de ne is túl sűrűn fogyasszák.
+
 Hatalom italából is sok fajta van.
 
 - Hatalom itala 0.
