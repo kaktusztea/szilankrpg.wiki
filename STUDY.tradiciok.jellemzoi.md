@@ -2,8 +2,21 @@
 
 Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának jellegét.
 
+Minden tradíció alá 2 lista kell:
+- milyen iskolák részhalmazai tartoznak alá
+- milyen módszereket tud használni
+
+Tradíciónként lesznek csoportosítva a varázslatok
+- Alatta Formulánként le lesz írva, hogy az adott formula melyik Arkánum alá tartozik.
+
+
+
 ---
 ### Papi mágia
+
+A papi varázslatok nem egy szférához tartoznak. Az istenek az ősmágiát használják mozaikokként, és azt küldik át.\
+Azaz például egy Nagy Áldás (vagy valami ilyesmi a neve), ami gyógyít is, meg harcértékeket is ad, az modjuk egy Lélek 8., Életerő 5. követelményű csoda.
+Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön teljesen máshogy egy varázslónál mint mondjuk egy boszorkánymesternél. Vagyis ne legyen ellentmondás mágia filozófiailag közöttük.
 
 - nem koncentrációval kell varázslatait fenntartania, tehát nem törik meg a varázslat, ha megzavarják. Ha következő cselekedete a folytatás, akkor tudja.
 
