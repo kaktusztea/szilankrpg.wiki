@@ -67,7 +67,7 @@ A varázsló vagy a mágiát létrehozó mágikus akarat aktuális Aurájának e
 Ha nem mágia, hanem valamilyen magasszintű művészet, szakma által jön létre a mágia, akkor a
 
 ```
-Mágia akarata == (Alkotó személy szintje  x  Művészet/Szakma képzettség szintje)
+Mágia akarata == (Alkotó személy TSz  + 2x (Művészet/Szakma képzettség szintje))
 ```
 
 <br />
