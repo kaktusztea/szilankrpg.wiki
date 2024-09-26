@@ -12,7 +12,7 @@
 ### `2.` Pszí rendszer alapjai. Melyik modell legyen?
 
 Az A.) verzió jó, DE kakukktojás hogy az arkánum (képzettség, alkalmazás) fölött egy 4 fokú fortély van, nem egy Tradíció iskola.
-Viszont: lehet, hogy túl 
+Viszont: lehet, hogy túl sok 2 fullos primer képzettség erre... (?)
 
 - A.) Aktuális: Pszí fortély (4 fokú) - ez a technika. Plusz megadja, hogy kire tudja használni
 - B.) Alapból elég a Pszí arkánum, azzal saját magára tud hatni, a Pszí fortély csak 3 fokú, (1:másra is, 2: , 3: Meridián)
