@@ -1,7 +1,13 @@
 ## Mágikus Komponensek
 
 ### Kérdések
-- Kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
+
+- Biztos tudásnak is legyenek szintjei
+  - anyagi komponenesek használatával már nem kell dobni
+  - X szinttel később már nem kell anyagi konponenes sem.
+  - Még x szinttel később már tisztán gondolattal is megy, nem kellenek varázsszavak.
+  - Ebbe a számításba a csak tisztán a képzettség számít bele, a tulajdonság nem. Így lehet hasznosabbá tenni magas szinten a gyenge varázslatokat. Itt nagymesterekről van szó, akik kezdő varázslatokat használnak.
+- Komponensek kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
 - Melyik Tradícióknál legyen? MElyik operál vele a legyjobban?
   - Vulgármágia
   - Sámánmágiánál
