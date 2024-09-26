@@ -72,8 +72,8 @@ Mágia Arkánum == Tradícióval  (??)
 - Térmágia
 
 
-### Életerő szféra (élet-halál)
-- Gyógyítás
+### [Életerő manipulálása](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/eletero.manipulalasa.md)
+- Gyógyítás - az [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettséggel megegyezi
   - Sebgyógyítás
   - Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
   - Betegségek gyógyítása
@@ -82,9 +82,13 @@ Mágia Arkánum == Tradícióval  (??)
   - Lelki szenvedés enyhítése
   - Rontáslevétel
   - Termékenységi Mágia
-- Rontások
-  - betegség is ide tartozik
-  - életerő szívása és átadása (holtnak és élőnek is)
+  - Rontások
+    - betegség is ide tartozik
+    - életerő szívása és átadása (holtnak és élőnek is)
+  - Betegségek
+- [Nekromancia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/nekromancia.md)
+  - Élőholtak manipulálása
+
 
 ### Idézés szféra
 - Belső síkok lényeinek idézése
@@ -175,3 +179,4 @@ Amikor már rutinból is megy a varázslat, akkor már elhagyható, hogy ne kell
 A papi varázslatok nem egy szférához tartoznak. Az istenek az ősmágiát használják mozaikokként, és azt küldik át.\
 Azaz például egy Nagy Áldás (vagy valami ilyesmi a neve), ami gyógyít is, meg harcértékeket is ad, az modjuk egy Lélek 8., Életerő 5. követelményű csoda.
 Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön teljesen máshogy egy varázslónál mint mondjuk egy boszorkánymesternél. Vagyis ne legyen ellentmondás mágia filozófiailag közöttük.
+
