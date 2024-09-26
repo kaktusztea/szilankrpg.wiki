@@ -7,13 +7,16 @@
 ### `1.` Aura és Pszí arkánum (Belső Szféra)
 
 - [Aura(fejlesztés)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/aurafejlesztes.md) - azonos az Aurafejlesztés képzettséggel
-- [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonosa a Pszí iskola képzettséggel
+- [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonos a Pszí iskola képzettséggel
 
-### `2.` 
+### `2.` Pszí rendszer alapjai. Melyik modell legyen?
+
+Az A.) verzió jó, DE kakukktojás hogy az arkánum (képzettség, alkalmazás) fölött egy 4 fokú fortély van, nem egy Tradíció iskola.
+Viszont: lehet, hogy túl 
 
 - A.) Aktuális: Pszí fortély (4 fokú) - ez a technika. Plusz megadja, hogy kire tudja használni
 - B.) Alapból elég a Pszí arkánum, azzal saját magára tud hatni, a Pszí fortély csak 3 fokú, (1:másra is, 2: , 3: Meridián)
-- B.) Pszi fortély is legyen inkább Tradíció képzettség és 1 db arkánum van alatta: Pszí alkalmazás/arkánum (ebben vannak a diszciplínák)
+- B.) Pszi fortély is legyen inkább Tradíció képzettség és 1 db arkánum van alatta: Pszí alkalmazás/arkánum (ebben vannak a diszciplínák). A pszí forélynak megfelelő fokok itt: 3, 6, 9, 12. képzettség-szint.
 
 ### `3.` átnevezések
 
