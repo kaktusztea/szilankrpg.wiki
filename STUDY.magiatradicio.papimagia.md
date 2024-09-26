@@ -45,6 +45,16 @@ Itt is meg kell válaszolni, hogy magasabb szinteken hogyan unlockolódnak a sz�
 ---
 ---
 
+## Papi **Mágia** "szféra"
+
+Papi **Mágia** "szféra" == Papi Tradíció  (== Belső Szféra, == Papi Metamágia)
+
+---
+## Mágia Erőssége
+
+Mágia Erőssége == Kisszféra. Ha kisebb hatással is idézi meg, az Erősség akkor is a Kisszféra lesz
+
+---
 ## Pap túlvilági lények űzése
 
 - komplexitás próba
@@ -57,11 +67,18 @@ Itt is meg kell válaszolni, hogy magasabb szinteken hogyan unlockolódnak a sz�
 - Jellemérzékelés: ez is csak Emberismeretet növel. Követelmény: 3.szint
 
 
+---
+## Spamming, folyamatos varázslás gátja
+
+- Túl sok varázslás után a KM szól, hogy ez már sok. Isten függő is.
+  - csatában lehet spammelni a Gyógyítást
+  - Domvik pap csata után mindenkit meggyógyíthat
+
 
 ---
 ## Általánosságok, TODO
 
-- spamming, folyamatos varázslás gátja
+
 - AuraErő táblázat: ne 3, hanem 2-es bontás legyen
 
 - Papi mágia tradíciók
@@ -115,3 +132,9 @@ Az egyes varázslatoknál külön jelezzük amennyiben végrehajtható csoportos
 ⭕Legyenek?⭕
 
 Pl. „Inkvizítor”: megkapja pluszban az olyan képességeket, amik most az „Igaz szó” és „Egyéválás” varázslatokban található.
+
+---
+### Ranagol pap
+
+- csak magát tudja meggyógyítani vagy nagyon kemény ranagolitát.
+- gyógyitalt tudjon
