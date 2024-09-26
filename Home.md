@@ -1,6 +1,6 @@
 # km100 work
 
-→ [NEXT](NEXT) • [Mágia NEXT](STUDY.magia.next) • [AGÓRA](AGORA) • [AGÓRA Márkkal](AGORA.Markkal)
+→ [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Márkkal](AGORA.Markkal)
 
 → [LATER](LATER) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
@@ -39,7 +39,7 @@ Ezzel kéne legközelebb foglalkozni.
 <br/>
 
 ### STUDY - Mágiarendszer
-- [Mágia - NEXT](STUDY.magia.next)
+- [Mágia - NEXT](NEXT.magia)
 - [RAW mágia ötletek](./RAW.magia) 🛠️
 - [RAW varázslatok](RAW.varazslatok) 🛠️
 
