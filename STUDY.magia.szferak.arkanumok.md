@@ -29,6 +29,8 @@ Minden szféra alá 2 mágiaiskola tartozik.
   - Élet Princípiumának a megteremtése
   - Lélekcsíra megteremtése
 
+Mágia Arkánum == Tradícióval  (??)
+
 ### Anyag szféra
 - [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
   - Őselem idézése
