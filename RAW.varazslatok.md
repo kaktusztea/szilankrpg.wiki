@@ -74,3 +74,8 @@ Kérdés: ha nem biztos tudásból megy, hanem dobható próba, akkor melyik tul
 ### 10. Lehallgatás távolról
 
 Hova passzol be? (mágiaiskola)
+
+---
+### 11. Árnyékmágia - Árnyékok elszívása
+
+Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
