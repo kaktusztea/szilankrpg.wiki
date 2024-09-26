@@ -10,20 +10,6 @@
 átdolgozni, frissíteni
 
 ---
-## Pszí átnevezések
-
-Karakteralkotó ods-ben is átvezetni!!
-
-- 4 fokú fortély
-  - régi név: Pszí alkalmazás
-  - új név: Pszí technika
-  - VAGY: legyen képzettség (Tradíció) ez is
-
-- Képzettség
-  - régi név: Pszí iskola
-  - új név: Pszí használat  (Pszí alkalmazás? Pszí arkánum?)
-
----
 ## Archív lapokból ADR készítése
 
 Ez van már csak hátra
@@ -35,7 +21,7 @@ Ez van már csak hátra
 Feldolgozni.
 
 ---
-## Új (Slan) harci képzettségek
+## Új (Slan) harci képzettségek létrehozása
 
 Lásd: [Slan study](https://github.com/kaktusztea/km100/wiki/STUDY.slan#slan-chi-harc)
 - Chi harc: Aranyharang (slan iskola/arkánum)
