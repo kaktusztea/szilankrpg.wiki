@@ -1,5 +1,34 @@
 # Agóra - átbeszélendők személyesen
 
+
+---
+## Pszí
+
+### `1.` Aura és Pszí arkánum (Belső Szféra)
+
+- [Aura(fejlesztés)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/aurafejlesztes.md) - azonos az Aurafejlesztés képzettséggel
+- [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonosa a Pszí iskola képzettséggel
+
+### `2.` 
+
+- A.) Aktuális: Pszí fortély (4 fokú) - ez a technika. Plusz megadja, hogy kire tudja használni
+- B.) Alapból elég a Pszí arkánum, azzal saját magára tud hatni, a Pszí fortély csak 3 fokú, (1:másra is, 2: , 3: Meridián)
+- B.) Pszi fortély is legyen inkább Tradíció képzettség és 1 db arkánum van alatta: Pszí alkalmazás/arkánum (ebben vannak a diszciplínák)
+
+### `3.` átnevezések
+
+Karakteralkotó ods-ben is átvezetni!!
+
+- 4 fokú fortély
+  - régi név: Pszí alkalmazás
+  - új név: Pszí technika
+  - VAGY: legyen képzettség (Tradíció) ez is
+
+- Képzettség
+  - régi név: Pszí iskola
+  - új név: Pszí használat  (Pszí alkalmazás? Pszí arkánum?)
+
+
 ---
 ## Varázslók Mágikus Akarata
 
@@ -236,12 +265,6 @@ Ugyanaz? Jelenleg mindkettő van.
 Maradék hiányzó részt kidolgozni.
 
 
----
-## [Aura/Pszí arkánum](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/aura_pszi.md)
-
-Átnevezni valami jobb névre
-- Aura/Pszí  == ??
-- Legyenek Aurát módosító varázslatok is? Ez már nagyon meta.
 
 ---
 ## Szimpatikus mágia hova menjen?
