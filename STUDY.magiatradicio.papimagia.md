@@ -55,6 +55,22 @@ Papi **Mágia** "szféra" == Papi Tradíció  (== Belső Szféra, == Papi Metam�
 Mágia Erőssége == Kisszféra. Ha kisebb hatással is idézi meg, az Erősség akkor is a Kisszféra lesz
 
 ---
+## Mágia Átütés erősítése
+
+Lásd: https://github.com/kaktusztea/km100/blob/master/md/102_papi.magia.alapszabalyok.md#papi-m%C3%A1gia-akarata
+
+- ceremoniával       (Ez (Ceremónia) menjen a Komponensek / Összhangok alá!!)
+- Nyugalmi varázslatból csinálhatsz erősebbet Ceremoniálissal
+  - max +3
+  - további papok besegítése is számít. Visszaható varázslatok (pl. Múltbatekintés) őket is veszélyezethetik. Pl. aquir többszó komoly kárt tud okozni.
+      - hívők száma is besegít
+- áldozattal (emberáldozat, Krad pap elolvasott egy új kódexet (ennek az értekezését, szakdolgozatát "áldozza fel". nem semmisíti meg)
+
+- hátrány:
+  - nem kap sokszor visszajelzést, hogy sikerült -e. Nagyon vagy-vagy.
+  - nincsenek mágikus megérzései
+
+---
 ## Pap túlvilági lények űzése
 
 - komplexitás próba
