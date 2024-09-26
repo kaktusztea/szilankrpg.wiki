@@ -47,7 +47,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
-- [Mágia Módszerek, Meta-kategóriák](STUDY.magia.modszerek.meta.kategoriak)
+- [Mágia Meta-kategóriák](STUDY.magia.meta.kategoriak)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura](STUDY.magia.Aura)
 - [Metamágia](STUDY.magia.metamagia)
