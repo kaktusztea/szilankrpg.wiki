@@ -13,7 +13,7 @@ Harcmodor képzettség + k10  vs.  Harcmodor képzettség + Manőver Nehézsége
 
 Ami hiányzott a "képzettségpróbából", az a **Tulajdonság**, ami gyakorlatilag egy `[0-5]`-ös skálán mozog. A képzettségpróba rendszer erre lett kalibrálva.
 
-Amikor bejött az `(elköltött HM / 10)` rész mindkét oldalon, annak ezen a `[0-5]`-ös skálán _kellett_volna_ mozognia.
+Amikor bejött az `(elköltött HM / 10)` rész mindkét oldalon, annak ezen a `[0-5]`-ös skálán _kellett volna_ mozognia, hogy kijöjjön a matek.
 
 Viszont ehelyett:
 
