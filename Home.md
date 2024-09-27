@@ -112,6 +112,7 @@ Ezzel kéne legközelebb foglalkozni.
 - **[km100 alrendszerek](ADR.km100.alrendszerek)**
 - [Aura](ADR.aura)
 - [Belharc](ADR.belharc)
+- [Demonológia](ADR.demonologia)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Képzettségek: peszudo kategóriák](ADR.kepzettsegek_pszeudo.kategoriak) (képzettségek halmazolásához)
