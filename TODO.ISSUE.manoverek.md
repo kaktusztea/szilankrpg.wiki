@@ -26,7 +26,7 @@ Max HM/10 a 21.TSz-en:
 Ezt egy [0-5]-ös skálára vetítve ennyivel kéne osztani:
 ```
 - Ügy:+2  →  (8 x21)/33 ~= 5
-- Ügy:+4  →  (10x21)/40  = **5,25**
+- Ügy:+4  →  (10x21)/40  = 5,2
 ```
 
 Tehát a `10`-zel osztás kevés, valahol `33-40` közti számmal kéne osztani. Talán a `40` lenne a jobb.
