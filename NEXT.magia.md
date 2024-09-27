@@ -51,9 +51,9 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 → [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
 ---
-## [Mágia célzása](STUDY.magia.celzasa)
+## [Mágikus célzás](STUDY.magikus.celzas)
 
-Befejezni, beírni.
+Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 
 ---
 ## STUDY oldal minden Szférának, Arkánumnak
