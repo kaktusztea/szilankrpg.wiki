@@ -36,7 +36,7 @@ Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből 
 
 ---
 ## Mágia célzása
-→ [STUDY: Mágia célzása](./STUDY.magia.celzasa)
+→ [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
 ---
 ## Szorzó Méret
