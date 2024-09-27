@@ -9,6 +9,11 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
   - Papi mágia Gyógyítás szféra / Sebgyógyítás (STUDY)  - broken link
 
 ---
+## [Mágikus célzás](STUDY.magikus.celzas)
+
+Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
+
+---
 ## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról.
@@ -49,11 +54,6 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 ## Varázslások száma beír
 
 → [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
-
----
-## [Mágikus célzás](STUDY.magikus.celzas)
-
-Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 
 ---
 ## STUDY oldal minden Szférának, Arkánumnak
