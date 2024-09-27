@@ -1,3 +1,7 @@
+## Demonológia
+
+### MODELL-B
+
 Amíg még képzettség volt.
 
 | Képzettség szint | Biztos tudás, Speciális <br /><sub>(tanulható fortély, különleges  képesség)</sub>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |                                         Követelmény                                         |
