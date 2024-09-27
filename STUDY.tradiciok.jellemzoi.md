@@ -10,6 +10,10 @@ Tradíciónként lesznek csoportosítva a varázslatok
 - Alatta Formulánként le lesz írva, hogy az adott formula melyik Arkánum alá tartozik.
 
 
+---
+### Vegyes gondolatok
+
+Mágia Tradíció 3.-6. Szintig erős komponens-függőség
 
 ---
 ### Papi mágia
