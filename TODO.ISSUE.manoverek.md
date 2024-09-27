@@ -23,13 +23,15 @@ Max HM/10 a 21.TSz-en:
 - Ügy:+4  →  (10x21)/10  = 21 (!)
 ```
 
-Ezt egy [0-5]-ös skálára vetítve ennyivel kéne osztani:
+A fenti két érték ugye messze van a [0-5]-ös értékektől, sokkal nagyobbak.
+
+MEgoldás: egy [0-5]-ös skálára vetítve így kéne osztani:
 ```
 - Ügy:+2  →  (8 x21)/33 ~= 5
 - Ügy:+4  →  (10x21)/40  = 5,2
 ```
 
-Tehát a `10`-zel osztás kevés, valahol `33-40` közti számmal kéne osztani. Talán a `40` lenne a jobb.
+Tehát a `10`-zel osztás kevés volt, valahol `33-40` közti számmal kéne inkább osztani. Talán a `40` lenne a jobb.
 
 Ez elég fura, de még gondolkodom alternatíván.
 
