@@ -5,7 +5,7 @@
 
 ## Túl magas Manőver Pont sok elköltött HM-nél
 
-A Manőver Ellenpróba fázisa valójában egy sima képzettségpróba volt eredetileg:\
+A Manőver Ellenpróba fázisa valójában egy sima képzettségpróba volt eredetileg. mikor a HM-et még nem vettük bele:\
 Harcmodor képzettség + k10  vs.  Harcmodor képzettség + Manőver Nehézsége
 
 Ami hiányzott a "képzettségpróbából", az a Tulajdonság, ami gyakorlatilag egy [0-5]-ös skálán mozog. A képzettségpróba rendszer erre lett kalibrálva.
