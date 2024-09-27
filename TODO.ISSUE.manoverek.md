@@ -2,6 +2,33 @@
 
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md)
 
+
+## Túl magas Manőver Pont sok elköltött HM-nél
+
+A Manőver Ellenpróba fázisa valójában egy sima képzettségpróba volt eredetileg:\
+Harcmodor képzettség + k10  vs.  Harcmodor képzettség + Manőver Nehézsége
+
+Ami hiányzott a "képzettségpróbából", az a Tulajdonság, ami gyakorlatilag egy [0-5]-ös skálán mozog. A képzettségpróba rendszer erre lett kalibrálva.
+
+Amikor bejött az (elköltött HM / 10) rész mindkét oldalon, annak ezen a [0-5]-ös skálán _kellett_volna_ mozognia.
+
+Viszont ehelyett:
+
+Max HM/10 a 21.TSz-en:
+- Ügy:+2  →  (8 x21)/10 ~= 17 HM (!)
+- Ügy:+4  →  (10x21)/10  = 21 HM (!)
+
+Ezt egy [0-5]-ös skálára vetítve ennyivel kéne osztani:
+- Ügy:+2  →  (8 x21)/33 ~= 5
+- Ügy:+4  →  (10x21)/40  = **5,25**
+
+Tehát a 10-zel osztás kevés, valahol 33-40 közti számmal kéne osztani. Talán a 40 lenne a jobb.
+
+Ez elég fura, de még gondolkodom alternatíván.
+
+
+
+---
 ## Belharcos Manőverek
 
 Mindegyikre vonatkozzon ez?? Ha igen, akkor kitenni a legelejére??
@@ -22,12 +49,10 @@ Ha mindegyik Manőverre lehet pontot költeni, akkor mindegyikhez beírni a max 
 - fegyverméret kategóriák számítsanak be!!
 
 ---
-## Túl magas MP, reform MP számításra
-- Magas HM-es NJK ellen nem lehet Manővert csinálni, mert a HM/10 nála k. magas.
-- MP számítás reform
-  - HM/10 helyett HM/20
-  - Nem HM-et vesszük be
-  - más kockával dobunk
+## Reform MP számításra
+
+- Nem HM-et vesszük be
+- más kockával dobunk
 - Manőver dobást máshogy?
 - Manővereket egyszerűsíteni?
 
