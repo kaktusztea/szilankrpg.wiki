@@ -22,7 +22,7 @@ Ha mindegyik Manőverre lehet pontot költeni, akkor mindegyikhez beírni a max 
 - fegyverméret kategóriák számítsanak be!!
 
 ---
-## Túl magas MP, reform MP számításra
+## Túl magas MP, reform MP számításra
 - Magas HM-es NJK ellen nem lehet Manővert csinálni, mert a HM/10 nála k. magas.
 - MP számítás reform
   - HM/10 helyett HM/20
