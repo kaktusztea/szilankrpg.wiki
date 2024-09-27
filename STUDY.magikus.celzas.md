@@ -2,7 +2,16 @@
 
 A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
 
-### 2022.07.27 (terv)
+## Mágikus lövedék
+Lásd: Elemi mágia - Formulák - Őselem idézése
+(lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba)
+
+## Mágikus lövedék gyorsítása
+https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md
+Ez a fortély milyen tápot ad egyáltalán? A gyorsabb lövedéket eddig is el lehetett lőni: magasabb Komplexitás igénnyel
+
+---
+### Alapelvek
 
 A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, mint minden távharc fegyvernek, **ha a térben egy ponton akar létrehozni mágiát, vagy oda lő**.
 
@@ -20,9 +29,6 @@ A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, min
   - ha alapból lassú, akkor ezzel is lehet játszani (gyorsítás több manáért), változik a Gyorsaságpróba célszám.
 
 
-## Mágikus lövedék
-Lásd: Elemi mágia - Formulák - Őselem idézése
-(lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba)
 
 ### Általánosságok
 Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésablakkal (tól ig) rendelkeznek, tehát különböző méretű sebzést tudnak alapból és max hordozni.
