@@ -11,7 +11,7 @@ https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/magikus_l
 Ez a fortély milyen tápot ad egyáltalán? A gyorsabb lövedéket eddig is el lehetett lőni: magasabb Komplexitás igénnyel
 
 ---
-### Alapelvek
+## Alapelvek
 
 A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, mint minden távharc fegyvernek, **ha a térben egy ponton akar létrehozni mágiát, vagy oda lő**.
 
@@ -30,18 +30,18 @@ A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, min
 
 
 
-### Általánosságok
+## Általánosságok
 Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésablakkal (tól ig) rendelkeznek, tehát különböző méretű sebzést tudnak alapból és max hordozni.
 
 
-### Formák
-#### Nyíl
+## Formák
+### Nyíl
 Pontosabb, de kisebb energiát tud átadni.
 - CÉ:15
 - alap sebzés: +0
 - max sebzés: +10
 
-#### Gömb
+### Gömb
 Kevésbé pontos, de nagyobb területen tud nagyobb hatást kifejteni
 - CÉ: 7
 - alap sebzés: +5
@@ -71,23 +71,22 @@ Osztó: alapból 1
 - Nehézség növeléssel lehet növelni 4-ig (vagy fortéllyal, lásd lenn)
 - Fém páncélokra villám: mágikus lövedéknél az Osztó érték növekszik (+1/+2??) , mert a fém odavonzza a villámot.
 
-### Fortélyok
+## Fortélyok
 
-#### Mágikus lövész fortély
+### Mágikus lövész fortély
 - `1-3.` fok
 - fokonként `1`-el nő az Osztó
 
-#### Mágikus lövedék gyorsítás
+### Mágikus lövedék gyorsítás
 - `2.` fok
 - fokonként nő a sebessége, nehezebb kitérni előle
 
 
-### Kitérés lövés elől - Mágikus lövedék elől is
-
-[Kitérés lövés elől](https://github.com/kaktusztea/km100/blob/master/md/070_tavolsagi_harc.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l): táblázat kibővítve a Mágikus lövedékekkel
-
 ---
-> Márk: „Az összes fizikai varázslatot célozni kéne. Azaz pl az összes elemi mágiát. Pl egy tűzkitörést nem oda idézek, ahova akarok, mert nem könnyű betájolni a térben egy bizonyos pontot. Célzódobást kéne dobni rá.„
+## Márk gondolatai
 
+„Az összes fizikai varázslatot célozni kéne. Azaz pl az összes elemi mágiát. Pl egy tűzkitörést nem oda idézek, ahova akarok, mert nem könnyű betájolni a térben egy bizonyos pontot. Célzódobást kéne dobni rá.„
 
-> Márk 2 (2008.09.17): „Lehet két kategória a varázslatoknál. Amit a személy/tárgy aurájához kötnek, és amit céloznak. Mentál, asztrál stb az előbbi kategória. Ezek több időt igényelnek. Tehát ezentúl nem nagyon lehet 1-2 szegmens alatt asztrálmágiát nyomni. Lehet ilyen tűzbeborítós varázslat is, de az így semmiképpen sem eshet a harc közben alkalmazható kategóriába. Bizony a partinak ezentúl távol kell tartania a variját a rá támadóktól, akár körökön át is. A múltkor beszélt harc közben alkalmazható varázslatokat (meg még néhány mást is) viszont célozni kell. Tehát a "gyorsan lövök egy tűzgolyót" típusú dolgokat saccra kell ellőni a térben, ehhez pedig célzódobás kell.”
+Márk 2 (2008.09.17)
+
+„Lehet két kategória a varázslatoknál. Amit a személy/tárgy aurájához kötnek, és amit céloznak. Mentál, asztrál stb az előbbi kategória. Ezek több időt igényelnek. Tehát ezentúl nem nagyon lehet 1-2 szegmens alatt asztrálmágiát nyomni. Lehet ilyen tűzbeborítós varázslat is, de az így semmiképpen sem eshet a harc közben alkalmazható kategóriába. Bizony a partinak ezentúl távol kell tartania a variját a rá támadóktól, akár körökön át is. A múltkor beszélt harc közben alkalmazható varázslatokat (meg még néhány mást is) viszont célozni kell. Tehát a "gyorsan lövök egy tűzgolyót" típusú dolgokat saccra kell ellőni a térben, ehhez pedig célzódobás kell.”
