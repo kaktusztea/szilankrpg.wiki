@@ -16,6 +16,15 @@ Ez van már csak hátra
 - [Mágia modellek](https://github.com/kaktusztea/km100/wiki/ADR.magia.modellek)
 
 ---
+## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
+
+Átnézni őket, ami hiányos befejezni.
+
+Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
+
+A Manővereket az ingame segédletbe beírni.
+
+---
 ## km100 Márkkal jegyzetek
 
 Feldolgozni.
@@ -28,13 +37,6 @@ Lásd: [Slan study](https://github.com/kaktusztea/km100/wiki/STUDY.slan#slan-chi
 - Chi harc: Belső Idő (slan iskola/arkánum)
 - Chi harc: Kiáltás (slan iskola/arkánum)
 - Chi harc: Sárkány ébredése (slan iskola/arkánum)
-
----
-## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
-
-Átnézni őket, ami hiányos befejezni. Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
-
-A Manővereket az ingame segédletbe beírni
 
 ---
 Harci taktikák: a táblázatban a nevek legyenek anchor linkek
