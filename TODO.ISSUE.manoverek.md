@@ -19,8 +19,8 @@ Viszont ehelyett:
 
 Max HM/10 a 21.TSz-en:
 ```
-- Ügy:+2  →  (8 x21)/10 ~= 17 HM (!)
-- Ügy:+4  →  (10x21)/10  = 21 HM (!)
+- Ügy:+2  →  (8 x21)/10 ~= 17 (!)
+- Ügy:+4  →  (10x21)/10  = 21 (!)
 ```
 
 Ezt egy [0-5]-ös skálára vetítve ennyivel kéne osztani:
