@@ -1,5 +1,10 @@
 # TODO
 
+---
+## Mágia célzása
+→ [STUDY: Mágia célzása](STUDY.magikus.celzas)
+
+---
 ## Erőből és Ügyességből forgatott fegyverek
  - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
  - Karakteralkotóban SP-hez komment?
@@ -33,10 +38,6 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ## Nyílpuskák
 
 Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből bemásolni)
-
----
-## Mágia célzása
-→ [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
 ---
 ## Szorzó Méret
