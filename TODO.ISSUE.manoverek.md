@@ -82,21 +82,24 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 - `Ellenpróba dobás: k10 (10: rádobás)`
 - Az MP érték az, amire dobunk Ellenpróba fázisnál, ennek megállapítására próbálunk új modellt találni itt lenn:
 
-### v1.
+### v1. - ez jelenleg az aktuális
+`MP == Adott harcmodor szint + (HM/10)`
+
+### v2.
 `MP == Adott harcmodor TÉ alap`
 
 (de ha épp kibontakoznék...? Akkor miért TÉ?)
 
-### v2.
+### v3.
 `MP == Adott harcmodor TÉ alap + VÉ alap (/10?)`
 
-### v3.
+### v4.
 `MP == (Adott harcmodor TÉ bónusz+VÉ bónusz + HM) / 10`
 
-### v4.
+### v5.
 `MP=(össz harcmodor szint + össz HM) / 10`
 
-### v5.
+### v6.
 `MP == (össz HM / 10)`
 
 De mi van, ha pl. 1.sintű Kardvívással akar Lefegyverezni...?
