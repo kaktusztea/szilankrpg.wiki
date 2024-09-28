@@ -96,8 +96,6 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 ### v4.
 `MP=(össz harcmodor szint + össz HM) / 10`
 
-Dobás: k10
-
 ### v5.
 `MP == (össz HM / 10)`
 
