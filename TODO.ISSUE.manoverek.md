@@ -38,6 +38,41 @@ Ez elég fura, de még gondolkodom alternatíván.
 
 
 ---
+## Manőver-rendszer - érvek az aktuális modell mellett (MODELL-A)
+
+Fontos szemléleti elem, hogy a harc nem vizsgálható 1-1 csapásként. A harc egy szekvencia, aminek változó szakaszai vannak. Ebben kiemelt szerepet játszik a VÉ csökkenés és vele kéz a kézben a támadások száma.
+
+A Manőverek kiemelkednek a harci taktikából és szituációkból. A valós harci tapasztalat során "begyűjtött" trükkök alkalmazását jelentik, kiemelt pillanatok.
+
+Az, hogy épp magasabb a TÉ értéked, mert szálfegyver van nálad, nem jelenti, hogy ügyesebben tudsz lefegyverezni.
+
+Fontos paraméter a manőverek különböző nehézsége és ennek skálázása.
+Az elv: a harci tapasztalatom bevetésével (Ellenpróba) előnyös helyzetbe hozom magam, amit aztán kihasználok (Végrehajtás TÉ:+20-szal).
+
+Problémáim a Márk által javasolt sima TÉ dobáshoz rendelt Manőver-alkalmazással (MODELL-B).
+
+### MODELL-B
+
+Ennél sima támadó dobással történik a Manőver végrehajtása.
+
+1. Ha nem támadó jellegű Manőver (15-ből 5 ilyen), akkor a Támadó dobásnak nincs értelme.
+
+2. Ennél a modellnél nincs `TÉ:+20` bónusz, így a harc elejen egyáltalán nem éri meg manőverezni az ellen magas VÉ-je miatt. Ha meg amúgy is betalálok, akkor többet érek egy sebzéssel, ami VÉ-t (és esélyesen TÉ-t is) csökkent.
+
+3. A fentire jön ekkor a (rossz) válasz: legyen akkor rajta TÉ bónusz. Ha így lenne, akkor csak Manővereket hajtanék végre, mert sokkal jobban megéri.
+
+4. A Manőverek különböző nehézsége (skálázás) hogy valósulna meg?
+Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszont még nehezebb megdobni, újra csak értelmetlen Manővert alkalmazni.
+
+5. A fejlesztett Manőverek bónusza hogy jelenne meg ebben a modellben? Csak a saját TÉ és az ellen VÉ-je áll rendelkezésre mint hangolható változók és egyik sem alkalmas a feladatra.
+
+### Érv a mostani (MODELL-A) mellett, terv
+
+- Ha megdobod az Ellenpróbát, akkor bármikor `TÉ:+20`-szal dobhatsz Végrehajtást, amire már az 1. csapásnál is van esély egyenlő tudású ellenfelek esetén is.
+- Amin tényleg gondolkodni kell (már van 5 modellem :)) az az Ellenpróba dobás (milyen értékek számítsanak bele az MP-be).
+- A többfázisú Manőver (Megakasztás, Ellenpróba, Végrehajtás (TÉ:+20-szal)) megmaradna.
+
+---
 ## Belharcos Manőverek
 
 Mindegyikre vonatkozzon ez?? Ha igen, akkor kitenni a legelejére??
