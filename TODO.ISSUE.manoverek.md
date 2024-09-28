@@ -74,7 +74,7 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 
 ### Terv
 - A többfázisú Manőver (Megakasztás, Ellenpróba, Végrehajtás (TÉ:+20-szal)) megmaradna.
-- Amin tényleg gondolkodni kell az az Ellenpróba dobás (milyen értékek számítsanak bele az MP-be). Lásd a lenti 5 modellt 🙂.
+- Amin tényleg gondolkodni kell az az Ellenpróba dobás (milyen értékek számítsanak bele az MP-be). Lásd a lenti 6 modellt 🙂.
 
 ---
 ## Ellenpróbához MP érték modellek
