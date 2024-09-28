@@ -25,7 +25,7 @@ Max HM/10 a 21.TSz-en:
 
 A fenti két érték ugye messze van a `[0-5]`-ös értékektől, sokkal nagyobbak.
 
-MEgoldás: egy `[0-5]`-ös skálára vetítve így kéne osztani:
+Megoldás: egy `[0-5]`-ös skálára vetítve így kéne osztani:
 
 ```
 - Ügy:+2  →  (8 x21)/33 ~= 5
@@ -42,6 +42,8 @@ Ez elég fura, de még gondolkodom alternatíván.
 
 Fontos szemléleti elem, hogy a harc nem vizsgálható 1-1 csapásként. A harc egy szekvencia, aminek változó szakaszai vannak. Ebben kiemelt szerepet játszik a VÉ csökkenés és vele kéz a kézben a támadások száma.
 
+### Általános gondolatok a Manőverekről
+
 A Manőverek kiemelkednek a harci taktikából és szituációkból. A valós harci tapasztalat során "begyűjtött" trükkök alkalmazását jelentik, kiemelt pillanatok.
 
 Az, hogy épp magasabb a TÉ értéked, mert szálfegyver van nálad, nem jelenti, hogy ügyesebben tudsz lefegyverezni.
@@ -51,7 +53,7 @@ Az elv: a harci tapasztalatom bevetésével (Ellenpróba) előnyös helyzetbe ho
 
 Problémáim a Márk által javasolt sima TÉ dobáshoz rendelt Manőver-alkalmazással (MODELL-B).
 
-### MODELL-B
+### MODELL-B (Márk)
 
 Ennél sima támadó dobással történik a Manőver végrehajtása.
 
