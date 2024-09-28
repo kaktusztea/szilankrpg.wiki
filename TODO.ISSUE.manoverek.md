@@ -71,11 +71,11 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 ### Érv a mostani (MODELL-A) mellett, terv
 
 - Ha megdobod az Ellenpróbát, akkor bármikor `TÉ:+20`-szal dobhatsz Végrehajtást, amire már az 1. csapásnál is van esély egyenlő tudású ellenfelek esetén is.
-- Amin tényleg gondolkodni kell (már van 5 modellem :)) az az Ellenpróba dobás (milyen értékek számítsanak bele az MP-be).
 - A többfázisú Manőver (Megakasztás, Ellenpróba, Végrehajtás (TÉ:+20-szal)) megmaradna.
+- Amin tényleg gondolkodni kell az az Ellenpróba dobás (milyen értékek számítsanak bele az MP-be). Lásd a lenti 5 modellt 🙂.
 
 ---
-## Ellenpróbához MP érték
+## Ellenpróbához MP érték modellek
 
 ### v1.
 `MP == Adott harcmodor TÉ alap`
