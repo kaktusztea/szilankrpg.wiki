@@ -86,12 +86,14 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 `MP == Adott harcmodor szint + (HM/10)`
 
 ### v2.
-`MP == Adott harcmodor TÉ alap`
+`MP == Adott harcmodor harcérték (TÉ)`
 
-(de ha épp kibontakoznék...? Akkor miért TÉ?)
+Ebben benne van a TÉ alap, HM, harcmodor bónuszok, más nem.
+
+(de ha épp Kibontakoznék...? Akkor miért TÉ?)
 
 ### v3.
-`MP == Adott harcmodor TÉ alap + VÉ alap (/10?)`
+`MP == Adott harcmodor harcérték (TÉ) + VÉ alap (/10?)`
 
 ### v4.
 `MP == (Adott harcmodor TÉ bónusz+VÉ bónusz + HM) / 10`
