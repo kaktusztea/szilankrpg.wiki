@@ -75,6 +75,34 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 - A többfázisú Manőver (Megakasztás, Ellenpróba, Végrehajtás (TÉ:+20-szal)) megmaradna.
 
 ---
+## Ellenpróbához MP érték
+
+### v1.
+`MP == Adott harcmodor TÉ alap`
+
+(de ha épp kibontakoznék...? Akkor miért TÉ?)
+
+### v2.
+`MP == Adott harcmodor TÉ alap + VÉ alap (/10?)`
+
+### v3.
+`MP == (Adott harcmodor TÉ bónusz+VÉ bónusz + HM) / 10`
+
+### v4.
+`MP=(össz harcmodor szint + össz HM) / 10`
+Dobás: k10
+
+### v5.
+`MP == (össz HM / 10)`
+
+```
+MFP: ahogy most, össz harcmodor szint / 3
+Dobás: k10 (10: rádobás)
+- ha pl 1-es kardvívással akar lefegyverezni...?
+1,2,3. képzettség szinten büntivel
+```
+
+---
 ## Belharcos Manőverek
 
 Mindegyikre vonatkozzon ez?? Ha igen, akkor kitenni a legelejére??
