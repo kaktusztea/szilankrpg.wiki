@@ -78,9 +78,9 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 ## Ellenpróbához MP érték modellek
 
 ### Általános - mindegyikre igaz
-- `MFP: ahogy most, össz harcmodor szint / 3`
-- `Dobás: k10 (10: rádobás)`
-
+- `MFP: (össz harcmodor szint) / 3` - ahogy most is. Ezekből lehet fejleszteni egyes Manővereket. Minden pont `+2` Bónuszt ad az Ellenpróbánál.
+- `Ellenpróba dobás: k10 (10: rádobás)`
+- Az MP érték az, amire dobunk Ellenpróba fázisnál, ennek megállapítására próbálunk új modellt találni itt lenn:
 
 ### v1.
 `MP == Adott harcmodor TÉ alap`
