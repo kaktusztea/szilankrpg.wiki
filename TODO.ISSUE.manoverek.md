@@ -77,6 +77,8 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 ---
 ## Ellenpróbához MP érték modellek
 
+El kellene dönteni, hogy az **általános harci tapasztalatba** mennyire számítson bele a HM és mennyire az adott Harcmodor szintje, esetleg alternatívaként az általa kapott harcérték bónuszok.
+
 ### Általános - mindegyikre igaz
 - `MFP: (össz harcmodor szint) / 3` - ahogy most is. Ezekből lehet fejleszteni egyes Manővereket. Minden pont `+2` Bónuszt ad az Ellenpróbánál.
 - `Ellenpróba dobás: k10 (10: rádobás)`
@@ -96,7 +98,7 @@ Ebben benne van a TÉ alap, HM, harcmodor bónuszok, más nem.
 `MP == Adott harcmodor harcérték (TÉ) + VÉ alap (/10?)`
 
 ### v4.
-`MP == (Adott harcmodor TÉ bónusz+VÉ bónusz + HM) / 10`
+`MP == (Adott harcmodor TÉ bónusz + Adott harcmodor VÉ bónusz + HM) / 10`
 
 ### v5.
 `MP=(össz harcmodor szint + össz HM) / 10`
@@ -107,6 +109,8 @@ Ebben benne van a TÉ alap, HM, harcmodor bónuszok, más nem.
 De mi van, ha pl. 1.sintű Kardvívással akar Lefegyverezni...?
 
 1,2,3. képzettség szinten büntivel??
+
+
 
 <br />
 
