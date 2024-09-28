@@ -77,6 +77,11 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 ---
 ## Ellenpróbához MP érték modellek
 
+### Általános - mindegyikre igaz
+- `MFP: ahogy most, össz harcmodor szint / 3`
+- `Dobás: k10 (10: rádobás)`
+
+
 ### v1.
 `MP == Adott harcmodor TÉ alap`
 
@@ -90,17 +95,17 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 
 ### v4.
 `MP=(össz harcmodor szint + össz HM) / 10`
+
 Dobás: k10
 
 ### v5.
 `MP == (össz HM / 10)`
 
-```
-MFP: ahogy most, össz harcmodor szint / 3
-Dobás: k10 (10: rádobás)
-- ha pl 1-es kardvívással akar lefegyverezni...?
-1,2,3. képzettség szinten büntivel
-```
+De mi van, ha pl. 1.sintű Kardvívással akar Lefegyverezni...?
+
+1,2,3. képzettség szinten büntivel??
+
+<br />
 
 ---
 ## Belharcos Manőverek
