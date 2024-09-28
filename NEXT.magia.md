@@ -2,17 +2,18 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 ---
 ## Gyógyítás oldalak, Papi Gyógyítás
-- Papi Gyógyítást végre 1 helyre tenni. Van vagy 4 gyógyítás oldal, egybegyúrni őket...
+
 - egy személyt csak 1x lehet gyógyítani imák között
 - akit gyógyítok, annak kell bemutatnia egy áldozatot, ha másodszorra is gyógyítják
-- https://github.com/kaktusztea/km100/wiki/STUDY.gyogyitas.gyogyulas
-  - Papi mágia Gyógyítás szféra / Sebgyógyítás (STUDY)  - broken link
 
-_
+Papi Gyógyítást végre 1 helyre tenni. Van vagy 4 gyógyítás oldal, egybegyúrni őket...
 
+Doksik
 - https://github.com/kaktusztea/km100/blob/master/md/120_gyogyitas_gyogyulas.md
 - https://github.com/kaktusztea/km100/blob/master/md/magia.papi.varazslatok/sebgyogyitas.md
 - https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md
+
+Wiki oldalak
 - https://github.com/kaktusztea/km100/wiki/STUDY.gyogyitas.gyogyulas
 - https://github.com/kaktusztea/km100/wiki/STUDY.papimagia.eletero.gyogyitas
 
