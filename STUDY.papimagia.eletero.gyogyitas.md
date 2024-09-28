@@ -4,7 +4,7 @@
 
 ---
 ### Formulák
-- Sebgyógyítás (DONE)
+- [Sebgyógyítás](https://github.com/kaktusztea/km100/blob/master/md/magia.papi.varazslatok/sebgyogyitas.md) (DONE)
 - Regeneráció (harc közben 1 ÉP gyógyul)
 - Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
 - Betegségek gyógyítása / Méregsemlegesítés
