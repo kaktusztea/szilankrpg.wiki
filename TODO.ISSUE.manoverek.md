@@ -77,7 +77,7 @@ Adja magát a (rossz) megoldás: legyen változó +VÉ a célponton. Így viszon
 - Amin tényleg gondolkodni kell az az Ellenpróba dobás (milyen értékek számítsanak bele az MP-be). Lásd a lenti 6 modellt 🙂.
 
 ---
-## Ellenpróbához MP érték modellek
+## 🔆 Ellenpróbához MP számítás modellek
 
 El kellene dönteni, hogy az **általános harci tapasztalatba** mennyire számítson bele a HM és mennyire az adott Harcmodor szintje, esetleg alternatívaként az általa kapott harcérték bónuszok.
 
