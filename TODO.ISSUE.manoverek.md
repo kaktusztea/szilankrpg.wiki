@@ -2,13 +2,6 @@
 
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
-## Átsiklást különszedni
-
-- ne csak harcoló felek között átvágni, hanem pl. útunkat elálló őrök között is
-- Megakasztás támadások: +20-szal mennek?
-- Átsiklásnál több MP ellenpróba
-
----
 ## Túl magas Manőver Pont sok elköltött HM-nél
 
 A Manőver Ellenpróba fázisa valójában egy sima képzettségpróba volt eredetileg, mikor a `HM`-et még nem vettük bele:
