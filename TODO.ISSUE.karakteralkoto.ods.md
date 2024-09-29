@@ -1,8 +1,5 @@
 ## Karakteralkotó ODS file
 
-### BUG!
-- Misztikus - Speciális diszciplinák alatt rossz a Fok ellenőrzés!
-
 ### Improvement
 - Slan bónusz sor Harci Akrobatika bónusz alá
 - Varázslás KÉ mező Harcértékek fülre
