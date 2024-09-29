@@ -3,10 +3,6 @@
 ### Improvement
 - Slan bónusz sor Harci Akrobatika bónusz alá
 - Varázslás KÉ mező Harcértékek fülre
-- Manőver lista legördülőből
-  - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
-  - legördülőből: Képlet: RANGE függvény használata (max fok listához)
-  - Manőverek bónusza: automatikusan (fok x 2)? Vagy van, amelyik nem ad?
 - "Boncolás erre a fajra:"
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
