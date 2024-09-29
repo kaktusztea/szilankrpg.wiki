@@ -23,7 +23,7 @@ Amikor bejött az `(elköltött HM / 10)` rész mindkét oldalon, annak ezen a `
 
 Viszont ehelyett:
 
-Max HM/10 a 21.TSz-en:
+Max `HM/10` a 21.TSz-en:
 ```
 - Ügy:+2  →  (8 x21)/10 ~= 17 (!)
 - Ügy:+4  →  (10x21)/10  = 21 (!)
