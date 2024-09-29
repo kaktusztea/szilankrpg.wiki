@@ -3,7 +3,6 @@
 ### Improvement
 - Slan bónusz sor Harci Akrobatika bónusz alá
 - Varázslás KÉ mező Harcértékek fülre
-- Misztikus fortélyok legördülőbe (belső, külső síkok többszörösen)
 - Manőver lista legördülőből
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
   - legördülőből: Képlet: RANGE függvény használata (max fok listához)
