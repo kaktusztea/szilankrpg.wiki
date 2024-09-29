@@ -5,8 +5,8 @@
 ---
 ## [Manőver Bónusz (MBP) pont](https://github.com/kaktusztea/km100/blob/master/md/017_03_mbp.md)
 
-- Nem csak az alkalmazó, hanem a védekező fél is felhasználhat pontokat?
-- vagy csak a 2. alkalomnál, mikor tudja, hogy jön a próbálkozás?
+- Nem csak az alkalmazó, hanem a védekező fél is felhasználhat pontokat? Ha igen, mikor? 
+- vagy csak a 2. alkalomnál, mikor tudja, hogy jön a próbálkozás? Vagy akkor se?
 
 ---
 ## Túl magas Manőver Pont sok elköltött HM-nél
