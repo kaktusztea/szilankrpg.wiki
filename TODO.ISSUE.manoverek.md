@@ -108,7 +108,7 @@ Ebben benne van a TÉ alap, HM, harcmodor bónuszok, más nem.
 ### v6.
 `MP == (össz HM / 10)`
 
-De mi van, ha pl. 1.sintű Kardvívással akar Lefegyverezni...?
+De mi van, ha pl. 1.szintű Kardvívással akar Lefegyverezni...?
 
 1,2,3. képzettség szinten büntivel??
 
