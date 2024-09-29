@@ -15,10 +15,14 @@
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
+- HM/Szint kalkuláció: Márk módszerét bevezetni, ha végleges
+
+
+### Good to Have
 - Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
 - Sans betű kiirtása
-- HM/Szint kalkuláció: Márk módszerét bevezetni, ha végleges
+
 
 ### DEBUG
 
