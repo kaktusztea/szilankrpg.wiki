@@ -5,6 +5,11 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
+## Karakteralkotó bug
+
+[Misztikus - Speciális diszciplinák alatt rossz a Fok ellenőrzés!](TODO.ISSUE.karakteralkoto.ods#bug)
+
+---
 ## 076_tavharc_sotetben
 
 átdolgozni, frissíteni
