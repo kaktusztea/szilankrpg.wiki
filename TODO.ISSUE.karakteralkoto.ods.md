@@ -3,8 +3,6 @@
 ### Improvement
 - Slan bónusz sor Harci Akrobatika bónusz alá
 - Varázslás KÉ mező Harcértékek fülre
-- Szféra / Arkánum lista frissítése a Karakteralkotóban
-  - a Belső (?) Szféra nem is kell oda
 - Misztikus fortélyok legördülőbe (belső, külső síkok többszörösen)
 - Manőver lista legördülőből
   - Először a csoportosítást megbeszélni (belharcos, nem fejleszthető, fejleszthető)
