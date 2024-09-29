@@ -2,6 +2,13 @@
 
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
+---
+## [Manőver Bónusz (MBP) pont](https://github.com/kaktusztea/km100/blob/master/md/017_03_mbp.md)
+
+- Nem csak az alkalmazó, hanem a védekező fél is felhasználhat pontokat?
+- vagy csak a 2. alkalomnál, mikor tudja, hogy jön a próbálkozás?
+
+---
 ## Túl magas Manőver Pont sok elköltött HM-nél
 
 A Manőver Ellenpróba fázisa valójában egy sima képzettségpróba volt eredetileg, mikor a `HM`-et még nem vettük bele:
