@@ -2,7 +2,13 @@
 
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md)
 
+## Átsiklást különszedni
 
+- ne csak harcoló felek között átvágni, hanem pl. útunkat elálló őrök között is
+- Megakasztás támadások: +20-szal mennek?
+- Átsiklásnál több MP ellenpróba
+
+---
 ## Túl magas Manőver Pont sok elköltött HM-nél
 
 A Manőver Ellenpróba fázisa valójában egy sima képzettségpróba volt eredetileg, mikor a `HM`-et még nem vettük bele:
@@ -127,14 +133,6 @@ Mindegyikre vonatkozzon ez?? Ha igen, akkor kitenni a legelejére??
 ##  MFP költés
 
 Ha mindegyik Manőverre lehet pontot költeni, akkor mindegyikhez beírni a max fokot és annak a követelményét.
-
----
-## Átsiklást különszedni
-
-- ne csak harcoló felek között átvágni, hanem pl. útunkat elálló őrök között is
-- Megakasztás támadások: +20-szal mennek?
-- Átsiklásnál több MP ellenpróba
-- fegyverméret kategóriák számítsanak be!!
 
 ---
 ## Reform MP számításra
