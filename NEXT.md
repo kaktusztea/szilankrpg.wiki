@@ -5,11 +5,6 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
-## 076_tavharc_sotetben
-
-átdolgozni, frissíteni
-
----
 ## Archív lapokból ADR készítése
 
 Ez van már csak hátra
@@ -18,21 +13,23 @@ Ez van már csak hátra
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
+❗(Manőver ellenpróba MP számítás modellek)[TODO.ISSUE.manoverek#-ellenpr%C3%B3b%C3%A1hoz-mp-sz%C3%A1m%C3%ADt%C3%A1s-modellek]
+
 Átnézni őket, ami hiányos befejezni.
 
-Nyitott problémák: [TODO.ISSUE.manoverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
+Nyitott problémák: [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 
 A Manővereket az ingame segédletbe beírni.
 
 ---
-## km100 Márkkal jegyzetek
+## 076_tavharc_sotetben
 
-Feldolgozni.
+átdolgozni, frissíteni
 
 ---
 ## Új (Slan) harci képzettségek létrehozása
 
-Lásd: [Slan study](https://github.com/kaktusztea/km100/wiki/STUDY.slan#slan-chi-harc)
+Lásd: [Slan study](STUDY.slan#slan-chi-harc)
 - Chi harc: Aranyharang (slan iskola/arkánum)
 - Chi harc: Belső Idő (slan iskola/arkánum)
 - Chi harc: Kiáltás (slan iskola/arkánum)
@@ -66,13 +63,6 @@ Maradék hiányzó részt kidolgozni.
 ## Szöveggondozás
 
 Átolvasni a kész fejezeteket
-
----
-## Képzettség: következő 2
-
-- [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/fajdalomtures.md)
-- [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
-
 
 <br />
 <br />
