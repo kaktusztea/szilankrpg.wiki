@@ -1,8 +1,9 @@
 ## Karakteralkotó ODS file
 
 ### Improvement
-- Slan bónusz sor Harci Akrobatika bónusz alá
+
 - Varázslás KÉ mező Harcértékek fülre
+- Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
 - "Boncolás erre a fajra:"
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
