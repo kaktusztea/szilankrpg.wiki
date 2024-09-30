@@ -126,6 +126,8 @@ Legyen soft is? (-6)
 ---
 ## Táp kategóriák
 
+Kitenni ADR-be ezt és a korábbi verziót is (lásd pár sorral lejjebb) és azt behivatkozni itt.
+
 Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
 
 [Táp kategória oldal](https://github.com/kaktusztea/km100/wiki/STUDY.Fortelyok.Tap.kategoriai): a korábbi oldal. Az elvek megismerésére még mindig jó.
