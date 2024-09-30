@@ -34,9 +34,11 @@ Legalább `1` penge fegyverméret különbségnél:
 ---
 ## Statisztikák
 
-50 db Primer képzettség (Harci, Misztikus, Kiemelt)
-22 db Szekunder képzettség
-37 Általános fortély
-37 Harci fortély
-31 Szabad Háttér
-11 Faj Háttér
+⭕Elavult! Frissíteni⭕
+
+- 50 db Primer képzettség (Harci, Misztikus, Kiemelt)
+- 22 db Szekunder képzettség
+- 37 Általános fortély
+- 37 Harci fortély
+- 31 Szabad Háttér
+- 11 Faj Háttér
