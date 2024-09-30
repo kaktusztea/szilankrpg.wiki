@@ -25,7 +25,7 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 ---
 ## Mágia alapszabályok újraírása
 
-Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról.
+Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról. Leginkább az első pár bekezdés, a többi egész jó.
 
 https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 
