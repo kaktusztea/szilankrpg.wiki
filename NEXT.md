@@ -25,7 +25,9 @@ Lásd: [Slan study](STUDY.slan#slan-chi-harc)
 - Chi harc: Sárkány ébredése (slan iskola/arkánum)
 
 ---
-Harci taktikák: a táblázatban a nevek legyenek anchor linkek
+## [Harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md)
+
+A táblázatban a nevek legyenek anchor linkek. Nem néz ki hülyén?
 
 ---
 ## Belharci szituáció
