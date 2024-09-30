@@ -50,7 +50,7 @@ Mágiacsapdák
 
 |    -    | 9 m alatt | 9-20m | 21-40m | 40m felett |
 |:-------:|:---------:|:-----:|:------:|:----------:|
-| Tévedés |    1 m    | D4 m  |  D6 m  |    D8 m    |
+| Tévedés |    1 m    | k4 m  |  k6 m  |    k8 m    |
 
 ---
 ## Mágia lebomlása, "kopása"
