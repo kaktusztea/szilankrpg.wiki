@@ -1,7 +1,6 @@
 ## Tervezésnapló: Mágia modellek
-**2024-03**
 
-{Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
+Jó lenne megújítani, kalandosabbá, kiszámíthatatlanná, hangulatosabbá tenni a mágiát. Eltávolodni a pontköltéses modelltől.
 
 ---
 ## Megoldási modellek
