@@ -6,31 +6,32 @@
 ---
 ## Megoldási modellek
 
-- ✅{első modell}
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
-- ❌{második modell}
+- ✅MODELL-A
+  - Ezt választottuk, mert nem akartunk a Mana Ponttal szenvedni
+  - Jó, mert nem 1, max 2 varázslat ellövése, aztán a varázslónak annyi.
+  - Mágia ellenállás átütésére nem kell minden Manát ellőni.
+  - Rossz, mert a "sorozatlövés" kiküszöbölése és a mágikus fáradás még nem megoldott.
+- ❌MODELL-B
+  - Ismert modell, megszokott környezet előnyei és hátrányai
 
 <br />
 
 ---
-## ⚜️`MODELL-A`: {első modell címe}
+## ⚜️`MODELL-A`
 
-{példa, leírás}
+A mágia tradíciók sima Primer képzettségek. A Szférák/Arkánumok is Primer képzettségek.
 
-### 🌀Előny-hátrány
+- Mana pont nincs.
+- Formuláknak van
+  - Komplexitása
+  - Erőssége
 
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
+Mágikus akarat vs. Mágiaellenállás: [Átütés vs Aura](https://github.com/kaktusztea/km100/blob/master/md/094_aura_atutes_magiaellenallas.md)
 
 <br />
 
 ---
-## ⚜️`MODELL-B`: {második modell címe}
+## ⚜️`MODELL-B`
 
 ### Mágia alapok
 
@@ -123,17 +124,4 @@ Mindenesetre külön mozaik, amit hozzá kell fűzni a varázslathoz.
 - A mágiaiskolák képzettségpróbáinak célszáma ⭕X-el emelkedik.
 -  Meg kell határozni, hogy a varázslat manaigényének max mekkora részét lehessen külső forrásból fedezni
 
-### 🌀Előny-hátrány
-
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
-
 <br />
-
----
-## Megjegyzések
-
-{megjegyzéseket ide}
