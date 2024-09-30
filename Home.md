@@ -66,7 +66,7 @@ Ezzel kéne legközelebb foglalkozni.
     - [Dreina pap varázslatai](STUDY.papvarazslat.dreina)
     - [Ellana pap varázslatai](STUDY.papvarazslat.ellana)
     - [Krad pap varázslatai](STUDY.papvarazslat.krad)
-  - [Gyógyítás szféra](STUDY.papimagia.eletero.gyogyitas)
+  - [Életerő, Gyógyítás](STUDY.papimagia.eletero.gyogyitas)
 - [Magasmágia](STUDY.magiatradicio.magasmagia)
 - [Vulgármágia](STUDY.magiatradicio.vulgarmagia)
 - [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
