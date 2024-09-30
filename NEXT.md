@@ -16,11 +16,6 @@ Nyitott problémák: [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 A Manővereket az ingame segédletbe beírni.
 
 ---
-## 076_tavharc_sotetben
-
-átdolgozni, frissíteni
-
----
 ## Új (Slan) harci képzettségek létrehozása
 
 Lásd: [Slan study](STUDY.slan#slan-chi-harc)
