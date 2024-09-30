@@ -96,22 +96,12 @@ El kellene dönteni, hogy az **általános harci tapasztalatba** mennyire szám�
 `MP == Adott harcmodor szint + (HM/10)`
 
 ### v2.
-`MP == Adott harcmodor harcérték (TÉ)`
-
-Ebben benne van a TÉ alap, HM, harcmodor bónuszok, más nem.
-
-(de ha épp Kibontakoznék...? Akkor miért TÉ?)
-
-### v3.
-`MP == Adott harcmodor harcérték (TÉ) + VÉ alap (/10?)`
-
-### v4.
 `MP == (Adott harcmodor TÉ bónusz + Adott harcmodor VÉ bónusz + HM) / 10`
 
-### v5.
+### v3.
 `MP=(össz harcmodor szint + össz HM) / 10`
 
-### v6.
+### v4.
 `MP == (össz HM / 10)`
 
 De mi van, ha pl. 1.szintű Kardvívással akar Lefegyverezni...?
