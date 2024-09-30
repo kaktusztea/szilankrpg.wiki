@@ -1,8 +1,8 @@
-→ [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md)
+→ [Éles anyag: Mágia alapszabályok](https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md)
 
 ### Varázslások száma
 
-→ Az [Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/063_02_tamadasok_szama__akcio__mozgas.md) nagy része megvan, itt a bizonytalan részek kitárgyalását végezzük.
+→ Az [Éles anyag: Támadások száma mágiával](063_04_tamadasok_szama_magiaval.md) nagy része megvan, itt a bizonytalan részek kitárgyalását végezzük.
 
 Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
 - "Sebesség-bünti": +X   VAGY
