@@ -60,9 +60,7 @@ A heading egyel kijjebb lesz.
 Maradék hiányzó részt kidolgozni.
 
 ---
-## Szöveggondozás
 
-Átolvasni a kész fejezeteket
 
 <br />
 <br />
@@ -70,7 +68,10 @@ Maradék hiányzó részt kidolgozni.
 ---
 ---
 ## Hosszútávú terv
-- `0.` Karakteralkotás manual step-by-step
+
+- `00.` Szöveggondozás
+  - Átolvasni a kész fejezeteket
+- `01.` Karakteralkotás manual step-by-step
   - Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `1.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) kidolgozása egyenként
   - Követelmények (legyenek Tulajdonságok és enyhék)
