@@ -5,12 +5,6 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
-## Archív lapokból ADR készítése
-
-Ez van már csak hátra
-- [Mágia modellek](https://github.com/kaktusztea/km100/wiki/ADR.magia.modellek)
-
----
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 ❗[Manőver ellenpróba MP számítás modellek](TODO.ISSUE.manoverek#-ellenpr%C3%B3b%C3%A1hoz-mp-sz%C3%A1m%C3%ADt%C3%A1s-modellek) - kitalálni, melyik legyen
