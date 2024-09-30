@@ -189,7 +189,6 @@ A varázsló személyiségétől, aurájától függően mást és mást érezhe
 
 ---
 ## Ceremoniális mágiák
-`TODO_MÁGIA_#1.`
 
 Kidolgozni őket és több misztikumot, bizonytalanságot bele.
 
