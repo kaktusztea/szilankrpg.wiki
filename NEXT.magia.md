@@ -18,11 +18,6 @@ Wiki oldalak
 - https://github.com/kaktusztea/km100/wiki/STUDY.papimagia.eletero.gyogyitas
 
 ---
-## [Mágikus célzás](STUDY.magikus.celzas)
-
-Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
-
----
 ## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról. Leginkább az első pár bekezdés, a többi egész jó.
@@ -30,20 +25,26 @@ Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalr
 https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 
 ---
+## [Mágikus célzás](STUDY.magikus.celzas)
+
+Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
+
+---
+## Tradíciók egyedi jellemzői
+
+[link](STUDY.tradiciok.jellemzoi)
+
+---
+## Istenek jellemzői
+
+[link](https://github.com/kaktusztea/km100/wiki/STUDY.istenek.jellemzoi)
+
+---
 ## [Mágikus komponensek, összhangok](RAW.magia#m%C3%A1gikus-komponensek)
 
 Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??
-
-
----
-## Aurarejtés
-
-Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
-
-Vagy Fortély legyen az Aurafejlesztés képzettséghez?
-
 
 ---
 ## Pap varázslatok feldolgozása
@@ -81,22 +82,17 @@ Megcsinálni.
 - Mágiaiskolák dolgai
 - Általános mágia ötletek
 
-
----
-## Istenek jellemzői
-
-[link](https://github.com/kaktusztea/km100/wiki/STUDY.istenek.jellemzoi)
-
----
-## Tradíciók egyedi jellemzői
-
-[link](STUDY.tradiciok.jellemzoi)
-
-
 ---
 ## Metamágia formuláinak kidolgozása
 
 [link](STUDY.magia.metamagia)
+
+---
+## Aurarejtés
+
+Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
+
+Vagy Fortély legyen az Aurafejlesztés képzettséghez?
 
 ---
 ## TODO: Varázslatok
