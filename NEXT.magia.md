@@ -62,7 +62,7 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 ---
 ## Varázslások száma beír
 
-→ [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
+[Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
 ---
 ## STUDY oldal minden Szférának, Arkánumnak
@@ -96,7 +96,7 @@ Megcsinálni.
 ---
 ## Metamágia formuláinak kidolgozása
 
-→ [link](STUDY.magia.metamagia)
+[link](STUDY.magia.metamagia)
 
 ---
 ## TODO: Varázslatok
