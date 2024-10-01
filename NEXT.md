@@ -9,6 +9,8 @@
 
 ❗[Manőver ellenpróba MP számítás modellek](TODO.ISSUE.manoverek#-ellenpr%C3%B3b%C3%A1hoz-mp-sz%C3%A1m%C3%ADt%C3%A1s-modellek) - kitalálni, melyik legyen
 
+ADR: [Manőver modellek](TODO.ISSUE.manoverek) kimozgatása ADR doksiba.
+
 Átnézni őket, ami hiányos befejezni.
 
 Nyitott problémák: [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
