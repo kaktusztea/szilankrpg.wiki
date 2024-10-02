@@ -18,6 +18,11 @@ Nyitott problémák: [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 A Manővereket az ingame segédletbe beírni.
 
 ---
+## Belharci szituáció
+
+[probléma lista](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
+
+---
 ## Új (Slan) harci képzettségek létrehozása
 
 Lásd: [Slan study](STUDY.slan#slan-chi-harc)
@@ -30,11 +35,6 @@ Lásd: [Slan study](STUDY.slan#slan-chi-harc)
 ## [Harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md)
 
 A táblázatban a nevek legyenek anchor linkek. Nem néz ki hülyén?
-
----
-## Belharci szituáció
-
-[probléma lista](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
 
 ---
 ## Képzettség template átalakítása
