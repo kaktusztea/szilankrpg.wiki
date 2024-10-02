@@ -121,6 +121,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Slan](https://github.com/kaktusztea/km100/wiki/ADR.Slan)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
+- [VÉ csökkentés](TODO.ISSUE.harcrendszer)
 
 
 ---
