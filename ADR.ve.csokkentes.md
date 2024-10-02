@@ -17,9 +17,9 @@ Mennyivel, milyen kockával, módosítóval csökkentsen a támadó Védő Ért�
 ---
 ## ⚜️`MODELL-A`: Nagykocka / Kiskocka
 
-Az Előnyös helyzetű támadó k100 dobásának 2 kockájából a nagyobbik értékűvel csökkenti ellenfele Védő Értékét (`59 → 9`).
+Az **Előnyös** helyzetű támadó k100 dobásának 2 kockájából a nagyobbik értékűvel csökkenti ellenfele Védő Értékét (`59 → 9`).
 
-Az Hátrányos helyzetű támadó k100 dobásának 2 kockájából a kisebbik értékűvel csökkenti ellenfele Védő Értékét (`59 → 5`).
+Az **Hátrányos** helyzetű támadó k100 dobásának 2 kockájából a kisebbik értékűvel csökkenti ellenfele Védő Értékét (`59 → 5`).
 
 ### 🌀Előny-hátrány
 
