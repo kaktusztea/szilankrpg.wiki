@@ -257,7 +257,7 @@ Alkalmazható legyen Meglepetés szituációban?
 
 A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes sebzést a **Harcos elme** fortély?  Vagy csak akkor csökkentse, ha megvan a **Fárasztás** fortély is?
 
-- [Bónuszok?](https://github.com/kaktusztea/km100/blob/master/md/055_02_harci_taktikak.md#%C3%B6sszefoglal%C3%B3)
+- [Bónuszok?](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#%C3%B6sszefoglal%C3%B3)
   - ⭕VÉ csökkentésre: +2
   - Sebzés helyett: további +10VÉ csökkentés, saját VÉ is csökken 3-mal.⭕
 
