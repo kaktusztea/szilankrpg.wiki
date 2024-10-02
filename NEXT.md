@@ -23,7 +23,6 @@ A Manővereket az ingame segédletbe beírni.
 - [Harcos elme fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harcos_elme.md)
 - [Fárasztás fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/farasztas.md)
 - [Fárasztás taktika](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#f%C3%A1raszt%C3%A1s-taktika)
-- [Fárasztás taktika issues](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#f%C3%A1raszt%C3%A1s-taktika)
 
 ---
 ## Belharci szituáció
