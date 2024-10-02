@@ -34,9 +34,7 @@ A táblázatban a nevek legyenek anchor linkek. Nem néz ki hülyén?
 ---
 ## Belharci szituáció
 
-- [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
-- Kibontakozás/Átsiklás manőver át lett nevezve és a link is  más. Új link "Belharcból kibontakozás".
-- Belharcba kerülés link fix (encoded)
+[probléma lista](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
 
 ---
 ## Képzettség template átalakítása
