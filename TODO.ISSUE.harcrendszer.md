@@ -170,14 +170,10 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 ---
 ## 00-ás dobás
 
-- tuti találat is legyen? Vagy CSAK 3 SP?
-  - Beta megoldás: Szerintem legyen tuti találat.
+Ellenfél vért SFÉ nem számít. De mi van ezekkel?
+- Aranyharang
+- Elemi Erő aura (már be van írva, nem...?)
 
-- ellenfél vért SFÉ nem számít?
-	- Aranyharang?
-	- Elemi Erő aura? (már be van írva, nem...?)
-
-- támadó +5 SP bónuszt adhat sebzéséhez.
 
 ---
 ## Nem harci sebződések
