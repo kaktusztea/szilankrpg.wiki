@@ -31,10 +31,19 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 
 Alakzatharc fortélyhoz
 
+<br />
+
 ---
 ## Harci helyzetek
 
-Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://github.com/kaktusztea/km100/blob/master/md/055_01_harci_helyzetek.md).
+Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md).
+
+
+---
+## [Kijelölt testrészra támadás taktika](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s) vs [Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/blob/master/md/065_03_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s)
+
+Ezek ütik egymést. Kivasalni.
+
 
 ---
 ### Észrevétlen támadás
