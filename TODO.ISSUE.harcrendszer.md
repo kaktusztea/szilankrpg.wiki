@@ -46,24 +46,6 @@ Ezek ütik egymést. Kivasalni.
 
 
 ---
-### Észrevétlen támadás
-
-A többszörös túlütés hogy legyen?
-
----
-### Rávetődés hátulról
-
-- Követelmény: Meglepetés, vagy Észrevétlen támadás kell hozzá (Sikeres Lopakodás)
-- Megérzés (az áldozat jogosult rá):
-  - Észlelés + Érzékenység vs. Lopakodás/rejtőzés ✅
-- Ha sikeres a lopakodás, akkor mozgás-függő Ugrás próba?
-- Ha sikertelen, akkor vétés mértékétől függő módosítók?
-- ⭕Olyan, mint egy sikeres Manőver Előkészítés, ami után lehet dobni a Végrehajtást, azaz:
-  - ⭕Sima sikeres támadás +20 TÉ-vel. ⭕De az már túl könnyű! Mert a meglepetés is pluszt ad (+20 TÉ)!⭕
-
-- Mi a hatás? Ledönti a földre? A hátára mászik? Ezt tisztázni
-
----
 ### Harc félhomályban
 
 ⭕TODO
@@ -259,5 +241,23 @@ Alkalmazható legyen Meglepetés szituációban?
   - Mi legyen az Erőbónusszal? Hozzáadódjon? Egyéb bónuszok nem adódnak hozzá.
 - Visszafogott csapás / Harc az ellenfél elfogásáért
   - Bónuszt ad: [Harci anatómia fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)
-- Mögékerülés, Rávetődés, Nyakba ugrás hátulról
+- Mögékerülés, Rávetődés, Nyakba ugrás hátulról (lásd lejjebb)
+
+---
+### Észrevétlen támadás
+
+A többszörös túlütés hogy legyen?
+
+---
+### Rávetődés hátulról
+
+- Követelmény: Meglepetés, vagy Észrevétlen támadás kell hozzá (Sikeres Lopakodás)
+- Megérzés (az áldozat jogosult rá):
+  - Észlelés + Érzékenység vs. Lopakodás/rejtőzés ✅
+- Ha sikeres a lopakodás, akkor mozgás-függő Ugrás próba?
+- Ha sikertelen, akkor vétés mértékétől függő módosítók?
+- ⭕Olyan, mint egy sikeres Manőver Előkészítés, ami után lehet dobni a Végrehajtást, azaz:
+  - ⭕Sima sikeres támadás +20 TÉ-vel. ⭕De az már túl könnyű! Mert a meglepetés is pluszt ad (+20 TÉ)!⭕
+
+- Mi a hatás? Ledönti a földre? A hátára mászik? Ezt tisztázni
 
