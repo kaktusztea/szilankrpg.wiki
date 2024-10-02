@@ -250,12 +250,6 @@ Alkalmazható legyen Meglepetés szituációban?
 
 (Észrevétlen támadásnál nem alkalmazható)
 
----
-## Fárasztás taktika
-
-- A **Fárasztás** harci taktikánál ugye csökkenti a használóra érvényes sebzést a **Harcos elme** fortély?  Vagy csak akkor csökkentse, ha megvan a **Fárasztás** fortély is?
-
-- Ne csak nyert KÉ, de Előnyös helyzet is kelljen? (pengeméret különbség kisebb, mint 0,5 penge)
 
 ---
 ## Harci taktikák tisztázása
