@@ -5,6 +5,12 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
+## [Kijelölt testrészre támadás taktika vs Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s-taktika-vs-ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s-man%C5%91ver)
+
+Kivasalni.
+
+
+---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 ❗[Manőver ellenpróba MP számítás modellek](TODO.ISSUE.manoverek#-ellenpr%C3%B3b%C3%A1hoz-mp-sz%C3%A1m%C3%ADt%C3%A1s-modellek) - kitalálni, melyik legyen
@@ -59,8 +65,6 @@ A heading egyel kijjebb lesz.
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
-
----
 
 
 <br />
