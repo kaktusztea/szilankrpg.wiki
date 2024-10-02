@@ -1,6 +1,15 @@
 # TODO
 
 ---
+### Belharci szituáció
+
+- [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
+- Kibontakozás/Átsiklás manőver át lett nevezve és a link is  más. Új link "Belharcból kibontakozás".
+- Belharcba kerülés link fix (encoded)
+
+<br />
+
+---
 ## Közrefogás
 
 - Kidolgozni
@@ -167,13 +176,6 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
   - "A támadások leadása: sorban – felváltva! – mindenki leadja a támadásait, aztán, akinek marad, az leadja a 'maradékot'"
 - [Harci kör hány szegmens](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#harci-k%C3%B6r)
 - [Védő érték regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
-
----
-### Belharci szituáció
-
-Tisztázni a kérdéses részeket ([link](https://github.com/kaktusztea/km100/blob/master/md/065_02_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3))
-
-<br />
 
 ---
 ---
