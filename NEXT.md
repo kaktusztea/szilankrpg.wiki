@@ -34,7 +34,8 @@ Lásd: [Slan study](STUDY.slan#slan-chi-harc)
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md)
 
-A táblázatban a nevek legyenek anchor linkek. Nem néz ki hülyén?
+- A táblázatban a nevek legyenek anchor linkek. Nem néz ki hülyén?
+- [Kijelölt testrészra támadás taktika vs Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#kijel%C3%B6lt-testr%C3%A9szra-t%C3%A1mad%C3%A1s-taktika-vs-ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s-man%C5%91ver)
 
 ---
 ## Képzettség template átalakítása
