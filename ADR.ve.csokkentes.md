@@ -1,7 +1,7 @@
-## Tervezésnapló: VÉ csökkentés.
+## Tervezésnapló: VÉ csökkentés
 **2024-10-02**
 
-Mennyivel, milyen kockával, módosítóval csökkentsen a támadó Védő Értéket ellenfelén.
+Mennyivel, milyen kockával, módosítóval csökkentsen a támadó Védő Értéket ellenfelén?
 
 ---
 ## Megoldási modellek
