@@ -6,10 +6,11 @@ Mennyivel, milyen kockával, módosítóval csökkentsen a támadó Védő Ért�
 ---
 ## Megoldási modellek
 
-- ✅Előnyös: Nagykocka, Hátrányos: Kiskocka
+- ✅ Nagykocka / Kiskocka
   - Ezt választottuk, mert egyelőre bevált
   - Jó, mert kellően pörgőssé teszi a harcot
   - Rossz, mert több ellenfél talán túl gyorsan veri le a VÉ-t
+- ❌kiskocka+1 / kiskocka-1
 
 <br />
 
