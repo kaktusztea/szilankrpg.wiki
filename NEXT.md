@@ -5,6 +5,11 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
+## ADR: Manőverek(ADR.manoverek)
+
+Beformázni a tartalmát a template-be. Plusz a végleges modellt is beírni "MODELL-A"-ként.
+
+---
 ## [Kijelölt testrészre támadás taktika vs Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s-taktika-vs-ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s-man%C5%91ver)
 
 Kivasalni.
