@@ -5,7 +5,7 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
-## ADR: Manőverek(ADR.manoverek)
+## [ADR: Manőverek](ADR.manoverek)
 
 Beformázni a tartalmát a template-be. Plusz a végleges modellt is beírni "MODELL-A"-ként.
 
