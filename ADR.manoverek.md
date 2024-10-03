@@ -1,6 +1,8 @@
 ## Tervezésnapló: Manőverek
 **2024-10-03**
 
+⭕TODO: a legalul levő template-be betenni ezeket⭕
+
 ---
 ## Túl magas Manőver Pont sok elköltött HM-nél
 
