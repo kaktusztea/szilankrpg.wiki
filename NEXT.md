@@ -21,7 +21,7 @@ Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből
 
 ### 4. A Manővereket az ingame segédletbe
 
-Beírni.
+Beírni
 
 ---
 ## [Kijelölt testrészre támadás taktika vs Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s-taktika-vs-ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s-man%C5%91ver)
