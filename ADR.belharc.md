@@ -1,7 +1,7 @@
 ## Tervezésnapló: Belharc
 2024-01
 
-Hogy modellezzük a Belharc ismeretét? Milyen előnöket adjon?
+Hogy modellezzük a Belharc ismeretét? Milyen előnyöket adjon?
 
 ---
 ## Megoldási modellek
