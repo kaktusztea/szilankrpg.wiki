@@ -65,11 +65,9 @@ Ezek adnak pool pontot:
 - Ostromlövészet
 - Mágikus célzás
 
-
 ### 🌀Előny-hátrány
 
 - Jó, mert jobban részt vesz minden harci ismeret
-- Semleges, mert {érv-1}
 - Rossz, mert eléggé bonyolult, nagyon nehéz pontosan követni, ha pl. egy harci fortélyt növelek, akkor ez is növekszik.
 - Rossz, mert túl sok a külső változó
 - Rossz, mert:
