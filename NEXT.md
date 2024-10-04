@@ -7,12 +7,7 @@
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
-### 2. Gáncsolás manőver
-Gáncsolás manővert az Általános manőverek közé is betenni (linkkel). Nehézség más.
-
-Esetleg más néven (Buktatás?)
-
-### 3. Ez a kettőt átstruktúrálni
+### 1. Ez a kettőt átstruktúrálni
 - https://github.com/kaktusztea/km100/blob/master/md/065_01_manover_szabalyok.md
 - https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_vegbevitele.md
 
@@ -20,21 +15,21 @@ Esetleg más néven (Buktatás?)
 - innen átemelni Manőverek alá a Manőver Keretet és ide csak link rájuk
 - Manőver Alap - ezt is belinkelni ide
 
-### 4. Manőver Pont
+### 2. Manőver Pont
 
 Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből költeni.
 
-### 5. Manővereket átnézni
+### 3. Manővereket átnézni
 
 Ami hiányos befejezni.
 
-### 6. Nyitott problémák
+### 4. Nyitott problémák
 
 [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 
-### 7.
+### 5. A Manővereket az ingame segédletbe
 
-A Manővereket az ingame segédletbe beírni.
+Beírni.
 
 ---
 ## [Kijelölt testrészre támadás taktika vs Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s-taktika-vs-ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s-man%C5%91ver)
