@@ -7,11 +7,35 @@
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
+### 1. ADR
 [ADR: Manőverek](ADR.manoverek) - Beformázni a tartalmát a template-be. Plusz a végleges modellt is beírni "MODELL-A"-ként.
 
-Átnézni őket, ami hiányos befejezni.
+### 2. Gáncsolás manőver
+Gáncsolás manővert az Általános manőverek közé is betenni (linkkel). Nehézség más.
 
-Nyitott problémák: [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
+Esetleg más néven (Buktatás?)
+
+### 3. Ez a kettőt átstruktúrálni
+- https://github.com/kaktusztea/km100/blob/master/md/065_01_manover_szabalyok.md
+- https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_vegbevitele.md
+
+[Pontok fejezet](https://github.com/kaktusztea/km100/blob/master/md/017_00_pontok.md)
+- innen átemelni Manőverek alá a Manőver Keretet és ide csak link rájuk
+- Manőver Alap - ezt is belinkelni ide
+
+### 4. Manőver Pont
+
+Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből költeni.
+
+### 5. Manővereket átnézni
+
+Ami hiányos befejezni.
+
+### 6. Nyitott problémák
+
+[TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
+
+### 7.
 
 A Manővereket az ingame segédletbe beírni.
 
