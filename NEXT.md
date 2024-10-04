@@ -19,15 +19,11 @@
 
 Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből költeni.
 
-### 3. Manővereket átnézni
-
-Ami hiányos befejezni.
-
-### 4. Nyitott problémák
+### 3. Nyitott problémák
 
 [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 
-### 5. A Manővereket az ingame segédletbe
+### 4. A Manővereket az ingame segédletbe
 
 Beírni.
 
