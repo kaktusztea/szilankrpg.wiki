@@ -222,24 +222,6 @@ FONTOS: EZT NAGYON fontoljuk meg. Az elv a Nehézségek belövésénél ez volt:
 Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás, szinte lehetetlen szint. Nincs hova fokozni.
 
 ---
-## [HM javaslat - by Márk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#hm-n%C3%B6vel%C3%A9s-pool-alternat%C3%ADva-by-m%C3%A1rk)
-
-**Max HM pool == Nem távolsági Harcmodor pontok összege + Harci fortélyok fokainak összege (Mf is!!)  `x 3` 
-
-Így meg túl magas.
-
-A.) 3. szint feletti pontok számítsanak csak: realisztikusabb, jobban passzol a `3.szint` a `0` pont.
-
-B.) minden pont számítson: egyszerűbb sokkal
-
-Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
-- Eddigi max: 60 HM
-- Felvett: 25 HM
-- Márk HM max: 23
-
-Eléggé lekorlátoz. Egy ilyen közelharcos gyilkos specialista túl nagyot szívna így.
-
----
 ## [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 [Kultúrkörök lehetséges listája](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): Kidolgozni/befejezni
