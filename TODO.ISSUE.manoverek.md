@@ -15,6 +15,7 @@
 
 Összevonjuk őket?
 
+<br />
 ---
 
 ## Átnézni az összes Manővert a táblázatban
