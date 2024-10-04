@@ -46,9 +46,7 @@ Ne képlet legyen, hanem egy konkrét szám.
 ---
 ## ⚜️`MODELL-C`: Márk módszer
 
-`3.` képzettség szint feletti harcmodorok minden szintje: `+3 HM` pool 
-
-Bálint: szerintem legyen `(1:1) x 3`, nem kell a `3. szint` limit - egyszerűbb
+Minden `3.` harcmodor képzettség szint feletti szint: `+3 HM`-et ad a pool-ba.
 
 Minden harci fortély fok: `+3 HM` pool.
 
