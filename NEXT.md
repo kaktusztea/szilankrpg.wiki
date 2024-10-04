@@ -7,9 +7,6 @@
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
-### 1. ADR
-[ADR: Manőverek](ADR.manoverek) - Beformázni a tartalmát a template-be. Plusz a végleges modellt is beírni "MODELL-A"-ként.
-
 ### 2. Gáncsolás manőver
 Gáncsolás manővert az Általános manőverek közé is betenni (linkkel). Nehézség más.
 
