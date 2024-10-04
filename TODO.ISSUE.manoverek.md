@@ -11,17 +11,22 @@
 <br />
 
 ---
-## "Öklelés" és "Pajzzsal öklelés"
-
-Összevonjuk őket?
-
-<br />
-
----
 
 ## Átnézni az összes Manővert a táblázatban
 
-Ami piros, azt javítani/kidolgozni (követelményekkel)  
+Ami piros, azt javítani/kidolgozni (követelményekkel)
+
+### Általános Manőverek
+
+- Kiegészítő támadás
+- Lánccsapda
+- Öklelés: összevonni a "Pajzzsal öklelés"-sel?
+- Távoltartás
+
+### Belharcos manőverek
+
+- Kéztörés (SP?)
+- Lábtörés (SP?)
 
 <br />
 
@@ -31,6 +36,12 @@ Ami piros, azt javítani/kidolgozni (követelményekkel)
 Nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni az idokolt többi helyre is.
 
 <br />
+
+
+---
+## Lovas manőverek
+
+[link](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohatrol.md#lovas-man%C5%91verek)
 
 ---
 ## Állatok és Belharc
