@@ -8,24 +8,7 @@
 - Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson belőle pontokat? Ha igen, mikor? 
 - vagy csak a 2. alkalomnál, mikor tudja, hogy jön a próbálkozás? Vagy akkor se?
 
-
 <br />
-
----
-## Belharcos Manőverek
-
-Mindegyikre vonatkozzon ez?? Ha igen, akkor kitenni a legelejére??
-
-"Ellenfél minden **Belharc** foka után `+2`"
-
-
----
-## Minden manővernél meghatározni
-
-- A Végrehajtás követelményét
-- Ha fejleszthető a manőver, akkor az 1.fok, 2.fok... felvételének követelményét
-- Hatását
-
 
 ---
 
@@ -44,3 +27,8 @@ Nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni a
 ## "Öklelés" és "Pajzzsal öklelés"
 
 Összevonjuk őket?
+
+---
+## Állatok és Belharc
+
+Állatoknak általában van Belharcuk! KM dönt.
