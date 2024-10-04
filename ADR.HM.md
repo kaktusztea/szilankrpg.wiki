@@ -6,6 +6,8 @@ Hány Harcérték Módosítót (`HM`) lehessen felvenni szintenként?
 ---
 ## Megoldási modellek
 
+⭕Még nincs döntés.⭕
+
 - ✅{első modell}
   - Ezt választottuk, mert {érvek felsorolása}
   - Jó, mert {pozitív következmények felsorolása}
