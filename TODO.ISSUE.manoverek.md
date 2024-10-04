@@ -16,18 +16,21 @@
 Összevonjuk őket?
 
 <br />
+
 ---
 
 ## Átnézni az összes Manővert a táblázatban
 
 Ami piros, azt javítani/kidolgozni (követelményekkel)  
 
+<br />
 
 ---
 ## Ellenfél páncéljának hatása belharci Manőverekre
 
 Nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni az idokolt többi helyre is.
 
+<br />
 
 ---
 ## Állatok és Belharc
