@@ -7,23 +7,15 @@
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
-### 1. Ez a kettőt átstruktúrálni
-- https://github.com/kaktusztea/km100/blob/master/md/065_01_manover_szabalyok.md
-- https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_vegbevitele.md
-
-[Pontok fejezet](https://github.com/kaktusztea/km100/blob/master/md/017_00_pontok.md)
-- innen átemelni Manőverek alá a Manőver Keretet és ide csak link rájuk
-- Manőver Alap - ezt is belinkelni ide
-
-### 2. Manőver Pont
+### 1. Manőver Pont fogalmának megtartása?
 
 Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből költeni.
 
-### 3. Nyitott problémák
+### 2. Nyitott problémák
 
 [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 
-### 4. A Manővereket az ingame segédletbe
+### 3. A Manővereket az ingame segédletbe
 
 Beírni.
 
