@@ -2,12 +2,12 @@
 
 Végül merítettünk a MODELL-B-ből pár ötletet, de aztán Domvik arcainak megfelelő 1-1 varázslatot készítettünk (MODELL-A).
 
-### MODELL-A
+### MODELL-A ✅
 
 [Domvik pap varázslatai](https://github.com/kaktusztea/km100/blob/master/md/103_papi.varazslatok.md#domvik-pap-var%C3%A1zslatai)
 
 ---
-### MODELL-B
+### MODELL-B ❌
 
 Ez volt a Papok paplovagok kiegészítőben. 
 
