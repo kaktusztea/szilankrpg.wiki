@@ -11,7 +11,6 @@
 <br />
 
 ---
-
 ## Átnézni az összes Manővert a táblázatban
 
 Ami piros, azt javítani/kidolgozni (követelményekkel)
@@ -42,6 +41,8 @@ Nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni a
 ## Lovas manőverek
 
 [Kidolgozni](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohatrol.md#lovas-man%C5%91verek)
+
+<br />
 
 ---
 ## Állatok és Belharc
