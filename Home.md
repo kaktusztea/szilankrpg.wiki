@@ -116,7 +116,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
-- [Képzettségek: peszudo kategóriák](ADR.kepzettsegek_pszeudo.kategoriak) (képzettségek halmazolásához)
+- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - [Mágia modellek](ADR.magia.modellek)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
