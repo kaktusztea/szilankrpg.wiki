@@ -34,6 +34,8 @@ Ami piros, azt javítani/kidolgozni (követelményekkel)
 
 Nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni az idokolt többi helyre is.
 
+Lehet, hogy az összes Belharcos Manőverre lehetne alkalmazni.
+
 <br />
 
 
