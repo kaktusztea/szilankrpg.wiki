@@ -44,7 +44,7 @@ Ne képlet legyen, hanem egy konkrét szám.
 <br />
 
 ---
-## ⚜️`MODELL-C`: Márk módszer 1.
+## ⚜️`MODELL-C`: Márk módszer
 
 `3.` képzettség szint feletti harcmodorok minden szintje: `+3 HM` pool 
 
@@ -72,7 +72,8 @@ Ezek adnak pool pontot:
 
 - Jó, mert jobban részt vesz minden harci ismeret
 - Semleges, mert {érv-1}
-- Rossz, mert eléggé bonyolult, nagyon nehéz pontosan követni, ha pl. egy harci fortélyt növelek, akkor ez is növekszik
+- Rossz, mert eléggé bonyolult, nagyon nehéz pontosan követni, ha pl. egy harci fortélyt növelek, akkor ez is növekszik.
+- Rossz, mert túl sok a külső változó
 - Rossz, mert:
   - Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
   - Eddigi max: 60 HM
@@ -80,6 +81,18 @@ Ezek adnak pool pontot:
   - Márk HM max: 23
 
 <br />
+
+---
+## ⚜️`MODELL-D`: Márk módszer feat. Bálint
+
+Harcmodorok képzettség szint minden képzettség szintje 1:1 adjon: `+3 HM` pool-t.
+
+Minden harci fortély fok: `+3 HM` pool.
+
+### 🌀Előny-hátrány
+
+- Jó, mert egyszerűbb, mint MODELL-C, de mégis minden harci ismeret beszámít
+- Rossz, mert még mindig túl sok a külső változó
 
 ---
 ## Megjegyzések
