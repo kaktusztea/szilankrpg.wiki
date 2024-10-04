@@ -1,29 +1,5 @@
 # ISSUES
 
-## HM növelés pool alternatíva (by Márk)
-- Átírni doksiban
-- Karakteralkotót utánahúzni
-
-3.szint felett minden szint: +3 HM pool - szerintem legyen (1:1) x 3, nem kell a 3. szint limit - egyszerűbb
-
-Minden harci fortély fok: +3 HM pool.
-
-Ezek adnak pool pontot:
-- Közelharc
-- Kardvívás
-- Zúzás
-- Lándzsavívás
-
-## CM növelés pool alternatíva (by Márk)
-
-Ezek adnak pool pontot:
-- Hajítás
-- Íjászat
-- Lövészet
-- Ostromlövészet
-- Mágikus célzás
-
----
 ## Bevezető szöveg
 
 https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
