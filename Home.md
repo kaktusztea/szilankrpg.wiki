@@ -119,6 +119,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - [Mágia modellek](ADR.magia.modellek)
+- [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Slan](https://github.com/kaktusztea/km100/wiki/ADR.Slan)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
