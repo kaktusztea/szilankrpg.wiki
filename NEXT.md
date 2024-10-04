@@ -24,6 +24,12 @@ Beírni.
 
 Kivasalni.
 
+
+---
+## Harci helyzetek oldal
+
+A táblázatban levő sorrend eltér a kifejtős részben levő sorrendtől.
+
 ---
 ## Felvehető HM / szint
 
