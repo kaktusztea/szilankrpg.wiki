@@ -11,10 +11,15 @@
 <br />
 
 ---
+## "Öklelés" és "Pajzzsal öklelés"
+
+Összevonjuk őket?
+
+---
 
 ## Átnézni az összes Manővert a táblázatban
 
-- ami piros, azt javítani/kidolgozni (követelményekkel)  
+Ami piros, azt javítani/kidolgozni (követelményekkel)  
 
 
 ---
@@ -22,11 +27,6 @@
 
 Nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni az idokolt többi helyre is.
 
-
----
-## "Öklelés" és "Pajzzsal öklelés"
-
-Összevonjuk őket?
 
 ---
 ## Állatok és Belharc
