@@ -41,7 +41,7 @@ Nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni a
 ---
 ## Lovas manőverek
 
-[link](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohatrol.md#lovas-man%C5%91verek)
+[Kidolgozni](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohatrol.md#lovas-man%C5%91verek)
 
 ---
 ## Állatok és Belharc
