@@ -45,6 +45,11 @@ A Manővereket az ingame segédletbe beírni.
 Kivasalni.
 
 ---
+## Felvehető HM / szint
+
+Van 4 modell, ezek közül választani: [HM ADR](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+
+---
 ## Belharci szituáció
 
 [probléma lista](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
