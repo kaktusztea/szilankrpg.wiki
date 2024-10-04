@@ -115,6 +115,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Demonológia](ADR.demonologia)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
+- [Pap: Domvik Pap](ADR.domvik.pap)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
