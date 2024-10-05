@@ -28,6 +28,7 @@ Van mellette és ellene is. Az NJK ellenfelek mindig maxról indulnak, míg a j�
 - Belharcos manőverek: emberméret diff számítson (Erő diff?)
 - Terelés manőver: emberméret diff számítson (Erő diff?)
 
+<br />
 
 ---
 ## Ellenfél páncéljának hatása belharci Manőverekre
