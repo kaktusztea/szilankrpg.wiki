@@ -5,7 +5,7 @@
 ---
 ## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_pontok.md)
 
-Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson ezekből pontokat? Ha igen, mikor? 
+Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson ezekből pontokat? Ha igen, mikor? Jelenleg be van írva, hogy használhat ([Ellenpróba](https://github.com/kaktusztea/km100/blob/master/md/065_04_manover_vegbevitele.md#ellenpr%C3%B3ba-e)).
 
 Van mellette és ellene is.
 
