@@ -1,7 +1,7 @@
 ## Tervezésnapló: Manőverek dobása
 **2024-10-03**
 
-Probléma: túl magas a Manőver Pont, ha egy karakter kimaxolja az elköltött HM-jeit (MODELL-B szerint).
+Probléma: túl magas a Manőver Alap, ha egy karakter kimaxolja az elköltött HM-jeit (MODELL-B szerint).
 
 ### Általános gondolatok a Manőverekről
 
