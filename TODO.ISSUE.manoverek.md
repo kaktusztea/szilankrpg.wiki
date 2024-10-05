@@ -9,6 +9,15 @@ Lánccsapda: egyszerűsíteni
 
 <br />
 
+
+---
+## Belharcos manővereknél módosítók
+
+- Emberméret különbségek diff számítson (Erő diff?)
+- Ellenfél páncéljának hatása nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni az idokolt többi helyre is. Lehet, hogy az összes Belharcos Manőverre lehetne alkalmazni.
+
+<br />
+
 ---
 ## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_pontok.md) - Ki használhasson MP-ot?
 
@@ -21,15 +30,6 @@ Van mellette és ellene is. Az NJK ellenfelek mindig maxról indulnak, míg a j�
 - c.) de mondhatjuk, hogy ezt besöpörhetjük az "Általános harci tapasztalat" alá és így használhat pontot bármikor.
 
 <br />
-
----
-## Belharcos manővereknél módosítók
-
-- Emberméret különbségek diff számítson (Erő diff?)
-- Ellenfél páncéljának hatása nehezítsen. Pár helyen már be van írva (Kéztörés, Nyaktörés), betenni az idokolt többi helyre is. Lehet, hogy az összes Belharcos Manőverre lehetne alkalmazni.
-
-<br />
-
 
 ---
 ## Lovas manőverek
