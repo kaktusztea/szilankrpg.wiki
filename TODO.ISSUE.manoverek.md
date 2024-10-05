@@ -6,6 +6,7 @@
 ## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_pontok.md)
 
 Ne fixen `3`-mal osszunk, hanem TSz-szel. Így nem száll el a számuk. Nem túl kevés ez így?
+
 ```
 MP == (Harcmodor képzettség-szintek össszege ) / TSz
 ``
