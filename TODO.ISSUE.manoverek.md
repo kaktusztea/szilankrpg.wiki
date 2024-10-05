@@ -16,11 +16,7 @@ Van mellette és ellene is. Az NJK ellenfelek mindig maxról indulnak, míg a j�
 <br />
 
 ---
-## Átnézni az összes Manővert a táblázatban
-
-Ami piros, azt javítani/kidolgozni (követelményekkel)
-
-### Általános Manőverek
+## Félkész manőverek
 
 - Lánccsapda
 - Távoltartás
