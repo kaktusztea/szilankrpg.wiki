@@ -11,16 +11,12 @@
 
 Van mellette és ellene is. Mondjuk akkor lehetne csak használni, ha már felismeri, hogy mit alkalmaznak ellene. De mondhatjuk, hogy ezt besöpörhetjük az "Általános harci tapasztalat" alá és így használhat pontot.
 
-### 2. Manőver Pont fogalmának megtartása?
 
-- a.) Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből költeni.
-- b.) Manőver Keret helyett legyen Manőver Pont (MP)?
-
-### 3. Nyitott problémák
+### 2. Nyitott problémák
 
 [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 
-### 4. A Manővereket az ingame segédletbe
+### 3. A Manővereket az ingame segédletbe
 
 Beírni
 
