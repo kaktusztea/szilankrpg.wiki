@@ -3,10 +3,15 @@
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 ---
-## [Manőver Keret](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_keret.md)
+## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_keret.md)
 
-- Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson belőle pontokat? Ha igen, mikor? 
-- vagy csak a 2. alkalomnál, mikor tudja, hogy jön a próbálkozás? Vagy akkor se?
+Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson ezekből pontokat? Ha igen, mikor? 
+
+Van mellette és ellene is.
+
+- csak a 2. alkalomnál használhasson, mikor tudja, hogy jön a próbálkozás? Vagy akkor se?
+- vagy csak ha már felismeri, hogy mit alkalmaznak ellene
+- de mondhatjuk, hogy ezt besöpörhetjük az "Általános harci tapasztalat" alá és így használhat pontot bármikor.
 
 <br />
 
