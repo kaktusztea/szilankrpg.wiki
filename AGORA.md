@@ -77,7 +77,7 @@ Most 2 fokú. Legyen 1?
 - A Harcrendszer sem mondható el, hogy "40% tudás, 60% szerencse", mert nem 1 támadásra kell nézni, hanem mint folyamat.
   - több támadás egy körben: magasabb szinten több van - így a VÉ csökkentés erősebb
   - előnyös/hátrányos helyzet: különböző VÉ csökkentés
-  - manővereknél nagyon erős a biztos tudás (Harcmodor szintje)
+  - manővereknél erős a biztos tudás (`HM/10`)
   - ha bazi magas szintű vagyok, lazán megengedhetem magamnak a max Támadó Taktikát, mert magas a Védő Értékem is. Így nagyon lecsökken a véletlen mértéke.
 
 - Old style:
