@@ -25,11 +25,6 @@ Ami piros, azt javítani/kidolgozni (követelményekkel)
 - Lánccsapda
 - Távoltartás
 
-### Belharcos manőverek
-
-- Kéztörés (SP?)
-- Lábtörés (SP?)
-
 <br />
 
 ---
