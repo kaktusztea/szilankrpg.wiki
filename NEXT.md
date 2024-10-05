@@ -7,16 +7,11 @@
 ---
 ## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
-### 1. Ellenfél is használhasson Manőver Pontokat?
-
-Van mellette és ellene is. Mondjuk akkor lehetne csak használni, ha már felismeri, hogy mit alkalmaznak ellene. De mondhatjuk, hogy ezt besöpörhetjük az "Általános harci tapasztalat" alá és így használhat pontot.
-
-
-### 2. Nyitott problémák
+### 1. Nyitott problémák
 
 [TODO.ISSUE.manoverek](TODO.ISSUE.manoverek)
 
-### 3. A Manővereket az ingame segédletbe
+### 2. A Manővereket az ingame segédletbe
 
 Beírni
 
