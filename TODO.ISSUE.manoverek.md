@@ -22,7 +22,6 @@ Ami piros, azt javítani/kidolgozni (követelményekkel)
 
 ### Általános Manőverek
 
-- Kiegészítő támadás
 - Lánccsapda
 - Öklelés: összevonni a "Pajzzsal öklelés"-sel?
 - Távoltartás
