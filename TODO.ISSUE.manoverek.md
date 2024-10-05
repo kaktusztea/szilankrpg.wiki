@@ -7,7 +7,8 @@
 
 ### Számítás alternatív ötlet
 
-Ne fixen `3`-mal osszunk, hanem TSz-szel. Így nem száll el a számuk. Nem túl kevés ez így?
+Ne fixen `3`-mal osszunk, hanem TSz-szel. Így nem száll el a számuk. Így maximum számuk 4 lehet.
+Nem túl kevés ez így?
 
 ```
 MP == (Harcmodor képzettség-szintek össszege ) / TSz
