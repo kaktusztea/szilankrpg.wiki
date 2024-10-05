@@ -3,18 +3,7 @@
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 ---
-## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_pontok.md)
-
-### Számítás alternatív ötlet
-
-Ne fixen `3`-mal osszunk, hanem TSz-szel. Így nem száll el a számuk. Így maximum számuk 4 lehet.
-Nem túl kevés ez így?
-
-```
-MP == (Harcmodor képzettség-szintek össszege ) / TSz
-```
-
-### Ki használhasson MP-ot?
+## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_pontok.md) - Ki használhasson MP-ot?
 
 Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson ezekből pontokat? Ha igen, mikor? Jelenleg be van írva, hogy használhat ([Ellenpróba](https://github.com/kaktusztea/km100/blob/master/md/065_04_manover_vegbevitele.md#ellenpr%C3%B3ba-e)).
 
