@@ -9,20 +9,6 @@ Lánccsapda: egyszerűsíteni
 
 <br />
 
-
----
-## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_pontok.md) - ki használhasson?
-
-Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson ezekből pontokat? Ha igen, mikor? Jelenleg be van írva, hogy használhat ([Ellenpróba](https://github.com/kaktusztea/km100/blob/master/md/065_04_manover_vegbevitele.md#ellenpr%C3%B3ba-e)).
-
-Van mellette és ellene is. Az NJK ellenfelek mindig maxról indulnak, míg a játékos karakterek folyamatosan használják fel. Így az ellenfelek az első ellenük irányuló Manőverek ellen is mindig be tudnak vetni MP-t.
-
-- a.) csak a 2. alkalomnál használhasson, mikor tudja, hogy jön a próbálkozás? Vagy akkor se?
-- b.) vagy csak ha már felismeri, hogy mit alkalmaznak ellene
-- c.) de mondhatjuk, hogy ezt besöpörhetjük az "Általános harci tapasztalat" alá és így használhat pontot bármikor.
-
-<br />
-
 ---
 ## Lovas manőverek
 
