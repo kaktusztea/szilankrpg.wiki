@@ -2,6 +2,12 @@
 
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
+---
+## Manővereket az ingame segédletbe
+
+Beírni. Formázást kitalálni, nem tudom, hogy lehet ne táblázatosítani. Lehet, hogy nem is kell.
+
+---
 ## Lovas manőverek
 
 [Kidolgozni](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohatrol.md#lovas-man%C5%91verek)
