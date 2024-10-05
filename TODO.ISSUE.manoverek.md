@@ -3,7 +3,7 @@
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 ---
-## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_keret.md)
+## [Manőver Pontok](https://github.com/kaktusztea/km100/blob/master/md/065_02_manover_pontok.md)
 
 Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson ezekből pontokat? Ha igen, mikor? 
 
