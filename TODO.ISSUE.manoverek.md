@@ -9,9 +9,9 @@ Nem csak az alkalmazó, hanem a védekező fél is felhasználhasson ezekből po
 
 Van mellette és ellene is.
 
-- csak a 2. alkalomnál használhasson, mikor tudja, hogy jön a próbálkozás? Vagy akkor se?
-- vagy csak ha már felismeri, hogy mit alkalmaznak ellene
-- de mondhatjuk, hogy ezt besöpörhetjük az "Általános harci tapasztalat" alá és így használhat pontot bármikor.
+- a.) csak a 2. alkalomnál használhasson, mikor tudja, hogy jön a próbálkozás? Vagy akkor se?
+- b.) vagy csak ha már felismeri, hogy mit alkalmaznak ellene
+- c.) de mondhatjuk, hogy ezt besöpörhetjük az "Általános harci tapasztalat" alá és így használhat pontot bármikor.
 
 <br />
 
