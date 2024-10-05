@@ -5,8 +5,7 @@
 ---
 ## Félkész manőverek
 
-- Lánccsapda
-- Távoltartás
+Lánccsapda: egyszerűsíteni
 
 <br />
 
