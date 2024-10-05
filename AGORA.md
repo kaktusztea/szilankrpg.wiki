@@ -199,19 +199,6 @@ Kapcsolatuk, határvonal köztük.
 Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek. Nem biztos h ez jó.
 
 ---
-## [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_05_manoverek.md) csoportjai
-
-Jelenleg vannak
-- Általános
-- Belharcos
-
-Erő különbség
-- Belharcos manőverek: emberméret diff számítson (Erő diff?)
-- Terelés manőver: emberméret diff számítson (Erő diff?)
-
-[TODO/ISSUE Manőverek](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.manoverek)
-
----
 ## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
 
 21 fölé is tenni próbát??
