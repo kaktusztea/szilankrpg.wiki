@@ -13,7 +13,8 @@ Van mellette és ellene is. Mondjuk akkor lehetne csak használni, ha már felis
 
 ### 2. Manőver Pont fogalmának megtartása?
 
-Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből költeni.
+- a.) Megtartani, vagy kiiratni és inkább így hivatkozni rá: "Manőver Keret"-ből költeni.
+- b.) Manőver Keret helyett legyen Manőver Pont (MP)?
 
 ### 3. Nyitott problémák
 
