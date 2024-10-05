@@ -87,14 +87,14 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 
 ---
-##  Gyors kezdeményezés  (harci)
+## 8️⃣ Gyors kezdeményezés  (harci)
 1. fok követelmény: +2 gyors vagy +2 int.
 2. fok követelmény: +2 gyors ÉS +2 int
 - 2 fokú: +4, +8 KÉ
 🔺Szerintem ez túl táp.
 
 ---
-## 8️⃣ Max HM
+## 9️⃣ Max HM
 
 Max Harcos (21 TSz, Handzsár, max Harci Akrobatika)
 
@@ -122,12 +122,12 @@ VÉ 305+15 = 320
 [link](https://github.com/kaktusztea/km100/wiki/AGORA#hm-javaslat---by-m%C3%A1rk)
 
 ---
-## 9️⃣ Legyen egyáltalán Mágia Komplexitás?
+## 🔟 Legyen egyáltalán Mágia Komplexitás?
 
 ??
 
 ---
-## 🔟 Mentálfonál kialakítása fortély
+## 1️⃣1️⃣ Mentálfonál kialakítása fortély
 
 A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie
 
@@ -137,7 +137,7 @@ Bálint: több fokú legyen
 - 3. fok: egyszer látott személy, akivel már volt telepátia kapcsolat
 
 ---
-## 1️⃣1️⃣ Varázslók hatótávja
+## 1️⃣2️⃣ Varázslók hatótávja
 
 `Aurafejlesztés képzettség x3 méter`
 
