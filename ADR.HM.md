@@ -6,7 +6,7 @@ Hány Harcérték Módosítót (`HM`) lehessen felvenni szintenként?
 ---
 ## Megoldási modellek
 
-⭕Még nincs döntés.⭕
+⭕Még nincs döntés.⭕ Én jelenleg arra hajlok, hogy maradnék a `MODELL-A`-nál.
 
 - ✅{első modell}
   - Ezt választottuk, mert {érvek felsorolása}
