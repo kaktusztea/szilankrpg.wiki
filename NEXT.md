@@ -12,7 +12,7 @@ Kivasalni.
 
 
 ---
-## Harci helyzetek oldal
+## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) oldal
 
 A táblázatban levő sorrend eltér a kifejtős részben levő sorrendtől.
 
