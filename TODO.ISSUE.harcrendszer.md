@@ -186,7 +186,8 @@ Zuhanásnál az Akrobatika képzettség csökkentse a sebzést.
 
 ---
 ## Példák sebzésre
-- [Egy harmadik, páncélos példa (páncéldobással!)](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
+
+[Egy harmadik, páncélos példa (páncéldobással!)](https://github.com/kaktusztea/km100/blob/master/md/063_08_peldaharc.md)
 
 ---
 ## Támadó taktika
