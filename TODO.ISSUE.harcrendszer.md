@@ -3,7 +3,7 @@
 ---
 ### Belharci szituáció
 
-- [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#belharc-belharci-szitu%C3%A1ci%C3%B3)
+- [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#belharci-szitu%C3%A1ci%C3%B3)
 - Kibontakozás/Átsiklás manőver át lett nevezve és a link is  más. Új link "Belharcból kibontakozás".
 - Belharcba kerülés link fix (encoded)
 - [Belharcos harcértékek a Karakteralkotóba](TODO.ISSUE.karakteralkoto.ods)
