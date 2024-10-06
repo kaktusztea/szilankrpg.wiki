@@ -61,8 +61,8 @@ Ezek ütik egymést. Kivasalni.
 ---
 ### Megrendült
 
-- [Milyen értékek legyenek?](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#megrend%C3%BClt)
- - Az oldal tetején levő táblázatban ott van
+- [Milyen értékek legyenek?](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#k%C3%A1bult--b%C3%B3dult--megrend%C3%BClt)
+- Az oldal tetején levő táblázatban ott van
 
 
 ---
