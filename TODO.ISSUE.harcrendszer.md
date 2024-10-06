@@ -48,20 +48,20 @@ Ezek ütik egymést. Kivasalni.
 
 ⭕TODO
 
-- [link](https://github.com/kaktusztea/km100/blob/master/md/055_01_02_harci_helyzetek.md)
+- [link](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#harc-f%C3%A9lhom%C3%A1lyban)
 
 ---
 ### A védekező takarásban
 
 ⭕TODO
 
-- [link](https://github.com/kaktusztea/km100/blob/master/md/055_01_02_harci_helyzetek.md)
+- [link](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#a-v%C3%A9dekez%C5%91-takar%C3%A1sban)
 
 
 ---
 ### Megrendült
 
-- [Milyen értékek legyenek?](https://github.com/kaktusztea/km100/blob/master/md/055_01_02_harci_helyzetek.md#megrend%C3%BClt)
+- [Milyen értékek legyenek?](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#megrend%C3%BClt)
  - Az oldal tetején levő táblázatban ott van
 
 
