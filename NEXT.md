@@ -81,6 +81,6 @@ Maradék hiányzó részt kidolgozni.
   - [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása: már csak a lovas fegyverek vannak hátra
   - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése, [Pajzsok](STUDY.pajzsok.pajzshasznalat) értékeinek véglegesítése
 - `4` Mágia
-  - [Mágiarendszer szférák, iskolák (arkánumok)](STUDY.magia.szferak.iskolak) véglegesítése
-  - Mágia célzás, kezdeményezés, Rizikó-dobás véglegesítése
+  - [Mágia célzás](https://github.com/kaktusztea/km100/wiki/STUDY.magikus.celzas)
+  - Mágia kezdeményezés, Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
