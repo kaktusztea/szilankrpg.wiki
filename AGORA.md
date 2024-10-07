@@ -261,33 +261,7 @@ Az egyes halmazokra:formulákra táblázat: melyik mágia tradíció milyen Erő
 ---
 ## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md)
 
-[TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A9regkever%C3%A9s)
-
-### Ellenméreg készítése
-
-Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
-
-A célszám == a méreg szintjével és ennyi?
-
-### Hosszabb elkészítés bónuszai
-
-Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy 30-as nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható és úgy már nagyobb az esély, hogy sikerül.
-- Mennyi legyen a max?
-- Mi akardályozza meg a JK-t, hogy "kalandon kívül", előtörténetbe ágyazza ezt az időtartamot?
-
-### Mérgek hatása
-
-- Másodlagos hatás: A mérgeknek lehet ún. **Másodlagos hatása**, amely a sikeres próba esetén következik be. Ennek hatása legfeljebb a rendes hatásnál 1-el ⭕(2-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕)). Mi legyen az alap?
-- Hatás időtartama: ??
-- Fájdalom mértéke (a fájdalmat okozó mérgeknél): ??
-
-### "Alvás": melyik "Hatás" kategóriába tartozzon?
-
-Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint pl. bódulatot...?
-
-### [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
-
-Jók az értékek a táblázatban?
+[TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.meregrendszer)
 
 ---
 ## Zuhanás, megégés, zúzódásból adódó sebesülések
