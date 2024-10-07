@@ -61,26 +61,26 @@ Maradék hiányzó részt kidolgozni.
 ---
 ## Hosszútávú terv
 
-- `00.` Szöveggondozás
+- `1.` Szöveggondozás
   - Átolvasni a kész fejezeteket
-- `01.` Karakteralkotás manual step-by-step
+- `2.` Karakteralkotás manual step-by-step
   - Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `1.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) kidolgozása egyenként
+- `3.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) kidolgozása egyenként
   - Követelmények (legyenek Tulajdonságok és enyhék)
   - Biztos tudás
   - Próbák
   - Szabad hátterek (mint kiterjesztés)
   - Fortélyok (mint kiterjesztés és mint bónusz)
-- `2.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
+- `4.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
   - [STUDY: Fortélyok táp-kategóriái](STUDY.Fortelyok.Tap.kategoriai) meghatározása
   - [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
-- `3.` Harcrendszer
+- `5.` Harcrendszer
   - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
   - ✅ [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md) befejezése
   - [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md) hiányzó értékeinek kidolgozása: már csak a lovas fegyverek vannak hátra
   - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése, [Pajzsok](STUDY.pajzsok.pajzshasznalat) értékeinek véglegesítése
-- `4` Mágia
+- `6` Mágia
   - [Mágia célzás](https://github.com/kaktusztea/km100/wiki/STUDY.magikus.celzas)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
