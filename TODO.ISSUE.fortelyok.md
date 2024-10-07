@@ -64,7 +64,7 @@ Kaland tapasztalat: Nagyon táp!🔴
 Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára.
 
 ---
-## Forgószél támadás
+## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md)
 
 NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 - max annyi ellenfélre lehessen egy csapással támadni, mint a karakter akt. tám/kör értéke
@@ -74,18 +74,18 @@ NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 ---
 ## Harcos elme
 
-- A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
-- "1 ponttal mérsékeli a sebesülés hatására elszenvedett TÉ csökkenést" - ez elég táp, meghagyjuk?
+A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
+
 
 ---
 ## Lövés reflexből
 
-Nem túl táp -e 1. fokúnak?
+Nem túl táp -e 1 fokúnak?
 
 ---
 ## Harci akrobatika
 
-Harci akrobatika mehessen szálfegyverrel is?
+Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
 
 ---
 
@@ -97,7 +97,7 @@ Megmaradjon?
 
 ## Földharc
 
-Legyen külön (fortély)? (Iván)
+Foglaljuk bele a Belharcba. Beírni.
 
 
 ---
