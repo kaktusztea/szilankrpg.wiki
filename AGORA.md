@@ -244,7 +244,6 @@ Ugyanaz? Jelenleg mindkettő van.
 Maradék hiányzó részt kidolgozni.
 
 
-
 ---
 ## Szimpatikus mágia hova menjen?
 
@@ -261,7 +260,7 @@ Az egyes halmazokra:formulákra táblázat: melyik mágia tradíció milyen Erő
 ---
 ## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md)
 
-[TODO/ISSUE link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.meregrendszer)
+[Nyitott problémák - TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.meregrendszer)
 
 ---
 ## Zuhanás, megégés, zúzódásból adódó sebesülések
