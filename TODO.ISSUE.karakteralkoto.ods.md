@@ -15,8 +15,7 @@
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
-- HM/Szint kalkuláció: Márk módszerét bevezetni, ha végleges
-
+- HM/Szint kalkuláció: ha változik, frissíteni ([ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM))
 
 ### Good to Have
 - Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
