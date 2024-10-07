@@ -1,38 +1,16 @@
 # TODO
 
----
-## 1 Képzettségtípus
-
-Szűnjön meg az Átfogó, Átlagos halmaz, legyen 1 típusú képzettség csak - az eddigi Átfogó KP táblázatát használjuk
-
-Maradna:
-- "KP": bármire költhetsz belőle
-- "Szekunder KP": csak szekunder képzettségre és nem-harci/nem-misztikus fortélyra költheted
-
-Érvek:
-- Primer/Szekunder KP-k külön vannak kezelve, így a javadalmazásukat is külön menedzselhetjük. A legtöbb Átlagos eddig Szekunder is volt, "hozzáemeljük" a KP javadalmazást az Átfogó igényhez. 
-- a "gyenge" képzettségeket Szabad Háttérbe, vagy Fortélyokba tudtuk kiszervezni, ezzel nem csak a Könnyű/Spec képzettségek szűntek meg, hanem az Átlagos képzettségek is "erősödtek", közelebb kerültek az Átfogókhoz
-- egy-egy nagyon erős képzettségek tudunk "gyengíteni", ha több Szabad-Hátteret rendelünk hozzá (ezzel csak csínján, ne "csontozzuk ki" azért őket).
-- a Szekunder-Átfogó és Primer-Átlagos képzettségekből elég kevés van (kb.13%-a az össze képzettségnek), ennyinél már megéri egyszerűsíteni
-- egyszerűbb karakteralkotás
-
-Csináltam egy karakteralkotót, amit szinkronban tartok a "main" verzióval, csak a képzettségek 2 halmazban vannak 4 helyett és más a KP javadalmazás.
-
-Karakteralkotó verziók:
-- [Karakteralkotó v8.3.3 beta - HAGYOMÁNYOS](https://github.com/kaktusztea/km100/raw/master/segedlet/karakteralkoto_v8.3.3beta.ods?raw=true)
-  - KP Alap: `150`, KP/Szint: `100`, Szekunder KP/Szint: `40`
-- [Karakteralkotó v8.3.3 beta - 1K](https://github.com/kaktusztea/km100/raw/master/work/karakteralkoto_v8.3.3__1K.ods?raw=true)
-  - Main: KP Alap: `150`/`200`, KP/Szint: `110`, Szekunder KP/Szint: `50`   (Szekunder/Primer KP: 45%. A sz/p képzettség darab száma is 44%)
-  - Tartalék: KP Alap: `150`/`200`, KP/Szint: `110`/`120`, Szekunder KP/Szint: `50`  - még nem véglegesek az értékek, azért van "/" jel.
-
-JK tesztkarakterek
-- [link](https://github.com/kaktusztea/km100/tree/master/work/teszt_karakterek/2024-05-12_egytipusu_kepzettsegek)
-- NEM azonos a KP javadalmazásuk, még megy a kísérletezés! "Data" fülön lehet hangolni.`K7, K8, K9`mezőkön.
-
----
 ## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
+
+---
+
+## Képzettségpróba
+
+Számítson, hogy mennyivel lett meg?
+
+Számítson, ha biztos tudásból van meg?
 
 ---
 ## Egyensúlyozás, kötéltánc
@@ -44,7 +22,7 @@ Kidolgozni őket.
 ---
 ##  Képzettség szint bónuszok fixen
 
-9, 12, 15 szinteken jöjjenek. Beírni. 
+`9, 12, 15` szinteken jöjjenek. Beírni. 
 
 ---
 ## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
@@ -57,10 +35,6 @@ Kidolgozni őket.
 
 → [Márk játszótere itt](STUDY.osi.nyelv.ismerete)
 
-
----
----
-# ISSUE
 
 ---
 ## Méregkeverés
@@ -79,13 +53,6 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát egy 29-es (ma
   - Mérgezés gyógyításához
   - Mérgezés felismeréséhez
 
----
-
-## Képzettségpróba
-
-Számítson, hogy mennyivel lett meg?
-
-Számítson, ha biztos tudásból van meg?
 
 ---
 ## Nyelvismeretekre nincs felső korlát
