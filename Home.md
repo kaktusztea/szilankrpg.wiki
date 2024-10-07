@@ -39,7 +39,7 @@ Ezzel kéne legközelebb foglalkozni.
 <br/>
 
 ### STUDY - Mágiarendszer
-- [Mágia - NEXT](NEXT.magia)
+- [Mágia NEXT](NEXT.magia)
 - [RAW mágia ötletek](./RAW.magia) 🛠️
 - [RAW varázslatok](RAW.varazslatok) 🛠️
 
