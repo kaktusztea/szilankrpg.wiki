@@ -1,1 +1,1 @@
-🔆Amíg nincs rendesen kidolgozva ([STUDY oldalán](./STUDY.pszi)), addig ide ne írjunk semmit.
+🔆Amíg nincs rendesen kidolgozva ([STUDY oldalán](STUDY.slan)), addig ide ne írjunk semmit.
