@@ -40,22 +40,17 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből bemásolni)
 
 ---
-## Szorzó Méret
+## [Szorzó Méret](https://github.com/kaktusztea/km100/blob/master/md/072_tavharc_ve.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
 
 [Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/070_tavolsagi_harc.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
 
 ---
-## Távolsági harc - szétbontani több aloldalra??
-Oka: a 2 módszer legyen külön kifejtve.
+## Távolsági harc - szétbontani 2 aloldalra
+
 - fegyveres
 - mágikus
 
-<br />
-
 ---
----
-# ISSUE
-
 ## Lövészet, Hajítás kaland tapasztalatok
 
 - Lövészet, Hajítás: halálosak. Talán túlságosan is.
