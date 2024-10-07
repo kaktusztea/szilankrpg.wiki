@@ -129,4 +129,4 @@ Bálint: több fokú legyen
 ---
 ## 9️⃣9️⃣Vegyes kis kérdések
 
-- Sogron tüze melyik szféra? Anyag vagy Jelenségek?
+Sogron tüze melyik szféra? Anyag vagy Jelenségek?
