@@ -22,6 +22,15 @@ A táblázatban levő sorrend eltér a kifejtős részben levő sorrendtől.
 
 Van 4 modell, ezek közül választani: [HM ADR](https://github.com/kaktusztea/km100/wiki/ADR.HM)
 
+
+---
+## Alapelvek
+
+[STUDY oldal](STUDY.alapelvek)
+
+Ebből egy bevezető/ismertető oldalt írni, vagy kiegészíteni a README.md-t.
+
+
 ---
 ## Belharci szituáció
 
