@@ -92,9 +92,13 @@ Lásd még: [ömlesztett diszciplína-lista](STUDY.pszi.diszciplinak)
 
 Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
 
+Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
 
-- Tulajdonság növelés:  tulajdonság-növelő pontot ad (NEM Tulajdonság pontot! - ezt bazi nehéz számolni játék közben)
-- Wuxia ("fejlesztett akrobatika" (ez a régi "Testsúlyváltoztatás")
+- Tulajdonság növelés
+  - Tulajdonság-növelő pontot ad (NEM Tulajdonság pontot!
+  - Átgondolni, mert ezt bazi nehéz számolni játék közben) és sokszor értelme sincs.
+- Wuxia
+  - "fejlesztett akrobatika" - ez a régi "Testsúlyváltoztatás"
   - Vizen fut, falon mászik
   - Mozdíthatatlanság
 - Halálos ujj
@@ -109,16 +113,26 @@ Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pr
 - Tetszhalál
   - Magas szinten alkalmazható
 - Jelentéktelenség
-- Harcos Elme upgrade
-  - Leírás: Aki elméjében friss, annak teste – jó szolgáló módjára – mindig engedelmeskedik. Az igazi mester több támadó ellen is hosszasan képes harcolni, figyelme nem lankad, mozgása nem lassul.
-  -  (?? Ember által végzett támadások ??)   (Mint a Renegát elején a Messort körbevevő Skorpió-fejvadászok esetében.)
-  - A sima „Harcos elme” fortélynál erősebb hatás. ??? 
 - Éteriség (Levitáció)
   - Legyen követelménye, ne tudja minden 1.szintű sudribunkó megcsinálni.
 - Pusztító ököl
   -  +SP-t ad.. (nem biztos h kell ez... ott van a Fegyvermester fortély is..)
-- Egyedi, Harcművész-iskola specifikus technika (pl. "Ötpontos szívrepesztő technika" :) ) KM dönt, hogy mit enged és milyen követelményekkel tanulható.
-  - 5 pontos szívrepesztő technika
-    - Még nem tudni, melyik iskoláé lesz.
-    - A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
-    - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
+
+Újak (ezek is az ömleszett listából):
+- Összpontosítás
+- Zárt elme: elmefürkészés becsapása
+- ??? (Plusz AME, MME, FME?)
+
+Feldolgozni/beolvasztani a Codexes diszciplínákat is.
+
+---
+### Slan fortélyok
+
+Egyedi technikák:  KM dönt, hogy mit enged és milyen követelményekkel tanulható.
+
+#### 5 pontos szívrepesztő technika
+
+Egyedi, Harcművész-iskola specifikus technika.
+- Még nem tudni, melyik iskoláé lesz.
+- A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
+- Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
