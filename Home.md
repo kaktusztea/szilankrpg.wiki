@@ -79,7 +79,7 @@ Ezzel kéne legközelebb foglalkozni.
 <br/>
 
 ### STUDY - Szellemi tradíciók
-- [Slan Tradíció](STUDY.slan)
+- [Slan Tradíció/Misztérium](STUDY.slan)
 - [Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 
 <br/>
