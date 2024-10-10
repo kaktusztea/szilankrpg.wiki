@@ -4,6 +4,18 @@
 
 → [MÁGIA NEXT](STUDY.magia.next)
 
+---
+## Fortély típusok szövegeshivatkozásai
+
+Plusz típus: "távharc"
+- nyitó README.md
+- Fortélyok oldal
+
+---
+## Karakteralkotó
+
+- Távharc fortélyok link label-ei a mozgatásuk után nem validak.
+- Harci fortélyokat a dropdown-ban section-ökre: Harci, Távharc
 
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md)
