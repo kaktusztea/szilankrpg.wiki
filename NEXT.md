@@ -23,6 +23,12 @@ Plusz típus: "távharc"
 - A táblázatban a nevek legyenek anchor linkek. Nem néz ki hülyén?
 - Kivasalni: [Kijelölt testrészra támadás taktika vs Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s-taktika-vs-ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s-man%C5%91ver)
 
+---
+## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zarnyitas.md)
+
+- Átlapolós konfliktus.
+- A mechanika ad +2-t jelenleg Zárnyitásra.
+- Tudományok + Mechanika nem váltja ki a Zárnyitást? Szerintem nem.
 
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) oldal
