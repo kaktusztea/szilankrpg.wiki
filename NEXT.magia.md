@@ -17,6 +17,7 @@ Wiki oldalak
 - https://github.com/kaktusztea/km100/wiki/STUDY.gyogyitas.gyogyulas
 - https://github.com/kaktusztea/km100/wiki/STUDY.papimagia.eletero.gyogyitas
 
+
 ---
 ## Mágia alapszabályok újraírása
 
@@ -24,35 +25,24 @@ Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalr
 
 https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 
----
-## Írni egy nagy mágia összefoglalót
-- Tradíciók   (képzettségek)
-- Szférák/Arkánumok   (képzettségek)
-- Formulák (varázslatok)
-- Komponensek, összhangok  (-)
-- Módszerek   (fortélyok)
-  - Kínált "feature" lehetőség (lista)
-  - Megnyílt lehetőséget az alábbi összhangokra  (lista)
-- Mágikus akarat (Aura vs Aura)   (Aurafejlesztés)
-- Varázstárgyak:
-  - Rúnamágiával felruházott tárgyak
-  - Ereklyék, Mágikus emitterek
-  - Szellem által megszállt tárgyak
 
 ---
 ## [Mágikus célzás](STUDY.magikus.celzas)
 
 Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 
+
 ---
 ## Tradíciók egyedi jellemzői
 
 [link](STUDY.tradiciok.jellemzoi)
 
+
 ---
 ## Istenek jellemzői
 
 [link](STUDY.istenek.jellemzoi)
+
 
 ---
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
@@ -66,6 +56,7 @@ Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 
 A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
 
+
 ---
 ## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
 
@@ -75,15 +66,18 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 - lövedék gyorsításokat enyhíteni (3-6-9... helyett 2-4-6...).
 - Áttenni a mágikus célzás alá?
 
+
 ---
 ## Varázslások száma beír
 
 [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
+
 ---
 ## STUDY oldal minden Szférának, Arkánumnak
 
 Megcsinálni.
+
 
 ---
 ## RAW mágia oldalt szétszórni közéjük "RAW" bekezdésbe
@@ -96,6 +90,7 @@ Megcsinálni.
 - Mágia Tradíciók dolgai
 - Mágiaiskolák dolgai
 - Általános mágia ötletek
+
 
 ---
 ## Metamágia formuláinak kidolgozása
