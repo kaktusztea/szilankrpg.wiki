@@ -55,7 +55,7 @@ Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 ---
 ## Pap varázslatok feldolgozása
 
-A [DRAFT varázslatokat](STUDY.pap.varazslatok) feldolgozni és felvinni a doksiba.
+A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksiba.
 
 
 ---
