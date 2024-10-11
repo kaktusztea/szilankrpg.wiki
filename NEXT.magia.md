@@ -40,7 +40,7 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 [link](https://github.com/kaktusztea/km100/wiki/STUDY.istenek.jellemzoi)
 
 ---
-## [Mágikus komponensek, összhangok](RAW.magia#m%C3%A1gikus-komponensek)
+## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
 
