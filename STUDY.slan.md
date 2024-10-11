@@ -73,11 +73,12 @@ Slan Tradíció szintje
 - Ebből a pool-ból lehet szétosztani a fenti 4 harc-arkánum között harc közben. Kör elején lehet variálni.
 
 
-**⚡ Példa
-- Slan Tradíció - 7. szint**
+**⚡ Példa**
+- Slan Tradíció - 7. szint
 - Aranyharang - 7.szint
 - Belső idő - 5.szint
-Kiáltás
+- Kiáltás - 4.szint
+- Harcmeditáció - 6.szint
 
 - v1
   - 3 Aranyharang
@@ -86,8 +87,8 @@ Kiáltás
 - v2
   - 7 Aranyharang
 - v3
-  - 6 Belső idő
-  - 1 Kiáltás
+  - 5 Belső idő  (ez a max!)
+  - 2 Kiáltás
 
 
 
