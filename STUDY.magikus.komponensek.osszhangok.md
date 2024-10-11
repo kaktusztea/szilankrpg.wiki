@@ -1,5 +1,11 @@
 ## Mágikus Komponensek
 
+### Komponens kategóriák
+
+**[Éles anyag](https://github.com/kaktusztea/km100/blob/master/096_magikus_komponensek_osszhangok.md)**
+
+---
+
 ### Kérdések
 
 - Biztos tudásnak is legyenek szintjei
@@ -71,11 +77,6 @@ Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szin
 - saját labor
 - egyetemi labor (csúcs)
 
-
----
-### Komponens kategóriák
-
-[Éles anyag](https://github.com/kaktusztea/km100/blob/master/096_magikus_komponensek_osszhangok.md)
 
 
 **Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
