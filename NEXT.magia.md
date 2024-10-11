@@ -29,8 +29,10 @@ https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 - Tradíciók   (képzettségek)
 - Szférák/Arkánumok   (képzettségek)
 - Formulák (varázslatok)
-- Módszerek   (fortélyok)
 - Komponensek, összhangok  (-)
+- Módszerek   (fortélyok)
+  - Kínált "feature" lehetőség (lista)
+  - Megnyílt lehetőséget az alábbi összhangokra  (lista)
 - Mágikus akarat (Aura vs Aura)   (Aurafejlesztés)
 - Varázstárgyak:
   - Rúnamágiával felruházott tárgyak
