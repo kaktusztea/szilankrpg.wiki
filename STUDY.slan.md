@@ -61,22 +61,43 @@ Kiáltás:     + (szint/3) SP
 Sárkány ébredése: + (szint/3) TÉ/VÉ
 ```
 
+
+
+
 ---
 ### Speciális Slan fortélyok
 
 Ezek nem technikák!
 
-#### ⭕Élő fegyver
+#### ⭕[Élő fegyver](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/elo_fegyver.md)
 
 Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc puszta kézzel” fejezetét! Így a Puszta kéz harcértékei: `KÉ:0`, `TÉ:0`, `VÉ:0` lesz.
 
+#### [Sárkány ököl](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/sarkany_okol.md)
 
+Puszta kéz negatív harcértékeinek csökkenése.
+
+#### 5 pontos szívrepesztő technika
+
+Egyedi, Harcművész-iskola specifikus technika.
+- Még nem tudni, melyik iskoláé lesz.
+- A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
+- Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
+
+#### Egyedi technikák
+
+KM dönt, hogy mit enged és milyen követelményekkel tanulható.
+
+---
 #### Slan stílusok
 
-- ⭕Sien-su
+Szerintem ezek ne legyenek.
+
+⭕Sien-su
 - követelménye: Kétkezes harc - `3.fok`
 
 
+---
 ---
 ### Slan diszciplínák
 
@@ -124,15 +145,3 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
 - ??? (Plusz AME, MME, FME?)
 
 Feldolgozni/beolvasztani a Codexes diszciplínákat is.
-
----
-### Slan fortélyok
-
-Egyedi technikák:  KM dönt, hogy mit enged és milyen követelményekkel tanulható.
-
-#### 5 pontos szívrepesztő technika
-
-Egyedi, Harcművész-iskola specifikus technika.
-- Még nem tudni, melyik iskoláé lesz.
-- A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
-- Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
