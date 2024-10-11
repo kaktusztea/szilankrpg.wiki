@@ -16,15 +16,6 @@ Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
 
 bónuszt ad
 
----
-## Mágikus fortélyok
-
-Elemi mágia: alapból 1 elemet (pl. tűz) kap. Fortély a többi. 
-
-A nagyon durva, ritka varázslatok mehetnének mágikus fortélyba.
-Név: Mágiakarc - xyz formula név
-
-1x használható varázslatok??
 
 ---
 ## Mágiaérzékelés
