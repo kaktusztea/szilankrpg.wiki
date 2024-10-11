@@ -5,6 +5,12 @@ Ide tartoznak a **Boszorkány** és **Boszorkánymesteri** mágiák.
 Legyenek jó-boszorkányok, javasasszonyok is.
 
 ---
+## Varázslatok
+
+[Életerő átadás](https://github.com/kaktusztea/km100/wiki/RAW.varazslatok#3-%C3%A9leter%C5%91-%C3%A1tad%C3%A1s)
+
+
+---
 ## Hatalom itala
 
 Bizonyos varázslatokhoz ez komponens, mindenképp meg kell inni előtte.\
