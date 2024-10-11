@@ -68,7 +68,7 @@ Ezzel kéne legközelebb foglalkozni.
   - [Életerő, Gyógyítás](STUDY.papimagia.eletero.gyogyitas)
 - [Magasmágia](STUDY.magiatradicio.magasmagia) • [Varázslatok: Magamágia](STUDY.varazslatok.magas)
 - [Vulgármágia](STUDY.magiatradicio.vulgarmagia) • [Varázslatok: Vulgármágia](STUDY.varazslatok.vulgar)
-- [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Varázslatok: Tűz](STUDY.varazslatok.tuz.md) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Varázslatok: Tűz](STUDY.varazslatok.tuz) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
 - [Bárdmágia](STUDY.magiatradicio.bardmagia) • [Varázslatok: Bárdmágia](STUDY.varazslatok.bard)
 - [Illuzionista](STUDY.magiatradicio.illuzionista) • [Varázslatok: Illuzionista](STUDY.varazslatok.illuzionista)
 - [Természeti mágia](STUDY.magiatradicio.termeszeti) • [Varázslatok: Természeti](STUDY.varazslatok.termeszeti)
