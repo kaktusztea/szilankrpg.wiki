@@ -116,8 +116,16 @@ Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szin
     - Példa-4: Vidámság áldozása
 - fontos történelmi helyszín
   - Példa: a legvidámabb esküvő volt itt 1000 éve - itt könnyebb gyógyítani, pozitív asztrális varázslatok
-- esemény: gyerek születése, házasság, bosszú beteljesülének pillanata, fontos művészeti műtárgy befejezése, koronázás, megvilágosodás, orgazmus, kivégzés
+- esemény:
+  - gyerek születése
+  - házasság
+  - bosszú beteljesülének pillanata
+  - fontos művészeti műtárgy befejezése
+  - koronázás
+  - megvilágosodás
+  - orgazmus
   - kivégzés: életerő manipulációra bónusz
+  - halál: az alkalmazó maradék életerejét mágiává formázza
   - születés: gyógyítás könnyebb
 
 
