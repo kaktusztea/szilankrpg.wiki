@@ -71,7 +71,7 @@ Sárkány ébredése: + (szint/3) TÉ/VÉ
 Slan Tradíció szintje
 - Slan "chi pool": max ekkora lehet bármelyik bónusz
 - Ebből a pool-ból lehet szétosztani a fenti 4 harc-arkánum között harc közben. Kör elején lehet variálni.
-
+- képzettség szint == bónusz pont (lásd MODE-1 fenn)
 
 **⚡ Példa**
 - Slan Tradíció - 7. szint
