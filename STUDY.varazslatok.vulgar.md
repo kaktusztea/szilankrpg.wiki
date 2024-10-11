@@ -29,13 +29,13 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 **Arkánum**: Nekromancia
 
 Alap Komplexitás: 4
-- Érintés szükséges alapból
-- Érintés nélkül akarom (zónán belül bárkire): +3 Komplexitás személyenként.
+- `+0` → Érintéssel
+- `+3` → Érintés nélkül akarom (zónán belül bárkire): +3 személyenként.
 - Átadott ÉP arányok:
-  - Komplexitás: `+0   → 3 saját ÉP == 1 átadott ÉP` 
-  - Komplexitás: `+3   → 2 saját ÉP == 1 átadott ÉP`
-  - Komplexitás: `+6   → 1 saját ÉP == 1 átadott ÉP`
-- Nem saját ÉP-t ad át, hanem valaki másét: `Komplexitás: +3` 
+  - `+0   → 3 saját ÉP == 1 átadott ÉP` 
+  - `+3   → 2 saját ÉP == 1 átadott ÉP`
+  - `+6   → 1 saját ÉP == 1 átadott ÉP`
+- `+3` → Nem saját ÉP-t ad át, hanem valaki másét
 
 **Erősség** = kapott ÉP mennyisége (fogadó oldalon)
 
