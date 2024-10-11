@@ -66,14 +66,14 @@ Ezzel kéne legközelebb foglalkozni.
     - [Ellana pap varázslatai](STUDY.papvarazslat.ellana)
     - [Krad pap varázslatai](STUDY.papvarazslat.krad)
   - [Életerő, Gyógyítás](STUDY.papimagia.eletero.gyogyitas)
-- [Magasmágia](STUDY.magiatradicio.magasmagia)
-- [Vulgármágia](STUDY.magiatradicio.vulgarmagia)
-- [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
-- [Bárdmágia](STUDY.magiatradicio.bardmagia)
-- [Illuzionista](STUDY.magiatradicio.illuzionista)
-- [Természeti mágia](STUDY.magiatradicio.termeszeti)
-- [Sámánmágia](STUDY.magiatradicio.samanmagia)
-- [Drágakőmágia](STUDY.magiatradicio.dragakomagia)
+- [Magasmágia](STUDY.magiatradicio.magasmagia) • [Varázslatok: Magamágia](STUDY.varazslatok.magas.md)
+- [Vulgármágia](STUDY.magiatradicio.vulgarmagia) • [Varázslatok: Vulgármágia](STUDY.varazslatok.vulgar.md)
+- [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) • [Varázslatok: Tűz](STUDY.varazslatok.tuz.md) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Bárdmágia](STUDY.magiatradicio.bardmagia) • [Varázslatok: Bárdmágia](STUDY.varazslatok.bard)
+- [Illuzionista](STUDY.magiatradicio.illuzionista) • [Varázslatok: Illuzionista](STUDY.varazslatok.illuzionista.md)
+- [Természeti mágia](STUDY.magiatradicio.termeszeti) • [Varázslatok: Természeti](STUDY.varazslatok.termeszeti.md)
+- [Sámánmágia](STUDY.magiatradicio.samanmagia) • [Varázslatok: Sámánmágia](STUDY.varazslatok.samanmagia.md)
+- [Drágakőmágia](STUDY.magiatradicio.dragakomagia)• [Varázslatok: Drágakőmágia](STUDY.varazslatok.dragakomagia.md)
 
 <br/>
 
