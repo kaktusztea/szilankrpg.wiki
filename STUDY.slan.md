@@ -75,11 +75,12 @@ Slan Tradíció szintje
 
 **⚡ Példa**
 - Slan Tradíció - 7. szint
-- Aranyharang - 7.szint
-- Belső idő - 5.szint
-- Kiáltás - 4.szint
-- Harcmeditáció - 6.szint
+- Aranyharang - 7.szint    (max ennyit tehet rá egy körben)
+- Belső idő - 5.szint      (max ennyit tehet rá egy körben)
+- Kiáltás - 4.szint        (max ennyit tehet rá egy körben)
+- Harcmeditáció - 6.szint  (max ennyit tehet rá egy körben)
 
+Harci alkalmazások:
 - v1
   - 3 Aranyharang
   - 2 Belső idő
@@ -89,7 +90,6 @@ Slan Tradíció szintje
 - v3
   - 5 Belső idő  (ez a max!)
   - 2 Kiáltás
-
 
 
 Aranyharang: 5.szint  - max ennyit tehet rá egy körben
