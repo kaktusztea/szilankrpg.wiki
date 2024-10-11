@@ -2,6 +2,7 @@
 
 ### Improvement
 
+- Slan képzettségek bónuszainak kezelése karakteralkotóban
 - Varázslás KÉ mező Harcértékek fülre
 - Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
 - Vértviselet MGT értékek (3) automatizálása
