@@ -38,6 +38,6 @@ Pl. egy elégetett levél helyreállítása hamuból.
 ---
 ### 7. Lehallgatás távolról
 
-Hova passzol be? (mágiaiskola)
+Hova passzol be? (tradíció)
 
 
