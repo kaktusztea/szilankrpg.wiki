@@ -25,6 +25,16 @@ Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalr
 https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 
 ---
+## Írni egy nagy mágia összefoglalót
+- Tradíciók   (képzettségek)
+- Szférák/Arkánumok   (képzettségek)
+- Formulák (varázslatok)
+- Módszerek   (fortélyok)
+- Komponensek, összhangok  (-)
+- Mágikus akarat (Aura vs Aura)   (Aurafejlesztés)
+
+
+---
 ## [Mágikus célzás](STUDY.magikus.celzas)
 
 Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
