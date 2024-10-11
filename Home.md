@@ -56,7 +56,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 <br/>
 
-### STUDY - Mágiatradíciók
+### STUDY - Mágiatradíciók és varázslataik
 
 - [Tradíciók egyedi jellemzői](STUDY.tradiciok.jellemzoi)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
