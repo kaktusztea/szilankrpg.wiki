@@ -32,7 +32,10 @@ https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 - Módszerek   (fortélyok)
 - Komponensek, összhangok  (-)
 - Mágikus akarat (Aura vs Aura)   (Aurafejlesztés)
-
+- Varázstárgyak:
+  - Rúnamágiával felruházott tárgyak
+  - Ereklyék, Mágikus emitterek
+  - Szellem által megszállt tárgyak
 
 ---
 ## [Mágikus célzás](STUDY.magikus.celzas)
