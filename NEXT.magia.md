@@ -54,8 +54,6 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 ---
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
-Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
-
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 
 <br />
@@ -64,6 +62,20 @@ Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 ## Pap varázslatok feldolgozása
 
 A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksiba.
+
+<br />
+
+---
+## RAW mágia oldalt szétszórni közéjük "RAW" bekezdésbe
+
+- Szférának, Arkánumok
+- Mágiaelmélet
+- Mágia alapszabályai
+- Aura
+- Mágia fortélyok
+- Mágia Tradíciók dolgai, Tradíciók varázslatai
+- Mágiaiskolák dolgai
+- Általános mágia ötletek
 
 <br />
 
@@ -89,20 +101,6 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 ## STUDY oldal minden Szférának, Arkánumnak
 
 Megcsinálni.
-
-<br />
-
----
-## RAW mágia oldalt szétszórni közéjük "RAW" bekezdésbe
-
-- Szférának, Arkánumok
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai, Tradíciók varázslatai
-- Mágiaiskolák dolgai
-- Általános mágia ötletek
 
 <br />
 
