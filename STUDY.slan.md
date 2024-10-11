@@ -34,7 +34,11 @@ Ez a 4, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket,
 - Aranyharang (slan iskola/arkánum)
 - Belső Idő (slan iskola/arkánum)
 - Kiáltás (slan iskola/arkánum)
-- Sárkány ébredése (slan iskola/arkánum)
+- Harcmeditáció (slan iskola/arkánum)
+
+### MODELL-A
+- MODE-1
+- MODE-2
 
 ### Chi-harc használat - MODE-1: Egyedi
 
@@ -42,10 +46,10 @@ Csak az egyik képzettség bónuszait használja a harcművész a fentiek közü
 ```
 képzettség szint = bónusz pont
 
-Aranyharang: + szint SFÉ és FME (Fizikai mágiaellenállás)
-Belső Idő:   + szint KÉ és Harckeret
-Kiáltás:     + szint SP; ⭕Puszta kéz mágikus sebzése? Mikortól? on/off, vagy fokozatos?⭕ Vagy kössük ezt a Tradíció szinthez?⭕
-Sárkány ébredése: + szint TÉ/VÉ
+Aranyharang:   + szint SFÉ és FME (Fizikai mágiaellenállás)
+Belső Idő:     + szint KÉ és Harckeret
+Kiáltás:       + szint SP; ⭕Puszta kéz mágikus sebzése? Mikortól? on/off, vagy fokozatos?⭕ Vagy kössük ezt a Tradíció szinthez?⭕
+Harcmeditáció: + szint TÉ/VÉ
 ```
 
 ### Chi-harc használat - MODE-2: Kombinált
@@ -60,9 +64,38 @@ Belső Idő:   + (szint/3) KÉ és (szint/⭕2) Harckeret
 Kiáltás:     + (szint/3) SP
 Sárkány ébredése: + (szint/3) TÉ/VÉ
 ```
+<br />
+
+### MODELL-B (Attila ötlet)
+
+Slan Tradíció szintje
+- Slan "chi pool": max ekkora lehet bármelyik bónusz
+- Ebből a pool-ból lehet szétosztani a fenti 4 harc-arkánum között harc közben. Kör elején lehet variálni.
+
+
+**⚡ Példa
+- Slan Tradíció - 7. szint**
+- Aranyharang - 7.szint
+- Belső idő - 5.szint
+Kiáltás
+
+- v1
+  - 3 Aranyharang
+  - 2 Belső idő
+  - 1 Kiáltás
+- v2
+  - 7 Aranyharang
+- v3
+  - 6 Belső idő
+  - 1 Kiáltás
 
 
 
+Aranyharang: 5.szint  - max ennyit tehet rá egy körben
+Belső idő: 4.szint    - max ennyit
+Kiáltás: 7. szint
+
+<br />
 
 ---
 ### Speciális Slan fortélyok
