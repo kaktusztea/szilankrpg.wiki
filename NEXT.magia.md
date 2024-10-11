@@ -37,7 +37,7 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 ---
 ## Istenek jellemzői
 
-[link](https://github.com/kaktusztea/km100/wiki/STUDY.istenek.jellemzoi)
+[link](STUDY.istenek.jellemzoi)
 
 ---
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
