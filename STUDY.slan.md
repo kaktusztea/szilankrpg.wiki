@@ -37,8 +37,8 @@ Ez a 4, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket,
 - Harcmeditáció (slan iskola/arkánum)
 
 ### MODELL-A
-- MODE-1
-- MODE-2
+- MODE-1: Egyedi (csak 1 arkánum használt)
+- MODE-2:        (egyszerre több arkánum használt)
 
 ### Chi-harc használat - MODE-1: Egyedi
 
