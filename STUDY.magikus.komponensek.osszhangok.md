@@ -16,7 +16,7 @@
 - Tradíció szint emelkedésével kevesebb komponens kell?
 - Bónuszok
   - Lehessen halmozni a bónuszokat?
-  - Az egyes bónuszoknál a range [1-3] legyen, vagy változó? Mennyire ritka, stb.
+  - Az egyes bónuszoknál a range `[1-3]` legyen, vagy változó? Mennyire ritka, stb.
     - Első teszt során: max 3 bónuszt lehet összeszedni összesen.
   - Mennyi legyen a max bónusz?
   - Legyen max arány (hard limit) ? Pl. 6-ös Erősségű varázslatnak max az 50%-át (3) lehet megspórolni?
@@ -75,102 +75,131 @@ Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szin
 ---
 ### Komponens kategóriák
 
-- fizikai
-  - természetes: békaháj (1), denevérháj, medvekarom, medvekoponya (2), unikornisszarv (3), ásványok, arany, ezüst
-  - mágikus: mithrill, varázstárgyak, ritka ereklye
-- szimpatikus: legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)
-  - fizikai: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), testvér, iker
-  - elvont: szerelem, gyűlölet mint szimpatikus híd (ez jellemzően papi mágia legyen)
-    - Mit lehet min keresztül. Pl. asztrál/mentál hatást szerelmen keresztül. Betegséget, életerő manipuláció véren keresztül.
-- természeti jelenség: vihar, aszály
+### Fizikai
+
+- természetes
+  - békaháj (1)
+  - denevérháj
+  - medvekarom
+  - medvekoponya (2)
+  - unikornisszarv (3)
+  - ásványok, arany, ezüst
+ - mágikus
+   - mithrill, lunír
+   - varázstárgyak
+   - ritka ereklye
+   - mágikus pecsétek
+
+---
+### Szimpatikus komponens
+
+⭕legyen szimpatikus-híd, ami X Erősségű mágiát át tud vinni (CX)⭕
+
+- fizikai: áldozat egy személyes tárgya, áldozat egy testrésze (haj, stb), testvér, iker
+- elvont: szerelem, gyűlölet mint szimpatikus híd (ez jellemzően papi mágia legyen)
+
+⭕Mit lehet min keresztül.⭕ Pl. asztrál/mentál hatást szerelmen keresztül. Betegséget, életerő manipuláció véren keresztül.
+
+---
+### Természeti jelenség
+
+Vihar, aszály, szivárvány, napfény, holdfény
+
   - A
   - B
   - Példák:
     - Viharban nehezebb asztrális nyugalmat, de könnyebb felkorbácsolni.
     - Viharban könnyebb villámmágiát.
-- őselem sűrű jelenléte: nagy mocsár (víz), vulkán (tűz)
-  - A
-  - B
-  - Példák:
-    - Őselemekhez érzelmek hozzáfűzése: esőben szomorúságot könnyebb; tűznél haragot könnyebb
-- csillag együttállás
-  - történelmi esemény: államalapításkor aktuális csillagállással azonos együttállás
-  - misztikus együttállás
-- evilági lény
-  - jelenléte: szellemlény, uralkodó ház tagja, főpap
-  - áldozása: emberáldozat, állatáldozat, természetszellem
-- túlvilági lény
-  - jelenléte: élőhalott szellem, démon
-  - áldozása: élőhalott szellem, démon
-- érzelem, hangulat:
-  - megléte: nem tűnik el
-  - feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból
-    - Példa-1: feláldozza a gátlásait:
-      - gonoszabbá teszi magát a varázsló
-      - ideiglenes
-      - nincs gátlás, DE Önuralom -1
-    - Példa-2: Dreina pap tárgyalás előtt feláldozza az érzelmeit
-      - Fogékonyság: -1/-2,....
-      - FONTOS: NE a CÉL==ESZKÖZ. Hátrányt adjon.
-    - Példa-3: Életerő áldozása
-    - Példa-4: Vidámság áldozása
-- fontos történelmi helyszín
-  - Példa: a legvidámabb esküvő volt itt 1000 éve - itt könnyebb gyógyítani, pozitív asztrális varázslatok
-- esemény:
-  - gyerek születése
-  - házasság
-  - bosszú beteljesülének pillanata
-  - fontos művészeti műtárgy befejezése
-  - koronázás
-  - megvilágosodás
-  - orgazmus
-  - kivégzés: életerő manipulációra bónusz
-  - halál: az alkalmazó maradék életerejét mágiává formázza
-  - születés: gyógyítás könnyebb
+
+---
+### Idő, időszak
+- Napszak: Napkelte, Dél, Napnyugta, Éjfél
+- Évszak: Tavasz, Nyár, Ősz, Tél
+- Holdciklus(ok): Újhold, telihold, napfogyatkozás, holdfogyatkozás
+
+
+---
+### Őselem sűrű jelenléte
+
+Nagy mocsár (víz), vulkán (tűz)
+
+- Őselemekhez érzelmek hozzáfűzése
+  - esőben szomorúságot könnyebb
+  - tűznél haragot könnyebb
+- xyz
+
+
+---
+### Csillag együttállás
+
+- történelmi esemény: államalapításkor aktuális csillagállással azonos együttállás
+- misztikus együttállás
+
+---
+### Evilági lény
+
+- jelenléte: szellemlény, uralkodó ház tagja, főpap
+- áldozása: emberáldozat, állatáldozat, természetszellem
+
+---
+### Túlvilági lény
+
+- jelenléte: élőhalott szellem, démon
+- áldozása: élőhalott szellem, démon
+
+---
+### Álom
+
+Álombeli helyszínek, álmokban megjelenő lények.
+
+- megléte
+- feláldozása
+
+---
+### Érzelem, hangulat
+
+Szeretet, félelem, gyűlölet
+
+Tudatalatti: mély félelmek, vágyak, rejtett gondolatok
+
+- megléte: nem tűnik el
+- feláldozása: aktuális érzelem szerelem/harag, stb. érzése, ami a varázslat alkalmazásakor eltűnik az alkalmazóból, vagy a közreműködő célpontból
+  - Példa-1: feláldozza a gátlásait:
+    - gonoszabbá teszi magát a varázsló
+    - ideiglenes
+    - nincs gátlás, DE Önuralom -1
+  - Példa-2: Dreina pap tárgyalás előtt feláldozza az érzelmeit
+    - Fogékonyság: -1/-2,....
+    - FONTOS: NE a legyen `CÉL==ESZKÖZ`. Hanem hátrányt adjon.
+  - Példa-3: Életerő áldozása
+  - Példa-4: Vidámság áldozása
+
+---
+### Fontos helyszín
+
+- történelmi: a legvidámabb esküvő volt itt 1000 éve - itt könnyebb gyógyítani, pozitív asztrális varázslatok
+- földrajzi: Hegytető, monolitok, szakadék alja, óceán mélye, barlangi tó, ősöreg fák
+- misztikus földrajzi: szent liget, szent fa
+
+---
+### Színek, fények
+
+- konkrét fények
+- gyertyafény
+
+---
+### Esemény
+
+- gyerek születése
+- házasság
+- bosszú beteljesülének pillanata
+- fontos művészeti műtárgy befejezése
+- koronázás
+- megvilágosodás
+- orgazmus
+- kivégzés: életerő manipulációra bónusz
+- halál: az alkalmazó maradék életerejét mágiává formázza
+- születés: gyógyítás könnyebb
 
 
 **Márk**: Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
-
----
----
-## TODO: kiválogatni, beolvasztani ezeket
-
-### 11. **Szimbolikus tárgyak és szimbólumok**
-- 11.a. Szimbólumok: Egyedi rúnák, pecsétek, szent jelek.
-- 11.b. Tárgyak: Szent relikviák, ősi pecsétgyűrűk, mágikus pecsétek, totemek.
-
-12. **Életenergia és lelki összhangok**
-- 12.a. Életenergia: A varázsló vagy célpont életereje, fiatalság, vitalitás.
-- 12.b. Lélek: Lélek töredéke, régi inkarnáció emléke, szellemi kapcsolat valakivel vagy valamivel.
-
-### 13. **Idő és időszak**
-- 13.a. Napszak: Napkelte, napnyugta, éjfél, delelő.
-- 13.b. Évszak: Tavasz, nyár, ősz, tél, a természet ciklusai.
-- 13.c. Holdciklus: Újhold, telihold, napfogyatkozás, holdfogyatkozás.
-
-### 14. **Földrajzi összhangok**
-- 14.a. Helyszínek: Szent hegy, mély szakadék, óceán mélye, barlang.
-- 14.b. Speciális földrajzi formák: Monolitok, geológiai formációk, óriási fák, szent ligetek.
-
-### 15. **Fizikai állapot és test**
-- 15.a. Állapot: Fáradtság, álmatlanság, sebzettség.
-- 15.b. Testi változások: Tetoválások, sebhelyek, transzformáció.
-
-### 16. **Kulturális és vallási elem**
-- 16.a. Kulturális: Hagyományok, szokások, tabuk.
-- 16.b. Vallási: Szent szövegek, imák, szertartások.
-
-### 17. **Hang és rezgés**
-- 17.a. Hang:** Ének, mantra, énekes szólamok.
-- 17.b. Rezgés:** Zenei hangszerek, hangvillák, kristályok rezonanciája.
-
-### 18. **Álombeli és tudatalatti összhangok**
-- 18.a. Álom: Álombeli helyszínek, álmokban megjelenő lények.
-- 18.b. Tudatalatti: Mély félelmek, vágyak, rejtett gondolatok.
-
-### 19. **Színek és fények**
-- 19.a. Színek: Specifikus színek, szivárvány.
-- 19.b. Fény: Gyertyafény, napfény, holdfény.
-
-
-
