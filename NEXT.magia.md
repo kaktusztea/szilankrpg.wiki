@@ -17,6 +17,7 @@ Wiki oldalak
 - https://github.com/kaktusztea/km100/wiki/STUDY.gyogyitas.gyogyulas
 - https://github.com/kaktusztea/km100/wiki/STUDY.papimagia.eletero.gyogyitas
 
+<br />
 
 ---
 ## Mágia alapszabályok újraírása
@@ -27,23 +28,28 @@ Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalr
 Mágia alrendszerekkel összefésülni:
 - https://github.com/kaktusztea/km100/wiki/ADR.km100.alrendszerek#m%C3%A1gia
 
+<br />
+
 ---
 ## [Mágikus célzás](STUDY.magikus.celzas)
 
 Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 
+<br />
 
 ---
 ## Tradíciók egyedi jellemzői
 
 [link](STUDY.tradiciok.jellemzoi)
 
+<br />
 
 ---
 ## Istenek jellemzői
 
 [link](STUDY.istenek.jellemzoi)
 
+<br />
 
 ---
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
@@ -52,11 +58,14 @@ Külön STUDY oldalra, vagy akár élesbe. Beleírni a jegyzeteket is.
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 
+<br />
+
 ---
 ## Pap varázslatok feldolgozása
 
 A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksiba.
 
+<br />
 
 ---
 ## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
@@ -67,18 +76,21 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 - lövedék gyorsításokat enyhíteni (3-6-9... helyett 2-4-6...).
 - Áttenni a mágikus célzás alá?
 
+<br />
 
 ---
 ## Varázslások száma beír
 
 [Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
 
+<br />
 
 ---
 ## STUDY oldal minden Szférának, Arkánumnak
 
 Megcsinálni.
 
+<br />
 
 ---
 ## RAW mágia oldalt szétszórni közéjük "RAW" bekezdésbe
@@ -92,11 +104,14 @@ Megcsinálni.
 - Mágiaiskolák dolgai
 - Általános mágia ötletek
 
+<br />
 
 ---
 ## Metamágia formuláinak kidolgozása
 
 [link](STUDY.magia.metamagia)
+
+<br />
 
 ---
 ## Aurarejtés
@@ -104,6 +119,8 @@ Megcsinálni.
 Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
 
 Vagy Fortély legyen az Aurafejlesztés képzettséghez?
+
+<br />
 
 ---
 ## TODO: Varázslatok
@@ -114,6 +131,8 @@ Első: Magasmágia - anyagmágia
 - Ars Magícát is átolvasni hozzá
 - Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
   - szétbontani, az új [szféra/iskola](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) struktúrába illeszteni.
+
+<br />
 
 ---
 ## Defensis meditáció (CX)
@@ -126,6 +145,8 @@ Formulák
 - aurapajzsok (mágiaiskolánként)
 - auravár
 - auraörvény
+
+<br />
 
 ---
 ## Mágikus jelenségek és az Aura
@@ -148,6 +169,8 @@ Freevo:
 - Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
 - "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
 
+<br />
+
 ---
 ## Vegyes mágia ötletek  - RAW alá?
 
@@ -157,12 +180,16 @@ Freevo:
 ### Varázslási módszerek
 ⭕ 3-4 (?) fajta módszer a Rítus-Belelélés-Összpontosítás helyett / mellett ⭕
 
+<br />
+
 ---
 ## At-Will varázslat, neve
 
 At-will neve: tudásból, biztos-tudásból, tudott, ösztön
 
 Dobálós: **rizikó**-varázslat, kockázatos, próbás
+
+<br />
 
 ---
 ## Varázslás menete
@@ -172,6 +199,8 @@ Dobálós: **rizikó**-varázslat, kockázatos, próbás
 - varázsigék
 - beleélés
 - rítus
+
+<br />
 
 ---
 ## Mágiaiskolák tanulásának menete
@@ -186,6 +215,8 @@ Ez sehol nincs leírva. Kitalálni.
 - összhangok (pozitív/negatív)
 - manaháló működése, viselkedése
 - kiszámíthatatlansági tényezők
+
+<br />
 
 ---
 ## Input
