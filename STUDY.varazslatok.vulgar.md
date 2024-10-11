@@ -14,12 +14,14 @@
 
 Kérdés: ha nem biztos tudásból megy, hanem dobható próba, akkor melyik tulajdonsággal?
 
+<br />
 
 ---
 ### Árnyékmágia - Árnyékok elszívása
 
 Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 
+<br />
 
 ---
 ### Életerő átadás
@@ -41,6 +43,8 @@ Példa
 - Társam tőlem pár méterre fekszik. A harcoló ellenséges lovagból vonnék ki Életerőt 2/1 arányban.
 - `Komplexitás: 13 = 4 + 3 (2/1 ÉP) +6 (2 nem-érintett személy)`
 - Ha nincs beleegyezés az "adó" részéről, dobhat Mágiaellenállást.
+
+<br />
 
 ---
 ### Élőholt feltámasztása
