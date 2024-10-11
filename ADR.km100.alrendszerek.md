@@ -34,15 +34,19 @@ Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 - Szorzó
 
 ## Mágia
-- Tradíciók   (képzettségek)
+`1.`
 - Varázskeret
+- Mágikus akarat (Aura vs Aura)   (Aurafejlesztés)
+- Mágikus célzás
+
+`2.`
+- Tradíciók   (képzettségek)
 - Szférák/Arkánumok   (képzettségek)
 - Formulák (varázslatok)
 - Komponensek, összhangok  (-)
 - Módszerek   (fortélyok)
   - Kínált "feature" lehetőség (lista)
   - Megnyílt lehetőséget az alábbi összhangokra  (lista)
-- Mágikus akarat (Aura vs Aura)   (Aurafejlesztés)
 - Varázstárgyak:
   - Rúnamágiával felruházott tárgyak
   - Ereklyék, Mágikus emitterek
