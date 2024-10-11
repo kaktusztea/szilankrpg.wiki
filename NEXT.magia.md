@@ -88,7 +88,7 @@ Megcsinálni.
 - Mágia alapszabályai
 - Aura
 - Mágia fortélyok
-- Mágia Tradíciók dolgai
+- Mágia Tradíciók dolgai, Tradíciók varázslatai
 - Mágiaiskolák dolgai
 - Általános mágia ötletek
 
