@@ -91,11 +91,6 @@ Harci alkalmazások:
   - 5 Belső idő  (ez a max!)
   - 2 Kiáltás
 
-
-Aranyharang: 5.szint  - max ennyit tehet rá egy körben
-Belső idő: 4.szint    - max ennyit
-Kiáltás: 7. szint
-
 <br />
 
 ---
