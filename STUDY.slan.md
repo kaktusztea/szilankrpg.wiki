@@ -17,6 +17,7 @@ Primer képzettség, csak 1. szinten vehető fel
 - előtörténet, iskola, mester
 - ember faj (a Xing nem játszható faj 🙂)
 - Pszí iskola képzettség megléte - nem lehet alacsonyabb, mint a Tradíció szintje
+- Választani kell ebből a kettőből a legelején felvéve: Ököl vs (Slan)Kard
 
 ### Tradíció jellemzői
 
