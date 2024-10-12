@@ -36,15 +36,6 @@ Ebből egy bevezető/ismertető oldalt írni, vagy kiegészíteni a README.md-t.
 
 [probléma lista](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
 
----
-## Új (Slan) harci képzettségek létrehozása
-
-Lásd: [Slan study](STUDY.slan#slan-chi-harc)
-- Chi harc: Aranyharang (slan iskola/arkánum)
-- Chi harc: Belső Idő (slan iskola/arkánum)
-- Chi harc: Kiáltás (slan iskola/arkánum)
-- Chi harc: Sárkány ébredése (slan iskola/arkánum)
-
 
 ---
 ## Képzettség template átalakítása
