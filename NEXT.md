@@ -5,12 +5,6 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
-## Karakteralkotó
-
-- Távharc fortélyok link label-ei a mozgatásuk után nem validak.
-- Harci fortélyokat a dropdown-ban section-ökre: Harci, Távharc
-
----
 ## [Harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md)
 
 - A táblázatban a nevek legyenek anchor linkek. Nem néz ki hülyén?
