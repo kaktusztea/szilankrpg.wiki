@@ -5,13 +5,6 @@
 → [MÁGIA NEXT](STUDY.magia.next)
 
 ---
-## Fortély típusok szövegeshivatkozásai
-
-Plusz típus: "távharc"
-- nyitó README.md
-- Fortélyok oldal
-
----
 ## Karakteralkotó
 
 - Távharc fortélyok link label-ei a mozgatásuk után nem validak.
