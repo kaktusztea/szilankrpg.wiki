@@ -2,7 +2,7 @@
 
 Ezzel ([README.md](https://github.com/kaktusztea/km100/blob/master/README.md)) összefésülni, VAGY külön és az legyen az 1. md doksi.
 
-\1. tactical rpg, harc: szituációs
+`1.` tactical rpg, harc: szituációs
 
 A Fate-nél neked kell a LEGO darabokat is kitalálni és nem korlátoz, hogy ezt hogyan teszed, km100-ban pedig kapsz egy dobozt változatos alkatrészekkel
 
