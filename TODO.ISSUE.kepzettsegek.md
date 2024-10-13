@@ -5,6 +5,12 @@
 Kidolgozni őket.
 
 ---
+## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md) legyenek?
+
+Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
+
+
+---
 
 ## Képzettségpróba
 
