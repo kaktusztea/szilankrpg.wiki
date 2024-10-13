@@ -2,7 +2,7 @@
 
 → [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.ISSUE.karakteralkoto.ods)
 
-→ [MÁGIA NEXT](STUDY.next.magia)
+→ [MÁGIA NEXT](NEXT.magia)
 
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md)
