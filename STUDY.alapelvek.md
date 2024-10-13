@@ -1,5 +1,7 @@
 # km100 alapelvek
 
+[Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/001_alapelvek.md)
+
 Ezzel ([README.md](https://github.com/kaktusztea/km100/blob/master/README.md)) összefésülni, VAGY külön és az legyen az 1. md doksi.
 
 `1.` tactical rpg, harc: szituációs
