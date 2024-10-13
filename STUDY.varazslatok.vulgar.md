@@ -26,9 +26,29 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 ---
 ### Életerő átadás
 
+**Szféra**: Nekromancia
+
+**Varázslás ideje**: Harci
+
+**Hatótáv**: Változó (Érintés, Közvetlen, Tömeg)
+
+**Csoportosan**: működik 
+
+##### Kisszféra
+
+**3.szint:** -
+
+**6.szint:** -
+
+**9.szint:** -
+
+**12.szint:** -
+
+**15.szint:** -
+
 **Arkánum**: Nekromancia
 
-Alap Komplexitás: 4
+**Komplexitás Alap**: 4
 - `+0` → Érintéssel
 - `+3` → Érintés nélkül akarom (zónán belül bárkire): +3 személyenként.
 - Átadott ÉP arányok:
