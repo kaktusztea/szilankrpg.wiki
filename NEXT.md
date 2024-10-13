@@ -30,6 +30,11 @@ A táblázatban levő sorrend eltér a kifejtős részben levő sorrendtől.
 
 Ebből egy bevezető/ismertető oldalt írni, vagy kiegészíteni a README.md-t.
 
+---
+## Képzettség összhangok megmaradjanak?
+
+[link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
+
 
 ---
 ## Belharci szituáció
