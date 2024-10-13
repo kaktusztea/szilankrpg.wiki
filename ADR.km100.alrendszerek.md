@@ -1,4 +1,4 @@
-# km100 alrendszerek
+# km100 alrendszerei
 
 Egy átlátható struktúra, milyen alrendszerek működnek a km100 alatt.
 
