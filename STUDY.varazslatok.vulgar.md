@@ -34,6 +34,8 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 
 **Csoportosan**: működik 
 
+**FME**: nem konszenzusos résztvevők
+
 **Komplexitás Alap**: 4
 - `+0` → Érintéssel
 - `+3` → Érintés nélkül akarom (zónán belül bárkire): +3 személyenként.
