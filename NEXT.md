@@ -26,7 +26,7 @@ A táblázatban levő sorrend eltér a kifejtős részben levő sorrendtől.
 ---
 ## Alapelvek
 
-[STUDY oldal](STUDY.alapelvek)
+[STUDY oldal](https://github.com/kaktusztea/km100/blob/master/md/001_alapelvek.md)
 
 Ebből egy bevezető/ismertető oldalt írni, vagy kiegészíteni a README.md-t.
 
