@@ -26,4 +26,4 @@ c. Manőverek: egyedi, spéci trükkök, amelyek konkrét hatást, változást o
 ---
 Más világokban:
 - Távharc: távcsöves puska (Osztó: 10)
-- Űj Szabad Hátterekkel jó lehet hozzáigazítani
+- Új Szabad Hátterekkel jó lehet hozzáigazítani
