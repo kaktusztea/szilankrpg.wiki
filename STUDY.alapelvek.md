@@ -14,6 +14,7 @@ Az, hogy egy problémát kellő kreativitással 10 féleképpen meg lehet oldani
 
 A fentiekkel szemben a mágia meg nem létezik - olyanra csináljuk, amilyenre akarjuk és számomra az adja a fűszert, varázslatos, mesés "feeling" részt, ahol a realizmus nem is értelmezhető. Persze skála ott is kell.
 
+Mi van a Társasjátékon túl? Ez a lényeg.
 
 A harcrendszer szituációs volta hármas tagolásban jelenik meg.
 
