@@ -108,7 +108,6 @@ Ezzel kéne legközelebb foglalkozni.
 ## ADR doksik
 
 - { [ADR template](ADR) }
-- **[km100 alrendszerek](ADR.km100.alrendszerek)**
 - [Aura](ADR.aura)
 - [Belharc](ADR.belharc)
 - [Demonológia](ADR.demonologia)
