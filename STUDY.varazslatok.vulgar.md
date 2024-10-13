@@ -26,13 +26,25 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 ---
 ### Életerő átadás
 
-**Szféra**: Nekromancia
+**Arkánum**: Nekromancia
 
 **Varázslás ideje**: Harci
 
 **Hatótáv**: Változó (Érintés, Közvetlen, Tömeg)
 
 **Csoportosan**: működik 
+
+**Komplexitás Alap**: 4
+- `+0` → Érintéssel
+- `+3` → Érintés nélkül akarom (zónán belül bárkire): +3 személyenként.
+- Átadott ÉP arányok:
+  - `+0   → 3 saját ÉP == 1 átadott ÉP` 
+  - `+3   → 2 saját ÉP == 1 átadott ÉP`
+  - `+6   → 1 saját ÉP == 1 átadott ÉP`
+- `+3` → Nem saját ÉP-t ad át, hanem valaki másét
+
+**Erősség** = kapott ÉP mennyisége (fogadó oldalon)
+
 
 ##### Kisszféra
 
@@ -46,18 +58,7 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 
 **15.szint:** -
 
-**Arkánum**: Nekromancia
 
-**Komplexitás Alap**: 4
-- `+0` → Érintéssel
-- `+3` → Érintés nélkül akarom (zónán belül bárkire): +3 személyenként.
-- Átadott ÉP arányok:
-  - `+0   → 3 saját ÉP == 1 átadott ÉP` 
-  - `+3   → 2 saját ÉP == 1 átadott ÉP`
-  - `+6   → 1 saját ÉP == 1 átadott ÉP`
-- `+3` → Nem saját ÉP-t ad át, hanem valaki másét
-
-**Erősség** = kapott ÉP mennyisége (fogadó oldalon)
 
 Példa
 - Társam tőlem pár méterre fekszik. A harcoló ellenséges lovagból vonnék ki Életerőt 2/1 arányban.
