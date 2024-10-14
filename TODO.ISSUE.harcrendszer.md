@@ -1,6 +1,13 @@
 # TODO
 
 ---
+## [Kijelölt testrészre támadás taktika](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s) vs [Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/blob/master/md/065_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s)
+
+Ezek ütik egymést. Kivasalni.
+
+A [Csonkolás és törés](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#csonkol%C3%A1s-%C3%A9s-t%C3%B6r%C3%A9s) taktikát is érinti.
+
+---
 ### Belharci szituáció
 
 - [Sok nyitott kérdés van, véigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#belharci-szitu%C3%A1ci%C3%B3)
@@ -35,14 +42,6 @@ Alakzatharc fortélyhoz
 ## Harci helyzetek
 
 Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md).
-
-
----
-## [Kijelölt testrészre támadás taktika](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#kijel%C3%B6lt-testr%C3%A9szre-t%C3%A1mad%C3%A1s) vs [Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/blob/master/md/065_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s)
-
-Ezek ütik egymést. Kivasalni.
-
-A [Csonkolás és törés](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#csonkol%C3%A1s-%C3%A9s-t%C3%B6r%C3%A9s) taktikát is érinti.
 
 
 ---
