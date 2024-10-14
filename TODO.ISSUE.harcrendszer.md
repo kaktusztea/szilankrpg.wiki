@@ -42,6 +42,8 @@ Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://githu
 
 Ezek ütik egymést. Kivasalni.
 
+A [Csonkolás és törés](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#csonkol%C3%A1s-%C3%A9s-t%C3%B6r%C3%A9s) taktikát is érinti.
+
 
 ---
 ### Harc félhomályban
