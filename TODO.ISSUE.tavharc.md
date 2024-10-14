@@ -12,9 +12,9 @@
 ---
 ## Távolsági támadások
 
-Itt is legyen -10 levonás támadásonként?
+Itt is legyen `-10` levonás támadásonként?
 
-`-10CÉ, -20CÉ, -30CÉ,...`
+`CÉ:-10, CÉ:-20, CÉ:-30,...`
 
 ---
 ## Hajítófegyverek
