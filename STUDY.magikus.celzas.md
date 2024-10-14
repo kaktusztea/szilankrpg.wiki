@@ -22,10 +22,10 @@ A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, min
   - Mi legyen a CÉ-je?
   - Mesterfegyver fortély felvehető rá?
 - Az ellőtt mágia erősségét és a varázslás hosszát nem itt tárgyaljuk
-- Szorzó módosítók
-  - más szögből indított lövedék (már ha lehet ilyet): +3
-  - a varázstudótól távolabbi pontból indított lövedék: +1 / méter távolság
-    - pl. 10 méter távolságra a varázstudótól induljon a tűznyíl: +10x
+- 🏹 Szorzó módosítók
+  - más szögből indított lövedék (már ha lehet ilyet): `+3`
+  - a varázstudótól távolabbi pontból indított lövedék: `+1 / méter távolság`
+    - pl. `10` méter távolságra a varázstudótól induljon a tűznyíl: `+10x`
 - Lövedék sebessége mekkora?
   - a kitéréses Gyorsaságpróbába is kellhet egy új oszlop
   - ha alapból lassú, akkor ezzel is lehet játszani (gyorsítás több manáért), változik a Gyorsaságpróba célszám.
