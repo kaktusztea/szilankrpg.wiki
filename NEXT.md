@@ -19,7 +19,11 @@ Kivasalni: Kijelölt testrészra támadás taktika vs Területre/Pontra támadá
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) oldal
 
-A táblázatban levő sorrend eltér a kifejtős részben levő sorrendtől.
+- Észrevétlen támadás
+  - táblázat leírásból kikerült a részletes adatlista
+  - a.) link a részletes leíráshoz
+  - b.) visszatenni a listát  (duplicate lesz, de lesz egységes táblázat)
+- Táblázat nevek legyenek anchor linkek.
 
 
 ---
