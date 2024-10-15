@@ -25,16 +25,6 @@ Tisztázni 3 maradékot. [Link](https://github.com/kaktusztea/km100/wiki/TODO.IS
   - b.) visszatenni a listát  (duplicate lesz, de lesz egységes táblázat)
 - Táblázat nevek legyenek anchor linkek.
 
-
----
-## Alapelvek
-
-[STUDY oldal](STUDY.alapelvek)
-
-[Éles oldal](https://github.com/kaktusztea/km100/blob/master/md/001_alapelvek.md)
-
-Ebből egy bevezető/ismertető oldalt írni, vagy egybevonni/kiegészíteni a repo [README.md](https://github.com/kaktusztea/km100/blob/master/README.md)-t.
-
 ---
 ## Képzettség összhangok megmaradjanak?
 
