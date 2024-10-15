@@ -29,7 +29,6 @@
 ### STUDY - NEXT
 
 Ezzel kéne legközelebb foglalkozni.
-- [Alapelvek](STUDY.alapelvek)
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Lovasharc](STUDY.lovasharc)
 - [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
