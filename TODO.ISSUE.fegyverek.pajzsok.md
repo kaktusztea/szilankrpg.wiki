@@ -34,6 +34,10 @@ Pengehosszok
 
 → 0,5 pengénél rövidebb fegyverek? Ez jó így?
 
+---
+### [Meneth](https://github.com/kaktusztea/km100/blob/24.18/md/067_fegyverek.md#kardv%C3%ADv%C3%B3-fegyverek-harc%C3%A9rt%C3%A9kei)
+
+Milyen speciális tulajdonságot adjon?
 
 ---
 ### Garott használat
