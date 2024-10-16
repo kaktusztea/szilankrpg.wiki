@@ -7,8 +7,10 @@
 ---
 ## Leütés hátulról manőver
 
-[link](https://github.com/kaktusztea/km100/blob/master/md/065_05_altalanos_manoverek.md#le%C3%BCt%C3%A9s-h%C3%A1tulr%C3%B3l)
+Túl bonyolult, egyszerűsíteni.
 
+- [Leütés hátulról](https://github.com/kaktusztea/km100/blob/master/md/065_05_altalanos_manoverek.md#le%C3%BCt%C3%A9s-h%C3%A1tulr%C3%B3l)
+- [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md#le%C3%BCt%C3%A9s-h%C3%A1tulr%C3%B3l-man%C5%91ver-alkalmaz%C3%A1sakor) kapcsolódó fortély
 
 ---
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zarnyitas.md)
