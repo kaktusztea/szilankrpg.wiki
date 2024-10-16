@@ -2,6 +2,16 @@
 
 
 ---
+## NJK Manőver Pontja
+
+A JK a kaland során folyamatosan használja pontjait.
+
+Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról indul - ez igazságtalan.
+
+Esetleg az ellenfelek MP-je mindig `0-2` között legyen?
+
+
+---
 ## Felvehető HM / szint
 
 Van 4 modell, ezek közül választani: [HM ADR](https://github.com/kaktusztea/km100/wiki/ADR.HM)
