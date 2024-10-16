@@ -5,7 +5,7 @@
 - Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 - nem harcra trenírozott ló támadásra megbokrosodik! Beírni.
 - Lótáncoltatás Célzás Mozgás szorzója mennyi?
-- Lóról leesés: harci szituáció, de a "Lovas harc" alá kell beírni. Link rá a "Harci szituációk" alól.
+- Lóról leesés: a "Lovas harc" alá ink a "Szituációk" alól.
 - Lóval legázolás❓legyen❓
 - Körbevéve, beszorítva: ??
 - Félhátulról, hátulról jön egyszerre igen sok támadás ??
