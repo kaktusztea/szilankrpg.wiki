@@ -22,7 +22,11 @@ A táblázat leírásból kikerült a részletes adatlista
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md)
 
-Táblázat nevek legyenek anchor linkek.
+- Táblázat nevek legyenek anchor linkek.
+- Befejezendők:
+  - Harc félhomályban
+  - A védekező takarásban
+  - Belharci szituáció
 
 ---
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zarnyitas.md)
