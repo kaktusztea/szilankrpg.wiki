@@ -28,7 +28,7 @@ Alkalmazható legyen Meglepetés szituációban?
 ---
 ## Fegyverek
 
-- [Meneth](https://github.com/kaktusztea/km100/blob/24.18/md/067_fegyverek.md#kardv%C3%ADv%C3%B3-fegyverek-harc%C3%A9rt%C3%A9kei): milyen Spec tuladonságot adjon?
+[Meneth](https://github.com/kaktusztea/km100/blob/24.18/md/067_fegyverek.md#kardv%C3%ADv%C3%B3-fegyverek-harc%C3%A9rt%C3%A9kei): milyen Spec tuladonságot adjon?
 
 ---
 ## Nagy méretű lények
