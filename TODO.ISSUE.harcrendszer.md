@@ -55,14 +55,6 @@ Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://githu
 
 - [link](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#a-v%C3%A9dekez%C5%91-takar%C3%A1sban)
 
-
----
-### Megrendült
-
-- [Milyen értékek legyenek?](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#k%C3%A1bult--b%C3%B3dult--megrend%C3%BClt)
-- Az oldal tetején levő táblázatban ott van
-
-
 ---
 ## Átlagemberek szintje, értékei
 
