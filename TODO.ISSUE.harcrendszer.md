@@ -6,8 +6,6 @@
 - [Még van 1-2 kérdés, végigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#belharci-szitu%C3%A1ci%C3%B3)
 - [Belharcos harcértékek a Karakteralkotóba](TODO.ISSUE.karakteralkoto.ods)
 
-<br />
-
 ---
 ## Közrefogás
 
