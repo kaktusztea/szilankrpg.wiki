@@ -27,8 +27,6 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 
 Alakzatharc fortélyhoz
 
-<br />
-
 ---
 ## Harci helyzetek
 
