@@ -1,7 +1,20 @@
 # TODO
 
 ---
-### Belharci szituáció
+### [Észrevétlen támadás](https://github.com/kaktusztea/km100/blob/24.42/md/064_01_harci_helyzetek.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s)
+
+- A mozgás jelleg `VÉ` értékek nem túl alacsonyak? Így szinte dobni se kell soha (?)
+- A többszörös túlütés hogy legyen ennél?
+
+---
+## [Támadó taktika](https://github.com/kaktusztea/km100/blob/24.42/md/064_02_harci_taktikak.md#t%C3%A1mad%C3%B3-taktika)
+
+Alkalmazható legyen Meglepetés szituációban?
+
+(Észrevétlen támadásnál nem alkalmazható)
+
+---
+### [Belharci szituáció](https://github.com/kaktusztea/km100/blob/24.42/md/064_01_harci_helyzetek.md#belharci-szitu%C3%A1ci%C3%B3)
 
 - [Még van 1-2 kérdés, végigmenni rajtuk](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#belharci-szitu%C3%A1ci%C3%B3)
 - [Belharcos harcértékek a Karakteralkotóba](TODO.ISSUE.karakteralkoto.ods)
@@ -178,17 +191,3 @@ Zuhanásnál az Akrobatika képzettség csökkentse a sebzést.
 ## Példák sebzésre
 
 [Egy harmadik, páncélos példa (páncéldobással!)](https://github.com/kaktusztea/km100/blob/master/md/063_08_peldaharc.md)
-
----
-## Támadó taktika
-
-Alkalmazható legyen Meglepetés szituációban?
-
-(Észrevétlen támadásnál nem alkalmazható)
-
-
----
-### Észrevétlen támadás
-
-A többszörös túlütés hogy legyen?
-
