@@ -40,6 +40,11 @@ Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/km100
 - menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradíciónak külön metamágiája van.
 
 ---
+## TODO-2
+
+Grimoire hátlapot is feldolgozni.
+
+---
 ## TODO-3
 
 - Az Ereklyék aktiválási követelményét is totál lefedi ez. Megírni. 
