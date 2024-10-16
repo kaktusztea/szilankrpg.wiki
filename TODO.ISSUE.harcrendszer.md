@@ -26,11 +26,6 @@ Alkalmazható legyen Meglepetés szituációban?
 - Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
 
 ---
-## Fegyverek
-
-[Meneth](https://github.com/kaktusztea/km100/blob/24.18/md/067_fegyverek.md#kardv%C3%ADv%C3%B3-fegyverek-harc%C3%A9rt%C3%A9kei) milyen speciális tulajdonságot adjon?
-
----
 ## Nagy méretű lények
 
 Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés, stb.
