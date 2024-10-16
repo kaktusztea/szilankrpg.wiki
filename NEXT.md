@@ -26,7 +26,7 @@ A táblázat leírásból kikerült a részletes adatlista
 - Befejezendők:
   - Harc félhomályban
   - A védekező takarásban
-  - Belharci szituáció
+  - [Belharci szituáció](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
 
 ---
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zarnyitas.md)
@@ -39,13 +39,6 @@ A táblázat leírásból kikerült a részletes adatlista
 ## Képzettség összhangok megmaradjanak?
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
-
-
----
-## Belharci szituáció
-
-[probléma lista](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
-
 
 ---
 ## Képzettség template átalakítása
