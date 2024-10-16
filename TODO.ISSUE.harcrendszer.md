@@ -7,7 +7,7 @@
 - A többszörös túlütés hogy legyen ennél?
 
 ---
-## [Támadó taktika](https://github.com/kaktusztea/km100/blob/24.42/md/064_02_harci_taktikak.md#t%C3%A1mad%C3%B3-taktika)
+### [Támadó taktika](https://github.com/kaktusztea/km100/blob/24.42/md/064_02_harci_taktikak.md#t%C3%A1mad%C3%B3-taktika)
 
 Alkalmazható legyen Meglepetés szituációban?
 
