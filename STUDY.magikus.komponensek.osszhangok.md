@@ -32,17 +32,18 @@
   - b.) Erősséget könnyítse ??
   - c.) mindkettőt   - ez lenne egyelőre?
 
+
+---
+## TODO-1
+
+Grimoire hátlapot is feldolgozni.
+
 ---
 ## TODO-2
 
 Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
 - egyesíteni a munkadoksival
 - menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradíciónak külön metamágiája van.
-
----
-## TODO-2
-
-Grimoire hátlapot is feldolgozni.
 
 ---
 ## TODO-3
