@@ -13,20 +13,23 @@ Túl bonyolult, egyszerűsíteni.
 - [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md#le%C3%BCt%C3%A9s-h%C3%A1tulr%C3%B3l-man%C5%91ver-alkalmaz%C3%A1sakor) kapcsolódó fortély
 
 ---
+## [Észrevétlen támadás](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s)
+
+A táblázat leírásból kikerült a részletes adatlista
+- a.) link a részletes leíráshoz
+- b.) visszatenni a listát  (duplicate lesz, de lesz egységes táblázat)
+
+---
+## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md)
+
+Táblázat nevek legyenek anchor linkek.
+
+---
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zarnyitas.md)
 
 - Átlapolós konfliktus.
 - A mechanika ad +2-t jelenleg Zárnyitásra.
 - Tudományok + Mechanika nem váltja ki a Zárnyitást? Szerintem nem.
-
----
-## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) oldal
-
-- Észrevétlen támadás
-  - táblázat leírásból kikerült a részletes adatlista
-  - a.) link a részletes leíráshoz
-  - b.) visszatenni a listát  (duplicate lesz, de lesz egységes táblázat)
-- Táblázat nevek legyenek anchor linkek.
 
 ---
 ## Képzettség összhangok megmaradjanak?
