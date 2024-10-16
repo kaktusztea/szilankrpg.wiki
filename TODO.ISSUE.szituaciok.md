@@ -10,6 +10,13 @@ KÉ dobás, vagy Gyorsaságpróba?
 ⭕Kidolgozni.⭕
 
 ---
+## Harcoló ember mögött settenkedni és Orvtámadást végezni.
+
+Faktorok:
+- a harcoló fél forgolódik, könnyű lebukni
+- a harcoló észlelése hogy módosul az alaphoz képest?
+
+---
 ## Ajtóstul nekirontani az ajtónyitó embernek
 
 Ez milyen szitu?
