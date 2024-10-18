@@ -23,23 +23,14 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 - Asztrálköd
 
 ---
-## A Pszí "összetevői"
+## Pszí diszciplína "csomagok"
 
-A pszí tömören a következőképpen épül fel:
-- **Pszí-alkalmazás**: 4 fokú Fortély, meghatározza a pszí használatának fokát. Kire, kikre, milyen kiterjedésben képes hatni az alkalmazó.
-- **Pszí iskola** képzettség: Ez adja a konkrét alkalmazott ismereteket (diszciplínák formájában). Átfogó képzettség, vagy Tradícióból "ingyen" kapott extra diszciplínák összessége. Az alap "iskola" a "pyarroni". Egyes "iskolák" pluszban ⭕Fortélyként (⭕vagy Háttérként??) felvehetőek.\
-Pl. "Elf pszí", "Kráni pszi".
+- Pyarroni pszí
+  - ez a "Közös" pszí
+  - **Pszí alkalmazás** képzettség adja
+  - általános, elterjedt, átlagember számára tanulható mentális út, diszciplínák
 
-Aki nem ezeket használja (fix lista), annak kell Tradíció, hogy felvehesse.
-
----
-## Pszí iskolák
-
-- Pyarroni pszí (ez a "Közös" pszí)
-  - Átfogó képzettség
-  - általános, elterjedt, átlagember számára tanulható mentális út
-
-**A többi (lent) a fenti iksola "kiterjesztése". Kezeljük őket "Bónusz Háttérként", ami "összefogja" a követelményeiket.**
+**A többi (lent) a fenti iskola "kiterjesztése". Ez a lista "összefogja" a követelményeiket.**
 
 - Dzsenn pszí
   - "Faj: Dzsenn" Háttér követelmény
