@@ -16,20 +16,21 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ---
 ## ⚜️`MODELL-A`: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
 
-Pszí használat (arkánum) képzettség:
+### Pszí használat (arkánum) képzettség
+
 - Bázis tudás
 - "Pyarroni" diszciplínák
 
 Alapból a használó csak saját magára tud hatni.
 
-Pszí kiterjesztés fortély:
-- lehetővé teszi a diszciplínák kiterjesztését, alkalmazását másra is
-- 3 fokú:
-  - `1`: másra is tud hatni
-  - `2`: több személyre tud
-  - `3`: Meridián/Siopa
+### Pszí kiterjesztés fortély
 
-Varázslói diszciplínák
+Lehetővé teszi a diszciplínák kiterjesztését, alkalmazását másra is. 3 fokú:
+- `1`: másra is tud hatni
+- `2`: több személyre tud
+- `3`: Meridián/Siopa
+
+### Varázslói diszciplínák
 - "Tradíció: Magasmágia" képzettségből jönnek
 - Alkalmazás szintje: MIN(pszí alkalmazás; Magasmágia Tradíció)
 
