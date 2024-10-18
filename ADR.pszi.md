@@ -16,7 +16,17 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ---
 ## ⚜️`MODELL-A`: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
 
-Alapból elég a Pszí arkánum, azzal saját magára tud hatni, a Pszí kiterjesztés fortély csak 3 fokú, (1:másra is tud, 2: több személyre tud, 3: Meridián/Siopa)
+Pszí használat (arkánum) képzettség:
+- 
+
+Alapból a használó csak saját magára tud hatni.
+
+Pszí kiterjesztés fortély:
+- lehetővé teszi a diszciplínák alkalmazását másra is
+- 3 fokú:
+  - `1`: másra is tud hatni
+  - `2`: több személyre tud
+  - `3`: Meridián/Siopa
 
 ### 🌀Előny-hátrány
 
