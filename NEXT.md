@@ -19,7 +19,7 @@ Aura és Pszí arkánum tartozik alá. Ezt rögzíteni valahol. A Szférák alat
 
 Van 4 modell, ezek közül választani: [HM ADR](https://github.com/kaktusztea/km100/wiki/ADR.HM)
 
-→ Próbáljuk ki, váltsunk erre: `MODELL-C `
+→ Próbáljuk ki, váltsunk erre: `MODELL-D `
 
 ---
 ## Leütés hátulról manőver
