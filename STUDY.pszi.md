@@ -33,18 +33,18 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 **A többi (lent) a fenti iskola "kiterjesztése". Ez a lista "összefogja" a követelményeiket.**
 
 - Dzsenn pszí
+  - [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_03_dzsenn_tradicio.md) képzettség része (adja ingyen)
   - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/022_faj_hatterek.md#dzsenn) Faj-Háttér
-  - Követelmény: [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_03_dzsenn_tradicio.md)" képzettség követelmény
   - Követelmény: Pszí használat képzettség nem lehet alacsonyabb, mint a "Dzsenn tradíció" képzettség
   - Spéci diszciplínákat lásd a Dzsenn tradíció leírásánál
 - Kyr/Varázslói pszí
-  - Magasmágia tradíció képzettség része (adja ingyen)
+  - [Magasmágia tradíció](https://github.com/kaktusztea/km100/blob/master/md/051_01_magasmagia.md) képzettség része (adja ingyen)
   - Spéci diszciplínákat lásd a "Magasmágia tradíció" leírásánál (⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️))
   - Követelmény: Pszí használat képzettség
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Magasmágia Tradíció)`
   - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí használat" képzettség) minimum 3.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
-  - Slan tradíció képzettség része (adja ingyen)
+  - [Slan tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_01_slan_tradicio.md) képzettség része (adja ingyen)
   - Spéci diszciplínákat lásd a "Slan tradíció" leírásánál
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Slan Tradíció)`
   - Chi harc diszciplínái: külön képzettségek: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️
