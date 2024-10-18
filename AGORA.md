@@ -1,6 +1,5 @@
 # Agóra - átbeszélendők személyesen
 
-
 ---
 ## NJK Manőver Pontja
 
@@ -10,42 +9,7 @@ Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról 
 
 Esetleg az ellenfelek MP-je mindig `0-2` között legyen?
 
-
----
-## Felvehető HM / szint
-
-Van 4 modell, ezek közül választani: [HM ADR](https://github.com/kaktusztea/km100/wiki/ADR.HM)
-
----
-## Pszí
-
-### `1.` Aura és Pszí arkánum (Belső Szféra)
-
-- [Aura(fejlesztés)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/aurafejlesztes.md) - azonos az Aurafejlesztés képzettséggel
-- [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonos a Pszí iskola képzettséggel
-
-### `2.` Pszí rendszer alapjai. Melyik modell legyen?
-
-Az A.) verzió jó, DE kakukktojás hogy az arkánum (képzettség, alkalmazás) fölött egy 4 fokú fortély van, nem egy Tradíció iskola.
-Viszont: lehet, hogy túl sok 2 fullos primer képzettség erre... (?)
-
-- A.) Aktuális: Pszí fortély (4 fokú) - ez a technika. Plusz megadja, hogy kire tudja használni
-- B.) Alapból elég a Pszí arkánum, azzal saját magára tud hatni, a Pszí fortély csak 3 fokú, (1:másra is, 2: , 3: Meridián)
-- B.) Pszi fortély is legyen inkább Tradíció képzettség és 1 db arkánum van alatta: Pszí alkalmazás/arkánum (ebben vannak a diszciplínák). A pszí forélynak megfelelő fokok itt: 3, 6, 9, 12. képzettség-szint.
-
-### `3.` átnevezések
-
-Karakteralkotó ods-ben is átvezetni!!
-
-- 4 fokú fortély
-  - régi név: Pszí alkalmazás
-  - új név: Pszí technika
-  - VAGY: legyen képzettség (Tradíció) ez is
-
-- Képzettség
-  - régi név: Pszí iskola
-  - új név: Pszí használat  (Pszí alkalmazás? Pszí arkánum?)
-
+Alternatíva: NJK kapjon konstans `+1` bónuszt, DE NE legyen Manőver Pontja.
 
 ---
 ## Varázslók Mágikus Akarata
