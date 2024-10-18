@@ -11,7 +11,7 @@ Egyelőre kipróbáljuk, hogy váltunk `MODELL-A`-ról `MODELL-D`-re.
 - ❌ `MODELL-A`: `6 + Ügyesség`
 - ❌ `MODELL-B`: Konstans 8 vagy 9 vagy 10
 - ❌ `MODELL-C`: Márk
-- ✅ `MODELL-D`: Márk feat Bálint: SUM(harcmodor szint + harci fortély fokok) x 3
+- ✅ `MODELL-D`: Márk feat Bálint: `SUM(harcmodor szint + harci fortély fokok) x 3`
 
 <br />
 
