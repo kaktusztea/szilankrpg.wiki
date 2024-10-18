@@ -33,22 +33,25 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 **A többi (lent) a fenti iskola "kiterjesztése". Ez a lista "összefogja" a követelményeiket.**
 
 - Dzsenn pszí
-  - "Faj: Dzsenn" Háttér követelmény
-  - "Tradíció: Dzsenn" képzettség követelmény
-  - A "Pyarroni" pszí iskola (Átfogó ) a része, de fel kell venni KP-ból külön (Pszí-iskola) és nem lehet alacsonyabb, mint a "Tradíció: Dzsenn" képzettség.
-- Kyr pszí
-  - A "Pyarroni" **Pszí-iskola** (Átfogó) a Kyr pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Magasmágia képzettség!
-  - Magasmágia tradíció képzettség részei a spéci pszi diszciplínákat == a tradició szintjével, amik nem részei az alap Pszí-iskola képzettségnek.
-    - Spéci, varázslói diszciplínákat ad?: ⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️)
-  - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí-iskola" képzettség) minimum 6.szinten, **akkor nem tud a karakter varázsolni!**
+  - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/022_faj_hatterek.md#dzsenn) Faj-Háttér
+  - Követelmény: [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_03_dzsenn_tradicio.md)" képzettség követelmény
+  - Követelmény: Pszí használat képzettség nem lehet alacsonyabb, mint a "Dzsenn tradíció" képzettség
+  - Spéci diszciplínákat lásd a Dzsenn tradíció leírásánál
+- Kyr/Varázslói pszí
+  - Magasmágia tradíció képzettség része (adja ingyen)
+  - Spéci diszciplínákat lásd a "Magasmágia tradíció" leírásánál (⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️))
+  - Követelmény: Pszí használat képzettség
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Magasmágia Tradíció)`
+  - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí használat" képzettség) minimum 3.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
   - Slan tradíció képzettség része (adja ingyen)
-  - A "Pyarroni" **Pszí-iskola** (Átfogó) a Slan pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Slan képzettség!
-  - Spéci, Slan diszciplínákat ad
+  - Spéci diszciplínákat lásd a "Slan tradíció" leírásánál
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Slan Tradíció)`
+  - Chi harc diszciplínái: külön képzettségek: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️
 - Siopa pszí
   - Siopa tradíció képzettség része (adja ingyen)
-  - A "Pyarroni" **Pszí-iskola** (Átfogó) a Siopa pszí része, de fel kell venni KP-ból külön és nem lehet alacsonyabb, mint a Siopa képzettség!
-  - Spéci, Siopa diszciplínákat ad
+  - Spéci, Siopa diszciplínákat ad ⭕️Siopa tradíció ??⭕️
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Siopa(?)⭕️ Tradíció)`
 - Elf pszi
   - itt is varázslói tradició kell hozzá
 - Godoni pszí tűzvarázslóknál
@@ -59,11 +62,6 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 - **pro**: egyes (nem túl tápos) faj-specifikus diszciplínákat ingyen megkapnak (elf, törpe)
 - **kontra**: egyes diszciplínákat nem tudnak használni
 - fajok között nincs pszí-képesség átjárás
-
-## Ősfajok pszí képességei
-
-- [Dzsenn tradíció és -pszí](https://github.com/kaktusztea/km100/blob/master/md/053_03_dzsenn_tradicio.md)
-  
 
 ---
 ## Pszí diszciplínák használata
