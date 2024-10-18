@@ -62,13 +62,13 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 
 ## Ősfajok pszí képességei
 
-- [Dzsenn tradíció és -pszí](https://github.com/kaktusztea/km100/blob/master/md/044_01_dzsenn_tradicio.md)
+- [Dzsenn tradíció és -pszí](https://github.com/kaktusztea/km100/blob/master/md/053_03_dzsenn_tradicio.md)
   
 
 ---
 ## Pszí diszciplínák használata
 
-⭕️PLAN-A⭕️
+⭕️MODELL-A⭕️
 
 - Mint a varázslásnál
 - diszciplínák vannak használati szintjei (biztos tudás) vagy Nehézségei (ha lehet próbadobással használni) ⭕️VAGY: a Pszí csak biztos tudásból mehessen⭕
