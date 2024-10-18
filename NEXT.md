@@ -5,6 +5,13 @@
 → [MÁGIA NEXT](NEXT.magia)
 
 ---
+## Felvehető HM / szint
+
+Van 4 modell, ezek közül választani: [HM ADR](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+
+→ Próbáljuk ki, váltsunk erre: `MODELL-C `
+
+---
 ## Leütés hátulról manőver
 
 Túl bonyolult, egyszerűsíteni.
