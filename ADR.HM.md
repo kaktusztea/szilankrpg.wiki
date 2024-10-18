@@ -24,7 +24,7 @@ Ez volt az eredeti modell.
 
 - Jó, mert egyszerű
 - Jó, mert {érv-2}
-- Rossz, mert ???
+- Rossz, mert nem éri meg pl. Slan képzettségeket felvenni. Inkább kitömöm magam HM-mel.
 
 <br />
 
@@ -38,6 +38,7 @@ Ne képlet legyen, hanem egy konkrét szám.
 - Jó, mert nagyon egyszerű
 - Jó, mert könnyebb a karakter TSz-eket nagyjából erősségben belőni
 - Rossz, mert nem jutalmazza a magasabb Ügyességet, harci ismereteket
+- Rossz, mert nem éri meg pl. Slan képzettségeket felvenni. Inkább kitömöm magam HM-mel.
 
 <br />
 
@@ -66,7 +67,7 @@ Ezek adnak pool pontot:
 ### 🌀Előny-hátrány
 
 - Jó, mert jobban részt vesz minden harci ismeret
-- Rossz, mert eléggé bonyolult, nagyon nehéz pontosan követni, ha pl. egy harci fortélyt növelek, akkor ez is növekszik.
+- Rossz, mert talán bonyolult, nagyon nehéz pontosan követni, ha pl. egy harci fortélyt növelek, akkor ez is növekszik.
 - Rossz, mert túl sok a külső változó
 - Rossz, mert:
   - Nagyon limitál. Attila Scorpion karaktere (6.Tsz):
@@ -91,4 +92,4 @@ Minden harci fortély fok: `+3 HM` pool.
 ---
 ## Megjegyzések
 
-Még megy a vacillálás.
+Még megy a vacillálás. Egyelőre kipróbáljuk a `MODELL-D`-t.
