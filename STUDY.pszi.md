@@ -35,7 +35,7 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 - Dzsenn pszí
   - [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_03_dzsenn_tradicio.md) képzettség része (adja ingyen)
   - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/022_faj_hatterek.md#dzsenn) Faj-Háttér
-  - Követelmény: Pszí használat képzettség nem lehet alacsonyabb, mint a "Dzsenn tradíció" képzettség
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Dzsenn Tradíció)`
   - Spéci diszciplínákat lásd a Dzsenn tradíció leírásánál
 - Kyr/Varázslói pszí
   - [Magasmágia tradíció](https://github.com/kaktusztea/km100/blob/master/md/051_01_magasmagia.md) képzettség része (adja ingyen)
