@@ -3,26 +3,12 @@
 - [RAW Pszí](./RAW.pszi) - felhasználni fejlesztéshez, ami jó, azt ide
 - [Pszí diszciplínák táblázata](./STUDY.pszi.diszciplinak)\
 más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun). A táblázatok tartalmainak átnézése. Kidobni, ami nem kell, összevonni, amit lehet, kiegyensúlyozni. Ezek után az egyes diszciplínák kifejtése.
-
 - [Kráni pszí](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true) - ⭕ezeket még a fenti táblázatba is betenni
 
 ---
 ---
-## Bevezető
 
-A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - direktben, nem pedig a Manasíkon. Manamentes területen is lehet használni.\
-⭕️⭕️ez ellen nem védene az Aura, mert az a Manasíkon hat!! Valamit kitalálni⭕️⭕️
 
-### Asztrális diszciplínák
-
-⭕️Ezek még természetesen változhatnak. Összevonhatunk, törölhetünk, átdolgozhatunk belőlük.⭕️
-- Asztrál szem
-- Megfélemlítés
-- Vágy kioltása
-- Asztrálfátyol
-- Asztrálköd
-
----
 ## Pszí diszciplína "csomagok"
 
 - Pyarroni pszí
@@ -72,3 +58,22 @@ A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - dire
 - diszciplínák vannak használati szintjei (biztos tudás) vagy Nehézségei (ha lehet próbadobással használni) ⭕️VAGY: a Pszí csak biztos tudásból mehessen⭕
 - at-will és próbadobásos
 - ami próbadobás, az csökkenti a Pszí képzettség szintjét ideiglenesen
+
+
+---
+## Hatásmechanizmus
+
+A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - direktben, nem pedig a Manasíkon. Manamentes területen is lehet használni.\
+⭕️⭕️ez ellen nem védene az Aura, mert az a Manasíkon hat!! Valamit kitalálni⭕️⭕️
+
+Szerintem ez ellen is védjen az Aura.
+
+---
+### Asztrális diszciplínák
+
+⭕️Ezek még természetesen változhatnak. Összevonhatunk, törölhetünk, átdolgozhatunk belőlük.⭕️
+- Asztrál szem
+- Megfélemlítés
+- Vágy kioltása
+- Asztrálfátyol
+- Asztrálköd
