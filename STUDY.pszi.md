@@ -34,7 +34,7 @@ más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
   - [Slan tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_01_slan_tradicio.md) képzettség része (adja ingyen)
   - Spéci diszciplínákat lásd a "Slan tradíció" leírásánál
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Slan Tradíció)`
-  - Chi harc diszciplínái: külön képzettségek: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️
+  - Chi harc diszciplínái: ezek külön **képzettségek**: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️
 - Siopa pszí
   - Siopa tradíció képzettség része (adja ingyen)
   - Spéci, Siopa diszciplínákat ad ⭕️Siopa tradíció ??⭕️
