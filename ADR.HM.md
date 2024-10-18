@@ -8,7 +8,7 @@ Hány Harcérték Módosítót (`HM`) lehessen felvenni szintenként?
 
 Egyelőre kipróbáljuk, hogy váltunk `MODELL-A`-ról `MODELL-D`-re.
 
-- ✅ `MODELL-A`: `6 + Ügyesség
+- ✅ `MODELL-A`: `6 + Ügyesség`
   - Ezt választottuk, mert {érvek felsorolása}
   - Jó, mert {pozitív következmények felsorolása}
   - Rossz, mert {negatív következmények felsorolása}
