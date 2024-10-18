@@ -14,18 +14,6 @@ Aura és Pszí arkánum tartozik alá. Ezt rögzíteni valahol. A Szférák alat
 - [Aura(fejlesztés)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/aurafejlesztes.md) - azonos az Aurafejlesztés képzettséggel
 - [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonos a Pszí iskola képzettséggel
 
-### Átnevezések
-
-❗ Karakteralkotó ods-ben is átvezetni ❗
-
-- 3 fokú fortély
-  - régi név: Pszí alkalmazás
-  - új név: Pszí kiterjesztés
-
-- Képzettség
-  - régi név: Pszí iskola
-  - új név: Pszí használat
-
 ---
 ## Felvehető HM / szint
 
