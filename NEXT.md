@@ -16,7 +16,7 @@ Aura és Pszí arkánum tartozik alá. Ezt rögzíteni valahol. A Szférák alat
 
 ### Átnevezések
 
-Karakteralkotó ods-ben is átvezetni!!
+❗ Karakteralkotó ods-ben is átvezetni ❗
 
 - 3 fokú fortély
   - régi név: Pszí alkalmazás
