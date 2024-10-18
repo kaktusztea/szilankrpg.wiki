@@ -32,7 +32,7 @@ Lehetővé teszi a diszciplínák kiterjesztését, alkalmazását másra is. 3 
 
 ### Varázslói diszciplínák
 - "Tradíció: Magasmágia" képzettségből jönnek
-- Alkalmazás szintje: MIN(pszí alkalmazás; Magasmágia Tradíció)
+- Alkalmazás szintje: `MIN(pszí alkalmazás; Magasmágia Tradíció)`
 
 ### 🌀Előny-hátrány
 
