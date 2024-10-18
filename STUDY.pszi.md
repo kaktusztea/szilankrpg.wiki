@@ -1,5 +1,6 @@
 ## Doksik
 
+- [Pszí ADR](https://github.com/kaktusztea/km100/wiki/ADR.pszi)
 - [RAW Pszí](./RAW.pszi) - felhasználni fejlesztéshez, ami jó, azt ide
 - [Pszí diszciplínák táblázata](./STUDY.pszi.diszciplinak)\
 más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun). A táblázatok tartalmainak átnézése. Kidobni, ami nem kell, összevonni, amit lehet, kiegyensúlyozni. Ezek után az egyes diszciplínák kifejtése.
