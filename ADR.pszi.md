@@ -6,12 +6,10 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ---
 ## Megoldási modellek
 
-- ✅{első modell}
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
-- ❌{második modell}
-- ❌{harmadik modell}
+- ✅ MODELL-A
+  - Ezt választottuk, mert jobban passzol a meglevő rendszerbe, átláthatóbb
+- ❌ MODELL-B
+- ❌ MODELL-C
 
 <br />
 
@@ -23,7 +21,6 @@ Alapból elég a Pszí arkánum, azzal saját magára tud hatni, a Pszí kiterje
 ### 🌀Előny-hátrány
 
 - Jó, mert nem lesz kivétel, ahogy működik. Bázis: képzettség, fortély csak kiterjeszt
-- Rossz, mert {érv-2}
 
 <br />
 
@@ -36,7 +33,6 @@ Pszí kiterjesztés fortély (4 fokú) is kell hozzá - ez a technika - megadja,
 
 ### 🌀Előny-hátrány
 
-- Jó, mert {érv-1}
 - Rossz, mert "bontja" a standard működést.
 
 <br />
@@ -49,42 +45,11 @@ Pszi használat fortély is legyen inkább **Tradíció képzettség** és 1 db 
 ### 🌀Előny-hátrány
 
 - Jó, mert mágiához hasonlatos struktúra
-- Rossz, mert túlbonyolított, a 
-- Rossz, mert {érv-2}
+- Rossz, mert túlbonyolított, a Tradíció képzettség, nem tudjuk, mit ad.
 
 <br />
 
 ---
 ## Megjegyzések
 
-{megjegyzéseket ide}
-
-
-# Pszí
-
-### `1.` Aura és Pszí arkánum (Belső Szféra)
-
-- [Aura(fejlesztés)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/aurafejlesztes.md) - azonos az Aurafejlesztés képzettséggel
-- [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonos a Pszí iskola képzettséggel
-
-### `2.` Pszí rendszer alapjai. Melyik modell legyen?
-
-Az A.) verzió jó, DE kakukktojás hogy az arkánum (képzettség, alkalmazás) fölött egy 4 fokú fortély van, nem egy Tradíció iskola.
-Viszont: lehet, hogy túl sok 2 fullos primer képzettség erre... (?)
-
-- A.) Aktuális: 
-- B.) 
-- B.) 
-
-### `3.` átnevezések
-
-Karakteralkotó ods-ben is átvezetni!!
-
-- 4 fokú fortély
-  - régi név: Pszí alkalmazás
-  - új név: Pszí technika
-  - VAGY: legyen képzettség (Tradíció) ez is
-
-- Képzettség
-  - régi név: Pszí iskola
-  - új név: Pszí használat  (Pszí alkalmazás? Pszí arkánum?)
+Nincs egyelőre.
