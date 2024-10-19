@@ -78,6 +78,7 @@ A heading egyel kijjebb lesz.
 
 - a meglevőket frissíteni
 - újakat kitalálni
+- linkek rájuk a kapcsolódó képzettségek/fortélyok oldalain
 
 
 ---
