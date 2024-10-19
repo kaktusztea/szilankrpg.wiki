@@ -1,11 +1,6 @@
 # AGÓRA Márkkal - 2. alkalomra
 
 ---
-## 0️⃣ Pszí
-
-Lásd [link](https://github.com/kaktusztea/km100/wiki/AGORA#psz%C3%AD).
-
----
 ## 1️⃣ Feketemágia hatása Edzettségre
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
