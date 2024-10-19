@@ -1,6 +1,5 @@
 # AGÓRA Márkkal - 2. alkalomra
 
----
 ## 1️⃣ Feketemágia hatása Edzettségre
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
@@ -70,7 +69,9 @@ Ne legyen bonyolult és sok számolás.
 ## 6️⃣ Orvoslás == Gyógyítás Arkánum
 
 Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
+
 Ugyanaz, ami most az Orvoslás, csak besoroljuk a széférák alá.
+
 A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal hatékonyabb.
 
 
@@ -85,13 +86,18 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 ## 8️⃣ Gyors kezdeményezés  (harci)
 1. fok követelmény: +2 gyors vagy +2 int.
 2. fok követelmény: +2 gyors ÉS +2 int
-- 2 fokú: +4, +8 KÉ
+
+Márk által javasolt növelés:\
+maradjon 2 fokú, de nagyobb bónusz: +4, +8 KÉ
+
 🔺Szerintem ez túl táp.
 
 ---
 ## 9️⃣ Max HM
 
 [ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+
+Kipróbáljuk a `MODELL-D`-t.
 
 ---
 ## 🔟 Legyen egyáltalán Mágia Komplexitás?
