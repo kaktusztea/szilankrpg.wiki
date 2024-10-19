@@ -58,6 +58,11 @@ A táblázat leírásból kikerült a részletes adatlista
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
 ---
+## Oldalak közti linkek
+
+Minden oldal alján legyen egy vonal és alatta egy link a következő oldalra, alatta pedig egy "Nyitóoldal" link.
+
+---
 ## Képzettség template átalakítása
 
 A heading egyel kijjebb lesz.
