@@ -58,6 +58,12 @@ Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik
 - hard követelmény
 - soft követelmény
 
+---
+[Képzettség Fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
+
+Hard követelmény: nem is dobhat.
+
+Legyen soft is? (-6)
 
 ---
 ## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
@@ -67,7 +73,7 @@ Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 Melyik képzettséget mikor használjuk?
 
 ---
-## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség szabad hátterei
+## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség Szabad Hátterei
 
 Mik legyenek?
 
@@ -80,12 +86,7 @@ Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 
 - 1 ingyenes csak a képzettség 3. szintjétől??
 - Ha 2 képzettség azonos SzH-t adhat, akkor az 1-1 ingyenesnek ugyanannak kelljen lennie (hm?)
 
----
-## [Képzettség Fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
 
-Hard követelmény: nem is dobhat.
-
-Legyen soft is? (-6)
 
 ---
 ## Táp kategóriák
@@ -149,6 +150,7 @@ Miket?
 ## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
+- Van már Városi jártasság képzettség amúgy
 
 ---
 ## Történelemismeret és Tudományok
@@ -201,13 +203,6 @@ Ugyanaz? Jelenleg mindkettő van.
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
-
-
----
-## Szimpatikus mágia hova menjen?
-
-Sors befolyásolás alá?
-
 
 ---
 ## [Arkánumok](https://github.com/kaktusztea/km100/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/km100/blob/master/md/050_tradiciok.md)
