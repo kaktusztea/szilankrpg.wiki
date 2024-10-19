@@ -74,6 +74,13 @@ A heading egyel kijjebb lesz.
 → Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
 
 ---
+## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldalak frissítése
+
+- a meglevőket frissíteni
+- újakat kitalálni
+
+
+---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
