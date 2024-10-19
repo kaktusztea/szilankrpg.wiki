@@ -50,7 +50,14 @@ Most 2 fokú. Legyen 1?
 ---
 ## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md) képzettség
 
-Keresés fortély nélkül hogy működjön?
+[Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
+
+Fortély ugye hard-követelmény. Nélküle nem is lehet dobni. Ez viszont túl szigorú. `-3`-as soft követelményként kéne, mint a Szabad Hátterek.
+
+Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik 
+- hard követelmény
+- soft követelmény
+
 
 ---
 ## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
