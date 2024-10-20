@@ -15,13 +15,6 @@ Aura és Pszí arkánum tartozik alá. Ezt rögzíteni valahol. A Szférák alat
 - [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonos a Pszí iskola képzettséggel
 
 ---
-## Felvehető HM / szint
-
-Van 4 modell, ezek közül választani: [HM ADR](https://github.com/kaktusztea/km100/wiki/ADR.HM)
-
-→ Próbáljuk ki, váltsunk erre: `MODELL-D `
-
----
 ## Leütés hátulról manőver
 
 Túl bonyolult, egyszerűsíteni.
