@@ -14,3 +14,11 @@ Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokb
 Kellenek "gyári", kész karakterek - hasonlóak a kaszt alapú példákhoz - hogy egy kezdő is bele tudjon ugrani.
 
 Link rá az [Áttekintés](https://github.com/kaktusztea/km100/blob/master/md/003_attekintes.md) oldalon.
+
+---
+## Onboarding leírás
+- template karakterek
+- mágia struktúra leirás, hogy tiszta legyen egy újoncnak, hogy mit miért kell felvenni
+  - tradicio  (alapozás)
+  - arkánumok / szférák  (oszlopok)
+  - mágikus fortélyok  (levelek)
