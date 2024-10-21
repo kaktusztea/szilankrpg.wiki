@@ -1,5 +1,10 @@
 # ISSUES
 
+## KP / Szint
+
+Lehet, hogy 50 helyett 60 KP/Szint kell, a Primer Maxra költehtő KP BUG miatt (véletlenül 50-el több lett).
+
+---
 ## Bevezető szöveg
 
 https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
