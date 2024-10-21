@@ -1,3 +1,11 @@
+## Onboarding leírás
+- template karaktereket készíteni!
+- mágia struktúra leirás, hogy tiszta legyen egy újoncnak, hogy mit miért kell felvenni
+  - tradicio  (alapozás)
+  - arkánumok / szférák  (oszlopok)
+  - mágikus fortélyok  (levelek)
+
+
 ## Karakteralkotó manual
 
 - Ilyen még nincs, megcsinálni markdown-ban?
@@ -9,16 +17,17 @@ Leírni freetext-ben a karakteralkotás javasolt menetét.
 Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokban a képzettségek kiterjesztéseként. Példák.
 
 ---
+## [Nyitó oldalra](https://github.com/kaktusztea/km100/blob/master/README.md)
+
+Nulláról építed fel a karakteredet, nincsenek kasztok.
+
+Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt.
+
+
+---
 ## Példakarakterek
 
 Kellenek "gyári", kész karakterek - hasonlóak a kaszt alapú példákhoz - hogy egy kezdő is bele tudjon ugrani.
 
 Link rá az [Áttekintés](https://github.com/kaktusztea/km100/blob/master/md/003_attekintes.md) oldalon.
 
----
-## Onboarding leírás
-- template karakterek
-- mágia struktúra leirás, hogy tiszta legyen egy újoncnak, hogy mit miért kell felvenni
-  - tradicio  (alapozás)
-  - arkánumok / szférák  (oszlopok)
-  - mágikus fortélyok  (levelek)
