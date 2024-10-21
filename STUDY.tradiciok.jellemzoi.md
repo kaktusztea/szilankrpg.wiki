@@ -52,7 +52,7 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
 
 - Közép:
   - Olyan erőkkel játszanak, amiket nem feltétlenül értenek
-  - Vannak detektálós varázslataik (jobb, mint a pap), de alap megérzéseik nincsenek varázslás nélkül (rosszabb, mint a Magaasmágia)
+  - Vannak detektálós varázslataik (jobb, mint a pap), de alap megérzéseik nincsenek varázslás nélkül (rosszabb, mint a Magasmágia)
 
 - Előny: 
   - viszont nem operál durva komponensekkel magasabb szintteken sem. Pl. akasztott ember zsírja drágakő helyett.
