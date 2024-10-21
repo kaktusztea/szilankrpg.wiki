@@ -45,6 +45,16 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 <br />
 
 ---
+## Mágia mellékhatások, kiszámíthatatlansági tényezők
+
+Hogy jelenjen meg a játékban?
+
+Mi legyen a matematikai modell?
+
+Milyen jellemzők befolyásolják?
+
+
+---
 ## Istenek jellemzői
 
 [link](STUDY.istenek.jellemzoi)
