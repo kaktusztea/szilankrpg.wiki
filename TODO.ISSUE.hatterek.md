@@ -15,3 +15,9 @@ Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedte
 Befolyásolást is terjessze ki? (énekkel elbájolni)
 
 Ellene: Emberismeret + Éneklés? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
+
+---
+## Lovaglás és Léglovaglás képzettségek
+
+Elvenni itt is az ingyenes Szabad Hátteret.
+Lénylovas SzH-re hivatkozni, és `-3`.
