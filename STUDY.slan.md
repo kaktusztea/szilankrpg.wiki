@@ -34,7 +34,8 @@ Ez a 4, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket,
 
 - Aranyharang (slan iskola/arkánum)
 - Belső Idő (slan iskola/arkánum)
-- Kiáltás (slan iskola/arkánum)
+- Kiáltás / Sebzés / Halálos ujj (slan iskola/arkánum)
+  - magas szinten "levegő csapás": belevág a levegőbe és a csapás pár méterre történik (félmágikus hatás)
 - Harcmeditáció (slan iskola/arkánum)
 
 ### MODELL-A
@@ -117,6 +118,11 @@ Egyedi, Harcművész-iskola specifikus technika.
 #### Egyedi technikák
 
 KM dönt, hogy mit enged és milyen követelményekkel tanulható.
+
+---
+#### Karművész kardja
+
+A Slan Tradíció adja a kardja mágikusságát.
 
 ---
 #### Slan stílusok
