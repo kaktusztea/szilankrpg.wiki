@@ -3,6 +3,13 @@
 → [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 ---
+## Manővereket lehessen támadó/védő taktikával együtt végezni?
+
+Elvileg nem (??). Csekkolni a leírást.
+
+Manőver példák aktualizáltak?
+
+---
 ## Manővereket az ingame segédletbe
 
 Beírni. Formázást kitalálni, nem tudom, hogy lehet ne táblázatosítani. Lehet, hogy nem is kell.
