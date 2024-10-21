@@ -20,6 +20,11 @@ Wiki oldalak
 <br />
 
 ---
+## Mágiarendszer aloldalak
+
+Filenév számozásuk szakadozott.
+
+---
 ## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról. Leginkább az első pár bekezdés, a többi egész jó.
