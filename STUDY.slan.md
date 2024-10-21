@@ -130,8 +130,10 @@ A Slan Tradíció adja a kardja mágikusságát.
 Ezek nem bónuszokat adnak, hanem **megkötéseik vannak**. Pl. csak Slan fegyvereket használhat Kardvívásban.
 
 ⚡ **Példa: Sien-su**
-- követelménye: Kétkezes harc - `3.fok`
-
+- követelménye:
+  - Kétkezes harc - `3.fok`
+  - Nem tanulhat Zúzás Harcmodort
+  - Nem tanulhat Kardvívás Harcmodort ?
 
 ---
 ---
