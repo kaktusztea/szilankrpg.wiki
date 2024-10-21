@@ -40,7 +40,7 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
 - Tudományos ismeretanyagot ad, a konkrét arkánumok ismeret képzettségként is funkcionálnak. Sok tudományos ismerete van a mágiáról. "Sokat olvastam a haragról." - Asztrálmágus
 - Jellegeket érzékel (9, 12, 15. szintek spéciei)
   - Pl. Asztrálmágus hangulatokat érez az Aurájával. Ezek iskolánként vannak.
-  - "Valami nem stimmel az idővel" - 
+  - "Valami nem stimmel az idővel" - Időmágus
   - szuper jó térérzéke van - magas szintű Térmágus
 - neki van a legerősebb visszacsatolása a mágiáról
 
