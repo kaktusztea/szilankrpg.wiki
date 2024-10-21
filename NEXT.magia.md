@@ -50,6 +50,13 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 <br />
 
 ---
+## Mágia Arkánum képzettségek
+
+Leírni bennük, hogy ezek mást-mást jelentenek az egyes Tradíciók esetén, de mindegyiknél ezeket kell felvenni.
+
+Leírni, hogy mindegyik tradíció-specifikus formulánál ott vannak az arkánum követelmények. Pl. "Természeti, Asztrál"
+
+---
 ## Mágia mellékhatások, kiszámíthatatlansági tényezők
 
 Hogy jelenjen meg a játékban?
