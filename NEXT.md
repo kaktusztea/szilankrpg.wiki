@@ -5,6 +5,12 @@
 → [MÁGIA NEXT](NEXT.magia)
 
 ---
+## Beírni Manőverek fejezetbe
+
+"Észrevétlen támadást igénylő manővernél az Ellenpróba a védekező harci ösztönét jelképezi".
+
+
+---
 ## Pszí
 
 ### Belső Szféra
