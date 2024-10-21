@@ -21,6 +21,11 @@ Aura és Pszí arkánum tartozik alá. Ezt rögzíteni valahol. A Szférák alat
 - [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonos a Pszí iskola képzettséggel
 
 ---
+## km100 ősrégi füzet jegyzetek
+
+Megkeresni őket (ha vannak).
+
+---
 ## Leütés hátulról manőver
 
 Túl bonyolult, egyszerűsíteni.
