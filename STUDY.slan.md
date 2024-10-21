@@ -156,7 +156,9 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
   - Átgondolni, mert ezt bazi nehéz számolni játék közben) és sokszor értelme sincs.
 - Wuxia
   - "fejlesztett akrobatika" - ez a régi "Testsúlyváltoztatás"
+  - megáll a a kard pengéjén (magas szint). Lehet más Slan diszciplínákkal kombinálni.
   - Vizen fut, falon mászik
+
   - Mozdíthatatlanság
 - Halálos ujj
   - Harc közben ne legyen alkalmazható
