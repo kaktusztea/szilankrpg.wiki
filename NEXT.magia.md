@@ -53,6 +53,9 @@ Mi legyen a matematikai modell?
 
 Milyen jellemzők befolyásolják?
 
+Esetleg adott mágiatípusok randomabbak legyenek másoknál?
+
+Arkánum-szintű randomitás?
 
 ---
 ## Istenek jellemzői
