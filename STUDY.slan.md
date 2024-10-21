@@ -125,11 +125,11 @@ KM dönt, hogy mit enged és milyen követelményekkel tanulható.
 A Slan Tradíció adja a kardja mágikusságát.
 
 ---
-#### Slan stílusok
+#### Slan stílusok, harcművész iskolák
 
-Szerintem ezek ne legyenek.
+Ezek nem bónuszokat adnak, hanem **megkötéseik vannak**. Pl. csak Slan fegyvereket használhat Kardvívásban.
 
-⭕Sien-su
+⚡ **Példa: Sien-su**
 - követelménye: Kétkezes harc - `3.fok`
 
 
