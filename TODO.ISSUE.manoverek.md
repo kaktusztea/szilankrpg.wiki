@@ -11,6 +11,22 @@ Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
 **Hátulról**: `-4`-et ad a **Nehézségre** mindig.
 
 ---
+## Leütés hátulról
+
+Nehézség: `6` legyen
+
+Legyen szinkronban a `-4` nehézséggel ami pl. a Belharcba kerüles bónusza hátulról: `10-4`
+
+```
+Területre / Pontra támadás:
+Fej legyen 10-es
+
+Testen pontra: 10
+Fej: 10
+Fejen pontra: 12
+```
+
+---
 ## Manővereket lehessen támadó/védő taktikával együtt végezni?
 
 Elvileg nem (??). Csekkolni a leírást.
