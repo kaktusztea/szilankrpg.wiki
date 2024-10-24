@@ -18,6 +18,8 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 
 ### Pszí használat (arkánum) képzettség
 
+A [Belső Szféra](https://github.com/kaktusztea/km100/blob/master/md/097_magikus_szferak_arkanumok.md#bels%C5%91-szf%C3%A9ra) alá tartozó Pszí arkánum == azonos a [Pszí használat képzettséggel]([Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.misztikus/pszi_hasznalat.md))
+
 - Bázis tudás
 - "Pyarroni" diszciplínák
 
