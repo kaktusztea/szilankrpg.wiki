@@ -20,20 +20,18 @@ A táblázat leírásból kikerült a részletes adatlista. Mi legyen?
 - b.) visszatenni a listát  (duplicate lesz, de lesz egységes táblázat)
 
 ---
-## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md)
+## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) befejezendők
 
-- Táblázat nevek legyenek anchor linkek.
-- Befejezendők:
-  - Harc félhomályban
-  - A védekező takarásban
-  - [Belharci szituáció](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
+- Harc félhomályban
+- A védekező takarásban
+- [Belharci szituáció](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
 
 ---
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zarnyitas.md)
 
-- Átlapolós konfliktus.
-- A mechanika ad +2-t jelenleg Zárnyitásra.
-- Tudományok + Mechanika nem váltja ki a Zárnyitást? Szerintem nem.
+- Átlapolós konfliktus
+- A mechanika ad +2-t jelenleg Zárnyitásra
+- Tudományok + Mechanika nem váltja ki a Zárnyitást? Szerintem nem
 
 ---
 ## Képzettség összhangok megmaradjanak?
