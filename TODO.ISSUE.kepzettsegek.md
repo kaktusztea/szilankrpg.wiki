@@ -9,6 +9,7 @@ Kidolgozni őket.
 
 Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
 
+A Szabad Hátterek kiváltják. Vagy ha nem is, a két alrendszer átlapolódik, túlbonyolítja a játékmenetet. Nem tudni, mikor melyiket kéne használni.
 
 ---
 
