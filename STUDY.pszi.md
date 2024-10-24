@@ -1,8 +1,15 @@
 ## Doksik
 
+### WORK
+
+- [Pszí ÉLES doksi fejezet](https://github.com/kaktusztea/km100/blob/master/md/080_pszi.md)
 - [ADR: Pszí integrálása](https://github.com/kaktusztea/km100/wiki/ADR.pszi)
-- [RAW Pszí](./RAW.pszi) - felhasználni fejlesztéshez, ami jó, azt ide
-- [Pszí diszciplínák táblázata](./STUDY.pszi.diszciplinak)\
+- [RAW Pszí](RAW.pszi) - felhasználni fejlesztéshez, ami jó, azt ide
+
+### Pszí diszciplínák
+
+- [Pszí diszciplínák ÉLES doksi](https://github.com/kaktusztea/km100/blob/master/md/081_pszi_diszciplinak.md)
+- [Pszí diszciplínák táblázata STUDY](STUDY.pszi.diszciplinak)\
 más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun). A táblázatok tartalmainak átnézése. Kidobni, ami nem kell, összevonni, amit lehet, kiegyensúlyozni. Ezek után az egyes diszciplínák kifejtése.
 - [Kráni pszí](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true) - ⭕ezeket még a fenti táblázatba is betenni
 
