@@ -5,7 +5,7 @@
 Kidolgozni őket.
 
 ---
-## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md) legyenek?
+## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
 
 Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
 
