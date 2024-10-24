@@ -22,7 +22,7 @@ Túl bonyolult, egyszerűsíteni.
 - [Belharci szituáció](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
 
 ---
-## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/zarnyitas.md)
+## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.alvilagi/zarnyitas.md)
 
 - Átlapolós konfliktus
 - A mechanika ad +2-t jelenleg Zárnyitásra
