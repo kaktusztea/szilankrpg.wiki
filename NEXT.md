@@ -5,11 +5,6 @@
 → [MÁGIA NEXT](NEXT.magia)
 
 ---
-## km100 ősrégi füzet jegyzetek
-
-Megkeresni őket (ha vannak).
-
----
 ## Leütés hátulról manőver
 
 Túl bonyolult, egyszerűsíteni.
