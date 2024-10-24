@@ -1,6 +1,11 @@
 # Agóra - átbeszélendők személyesen
 
 ---
+## Képzettség összhangok megmaradjanak?
+
+[link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
+
+---
 ## NJK Manőver Pontja
 
 A JK a kaland során folyamatosan használja pontjait.
