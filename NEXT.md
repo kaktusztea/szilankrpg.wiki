@@ -5,12 +5,6 @@
 → [MÁGIA NEXT](NEXT.magia)
 
 ---
-## Beírni Manőverek fejezetbe
-
-"Észrevétlen támadást igénylő manővernél az Ellenpróba a védekező harci ösztönét jelképezi".
-
-
----
 ## Pszí
 
 ### Belső Szféra
@@ -36,7 +30,7 @@ Túl bonyolult, egyszerűsíteni.
 ---
 ## [Észrevétlen támadás](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s)
 
-A táblázat leírásból kikerült a részletes adatlista
+A táblázat leírásból kikerült a részletes adatlista. Mi legyen?
 - a.) link a részletes leíráshoz
 - b.) visszatenni a listát  (duplicate lesz, de lesz egységes táblázat)
 
@@ -67,11 +61,6 @@ A táblázat leírásból kikerült a részletes adatlista
 Minden oldal alján legyen egy vonal és alatta egy link a következő oldalra, alatta pedig egy "Nyitóoldal" link.
 
 ---
-## Képzettség template átalakítása
-
-A heading egyel kijjebb lesz.
-
----
 ## Harci fortélyokon végigmenni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)\
@@ -84,12 +73,15 @@ A heading egyel kijjebb lesz.
 - újakat kitalálni
 - linkek rájuk a kapcsolódó képzettségek/fortélyok oldalain
 
-
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
 
+---
+## Képzettség template átalakítása
+
+A heading egyel kijjebb lesz.
 
 <br />
 <br />
