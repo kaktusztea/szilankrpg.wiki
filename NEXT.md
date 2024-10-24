@@ -5,16 +5,6 @@
 → [MÁGIA NEXT](NEXT.magia)
 
 ---
-## Pszí
-
-### Belső Szféra
-
-Aura és Pszí arkánum tartozik alá. Ezt rögzíteni valahol. A Szférák alatt már ott van, de a Pszí főfejezet alatt is legyen ott.
-
-- [Aura(fejlesztés)](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/aurafejlesztes.md) - azonos az Aurafejlesztés képzettséggel
-- [Pszí](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/pszi_iskola.md) - azonos a Pszí iskola képzettséggel
-
----
 ## km100 ősrégi füzet jegyzetek
 
 Megkeresni őket (ha vannak).
