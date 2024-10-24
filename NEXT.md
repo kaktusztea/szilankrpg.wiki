@@ -4,6 +4,8 @@
 
 → [MÁGIA NEXT](NEXT.magia)
 
+<br />
+
 ---
 ## Leütés hátulról manőver
 
