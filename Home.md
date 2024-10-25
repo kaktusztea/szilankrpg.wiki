@@ -92,6 +92,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Raw pszí](./RAW.pszi)
 - [Pszí](./STUDY.pszi)
 - [Pszí diszciplínák ömlesztve](STUDY.pszi.diszciplinak)
+  - [Telepátia diszciplína](STUDY.pszi.diszciplina.telepatia)
 
 <br/>
 
