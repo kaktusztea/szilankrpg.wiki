@@ -66,7 +66,12 @@ Ne legyen bonyolult és sok számolás.
 
 
 ---
-## 6️⃣ Orvoslás == Gyógyítás Arkánum
+## 6️⃣ Legyen egyáltalán Mágia Komplexitás?
+
+??
+
+---
+## 7️⃣ Orvoslás == Gyógyítás Arkánum
 
 Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
 
@@ -76,14 +81,14 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 
 ---
-## 7️⃣ Tradíciók egymás mellett
+## 8️⃣ Tradíciók egymás mellett
 
 - Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
 - Mágiatradícióból 1-et vehetsz fel (?)
 
 
 ---
-## 8️⃣ Gyors kezdeményezés  (harci)
+## 9️⃣ Gyors kezdeményezés  (harci)
 1. fok követelmény: +2 gyors vagy +2 int.
 2. fok követelmény: +2 gyors ÉS +2 int
 
@@ -93,16 +98,12 @@ maradjon 2 fokú, de nagyobb bónusz: +4, +8 KÉ
 🔺Szerintem ez túl táp.
 
 ---
-## 9️⃣ Max HM
+## 🔟 Max HM
 
 [ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
 
 Kipróbáljuk a `MODELL-D`-t.
 
----
-## 🔟 Legyen egyáltalán Mágia Komplexitás?
-
-??
 
 ---
 ## 1️⃣1️⃣ Mentálfonál kialakítása fortély
