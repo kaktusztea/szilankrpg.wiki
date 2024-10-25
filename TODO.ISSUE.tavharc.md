@@ -4,6 +4,7 @@
 ## Mágia célzása
 → [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
+
 ---
 ## Erőből és Ügyességből forgatott fegyverek
  - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
@@ -37,7 +38,7 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ---
 ## Nyílpuskák
 
-Nem Páncéltörők (mer' az nincs), hanem Átütésük van (a KM-segédletből bemásolni)
+Átütésük van, beírni, ha még nincs meg.
 
 ---
 ## [Szorzó Méret](https://github.com/kaktusztea/km100/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
