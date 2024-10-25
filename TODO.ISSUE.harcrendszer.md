@@ -71,7 +71,7 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 ---
 ## Kábulat ÉP alkalmazás példa - aktualizálni
 
-[link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
+[link](https://github.com/kaktusztea/km100/blob/master/md/061_00_eletero.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
 
 ---
 ## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
