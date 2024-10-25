@@ -40,6 +40,13 @@ Módszerek megnyitnak lehetőségeket összhangokra:
 <br />
 
 ---
+## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
+
+Mágikus karmák: összevonni a Komponensek/Összhangokkal??
+
+<br />
+
+---
 ## [Mágikus célzás](STUDY.magikus.celzas)
 
 Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
@@ -77,13 +84,6 @@ Arkánum-szintű randomitás?
 ## Istenek jellemzői
 
 [link](STUDY.istenek.jellemzoi)
-
-<br />
-
----
-## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
-
-Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 
 <br />
 
