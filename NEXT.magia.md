@@ -37,6 +37,8 @@ Módszerek megnyitnak lehetőségeket összhangokra:
 - https://github.com/kaktusztea/km100/blob/master/md/095_varazslas_modszerek.md
 - https://github.com/kaktusztea/km100/blob/master/md/096_magikus_komponensek_osszhangok.md
 
+Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolatáról.
+
 <br />
 
 ---
