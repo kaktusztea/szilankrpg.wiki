@@ -19,7 +19,7 @@ Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
 ---
 ## Karma Hátterek
 
-Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/master/md/043_karma_hatterek.md)
+Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/master/md/025_karma_hatterek.md)
 - Bajnok
 - Alkoholista
 - Gyilkos
