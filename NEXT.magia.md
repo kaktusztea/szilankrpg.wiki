@@ -31,7 +31,7 @@ Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalr
 - https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
 
 Mágia alrendszerekkel összefésülni:
-- https://github.com/kaktusztea/km100/wiki/ADR.km100.alrendszerek#m%C3%A1gia
+- https://github.com/kaktusztea/km100/blob/master/md/004_alrendszerek.md
 
 <br />
 
