@@ -64,7 +64,7 @@ Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik
 - soft követelmény
 
 ---
-[Képzettség Fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
+## [Képzettség Fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
 
 Hard követelmény: nem is dobhat.
 
