@@ -26,6 +26,11 @@ Kimozgatni a Misztikus fülön a Szférák/Arkánumok alól.
 Minden oldal alján legyen egy vonal és alatta egy link a következő oldalra, alatta pedig egy "Nyitóoldal" link.
 
 ---
+## AGÓRA átnézése
+
+[link](AGORA)
+
+---
 ## Harci fortélyokon végigmenni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)\
