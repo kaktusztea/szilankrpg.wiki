@@ -1,17 +1,11 @@
 # TODO
 
 ---
-### [Észrevétlen támadás](https://github.com/kaktusztea/km100/blob/24.42/md/064_01_harci_helyzetek.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s)
+## Támadás erőből nem éri meg
 
-- A mozgás jelleg `VÉ` értékek nem túl alacsonyak? Így szinte dobni se kell soha (?)
-- A többszörös túlütés hogy legyen ennél?
+A többszörös túlütés van olyan jó.
 
----
-### [Támadó taktika](https://github.com/kaktusztea/km100/blob/24.42/md/064_02_harci_taktikak.md#t%C3%A1mad%C3%B3-taktika)
-
-Alkalmazható legyen Meglepetés szituációban?
-
-(Észrevétlen támadásnál nem alkalmazható)
+Beta megoldás: helyette legyen ez alapból egy harci taktika ("Támadás erőből") és lehessen fortéllyal rátápolni (??)
 
 ---
 ## Közrefogás
@@ -28,26 +22,6 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 ## Harci alakzatok összegyűjtése, kidolgozása
 
 Alakzatharc fortélyhoz
-
----
-## Harci helyzetek
-
-Az alábbiak még nem kidolgozottak. Ha készek beilleszteni [ide](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md).
-
-
----
-### Harc félhomályban
-
-⭕TODO
-
-- [link](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#harc-f%C3%A9lhom%C3%A1lyban)
-
----
-### A védekező takarásban
-
-⭕TODO
-
-- [link](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#a-v%C3%A9dekez%C5%91-takar%C3%A1sban)
 
 ---
 ## Átlagemberek szintje, értékei
@@ -120,16 +94,7 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 - [Harci kör hány szegmens](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#harci-k%C3%B6r)
 - [Védő érték regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
 
----
----
-# ISSUE
 
----
-## Támadás erőből nem éri meg
-
-A többszörös túlütés van olyan jó.
-
-Beta megoldás: helyette legyen ez alapból egy harci taktika ("Támadás erőből") és lehessen fortéllyal rátápolni (??)
 
 
 ---
