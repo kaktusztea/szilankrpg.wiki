@@ -68,8 +68,9 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 Biztos tudás helyett próba az egyes mágia-formula szint feature-ökre:
 
 Felskálázás próbára:
+
 ```
-Próba = Biztos tudás szint +3`
+Próba = Biztos tudás szint +3
 
 +2 Tulajdonság (elvi átlag mágiatudónál)
 +1 (legkisebb dobás k10-en))
