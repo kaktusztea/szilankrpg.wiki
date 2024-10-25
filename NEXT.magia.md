@@ -33,6 +33,10 @@ Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalr
 Mágia alrendszerekkel összefésülni:
 - https://github.com/kaktusztea/km100/blob/master/md/004_alrendszerek.md
 
+Módszerek megnyitnak lehetőségeket összhangokra:
+- https://github.com/kaktusztea/km100/blob/master/md/095_varazslas_modszerek.md
+- https://github.com/kaktusztea/km100/blob/master/md/096_magikus_komponensek_osszhangok.md
+
 <br />
 
 ---
