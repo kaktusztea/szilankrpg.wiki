@@ -115,16 +115,13 @@ Csomó még piros
 
 <br />
 
----
----
-# ISSUE
-
 ## Csatabárd
 
 Dávid szerint nem elég erős, szarok az értékei :)
 
 ---
-### Másfélkezes szabályból 
+### Másfélkezes szabály
+
 Márk észrevétele.
 
 A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert az már egységesítve lett.
