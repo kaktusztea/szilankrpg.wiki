@@ -1,4 +1,4 @@
-# TODO
+# Fortélyok TODO
 
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
 
