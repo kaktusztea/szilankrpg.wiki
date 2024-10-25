@@ -1,7 +1,6 @@
 # TODO
 
-→ [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
-
+### [Manőverek főoldal](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md)
 
 ---
 ## Statikus módositók Manőverekre
