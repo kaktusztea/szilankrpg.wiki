@@ -44,14 +44,12 @@ A Tradíciókhoz rendeljük őket, vagy az Arkánumokhoz?
 
 ## Kínokozás fortély
 
+⭕Van Kínzás képzettség is!⭕
+
 Ellenfeled 🔵**Fájdalomtűrés** célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
 
 A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
 
----
-## Harc mindhalálig
-
-Legyen?
 
 ---
 ## Kaszabolás
@@ -86,12 +84,6 @@ Nem túl táp -e 1 fokúnak?
 ## Harci akrobatika
 
 Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
-
----
-
-## Elsöprő roham fortély
-
-Megmaradjon?
 
 ---
 
