@@ -7,6 +7,13 @@
 <br />
 
 ---
+## [Karakteralkotó ods](TODO.ISSUE.karakteralkoto.ods): Slan Chi harc képzettség lista
+
+Kimozgatni a Misztikus fülön a Szférák/Arkánumok alól.
+
+<br />
+
+---
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.alvilagi/zarnyitas.md)
 
 - Átlapolós konfliktus
