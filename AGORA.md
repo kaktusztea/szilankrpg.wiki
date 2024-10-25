@@ -1,6 +1,31 @@
 # Agóra - átbeszélendők személyesen
 
 ---
+## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md) képzettség
+
+[Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
+
+Fortély ugye hard-követelmény. Nélküle nem is lehet dobni. Ez viszont túl szigorú. `-3`-as soft követelményként kéne, mint a Szabad Hátterek.
+
+Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik 
+- hard követelmény
+- soft követelmény
+
+
+---
+## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
+
+Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
+
+Melyik képzettséget mikor használjuk?
+
+---
+## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség Szabad Hátterei
+
+Mik legyenek?
+
+
+---
 ## Képzettség összhangok megmaradjanak?
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
@@ -52,16 +77,6 @@ Most 2 fokú. Legyen 1?
 - Történelemismeret
 - Tudományok
 
----
-## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md) képzettség
-
-[Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
-
-Fortély ugye hard-követelmény. Nélküle nem is lehet dobni. Ez viszont túl szigorú. `-3`-as soft követelményként kéne, mint a Szabad Hátterek.
-
-Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik 
-- hard követelmény
-- soft követelmény
 
 ---
 ## [Képzettség Fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
@@ -70,17 +85,6 @@ Hard követelmény: nem is dobhat.
 
 Legyen soft is? (-6)
 
----
-## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
-
-Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
-
-Melyik képzettséget mikor használjuk?
-
----
-## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség Szabad Hátterei
-
-Mik legyenek?
 
 ---
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
