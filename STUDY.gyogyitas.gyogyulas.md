@@ -1,5 +1,7 @@
 Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
+[Gyűjtő TODO](https://github.com/kaktusztea/km100/wiki/NEXT.magia#gy%C3%B3gy%C3%ADt%C3%A1s-oldalak-papi-gy%C3%B3gy%C3%ADt%C3%A1s)
+
 Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md)
 - [Papi mágia Gyógyítás / Sebgyógyítás](STUDY.papimagia.eletero.gyogyitas) (STUDY)
 - [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettség
