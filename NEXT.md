@@ -13,6 +13,8 @@ Túl bonyolult, egyszerűsíteni.
 
 - [Leütés hátulról](https://github.com/kaktusztea/km100/blob/master/md/065_05_altalanos_manoverek.md#le%C3%BCt%C3%A9s-h%C3%A1tulr%C3%B3l) manőver
 - [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md#le%C3%BCt%C3%A9s-h%C3%A1tulr%C3%B3l-man%C5%91ver-alkalmaz%C3%A1sakor) kapcsolódó fortély
+  - a Nehézséget csökkentse
+- Ellenfél `ÉP` vagy Edzettség számítson? Egy goblin csak úgy leüt egy orkot `25 ÉP`-vel?
 
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) befejezendők
