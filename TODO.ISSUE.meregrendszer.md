@@ -1,6 +1,6 @@
-## Méregrendszer
+# Méregrendszer
 
-[Méregrendszer főoldal](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
+### [Méregrendszer főoldal](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
 
 ---
 ### Példamérgek
