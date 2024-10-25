@@ -29,7 +29,7 @@ Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/maste
 ---
 ## Faj Hátterek alá tartozó fortélyok
 
-[Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/032_hatter_fortelyok.md#kh%C3%A1l) fortély (Khál) kidolgozása
+[Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/022_faj_hatterek.md#kh%C3%A1l) fortély (Khál) kidolgozása
 
 <br />
 
