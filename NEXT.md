@@ -7,11 +7,6 @@
 <br />
 
 ---
-## [Védekező takarásban](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#v%C3%A9dekez%C5%91-takar%C3%A1sban) harci helyzet
-
-Kidolgozni.
-
----
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.alvilagi/zarnyitas.md)
 
 - Átlapolós konfliktus
