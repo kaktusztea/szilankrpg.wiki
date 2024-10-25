@@ -36,12 +36,11 @@ Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/maste
 ---
 ## Mágikus fortélyok
 
-A Tradíciókhoz rendeljük őket, vagy az Arkánumokhoz?
+A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
+
+<br />
 
 ---
----
-# ISSUE
-
 ## Kínokozás fortély
 
 ⭕Van Kínzás képzettség is!⭕
@@ -50,16 +49,21 @@ Ellenfeled 🔵**Fájdalomtűrés** célszáma `3`-al nő. ⭕Milyen próbát do
 
 A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
 
+<br />
 
 ---
 ## Kaszabolás
 
 Kaland tapasztalat: Nagyon táp!🔴
 
+<br />
+
 ---
 ## Harci láz
 
 Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára.
+
+<br />
 
 ---
 ## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md)
@@ -74,22 +78,21 @@ NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 
 A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
 
+<br />
 
 ---
 ## Lövés reflexből
 
 Nem túl táp -e 1 fokúnak?
 
+<br />
+
 ---
 ## Harci akrobatika
 
 Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
 
----
-
-## Földharc
-
-Foglaljuk bele a Belharcba. Beírni.
+<br />
 
 
 ---
