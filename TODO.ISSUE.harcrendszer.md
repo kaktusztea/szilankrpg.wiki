@@ -71,37 +71,21 @@ Ha a karakter végzett egy ellenfelével (úgy hiszi, legyőzte), akkor Védő �
 ---
 ## Kábulat ÉP alkalmazás példa - aktualizálni
 
-[link](https://github.com/kaktusztea/km100/blob/master/md/061_00_eletero.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
+[link](https://github.com/kaktusztea/km100/blob/master/md/061_02_kabulat_ep.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
 
 ---
 ## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
 
-- [link](https://github.com/kaktusztea/km100/blob/master/md/051_eletero.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
-- [link2](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#harci-láz)
-
----
-### Harcértékek elemei oldal
-
-- [Harci Tulajdonságok](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harci-tulajdons%C3%A1gok) link
-- [Harcmodor képzettségek](https://github.com/kaktusztea/km100/blob/master/md/062_01_harcertekek_elemei.md#harcmodor-k%C3%A9pzetts%C3%A9gek)
-  - "Közelharc: közelharci ⭕**(legfeljebb 0,5 penge hosszú)**⭕ fegyverek"
-
----
-### A harc menete
-
-- [Támadások sorrendje](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#a-harc-menete--r%C3%A9szletes-le%C3%ADr%C3%A1s)
-  - "A támadások leadása: sorban – felváltva! – mindenki leadja a támadásait, aztán, akinek marad, az leadja a 'maradékot'"
-- [Harci kör hány szegmens](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#harci-k%C3%B6r)
-- [Védő érték regenerálódása](https://github.com/kaktusztea/km100/blob/master/md/064_01_02_harc_menete_reszletes.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-regener%C3%A1l%C3%B3d%C3%A1sa)
-
-
+- [S4 kategória sebesülés](https://github.com/kaktusztea/km100/blob/master/md/061_03_sebesules.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
+- [TODO wiki: Harci láz](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#harci-l%C3%A1z)
 
 
 ---
 ## Kezdeményezés
 
 → Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
-→ A "Terelés" miatt fontos, ami most (még teljesen kidolgozatlan) manőver
+→ A [Terelés](https://github.com/kaktusztea/km100/blob/master/md/065_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
+
 
 ---
 ## Fegyverek forgatási módja
@@ -113,6 +97,7 @@ Végülis már nem kell semmire. (talán ahhoz, hogy lehet -e pajzzsal együtt h
 Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legyen a karakteralkotó táblázatával)
 
 → Forgatási mód pedig megszűnik..?
+
 
 ---
 ## 00-ás dobás
