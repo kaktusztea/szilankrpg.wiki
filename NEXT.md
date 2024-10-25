@@ -7,10 +7,9 @@
 <br />
 
 ---
-## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) befejezendők
+## [Védekező takarásban](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#v%C3%A9dekez%C5%91-takar%C3%A1sban) harci helyzet
 
-- [Belharci szituáció](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3): Erő különbség bejátszik belharcban. Hogy kezeljük? Erő x 10 TÉ/VÉ
-- [Védekező takarásban](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#v%C3%A9dekez%C5%91-takar%C3%A1sban)
+Kidolgozni.
 
 ---
 ## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.alvilagi/zarnyitas.md)
