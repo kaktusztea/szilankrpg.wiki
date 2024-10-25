@@ -1,5 +1,10 @@
 # TODO
 
+### [Fegyverek főoldal](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+
+<br />
+
+---
 ## Nagyobb szálfegyverek
 
 Legyen MGT értékük?
