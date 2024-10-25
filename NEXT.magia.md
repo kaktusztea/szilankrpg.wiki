@@ -63,6 +63,19 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 <br />
 
 ---
+## Mágia formulák nehézség szintjei
+
+Biztos tudás helyett próba az egyes mágia-formula szint feature-ökre:
+
+Felskálázás próbára:
+```
+Próba = Biztos tudás szint +3`
+
++2 Tulajdonság (elvi átlag mágiatudónál)
++1 (legkisebb dobás k10-en))
+```
+
+---
 ## Mágia Arkánum képzettségek
 
 Leírni bennük, hogy ezek mást-mást jelentenek az egyes Tradíciók esetén, de mindegyiknél ezeket kell felvenni.
