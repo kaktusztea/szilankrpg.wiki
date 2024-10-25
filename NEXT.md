@@ -17,8 +17,8 @@ Túl bonyolult, egyszerűsíteni.
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md) befejezendők
 
-- Harc félhomályban
-- A védekező takarásban
+- [Félhomályban](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#f%C3%A9lhom%C3%A1lyban)
+- [Védekező takarásban](https://github.com/kaktusztea/km100/blob/master/md/064_01_harci_helyzetek.md#v%C3%A9dekez%C5%91-takar%C3%A1sban)
 - [Belharci szituáció](TODO.ISSUE.harcrendszer#belharci-szitu%C3%A1ci%C3%B3)
 
 ---
