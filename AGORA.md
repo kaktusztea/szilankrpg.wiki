@@ -22,7 +22,9 @@ Melyik képzettséget mikor használjuk?
 ---
 ## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/nyomozas.md) képzettség Szabad Hátterei
 
-Mik legyenek?
+Már van jó pár, de legyenek még, amik kiterjesztik?
+
+[Szabad Háttér lista](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md#tanulhat%C3%B3-szabad-h%C3%A1tterek-list%C3%A1ja)
 
 
 ---
