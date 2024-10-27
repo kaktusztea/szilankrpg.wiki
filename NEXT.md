@@ -7,11 +7,6 @@
 <br />
 
 ---
-## Oldalak közti linkek
-
-Minden oldal alján legyen egy vonal és alatta egy link a következő oldalra, alatta pedig egy "Nyitóoldal" link.
-
----
 ## AGÓRA átnézése
 
 [link](AGORA)
