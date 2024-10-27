@@ -7,13 +7,6 @@
 <br />
 
 ---
-## [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tudomanyok.md) + [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)  vs  [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.alvilagi/zarnyitas.md)
-
-- Átlapolós konfliktus
-- A mechanika ad +2-t jelenleg Zárnyitásra
-- Tudományok + Mechanika nem váltja ki a Zárnyitást? Szerintem nem
-
----
 ## Oldalak közti linkek
 
 Minden oldal alján legyen egy vonal és alatta egy link a következő oldalra, alatta pedig egy "Nyitóoldal" link.
