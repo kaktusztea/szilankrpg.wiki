@@ -20,7 +20,7 @@ Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 Melyik képzettséget mikor használjuk?
 
 ---
-## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md) képzettség Szabad Hátterei
+## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/nyomozas.md) képzettség Szabad Hátterei
 
 Mik legyenek?
 
@@ -188,7 +188,7 @@ Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás,
 
 [Kultúrkörök lehetséges listája](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): Kidolgozni/befejezni
 
-A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
+A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
 ---
 ## Tőrkard és Rapír
