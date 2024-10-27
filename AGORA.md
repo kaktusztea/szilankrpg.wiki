@@ -1,16 +1,35 @@
 # Agóra - átbeszélendők személyesen
 
+
+---
+## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
+
+Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
+
+---
+## Szabad Háttér kiterjesztések
+
+[Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
+- Történelemismeret
+- Tudományok
+
+---
+## [Képzettség fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
+
+Fortély ugye hard-követelmény. Nélküle nem is lehet dobni. Ez viszont túl szigorú. `-3`-as soft követelményként kéne, mint a Szabad Hátterek.
+
+Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik 
+
+- hard követelmény: nem is dobhat
+- medium követelmény: `-6`
+- soft követelmény: `-3`
+
 ---
 ## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
 
 [Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
 
-Fortély ugye hard-követelmény. Nélküle nem is lehet dobni. Ez viszont túl szigorú. `-3`-as soft követelményként kéne, mint a Szabad Hátterek.
-
-Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik 
-- hard követelmény
-- soft követelmény
-
+Lásd fenn.
 
 ---
 ## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
@@ -26,11 +45,22 @@ Már van jó pár, de legyenek még, amik kiterjesztik?
 
 [Szabad Háttér lista](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md#tanulhat%C3%B3-szabad-h%C3%A1tterek-list%C3%A1ja)
 
+##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/helyismeret.md) Szabad Háttér miket terjeszt ki?
+
+Miket?
+
+---
+## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
+- Valami rendes név kéne neki
+- Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
+- Van már Városi jártasság képzettség amúgy
+
 
 ---
 ## Képzettség összhangok megmaradjanak?
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
+
 
 ---
 ## NJK Manőver Pontja
@@ -43,11 +73,13 @@ Esetleg az ellenfelek MP-je mindig `0-2` között legyen?
 
 Alternatíva: NJK kapjon konstans `+1` bónuszt, DE NE legyen Manőver Pontja.
 
+
 ---
 ## Varázslók Mágikus Akarata
 
 Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
 Márk szerint ne, maradjon az Af.
+
 
 ---
 ## Asztrálvilág lények, varázslás
@@ -67,36 +99,6 @@ Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsí
 ## [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
 
 Most 2 fokú. Legyen 1?
-
----
-## Szabad Háttér kiterjesztések
-
-[Térképészet](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/terkepeszet.md) SzH kiterjeszti: Tudományok
-- Tudományok nélkül nem lehet Térképészni?
-- Lehet h ez OK, mert ez a térkép készítés
-
-[Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
-- Történelemismeret
-- Tudományok
-
-
----
-## [Képzettség Fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
-
-Hard követelmény: nem is dobhat.
-
-Legyen soft is? (-6)
-
-
----
-## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
-
-Ha egy képzettséghez számos Szabad Háttér kapcsolódik, akkor azok közül 1 választottat automatikusan megkap a karakter.
-- van, ahol ez OK, van, ahol nem
-- Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
-- 1 ingyenes csak a képzettség 3. szintjétől??
-- Ha 2 képzettség azonos SzH-t adhat, akkor az 1-1 ingyenesnek ugyanannak kelljen lennie (hm?)
-
 
 
 ---
@@ -151,17 +153,6 @@ Példa:
 - Mi van, ha két fortély van kapcsolatban? [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md), [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
 
 Ötlet irányelv: Primer képzettséget csak Fortély terjeszthessen ki, Szekundert Csak Szabad Háttér? Ez elég "merev" modell mondjuk.
-
----
-##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/helyismeret.md) Szabad Háttér miket terjeszt ki?
-
-Miket?
-
----
-## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
-- Valami rendes név kéne neki
-- Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
-- Van már Városi jártasság képzettség amúgy
 
 ---
 ## Történelemismeret és Tudományok
