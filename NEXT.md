@@ -7,11 +7,6 @@
 <br />
 
 ---
-## AGÓRA átnézése
-
-[link](AGORA)
-
----
 ## Harci fortélyokon végigmenni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)\
