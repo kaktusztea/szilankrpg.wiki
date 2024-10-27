@@ -1,7 +1,7 @@
 # Agóra - átbeszélendők személyesen
 
 ---
-## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md) képzettség
+## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
 
 [Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
 
