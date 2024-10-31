@@ -79,7 +79,7 @@ Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elv
 
 Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
 
-Ugyanaz, ami most az Orvoslás, csak besoroljuk a széférák alá.
+Ugyanaz, ami most az Orvoslás, csak besoroljuk a szférák alá.
 
 A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal hatékonyabb.
 
