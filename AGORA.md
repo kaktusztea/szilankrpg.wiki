@@ -93,7 +93,9 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 ---
 ## Tőrkard és Rapír
 
-Ugyanaz? Jelenleg mindkettő van.
+Külön. Rapír: csatafegyver, nagyobb. Kalandozó ezt használja.
+
+Nemes: tőrkardot. Kisebb.
 
 
 ---
