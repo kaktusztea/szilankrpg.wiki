@@ -1,5 +1,25 @@
 # AGÓRA Márkkal - 2. alkalomra
 
+
+---
+## 9️⃣ Gyors kezdeményezés  (harci)
+1. fok követelmény: +2 gyors vagy +2 int.
+2. fok követelmény: +2 gyors ÉS +2 int
+
+Márk által javasolt növelés:\
+maradjon 2 fokú, de nagyobb bónusz: +4, +8 KÉ
+
+🔺Szerintem ez túl táp.
+Legyen +2, +4. Esetleg legyen 3 fokú és lehessen +6 is?
+
+Matekban így jönne is, ha a HM-mel azonos értékeket akarunk:
+`+3 KÉ == 3x2 = 6 KP  == 1 fortély fok`
+
+Tehát Gyors KÉ
+- `1.fok: +3 KÉ`
+- `2.fok: +6 KÉ`
+
+---
 ## 1️⃣ Feketemágia hatása Edzettségre
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
@@ -89,27 +109,6 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 - Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
 - Mágiatradícióból 1-et vehetsz fel (?)
-
-
----
-## 9️⃣ Gyors kezdeményezés  (harci)
-1. fok követelmény: +2 gyors vagy +2 int.
-2. fok követelmény: +2 gyors ÉS +2 int
-
-Márk által javasolt növelés:\
-maradjon 2 fokú, de nagyobb bónusz: +4, +8 KÉ
-
-🔺Szerintem ez túl táp.
-Legyen +2, +4. Esetleg legyen 3 fokú és lehessen +6 is?
-
-Matekban így jönne is, ha a HM-mel azonos értékeket akarunk:
-`+3 KÉ == 3x2 = 6 KP  == 1 fortély fok`
-
-Tehát Gyors KÉ
-- `1.fok: +3 KÉ`
-- `2.fok: +6 KÉ`
-
-
 
 
 ---
