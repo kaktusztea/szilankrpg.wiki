@@ -18,11 +18,6 @@ Ez ütközik
 - 066_04_manover_vegbevitele: Észrevétlen támadás es Manőver
 
 ---
-## Szétbontani 2 példa oldalra:
-
-066_08_pelda_manover_alkalmazasara
-
----
 ## Sérülésből adódó levonások (fizikai/mentális)
 
 Feltüntetésük a Karakteralkotóban
