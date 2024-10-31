@@ -17,6 +17,12 @@
 Feltüntetésük a Karakteralkotóban
 
 ---
+## Agóra oldalak átnézése
+
+- téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
+- amit lehet NEXT-be mozgatni
+
+---
 ## Pajzshasználat fortély
 https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/pajzshasznalat.md
 
