@@ -55,7 +55,7 @@ Hány Akciója van egy karakternek?
 ```
 
 ---
-Forgószél támadás fortély
+## Forgószél támadás fortély
 - legyen inkább Manőver?
 - Nehézség: 7 + ellenfél, ellenfél Manőver Alap: a legmagasabb ellenfélé számít
 
