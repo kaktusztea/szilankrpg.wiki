@@ -39,12 +39,3 @@ Felhasználásuk:
 - Itt tartok: Megvan a fortely.yaml skeleton és a template is, valamint a Jinja konvertáló python script is.\
 Működik a Fortélyok yaml-be konvertálása és generálása, csak nagyon lassú az egyes yaml alapú fortély file-ok elkészítése, folyton sémát is kell módosítani.\
 Jelenleg ennél a fortélynál tartok: `Forgószél támadás`.
-
----
-## Manifestos - elolvasni
-
-### OSR gaming
-https://drive.google.com/file/d/1NSchdyNRE-7L-ujmJ-r7JuDkqsgNQIJP/view?usp=sharing
-
-### Principia Apocrypha
-https://drive.google.com/file/d/1aMYKImjTJYW9fgu_xzeuagBDxsI59eFM/view?usp=sharing
