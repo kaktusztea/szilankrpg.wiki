@@ -11,10 +11,6 @@
 
 - A pajzs nagyon táp! Esetleg a pajzsok VÉ-jét csökkenteni kéne vagy meghatározni, hogy milyen szituációkban / milyen fegyverek ellen (mennyire) használható, de úgy, hogy ez ne bonyolítson. 
 
-- Pajzs MGT-ket meghatározni (Hátra kapva kevesebb levonás)
-  - MGT érvényesül? (az brutál levonás!) (1. szintű Pajzshasználatnál)
-  - MGT: változzon foktól függően, vagy ne? A fizikai képzettség- és tulajdonság-próbákra mindenképpen vonatkozzon. Az MGT amúgy más levonást ne adjon szerintem... 
-
 - Pajzs vs. erőből forgatott fegyver
   - A csapás védése is fájdalmas lehet (esetleg plusz VÉ csökkenés az erőbónusz arányában?)
   - Márk: Erő különbség számít, zúzó fegyverek (???)
