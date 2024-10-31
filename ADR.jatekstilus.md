@@ -2,19 +2,16 @@
 
 ### Manifestos
 
-### OSR gaming
-https://drive.google.com/file/d/1NSchdyNRE-7L-ujmJ-r7JuDkqsgNQIJP/view?usp=sharing
+### A Quick Primer for Old School Gaming
+https://drive.proton.me/urls/S9ZWHND2S4#jZ2jr5xLo9nZ
 
 ### Principia Apocrypha
 https://drive.google.com/file/d/1aMYKImjTJYW9fgu_xzeuagBDxsI59eFM/view?usp=sharing
 
-### A Quick Primer for Old School Gaming
-https://drive.proton.me/urls/S9ZWHND2S4#jZ2jr5xLo9nZ
-
 <br />
 
 ---
-### Saját vélemény
+### Ailtas vélemény
 
 Játékos központú, DE a játékosnak a karakter értékeinek megfelelően kell játszania. Ha alacsony az Intelligenciája, akkor butaságokat csinál, ha vakmerő, akkor nem gyanakszik mindenhol csapdára, stb. Lásd Kelin a Syle, aki meggondolatlanul, azonnal reagál szinte mindig.
 
