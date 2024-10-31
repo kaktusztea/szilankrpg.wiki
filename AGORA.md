@@ -6,15 +6,9 @@
 
 Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
 
----
-## Szabad Háttér kiterjesztések
-
-[Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
-- Történelemismeret
-- Tudományok
 
 ---
-## [Képzettség fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
+## [Képzettségnek a fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
 
 Fortély ugye hard-követelmény. Nélküle nem is lehet dobni. Ez viszont túl szigorú. `-3`-as soft követelményként kéne, mint a Szabad Hátterek.
 
