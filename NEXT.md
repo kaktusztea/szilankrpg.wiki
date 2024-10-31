@@ -7,6 +7,13 @@
 <br />
 
 ---
+## Szabad Háttér kiterjesztések
+
+[Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
+- Történelemismeret
+- Tudományok
+
+---
 ## 066_03_manover_szabalyok
 Meglepett és Készületlen az Ellenfél: Kimarad a **Megakasztás** (M) és az **Ellenpróba** (E) fázis
 
