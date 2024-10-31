@@ -7,6 +7,17 @@
 <br />
 
 ---
+## 066_03_manover_szabalyok
+Meglepett és Készületlen az Ellenfél: Kimarad a **Megakasztás** (M) és az **Ellenpróba** (E) fázis
+
+Ez ütközik
+- 066_05_altalanos_manoverek
+  - Leütés hátulró manőverrel
+  - Orvtámadás manőverrel
+  - Rávetődés hátulról manőverrel
+- 066_04_manover_vegbevitele: Észrevétlen támadás es Manőver
+
+---
 ## Szétbontani 2 példa oldalra:
 
 065_08_pelda_manover_alkalmazasara
