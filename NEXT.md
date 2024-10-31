@@ -29,16 +29,6 @@ Feltüntetésük a Karakteralkotóban
 - amit lehet NEXT-be mozgatni
 
 ---
-## Pajzshasználat fortély
-https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/pajzshasznalat.md
-
-- MGT ne érvényesüljön
-- Erő követelmény
-  - közepes pajzshoz: +2 ??
-  - nagy pajzshoz: +3 ??
-
-
----
 ## Keresés/Nyomolvasás
 
 Nagyon "sűrű" (1 fok) és hard követelmény.
