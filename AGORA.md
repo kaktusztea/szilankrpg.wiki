@@ -18,7 +18,7 @@ Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik
 - medium követelmény: `-6`
 - soft követelmény: `-3`
 
-##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/helyismeret.md) Szabad Háttér miket terjeszt ki?
+##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/helyismeret.md) Szabad Háttér miket terjeszt ki?
 
 Miket?
 
