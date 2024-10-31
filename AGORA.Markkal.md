@@ -48,7 +48,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 
 
 ---
-## 4️⃣ Varázskeret
+## 4️⃣ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
 
 ## ⚜️ 1. megbeszélés
 
