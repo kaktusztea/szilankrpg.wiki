@@ -100,6 +100,17 @@ Márk által javasolt növelés:\
 maradjon 2 fokú, de nagyobb bónusz: +4, +8 KÉ
 
 🔺Szerintem ez túl táp.
+Legyen +2, +4. Esetleg legyen 3 fokú és lehessen +6 is?
+
+Matekban így jönne is, ha a HM-mel azonos értékeket akarunk:
+`+3 KÉ == 3x2 = 6 KP  == 1 fortély fok`
+
+Tehát Gyors KÉ
+- `1.fok: +3 KÉ`
+- `2.fok: +6 KÉ`
+
+
+
 
 ---
 ## 🔟 Max HM
