@@ -33,10 +33,10 @@ Feltüntetésük a Karakteralkotóban
 
 Nagyon "sűrű" (1 fok) és hard követelmény.
 
-Legyen 2 fokú
-- alap: -6 bünti
-- 1. fok: -3 bünti
-- 2. fok: 0 bünti
+Legyen `2` fokú
+- alap: `-6` bünti
+- `1. fok`: `-3` bünti
+- `2. fok`: `0` bünti
 
 
 ---
