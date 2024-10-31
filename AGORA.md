@@ -24,27 +24,6 @@ Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik
 - medium követelmény: `-6`
 - soft követelmény: `-3`
 
----
-## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
-
-[Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
-
-Lásd fenn.
-
----
-## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
-
-Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
-
-Melyik képzettséget mikor használjuk?
-
----
-## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/nyomozas.md) képzettség Szabad Hátterei
-
-Már van jó pár, de legyenek még, amik kiterjesztik?
-
-[Szabad Háttér lista](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md#tanulhat%C3%B3-szabad-h%C3%A1tterek-list%C3%A1ja)
-
 ##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/helyismeret.md) Szabad Háttér miket terjeszt ki?
 
 Miket?
@@ -58,6 +37,8 @@ Miket?
 
 ---
 ## Képzettség összhangok megmaradjanak?
+
+A Szabad Hátterekkel lehet h már túl komplex lenne a helyzet.
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
@@ -73,6 +54,12 @@ Esetleg az ellenfelek MP-je mindig `0-2` között legyen?
 
 Alternatíva: NJK kapjon konstans `+1` bónuszt, DE NE legyen Manőver Pontja.
 
+---
+## Történelemismeret és Tudományok
+
+Kapcsolatuk, határvonal köztük.
+
+Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek. Nem biztos h ez jó.
 
 ---
 ## Varázslók Mágikus Akarata
@@ -82,84 +69,10 @@ Márk szerint ne, maradjon az Af.
 
 
 ---
-## Asztrálvilág lények, varázslás
-
-Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző hatások felhívhatják ránk az ott élő lények figyelmét. Akkor képesek hatni ránk.
-
-- Rossz passzban van: könyebben ráakadnak az asztrállények
-- Mentális fáradtság egész napos könyvelés: könyebben ráakadnak a mentállények
-- Asztrál idézés/átok: a varázsló felhívja a figyelmet az áldozatra az Asztrálsíkon és ráidéz egy asztrállényt.
-  - Asztrállény megszáll, egy boldogságlény is megszállhat. Bárgyú boldogság hatása.
-- Mentál idézés/átok: a varázsló felhívja a figyelmet az áldozatra a Mentálsíkon és ráidéz egy mentállényt.
-
-Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsíkon és könnyen rájuk akadnak asztrállények. Hely Aura vs JK Aura.
-
-
----
 ## [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
 
 Most 2 fokú. Legyen 1?
 
-
----
-## Táp kategóriák
-
-Kitenni ADR-be ezt és a korábbi verziót is (lásd pár sorral lejjebb) és azt behivatkozni itt.
-
-Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
-
-[Táp kategória oldal](https://github.com/kaktusztea/km100/wiki/STUDY.Fortelyok.Tap.kategoriai): a korábbi oldal. Az elvek megismerésére még mindig jó.
-
-### Próbára tehető, jól skálázandó ismeretek
-- Primer képzettség
-- Szekunder képzettség
-
-### Nem próbás ismeretek
-- Fortély 4 fokú
-- Fortély 3 fokú
-- Fortély 2 fokú
-- Fortély 1 fokú
-- Szabad Háttér (mindig 1 fokú legyen, ne bonyolítsunk. Ami több, az legyen fortély. Kivéve: Kultúrkör, Helyismeret, Nyelvismeret)
-
-Kérdés:
-- a Próbára-tehető és Nem-próbás kategóriák elemei egymáshoz hogyan viszonyulnak? Van köztük táp-hierarchia összefüggés?
-- a KP igényt is nézzük!
-  - 6 KP:
-    - `1.fokú` fortély
-    - Képzettség:`3.szint`
-  - 12 KP:
-    - `2.fokú` fortély
-    - Képzettség:`5.szint`
-  - 18 KP:
-    - `3.fokú` fortély
-    - Képzettség:`6.szint`
-  - 24 KP:
-    - `4.fokú` fortély
-    - Képzettség:`7.szint`
-
-Szitu:
-- A Szabad Háttér definíciója: "kiterjeszt" képzettségeket. Ha nincs meg a kapcsolódó SzH, akkor `-3` levonással lehet a képzettségre dobni, vagy egyáltalán nem.
-- A Fortély definíciója
-  - a.) Statikus, nem-próbás, "biztos-tudásos" ismeretet ad
-  - b.) **bónuszt** ad (1 fok jellemzően `+2`-t). Na nincs meg, nem ad büntit.
-
-Problémák:
-- VISZONT van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud) egy képzettségre. Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön?\
-Példa:
-  - [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
-  - [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
-  - [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) képzettség(!), amit a fenti 2 (is) kiterjeszt
-- Mi van ha egy Háttér egy fortélyt terjeszt ki?
-- Mi van, ha két fortély van kapcsolatban? [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md), [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
-
-Ötlet irányelv: Primer képzettséget csak Fortély terjeszthessen ki, Szekundert Csak Szabad Háttér? Ez elég "merev" modell mondjuk.
-
----
-## Történelemismeret és Tudományok
-
-Kapcsolatuk, határvonal köztük.
-
-Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek. Nem biztos h ez jó.
 
 ---
 ## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
@@ -211,7 +124,7 @@ Maradék hiányzó részt kidolgozni.
 
 Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 
-Az egyes halmazokra:formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
+Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
 
 ---
 ## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md)
