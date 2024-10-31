@@ -66,9 +66,13 @@ Ne legyen bonyolult és sok számolás.
 
 
 ---
-## 6️⃣ Legyen egyáltalán Mágia Komplexitás?
+## 6️⃣ Mágia Komplexitás ÉS Erősség dobálás
 
-??
+Ha biztos tudásból van, akkor nem is kell dobni.
+
+Meghagyjuk így h mindkettőre kell dobni, ha bármelyik szempontból Rizikó varázslat?
+
+Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elvész a szuper nehéz, kis energiaigényű varázslat bája.
 
 ---
 ## 7️⃣ Orvoslás == Gyógyítás Arkánum
