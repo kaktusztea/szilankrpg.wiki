@@ -97,7 +97,6 @@ Ezzel kéne legközelebb foglalkozni.
 <br/>
 
 ### STUDY - Rendszerhangolás
-- [Fortélyok táp-kategóriái](STUDY.fortelyok.tap.kategoriai)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Bestiárium](STUDY.bestiarium)
 
@@ -111,6 +110,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Aura](ADR.aura)
 - [Belharc](ADR.belharc)
 - [Demonológia](ADR.demonologia)
+- [Fortélyok/Szabad Hátterek táp-kategóriái](ADR.fortelyok.tap.kategoriai)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Pap: Domvik Pap](ADR.domvik.pap)
