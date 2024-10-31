@@ -28,6 +28,29 @@ Feltüntetésük a Karakteralkotóban
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
 - amit lehet NEXT-be mozgatni
 
+
+---
+## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
+
+[Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
+
+Lásd fenn.
+
+---
+## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
+
+Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
+
+Melyik képzettséget mikor használjuk?
+
+---
+## [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/nyomozas.md) képzettség Szabad Hátterei
+
+Már van jó pár, de legyenek még, amik kiterjesztik?
+
+[Szabad Háttér lista](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md#tanulhat%C3%B3-szabad-h%C3%A1tterek-list%C3%A1ja)
+
+
 ---
 ## Keresés/Nyomolvasás
 
