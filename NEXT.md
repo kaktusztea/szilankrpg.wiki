@@ -7,6 +7,71 @@
 <br />
 
 ---
+## Szétbontani 2 példa oldalra:
+
+065_08_pelda_manover_alkalmazasara
+
+---
+## Sérülésből adódó levonások (fizikai/mentális)
+
+Feltüntetésük a Karakteralkotóban
+
+---
+## Pajzshasználat fortély
+https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/pajzshasznalat.md
+
+- MGT ne érvényesüljön
+- Erő követelmény
+  - közepes pajzshoz: +2 ??
+  - nagy pajzshoz: +3 ??
+
+
+---
+## Keresés/Nyomolvasás
+
+Nagyon "sűrű" (1 fok) és hard követelmény.
+
+Legyen 2 fokú
+- alap: -6 bünti
+- 1. fok: -3 bünti
+- 2. fok: 0 bünti
+
+
+---
+## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
+
+Hány Akciója van egy karakternek?
+
+---
+## Egységesíteni a harci szituációk előny/hátrányát ha lehet
+
+"1 előny", 1 hátrány"
+- lehet h át kell pakolni a támadó vagy védő oldalra a módosítókat ... ?
+- ez nem biztos h jó, mert az érintett, cselekvő kapja általában a módosítókat
+
+```
++/-10 TÉ  ??
++/-10 VÉ ??
+```
+
+---
+Forgószél támadás fortély
+- legyen inkább Manőver?
+- Nehézség: 7 + ellenfél, ellenfél Manőver Alap: a legmagasabb ellenfélé számít
+
+---
+## Slan tradíciók
+
+Link alul Tradíciók nyitóoldalra
+
+---
+## Új Szituációk
+- Nyomozás (csak az ellenpróbás szituk?)
+- Zárnyitás (link a képzettségre? Vagy nem is kell?)
+- Varázslás és mágiaellenállás
+- Passzív mágiaérzékelés
+
+---
 ## Harci fortélyokon végigmenni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)\
@@ -18,6 +83,10 @@
 - a meglevőket frissíteni
 - újakat kitalálni
 - linkek rájuk a kapcsolódó képzettségek/fortélyok oldalain
+
+---
+## Al-főfejezetek alján a "Nyitóoldal" link a start.md oldalon ennek az aloldalnak az anchor linkjére mutasson.
+Pl. 063_00_harc_menete
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
