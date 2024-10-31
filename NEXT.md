@@ -20,7 +20,7 @@ Ez ütközik
 ---
 ## Szétbontani 2 példa oldalra:
 
-065_08_pelda_manover_alkalmazasara
+066_08_pelda_manover_alkalmazasara
 
 ---
 ## Sérülésből adódó levonások (fizikai/mentális)
