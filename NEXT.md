@@ -14,6 +14,11 @@
 - Tudományok
 
 ---
+## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
+
+Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
+
+---
 ## 066_03_manover_szabalyok
 Meglepett és Készületlen az Ellenfél: Kimarad a **Megakasztás** (M) és az **Ellenpróba** (E) fázis
 
