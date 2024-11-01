@@ -176,8 +176,8 @@ A heading egyel kijjebb lesz.
   - Fortélyok (mint kiterjesztés és mint bónusz)
 - `4.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
-  - [STUDY: Fortélyok táp-kategóriái](STUDY.Fortelyok.Tap.kategoriai) meghatározása
-  - [fortély tápkategóriák (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
+  - [ADR: Fortélyok / Szabad Hátterek táp-kategóriáinak](ADR.fortelyok.tap.kategoriai) meghatározása
+  - [fortély tápkategóriák doksik (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
 - `5.` Harcrendszer
   - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
   - ✅ [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/065_00_manoverek.md) befejezése
