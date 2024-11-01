@@ -3,9 +3,20 @@
 ### [Fegyverek főoldal](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
 
 ---
+## Tőrkard:
+
+068_fegyverek
+- "Az áldozat páncéldobás során -1 büntetést szenved el ⭕TODO⭕"
+  - ez nem világos, hogy mi - tisztázni
+- legyen magas sebzés szúrónál, de csak ott
+- vágásnál sokkal alacsonyabb Sebzés
+
+---
 ## Nagyobb szálfegyverek
 
-Legyen MGT értékük?
+Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál levonások.
+- Eltett
+- Kézben
 
 ---
 ## Fegyverek minősége
@@ -74,13 +85,6 @@ Nagy átütés!!
 ## Parittya
 
 Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
-
----
-## Rapír nagy fegyverek ellen
-
-- Olyan fegyver ellen, amik nem háríthatóak csuklóból: VÉ csökk??
-- Pusztító fegyverek ellen fokozottan!!!
-- Sokkal könnyebb ellene a fegyvertörés
 
 ---
 ## Hajítótőr
