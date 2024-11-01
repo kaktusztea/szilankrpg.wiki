@@ -65,13 +65,6 @@ Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó F�
 
 <br />
 
----
-## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md)
-
-NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
-- max annyi ellenfélre lehessen egy csapással támadni, mint a karakter akt. tám/kör értéke
-- ez elhasználja az össz tám/kört!
-- plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
 
 ---
 ## Harcos elme
