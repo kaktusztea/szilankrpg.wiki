@@ -33,6 +33,7 @@ Feltüntetésük a Karakteralkotóban
 ## Agóra oldalak átnézése
 
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
+- Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai. 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
 - amit lehet NEXT-be mozgatni
 
 
