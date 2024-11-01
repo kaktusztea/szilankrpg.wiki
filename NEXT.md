@@ -30,10 +30,15 @@ Ez ütközik
 Feltüntetésük a Karakteralkotóban
 
 ---
+## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai.
+
+- 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
+- [Ezzel](ADR.fortelyok.tap.kategoriai) összevonni, vagy kezelhető doksikra szétszedni.
+
+---
 ## Agóra oldalak átnézése
 
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
-- Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai. 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
 - amit lehet NEXT-be mozgatni
 
 
