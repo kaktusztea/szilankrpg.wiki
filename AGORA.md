@@ -151,10 +151,30 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 ---
 ## Segítés és csapatmunka - ráér megbeszélni sok idő múlva
 
-Hogyan dobjunk, ha egy karakter besegít egy másiknak?
-
-Hogyan működjön, ha a csapat valamit közösen csinál? Pl. "group stealth"
-
-TODO: Nézni kell rá példákat más játékokból
+- Hogyan dobjunk, ha egy karakter besegít egy másiknak?
+- Hogyan működjön, ha a csapat valamit közösen csinál? Pl. "group stealth"
+- TODO: Nézni kell rá példákat más játékokból
 
 Bálint: legalacsonyabb Lopakodásra dobunk (a partiból).
+
+#### Case-1: Ne basszuk el
+
+Pl. csoportos Lopakodás.
+
+**MODELL-A**
+
+A legalacsonyabb értékekkel rendelkező dobjon.
+
+**MODELL-B (Bálint)**
+
+A legalacsonyabb értékekkel rendelkező dobjon **összetett próbát**:
+
+- 1. dobás: X nehézség
+- 2-3-4 dobás: X-1 Nehézség
+  - hogy hányszor kell pluszban dobni 1-el alacsonyabb Nehézségre, az arányos azzal, hogy mennyire sokan vannak a csoportban.
+  - NEM 1:1 növekedés, hanem 3 főnél: +1 dobás, 6 főnél: +2, ...
+
+#### CASE-2: Sikerüljön valaminek a megcsinálása, elkészítése
+
+A legmagasabb értékekkel rendelkező dobjon és a segítség miatt csökken a végrehajtás ideje.
+Pl. Térkép készítés.
