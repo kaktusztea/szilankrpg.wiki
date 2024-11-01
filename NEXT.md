@@ -7,6 +7,12 @@
 <br />
 
 ---
+## Ingame segédlet pdf update
+
+- harci helyzetek update
+- harci taktikák update
+
+---
 ## Szabad Háttér kiterjesztések
 
 [Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
