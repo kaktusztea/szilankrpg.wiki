@@ -30,7 +30,7 @@ Ez ütközik
 - 066_04_manover_vegbevitele: Észrevétlen támadás es Manőver
 
 ---
-## [Fegyverrántás](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s)
+## [Fegyverrántás](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s) harci helyzet
 
 Nem egyértelmű a szabály. Egyértelműsíteni.
 
