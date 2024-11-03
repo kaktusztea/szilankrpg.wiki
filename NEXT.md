@@ -12,14 +12,6 @@
 Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
 
 ---
-## [Fegyverrántás](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s) harci helyzet
-
-Nem egyértelmű a szabály. Egyértelműsíteni.
-
-Kapcsolódik: [Fegyverrántás fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/fegyverrantas.md)
-
-
----
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai.
 
 - 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
