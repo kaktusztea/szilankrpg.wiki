@@ -7,11 +7,6 @@
 <br />
 
 ---
-## Harc linkek
-
-Harcrendszer alá aloldalnak, de README.md oldalon a tetejére kitenni.
-
----
 ## Szabad Háttér kiterjesztések
 
 [Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
