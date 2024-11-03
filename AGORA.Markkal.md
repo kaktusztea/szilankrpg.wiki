@@ -2,7 +2,7 @@
 
 
 ---
-## 9️⃣ Gyors kezdeményezés  (harci)
+## 1️⃣ Gyors kezdeményezés  (harci)
 1. fok követelmény: +2 gyors vagy +2 int.
 2. fok követelmény: +2 gyors ÉS +2 int
 
@@ -20,17 +20,17 @@ Tehát Gyors KÉ
 - `2.fok: +6 KÉ`
 
 ---
-## 1️⃣ Feketemágia hatása Edzettségre
+## 2️⃣ Feketemágia hatása Edzettségre
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
 
 ---
-## 2️⃣ Tradíciók jellemzői
+## 3️⃣ Tradíciók jellemzői
 
 [link](STUDY.tradiciok.jellemzoi)
 
 ---
-## 3️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
+## 4️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
 
 - komponensek
 - rítus
@@ -48,7 +48,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 
 
 ---
-## 4️⃣ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
+## 5️⃣ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
 
 ## ⚜️ 1. megbeszélés
 
@@ -79,14 +79,14 @@ Most a max Varázskeret: 51 (21 + 15 + 15)
 Ne legyen bonyolult és sok számolás.
 
 ---
-## 5️⃣ Arkánum képzettségpróba
+## 6️⃣ Arkánum képzettségpróba
 
 - Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
 - Lehet, hogy az Erősség és Komplexitás közül a magasabbra kelljen csak próbát dobni?
 
 
 ---
-## 6️⃣ Mágia Komplexitás ÉS Erősség dobálás
+## 7️⃣ Mágia Komplexitás ÉS Erősség dobálás
 
 Ha biztos tudásból van, akkor nem is kell dobni.
 
@@ -95,7 +95,7 @@ Meghagyjuk így h mindkettőre kell dobni, ha bármelyik szempontból Rizikó va
 Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elvész a szuper nehéz, kis energiaigényű varázslat bája.
 
 ---
-## 7️⃣ Orvoslás == Gyógyítás Arkánum
+## 8️⃣ Orvoslás == Gyógyítás Arkánum
 
 Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
 
@@ -105,7 +105,7 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 
 ---
-## 8️⃣ Tradíciók egymás mellett
+##  Tradíciók egymás mellett
 
 - Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
 - Mágiatradícióból 1-et vehetsz fel (?)
