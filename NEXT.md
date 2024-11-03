@@ -18,6 +18,10 @@ Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com
 - [Ezzel](ADR.fortelyok.tap.kategoriai) összevonni, vagy kezelhető doksikra szétszedni.
 - [AGÓRA entry](https://github.com/kaktusztea/km100/wiki/AGORA#k%C3%A9pzetts%C3%A9gnek-a-fort%C3%A9ly-k%C3%B6vetelm%C3%A9nye)
 
+---
+## Mechanika fortély, Építészet fortély
+
+Kapcsolatuk.
 
 ---
 ## Tőrkard és Rapír
