@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Szabad Háttér kiterjesztések
-
-[Stratégia](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/strategia.md) SzH mit terjesszen még ki?
-- Történelemismeret
-- Tudományok
-
----
 ## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
 
 Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
