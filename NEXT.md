@@ -17,6 +17,16 @@ Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com
 - 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
 - [Ezzel](ADR.fortelyok.tap.kategoriai) összevonni, vagy kezelhető doksikra szétszedni.
 
+
+---
+## Tőrkard és Rapír
+
+Külön. Rapír: csatafegyver, nagyobb. Kalandozó ezt használja. Beírni a leírásába.
+
+Nemesember városban: tőrkardos. Kisebb.
+
+Már gyakorlatilag így van, csak egyértelműsíteni a Fegyver táblázatban.
+
 ---
 ## Agóra oldalak átnézése
 
