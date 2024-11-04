@@ -11,6 +11,11 @@ Tudományok: a reál típusú ismeretek, míg a Történelemismeret a "humán" j
 Lehet h át kéne nevezni őket és pl.
 - Humántudomány
   - Történelemismeret - 2 fokú fortély lenne, ami ezt kiterjeszti
+  - Kultúrkör
+  - Heraldika
+  - Pénzügyek ?? Menjen a Reáltudomány alá?
+  - Jogismeret ?? Menjen a Reáltudomány alá?
+  - Stratégia ?? Menjen a Reáltudomány alá?
 - Reáltudomány
   - Asztrológia
   - Heraldika
