@@ -7,17 +7,12 @@
 <br />
 
 ---
-## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
-
-Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
-
----
 ## Karakteralkotó ods: Szabad Hátterek kiterjesztése
 
 Változtak a kiterjesztések, szinkronba hozni a KArakteralkotóban is.
 
 ---
-## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai.
+## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
 
 - 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
 - [Ezzel](ADR.fortelyok.tap.kategoriai) összevonni, vagy kezelhető doksikra szétszedni.
@@ -27,15 +22,6 @@ Változtak a kiterjesztések, szinkronba hozni a KArakteralkotóban is.
 ## Mechanika fortély, Építészet fortély
 
 Kapcsolatuk.
-
----
-## Tőrkard és Rapír
-
-Külön. Rapír: csatafegyver, nagyobb. Kalandozó ezt használja. Beírni a leírásába.
-
-Nemesember városban: tőrkardos. Kisebb.
-
-Már gyakorlatilag így van, csak egyértelműsíteni a Fegyver táblázatban.
 
 ---
 ## Agóra oldalak átnézése
@@ -65,6 +51,10 @@ Már van jó pár, de legyenek még, amik kiterjesztik?
 
 [Szabad Háttér lista](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md#tanulhat%C3%B3-szabad-h%C3%A1tterek-list%C3%A1ja)
 
+---
+## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
+
+Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
 
 ---
 ## Keresés/Nyomolvasás
