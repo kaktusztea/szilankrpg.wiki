@@ -53,7 +53,7 @@ Alternatíva: NJK kapjon konstans `+1` bónuszt, DE NE legyen Manőver Pontja.
 
 Kapcsolatuk, határvonal köztük.
 
-Esetleg legyen a Történelemismeret `2 fokú` fortély, ami **kiterjeszti** a Tudományok képzettséget, mint a Szabad Hátterek. Nem biztos h ez jó.
+Tudományok: a reál típusú ismeretek, míg a Történelemismeret a "humán" jellegű? Lehet h át kéne nevezni őket?
 
 ---
 ## Varázslók Mágikus Akarata
