@@ -18,10 +18,10 @@ Lehet h át kéne nevezni őket és pl.
   - Stratégia ?? Menjen a Reáltudomány alá?
 - Reáltudomány
   - Asztrológia
-  - Heraldika
+  - Heraldika  ?? Menjen a Humántudomány alá?
   - Jogismeret
   - Pénzügyek
-  - Rejtjelfejtő
+  - Rejtjelfejtő  ?? Menjen a Humántudomány alá?
   - Térképészet
 
 ---
