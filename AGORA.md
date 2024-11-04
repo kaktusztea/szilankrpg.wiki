@@ -2,6 +2,24 @@
 
 
 ---
+## Történelemismeret és Tudományok
+
+Kapcsolatuk, határvonal köztük.
+
+Tudományok: a reál típusú ismeretek, míg a Történelemismeret a "humán" jellegű?
+
+Lehet h át kéne nevezni őket és pl.
+- Humántudomány
+  - Történelemismeret - 2 fokú fortély lenne, ami ezt kiterjeszti
+- Reáltudomány
+  - Asztrológia
+  - Heraldika
+  - Jogismeret
+  - Pénzügyek
+  - Rejtjelfejtő
+  - Térképészet
+
+---
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
 
 Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
@@ -48,12 +66,6 @@ Esetleg az ellenfelek MP-je mindig `0-2` között legyen?
 
 Alternatíva: NJK kapjon konstans `+1` bónuszt, DE NE legyen Manőver Pontja.
 
----
-## Történelemismeret és Tudományok
-
-Kapcsolatuk, határvonal köztük.
-
-Tudományok: a reál típusú ismeretek, míg a Történelemismeret a "humán" jellegű? Lehet h át kéne nevezni őket?
 
 ---
 ## Varázslók Mágikus Akarata
