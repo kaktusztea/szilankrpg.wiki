@@ -12,6 +12,11 @@
 Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
 
 ---
+## Karakteralkotó ods: Szabad Hátterek kiterjesztése
+
+Változtak a kiterjesztések, szinkronba hozni a KArakteralkotóban is.
+
+---
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai.
 
 - 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
