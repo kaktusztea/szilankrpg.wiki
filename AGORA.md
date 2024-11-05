@@ -2,27 +2,6 @@
 
 
 ---
-## Történelemismeret és Tudományok
-
-Kapcsolatuk, határvonal köztük.
-
-Tudományok: a reál típusú ismeretek, míg a Történelemismeret a "humán" jellegű?
-
-Lehet h át kéne nevezni őket és pl.
-- Humántudomány (seggelés)
-  - Történelemismeret - 2 fokú fortély lenne, ami ezt kiterjeszti
-  - Stratégia
-  - Heraldika
-  - Jogismeret
-  - Kultúrkör - soft követelmény egyes esetekben
-- Reáltudomány  (számolós)
-  - Asztrológia
-  - Pénzügyek
-  - Rejtjelfejtő
-  - Térképészet
-
-
----
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
 
 Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
