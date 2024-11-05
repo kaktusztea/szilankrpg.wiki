@@ -68,11 +68,6 @@ Legyen `2` fokú
 - `2. fok`: `0` bünti
 
 ---
-## Harc linkek oldal
-
-Megcsinálni. Csak harcnál szükséges linkek gyűjtmeménye.
-
----
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
 
 Hány Akciója van egy karakternek?
