@@ -7,6 +7,33 @@
 <br />
 
 ---
+## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
+
+Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
+
+
+Heraldika
+- Lexikum: 
+
+Jogismeret
+- Lexikum: 
+- Nyomozás: 
+- Szakma: hivatalnok: 
+
+Pénzügyek
+- Nyomozás: 
+- Szakma: hivatalnok: 
+- Számtan: 
+
+Rejtjelfejtő
+- Nyomozás: 
+- Számtan: 
+
+Térképészet
+- Nyomozás: 
+- Számtan: 
+
+---
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
 
 - 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
@@ -45,11 +72,6 @@ Melyik képzettséget mikor használjuk?
 Már van jó pár, de legyenek még, amik kiterjesztik?
 
 [Szabad Háttér lista](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md#tanulhat%C3%B3-szabad-h%C3%A1tterek-list%C3%A1ja)
-
----
-## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
-
-Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
 
 ---
 ## Keresés/Nyomolvasás
