@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Karakteralkotó ods
-
-- Lexikum képzettség (Történelemismeret helyett)
-- Számtan képzettség (Tudományok helyett)
-- Szabad Hátterek kiterjesztései változtak szinkronba hozni a Karakteralkotóban.
-
----
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
 
 - 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
