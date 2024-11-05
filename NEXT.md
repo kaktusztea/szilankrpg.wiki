@@ -107,13 +107,6 @@ MODELL-B
 Link alul Tradíciók nyitóoldalra
 
 ---
-## Új Szituációk
-- Nyomozás (csak az ellenpróbás szituk?)
-- Zárnyitás (link a képzettségre? Vagy nem is kell?)
-- Varázslás és mágiaellenállás
-- Passzív mágiaérzékelés
-
----
 ## Harci fortélyokon végigmenni
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)\
@@ -125,6 +118,12 @@ Link alul Tradíciók nyitóoldalra
 - a meglevőket frissíteni
 - újakat kitalálni
 - linkek rájuk a kapcsolódó képzettségek/fortélyok oldalain
+
+Új Szituációk
+- Nyomozás (csak az ellenpróbás szituk?)
+- Zárnyitás (link a képzettségre? Vagy nem is kell?)
+- Varázslás és mágiaellenállás
+- Passzív mágiaérzékelés
 
 ---
 ## Al-főfejezetek alján a "Nyitóoldal" link a start.md oldalon ennek az aloldalnak az anchor linkjére mutasson.
