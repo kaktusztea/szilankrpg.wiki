@@ -11,6 +11,7 @@ Tudományok: a reál típusú ismeretek, míg a Történelemismeret a "humán" j
 Lehet h át kéne nevezni őket és pl.
 - Humántudomány
   - Történelemismeret - 2 fokú fortély lenne, ami ezt kiterjeszti
+  - Stratégia
   - Heraldika
   - Jogismeret
   - Kultúrkör - soft követelmény egyes esetekben
@@ -19,7 +20,7 @@ Lehet h át kéne nevezni őket és pl.
   - Pénzügyek
   - Rejtjelfejtő
   - Térképészet
-  - Stratégia
+
 
 ---
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
