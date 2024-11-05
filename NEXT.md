@@ -39,7 +39,7 @@ Kapcsolatuk.
 Lásd fenn.
 
 ---
-## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/eszleles.md)
+## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md)
 
 Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
 
