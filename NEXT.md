@@ -9,7 +9,7 @@
 ---
 ## Karakteralkotó ods
 
-- Lexium képzettség (Történelemismeret helyett)
+- Lexikum képzettség (Történelemismeret helyett)
 - Számtan képzettség (Tudományok helyett)
 - Szabad Hátterek kiterjesztései változtak szinkronba hozni a Karakteralkotóban.
 
