@@ -13,16 +13,13 @@ Lehet h át kéne nevezni őket és pl.
   - Történelemismeret - 2 fokú fortély lenne, ami ezt kiterjeszti
   - Kultúrkör
   - Heraldika
-  - Pénzügyek ?? Menjen a Reáltudomány alá?
-  - Jogismeret ?? Menjen a Reáltudomány alá?
-  - Stratégia ?? Menjen a Reáltudomány alá?
+  - Jogismeret
 - Reáltudomány
   - Asztrológia
-  - Heraldika  ?? Menjen a Humántudomány alá?
-  - Jogismeret
   - Pénzügyek
-  - Rejtjelfejtő  ?? Menjen a Humántudomány alá?
+  - Rejtjelfejtő
   - Térképészet
+  - Stratégia
 
 ---
 ## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
