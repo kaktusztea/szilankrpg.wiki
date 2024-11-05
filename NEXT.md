@@ -6,6 +6,12 @@
 
 <br />
 
+---
+## Karakteralkotó ods
+
+- Lexium képzettség (Történelemismeret helyett)
+- Számtan képzettség (Tudományok helyett)
+- Szabad Hátterek kiterjesztései változtak szinkronba hozni a Karakteralkotóban.
 
 ---
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
@@ -24,12 +30,6 @@ Kapcsolatuk.
 
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
 - amit lehet NEXT-be mozgatni
-
-
----
-## Karakteralkotó ods: Szabad Hátterek kiterjesztése
-
-Változtak a kiterjesztések, szinkronba hozni a KArakteralkotóban is.
 
 ---
 ## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
