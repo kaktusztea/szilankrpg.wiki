@@ -9,13 +9,13 @@ Kapcsolatuk, határvonal köztük.
 Tudományok: a reál típusú ismeretek, míg a Történelemismeret a "humán" jellegű?
 
 Lehet h át kéne nevezni őket és pl.
-- Humántudomány
+- Humántudomány (seggelés)
   - Történelemismeret - 2 fokú fortély lenne, ami ezt kiterjeszti
   - Stratégia
   - Heraldika
   - Jogismeret
   - Kultúrkör - soft követelmény egyes esetekben
-- Reáltudomány
+- Reáltudomány  (számolós)
   - Asztrológia
   - Pénzügyek
   - Rejtjelfejtő
