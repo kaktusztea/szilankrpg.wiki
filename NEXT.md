@@ -6,6 +6,17 @@
 
 <br />
 
+
+---
+## Képzettségek bevezetőjébe egy áttekintés a nagy, kiterjeszthető képzettségekről
+
+- Lexikum: lexikális tudást takaró tudomány alap
+- Számtan: számolást igénylő tudást takaró tudomány alap
+
+- Előadóművészet
+- Művészetismeret
+
+
 ---
 ## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
 
