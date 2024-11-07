@@ -1,10 +1,5 @@
 ## Karakteralkotó ODS file
 
-### Sürgős
-
-❗Slan Chi harc képzettség lista: kimozgatni a Misztikus fülön a Szférák/Arkánumok alól❗
-
-
 ### Fontos
 - Varázslás KÉ mező Harcértékek fülre
 - Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
@@ -19,7 +14,6 @@
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Pajzs KÉ?
-- HM/Szint kalkuláció: ha változik, frissíteni ([ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM))
 - Mágikus összhang
 
 ### Google Spreadsheet kompatibilitási hibák
