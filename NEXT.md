@@ -17,17 +17,21 @@ Ez nem ütközik más szövegrészekkel, Manőverrel, stb?
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a nagy, kiterjeszthető képzettségekről
 
-Tudás
-- Lexikum: lexikális tudást takaró tudomány alap
-- Kvantikum: számolást igénylő tudást takaró tudomány alap
+**Tudás**
+- Lexikum: lexikális, "seggelős" tudást takaró tudomány alap
+- Kvantikum: számolást, kreatív alkotást igénylő tudást takaró tudomány alap
 
-Művészet
-- Előadóművészet: különböző művészeti ágak aktív művelése
-- Művészetismeret: különböző művészeti ágak passzív ismerete
+**Művészet**
+- Előadóművészet: különböző művészeti ágak aktív művelésének alapja
+- Művészetismeret: különböző művészeti ágak passzív ismeretének alapja
 
-Szociális
-- [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/befolyasolas.md): ez az "aktív"
-- [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/emberismeret.md): ez a "passzív"
+**Szociális**
+- [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/befolyasolas.md): aktív, hatást kifejtő alap (🅿️ Primer ismeret)
+- [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/emberismeret.md): passzív, hatást felismerő alap  ( 🅿️Primer ismeret)
+
+**Hadászat**: haditudományok alapja
+
+**Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Hátterekre. (🅿️ Primer ismeret)
 
 ---
 ## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
