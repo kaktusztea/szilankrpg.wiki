@@ -42,6 +42,17 @@ Jogismeret
 - Lexikum: 
 
 ---
+## Kiterjesztés szekciók képzettségeknél
+
+A.) "Szabad Hátterek kiterjesztik" helyett "Hátterek kiterjesztik?"\
+(Kiemelt Háttért is tud kiterjeszteni)
+
+B.) Legyen külön "Kiemelt Hátterek kiterjesztik"
+
+C.) "Kapcsolódó Háttér"
+- [Kultúrkör](../hatterek.kiemelt/kulturkor.md) - nélküle az ott leírt levonások járulnak a kiterjesztett képzettség próbadobásához.
+
+---
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
 
 - 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
