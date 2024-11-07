@@ -8,6 +8,13 @@
 
 
 ---
+## [Harci helyzetek bevezető](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md)
+
+"🔆 Fontos: A "Meglepetés", "Hátulról támadás", "Észrevétlen támadás" bónuszai nem vonhatóak össze - "vagy-vagy"."
+
+Ez nem ütközik más szövegrészekkel, Manőverrel, stb?
+
+---
 ## Képzettségek bevezetőjébe egy áttekintés a nagy, kiterjeszthető képzettségekről
 
 - Lexikum: lexikális tudást takaró tudomány alap
