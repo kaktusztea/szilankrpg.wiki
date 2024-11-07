@@ -43,10 +43,6 @@ Jogismeret
 - Nyomozás: 
 - Szakma: hivatalnok: 
 
-Térképészet
-- Nyomozás: 
-- Számtan: 
-
 ---
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
 
