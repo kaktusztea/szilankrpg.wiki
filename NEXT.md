@@ -43,10 +43,6 @@ Jogismeret
 - Nyomozás: 
 - Szakma: hivatalnok: 
 
-Rejtjelfejtő
-- Nyomozás: 
-- Számtan: 
-
 Térképészet
 - Nyomozás: 
 - Számtan: 
