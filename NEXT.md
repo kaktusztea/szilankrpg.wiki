@@ -40,8 +40,6 @@ Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com
 
 Jogismeret
 - Lexikum: 
-- Nyomozás: 
-- Szakma: hivatalnok: 
 
 ---
 ## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
