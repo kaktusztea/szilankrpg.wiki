@@ -38,10 +38,6 @@ Ez nem ütközik más szövegrészekkel, Manőverrel, stb?
 
 Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
 
-
-Heraldika
-- Lexikum: 
-
 Jogismeret
 - Lexikum: 
 - Nyomozás: 
