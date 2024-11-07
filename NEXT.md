@@ -47,11 +47,6 @@ Jogismeret
 - Nyomozás: 
 - Szakma: hivatalnok: 
 
-Pénzügyek
-- Nyomozás: 
-- Szakma: hivatalnok: 
-- Számtan: 
-
 Rejtjelfejtő
 - Nyomozás: 
 - Számtan: 
