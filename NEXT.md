@@ -18,11 +18,15 @@ Ez nem ütközik más szövegrészekkel, Manőverrel, stb?
 ## Képzettségek bevezetőjébe egy áttekintés a nagy, kiterjeszthető képzettségekről
 
 - Lexikum: lexikális tudást takaró tudomány alap
-- Számtan: számolást igénylő tudást takaró tudomány alap
+- Kvantikum: számolást igénylő tudást takaró tudomány alap
 
+_
 - Előadóművészet
 - Művészetismeret
 
+_
+- [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/befolyasolas.md): ez az "aktív"
+- [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/emberismeret.md): ez a "passzív"
 
 ---
 ## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
