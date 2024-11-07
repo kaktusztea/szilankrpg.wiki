@@ -17,14 +17,15 @@ Ez nem ütközik más szövegrészekkel, Manőverrel, stb?
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a nagy, kiterjeszthető képzettségekről
 
+Tudás
 - Lexikum: lexikális tudást takaró tudomány alap
 - Kvantikum: számolást igénylő tudást takaró tudomány alap
 
-_
-- Előadóművészet
-- Művészetismeret
+Művészet
+- Előadóművészet: különböző művészeti ágak aktív művelése
+- Művészetismeret: különböző művészeti ágak passzív ismerete
 
-_
+Szociális
 - [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/befolyasolas.md): ez az "aktív"
 - [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/emberismeret.md): ez a "passzív"
 
