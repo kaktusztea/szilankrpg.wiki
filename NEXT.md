@@ -6,6 +6,14 @@
 
 <br />
 
+
+---
+## Karakteralkotó ods - képzettség URL aktualizálások
+
+- Primer: Harcmodorok, Kiemelt
+- Szekunder: összes
+
+
 ---
 ## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
 
