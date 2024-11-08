@@ -4,7 +4,7 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md)
 - [Papi mágia Gyógyítás / Sebgyógyítás](STUDY.papimagia.eletero.gyogyitas) (STUDY)
-- [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettség
+- [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/orvoslas.md) képzettség
 
 
 ---
