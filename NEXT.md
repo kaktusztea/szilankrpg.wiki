@@ -7,9 +7,11 @@
 <br />
 
 ---
-## Művészetismeret, Előadóművészet
+## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
 
-A kiterjesztéseikhez példákat mind kidolgozni.
+Mindegyikhez egy rövid egysoros példa.
+
+Már csak Művészetismeret, Előadóművészet.
 
 ---
 ## [Harci helyzetek bevezető](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md)
@@ -36,13 +38,6 @@ Ez nem ütközik más szövegrészekkel, Manőverrel, stb?
 **Hadászat**: haditudományok alapja
 
 **Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Hátterekre. (🅿️ Primer ismeret)
-
----
-## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
-
-Mindegyikhez egy rövid egysoros példa. Lásd [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md).
-
-Már csak művészetek vannak hátra.
 
 ---
 ## Kiterjesztés szekciók képzettségeknél
