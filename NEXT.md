@@ -6,6 +6,10 @@
 
 <br />
 
+---
+## Művészetismeret, Előadóművészet
+
+A kiterjesztéseikhez példákat mind kidolgozni.
 
 ---
 ## [Harci helyzetek bevezető](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md)
