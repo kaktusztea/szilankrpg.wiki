@@ -17,7 +17,7 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
 
 ---
 ---
-## [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md) képzettség
+## [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/orvoslas.md) képzettség
 
 - Ez még hiányzik:
   - "Betegségek kezelése"
