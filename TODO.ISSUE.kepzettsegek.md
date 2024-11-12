@@ -46,9 +46,9 @@ Számítson, ha biztos tudásból van meg?
 ---
 ## Nyelvismeretekre nincs felső korlát
 
-Már 1. szinten is fel lehet venni őket bármilyen szinten.
+Már 1. szinten is fel lehet venni őket bármilyen szinten. Beírni.
 
-Beírni.
+De utána nem lehet 0-ról többet kinöveszteni. Max 1 Udvari / Szint? De akkor 1. szinten mindenki beir, amennyit akar. Max: (1+Intelligencia)??
 
 ---
 
