@@ -12,13 +12,13 @@
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
 - Pajzs KÉ?
 
-
+---
 ### Várakozik külső függőségre
 
 - Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
 - Mágikus összhang
 
-
+---
 ### Good to Have
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
@@ -26,7 +26,7 @@
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
 - Sans betű kiirtása
 
-
+---
 ### Google Spreadsheet kompatibilitási hibák
 
 - SP képlet: Távolsági fegyver, Teljes harcértékek
@@ -37,7 +37,7 @@ https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se
   ($Harcértékek.$I$59=$Data.$S$32)
   ($Harcértékek.$I$59=$Data.$S$32)  AND ($Alapértékek.C18<$Data.S33)
 ```
-
+---
 ### DEBUG
 
 - Harckeret hangoló külső adatcella (fejlesztéshez)
