@@ -45,16 +45,18 @@ A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
 <br />
 
 ---
-## Kaszabolás
+## [Kaszabolás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kaszabolas.md)
 
 Kaland tapasztalat: Nagyon táp!🔴
 
 <br />
 
 ---
-## Harci láz
+## [Harci láz](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára.
+
+Túl sok módositó egyszerre? Nehéz számolni?
 
 <br />
 
