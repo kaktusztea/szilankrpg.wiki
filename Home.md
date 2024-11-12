@@ -112,7 +112,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Demonológia](ADR.demonologia)
 - [Fortélyok/Szabad Hátterek táp-kategóriái](ADR.fortelyok.tap.kategoriai)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
-- [Kiterjesztések: fortély - képzettséget](ADR.fortely.kiterjesztes)
+- [Kiterjesztések: képzettségekre (fortély, SzH)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Pap: Domvik Pap](ADR.domvik.pap)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
