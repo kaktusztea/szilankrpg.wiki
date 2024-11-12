@@ -2,7 +2,6 @@
 
 ### Fontos
 - Varázslás KÉ mező Harcértékek fülre
-- Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
@@ -11,10 +10,22 @@
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
+- Pajzs KÉ?
+
+
+### Várakozik külső függőségre
+
+- Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
+- Mágikus összhang
+
+
+### Good to Have
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
-- Pajzs KÉ?
-- Mágikus összhang
+- Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
+https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
+- Sans betű kiirtása
+
 
 ### Google Spreadsheet kompatibilitási hibák
 
@@ -26,12 +37,6 @@
   ($Harcértékek.$I$59=$Data.$S$32)
   ($Harcértékek.$I$59=$Data.$S$32)  AND ($Alapértékek.C18<$Data.S33)
 ```
-
-### Good to Have
-- Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
-https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
-- Sans betű kiirtása
-
 
 ### DEBUG
 
