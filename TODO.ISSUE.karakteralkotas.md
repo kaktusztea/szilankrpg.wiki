@@ -18,7 +18,7 @@ Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karak
 ---
 ## Mágiaellenállás
 
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md#m%C3%A1giaellen%C3%A1ll%C3%A1s)
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/017_03_magiaellenallas.md)
 
 Beírni, ha kész.
 
