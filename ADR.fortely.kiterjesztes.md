@@ -1,13 +1,10 @@
 # Fortély és SzH kiterjesztés
 
-
-
-
 MODELL-A: SzH nélkül: -3, Szh-al: 0   (most) - Nem baj, hogy asszimetrikus (-3; +2). A -2 lehet h kevés.
 
 MODELL-B: SzH nélkül: -2, Szh-al: 0            - Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-as ugrás.
 
-MODELL-C:
+MODELL-C
 - SzH: +2-t adnak, mint a fortélyok   (nem pedig nullázzák a levonást)
 - Fortély: 1.fok: követelmény, 2. fok: +2
 
