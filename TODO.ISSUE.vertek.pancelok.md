@@ -5,7 +5,7 @@
 ---
 ### Ár
 
-az alap elem (átlagos bőr mellvért) árát meghatározni
+az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
 
 ---
 ### Vért nevek, data files
