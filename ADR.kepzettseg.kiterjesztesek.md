@@ -17,9 +17,9 @@
   - csak Bronz ismeretekre költhető
 
 Név változások:
-- Primer → arany
-- Szekunder → ezüst
-- Szabad Pont → bronz
+- Primer → Arany
+- Szekunder → Ezüst
+- Szabad Pont → Bronz
 
 Alternatív elnevezések a három KP típusra:
 - Alap KP / Szekunder KP / Tercier KP
