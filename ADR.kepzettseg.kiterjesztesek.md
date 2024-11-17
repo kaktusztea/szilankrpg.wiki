@@ -17,8 +17,8 @@
   - csak Bronz ismeretekre költhető
 
 Név változások:
-- primer → arany
-- szekunder → ezüst
+- Primer → arany
+- Szekunder → ezüst
 - Szabad Pont → bronz
 
 Alternatív elnevezések a három KP típusra:
