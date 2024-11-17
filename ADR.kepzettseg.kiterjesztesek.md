@@ -5,19 +5,19 @@
 
 ### Karakteralkotó Pontok
 
-- Általános KP
+- Arany KP
   - `(50 + Intelligencia) / TSz`
   - mindenre költhetsz belőle (vagy csak primerre és szekunderre?)
-- Szekunder KP
+- Ezüst KP
   - `(20 + Emlékezet) / TSz`
   - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
-- Tercier KP
+- Bronz KP
   - `6 / TSz`  (1 fortély foknyi)
   - Szabad Pont új neve
   - csak Tercier ismeretekre költhető
 
 Alternatív elnevezések:
-- Arany KP / Ezüst KP / Bronz KP
+- Alap KP / Szekunder KP / Tercier KP
 - Primer KP / Szekunder KP / Tercier KP
 
 <br />
