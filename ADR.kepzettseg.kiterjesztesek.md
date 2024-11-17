@@ -23,7 +23,7 @@
 - ❗Előnyei❗:
   - integrálható a fortély rendszerbe, a képzettség követelményeknél sem kell külön szekció neki, mehet egybe a többi fortéllyal.
   - nem kell Lexikum és Kvantikum kivétel-szabályokat használni
-- 1 fokúak. Ne legyenek több fokúak (!), mert akkor megint kreáltunk értékesebb és kevésbé értékes fortélyokat egy kategórián belül!
+- 1 fokúak. Ne legyenek több fokúak (!), mert akkor megint kreáltunk értékesebb és kevésbé értékes fortélyokat egy kategórián belül és a játékos tuti arra költi majd a pontjait.
 - 6 KP / fok mint bármelyik normál fortély
 
 
