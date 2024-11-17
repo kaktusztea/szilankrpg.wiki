@@ -32,7 +32,7 @@
 A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezéssel: "xy kapcsolat"
 
 - Erős kapcsolat
-  - `0.fok`: letilt
+  - `0.fok`: letiltja a képzettség használatát a szituációnál szükséges fortély hiányakor
   - `1.fok`: unlock és `+0`
   - `2.fok`: `+2`
 - Gyenge kapcsolat
