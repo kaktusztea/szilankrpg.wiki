@@ -36,6 +36,9 @@
   - `0.fok`: `-3`
   - `1.fok`: `+0`
   - `2.fok`: `+2`
+- Bónusz
+  - `1.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+2`
+
 
 Alternatív elnevezések:
 - Erős követelmény
