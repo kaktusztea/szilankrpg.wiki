@@ -41,7 +41,9 @@ A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezés
   - `2.fok`: `+2`
 - Bónusz
   - `1.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+2`
+  - `2.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+4`
 
+<br />
 
 Alternatív elnevezések:
 - Erős követelmény
