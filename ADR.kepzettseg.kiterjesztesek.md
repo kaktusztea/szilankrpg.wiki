@@ -53,8 +53,6 @@ Alternatív elnevezések:
 
 #### 🔵 Lexikum - MODELL-A szerint
 
-...
-
 ##### Erős kapcsolat
 - Írástudó fortély
 - Élettan
