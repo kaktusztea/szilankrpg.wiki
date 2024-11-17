@@ -27,14 +27,13 @@
 
 ### Követelmény, Kiterjesztés
 - Erős kapcsolat
-  - 0.fok: letilt
-  - 1. fok: unlock és +0
-  - 2.fok +2
+  - `0.fok`: letilt
+  - `1.fok`: unlock és `+0`
+  - `2.fok`: `+2`
 - Gyenge kapcsolat
-- 0.fok: -3
-- 1. fok: +0
-- 2.fok: +2
-
+- `0.fok`: `-3`
+- `1.fok`: `+0`
+- `2.fok`: `+2`
 
 Alternatív elnevezések:
 - Erős követelmény
