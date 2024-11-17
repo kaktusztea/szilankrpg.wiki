@@ -7,7 +7,7 @@
 
 - Arany KP
   - `(50 + Intelligencia) / TSz`
-  - mindenre költhetsz belőle (vagy csak primerre és szekunderre?)
+  - mindenre költhetsz belőle (vagy csak arany és ezüstre?)
 - Ezüst KP
   - `(20 + Emlékezet) / TSz`
   - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
@@ -16,7 +16,12 @@
   - Szabad Pont új neve
   - csak Tercier ismeretekre költhető
 
-Alternatív elnevezések:
+Név változások:
+- primer → arany
+- szekunder → ezüst
+→ Szabad Pont → bronz
+
+Alternatív elnevezések a három KP típusra:
 - Alap KP / Szekunder KP / Tercier KP
 - Primer KP / Szekunder KP / Tercier KP
 
