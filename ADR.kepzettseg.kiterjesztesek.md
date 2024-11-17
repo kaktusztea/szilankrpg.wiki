@@ -6,13 +6,13 @@
 ### Karakteralkotó Pontok
 
 - Általános KP
-  - (50 + Intelligencia) / TSz
+  - `(50 + Intelligencia) / TSz`
   - mindenre költhetsz belőle (vagy csak primerre és szekunderre?)
 - Szekunder KP
-  - (20 + Emlékezet) / TSz
+  - `(20 + Emlékezet) / TSz`
   - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
 - Tercier KP
-  - 6 / TSz  (1 fortély foknyi)
+  - `6 / TSz`  (1 fortély foknyi)
   - Szabad Pont új neve
   - csak Tercier ismeretekre költhető
 
