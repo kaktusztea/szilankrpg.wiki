@@ -13,7 +13,7 @@
   - Ezüstre és Bronzra költhetsz belőle   (vagy csak Ezüstre?)
 - Bronz KP
   - `6 / TSz`  (1 fortély foknyi)
-  - Szabad Pont új neve
+  - **Szabad Pont** új neve
   - csak Bronz ismeretekre költhető
 
 Név változások:
