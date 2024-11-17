@@ -19,7 +19,7 @@
 
 ### Tercier Fortélyok
 
-- Szabad Hátterek új neve
+- ❗Szabad Hátterek új neve❗
 - ❗Előnyei❗:
   - integrálható a fortély rendszerbe, a képzettség követelményeknél sem kell külön szekció neki, mehet egybe a többi fortéllyal.
   - nem kell Lexikum és Kvantikum kivétel-szabályokat használni
