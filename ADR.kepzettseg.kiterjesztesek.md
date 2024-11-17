@@ -1,9 +1,9 @@
 # Fortély és SzH kiterjesztés
 
 
-## MODELL-A
+### MODELL-A
 
-### Karakteralkotó Pontok
+#### Karakteralkotó Pontok
 
 - Általános KP
   - `(50 + Intelligencia) / TSz`
@@ -22,7 +22,7 @@ Alternatív elnevezések:
 
 <br />
 
-### Tercier Fortélyok
+#### Tercier Fortélyok
 
 - ❗Szabad Hátterek új neve❗
 - ❗Előnyei❗:
@@ -33,7 +33,7 @@ Alternatív elnevezések:
 - `6 KP / fok` mint bármelyik normál fortély
 
 
-### Képzettségek és fortélyok kapcsolata
+#### Képzettségek és fortélyok kapcsolata
 
 A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezéssel: "xy kapcsolat"
 
@@ -79,7 +79,7 @@ A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezés
 <br />
 
 ---
-## MODELL-B
+### MODELL-B
 
 ```
 SzH nélkül: -3
@@ -103,7 +103,7 @@ Fortélyok:
 Nem baj, hogy asszimetrikus (-3; +2). A -2 lehet h kevés.
 
 ---
-## MODELL-C
+### MODELL-C
 
 ```
 SzH nélkül: -2
@@ -113,7 +113,7 @@ Szh megvan: 0
 Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-as ugrás.
 
 ---
-## MODELL-D
+### MODELL-D
 
 ```
 - SzH: +2-t adnak, mint a fortélyok
@@ -122,21 +122,20 @@ Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-a
 ```
 
 ---
-## MODELL-E
+### MODELL-E
 ---
 - Lexikum: alapból a Történelemismeret benne van;  Élettan SzH legyen..?
 - Kvantikum: alapból az Építészet benne van; Mechanika SzH legyen?
----
 
 ---
-## MODELL-F
+### MODELL-F
 
 Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
 
 Nem jó, mert akkor arra a néhány drágára költik akkor is, így az olcsókra tuti nem fognak.
 
 ---
-## Szabad Háttér átnevezés valamilyen fortéllyá
+### Szabad Háttér átnevezés valamilyen fortéllyá
 
 - Tercier fortély 👈
 - Szabad Fortély 👈
@@ -152,7 +151,7 @@ Nem jó, mert akkor arra a néhány drágára költik akkor is, így az olcsókr
 - Képzettség specializáció
 
 ---
-#### 🔵 Lexikum
+#### 🔵 Lexikum - MODELL-B szerint
 
 Általános ismeret amely a tárgyi tudásra támaszkodó tudományok alapját adja. Könyvtárazás, tárgyi ismeretek gyűjtése, rengeteg olvasás, magolás.
 
