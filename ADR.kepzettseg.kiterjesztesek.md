@@ -16,6 +16,10 @@
   - Szabad Pont új neve
   - csak Tercier ismeretekre költhető
 
+Alternatív elnevezések:
+- Arany KP / Ezüst KP / Bronz KP
+- Primer KP / Szekunder KP / Tercier KP
+
 
 ### Tercier Fortélyok
 
