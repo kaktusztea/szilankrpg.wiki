@@ -27,9 +27,9 @@
 - 6 KP / fok mint bármelyik normál fortély
 
 
-### Kapcsolat (képzettségek adatlapján)
+### Képzettségek és fortélyok kapcsolata
 
-A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezéssel.
+A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezéssel: "xy kapcsolat"
 
 - Erős kapcsolat
   - `0.fok`: letilt
