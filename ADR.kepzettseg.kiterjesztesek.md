@@ -27,7 +27,10 @@
 - 6 KP / fok mint bármelyik normál fortély
 
 
-### Követelmény, Kiterjesztés
+### Kapcsolat (képzettségek adatlapján)
+
+A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezéssel.
+
 - Erős kapcsolat
   - `0.fok`: letilt
   - `1.fok`: unlock és `+0`
