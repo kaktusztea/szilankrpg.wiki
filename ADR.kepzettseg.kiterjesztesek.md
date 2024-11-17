@@ -123,7 +123,7 @@ Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-a
 
 ---
 ### MODELL-E
----
+
 - Lexikum: alapból a Történelemismeret benne van;  Élettan SzH legyen..?
 - Kvantikum: alapból az Építészet benne van; Mechanika SzH legyen?
 
