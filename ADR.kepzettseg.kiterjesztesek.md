@@ -21,6 +21,7 @@
 
 - Szabad Hátterek új neve
 - 1 fokúak
+- 6 KP / fok (db)
 
 
 ### Követelmény, Kiterjesztés
