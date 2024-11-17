@@ -46,9 +46,12 @@ A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezés
 
 <br />
 
-Alternatív elnevezések:
-- Erős követelmény
-- Gyenge követelmény / Kiterjesztés
+#### Alternatív elnevezések
+- A.) Erős kapcsolat / Gyenge kapcsolat     → ez van használva fenn, ez a javasolt
+- B.) Szigorú kapcsolat / Megengedő kapcsolat
+- C.) Tiltó kapcsolat / 
+- D.) Erős követelmény / Gyenge követelmény
+- E.) Követelmény / Kiterjesztés
 
 <br />
 
