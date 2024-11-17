@@ -25,6 +25,7 @@ Alternatív elnevezések:
 ### Tercier Fortélyok
 
 - ❗Szabad Hátterek új neve❗
+- Alternatív név lehet: "Bronz fortélyok"
 - ❗Előnyei❗:
   - integrálható a fortély rendszerbe
   - képzettségek adatlapján a kapcsolat szekciónál (volt követelmények/kiterjesztések) sem kell külön szekció neki, mehet egybe a listában a többi fortéllyal (primer, szekunder).
