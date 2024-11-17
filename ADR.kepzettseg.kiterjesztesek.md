@@ -20,6 +20,7 @@ Alternatív elnevezések:
 - Arany KP / Ezüst KP / Bronz KP
 - Primer KP / Szekunder KP / Tercier KP
 
+<br />
 
 ### Tercier Fortélyok
 
