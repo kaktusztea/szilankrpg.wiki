@@ -54,7 +54,7 @@ Alternatív elnevezések:
 #### 🔵 Lexikum - MODELL-A szerint
 
 ##### Erős kapcsolat
-- Írástudó fortély
+- Írástudó
 - Élettan
 - Történelemismeret
 - Belső síkok lényeinek ismerete
