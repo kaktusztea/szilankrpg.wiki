@@ -20,7 +20,7 @@
 ### Tercier Fortélyok
 
 - Szabad Hátterek új neve
-- Előnye: integrálható a fortély rendszerbe, a képzettség követelményeknél sem kell külön szekció neki, mehet egybe a többi fortéllyal.
+- ❗Előnye❗: integrálható a fortély rendszerbe, a képzettség követelményeknél sem kell külön szekció neki, mehet egybe a többi fortéllyal.
 - 1 fokúak
 - 6 KP / fok (db)
 
