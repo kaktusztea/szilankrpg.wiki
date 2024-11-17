@@ -25,7 +25,7 @@
   - képzettségek adatlapján a kapcsolat szekciónál (volt követelmények/kiterjesztések) sem kell külön szekció neki, mehet egybe a listában a többi fortéllyal (primer, szekunder).
   - nem kell Lexikum és Kvantikum kivétel-szabályokat használni
 - 1 fokúak. Ne legyenek több fokúak (!), mert akkor megint kreáltunk értékesebb és kevésbé értékes fortélyokat egy kategórián belül és a játékos tuti arra költi majd a pontjait.
-- 6 KP / fok mint bármelyik normál fortély
+- `6 KP / fok` mint bármelyik normál fortély
 
 
 ### Képzettségek és fortélyok kapcsolata
