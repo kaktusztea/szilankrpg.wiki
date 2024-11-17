@@ -6,30 +6,37 @@
 ### Karakteralkotó Pontok
 
 - Általános KP
-  - mindenre költhetsz
+  - (50 + Intelligencia) / TSz
+  - mindenre költhetsz belőle (vagy csak primerre és szekunderre?)
 - Szekunder KP
+  - (20 + Emlékezet) / TSz
   - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
 - Tercier KP
-  - 6 TKP/Szint  (1 fortély fok)
+  - 6 / TSz  (1 fortély foknyi)
   - Szabad Pont új neve
   - csak Tercier ismeretekre költhető
 
-### Tercier Fortélyok  (Szabad Hátterek új neve)
+
+### Tercier Fortélyok
+
+- Szabad Hátterek új neve
+- 1 fokúak
 
 
 ### Követelmény, Kiterjesztés
-A.) Követelmény (0.fok: letilt,  1. fok: unlock és +0,      2.fok +2), 
-      Kiterjesztés   (0.fok: -3,     1. fok:  +0,                       2.fok: +2)
+- Erős kapcsolat
+  - 0.fok: letilt
+  - 1. fok: unlock és +0
+  - 2.fok +2
+- Gyenge kapcsolat
+- 0.fok: -3
+- 1. fok: +0
+- 2.fok: +2
 
 
-B.) Gyenge kapcsolat, Erős kapcsolat
-
-
-C.) Erős követelmény, Gyenge követelmény / Kiterjesztés
-
-
-
-
+Alternatív elnevezések:
+- Erős követelmény
+- Gyenge követelmény / Kiterjesztés
 
 ---
 ## MODELL-B
