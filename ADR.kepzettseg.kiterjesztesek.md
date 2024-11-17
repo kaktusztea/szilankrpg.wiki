@@ -98,6 +98,21 @@ Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
 
 Nem jó, mert akkor arra a néhány drágára költik akkor is, így az olcsókra tuti nem fognak.
 
+---
+## Szabad Háttér átnevezés valamilyen fortéllyá
+
+- Tercier fortély 👈
+- Szabad Fortély 👈
+- Specializált fortély
+- Specializáció
+- Szint Fortély
+- Ingyenes fortély
+- Nullfortély h ne legyen félrevezető. Ekkor nem is kell Szabad Pont. Csak TSz darabnyi Nullfortély.
+- Nullás fortély 👈
+- Alacsony fortély
+- Színesítő fortély
+- Képzettség kiterjesztés
+- Képzettség specializáció
 
 ---
 #### 🔵 Lexikum
