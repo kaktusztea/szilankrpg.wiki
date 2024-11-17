@@ -52,11 +52,11 @@ A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezés
 <br />
 
 ### Alternatív elnevezések
-- A.) Erős kapcsolat / Gyenge kapcsolat     → ez van használva fenn, ez a javasolt
-- B.) Szigorú kapcsolat / Megengedő kapcsolat
-- C.) Tiltó kapcsolat / Laza kapcsolat
-- D.) Erős követelmény / Gyenge követelmény
-- E.) Követelmény / Kiterjesztés
+- `A.)` Erős kapcsolat / Gyenge kapcsolat     → ez van használva fenn, ez a javasolt
+- `B.)` Szigorú kapcsolat / Megengedő kapcsolat
+- `C.)` Tiltó kapcsolat / Laza kapcsolat
+- `D.)` Erős követelmény / Gyenge követelmény
+- `E.)` Követelmény / Kiterjesztés
 
 <br />
 
