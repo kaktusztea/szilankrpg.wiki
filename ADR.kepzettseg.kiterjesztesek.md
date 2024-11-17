@@ -8,11 +8,11 @@
 - Általános KP
   - mindenre költhetsz
 - Szekunder KP
- - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
+  - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
 - Tercier KP
- - 6 TKP/Szint  (1 fortély fok)
- - Szabad Pont új neve
- - csak Tercier ismeretekre költhető
+  - 6 TKP/Szint  (1 fortély fok)
+  - Szabad Pont új neve
+  - csak Tercier ismeretekre költhető
 
 ### Tercier Fortélyok  (Szabad Hátterek új neve)
 
