@@ -1,6 +1,38 @@
 # Fortély és SzH kiterjesztés
 
+
 ## MODELL-A
+
+### Karakteralkotó Pontok
+
+- Általános KP
+  - mindenre költhetsz
+- Szekunder KP
+ - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
+- Tercier KP
+ - 6 TKP/Szint  (1 fortély fok)
+ - Szabad Pont új neve
+ - csak Tercier ismeretekre költhető
+
+### Tercier Fortélyok  (Szabad Hátterek új neve)
+
+
+### Követelmény, Kiterjesztés
+A.) Követelmény (0.fok: letilt,  1. fok: unlock és +0,      2.fok +2), 
+      Kiterjesztés   (0.fok: -3,     1. fok:  +0,                       2.fok: +2)
+
+
+B.) Gyenge kapcsolat, Erős kapcsolat
+
+
+C.) Erős követelmény, Gyenge követelmény / Kiterjesztés
+
+
+
+
+
+---
+## MODELL-B
 
 ```
 SzH nélkül: -3
@@ -24,7 +56,7 @@ Fortélyok:
 Nem baj, hogy asszimetrikus (-3; +2). A -2 lehet h kevés.
 
 ---
-## MODELL-B
+## MODELL-C
 
 ```
 SzH nélkül: -2
@@ -34,7 +66,7 @@ Szh megvan: 0
 Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-as ugrás.
 
 ---
-## MODELL-C
+## MODELL-D
 
 ```
 - SzH: +2-t adnak, mint a fortélyok
@@ -43,20 +75,18 @@ Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-a
 ```
 
 ---
-## MODELL-Y
+## MODELL-E
 ---
 - Lexikum: alapból a Történelemismeret benne van;  Élettan SzH legyen..?
 - Kvantikum: alapból az Építészet benne van; Mechanika SzH legyen?
 ---
 
 ---
-## MODELL-X
+## MODELL-F
 
 Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
 
 Nem jó, mert akkor arra a néhány drágára költik akkor is, így az olcsókra tuti nem fognak.
-
-
 
 
 ---
