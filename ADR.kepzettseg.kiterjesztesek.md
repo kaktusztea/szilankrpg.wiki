@@ -19,7 +19,7 @@
 Név változások:
 - primer → arany
 - szekunder → ezüst
-→ Szabad Pont → bronz
+- Szabad Pont → bronz
 
 Alternatív elnevezések a három KP típusra:
 - Alap KP / Szekunder KP / Tercier KP
