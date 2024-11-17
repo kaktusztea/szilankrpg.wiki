@@ -7,14 +7,14 @@
 
 - Arany KP
   - `(50 + Intelligencia) / TSz`
-  - mindenre költhetsz belőle (vagy csak arany és ezüstre?)
+  - mindenre költhetsz belőle (vagy csak Arany és Ezüstre?)
 - Ezüst KP
   - `(20 + Emlékezet) / TSz`
-  - Szekunderre és Tercierre költhetsz   (vagy csak szekunderre??)
+  - Ezüstre és Bronzra költhetsz belőle   (vagy csak Ezüstre?)
 - Bronz KP
   - `6 / TSz`  (1 fortély foknyi)
   - Szabad Pont új neve
-  - csak Tercier ismeretekre költhető
+  - csak Bronz ismeretekre költhető
 
 Név változások:
 - primer → arany
