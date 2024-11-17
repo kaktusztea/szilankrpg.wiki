@@ -49,6 +49,28 @@ Alternatív elnevezések:
 - Erős követelmény
 - Gyenge követelmény / Kiterjesztés
 
+<br />
+
+#### 🔵 Lexikum - MODELL-A szerint
+
+...
+
+##### Erős kapcsolat
+- Írástudó fortély
+- Élettan
+- Történelemismeret
+- Belső síkok lényeinek ismerete
+- Külső síkok lényeinek ismerete
+
+##### Gyenge kapcsolat
+- Kultúrkör: az adott, kapcsolódó **Kultúrkör** ismerete sokszor (nem mindig) szükséges, hiánya esetén jár a standard levonás.
+- Helyismeret: csak ha konkrétan helyi témával kapcsolatos ismeretről van szó, akkor szükséges. Ne legyünk túl szigorúak.
+- Heraldika
+- Jogismeret
+- Stratégia: "Kevesen tudják, hogy a legutóbbi Zászlóháború döntő csatájában a párás idő okozta a t0roni S0gron papok összhangjainak elvesztését, amely Antoh szolgáinak irányába billentette a mérleget."
+
+<br />
+
 ---
 ## MODELL-B
 
