@@ -141,6 +141,8 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 Bálint: legalacsonyabb Lopakodásra dobunk (a partiból).
 
+Dávid:
+
 #### Case-1: Ne basszuk el
 
 Pl. csoportos Lopakodás.
