@@ -25,8 +25,6 @@ Alternatív elnevezések a három KP típusra:
 - Alap KP / Szekunder KP / Tercier KP
 - Primer KP / Szekunder KP / Tercier KP
 
-Ennek hátránya, hogy egy teljes alrendszer (a Bronz/Réz/Tercier KP) oszthatóvá válik 6-tal, és ezzel 1 Szabad ponttá válik. Vagy a szintenként kapott mértékének kell nem szigorúan 6-nak lennie, vagy kell valami, amit nem pontosan 6-os egységekben vásárolhat meg ezekből a KP-kból.
-
 <br />
 
 ### Bronz Fortélyok
@@ -39,6 +37,10 @@ Ennek hátránya, hogy egy teljes alrendszer (a Bronz/Réz/Tercier KP) osztható
   - nem kell Lexikum és Kvantikum kivétel-szabályokat használni. Ez nagyon fontos.
 - 1 fokúak. Ne legyenek több fokúak (!), mert akkor megint kreáltunk értékesebb és kevésbé értékes fortélyokat egy kategórián belül és a játékos tuti arra költi majd a pontjait.
 - `6 KP / fok` mint bármelyik normál fortély
+- ❗Hátrányai❗:
+  - egy teljes alrendszer oszthatóvá válik 6-tal, és ezzel 1 Szabad ponttá válik 
+  - agy a szintenként kapott mértékének kell nem szigorúan 6-nak lennie, vagy kell valami, amit nem pontosan 6-os egységekben vásárolhat meg ezekből a KP-kból
+
 
 
 ### Képzettségek és fortélyok kapcsolata
