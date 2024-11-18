@@ -15,18 +15,7 @@ Megoldási javaslat: a Max HM szorzót 1-re módosítani. Emellett a chi harc-ot
 
 Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
 
-
 ---
-## [Képzettségnek a fortély követelménye](https://github.com/kaktusztea/km100/blob/master/md/034_kepzettsegek_fejlesztese.md#k%C3%A9pzetts%C3%A9gek-%C3%A9s-fort%C3%A9lyok)
-
-Fortély ugye hard-követelmény. Nélküle nem is lehet dobni. Ez viszont túl szigorú. `-3`-as soft követelményként kéne, mint a Szabad Hátterek.
-
-Lehet h be kéne vezetni ezeket és SzH vagy fortély is lehessen bármelyik 
-
-- hard követelmény: nem is dobhat
-- medium követelmény: `-6`
-- soft követelmény: `-3`
-
 ##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/helyismeret.md) Szabad Háttér miket terjeszt ki?
 
 Miket?
