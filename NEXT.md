@@ -6,6 +6,10 @@
 
 <br />
 
+---
+## STUDY: Kiterjesztések
+
+[STUDY: Kiterjesztések](ADR.kepzettseg.kiterjesztesek)
 
 ---
 ## Karakteralkotó ods - képzettség URL aktualizálások
