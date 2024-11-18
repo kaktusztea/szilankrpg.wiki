@@ -58,6 +58,11 @@ Kvantikum képzettségpróba legyen:
 Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
 
 ---
+## MGT átgondolása
+
+Esetleg lehetne helyette valami egyszerűbb? A Vértviselet fortéllyal együtt újragondolni.
+
+---
 ## Agóra oldalak átnézése
 
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
