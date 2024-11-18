@@ -9,11 +9,8 @@
 ---
 ## ADR: Kiterjesztések
 
-[link](ADR.kepzettseg.kiterjesztesek)
-
-Egyesítés:
-- [AGÓRA entry](https://github.com/kaktusztea/km100/wiki/AGORA#k%C3%A9pzetts%C3%A9gnek-a-fort%C3%A9ly-k%C3%B6vetelm%C3%A9nye)
-- [Ezzel](ADR.fortelyok.tap.kategoriai) összevonni, vagy kezelhető doksikra szétszedni.
+- [link](ADR.kepzettseg.kiterjesztesek)
+- Egyesítés: [ADR.fortelyok.tap.kategoriai](ADR.fortelyok.tap.kategoriai): kapcsolódik. Összevonni, vagy kezelhető doksikra szétszedni.
 
 
 ---
