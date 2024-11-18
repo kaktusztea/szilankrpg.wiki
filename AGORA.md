@@ -155,8 +155,8 @@ A legalacsonyabb értékekkel rendelkező dobjon.
 
 A legalacsonyabb értékekkel rendelkező dobjon **összetett próbát**:
 
-- 1. dobás: X nehézség
-- 2-3-4 dobás: X-1 Nehézség
+- `1.dobás`: `X` nehézség
+- `2-3-4 dobás`: `X-1` Nehézség
   - hogy hányszor kell pluszban dobni 1-el alacsonyabb Nehézségre, az arányos azzal, hogy mennyire sokan vannak a csoportban.
   - NEM 1:1 növekedés, hanem 3 főnél: +1 dobás, 6 főnél: +2, ...
 
