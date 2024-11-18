@@ -16,7 +16,7 @@
   - **Szabad Pont** új neve
   - csak Bronz ismeretekre költhető
 
-Név változások:
+Név változások mindenhol (ismeretek, KP, Képzettség, Fortély):
 - Primer → Arany
 - Szekunder → Ezüst
 - Szabad Pont → Bronz
