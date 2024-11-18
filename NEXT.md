@@ -11,6 +11,11 @@
 
 [link](ADR.kepzettseg.kiterjesztesek)
 
+Egyesítés:
+- [AGÓRA entry](https://github.com/kaktusztea/km100/wiki/AGORA#k%C3%A9pzetts%C3%A9gnek-a-fort%C3%A9ly-k%C3%B6vetelm%C3%A9nye)
+- [Ezzel](ADR.fortelyok.tap.kategoriai) összevonni, vagy kezelhető doksikra szétszedni.
+
+
 ---
 ## Karakteralkotó ods - képzettség URL aktualizálások
 
@@ -43,31 +48,6 @@ Már csak Művészetismeret, Előadóművészet.
 **Hadászat**: haditudományok alapja
 
 **Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Hátterekre. (🅿️ Primer ismeret)
-
----
-## Kiterjesztés szekciók képzettségeknél
-
-A.) "Szabad Hátterek kiterjesztik" helyett "Hátterek kiterjesztik?"\
-(Kiemelt Háttért is tud kiterjeszteni)
-
-B.) Legyen külön "Kiemelt Hátterek kiterjesztik"
-
-C.) "Kapcsolódó Háttér"
-- [Kultúrkör](../hatterek.kiemelt/kulturkor.md) - nélküle az ott leírt levonások járulnak a kiterjesztett képzettség próbadobásához.
-
----
-## Szabad Hátterek és Fortélyok kiterjesztés / követelmény módjai
-
-- 1 ADR-be tenni mindent, egyértelműsíteni, a duplikátumokat kiszedni.
-- [Ezzel](ADR.fortelyok.tap.kategoriai) összevonni, vagy kezelhető doksikra szétszedni.
-- [AGÓRA entry](https://github.com/kaktusztea/km100/wiki/AGORA#k%C3%A9pzetts%C3%A9gnek-a-fort%C3%A9ly-k%C3%B6vetelm%C3%A9nye)
-- fortélyt is ki lehessen terjeszteni?? Pl. [Különleges faj boncolása](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/kulonleges_faj_boncolasa.md)
-
-MODELL-X\
-Fortély kiterjeszt képzettséget
-- `0.fok`: -3
-- `1.fok`: 0
-- `2.fok`: `+3` (`+2`? ez a standard)
 
 ---
 ## Mechanika fortély, Építészet fortély
