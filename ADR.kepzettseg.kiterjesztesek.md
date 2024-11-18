@@ -39,7 +39,7 @@ Alternatív elnevezések a három KP típusra:
 - `6 KP / fok` mint bármelyik normál fortély
 - ❗Hátrányai❗:
   - egy teljes alrendszer oszthatóvá válik 6-tal, és ezzel 1 Szabad ponttá válik 
-  - agy a szintenként kapott mértékének kell nem szigorúan 6-nak lennie, vagy kell valami, amit nem pontosan 6-os egységekben vásárolhat meg ezekből a KP-kból
+  - vagy a szintenként kapott mértékének kell nem szigorúan 6-nak lennie, vagy kell valami, amit nem pontosan 6-os egységekben vásárolhat meg ezekből a KP-kból
 
 
 
