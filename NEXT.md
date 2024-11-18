@@ -51,6 +51,12 @@ Már csak Művészetismeret, Előadóművészet.
 
 Kapcsolatuk.
 
+Kvantikum képzettségpróba legyen:
+- Mechanika fortély: Erős kapcsolat
+- Építészet fortély: Erős kapcsolat
+
+Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
+
 ---
 ## Agóra oldalak átnézése
 
