@@ -160,6 +160,8 @@ A legalacsonyabb értékekkel rendelkező dobjon **összetett próbát**:
   - hogy hányszor kell pluszban dobni 1-el alacsonyabb Nehézségre, az arányos azzal, hogy mennyire sokan vannak a csoportban.
   - NEM 1:1 növekedés, hanem 3 főnél: +1 dobás, 6 főnél: +2, ...
 
+<br />
+
 #### CASE-2: Sikerüljön valaminek a megcsinálása, elkészítése
 
 A legmagasabb értékekkel rendelkező dobjon és a segítség miatt csökken a végrehajtás ideje.
