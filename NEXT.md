@@ -7,11 +7,12 @@
 <br />
 
 ---
-## Karakteralkotó ods - képzettség URL aktualizálások
+## Karakteralkotó ods
 
-- Primer: Harcmodorok, Kiemelt
-- Szekunder: összes
-
+- képzettség URL aktualizálások
+  - Primer: Harcmodorok, Kiemelt
+  - Szekunder: összes
+- Szabad Fortélyok
 
 ---
 ## KÉPZETTSÉGEK oldalain
