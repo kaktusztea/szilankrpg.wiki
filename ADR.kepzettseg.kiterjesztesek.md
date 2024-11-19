@@ -1,5 +1,7 @@
 # Fortély kiterjesztések
 
+Kapcsolódik: [Fortélyok táp kategóriái](ADR.fortelyok.tap.kategoriai)
+
 ## MODELL-A
 
 - Alap KP
