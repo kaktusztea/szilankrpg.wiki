@@ -47,14 +47,16 @@ Alternatív elnevezések a három KP típusra:
 
 A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezéssel: "xy kapcsolat"
 
-- Erős kapcsolat
-  - `0.fok`: letiltja a képzettség használatát a szituációnál szükséges fortély hiányakor
-  - `1.fok`: unlock és `+0`
-  - `2.fok`: `+2`
-- Gyenge kapcsolat
+- Normál kiterjesztés
   - `0.fok`: `-3`
   - `1.fok`: `+0`
   - `2.fok`: `+2`
+
+- Erős kiterjesztés
+  - `0.fok`: letiltja a képzettség használatát a szituációnál szükséges fortély hiányakor
+  - `1.fok`: unlock és `+0`
+  - `2.fok`: `+2`
+
 - Bónusz
   - `1.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+2`
   - `2.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+4`
@@ -62,14 +64,14 @@ A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezés
 <br />
 
 ### Alternatív elnevezések
-- `A.)` Erős kapcsolat / Gyenge kapcsolat     → ez van használva fenn, ez a javasolt
+- `A.)` Erős kapcsolat / Gyenge kapcsolat
 - `B.)` Erős kapcsolat / Normál kapcsolat
 - `C.)` Szigorú kapcsolat / Megengedő kapcsolat
 - `D.)` Tiltó kapcsolat / Laza kapcsolat
 - `E.)` Erős követelmény / Gyenge követelmény
 - `F.)` Követelmény / Kiterjesztés
 - `G.)` Kötött, Megkötő / Enyhe
-- `H.)` Normál kiterjesztés, Erős kiterjesztés
+- `H.)` Normál kiterjesztés, Erős kiterjesztés  → ez van használva fenn, ez a javasolt
 
 <br />
 
