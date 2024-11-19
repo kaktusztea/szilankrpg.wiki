@@ -18,7 +18,9 @@
 
 Kiterjesztésekhez rövid egysoros példákat írni.
 
-Már csak Művészetismeret, Előadóművészet kell?
+- Művészetismeret képzettség
+- Előadóművészet képzettség
+- Észlelés képzettség
 
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
