@@ -7,12 +7,6 @@
 <br />
 
 ---
-## Képzettségek és fortélyok
-
-[Példát írni](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegek_fortelyok_kapcsolata.md)
-
-
----
 ## Karakteralkotó ods
 
 - képzettség URL aktualizálások
