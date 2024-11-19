@@ -42,10 +42,10 @@ Már csak Művészetismeret, Előadóművészet kell?
 ---
 ## Rövid bevezető szöveg
 
-[064_02_01_alapfogalmak](https://github.com/kaktusztea/km100/blob/master/md/064_02_01_alapfogalmak.md)
-[064_02_06_fegyver_sebzes_jellege](https://github.com/kaktusztea/km100/blob/master/md/064_02_06_fegyver_sebzes_jellege.md)
-[064_02_08_sebzodes_hatasa](https://github.com/kaktusztea/km100/blob/master/md/064_02_08_sebzodes_hatasa.md)
-[067_01_lovas_harc_szabalyok](https://github.com/kaktusztea/km100/blob/master/md/067_01_lovas_harc_szabalyok.md)
+- [064_02_01_alapfogalmak](https://github.com/kaktusztea/km100/blob/master/md/064_02_01_alapfogalmak.md)
+- [064_02_06_fegyver_sebzes_jellege](https://github.com/kaktusztea/km100/blob/master/md/064_02_06_fegyver_sebzes_jellege.md)
+- [064_02_08_sebzodes_hatasa](https://github.com/kaktusztea/km100/blob/master/md/064_02_08_sebzodes_hatasa.md)
+- [067_01_lovas_harc_szabalyok](https://github.com/kaktusztea/km100/blob/master/md/067_01_lovas_harc_szabalyok.md)
 
 
 ---
