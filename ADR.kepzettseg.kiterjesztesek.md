@@ -45,7 +45,7 @@ Alternatív elnevezések a három KP típusra:
 
 ### Képzettségek és fortélyok kapcsolata
 
-A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezéssel: "xy kapcsolat"
+A "Követelmény" és "Kiterjesztés" vegyes használata helyett ezzel az egységes kifejezéssel: "xy kiterjesztés"
 
 - Normál kiterjesztés
   - `0.fok`: `-3`
