@@ -1,7 +1,38 @@
 # Fortély kiterjesztések
 
-
 ## MODELL-A
+
+- Alap KP
+  - `(50 + Intelligencia) / TSz`
+  - mindenre költhetsz belőle
+- Szekunder KP
+  - `(20 + Emlékezet) / TSz`
+  - Csak Szekunder ismeretekre költhetsz belőle
+- Szabad Fortélyok
+  - Ingyen jár `1 fok / TSz`
+  - Lehet ingyen is kapni a Km-től
+  - Lehet KP-ból is venni, ha nem elég a Tapasztalati Szintenként 1 fok
+
+### Képzettségek és fortélyok kapcsolata
+
+- Normál kiterjesztés
+  - `0.fok`: `-3`
+  - `1.fok`: `+0`
+  - `2.fok`: `+2`
+
+- Erős kiterjesztés
+  - `0.fok`: letiltja a képzettség használatát a szituációnál szükséges fortély hiányakor
+  - `1.fok`: unlock és `+0`
+  - `2.fok`: `+2`
+
+- Bónusz
+  - `1.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+2`
+  - `2.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+4`
+  - `3.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+6`
+  - ...
+
+---
+## MODELL-B
 
 ### Karakteralkotó Pontok
 
@@ -75,7 +106,7 @@ A "Követelmény" és "Kiterjesztés" vegyes használata helyett ezzel az egysé
 
 <br />
 
-### 🔵 Lexikum - MODELL-A szerint
+### 🔵 Lexikum - MODELL-B szerint
 
 #### Erős kapcsolat
 - Írástudó
@@ -94,7 +125,7 @@ A "Követelmény" és "Kiterjesztés" vegyes használata helyett ezzel az egysé
 <br />
 
 ---
-## MODELL-B
+## MODELL-C
 
 ```
 SzH nélkül: -3
@@ -118,7 +149,7 @@ Fortélyok:
 Nem baj, hogy asszimetrikus (-3; +2). A -2 lehet h kevés.
 
 ---
-## MODELL-C
+## MODELL-D
 
 ```
 SzH nélkül: -2
@@ -128,7 +159,7 @@ Szh megvan: 0
 Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-as ugrás.
 
 ---
-## MODELL-D
+## MODELL-E
 
 ```
 - SzH: +2-t adnak, mint a fortélyok
@@ -137,13 +168,13 @@ Vagy ez, hogy a 2-es lépdelés maradjon, mint a fortélyoknál? Nem muszáj 3-a
 ```
 
 ---
-## MODELL-E
+## MODELL-F
 
 - Lexikum: alapból a Történelemismeret benne van;  Élettan SzH legyen..?
 - Kvantikum: alapból az Építészet benne van; Mechanika SzH legyen?
 
 ---
-## MODELL-F
+## MODELL-G
 
 Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
 
@@ -166,7 +197,7 @@ Nem jó, mert akkor arra a néhány drágára költik akkor is, így az olcsókr
 - Képzettség specializáció
 
 ---
-### 🔵 Lexikum - MODELL-B szerint
+### 🔵 Lexikum - MODELL-C szerint
 
 Általános ismeret amely a tárgyi tudásra támaszkodó tudományok alapját adja. Könyvtárazás, tárgyi ismeretek gyűjtése, rengeteg olvasás, magolás.
 
