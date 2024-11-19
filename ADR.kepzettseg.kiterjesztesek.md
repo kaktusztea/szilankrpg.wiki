@@ -31,6 +31,10 @@
   - `3.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+6`
   - ...
 
+### Képzettség template
+
+[Lásd itt](https://github.com/kaktusztea/km100/blob/master/md/template/kepzettseg_template.md)
+
 ---
 ## MODELL-B
 
