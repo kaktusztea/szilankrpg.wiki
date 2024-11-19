@@ -1,4 +1,4 @@
-# Fortély és SzH kiterjesztés
+# Fortély kiterjesztések
 
 
 ## MODELL-A
@@ -67,6 +67,7 @@ A "Követelmény" és "Kiterjesztés" felváltása ezzel az egységes kifejezés
 - `C.)` Tiltó kapcsolat / Laza kapcsolat
 - `D.)` Erős követelmény / Gyenge követelmény
 - `E.)` Követelmény / Kiterjesztés
+- 
 
 <br />
 
