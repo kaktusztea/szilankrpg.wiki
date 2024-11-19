@@ -19,9 +19,9 @@
 
 Kiterjesztésekhez rövid egysoros példákat írni.
 
-- Művészetismeret képzettség
-- Előadóművészet képzettség
-- Észlelés képzettség
+- Művészetismeret
+- Előadóművészet
+- Észlelés
 - Etikett
 - Szakma
 - Vajákosság
