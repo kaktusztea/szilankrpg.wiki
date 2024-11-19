@@ -21,6 +21,7 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - Művészetismeret képzettség
 - Előadóművészet képzettség
 - Észlelés képzettség
+- Etikett
 
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
