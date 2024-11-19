@@ -23,6 +23,7 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - Előadóművészet képzettség
 - Észlelés képzettség
 - Etikett
+- Szakma
 
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
