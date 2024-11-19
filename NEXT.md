@@ -14,14 +14,14 @@
 
 
 ---
-## Kiterjesztésekhez (SzH és Fortélyok) a KÉPZETTSÉGEK oldalain
+## KÉPZETTSÉGEK oldalain
 
-Mindegyikhez egy rövid egysoros példa.
+Kiterjesztésekhez rövid egysoros példákat írni.
 
-Már csak Művészetismeret, Előadóművészet.
+Már csak Művészetismeret, Előadóművészet kell?
 
 ---
-## Képzettségek bevezetőjébe egy áttekintés a nagy, kiterjeszthető képzettségekről
+## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
 
 **Tudás**
 - Lexikum: lexikális, "seggelős" tudást takaró tudomány alap
