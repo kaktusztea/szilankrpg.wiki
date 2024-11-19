@@ -11,7 +11,7 @@
 - Szabad Fortélyok
   - Ingyen jár `1 fok / TSz`
   - Lehet ingyen is kapni a KM-től kaland során/után
-  - Lehet KP-ból is venni, ha nem elég a Tapasztalati Szintenként 1 fok
+  - Lehet KP-ból is venni, ha nem elég a Tapasztalati Szintenkénti 1 fok
 
 ### Képzettségek és fortélyok kapcsolata
 
