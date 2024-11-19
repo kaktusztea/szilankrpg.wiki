@@ -7,13 +7,6 @@
 <br />
 
 ---
-## ADR: Kiterjesztések
-
-- [link](ADR.kepzettseg.kiterjesztesek)
-- Egyesítés: [ADR.fortelyok.tap.kategoriai](ADR.fortelyok.tap.kategoriai): kapcsolódik. Összevonni, vagy kezelhető doksikra szétszedni.
-
-
----
 ## Karakteralkotó ods - képzettség URL aktualizálások
 
 - Primer: Harcmodorok, Kiemelt
