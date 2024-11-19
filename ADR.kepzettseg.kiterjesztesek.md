@@ -10,7 +10,7 @@
   - Csak Szekunder ismeretekre költhetsz belőle
 - Szabad Fortélyok
   - Ingyen jár `1 fok / TSz`
-  - Lehet ingyen is kapni a Km-től
+  - Lehet ingyen is kapni a KM-től kaland során/után
   - Lehet KP-ból is venni, ha nem elég a Tapasztalati Szintenként 1 fok
 
 ### Képzettségek és fortélyok kapcsolata
