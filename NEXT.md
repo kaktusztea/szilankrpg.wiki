@@ -20,10 +20,13 @@
 
 Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha bármelyik Erős kiterjesztésben van és nincs meg, akkor az egész próba automatikusan nincs meg. Nem is lehet dobni.
 
+Felszabdaljuk a képzettséget Szabad Fortélyokra. De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
 
-manőver fázisok: rövidítések helyett kiírni
 
+---
+## Manőver fázisok
 
+Rövidítések helyett kiírni mindegyiknél.
 
 ---
 ## KÉPZETTSÉGEK oldalain
