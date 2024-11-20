@@ -15,6 +15,15 @@
 - Szabad Fortélyok
   - Kiterjesztések: 2 sorba minden Szabad Fortélynál: Normál kiterjesztés, Erős kiterjesztés
 
+---
+## Képzettség kiterjesztések
+
+Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha bármelyik Erős kiterjesztésben van és nincs meg, akkor az egész próba automatikusan nincs meg. Nem is lehet dobni.
+
+
+manőver fázisok: rövidítések helyett kiírni
+
+
 
 ---
 ## KÉPZETTSÉGEK oldalain
