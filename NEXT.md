@@ -15,9 +15,12 @@
 - Szabad Fortélyok
   - Kiterjesztések: 2 sorba minden Szabad Fortélynál: Normál kiterjesztés, Erős kiterjesztés
 
+<br />
+
 ---
 ## Képzettség kiterjesztések
 
+A.)
 Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha bármelyik Erős kiterjesztésben van és nincs meg, akkor az egész próba automatikusan nincs meg. Nem is lehet dobni.
 
 - Mechanika fortély, Építészet fortély kapcsolata
@@ -27,10 +30,13 @@ Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha b�
 
 Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
 
+B.) A -3 büntetések NEM additívak 
 
 __
 
 Felszabdaljuk a képzettséget Szabad Fortélyokra. De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
+
+<br />
 
 ---
 ## Hamisítás (1)
