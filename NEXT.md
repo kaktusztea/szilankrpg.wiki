@@ -49,7 +49,8 @@ A.)
 - Szakma: gyenge kapcsolat   (asztalos, cipész, szabó, ékszerész, pénzverő, stb)
 - Észlelés: nem kell, kiszedni
 
-B.) NE kiterjesszen, hanem bónuszt adjon: `+2` a fentiekre
+B.)\
+NE kiterjesszen, hanem bónuszt adjon: `+2` a fentiekre
 
 
 
