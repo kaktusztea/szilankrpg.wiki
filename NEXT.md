@@ -93,17 +93,6 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 
 
 ---
-## MGT átgondolása
-
-Esetleg lehetne helyette valami egyszerűbb? A Vértviselet fortéllyal együtt újragondolni.
-
----
-## Agóra oldalak átnézése
-
-- téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
-- amit lehet NEXT-be mozgatni
-
----
 ## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
 
 [Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
@@ -120,12 +109,39 @@ Melyik képzettséget mikor használjuk?
 ---
 ## Keresés/Nyomolvasás
 
-Nagyon "sűrű" (1 fok) és hard követelmény.
+- szétbontani megint 2 fortélyra
+- 2 fokúak legyenek (mostani 1 helyett)
 
-Legyen `2` fokú
-- alap: `-6` bünti
-- `1. fok`: `-3` bünti
-- `2. fok`: `0` bünti
+
+#### Keresés (2)
+
+Városban Észlelést, természetben Természetjárás boost-ol. +2, +4      Nyomozást(???)
+
+#### Nyomolvasás (2)
+
+Városban Észlelést, természetben Természetjárás boost-ol. +2, +4
+
+
+#### Kapcsolódó képzettségek
+
+- Észlelés
+- Nyomozás
+- Természetjárás
+
+
+Szituációk hozzáillesztése!
+
+---
+---
+## MGT átgondolása
+
+Esetleg lehetne helyette valami egyszerűbb? A Vértviselet fortéllyal együtt újragondolni.
+
+---
+## Agóra oldalak átnézése
+
+- téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
+- amit lehet NEXT-be mozgatni
 
 ---
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
