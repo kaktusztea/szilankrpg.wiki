@@ -30,7 +30,7 @@ Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
 Példa:
 - mechanikus liftet tervezni egy épületbe
 - Kell hozzá: Kvantikum
-  - Erős kiterjesztés: Építészet, Mechanika
+- Erős kiterjesztés: Építészet, Mechanika
 - JK-1: Mechanikája nincs, a többi igen
 - JK-2: Nekem van!
 - A két JK együtt megtervezi a liftet és a beépítés módját
