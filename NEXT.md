@@ -13,6 +13,8 @@
   - Primer: Harcmodorok, Kiemelt
   - Szekunder: összes
 - Szabad Fortélyok
+  - Kiterjesztések: 2 sorba minden Szabad Fortélynál: Normál kiterjesztés, Erős kiterjesztés
+
 
 ---
 ## KÉPZETTSÉGEK oldalain
