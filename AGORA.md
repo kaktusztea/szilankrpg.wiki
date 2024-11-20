@@ -10,27 +10,22 @@ A második, hogy a Slan karaktereket matematikailag lehetetleníti el. Ez utóbb
 
 Megoldási javaslat: a Max HM szorzót 1-re módosítani. Emellett a chi harc-ot újra kell gondolni, mert még 1-es szorzó mellett is fennáll a probléma.
 
----
-## [Szabad Hátterek](https://github.com/kaktusztea/km100/blob/master/md/023_szabad_hatterek.md)
-
-Felszabdaljuk a képzettséget Szabad Hátterekre. De ha van olyan próba, amit nem fed le egy SzH se, akkor levonás nélkül dobhatsz a képzettségre.
 
 ---
-##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/helyismeret.md) Szabad Háttér miket terjeszt ki?
+##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
 
 Miket?
 
 ---
-## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/hatterek.szabad/titkos_szervezeti_kultura.md)" Szabad Háttér
+## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
-- Van már Városi jártasság képzettség amúgy
 
 
 ---
 ## Képzettség összhangok megmaradjanak?
 
-A Szabad Hátterekkel lehet h már túl komplex lenne a helyzet.
+A Szabad Fortélyokkal lehet h már túl komplex lenne a helyzet.
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
