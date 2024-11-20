@@ -90,8 +90,9 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - [064_02_08_sebzodes_hatasa](https://github.com/kaktusztea/km100/blob/master/md/064_02_08_sebzodes_hatasa.md)
 - [067_01_lovas_harc_szabalyok](https://github.com/kaktusztea/km100/blob/master/md/067_01_lovas_harc_szabalyok.md)
 
+<br />
 
-
+---
 ---
 ## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
 
@@ -133,6 +134,9 @@ Szituációk hozzáillesztése!
 
 ---
 ---
+
+<br />
+
 ## MGT átgondolása
 
 Esetleg lehetne helyette valami egyszerűbb? A Vértviselet fortéllyal együtt újragondolni.
