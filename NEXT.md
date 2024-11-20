@@ -21,6 +21,7 @@
 
 Kiterjesztésekhez rövid egysoros példákat írni.
 
+- Lexikum
 - Művészetismeret
 - Előadóművészet
 - Észlelés
