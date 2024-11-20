@@ -20,6 +20,16 @@
 
 Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha bármelyik Erős kiterjesztésben van és nincs meg, akkor az egész próba automatikusan nincs meg. Nem is lehet dobni.
 
+- Mechanika fortély, Építészet fortély kapcsolata
+  - Kvantikum képzettségpróba legyen:
+    - Mechanika fortély: Erős kapcsolat
+    - Építészet fortély: Erős kapcsolat
+
+Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
+
+
+__
+
 Felszabdaljuk a képzettséget Szabad Fortélyokra. De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
 
 ---
@@ -81,16 +91,6 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - [067_01_lovas_harc_szabalyok](https://github.com/kaktusztea/km100/blob/master/md/067_01_lovas_harc_szabalyok.md)
 
 
----
-## Mechanika fortély, Építészet fortély
-
-Kapcsolatuk.
-
-Kvantikum képzettségpróba legyen:
-- Mechanika fortély: Erős kapcsolat
-- Építészet fortély: Erős kapcsolat
-
-Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
 
 ---
 ## MGT átgondolása
