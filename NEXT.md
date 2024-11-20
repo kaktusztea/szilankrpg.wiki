@@ -28,7 +28,6 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - Etikett
 - Szakma
 - Vajákosság
-- Városi jártasság
 
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
