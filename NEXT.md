@@ -30,6 +30,8 @@ Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha b�
 
 Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
 
+__
+
 **B.)**\
 A -3 büntetések NEM additívak 
 
