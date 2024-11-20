@@ -25,7 +25,17 @@ Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha b�
 
 Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
 
-__
+⭕Másik karakter beadhatja a hiányzó kiterjesztő fortélyt a sajátjából esetleg⭕
+
+Példa:
+- mechanikus liftet tervezni egy épületbe
+- Kell hozzá: Kvantikum
+  - Erős kiterjesztés: Építészet, Mechanika
+- JK-1: Mechanikája nincs, a többi igen
+- JK-2: Nekem van!
+- A két JK együtt megtervezi a liftet és a beépítés módját
+
+___
 
 **B.)**\
 A -3 büntetések NEM additívak 
