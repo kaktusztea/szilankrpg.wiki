@@ -22,6 +22,18 @@ Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha b�
 
 Felszabdaljuk a képzettséget Szabad Fortélyokra. De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
 
+---
+## Hamisítás (1)
+
+A.)
+- Értékbecslés: gyenge kapcsolat
+- Képzőművészet: gyenge kapcsolat
+- Szakma: gyenge kapcsolat   (asztalos, cipész, szabó, ékszerész, pénzverő, stb)
+- Észlelés: nem kell, kiszedni
+
+B.) NE kiterjesszen, hanem bónuszt adjon: `+2` a fentiekre
+
+
 
 ---
 ## Manőver fázisok
