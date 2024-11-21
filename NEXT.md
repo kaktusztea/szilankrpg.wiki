@@ -106,7 +106,7 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 
 **Hadászat**: haditudományok alapja
 
-**Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Hátterekre. (🅿️ Primer ismeret)
+**Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Fortélyokra. (🅿️ Primer ismeret)
 
 ---
 ## Rövid bevezető szöveg
@@ -254,11 +254,11 @@ A heading egyel kijjebb lesz.
   - Követelmények (legyenek Tulajdonságok és enyhék)
   - Biztos tudás
   - Próbák
-  - Szabad hátterek (mint kiterjesztés)
+  - Bónuszok
   - Fortélyok (mint kiterjesztés és mint bónusz)
 - `4.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
-  - [ADR: Fortélyok / Szabad Hátterek táp-kategóriáinak](ADR.fortelyok.tap.kategoriai) meghatározása
+  - [ADR: Fortélyok táp-kategóriáinak](ADR.fortelyok.tap.kategoriai) meghatározása
   - [fortély tápkategóriák doksik (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
 - `5.` Harcrendszer
   - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
