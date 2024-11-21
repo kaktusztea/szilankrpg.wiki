@@ -12,6 +12,9 @@
 - Szabad Fortélyok
   - Kiterjesztések: 2 sorba minden Szabad Fortélynál: Normál kiterjesztés, Erős kiterjesztés
 - KP költés kiterjesztése a Szabad Fortélyokra
+  - KM-től kapott
+  - Ingyenes (1 / TSz)
+  - Azon felül ugyanúgy 6 KP / TSz
 
 <br />
 
