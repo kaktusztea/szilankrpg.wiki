@@ -18,7 +18,9 @@
 <br />
 
 ---
-## Képzettség kiterjesztések
+## Képzettség fortály-kiterjesztései
+
+Itt módosítani: [link](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegek_fortelyok_kapcsolata.md)
 
 **A.)**\
 Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha bármelyik Erős kiterjesztésben van és nincs meg, akkor az egész próba automatikusan nincs meg. Nem is lehet dobni.
