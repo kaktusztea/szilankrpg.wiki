@@ -19,7 +19,7 @@
 <br />
 
 ---
-## Képzettség fortály-kiterjesztései
+## Képzettség fortély-kiterjesztései
 
 Itt módosítani: [link](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegek_fortelyok_kapcsolata.md)
 
