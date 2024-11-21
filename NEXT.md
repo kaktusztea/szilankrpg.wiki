@@ -6,17 +6,6 @@
 
 <br />
 
----
-## Karakteralkotó ods
-
-- Szabad Fortélyok
-  - Kiterjesztések: 2 sorba minden Szabad Fortélynál: Normál kiterjesztés, Erős kiterjesztés
-- KP költés kiterjesztése a Szabad Fortélyokra
-  - KM-től kapott
-  - Ingyenes (1 / TSz)
-  - Azon felül ugyanúgy 6 KP / TSz
-
-<br />
 
 ---
 ## KÉPZETTSÉGEK oldalain
@@ -31,6 +20,17 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - Szakma
 - Vajákosság
 
+---
+## Karakteralkotó ods
+
+- Szabad Fortélyok
+  - Kiterjesztések: 2 sorba minden Szabad Fortélynál: Normál kiterjesztés, Erős kiterjesztés
+- KP költés kiterjesztése a Szabad Fortélyokra
+  - KM-től kapott
+  - Ingyenes (1 / TSz)
+  - Azon felül ugyanúgy 6 KP / TSz
+
+<br />
 
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
@@ -51,11 +51,14 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 
 **Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Fortélyokra. (🅿️ Primer ismeret)
 
+<br />
+
 ---
 ## Manőver fázisok
 
 Rövidítések helyett kiírni mindegyiknél.
 
+<br />
 
 ---
 ## Rövid bevezető szöveg
