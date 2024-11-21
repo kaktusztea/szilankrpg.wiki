@@ -38,12 +38,12 @@ Példa:
 - JK-2: Nekem van!
 - A két JK együtt megtervezi a liftet és a beépítés módját
 
-___
+<br />
 
 **B.)**\
 A -3 büntetések NEM additívak 
 
-__
+<br />
 
 **C.)**\
 Felszabdaljuk a képzettséget Szabad Fortélyokra. De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
