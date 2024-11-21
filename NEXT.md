@@ -250,13 +250,13 @@ A heading egyel kijjebb lesz.
   - Átolvasni a kész fejezeteket
 - `2.` Karakteralkotás manual step-by-step
   - Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `3.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/021_kepzettseglista.md) kidolgozása egyenként
+- `3.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/031_kepzettseglista.md) kidolgozása egyenként
   - Követelmények (legyenek Tulajdonságok és enyhék)
   - Biztos tudás
   - Próbák
   - Bónuszok
   - Fortélyok (mint kiterjesztés és mint bónusz)
-- `4.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/030_fortelyok.md)
+- `4.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/040_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
   - [ADR: Fortélyok táp-kategóriáinak](ADR.fortelyok.tap.kategoriai) meghatározása
   - [fortély tápkategóriák doksik (Bálint, Márk)](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/) befejezése, a két doksi kimenetétből egy táp-listát csinálni a fejlesztői wiki alá. Az odt doksiban egy csomó már meg van jelölve színkóddal (sorok, oszlopok). Zöld, ami OK (asszem). Ezt használni, folytatni!
