@@ -21,21 +21,11 @@
 ---
 ## Hamisítás (1)
 
-A.)
-- Értékbecslés: gyenge kapcsolat
-- Képzőművészet: gyenge kapcsolat
-- Szakma: gyenge kapcsolat   (asztalos, cipész, szabó, ékszerész, pénzverő, stb)
+- Értékbecslés: normál kiterjesztés
+- Képzőművészet: normál kiterjesztés
+- Szakma: normál kiterjesztés   (asztalos, cipész, szabó, ékszerész, pénzverő, stb)
 - Észlelés: nem kell, kiszedni
 
-B.)\
-NE kiterjesszen, hanem bónuszt adjon: `+2` a fentiekre
-
-
-
----
-## Manőver fázisok
-
-Rövidítések helyett kiírni mindegyiknél.
 
 ---
 ## KÉPZETTSÉGEK oldalain
@@ -49,6 +39,7 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - Etikett
 - Szakma
 - Vajákosság
+
 
 ---
 ## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
@@ -68,6 +59,12 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 **Hadászat**: haditudományok alapja
 
 **Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Fortélyokra. (🅿️ Primer ismeret)
+
+---
+## Manőver fázisok
+
+Rövidítések helyett kiírni mindegyiknél.
+
 
 ---
 ## Rövid bevezető szöveg
