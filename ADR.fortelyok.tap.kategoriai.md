@@ -16,7 +16,7 @@ Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket
 - Fortély 3 fokú
 - Fortély 2 fokú
 - Fortély 1 fokú
-- Szabad Háttér (mindig 1 fokú legyen, ne bonyolítsunk. Ami több, az legyen fortély. Kivéve: Kultúrkör, Helyismeret, Nyelvismeret)
+- Szabad Fortélyok: ezek is 1 fokú fortélyok, de ingyen jár 1 / TSz.
 
 Kérdés:
 - a Próbára-tehető és Nem-próbás kategóriák elemei egymáshoz hogyan viszonyulnak? Van köztük táp-hierarchia összefüggés?
@@ -33,24 +33,6 @@ Kérdés:
   - 24 KP:
     - `4.fokú` fortély
     - Képzettség:`7.szint`
-
-Szitu:
-- A Szabad Háttér definíciója: "kiterjeszt" képzettségeket. Ha nincs meg a kapcsolódó SzH, akkor `-3` levonással lehet a képzettségre dobni, vagy egyáltalán nem.
-- A Fortély definíciója
-  - a.) Statikus, nem-próbás, "biztos-tudásos" ismeretet ad
-  - b.) **bónuszt** ad (1 fok jellemzően `+2`-t). Na nincs meg, nem ad büntit.
-
-Problémák:
-- VISZONT van olyan ismeret, ami annyira tápos, hogy inkább fortély legyen, de mégis "kiterjeszteni" is tud (vagy csak azt tud) egy képzettségre. Ilyenkor mi legyen? Ha "kiterjeszt" egy fortély, akkor az Szabad Háttér "módban" működjön?\
-Példa:
-  - [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
-  - [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
-  - [Tudományok](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/tudomanyok.md) képzettség(!), amit a fenti 2 (is) kiterjeszt
-- Mi van ha egy Háttér egy fortélyt terjeszt ki?
-- Mi van, ha két fortély van kapcsolatban? [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md), [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
-
-Ötlet irányelv: Primer képzettséget csak Fortély terjeszthessen ki, Szekundert Csak Szabad Háttér? Ez elég "merev" modell mondjuk.
-
 
 ---
 ---
