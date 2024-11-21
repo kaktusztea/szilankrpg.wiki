@@ -19,13 +19,6 @@
 <br />
 
 ---
-## Mechanika fortély, Építészet fortély kapcsolata
-
-Kvantikum képzettségpróba legyen:
-- Mechanika fortély: Erős kapcsolat
-- Építészet fortély: Erős kapcsolat
-
----
 ## Hamisítás (1)
 
 A.)
