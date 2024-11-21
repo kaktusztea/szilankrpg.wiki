@@ -23,12 +23,21 @@
 
 Itt módosítani: [link](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegek_fortelyok_kapcsolata.md)
 
-**A.)**\
-Van olyan, hogy több szukseges fortély is kapcsolódhat egy próbánál. Ha bármelyik Erős kiterjesztésben van és nincs meg, akkor az egész próba automatikusan nincs meg. Nem is lehet dobni.
+### A.) Több fortély terjeszt ki - mind Normál kiterjesztéssel
 
-Tehát ha bármelyik nincs meg, akkor nem lehet dobni.
+A Normál kiterjesztések `-3` büntetései NEM additívak. Ha több (Normál kiterjesztésű) fortély kapcsolódik a képzettségpróbához és egyik sincs meg, a büntetés akkor is csak `-3`-ban maximálódik.
 
-⭕Másik karakter beadhatja a hiányzó kiterjesztő fortélyt a sajátjából esetleg⭕
+<br />
+
+### B.) Több fortély terjeszt ki - legalább 1 Erős kiterjesztéssel
+
+Ha bármelyik Erős kiterjesztésben van és nincs meg, akkor az egész próba automatikusan nincs meg. Nem is lehet dobni.
+
+Ha több fortély terjeszt ki képzettségpróbánál és legalább 1 olyan hiányzik, amelyik Erős kiterjesztésben van, akkor nem dobható próba, automatikusan sikertelen.
+
+<br />
+
+### C.) Másik karakter beadhatja a hiányzó kiterjesztő fortélyt a sajátjából esetleg⭕
 
 Példa:
 - mechanikus liftet tervezni egy épületbe
@@ -40,13 +49,10 @@ Példa:
 
 <br />
 
-**B.)**\
-A -3 büntetések NEM additívak 
 
-<br />
+### D.) Felszabdaljuk a képzettséget Szabad Fortélyokra.
 
-**C.)**\
-Felszabdaljuk a képzettséget Szabad Fortélyokra. De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
+De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
 
 <br />
 
