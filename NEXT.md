@@ -19,15 +19,6 @@
 <br />
 
 ---
-## Hamisítás (1)
-
-- Értékbecslés: normál kiterjesztés
-- Képzőművészet: normál kiterjesztés
-- Szakma: normál kiterjesztés   (asztalos, cipész, szabó, ékszerész, pénzverő, stb)
-- Észlelés: nem kell, kiszedni
-
-
----
 ## KÉPZETTSÉGEK oldalain
 
 Kiterjesztésekhez rövid egysoros példákat írni.
