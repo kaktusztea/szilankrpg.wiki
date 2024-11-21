@@ -19,19 +19,6 @@
 <br />
 
 ---
-## Képzettség fortély-kiterjesztései
-
-Itt módosítani: [link](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegek_fortelyok_kapcsolata.md)
-
-`1.` További páldákat írni - összetettet is
-
-`2.` Beírni
-- Felszabdaljuk a képzettséget Szabad Fortélyokra.
-- De ha van olyan próba, amit nem fed le egy SzF se, akkor levonás nélkül dobhatsz a képzettségre.
-
-<br />
-
----
 ## Mechanika fortély, Építészet fortély kapcsolata
 
 Kvantikum képzettségpróba legyen:
@@ -98,6 +85,16 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - [067_01_lovas_harc_szabalyok](https://github.com/kaktusztea/km100/blob/master/md/067_01_lovas_harc_szabalyok.md)
 
 <br />
+
+---
+## Képzettség fortély-kiterjesztései
+
+Itt módosítani: [link](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegek_fortelyok_kapcsolata.md)
+
+További páldákat írni - összetettet is.
+
+<br />
+
 
 ---
 ---
