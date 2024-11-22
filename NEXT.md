@@ -12,7 +12,6 @@
 
 Kiterjesztésekhez rövid egysoros példákat írni.
 
-- Természetjárás
 - Észlelés
 - Etikett
 - Szakma
