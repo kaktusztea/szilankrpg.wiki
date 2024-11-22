@@ -12,6 +12,7 @@
 
 Kiterjesztésekhez rövid egysoros példákat írni.
 
+- Termlszetjárás
 - Észlelés
 - Etikett
 - Szakma
