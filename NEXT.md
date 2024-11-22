@@ -13,7 +13,6 @@
 Kiterjesztésekhez rövid egysoros példákat írni.
 
 - Észlelés
-- Etikett
 
 <br />
 
