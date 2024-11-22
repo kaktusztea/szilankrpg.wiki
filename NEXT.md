@@ -12,8 +12,6 @@
 
 Kiterjesztésekhez rövid egysoros példákat írni.
 
-- Művészetismeret
-- Előadóművészet
 - Észlelés
 - Etikett
 - Szakma
