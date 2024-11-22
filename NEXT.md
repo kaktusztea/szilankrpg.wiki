@@ -4,19 +4,6 @@
 
 → [MÁGIA NEXT](NEXT.magia)
 
-
-<br />
-
----
-## Karakteralkotó ods
-
-KP költés kiterjesztése a Szabad Fortélyokra
-- Számolni, hogy az ingyenesen felvetteken (1/TSz) felül már KP-ból mennek.
-
-
-Szekunder fortélyoknak
-- kéne egy plusz mező ezeknek is, hogy milyen képzettségeket terjesztenek ki
-
 <br />
 
 ---
