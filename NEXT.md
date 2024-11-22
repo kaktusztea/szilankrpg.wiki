@@ -14,7 +14,6 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 
 - Észlelés
 - Etikett
-- Szakma
 
 <br />
 
