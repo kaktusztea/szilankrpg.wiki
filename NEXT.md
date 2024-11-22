@@ -6,16 +6,6 @@
 
 <br />
 
-
----
-## KÉPZETTSÉGEK oldalain
-
-Kiterjesztésekhez rövid egysoros példákat írni.
-
-- Észlelés
-
-<br />
-
 ---
 ---
 ## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
@@ -60,6 +50,16 @@ Szituációk hozzáillesztése!
 
 <br />
 
+---
+## KÉPZETTSÉGEK oldalain
+
+Kiterjesztésekhez rövid egysoros példákat írni.
+
+- Észlelés
+
+<br />
+
+---
 ## Karakteralkotó ods
 
 - Szabad Fortélyok
