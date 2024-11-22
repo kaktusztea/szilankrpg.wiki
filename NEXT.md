@@ -28,27 +28,6 @@ KP költés kiterjesztése a Szabad Fortélyokra
 <br />
 
 ---
-## Képzettségek bevezetőjébe egy áttekintés a kiemeltebb kiterjeszthető képzettségekről
-
-**Tudás**
-- Lexikum: lexikális, "seggelős" tudást takaró tudomány alap
-- Kvantikum: számolást, kreatív alkotást igénylő tudást takaró tudomány alap
-
-**Művészet**
-- Előadóművészet: különböző művészeti ágak aktív művelésének alapja
-- Művészetismeret: különböző művészeti ágak passzív ismeretének alapja
-
-**Szociális**
-- [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/befolyasolas.md): aktív, hatást kifejtő alap (🅿️ Primer ismeret)
-- [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/emberismeret.md): passzív, hatást felismerő alap  ( 🅿️Primer ismeret)
-
-**Hadászat**: haditudományok alapja
-
-**Méregkeverés**: önálló, szeparált képzettség, nem "szabdaltuk fel" Szabad Fortélyokra. (🅿️ Primer ismeret)
-
-<br />
-
----
 ## Manőver fázisok
 
 Rövidítések helyett kiírni mindegyiknél.
