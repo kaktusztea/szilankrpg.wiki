@@ -18,7 +18,52 @@ Kiterjesztésekhez rövid egysoros példákat írni.
 - Szakma
 - Vajákosság
 
+<br />
+
 ---
+---
+## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
+
+[Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
+
+Lásd fenn.
+
+---
+## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md)
+
+Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
+
+Melyik képzettséget mikor használjuk?
+
+---
+## Keresés/Nyomolvasás
+
+- szétbontani megint 2 fortélyra
+- 2 fokúak legyenek (mostani 1 helyett)
+
+
+#### Keresés (2)
+
+Városban Észlelést, természetben Természetjárás boost-ol. +2, +4      Nyomozást(???)
+
+#### Nyomolvasás (2)
+
+Városban Észlelést, természetben Természetjárás boost-ol. +2, +4
+
+
+#### Kapcsolódó képzettségek
+
+- Észlelés
+- Nyomozás
+- Természetjárás
+
+Szituációk hozzáillesztése!
+
+---
+---
+
+<br />
+
 ## Karakteralkotó ods
 
 - Szabad Fortélyok
@@ -75,51 +120,6 @@ Itt módosítani: [link](https://github.com/kaktusztea/km100/blob/master/md/036_
 
 További páldákat írni - összetettet is.
 
-<br />
-
-
----
----
-## [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md) képzettség
-
-[Keresés/Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses_nyomolvasas.md) fortély nélkül (ami kiterjeszti) hogy működjön?
-
-Lásd fenn.
-
----
-## [Természetjárás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/termeszetjaras.md), [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/nyomozas.md), [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.vilagi/eszleles.md)
-
-Nyomolvasás szituációk, Nyomozás _szituációk_ meghatározása
-
-Melyik képzettséget mikor használjuk?
-
----
-## Keresés/Nyomolvasás
-
-- szétbontani megint 2 fortélyra
-- 2 fokúak legyenek (mostani 1 helyett)
-
-
-#### Keresés (2)
-
-Városban Észlelést, természetben Természetjárás boost-ol. +2, +4      Nyomozást(???)
-
-#### Nyomolvasás (2)
-
-Városban Észlelést, természetben Természetjárás boost-ol. +2, +4
-
-
-#### Kapcsolódó képzettségek
-
-- Észlelés
-- Nyomozás
-- Természetjárás
-
-
-Szituációk hozzáillesztése!
-
----
----
 
 <br />
 
