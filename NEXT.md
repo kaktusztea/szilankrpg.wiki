@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Manőver fázisok
-
-Rövidítések helyett kiírni mindegyiknél.
-
-<br />
-
----
 ## Rövid bevezető szöveg
 
 - [064_02_01_alapfogalmak](https://github.com/kaktusztea/km100/blob/master/md/064_02_01_alapfogalmak.md)
