@@ -17,11 +17,9 @@
 <br />
 
 ---
-## Képzettség fortély-kiterjesztései
+## Képzettség fortély-kiterjesztéseihez példákat
 
-Itt módosítani: [link](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md)
-
-További páldákat írni - összetettet is.
+További példákat írni - összetettet is [itt](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md).
 
 
 <br />
