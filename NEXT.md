@@ -4,16 +4,6 @@
 
 → [MÁGIA NEXT](NEXT.magia)
 
-<br />
-
----
-## KÉPZETTSÉGEK oldalain
-
-Kiterjesztésekhez rövid egysoros példákat írni.
-
-- Észlelés
-- Nyomozás
-- Természetjárás
 
 <br />
 
