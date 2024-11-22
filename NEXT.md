@@ -12,7 +12,7 @@
 
 Kiterjesztésekhez rövid egysoros példákat írni.
 
-- Termlszetjárás
+- Természetjárás
 - Észlelés
 - Etikett
 - Szakma
