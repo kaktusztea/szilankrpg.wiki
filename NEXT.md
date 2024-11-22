@@ -15,6 +15,9 @@ KP költés kiterjesztése a Szabad Fortélyokra
 - Ingyenes (1 / TSz)
 - Azon felül ugyanúgy 6 KP / TSz
 
+Szekunder fortélyoknak
+- kéne egy plusz mező ezeknek is, hogy milyen képzettségeket terjesztenek ki
+
 <br />
 
 ---
