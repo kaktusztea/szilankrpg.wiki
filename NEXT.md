@@ -11,9 +11,8 @@
 ## Karakteralkotó ods
 
 KP költés kiterjesztése a Szabad Fortélyokra
-- KM-től kapott
-- Ingyenes (1 / TSz)
-- Azon felül ugyanúgy 6 KP / TSz
+- Számolni, hogy az ingyenesen felvetteken (1/TSz) felül már KP-ból mennek.
+
 
 Szekunder fortélyoknak
 - kéne egy plusz mező ezeknek is, hogy milyen képzettségeket terjesztenek ki
