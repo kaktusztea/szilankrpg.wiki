@@ -107,7 +107,7 @@ Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
 
 ---
-## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md)
+## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
 
 [Nyitott problémák - TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.meregrendszer)
 
@@ -126,7 +126,7 @@ Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktus
 
 → [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
 
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/054_01_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
 
 A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
