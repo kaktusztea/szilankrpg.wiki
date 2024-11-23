@@ -43,18 +43,6 @@ Betenni a doksiba.
 
 
 ---
-## Egységesíteni a harci szituációk előny/hátrányát ha lehet
-
-"1 előny", 1 hátrány"
-- lehet h át kell pakolni a támadó vagy védő oldalra a módosítókat ... ?
-- ez nem biztos h jó, mert az érintett, cselekvő kapja általában a módosítókat
-
-```
-+/-10 TÉ  ??
-+/-10 VÉ ??
-```
-
----
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
 
 Hány Akciója van egy karakternek?
