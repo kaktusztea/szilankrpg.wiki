@@ -61,12 +61,6 @@ Márk szerint ne, maradjon az Af.
 
 
 ---
-## [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md) fortély
-
-Most 2 fokú. Legyen 1?
-
-
----
 ## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
 
 21 fölé is tenni próbát??
