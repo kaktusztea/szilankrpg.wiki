@@ -17,6 +17,12 @@
 
 177 sor: **Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon! ⭕TODO⭕
 
+---
+### 064_02_07_sebzes
+
+Példák sebzésre: - TODO: Egy harmadik, páncélos példa (páncéldobással!)
+
+
 
 ---
 ## Képzettség fortély-kiterjesztéseihez példákat
