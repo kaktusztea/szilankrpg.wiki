@@ -13,11 +13,6 @@
 ⭕TODO: Aktualizálni a kész Orvtámadáshoz (amikor kész lesz). Nem lesz Orvtámadás fortély. Csak észrevétlen támadás van.⭕
 
 ---
-### 064_01_harc_menete_osszefoglalas
-
-177 sor: **Megjegyzés**: a "Harci anatómia" ÉP bónusza csak akkor adható hozzá, ha az alap sebzés átment a páncélon! ⭕TODO⭕
-
----
 ### 064_02_07_sebzes
 
 Példák sebzésre: - TODO: Egy harmadik, páncélos példa (páncéldobással!)
