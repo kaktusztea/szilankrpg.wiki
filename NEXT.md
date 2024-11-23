@@ -7,6 +7,7 @@
 <br />
 
 
+
 ---
 ## Képzettség fortély-kiterjesztéseihez példákat
 
@@ -19,11 +20,22 @@ További példákat írni - összetettet is [itt](https://github.com/kaktusztea/
 
 Esetleg lehetne helyette valami egyszerűbb? A Vértviselet fortéllyal együtt újragondolni.
 
+3-4 kategória max??
+
+Báár, elég jól kidolgozott a mostani. 
+
+
+
 ---
 ## Agóra oldalak átnézése
 
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
 - amit lehet NEXT-be mozgatni
+
+---
+## Screenshot a kiterjesztett fortélyokról Karakteralkotóból.
+Betenni a doksiba. 
+
 
 ---
 ## Egységesíteni a harci szituációk előny/hátrányát ha lehet
@@ -57,6 +69,13 @@ MODELL-B
 - max annyi ellenfélre lehessen egy csapással támadni, mint a karakter akt. tám/kör értéke
 - ez elhasználja az össz tám/kört!
 - plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
+
+---
+## Képzettség kiterjesztés
+vannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
+
+Például: Kultúrkör, Helyismeret. Ezeket hogy kezeljük külön? Elég a __ jel?
+
 
 ---
 ## Harci fortélyokon végigmenni
