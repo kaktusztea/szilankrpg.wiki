@@ -30,23 +30,12 @@ Példák sebzésre: - TODO: Egy harmadik, páncélos példa (páncéldobással!)
 További példákat írni - összetettet is [itt](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md).
 
 
-<br />
-
-## MGT átgondolása
-
-Esetleg lehetne helyette valami egyszerűbb? A Vértviselet fortéllyal együtt újragondolni.
-
-3-4 kategória max??
-
-Báár, elég jól kidolgozott a mostani. 
-
-
-
 ---
 ## Agóra oldalak átnézése
 
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
 - amit lehet NEXT-be mozgatni
+
 
 ---
 ## Screenshot a kiterjesztett fortélyokról Karakteralkotóból.
