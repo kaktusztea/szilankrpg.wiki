@@ -8,21 +8,15 @@
 
 
 ---
-## Agóra oldalak átnézése
+## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
 
-- téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
-- amit lehet NEXT-be mozgatni
+Hány Akciója van egy karakternek?
 
 
 ---
 ## Screenshot a kiterjesztett fortélyokról Karakteralkotóból.
 Betenni a doksiba. 
 
-
----
-## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
-
-Hány Akciója van egy karakternek?
 
 ---
 ## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md)
