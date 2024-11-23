@@ -8,24 +8,6 @@
 
 
 ---
-### 061_02_kabulat_ep
-
-⭕TODO: Aktualizálni a kész Orvtámadáshoz (amikor kész lesz). Nem lesz Orvtámadás fortély. Csak észrevétlen támadás van.⭕
-
----
-### 064_02_07_sebzes
-
-Példák sebzésre: - TODO: Egy harmadik, páncélos példa (páncéldobással!)
-
-
-
----
-## Képzettség fortély-kiterjesztéseihez példákat
-
-További példákat írni - összetettet is [itt](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md).
-
-
----
 ## Agóra oldalak átnézése
 
 - téma összevonások, egyértelműsítése, hogy mit kell megbeszélni
@@ -70,6 +52,22 @@ Például: Kultúrkör, Helyismeret. Ezeket hogy kezeljük külön? Elég a __ j
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)\
 → Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
+
+---
+## Példák 
+
+### 1️⃣ 061_02_kabulat_ep
+
+⭕TODO: Aktualizálni a kész Orvtámadáshoz (amikor kész lesz). Nem lesz Orvtámadás fortély. Csak észrevétlen támadás van.⭕
+
+### 2️⃣ 064_02_07_sebzes
+
+Példák sebzésre: - TODO: Egy harmadik, páncélos példa (páncéldobással!)
+
+### 3️⃣ Képzettség fortély-kiterjesztéseihez példákat
+
+További példákat írni - összetettet is [itt](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md).
+
 
 ---
 ## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldalak frissítése
