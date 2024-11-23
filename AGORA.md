@@ -6,6 +6,11 @@
 - Alap
 - Udvari hogy legyen?
 
+---
+## Új fortély: Akcentus - 1 fokú
+- Általános Fortély
+- ha felveszi valaki, képes a helyi akcentust megtanulni, ha legalább egy fél órát hallgatta már. Utána már nem lehet kiszúrni, hogy nem helyi.
+
 
 ---
 ## HM mértéke
