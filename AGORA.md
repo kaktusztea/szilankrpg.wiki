@@ -2,6 +2,12 @@
 
 
 ---
+## Nyelvismeret: legyen Szabad Fortély??
+- Alap
+- Udvari hogy legyen?
+
+
+---
 ## HM mértéke
 
 A jelenlegi 3 Max HM szorzó túlságosan is magas. Ezzel két probléma van.
