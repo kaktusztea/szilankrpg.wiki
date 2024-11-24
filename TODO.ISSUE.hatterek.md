@@ -5,12 +5,12 @@
 Ellenpróba kérdéseket kivasalni.
 
 ---
-## Állatcsoportok Szabad Hátterek
+## Állatcsoportok Szabad Fortélyok
 
 Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
 
 ---
-## Éneklés Szabad Háttér
+## Éneklés Szabad Fortély
 
 Befolyásolást is terjessze ki? (énekkel elbájolni)
 
