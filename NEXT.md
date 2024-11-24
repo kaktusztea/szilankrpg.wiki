@@ -59,7 +59,7 @@ Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 
 [link](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
 
-### 2️⃣ [Példák sebzésre](https://github.com/kaktusztea/km100/blob/master/md/064_02_07_sebzes.md#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
+### 2️⃣ [Példák sebzésre](TODO.ISSUE.harcrendszer#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
 
 TODO: Egy harmadik, páncélos példa (páncéldobással!)
 
@@ -70,11 +70,6 @@ További példákat írni - összetettet is [itt](https://github.com/kaktusztea/
 ### 5️⃣ Átlagemberek szintje, harcértékei
 
 [TODO.ISSUE.harcrendszer](TODO.ISSUE.harcrendszer#%C3%A1tlagemberek-szintje-%C3%A9rt%C3%A9kei)
-
-### 6️⃣ Példák sebzésre
-
-[link](TODO.ISSUE.harcrendszer#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
-
 
 ---
 ## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldalak frissítése
