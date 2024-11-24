@@ -8,16 +8,6 @@
 
 
 ---
-## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
-
-Hány Akciója van egy karakternek?
-
-Fegyveresnek a fegyvertől függő támadás adja meg.
-
-Varázslónak mi adja meg??
-
-
----
 ## Screenshot a kiterjesztett fortélyokról Karakteralkotóból.
 Betenni a doksiba. 
 
