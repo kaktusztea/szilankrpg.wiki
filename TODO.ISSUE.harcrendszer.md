@@ -34,7 +34,7 @@ Alakzatharc fortélyhoz
 
 - Kidolgozni
 - A "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
-
+- Nem regenerálódó KT
 
 ---
 ## Kábulat ÉP alkalmazás példa - aktualizálni
