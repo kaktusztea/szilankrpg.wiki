@@ -29,6 +29,11 @@ MODELL-B
 - plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
 
 ---
+## Al-főfejezetek alján a "Nyitóoldal" link a start.md oldalon ennek az aloldalnak az anchor linkjére mutasson.
+Pl. 063_00_harc_menete
+
+
+---
 ## Képzettség kiterjesztés
 vannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
 
@@ -73,10 +78,6 @@ További példákat írni - összetettet is [itt](https://github.com/kaktusztea/
 - Zárnyitás (link a képzettségre? Vagy nem is kell?)
 - Varázslás és mágiaellenállás
 - Passzív mágiaérzékelés
-
----
-## Al-főfejezetek alján a "Nyitóoldal" link a start.md oldalon ennek az aloldalnak az anchor linkjére mutasson.
-Pl. 063_00_harc_menete
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
