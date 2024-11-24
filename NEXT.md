@@ -53,9 +53,11 @@ Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 ---
 ## Példák írása
 
-### 1️⃣ 061_02_kabulat_ep
+### 1️⃣ Kábulat ÉP alkalmazás példa
 
 ⭕TODO: Aktualizálni a kész Orvtámadáshoz (amikor kész lesz). Nem lesz Orvtámadás fortély. Csak észrevétlen támadás van.⭕
+
+[link](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
 
 ### 2️⃣ 064_02_07_sebzes
 
