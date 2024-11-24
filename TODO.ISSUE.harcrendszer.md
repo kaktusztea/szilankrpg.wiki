@@ -27,7 +27,7 @@ Alakzatharc fortélyhoz
 ## Átlagemberek szintje, értékei
 
 - Harcértékeket be kellene lőni.
-- Közemberek harcértékei : Példákat írni majd (városőr, paraszt, veterán katona, stb)
+- Közemberek harcértékei: Példákat írni majd (városőr, paraszt, veterán katona, stb)
 
 ---
 ## Megterheltség, kimerültség
@@ -52,7 +52,7 @@ Alakzatharc fortélyhoz
 ## Kezdeményezés
 
 → Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
-→ A [Terelés](https://github.com/kaktusztea/km100/blob/master/md/065_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
+→ A [Terelés](https://github.com/kaktusztea/km100/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
 
 
 ---
@@ -78,9 +78,9 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 ---
 ## Nem harci sebződések
 
-[Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/054_01_02_harc_menete_reszletes.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
+[Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/064_02_08_sebzodes_hatasa.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
 
-Természetesen nem csak fegyverek okozhatnak sérülést, hanem egy mágikus tűzgolyó, zuhanás a tetőről, stb. A mágikus hatások sebzéseit a [Mágia](090_magiarendszer.md) fejezetben tárgyaljuk, bővebben lásd ott.
+Természetesen nem csak fegyverek okozhatnak sérülést, hanem egy mágikus tűzgolyó, zuhanás a tetőről, stb. A mágikus hatások sebzéseit a [Mágia](https://github.com/kaktusztea/km100/blob/master/md/090_magiarendszer.md) fejezetben tárgyaljuk, bővebben lásd ott.
 
 Zuhanás, zúzódás, egyéb fizikai sérülések esetén a KM meghatároz egy sebzés értéket ugyanúgy, akár egy fegyver esetében. Pl. `K20+5`. Az **SFÉ** ilyen esetekben legtöbbször nem számít, vagy csak igen mérsékelten. Ha számít, akkor általában a **zúzó SFÉ** értéket használjuk, de KM dönt, mivel ahány eset annyiféle.
 
@@ -89,4 +89,4 @@ Zuhanásnál az Akrobatika képzettség csökkentse a sebzést.
 ---
 ## Példák sebzésre
 
-[Egy harmadik, páncélos példa (páncéldobással!)](https://github.com/kaktusztea/km100/blob/master/md/063_08_peldaharc.md)
+[Egy harmadik, páncélos példa (páncéldobással!)](https://github.com/kaktusztea/km100/blob/master/md/064_03_peldaharc.md)
