@@ -65,7 +65,7 @@ Példák sebzésre: - TODO: Egy harmadik, páncélos példa (páncéldobással!)
 
 További példákat írni - összetettet is [itt](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md).
 
-## 5️⃣ Átlagemberek szintje, harcértékei
+### 5️⃣ Átlagemberek szintje, harcértékei
 
 [TODO.ISSUE.harcrendszer](TODO.ISSUE.harcrendszer#%C3%A1tlagemberek-szintje-%C3%A9rt%C3%A9kei)
 
