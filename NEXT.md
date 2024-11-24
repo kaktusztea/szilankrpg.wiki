@@ -46,7 +46,7 @@ Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 → Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
 
 ---
-## Példák 
+## Példák írása
 
 ### 1️⃣ 061_02_kabulat_ep
 
