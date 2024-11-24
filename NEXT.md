@@ -12,6 +12,10 @@
 
 Hány Akciója van egy karakternek?
 
+Fegyveresnek a fegyvertől függő támadás adja meg.
+
+Varázslónak mi adja meg??
+
 
 ---
 ## Screenshot a kiterjesztett fortélyokról Karakteralkotóból.
