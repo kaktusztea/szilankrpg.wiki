@@ -34,6 +34,10 @@ vannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés list�
 
 Például: Kultúrkör, Helyismeret. Ezeket hogy kezeljük külön? Elég a __ jel?
 
+Lehet, hogy ez már így is van?
+
+Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
+
 
 ---
 ## Harci fortélyokon végigmenni
