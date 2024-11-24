@@ -59,9 +59,9 @@ Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 
 [link](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
 
-### 2️⃣ 064_02_07_sebzes
+### 2️⃣ [Példák sebzésre](https://github.com/kaktusztea/km100/blob/master/md/064_02_07_sebzes.md#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
 
-Példák sebzésre: - TODO: Egy harmadik, páncélos példa (páncéldobással!)
+TODO: Egy harmadik, páncélos példa (páncéldobással!)
 
 ### 4️⃣ Képzettség fortély-kiterjesztéseihez példákat
 
