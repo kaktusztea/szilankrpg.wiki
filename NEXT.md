@@ -41,7 +41,7 @@ Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 ---
 ## Harci fortélyokon végigmenni
 
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/042_harci_fortelyok.md)\
+→ [Link](https://github.com/kaktusztea/km100/blob/master/md/044_harci_fortelyok.md)\
 → Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
 
 ---
