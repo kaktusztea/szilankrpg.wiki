@@ -7,9 +7,9 @@
 <br />
 
 ---
-## [Forgószél támadás](TODO.ISSUE.harcrendszer#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s-fort%C3%A9ly) fortély
+## Forgószél támadás fortély
 
-Átdolgozni.
+[Átdolgozni](TODO.ISSUE.harcrendszer#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s-fort%C3%A9ly) fortély.
 
 
 ---
