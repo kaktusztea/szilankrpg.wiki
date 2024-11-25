@@ -17,6 +17,17 @@ MODELL-B
 - plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
 
 ---
+## [Kínokozás fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md)
+
+Átdolgozni. ⭕Van Kínzás képzettség is!⭕
+
+Ellenfeled 🔵**Fájdalomtűrés** célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
+
+A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
+
+<br />
+
+---
 ## Támadás erőből nem éri meg
 
 A többszörös túlütés van olyan jó.
