@@ -28,6 +28,11 @@ A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
 <br />
 
 ---
+## [Testőr](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/testor.md) fortély
+
+Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz.
+
+---
 ## Támadás erőből nem éri meg
 
 A többszörös túlütés van olyan jó.
