@@ -17,7 +17,7 @@ MODELL-B
 - plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
 
 ---
-## [Kínokozás fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md)
+## [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély
 
 Átdolgozni. ⭕Van Kínzás képzettség is!⭕
 
