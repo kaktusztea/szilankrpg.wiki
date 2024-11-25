@@ -2,7 +2,7 @@
 
 ---
 ## TODO
-- Lovas manővernél a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
+- [Lovas manővernél](https://github.com/kaktusztea/km100/blob/master/md/066_07_lovas_manoverek.md) a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 - nem harcra trenírozott ló támadásra megbokrosodik! Beírni.
 - Lótáncoltatás Célzás Mozgás szorzója mennyi?
 - Lóról leesés: a "Lovas harc" alá ink a "Szituációk" alól.
