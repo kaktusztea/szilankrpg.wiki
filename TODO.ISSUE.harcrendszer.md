@@ -16,6 +16,8 @@ MODELL-B
 - ez elhasználja az össz tám/kört!
 - plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
 
+<br />
+
 ---
 ## [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély
 
@@ -39,6 +41,7 @@ Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz.
 - Hatodik érzék pszí diszciplína hatása
 - Képességnövelés pszí diszciplína hatása
 
+<br />
 
 ---
 ## Támadás erőből nem éri meg
@@ -47,27 +50,37 @@ A többszörös túlütés van olyan jó.
 
 Beta megoldás: helyette legyen ez alapból egy harci taktika ("Támadás erőből") és lehessen fortéllyal rátápolni (??)
 
+<br />
+
 ---
 ## Közrefogás
 
 - Kidolgozni
 - Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
 
+<br />
+
 ---
 ## Nagy méretű lények
 
 Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés, stb.
+
+<br />
 
 ---
 ## Harci alakzatok összegyűjtése, kidolgozása
 
 [Alakzatharc fortélyhoz](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/alakzatharc.md#-alakzatharc-2---spec)
 
+<br />
+
 ---
 ## Átlagemberek szintje, értékei
 
 - Harcértékeket be kellene lőni.
 - Közemberek harcértékei: Példákat írni majd (városőr, paraszt, veterán katona, stb)
+
+<br />
 
 ---
 ## Megterheltség, kimerültség
@@ -76,10 +89,14 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 - A "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
 - Nem regenerálódó KT
 
+<br />
+
 ---
 ## Kábulat ÉP alkalmazás példa - aktualizálni
 
 [link](https://github.com/kaktusztea/km100/blob/master/md/061_02_kabulat_ep.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
+
+<br />
 
 ---
 ## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
@@ -87,6 +104,7 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 - [S4 kategória sebesülés](https://github.com/kaktusztea/km100/blob/master/md/061_03_sebesules.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
 - [TODO wiki: Harci láz](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#harci-l%C3%A1z)
 
+<br />
 
 ---
 ## Kezdeményezés
@@ -94,6 +112,7 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 → Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
 → A [Terelés](https://github.com/kaktusztea/km100/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
 
+<br />
 
 ---
 ## Fegyverek forgatási módja
@@ -106,6 +125,7 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 
 → Forgatási mód pedig megszűnik..?
 
+<br />
 
 ---
 ## 00-ás dobás
@@ -114,6 +134,7 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 - Aranyharang
 - Elemi Erő aura (már be van írva, nem...?)
 
+<br />
 
 ---
 ## Nem harci sebződések
@@ -125,6 +146,8 @@ Természetesen nem csak fegyverek okozhatnak sérülést, hanem egy mágikus tű
 Zuhanás, zúzódás, egyéb fizikai sérülések esetén a KM meghatároz egy sebzés értéket ugyanúgy, akár egy fegyver esetében. Pl. `K20+5`. Az **SFÉ** ilyen esetekben legtöbbször nem számít, vagy csak igen mérsékelten. Ha számít, akkor általában a **zúzó SFÉ** értéket használjuk, de KM dönt, mivel ahány eset annyiféle.
 
 Zuhanásnál az Akrobatika képzettség csökkentse a sebzést.
+
+<br />
 
 ---
 ## Példák sebzésre
