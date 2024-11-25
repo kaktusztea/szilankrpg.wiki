@@ -7,6 +7,13 @@
 <br />
 
 ---
+## Testőr fortély
+
+[A hiányzó részeket kidolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#test%C5%91r-fort%C3%A9ly)
+
+<br />
+
+---
 ## Forgószél támadás fortély
 
 [Átdolgozni](TODO.ISSUE.harcrendszer#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s-fort%C3%A9ly)
@@ -16,12 +23,6 @@
 
 [Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
 
----
-## Testőr fortély
-
-[A hiányzó részeket kidolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#test%C5%91r-fort%C3%A9ly)
-
-<br />
 
 ---
 ## Képzettség kiterjesztés
