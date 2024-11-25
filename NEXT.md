@@ -7,11 +7,6 @@
 <br />
 
 ---
-## Forgószél támadás fortély
-
-[Átdolgozni](TODO.ISSUE.harcrendszer#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s-fort%C3%A9ly)
-
----
 ## Kínokozás fortély
 
 [Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
