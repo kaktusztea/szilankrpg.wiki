@@ -21,6 +21,8 @@
 
 [A hiányzó részeket kidolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#test%C5%91r-fort%C3%A9ly)
 
+<br />
+
 ---
 ## Képzettség kiterjesztés
 
@@ -31,6 +33,8 @@ Például: Kultúrkör, Helyismeret. Ezeket hogy kezeljük külön? Elég a __ j
 Lehet, hogy ez már így is van?
 
 Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
+
+<br />
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
