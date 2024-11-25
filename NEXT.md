@@ -32,13 +32,6 @@ Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
-
-Maradék hiányzó részt kidolgozni.
-
-<br />
-
----
 ## Példák írása
 
 ### 1️⃣ [Kábulat ÉP alkalmazás példa](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
@@ -60,6 +53,13 @@ TODO: Egy harmadik, páncélos példa (páncéldobással!)
 ### 4️⃣ Átlagemberek szintje, harcértékei
 
 [Kidolgozni](TODO.ISSUE.harcrendszer#%C3%A1tlagemberek-szintje-%C3%A9rt%C3%A9kei)
+
+<br />
+
+---
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+
+Maradék hiányzó részt kidolgozni.
 
 <br />
 
