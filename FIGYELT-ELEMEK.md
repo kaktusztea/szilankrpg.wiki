@@ -24,5 +24,5 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 - 22 db Szekunder képzettség
 - 37 Általános fortély
 - 37 Harci fortély
-- 31 Szabad Háttér
+- 31 Szabad Fortély
 - 11 Faj Háttér
