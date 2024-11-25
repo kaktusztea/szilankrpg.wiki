@@ -88,7 +88,7 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 ## Megterheltség, kimerültség
 
 - Kidolgozni
-- A "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
+- "Tartós Kimerültség" tartós VÉ csökkenést okozhasson esetleg
 - Nem regenerálódó KT
 
 <br />
