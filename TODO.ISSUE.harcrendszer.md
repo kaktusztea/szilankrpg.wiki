@@ -8,7 +8,8 @@ Elég táp, hangolni! NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 ### MODELL-A
 - legyen inkább Manőver?
 - Nehézség: `7 + ellenfél`
-- Ellenfél Manőver Alap: a legmagasabb ellenfélé számít
+- Ellenfél Manőver Alap: a legmagasabb értékű ellenfélé számít
+- Ellenfél VÉ: a legmagasabb értékű ellenfélé számít
 
 
 ### MODELL-B
