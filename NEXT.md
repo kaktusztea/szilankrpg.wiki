@@ -33,11 +33,6 @@ Lehet, hogy ez már így is van?
 Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 
 ---
-## [Harci fortélyok](https://github.com/kaktusztea/km100/blob/master/md/044_harci_fortelyok.md)\: új rekord a nyitottaknak
-
-Csinálni a [TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok) alá mindegyik nyitott fortélynak egy rekordot.
-
----
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
