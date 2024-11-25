@@ -11,8 +11,6 @@
 
 [A hiányzó részeket kidolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#test%C5%91r-fort%C3%A9ly)
 
-<br />
-
 ---
 ## Forgószél támadás fortély
 
@@ -23,6 +21,7 @@
 
 [Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
 
+<br />
 
 ---
 ## Képzettség kiterjesztés
