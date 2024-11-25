@@ -5,16 +5,21 @@
 
 Elég táp, hangolni!
 
-MODELL-A
+### MODELL-A
 - legyen inkább Manőver?
 - Nehézség: 7 + ellenfél, ellenfél Manőver Alap: a legmagasabb ellenfélé számít
 
 
-MODELL-B
-- NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
-- max annyi ellenfélre lehessen egy csapással támadni, mint a karakter akt. tám/kör értéke
-- ez elhasználja az össz tám/kört!
-- plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
+### MODELL-B
+
+NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
+- Max annyi ellenfélre lehessen egy csapással támadni, mint a karakter akt. tám/kör értéke
+- Ez elhasználja az össz tám/kört! De ez így nem éri meg. Ha elrontja, elvesztette mind a 3 támadását.
+
+
+### MODELL-C
+
+Plusz ellenfelenként `TÉ:-10` (?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen `TÉ:-10`, 4 ellen `TÉ:-20` (persze ha van ennyi támadása). Ez lehet, hogy bonyolít és nem is éri meg felvenni akkor már..
 
 <br />
 
