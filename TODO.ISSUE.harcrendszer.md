@@ -5,19 +5,37 @@
 
 Átdolgozni.
 
-Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
+Pontra támadás manőver során 
+
 
 ### MODELL-A
+
+- SP feleződik - ennek megfelelő megy be ÉP-ben
+- Teljes SP-nek megfelelő megy be KT-ban (pluszban).
+- Egy harcban többször is alkalmazható.
+- Csak fájdalmat érezni képes ellenfelek ellen
+
+Hátrány:
+- Van egy Fájdalomtűrés - 15. szintű karakter. Ő nem kap TÉ levonást S4-ben sem, az igaz. viszont a KT-k miatt kidől.
+
+
+### MODELL-B
+
+Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
 
 Célszáma: XY
 
 A próba rontása esetén lásd "Hatás"!
 
-### MODELL-B
+### MODELL-C
+
+Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
 
 `SP`-t átválthatod Fájdalomtűrés Nehézségre. Képlet?
 
-### MODELL-C
+### MODELL-D
+
+Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
 
 - Sebzésed: `-10 SP`
 - Ellenfeled 🔵 [Fájdalomtűrés](../kepzettsegek.primer.altalanos/fajdalomtures.md) célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
