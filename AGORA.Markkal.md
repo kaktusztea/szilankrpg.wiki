@@ -105,14 +105,14 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 
 ---
-## 🔟 Tradíciók egymás mellett
+## 9️⃣ Tradíciók egymás mellett
 
 - Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
 - Mágiatradícióból 1-et vehetsz fel (?)
 
 
 ---
-## 1️⃣1️⃣ Max HM
+## 🔟 Max HM
 
 [ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
 
@@ -120,7 +120,7 @@ Kipróbáljuk a `MODELL-D`-t.
 
 
 ---
-## 1️⃣2️⃣ Mentálfonál kialakítása fortély
+## 1️⃣1️⃣ Mentálfonál kialakítása fortély
 
 A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie
 
@@ -130,7 +130,7 @@ Bálint: több fokú legyen
 - `3. fok`: egyszer látott személy, akivel már volt telepátia kapcsolat
 
 ---
-## 1️⃣3️⃣ Varázslók hatótávja
+## 1️⃣2️⃣ Varázslók hatótávja
 
 `Aurafejlesztés képzettség x3 méter`
 
