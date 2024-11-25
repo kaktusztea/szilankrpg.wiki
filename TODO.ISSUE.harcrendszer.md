@@ -3,11 +3,16 @@
 
 ## [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély
 
-Átdolgozni. ⭕Van Kínzás képzettség is!⭕
+Átdolgozni.
 
-Ellenfeled 🔵**Fájdalomtűrés** célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
+Ellenfeled 🔵**Fájdalomtűrés** próbát kell dobjon.
 
-A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
+Célszáma: XY
+
+A próba rontása esetén ⚪ **Önuralom** próba: `ZX` nehézség ellen.
+
+Ha elrontja, akkor a következő körben 🗡️[Gyűlöletből](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#gy%C5%B1l%C3%B6letb%C5%91l) vagy 🗡️[Félelem alatt](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#f%C3%A9lelem-alatt) módosítóival harcol (KM dönt).
+
 
 <br />
 
