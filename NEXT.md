@@ -6,12 +6,6 @@
 
 <br />
 
-
----
-## Screenshot a kiterjesztett fortélyokról Karakteralkotóból.
-Betenni a doksiba. 
-
-
 ---
 ## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md)
 
