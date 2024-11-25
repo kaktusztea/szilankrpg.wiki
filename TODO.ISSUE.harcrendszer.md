@@ -5,7 +5,7 @@
 
 Átdolgozni.
 
-Ellenfeled 🔵**Fájdalomtűrés** próbát kell dobjon.
+Ellenfeled 🔵 **Fájdalomtűrés** próbát kell dobjon.
 
 ### MODELL-A
 
@@ -17,6 +17,13 @@ A próba rontása esetén ⚪ **Önuralom** próba: `ZX` nehézség ellen.
 
 `SP`-t átválthatod Fájdalomtűrés Nehézségre. Képlet?
 
+### MODELL-C
+
+- Sebzésed: `-10 SP`
+- Ellenfeled 🔵 [Fájdalomtűrés](../kepzettsegek.primer.altalanos/fajdalomtures.md) célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
+- A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
+
+<br />
 
 **Hatás:**\
 Ha elrontja, akkor a következő körben 🗡️[Gyűlöletből](../065_01_harci_helyzetek.md#gyűlöletből) vagy 🗡️[Félelem alatt](../065_01_harci_helyzetek.md#félelem-alatt) módosítóival harcol (KM dönt).
