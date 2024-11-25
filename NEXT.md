@@ -24,7 +24,7 @@
 ---
 ## Képzettség kiterjesztés
 
-Bannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
+Vannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
 
 Például: Kultúrkör, Helyismeret. Ezeket hogy kezeljük külön? Elég a __ jel?
 
