@@ -7,11 +7,19 @@
 
 Ellenfeled 🔵**Fájdalomtűrés** próbát kell dobjon.
 
+### MODELL-A
+
 Célszáma: XY
 
 A próba rontása esetén ⚪ **Önuralom** próba: `ZX` nehézség ellen.
 
-Ha elrontja, akkor a következő körben 🗡️[Gyűlöletből](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#gy%C5%B1l%C3%B6letb%C5%91l) vagy 🗡️[Félelem alatt](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#f%C3%A9lelem-alatt) módosítóival harcol (KM dönt).
+### MODELL-B
+
+`SP`-t átválthatod Fájdalomtűrés Nehézségre. Képlet?
+
+
+**Hatás:**\
+Ha elrontja, akkor a következő körben 🗡️[Gyűlöletből](../065_01_harci_helyzetek.md#gyűlöletből) vagy 🗡️[Félelem alatt](../065_01_harci_helyzetek.md#félelem-alatt) módosítóival harcol (KM dönt).
 
 
 <br />
