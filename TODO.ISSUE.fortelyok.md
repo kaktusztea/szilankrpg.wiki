@@ -34,17 +34,6 @@ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 <br />
 
 ---
-## Kínokozás fortély
-
-⭕Van Kínzás képzettség is!⭕
-
-Ellenfeled 🔵**Fájdalomtűrés** célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
-
-A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
-
-<br />
-
----
 ## [Kaszabolás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kaszabolas.md)
 
 Kaland tapasztalat: Nagyon táp!🔴
