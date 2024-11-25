@@ -3,6 +3,9 @@
 
 ---
 ## Nyelvismeret: legyen Szabad Fortély??
+
+De ez nem terjeszt ki semmit! Kivétel lenne...
+
 - Alap
 - Udvari hogy legyen?
 
