@@ -79,7 +79,7 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 ---
 ## Átlagemberek szintje, értékei
 
-- Harcértékeket be kellene lőni.
+- Harcértékeket be kellene lőni
 - Közemberek harcértékei: Példákat írni majd (városőr, paraszt, veterán katona, stb)
 
 <br />
