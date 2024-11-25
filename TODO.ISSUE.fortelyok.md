@@ -11,10 +11,6 @@ Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
 
 Pl.  Szablya; Közelharc, stb
 
----
-## Testőr
-
-Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz
 
 ---
 ## Karma Hátterek
