@@ -8,11 +8,6 @@
 
 
 ---
-## [Fortélyok ábra](https://github.com/kaktusztea/km100/blob/master/md/038_fortelyok_kepzettsegkiterjesztes_listaja.md) frissítése
-
-Kikerült a "Forgószél támadás" fortély.
-
----
 ## Kínokozás fortély
 
 [Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
