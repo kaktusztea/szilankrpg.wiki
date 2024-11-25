@@ -39,7 +39,7 @@ Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz.
 ---
 ## [Vakharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vakharc.md) fortély
 
-`2.fok`
+`2.foktól`
 - Hatodik érzék pszí diszciplína hatása
 - Képességnövelés pszí diszciplína hatása
 
