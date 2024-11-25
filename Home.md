@@ -110,6 +110,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Aura](ADR.aura)
 - [Belharc](ADR.belharc)
 - [Demonológia](ADR.demonologia)
+- [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok/Szabad Hátterek táp-kategóriái](ADR.fortelyok.tap.kategoriai)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
