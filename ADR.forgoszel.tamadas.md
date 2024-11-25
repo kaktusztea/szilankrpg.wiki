@@ -1,5 +1,5 @@
 ## Tervezésnapló: Forgószél támadás
-**2024-11-25}**
+**2024-11-25**
 
 A Forgószél támadás modellezése nem könnyű. Nem lehet túl tápos, de meg is érje alkalmazni.
 
