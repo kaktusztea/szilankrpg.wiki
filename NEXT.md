@@ -23,19 +23,20 @@ MODELL-B
 - plusz ellenfelenként -10 TÉ🟡(?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen -10TÉ, 4 ellen -20TÉ (persze ha van ennyi támadása). Ez lehet h bonyolít és nem is éri meg felvenni akkor már.
 
 ---
-## Al-főfejezetek alján a "Nyitóoldal" link a start.md oldalon ennek az aloldalnak az anchor linkjére mutasson.
-Pl. 063_00_harc_menete
-
-
----
 ## Képzettség kiterjesztés
-vannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
+
+Bannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
 
 Például: Kultúrkör, Helyismeret. Ezeket hogy kezeljük külön? Elég a __ jel?
 
 Lehet, hogy ez már így is van?
 
 Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
+
+---
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+
+Maradék hiányzó részt kidolgozni.
 
 
 ---
@@ -79,11 +80,6 @@ További példákat írni - összetettet is [itt](https://github.com/kaktusztea/
 - Zárnyitás (link a képzettségre? Vagy nem is kell?)
 - Varázslás és mágiaellenállás
 - Passzív mágiaérzékelés
-
----
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
-
-Maradék hiányzó részt kidolgozni.
 
 ---
 ## Képzettség template átalakítása
