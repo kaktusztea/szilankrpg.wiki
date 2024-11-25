@@ -32,6 +32,14 @@ A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
 
 Beírni az itt levő VÉ kiterjesztés alapesetet a harci szitukhoz.
 
+--
+## [Vakharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vakharc.md) fortély
+
+`2.fok`
+- Hatodik érzék pszí diszciplína hatása
+- Képességnövelés pszí diszciplína hatása
+
+
 ---
 ## Támadás erőből nem éri meg
 
