@@ -5,13 +5,13 @@
 
 Átdolgozni.
 
-Ellenfeled 🔵 **Fájdalomtűrés** próbát kell dobjon.
+Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
 
 ### MODELL-A
 
 Célszáma: XY
 
-A próba rontása esetén ⚪ **Önuralom** próba: `ZX` nehézség ellen.
+A próba rontása esetén lásd "Hatás"!
 
 ### MODELL-B
 
@@ -21,7 +21,7 @@ A próba rontása esetén ⚪ **Önuralom** próba: `ZX` nehézség ellen.
 
 - Sebzésed: `-10 SP`
 - Ellenfeled 🔵 [Fájdalomtűrés](../kepzettsegek.primer.altalanos/fajdalomtures.md) célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
-- A próba rontása esetén ⚪ **Önuralom** próba: `6` (nehéz) ellen.
+- A próba rontása esetén lásd "Hatás"!
 
 <br />
 
