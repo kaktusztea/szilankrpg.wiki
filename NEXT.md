@@ -37,6 +37,8 @@ Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
 
 Maradék hiányzó részt kidolgozni.
 
+<br />
+
 ---
 ## Példák írása
 
@@ -60,6 +62,8 @@ További példákat írni - összetettet is [itt](https://github.com/kaktusztea/
 
 [TODO.ISSUE.harcrendszer](TODO.ISSUE.harcrendszer#%C3%A1tlagemberek-szintje-%C3%A9rt%C3%A9kei)
 
+<br />
+
 ---
 ## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldalak frissítése
 
@@ -72,6 +76,8 @@ További példákat írni - összetettet is [itt](https://github.com/kaktusztea/
 - Zárnyitás (link a képzettségre? Vagy nem is kell?)
 - Varázslás és mágiaellenállás
 - Passzív mágiaérzékelés
+
+<br />
 
 ---
 ## Képzettség template átalakítása
