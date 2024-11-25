@@ -17,6 +17,11 @@
 [Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
 
 ---
+## Testőr fortély
+
+[A hiányzó részeket kidolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#test%C5%91r-fort%C3%A9ly)
+
+---
 ## Képzettség kiterjesztés
 
 Bannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
