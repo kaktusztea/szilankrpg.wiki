@@ -1,5 +1,4 @@
-# AGÓRA Márkkal - 2. alkalomra
-
+# AGÓRA Márkkal
 
 ---
 ## 1️⃣ Gyors kezdeményezés  (harci)
