@@ -7,7 +7,7 @@
 <br />
 
 ---
-## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md)
+## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md) fortély
 
 Elég táp, hangolni!
 
