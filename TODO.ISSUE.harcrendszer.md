@@ -53,7 +53,7 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 ---
 ## Harci alakzatok összegyűjtése, kidolgozása
 
-Alakzatharc fortélyhoz
+[Alakzatharc fortélyhoz](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/alakzatharc.md#-alakzatharc-2---spec)
 
 ---
 ## Átlagemberek szintje, értékei
