@@ -3,16 +3,16 @@
 
 ## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md) fortély
 
-Elég táp, hangolni!
+Elég táp, hangolni! NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 
 ### MODELL-A
 - legyen inkább Manőver?
-- Nehézség: 7 + ellenfél, ellenfél Manőver Alap: a legmagasabb ellenfélé számít
+- Nehézség: `7 + ellenfél`
+- Ellenfél Manőver Alap: a legmagasabb ellenfélé számít
 
 
 ### MODELL-B
 
-NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
 - Max annyi ellenfélre lehessen egy csapással támadni, mint a karakter akt. tám/kör értéke
 - Ez elhasználja az össz tám/kört! De ez így nem éri meg. Ha elrontja, elvesztette mind a 3 támadását.
 
