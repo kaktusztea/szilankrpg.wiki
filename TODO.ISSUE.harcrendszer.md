@@ -1,30 +1,6 @@
 # TODO
 
 
-## [Forgószél támadás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/forgoszel_tamadas.md) fortély
-
-Elég táp, hangolni! NE LEGYEN BONYOLULT ÉS SOK HA-AKKOR SZABÁLY!
-
-### MODELL-A: Legyen inkább Manőver
-
-- Nehézség: `7 + ellenfél`
-- Ellenfél Manőver Alap: a legmagasabb értékű ellenfélé számít
-- Ellenfél VÉ: a legmagasabb értékű ellenfélé számít
-
-
-### MODELL-B: Tám/kör variálás
-
-- Max annyi ellenfélre lehessen egy csapással támadni, mint a karakter akt. tám/kör értéke
-- Ez elhasználja az össz tám/kört! De ez így nem éri meg. Ha elrontja, elvesztette mind a 3 támadását.
-
-
-### MODELL-C: TÉ levonás ellenfelenként
-
-Plusz ellenfelenként `TÉ:-10` (?), tehát 2 ellenfél ellen még nincs levonás, 3 ellen `TÉ:-10`, 4 ellen `TÉ:-20` (persze ha van ennyi támadása). Ez lehet, hogy bonyolít és nem is éri meg felvenni akkor már..
-
-<br />
-
----
 ## [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md) fortély
 
 Átdolgozni. ⭕Van Kínzás képzettség is!⭕
