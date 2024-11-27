@@ -18,6 +18,7 @@ Pontra támadás manőver során
 Hátrány:
 - Van egy Fájdalomtűrés - 15. szintű karakter. Ő nem kap TÉ levonást S4-ben sem, az igaz. viszont a KT-k miatt kidől.
 
+<br />
 
 ### MODELL-B
 
@@ -27,11 +28,15 @@ Célszáma: XY
 
 A próba rontása esetén lásd "Hatás"!
 
+<br />
+
 ### MODELL-C
 
 Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
 
 `SP`-t átválthatod Fájdalomtűrés Nehézségre. Képlet?
+
+<br />
 
 ### MODELL-D
 
@@ -45,7 +50,6 @@ Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
 
 **Hatás:**\
 Ha elrontja, akkor a következő körben 🗡️[Gyűlöletből](../065_01_harci_helyzetek.md#gyűlöletből) vagy 🗡️[Félelem alatt](../065_01_harci_helyzetek.md#félelem-alatt) módosítóival harcol (KM dönt).
-
 
 <br />
 
