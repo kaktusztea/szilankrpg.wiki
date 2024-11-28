@@ -15,19 +15,6 @@
 <br />
 
 ---
-## Képzettség kiterjesztés
-
-Vannak fortélyok, amelyek vonatkoznak az összes többire a kiterjesztés listában. Tehát képesek letiltani, vagy büntetni mindegyiket hiányuk esetén.
-
-Például: Kultúrkör, Helyismeret. Ezeket hogy kezeljük külön? Elég a __ jel?
-
-Lehet, hogy ez már így is van?
-
-Egyértelműsíteni, hogy az Erős kiterjesztések között ÉS kapcsolat van.
-
-<br />
-
----
 ## Példák írása
 
 ### 1️⃣ [Kábulat ÉP alkalmazás példa](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
