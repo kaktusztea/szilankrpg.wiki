@@ -7,6 +7,7 @@
 
 [Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/blob/master/md/066_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s) során lehet alkalmazni
 - Egy harcban többször is alkalmazható
+- Támadás előtt kell bejelenteni
 - Csak fájdalmat érezni képes ellenfelek ellen
 - kisebb sebzés, nagyobb fájdalom
 - `Fájdalomtűrés + Önuralom` próba.
@@ -22,15 +23,17 @@
 - Teljes SP-nek megfelelő megy be KT-ban (pluszban).
 
 Hátrány:
-- Van egy Fájdalomtűrés - 15. szintű karakter. Ő nem kap TÉ levonást S4-ben sem, az igaz. viszont a KT-k miatt kidől.
+- Ha pl. van egy `Fájdalomtűrés - 15.szintű` karakter. Ő ugye nem kap már TÉ levonást S4-ben sem. **Viszont** a kapott KT-k miatt ugyanúgy kidől. Ez nem jó.
 
 <br />
 
 
 ### MODELL-B
 
-- Sebzésed: `-10 SP`
-- Fájdalomtűrés célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
+- Sebzésed: `-10 SP`, `ÉP` seb ennek megfelelő megy be
+- Fájdalomtűrés célszáma: `12` (Nehéz)
+
+Hátrány: fix célszám, alacsony TSz-en magasnak hat, magas TSz-en alacsonynak.
 
 <br />
 
