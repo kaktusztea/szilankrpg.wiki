@@ -5,15 +5,19 @@
 
 Átdolgozni.
 
-Pontra támadás manőver során 
-
+Pontra támadás manőver során
+- Egy harcban többször is alkalmazható
+- Csak fájdalmat érezni képes ellenfelek ellen
+- kisebb sebzés
+- `Fájdalomtűrés + Önuralom` próba.
+  - Célszám: `XY`
+  - Ha sikerül, akkor Hatás.
+- **Hatás:** Ha elrontja a próbát, akkor a következő körben 🗡️[Gyűlöletből](../065_01_harci_helyzetek.md#gyűlöletből) vagy 🗡️[Félelem alatt](../065_01_harci_helyzetek.md#félelem-alatt) módosítóival harcol (KM dönt).
 
 ### MODELL-A
 
 - SP feleződik - ennek megfelelő megy be ÉP-ben
 - Teljes SP-nek megfelelő megy be KT-ban (pluszban).
-- Egy harcban többször is alkalmazható.
-- Csak fájdalmat érezni képes ellenfelek ellen
 
 Hátrány:
 - Van egy Fájdalomtűrés - 15. szintű karakter. Ő nem kap TÉ levonást S4-ben sem, az igaz. viszont a KT-k miatt kidől.
@@ -22,34 +26,14 @@ Hátrány:
 
 ### MODELL-B
 
-Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
-
-Célszáma: XY
-
-A próba rontása esetén lásd "Hatás"!
+`SP`-t átválthatod Fájdalomtűrés Nehézségre. Képlet?
 
 <br />
 
 ### MODELL-C
 
-Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
-
-`SP`-t átválthatod Fájdalomtűrés Nehézségre. Képlet?
-
-<br />
-
-### MODELL-D
-
-Ellenfeled 🔵 `Fájdalomtűrés + Önuralom` próbát kell dobjon.
-
 - Sebzésed: `-10 SP`
-- Ellenfeled 🔵 [Fájdalomtűrés](../kepzettsegek.primer.altalanos/fajdalomtures.md) célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
-- A próba rontása esetén lásd "Hatás"!
-
-<br />
-
-**Hatás:**\
-Ha elrontja, akkor a következő körben 🗡️[Gyűlöletből](../065_01_harci_helyzetek.md#gyűlöletből) vagy 🗡️[Félelem alatt](../065_01_harci_helyzetek.md#félelem-alatt) módosítóival harcol (KM dönt).
+- Fájdalomtűrés célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
 
 <br />
 
