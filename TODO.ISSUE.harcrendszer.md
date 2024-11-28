@@ -5,7 +5,7 @@
 
 Átdolgozni.
 
-Pontra támadás manőver során
+[Területre/Pontra támadás manőver](https://github.com/kaktusztea/km100/blob/master/md/066_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s) során
 - Egy harcban többször is alkalmazható
 - Csak fájdalmat érezni képes ellenfelek ellen
 - kisebb sebzés
