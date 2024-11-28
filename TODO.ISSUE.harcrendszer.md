@@ -26,13 +26,8 @@ Hátrány:
 
 <br />
 
+
 ### MODELL-B
-
-`SP`-t átválthatod Fájdalomtűrés Nehézségre. Képlet?
-
-<br />
-
-### MODELL-C
 
 - Sebzésed: `-10 SP`
 - Fájdalomtűrés célszáma `3`-al nő. ⭕Milyen próbát dob alapból??⭕
