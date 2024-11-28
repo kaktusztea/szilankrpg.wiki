@@ -24,6 +24,7 @@
 
 Hátrány:
 - Ha pl. van egy `Fájdalomtűrés - 15.szintű` karakter. Ő ugye nem kap már TÉ levonást S4-ben sem. **Viszont** a kapott KT-k miatt ugyanúgy kidől. Ez nem jó.
+- Nagy sebzésű, kétkezes karddal fura mód jobban muxik, ennek inkább precíziósnak kéne lennie
 
 <br />
 
@@ -34,6 +35,12 @@ Hátrány:
 - Fájdalomtűrés célszáma: `12` (Nehéz)
 
 Hátrány: fix célszám, alacsony TSz-en magasnak hat, magas TSz-en alacsonynak.
+
+<br />
+
+### MODELL-C
+
+- ???
 
 <br />
 
