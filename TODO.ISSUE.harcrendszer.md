@@ -14,6 +14,8 @@ Pontra támadás manőver során
   - Ha sikerül, akkor Hatás.
 - **Hatás:** Ha elrontja a próbát, akkor a következő körben 🗡️[Gyűlöletből](../065_01_harci_helyzetek.md#gyűlöletből) vagy 🗡️[Félelem alatt](../065_01_harci_helyzetek.md#félelem-alatt) módosítóival harcol (KM dönt).
 
+<br />
+
 ### MODELL-A
 
 - SP feleződik - ennek megfelelő megy be ÉP-ben
