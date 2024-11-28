@@ -2,6 +2,11 @@
 
 
 ---
+## Status alignments
+
+Külön bekezdésbe szedni őket a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben?
+
+---
 ## Nyelvismeret: legyen Szabad Fortély??
 
 De ez nem terjeszt ki semmit! Kivétel lenne...
