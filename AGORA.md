@@ -4,7 +4,9 @@
 ---
 ## Status alignments
 
-Külön bekezdésbe szedni őket a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben?
+Jelenleg ezek a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben vannak.
+
+Felülviszgálni az értékeket?
 
 ---
 ## Nyelvismeret: legyen Szabad Fortély??
