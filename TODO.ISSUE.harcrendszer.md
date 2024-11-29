@@ -56,6 +56,11 @@ Márk: olyan fortélyok, amik unlock-olnak Manővereket.
 ---
 ## Status alignments
 
+Jelenleg ezek a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben vannak.
+
+Felülviszgálni az értékeket?
+
+Ilyenek lehetnének:
 - Többszörös támadás elvesztése
 - Kezdeményezésben az utolsó
 - Mozgásképtelenség
