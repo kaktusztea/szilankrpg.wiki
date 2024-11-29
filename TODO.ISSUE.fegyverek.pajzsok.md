@@ -118,7 +118,6 @@ Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 
 ---
 ## Hárítófegyverek
-`TODO_HARC_#27.`
 
 Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
 
