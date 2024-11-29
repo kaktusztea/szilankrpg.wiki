@@ -1,4 +1,4 @@
-### [Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/km100/blob/master/md/110_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
+### [Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/km100/blob/master/md/120_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
 
 Mágikus tárgyaknak legyen Aurája
 
@@ -44,7 +44,7 @@ Továbbá kell ezekre is:
 <br />
 
 ---
-### [Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/km100/blob/master/md/110_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
+### [Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/km100/blob/master/md/120_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 
 #### Ereklyék
 
@@ -61,6 +61,6 @@ Lehet személyiségük, elvárásaik.
 <br />
 
 ---
-### [Szellem által megszállt tárgyak](https://github.com/kaktusztea/km100/blob/master/md/110_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
+### [Szellem által megszállt tárgyak](https://github.com/kaktusztea/km100/blob/master/md/120_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
 
 ⭕TODO⭕
