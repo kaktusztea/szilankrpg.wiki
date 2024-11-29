@@ -59,7 +59,7 @@ Pengehosszok
 <br />
 
 ---
-### [Meneth](https://github.com/kaktusztea/km100/blob/24.18/md/067_fegyverek.md#kardv%C3%ADv%C3%B3-fegyverek-harc%C3%A9rt%C3%A9kei)
+### [Meneth](https://github.com/kaktusztea/km100/blob/master/md/068_03_kardvivo_fegyverek.md)
 
 Milyen speciális tulajdonságot adjon?
 
