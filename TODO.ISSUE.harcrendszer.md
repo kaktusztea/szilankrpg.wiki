@@ -49,10 +49,10 @@ Hátrány: fix célszám, alacsony TSz-en magasnak hat, magas TSz-en alacsonynak
 
 Márk: olyan fortélyok, amik unlock-olnak Manővereket.
 
-🟢 Bálint: nem szeretném bonyolítani
+🟢 Bálint: ne legyen, nem szeretném bonyolítani
 
 
-
+<br />
 
 ---
 ## [Vakharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vakharc.md) fortély
