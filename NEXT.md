@@ -15,6 +15,13 @@
 <br />
 
 ---
+## Akcentus, dialektus
+
+Legyen a **Kultúrkör** része. Ha ismeri a nyelvet és van kapcsolódó Kultúrkör, akkor tudja mindkettőt.
+
+<br />
+
+---
 ## Kínokozás fortély
 
 [Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
