@@ -1,5 +1,30 @@
 # ISSUES
 
+## Inventory rendszer
+
+Márk: muszáj vele foglalkozni, olyan kell, ami gördülékeny
+
+## Kalandozók különleges képességei
+
+### Kalandozó bónuszok
+
+Olyan "képzettségek" és "mágikus" képességek, amik pont annyi tápot adnak, ami a játékot gördülékenyebbé teszi. A tipikusan "baszakodós" dolgokat lehetne gördülékenyebbé tenni ezáltal. Lehet árnyalni. A jelhordozók meg sokkal több tápot kapnak.
+
+- Szintezés: TSz adja, képzettségként viselkedik, arra dobunk `k10`-zel (15. TSz fölött is, mert tulajdonság nem adódik hozzá).
+- Extra: Felszereltség "képzettség"
+- Extra: többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg)
+
+### Kalandozó vs Nem kalandozó
+
+Van, ami csak Kalandozóknak járjon.
+- 1 Szabad Háttér fortély fok / TSz ingyen
+- Durvább verzió: Szekunder KP kalandozói privilégium, NJK csak a primert kapja meg
+- Aurába csak kalandozóknak adódik hozzá a TSz, a többieknek nem
+- NJK: `TSz/2` adódik csak az Aurába. 
+- Tulajdonságpontok mennyisége is lehet eltérő a nem kalandozóknál
+
+
+---
 ## KP / Szint
 
 Lehet, hogy 50 helyett 60 KP/Szint kell, a Primer Maxra költehtő KP BUG miatt (véletlenül 50-el több lett).
