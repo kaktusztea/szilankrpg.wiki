@@ -7,13 +7,13 @@
 ---
 ## TODO, ISSUES
 
-- [Karakteralkotás](./TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](./TODO.ISSUE.karakteralkoto.ods) &nbsp; - &nbsp; [Karakteralkotás manual](./TODO.ISSUE.karakteralkotas.manual)
+- [Karakteralkotás](TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](TODO.ISSUE.karakteralkoto.ods) &nbsp; - &nbsp; [Karakteralkotás manual](TODO.ISSUE.karakteralkotas.manual)
 
-- [Képzettségek](./TODO.ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](./TODO.ISSUE.fortelyok) &nbsp; - &nbsp; [Hátterek](TODO.ISSUE.hatterek)
+- [Képzettségek](TODO.ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](TODO.ISSUE.fortelyok) &nbsp; - &nbsp; [Hátterek](TODO.ISSUE.hatterek)
 
-- [Harcrendszer](./TODO.ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](./TODO.ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](./TODO.ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./TODO.ISSUE.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](./TODO.ISSUE.vertek.pancelok)
+- [Harcrendszer](TODO.ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](TODO.ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](TODO.ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./TODO.ISSUE.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](TODO.ISSUE.vertek.pancelok)
 
-- [Tradíciók](./TODO.ISSUE.tradiciok)⛔&nbsp; - &nbsp; [Mágia](./TODO.ISSUE.magia)⛔&nbsp; - &nbsp; [Pszí](./TODO.ISSUE.pszi)⛔&nbsp; - &nbsp; [Slan](./TODO.ISSUE.slan)⛔
+- [Tradíciók](TODO.ISSUE.tradiciok)⛔&nbsp; - &nbsp; [Mágia](TODO.ISSUE.magia)⛔&nbsp; - &nbsp; [Pszí](TODO.ISSUE.pszi)⛔&nbsp; - &nbsp; [Slan](TODO.ISSUE.slan)⛔
 
 - [Szituációk, Próbák](./TODO.ISSUE.szituaciok) &nbsp; - &nbsp; [Méregrendszer](TODO.ISSUE.meregrendszer)
 
