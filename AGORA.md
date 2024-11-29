@@ -1,5 +1,9 @@
 # Agóra - átbeszélendők személyesen
 
+---
+## Kalandozó képességek
+
+[Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#kalandoz%C3%B3k-k%C3%BCl%C3%B6nleges-k%C3%A9pess%C3%A9gei)
 
 ---
 ## Status alignments
