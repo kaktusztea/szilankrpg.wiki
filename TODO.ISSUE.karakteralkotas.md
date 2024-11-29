@@ -24,6 +24,10 @@ Van, ami csak Kalandozóknak járjon.
 - NJK: `TSz/2` adódik csak az Aurába. 
 - Tulajdonságpontok mennyisége is lehet eltérő a nem kalandozóknál
 
+🟢 Bálint: ezt nem szeretném. Indokok:
+- Az NJK készítésnél általában úgy sem Karakteralkotót használja a KM sokszor. A kiemelt kiemelt NJK pedig legyenek ők is ugyanolyan erősek.
+- Kalandozó szerintem ne attól legyen, hogy táposabb számokban, hanem a lore miatt.
+
 
 ---
 ## KP / Szint
