@@ -43,12 +43,6 @@ Van, ami csak Kalandozóknak járjon.
 Lehet, hogy `50` helyett `60 KP/Szint` kell.
 
 ---
-## Külső linkek
-
-Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
-
-
----
 ## Mágiaellenállás
 
 → [Link](https://github.com/kaktusztea/km100/blob/master/md/017_03_magiaellenallas.md)
