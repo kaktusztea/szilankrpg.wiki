@@ -40,7 +40,8 @@ Hátrány: fix célszám, alacsony TSz-en magasnak hat, magas TSz-en alacsonynak
 
 ### MODELL-C
 
-- ???
+- Sebzésed: `1 ÉP`
+- Fájdalomtűrés célszáma: `12` (Nehéz)
 
 <br />
 
