@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Kínokozás fortély
-
-[Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
-
-<br />
-
----
 ## Példák írása
 
 ### 1️⃣ [Kábulat ÉP alkalmazás példa](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
