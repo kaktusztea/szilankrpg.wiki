@@ -4,13 +4,14 @@
 
 Márk: muszáj vele foglalkozni, olyan kell, ami gördülékeny
 
+---
 ## Kalandozók különleges képességei
 
 ### Kalandozó bónuszok
 
 Olyan "képzettségek" és "mágikus" képességek, amik pont annyi tápot adnak, ami a játékot gördülékenyebbé teszi. A tipikusan "baszakodós" dolgokat lehetne gördülékenyebbé tenni ezáltal. Lehet árnyalni. A jelhordozók meg sokkal több tápot kapnak.
 
-- Szintezés: TSz adja, képzettségként viselkedik, arra dobunk `k10`-zel (15. TSz fölött is, mert tulajdonság nem adódik hozzá).
+- Szintezés, "Kalandozóság" dobás: TSz adja, képzettségként viselkedik, arra dobunk `k10`-zel (15. TSz fölött is, mert tulajdonság nem adódik hozzá).
 - Extra: Felszereltség "képzettség"
 - Extra: többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg)
 
