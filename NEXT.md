@@ -8,6 +8,19 @@
 
 
 ---
+## Álcázás/álruha
+
+Ez is legyen benne:
+- testtartás átvétele
+- szürke átlagember szerep
+
+szerep felkészültség
+- vannak a fix szerepek
+- minél kisebb a valószinűsége h ezt begyakoroltad, annál nehezebb a próba
+- ha megvan, akkor retcon jelleggel "tudtad" ezt a szerepet
+
+
+---
 ## Kínokozás fortély
 
 [Átdolgozni](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#k%C3%ADnokoz%C3%A1s-fort%C3%A9ly)
