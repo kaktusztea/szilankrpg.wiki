@@ -43,11 +43,6 @@ Van, ami csak Kalandozóknak járjon.
 Lehet, hogy `50` helyett `60 KP/Szint` kell.
 
 ---
-## Bevezető szöveg
-
-https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
-
----
 ## Külső linkek
 
 Megcsinálni őket: https://github.com/kaktusztea/km100/blob/master/md/010_karakteralkotas.md
