@@ -57,7 +57,7 @@ Mágia Erőssége == Kisszféra. Ha kisebb hatással is idézi meg, az Erősség
 ---
 ## Mágia Átütés erősítése
 
-Lásd: https://github.com/kaktusztea/km100/blob/master/md/102_papi.magia.alapszabalyok.md#papi-m%C3%A1gia-akarata
+Lásd: [Mágia akarata](https://github.com/kaktusztea/km100/blob/master/md/102_papi.magia.alapszabalyok.md#papi-m%C3%A1gia-akarata)
 
 - ceremoniával       (Ez (Ceremónia) menjen a Komponensek / Összhangok alá!!)
 - Nyugalmi varázslatból csinálhatsz erősebbet Ceremoniálissal
