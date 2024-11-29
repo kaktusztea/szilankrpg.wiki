@@ -1,1 +1,1 @@
-.
+Minden szinkronban jelenleg.
