@@ -39,6 +39,6 @@ Beírni. Formázást kitalálni, nem tudom, hogy lehet ne táblázatosítani. Le
 <br />
 
 ---
-## Lovas manőverek
+## Lovas, léglovas manőverek
 
-[Kidolgozni](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohatrol.md#lovas-man%C5%91verek)
+[Kidolgozni](https://github.com/kaktusztea/km100/blob/master/md/067_04_lovas_leglovas_manoverek.md)
