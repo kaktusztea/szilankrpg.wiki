@@ -40,7 +40,7 @@ Számítson, ha biztos tudásból van meg?
 
 ## Ősi nyelv ismerete
 
-→ [Márk játszótere itt](STUDY.osi.nyelv.ismerete)
+[Márk játszótere itt](STUDY.osi.nyelv.ismerete)
 
 
 ---
