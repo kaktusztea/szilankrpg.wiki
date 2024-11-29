@@ -13,7 +13,7 @@ Olyan "képzettségek" és "mágikus" képességek, amik pont annyi tápot adnak
 
 - `1.1` Szintezés, "Kalandozóság" dobás: TSz adja, képzettségként viselkedik, arra dobunk `k10`-zel (15. TSz fölött is, mert tulajdonság nem adódik hozzá).
   - 🟢 Bálint: Nem teljesen tiszta, milyen esetekben dobunk és mire pontosan.
-- `1.2` Extra: Felszereltség "képzettség"
+- `1.2` Extra: Felszereltség "képzettség". Kalandozó felszerelés van -e nálad épp.
   - 🟢 Bálint: támogatom
 - `1.3` Extra: többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg)
   - 🟢 Bálint: billegek, talán. Beszéljünk róla.
