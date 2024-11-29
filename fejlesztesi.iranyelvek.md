@@ -30,7 +30,7 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 ---
 
 ## Képzettségek leírásához
-→ [Képzettség template](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/_kepzettseg_template.md)
+→ [Képzettség template](https://github.com/kaktusztea/km100/blob/master/md/template/kepzettseg_template.md)
 
 Amit ki kell dolgozni minden képzettségnél:
 
