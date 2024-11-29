@@ -39,17 +39,6 @@ De ez nem terjeszt ki semmit! Kivétel lenne...
 <br />
 
 ---
-## Új fortély: Akcentus - 1 fokú
-- Általános Fortély
-- ha felveszi valaki, képes a helyi akcentust megtanulni, ha legalább egy fél órát hallgatta már. Utána már nem lehet kiszúrni, hogy nem helyi.
-
-**Verdict**: legyen a Kultúrkör része. Ha ismeri a nyelvet és van kapcsolódó Kultúrkör, akkor tudja mindkettőt:
-- akcentus
-- dialektus
-
-<br />
-
----
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
 
 Hány Akciója van egy karakternek?
