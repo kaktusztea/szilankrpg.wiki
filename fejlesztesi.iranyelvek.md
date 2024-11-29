@@ -75,7 +75,7 @@ Amit ki kell dolgozni minden képzettségnél:
 
 ## Alapelvek fortélyok kidolgozásához, Fortély „Táp kategóriák”
 
-→ Lásd [STUDY: Fortélyok Táp kategóriái oldalt!](STUDY.Fortelyok.Tap.kategoriai)
+→ Lásd [STUDY: Fortélyok Táp kategóriái oldalt!](ADR.fortelyok.tap.kategoriai)
 
 ---
 
