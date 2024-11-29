@@ -29,10 +29,14 @@ Elvileg nem (??). Csekkolni a leírást.
 
 Manőver példák aktualizáltak?
 
+<br />
+
 ---
 ## Manővereket az ingame segédletbe
 
 Beírni. Formázást kitalálni, nem tudom, hogy lehet ne táblázatosítani. Lehet, hogy nem is kell.
+
+<br />
 
 ---
 ## Lovas manőverek
