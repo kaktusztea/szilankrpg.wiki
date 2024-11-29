@@ -43,6 +43,6 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 <br />
 
 ---
-## [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
+## [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 Jók az értékek a táblázatban?
