@@ -1,5 +1,17 @@
 # Fortélyok TODO
 
+## [Álcázás/álruha](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md)
+
+Ez is legyen benne:
+- testtartás átvétele
+- szürke átlagember szerep
+
+szerep felkészültség
+- vannak a fix szerepek
+- minél kisebb a valószinűsége h ezt begyakoroltad, annál nehezebb a próba
+- ha megvan, akkor retcon jelleggel "tudtad" ezt a szerepet
+
+---
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
 
 A követelményeiket újra meghatározni enek megfelelően.
