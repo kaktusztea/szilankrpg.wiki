@@ -6,14 +6,6 @@
 
 <br />
 
-
----
-## Álcázás/álruha kiegészítése
-
-[Bővebben itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#%C3%A1lc%C3%A1z%C3%A1s%C3%A1lruha)
-
-<br />
-
 ---
 ## Akcentus, dialektus
 
