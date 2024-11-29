@@ -54,7 +54,7 @@ TODO
 <br />
 
 ---
-## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
+## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md)
 
 Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa leírást.
 
