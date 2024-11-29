@@ -12,8 +12,8 @@ Miben térjenek el?
 
 ---
 ## Magasmágia arkánumok
-- (([Metamágia](./STUDY.magia.metamagia)))
-- [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.magas/elemi_magia.md)
+- (([Metamágia](STUDY.magia.metamagia)))
+- [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md)
 - Természetes anyagok mágiája
   - Ideamágia
 - Asztrálmágia
