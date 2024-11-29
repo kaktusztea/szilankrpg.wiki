@@ -8,7 +8,7 @@
 
 
 ---
-## Álcázás/álruha
+## [Álcázás/álruha](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md)
 
 Ez is legyen benne:
 - testtartás átvétele
