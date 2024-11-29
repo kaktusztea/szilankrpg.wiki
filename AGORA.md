@@ -43,7 +43,9 @@ De ez nem terjeszt ki semmit! Kivétel lenne...
 - Általános Fortély
 - ha felveszi valaki, képes a helyi akcentust megtanulni, ha legalább egy fél órát hallgatta már. Utána már nem lehet kiszúrni, hogy nem helyi.
 
-**Verdict**: legyen a Lultúrkör része. Ha ismeri a nyelvet és van kapcsolódó Kultúrkör, akkor tudja az akcentust, dialektust is.
+**Verdict**: legyen a Kultúrkör része. Ha ismeri a nyelvet és van kapcsolódó Kultúrkör, akkor tudja mindkettőt:
+- akcentus
+- dialektus
 
 ---
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
