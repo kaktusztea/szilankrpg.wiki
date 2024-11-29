@@ -7,6 +7,8 @@
 
 az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
 
+<br />
+
 ---
 ### Vért nevek, data files
 
