@@ -11,6 +11,8 @@ szerep felkészültség
 - minél kisebb a valószinűsége h ezt begyakoroltad, annál nehezebb a próba
 - ha megvan, akkor retcon jelleggel "tudtad" ezt a szerepet
 
+<br />
+
 ---
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
 
@@ -18,11 +20,14 @@ A követelményeiket újra meghatározni enek megfelelően.
 
 Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
 
+<br />
+
 ---
 ## Többször felvehető fortélyhoz label
 
 Pl.  Szablya; Közelharc, stb
 
+<br />
 
 ---
 ## Karma Hátterek
@@ -33,6 +38,8 @@ Vannak [hiányos karma-hátterek](https://github.com/kaktusztea/km100/blob/maste
 - Gyilkos
 - Összhang
 - Mágikus karma
+
+<br />
 
 ---
 ## Mágikus fortélyok
