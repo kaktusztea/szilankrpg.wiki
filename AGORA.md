@@ -5,10 +5,21 @@
 
 [Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#inventory-rendszer)
 
+<br />
+
 ---
 ## Kalandozó képességek
 
 [Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#kalandoz%C3%B3k-k%C3%BCl%C3%B6nleges-k%C3%A9pess%C3%A9gei)
+
+<br />
+
+---
+## Harci fortélyok manőver unlock
+
+[Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock)
+
+<br />
 
 ---
 ## Status alignments
@@ -16,6 +27,8 @@
 Jelenleg ezek a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben vannak.
 
 Felülviszgálni az értékeket?
+
+<br />
 
 ---
 ## Nyelvismeret: legyen Szabad Fortély??
@@ -30,6 +43,7 @@ De ez nem terjeszt ki semmit! Kivétel lenne...
 - Általános Fortély
 - ha felveszi valaki, képes a helyi akcentust megtanulni, ha legalább egy fél órát hallgatta már. Utána már nem lehet kiszúrni, hogy nem helyi.
 
+**Verdict**: legyen a Lultúrkör része. Ha ismeri a nyelvet és van kapcsolódó Kultúrkör, akkor tudja az akcentust, dialektust is.
 
 ---
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
