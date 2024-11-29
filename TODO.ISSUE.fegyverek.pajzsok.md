@@ -11,12 +11,16 @@
 - legyen magas sebzés szúrónál, de csak ott
 - vágásnál sokkal alacsonyabb Sebzés
 
+<br />
+
 ---
 ## Nagyobb szálfegyverek
 
 Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál levonások.
 - Eltett
 - Kézben
+
+<br />
 
 ---
 ## Fegyverek minősége
@@ -28,6 +32,8 @@ Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál lev
 | -2-es |-10 KÉ,TÉ, VÉ, -3 sebzés? |
 
 → Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
+
+<br />
 
 ---
 ## Fegyverméretek, szálfegyverek
@@ -43,15 +49,21 @@ Pengehosszok
 - lándzsa:   1,8   - 3,5 méter  (2,6 méter)  - 3 penge, HI: 4 penge
 - pika:          4   -   7,0 méter  (5,5 méter)  - 7 penge, HI: 8 penge
 
+<br />
+
 ---
 ## Közelharcos fegyverek meghatározása
 
 → 0,5 pengénél rövidebb fegyverek? Ez jó így?
 
+<br />
+
 ---
 ### [Meneth](https://github.com/kaktusztea/km100/blob/24.18/md/067_fegyverek.md#kardv%C3%ADv%C3%B3-fegyverek-harc%C3%A9rt%C3%A9kei)
 
 Milyen speciális tulajdonságot adjon?
+
+<br />
 
 ---
 ### Garott használat
@@ -66,31 +78,43 @@ Milyen speciális tulajdonságot adjon?
   - Élő pajzs „manőver”: beforgatni magad elé az áldozatot, hogy ne férjenek hozzád. Ezt hogy?
 - Harc helyhez kötve
 
+<br />
+
 ---
 ## Harc egyedi fegyverekkel
 
 Például: ostor, garott (lásd fenn), korbács
+
+<br />
 
 ---
 ## Páncélszúró tőrök!
 
 Alacsonyabb harcérték, de van nagy átütése!!
 
+<br />
+
 ---
 ## Alabárd talán a legjobb páncélok ellen
 
 Nagy átütés!!
+
+<br />
 
 ---
 ## Parittya
 
 Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 
+<br />
+
 ---
 ## Hajítótőr
 
 - Legyen kevésbé halálos. A történelemben se jött be igazán. SFÉ bónusz esetleg..
 - Figyelni rá
+
+<br />
 
 ---
 ## Hárítófegyverek
@@ -115,6 +139,8 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
   - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
   - spec: ⭕TODO
 
+<br />
+
 ---
 ## Fegyvereken végigmenni
 
@@ -126,12 +152,16 @@ Csomó még piros
 
 Dávid szerint nem elég erős, szarok az értékei :)
 
+<br />
+
 ---
 ### Másfélkezes szabály
 
 Márk észrevétele.
 
-A másfélkezes szabályból vegyük ki az erőbónuszra vonatkozó részt, mert az már egységesítve lett.
+A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert az már egységesítve lett.
+
+<br />
 
 ---
 ## Alkalmatlan fegyver dobása
