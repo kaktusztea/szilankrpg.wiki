@@ -24,6 +24,8 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 - Mennyi legyen a max?
 - Mi akardályozza meg a JK-t, hogy "kalandon kívül", előtörténetbe ágyazza ezt az időtartamot?
 
+<br />
+
 ---
 ## Mérgek hatása
 
