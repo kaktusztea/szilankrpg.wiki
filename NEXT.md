@@ -32,13 +32,6 @@ TODO: Egy harmadik, páncélos példa (páncéldobással!)
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
-
-Maradék hiányzó részt kidolgozni.
-
-<br />
-
----
 ## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldalak frissítése
 
 - a meglevőket frissíteni
@@ -57,11 +50,17 @@ További új szituációk
 <br />
 
 ---
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+
+Maradék hiányzó részt kidolgozni.
+
+<br />
+
+---
 ## Képzettség template átalakítása
 
 A heading egyel kijjebb lesz.
 
-<br />
 <br />
 
 ---
