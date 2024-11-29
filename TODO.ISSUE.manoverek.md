@@ -12,7 +12,7 @@ Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
 <br />
 
 ---
-## Hátulról work módosító
+## "Hátulról" - work módosító
 
 Legyen szinkronban minden hátulról végrehajtott manőver: `-4` nehézséggel a szemből végzetthez képest.
 
