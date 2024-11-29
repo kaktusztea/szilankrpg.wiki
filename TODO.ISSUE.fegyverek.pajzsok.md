@@ -1,6 +1,6 @@
 # TODO
 
-### [Fegyverek főoldal](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)
+### [Fegyverek főoldal](https://github.com/kaktusztea/km100/blob/master/md/068_00_fegyverek.md)
 
 ---
 ## Tőrkard:
