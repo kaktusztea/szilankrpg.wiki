@@ -38,8 +38,7 @@ TODO: Egy harmadik, páncélos példa (páncéldobással!)
 - újakat kitalálni
 - linkek rájuk a kapcsolódó képzettségek/fortélyok oldalain
 
-
-### [Új Szituációk STUDY](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok)
+### [STUDY:Új Szituációk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok)
 
 További új szituációk
 - Nyomozás (csak az ellenpróbás szituk?)
