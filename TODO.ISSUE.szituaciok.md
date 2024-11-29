@@ -12,6 +12,8 @@ KÉ dobás, vagy Gyorsaságpróba?
 
 ⭕Kidolgozni.⭕
 
+<br />
+
 ---
 ## Harcoló ember mögött settenkedni és Orvtámadást végezni
 
@@ -19,30 +21,44 @@ Faktorok:
 - a harcoló fél forgolódik, könnyű lebukni
 - a harcoló észlelése hogy módosul az alaphoz képest?
 
+<br />
+
 ---
 ## Ajtóstul nekirontani az ajtónyitó embernek
 
 Ez milyen szitu?
+
+<br />
 
 ---
 ## Lövész nyúl a nyílpuskáért, támad egy kardos.
 
 Hogy megy a KÉ?
 
+<br />
+
 ---
 ## Képzettség és Tulajdonság próbák, ellenpróbák
 
+TODO
 
+<br />
+
+---
 ## Lopakodás/Rejtőzés vs Észlelés
 
 - Mik a körülmény módosítók?
 - Mi az alapeset?? Azaz mikor dobnak ellenpróbát a felek módosító nélkül?
   (Fényes nappal, vagy szürkületben? Tömegben, vagy kihalt utcán? Recsegő avaron, vagy sima talajon?)
 
+<br />
+
 ---
 ## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/maszas.md)
 
 Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa leírást.
+
+<br />
 
 ---
 ---
@@ -52,6 +68,8 @@ Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa 
 
 Gyakori eset, hogy a karaktert át akarják verni. Lehet, hogy ezzel még a játékos is tisztában van, de karaktere egyáltalán nem biztos! „Elhittem, amit mondott?” - hangzik el sokszor. Ilyenkor a KM a **Szociális fortélyoknál** leírtaknak megfelelően (előadás sikere, karakterek jelleme, esetleges Szociális fortélyaik) meghatároz egy célszámot, amire a karakternek **Emberismeret** képzettségpróbát kell dobnia. Ha megdobja, akkor nem hitte el a mesét, ha elbukja, akkor lépre ment.\
 **Fontos**: ne feledjük, hogy a célszám meghatározása nagyban függ a karakter személyiségétől és előtörténetétől is!!
+
+<br />
 
 ---
 ### „Mit tudok/tudhatok róla?”
@@ -66,16 +84,21 @@ JK: - Ismerem ezt az XY-t?
 KM: - Igen, ő az Ekkorin család vezetője. Úgy hírlik, kapzsi és gyáva is.
 ```
 
+<br />
+
 ---
 ## „Elhittem, amit mondott?”
 
 Lásd: ⭕Átverés⭕
+
+<br />
 
 ---
 ## Mágia és Pszi alkalmazás szituációi
 
 ⭕TODO⭕
 
+<br />
 
 ---
 ## ISSUE: Képzettség vs Tulajdonság ellenpróba
