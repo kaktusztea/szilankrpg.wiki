@@ -23,7 +23,6 @@
 - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
 - [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/031_kepzettseglista.md)
 - [Misztikus és mágia fortélyok](https://github.com/kaktusztea/km100/blob/master/md/045_misztikus_magia_fortelyok.md) 
-- [Hátterek](https://github.com/kaktusztea/km100/blob/master/md/020_hattererek.md)
 
 ---
 ### STUDY - NEXT
