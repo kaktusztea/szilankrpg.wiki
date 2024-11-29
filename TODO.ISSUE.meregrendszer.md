@@ -34,12 +34,13 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
   - Mérgezés gyógyításához
   - Mérgezés felismeréséhez
 
-<br />
-
 ### "Alvás": melyik "Hatás" kategóriába tartozzon?
 
 Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint pl. bódulatot...?
 
+<br />
+
+---
 ## [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/130_meregrendszer.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 Jók az értékek a táblázatban?
