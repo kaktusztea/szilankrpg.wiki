@@ -8,16 +8,9 @@
 
 
 ---
-## [Álcázás/álruha](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md)
+## Álcázás/álruha kiegészítése
 
-Ez is legyen benne:
-- testtartás átvétele
-- szürke átlagember szerep
-
-szerep felkészültség
-- vannak a fix szerepek
-- minél kisebb a valószinűsége h ezt begyakoroltad, annál nehezebb a próba
-- ha megvan, akkor retcon jelleggel "tudtad" ezt a szerepet
+[Bővebben itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#%C3%A1lc%C3%A1z%C3%A1s%C3%A1lruha)
 
 <br />
 
