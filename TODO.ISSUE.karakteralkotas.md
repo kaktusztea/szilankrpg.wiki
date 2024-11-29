@@ -18,7 +18,7 @@ Olyan "képzettségek" és "mágikus" képességek, amik pont annyi tápot adnak
 - `1.3` Extra: többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg)
   - 🟢 Bálint: billegek, talán. Beszéljünk róla.
 
-### Kalandozó vs Nem kalandozó
+### `2.` Kalandozó vs Nem kalandozó
 
 Van, ami csak Kalandozóknak járjon.
 - 1 Szabad Háttér fortély fok / TSz ingyen
