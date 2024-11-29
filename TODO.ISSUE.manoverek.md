@@ -9,6 +9,8 @@ Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
 
 **Hátulról**: `-4`-et ad a **Nehézségre** mindig.
 
+<br />
+
 ---
 ## Hátulról work módosító
 
@@ -18,6 +20,7 @@ Pl. a Belharcba kerüles bónusza Nehézsége: `10-4`
 
 Pl2. a Leütés hátulról Nehézsége: `10-4` (fej)
 
+<br />
 
 ---
 ## Manővereket lehessen támadó/védő taktikával együtt végezni?
