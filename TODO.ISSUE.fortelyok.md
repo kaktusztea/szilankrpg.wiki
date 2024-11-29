@@ -17,15 +17,17 @@ szerep felkészültség
 
 Ellenpróba kérdéseket kivasalni.
 
+<br />
+
 ---
-## Állatcsoportok Szabad Fortélyok
+## Állatcsoport Szabad Fortélyok
 
 Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
 
 <br />
 
 ---
-## Éneklés Szabad Fortély
+## [Éneklés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
 
 Befolyásolást is terjessze ki? (énekkel elbájolni)
 
