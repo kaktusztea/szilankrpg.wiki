@@ -67,7 +67,10 @@ Maradék hiányzó részt kidolgozni.
 - újakat kitalálni
 - linkek rájuk a kapcsolódó képzettségek/fortélyok oldalain
 
-Új Szituációk
+
+### [Új Szituációk STUDY](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok)
+
+További új szituációk
 - Nyomozás (csak az ellenpróbás szituk?)
 - Zárnyitás (link a képzettségre? Vagy nem is kell?)
 - Varázslás és mágiaellenállás
