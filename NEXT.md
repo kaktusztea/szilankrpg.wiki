@@ -19,6 +19,7 @@ szerep felkészültség
 - minél kisebb a valószinűsége h ezt begyakoroltad, annál nehezebb a próba
 - ha megvan, akkor retcon jelleggel "tudtad" ezt a szerepet
 
+<br />
 
 ---
 ## Kínokozás fortély
