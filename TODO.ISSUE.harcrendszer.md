@@ -51,6 +51,17 @@ Márk: olyan fortélyok, amik unlock-olnak Manővereket.
 
 🟢 Bálint: ne legyen, nem szeretném bonyolítani
 
+<br />
+
+---
+## Status alignments
+
+- Többszörös támadás elvesztése
+- Kezdeményezésben az utolsó
+- Mozgásképtelenség
+- Felére csökken a megtehető távolság
+- Varázslás / pszi használat elvesztése
+...
 
 <br />
 
