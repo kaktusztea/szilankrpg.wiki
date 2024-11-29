@@ -45,6 +45,16 @@ Hátrány: fix célszám, alacsony TSz-en magasnak hat, magas TSz-en alacsonynak
 <br />
 
 ---
+## Harci fortélyok manőver unlock
+
+Márk: olyan fortélyok, amik unlock-olnak Manővereket.
+
+🟢 Bálint: nem szeretném bonyolítani
+
+
+
+
+---
 ## [Vakharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vakharc.md) fortély
 
 `2.foktól`
