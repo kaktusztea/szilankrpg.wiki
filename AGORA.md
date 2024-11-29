@@ -24,9 +24,7 @@
 ---
 ## Status alignments
 
-Jelenleg ezek a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben vannak.
-
-Felülviszgálni az értékeket?
+[Bővebben itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#status-alignments)
 
 <br />
 
