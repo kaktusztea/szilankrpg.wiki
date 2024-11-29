@@ -36,6 +36,8 @@ De ez nem terjeszt ki semmit! Kivétel lenne...
 - Alap
 - Udvari hogy legyen?
 
+<br />
+
 ---
 ## Új fortély: Akcentus - 1 fokú
 - Általános Fortély
@@ -44,6 +46,8 @@ De ez nem terjeszt ki semmit! Kivétel lenne...
 **Verdict**: legyen a Kultúrkör része. Ha ismeri a nyelvet és van kapcsolódó Kultúrkör, akkor tudja mindkettőt:
 - akcentus
 - dialektus
+
+<br />
 
 ---
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
@@ -54,6 +58,7 @@ Fegyveresnek a fegyvertől függő támadás adja meg.
 
 Varázslónak mi adja meg??
 
+<br />
 
 ---
 ## HM mértéke
@@ -64,17 +69,21 @@ A második, hogy a Slan karaktereket matematikailag lehetetleníti el. Ez utóbb
 
 Megoldási javaslat: a Max HM szorzót 1-re módosítani. Emellett a chi harc-ot újra kell gondolni, mert még 1-es szorzó mellett is fennáll a probléma.
 
+<br />
 
 ---
 ##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
 
 Miket?
 
+<br />
+
 ---
 ## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
 
+<br />
 
 ---
 ## Képzettség összhangok megmaradjanak?
@@ -83,6 +92,7 @@ A Szabad Fortélyokkal lehet h már túl komplex lenne a helyzet.
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
+<br />
 
 ---
 ## NJK Manőver Pontja
@@ -95,13 +105,16 @@ Esetleg az ellenfelek MP-je mindig `0-2` között legyen?
 
 Alternatíva: NJK kapjon konstans `+1` bónuszt, DE NE legyen Manőver Pontja.
 
+<br />
 
 ---
 ## Varázslók Mágikus Akarata
 
 Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
-Márk szerint ne, maradjon az Af.
 
+🟡 Márk szerint ne, maradjon az Af.
+
+<br />
 
 ---
 ## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
@@ -118,12 +131,16 @@ FONTOS: EZT NAGYON fontoljuk meg. Az elv a Nehézségek belövésénél ez volt:
 
 Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás, szinte lehetetlen szint. Nincs hova fokozni.
 
+<br />
+
 ---
 ## [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 [Kultúrkörök lehetséges listája](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): Kidolgozni/befejezni
 
 A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
+
+<br />
 
 ---
 ## [Lánzsda, Lovas kopják harcértékei](https://github.com/kaktusztea/km100/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
@@ -137,10 +154,14 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
   - 2 fajta kopja legyen: sima, nehézlovas
   - általában eltört/beletört találatkor
 
+<br />
+
 ---
 ## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
+
+<br />
 
 ---
 ## [Arkánumok](https://github.com/kaktusztea/km100/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/km100/blob/master/md/050_tradiciok.md)
@@ -149,20 +170,28 @@ Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 
 Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
 
+<br />
+
 ---
 ## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
 
 [Nyitott problémák - TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.meregrendszer)
+
+<br />
 
 ---
 ## Zuhanás, megégés, zúzódásból adódó sebesülések
 
 Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
+<br />
+
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
+
+<br />
 
 ---
 ## Ősi nyelv ismerete képzettség
@@ -175,6 +204,8 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 → [Elemi sík nyelve fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
 
+<br />
+
 ---
 ## Segítés és csapatmunka - ráér megbeszélni sok idő múlva
 
@@ -182,7 +213,7 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 - Hogyan működjön, ha a csapat valamit közösen csinál? Pl. "group stealth"
 - TODO: Nézni kell rá példákat más játékokból
 
-Bálint: legalacsonyabb Lopakodásra dobunk (a partiból).
+🟢 Bálint: legalacsonyabb Lopakodásra dobunk (a partiból).
 
 <br />
 
