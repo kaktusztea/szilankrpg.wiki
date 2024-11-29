@@ -7,13 +7,16 @@ Márk: muszáj vele foglalkozni, olyan kell, ami gördülékeny
 ---
 ## Kalandozók különleges képességei
 
-### Kalandozó bónuszok
+### `1.` Kalandozó bónuszok
 
 Olyan "képzettségek" és "mágikus" képességek, amik pont annyi tápot adnak, ami a játékot gördülékenyebbé teszi. A tipikusan "baszakodós" dolgokat lehetne gördülékenyebbé tenni ezáltal. Lehet árnyalni. A jelhordozók meg sokkal több tápot kapnak.
 
-- Szintezés, "Kalandozóság" dobás: TSz adja, képzettségként viselkedik, arra dobunk `k10`-zel (15. TSz fölött is, mert tulajdonság nem adódik hozzá).
-- Extra: Felszereltség "képzettség"
-- Extra: többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg)
+- `1.1` Szintezés, "Kalandozóság" dobás: TSz adja, képzettségként viselkedik, arra dobunk `k10`-zel (15. TSz fölött is, mert tulajdonság nem adódik hozzá).
+  - 🟢 Bálint: Nem teljesen tiszta, milyen esetekben dobunk és mire pontosan.
+- `1.2` Extra: Felszereltség "képzettség"
+  - 🟢 Bálint: támogatom
+- `1.3` Extra: többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg)
+  - 🟢 Bálint: billegek, talán. Beszéljünk róla.
 
 ### Kalandozó vs Nem kalandozó
 
@@ -26,7 +29,7 @@ Van, ami csak Kalandozóknak járjon.
 
 🟢 Bálint: ezt nem szeretném. Indokok:
 - Az NJK készítésnél általában úgy sem Karakteralkotót használja a KM sokszor. A kiemelt kiemelt NJK pedig legyenek ők is ugyanolyan erősek.
-- Kalandozó szerintem ne attól legyen, hogy táposabb számokban, hanem a lore miatt.
+- Kalandozó szerintem ne attól legyen, hogy táposabb számokban, hanem a lore miatt. Ebbe az `1.` pont pl. jó példa.
 
 
 ---
