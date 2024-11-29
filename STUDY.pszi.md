@@ -27,8 +27,8 @@ más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
 **A többi (lent) a fenti iskola "kiterjesztése". Ez a lista "összefogja" a követelményeiket.**
 
 - Dzsenn pszí
-  - [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_03_dzsenn_tradicio.md) képzettség része (adja ingyen)
-  - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/022_faj_hatterek.md#dzsenn) Faj-Háttér
+  - [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_02_dzsenn_tradicio.md) képzettség része (adja ingyen)
+  - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/hatterek.faji/dzsenn.md) Faj-Háttér
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Dzsenn Tradíció)`
   - Spéci diszciplínákat lásd a Dzsenn tradíció leírásánál
 - Kyr/Varázslói pszí
@@ -38,7 +38,7 @@ más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Magasmágia Tradíció)`
   - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí használat" képzettség) minimum 3.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
-  - [Slan tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_01_slan_tradicio.md) képzettség része (adja ingyen)
+  - [Slan tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_04_slan_tradicio.md) képzettség része (adja ingyen)
   - Spéci diszciplínákat lásd a "Slan tradíció" leírásánál
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Slan Tradíció)`
   - Chi harc diszciplínái: ezek külön **képzettségek**: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️
