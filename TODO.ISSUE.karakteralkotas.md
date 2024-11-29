@@ -40,7 +40,7 @@ Van, ami csak Kalandozóknak járjon.
 ---
 ## KP / Szint
 
-Lehet, hogy 50 helyett 60 KP/Szint kell, a Primer Maxra költehtő KP BUG miatt (véletlenül 50-el több lett).
+Lehet, hogy `50` helyett `60 KP/Szint` kell.
 
 ---
 ## Bevezető szöveg
