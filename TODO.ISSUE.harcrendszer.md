@@ -13,7 +13,7 @@
 - `Fájdalomtűrés + Önuralom` próba.
   - Célszám: `XY`
   - Ha sikerül, akkor Hatás.
-- **Hatás:** Ha elrontja a próbát, akkor a következő körben 🗡️[Gyűlöletből](../065_01_harci_helyzetek.md#gyűlöletből) vagy 🗡️[Félelem alatt](../065_01_harci_helyzetek.md#félelem-alatt) módosítóival harcol (KM dönt).
+- **Hatás:** Ha elrontja a próbát, akkor a következő körben 🗡️[Gyűlöletből](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#gy%C5%B1l%C3%B6letb%C5%91l) vagy 🗡️[Félelem alatt](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md#f%C3%A9lelem-alatt) módosítóival harcol (KM dönt).
 
 <br />
 
