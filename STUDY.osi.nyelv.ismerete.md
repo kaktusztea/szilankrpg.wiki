@@ -100,4 +100,4 @@ Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Tradíció megléte.
 ---
 
 
-*Megjegyzés a kidolgozáshoz: [Összhangok](../020_kepzettsegrendszer.md#%C3%B6sszhangok). Bizonyos képzettségek "besegíthetnek" az adott képzettségbe, ezt nevezzük Összhangnak. Amennyiben ilyen előfordul az adott képzettségnél, akkor a "Próbák" bekezdés fölé illesszünk be egy "Összhangok" bekezdést.*
+*Megjegyzés a kidolgozáshoz: [Összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok). Bizonyos képzettségek "besegíthetnek" az adott képzettségbe, ezt nevezzük Összhangnak. Amennyiben ilyen előfordul az adott képzettségnél, akkor a "Próbák" bekezdés fölé illesszünk be egy "Összhangok" bekezdést.*
