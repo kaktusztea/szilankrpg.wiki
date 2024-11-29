@@ -2,7 +2,12 @@
 
 ## Inventory rendszer
 
-Márk: muszáj vele foglalkozni, olyan kell, ami gördülékeny
+🟡 Márk: muszáj vele foglalkozni, olyan kell, ami gördülékeny.
+
+🟢 Bálint: legyen egyszerű
+- Erő függő
+- X darab közepes tárgy
+- Y darab nagy tárgy
 
 ---
 ## Kalandozók különleges képességei
