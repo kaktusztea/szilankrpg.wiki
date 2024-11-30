@@ -88,6 +88,12 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 
 [link](https://github.com/kaktusztea/km100/blob/master/md/061_02_kabulat_ep.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
 
+- leütés
+- mérgezés
+- kábulat
+- verekedés
+
+
 <br />
 
 ---
