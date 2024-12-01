@@ -9,23 +9,17 @@
 ---
 ## Példák írása
 
-### 1️⃣ [Kábulat ÉP alkalmazás példa](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
-
-⭕TODO: Aktualizálni a kész Orvtámadáshoz (amikor kész lesz).\
-Nem lesz Orvtámadás fortély. Csak észrevétlen támadás van.⭕
-
-
-### 2️⃣ [Példák sebzésre](TODO.ISSUE.harcrendszer#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
+### 1️⃣ [Példák sebzésre](TODO.ISSUE.harcrendszer#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
 
 TODO: Egy harmadik, páncélos példa (páncéldobással!)
 
 
-### 3️⃣ Képzettség fortély-kiterjesztéseihez példákat
+### 2️⃣ Képzettség fortély-kiterjesztéseihez példákat
 
 [További példákat írni](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md) - összetetteket is.
 
 
-### 4️⃣ Átlagemberek szintje, harcértékei
+### 3️⃣ Átlagemberek szintje, harcértékei
 
 [Kidolgozni](TODO.ISSUE.harcrendszer#%C3%A1tlagemberek-szintje-%C3%A9rt%C3%A9kei)
 
