@@ -18,11 +18,6 @@ TODO: Egy harmadik, páncélos példa (páncéldobással!)
 
 [További példákat írni](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md) - összetetteket is.
 
-
-### 3️⃣ Átlagemberek szintje, harcértékei
-
-[Kidolgozni](TODO.ISSUE.harcrendszer#%C3%A1tlagemberek-szintje-%C3%A9rt%C3%A9kei)
-
 <br />
 
 ---
