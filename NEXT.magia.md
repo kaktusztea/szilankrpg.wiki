@@ -24,6 +24,8 @@ Wiki oldalak
 
 Filenév számozásuk szakadozott.
 
+<br />
+
 ---
 ## Mágia alapszabályok újraírása
 
