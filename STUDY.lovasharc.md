@@ -1,4 +1,4 @@
-→ [066_harc_lohartol.md](https://github.com/kaktusztea/km100/blob/master/md/067_00_harc_hatasrol.md)
+→ [067_00_harc_hatasrol.md](https://github.com/kaktusztea/km100/blob/master/md/067_00_harc_hatasrol.md)
 
 ---
 ## TODO
