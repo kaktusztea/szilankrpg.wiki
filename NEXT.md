@@ -6,12 +6,6 @@
 
 <br />
 
-### 1️⃣ Képzettség fortély-kiterjesztéseihez példákat
-
-[További példákat írni](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md) - összetetteket is.
-
-<br />
-
 ---
 ## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldalak frissítése
 
