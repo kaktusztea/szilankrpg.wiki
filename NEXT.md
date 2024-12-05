@@ -6,15 +6,7 @@
 
 <br />
 
----
-## Példák írása
-
-### 1️⃣ [Példák sebzésre](TODO.ISSUE.harcrendszer#p%C3%A9ld%C3%A1k-sebz%C3%A9sre)
-
-TODO: Egy harmadik, páncélos példa (páncéldobással!)
-
-
-### 2️⃣ Képzettség fortély-kiterjesztéseihez példákat
+### 1️⃣ Képzettség fortély-kiterjesztéseihez példákat
 
 [További példákat írni](https://github.com/kaktusztea/km100/blob/master/md/037_kepzettsegek_fortelyok_kapcsolata.md) - összetetteket is.
 
