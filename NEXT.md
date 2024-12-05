@@ -31,13 +31,6 @@ Maradék hiányzó részt kidolgozni.
 <br />
 
 ---
-## Képzettség template átalakítása
-
-A heading egyel kijjebb lesz.
-
-<br />
-
----
 ---
 ## Hosszútávú terv
 
