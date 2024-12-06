@@ -206,7 +206,7 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 <br />
 
-#### CASE-1: Ne basszuk el
+#### ⚜️ CASE-1: Ne basszuk el
 
 Pl. csoportos Lopakodás.
 
@@ -225,7 +225,7 @@ A legalacsonyabb értékekkel rendelkező dobjon **összetett próbát**:
 
 <br />
 
-#### CASE-2: Sikerüljön valaminek a megcsinálása, elkészítése
+#### ⚜️ CASE-2: Sikerüljön valaminek a megcsinálása, elkészítése
 
 A legmagasabb értékekkel rendelkező dobjon és a segítség miatt csökken a végrehajtás ideje.
 Pl. Térkép készítés.
