@@ -206,7 +206,7 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 <br />
 
-#### Case-1: Ne basszuk el
+#### CASE-1: Ne basszuk el
 
 Pl. csoportos Lopakodás.
 
