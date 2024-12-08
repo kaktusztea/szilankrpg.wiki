@@ -7,15 +7,9 @@
 <br />
 
 ---
-## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldalak frissítése
+## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldal
 
-- a meglevőket frissíteni
-- újakat kitalálni
-- linkek rájuk a kapcsolódó képzettségek/fortélyok oldalain
-
-### [STUDY: Új Szituációk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok)
-
-További új szituációk
+- [STUDY: Új Szituációk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok)
 - Nyomozás (csak az ellenpróbás szituk?)
 - Zárnyitás (link a képzettségre? Vagy nem is kell?)
 - Varázslás és mágiaellenállás
