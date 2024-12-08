@@ -18,12 +18,14 @@
 
 Kiterjeszti: Nyomozás, Emberismeret
 
+<br />
 
 ---
 ## Tápkategóriák
 
 Márk Agórába visszatenni
 
+<br />
 
 ---
 ## table converter py
@@ -31,6 +33,7 @@ Márk Agórába visszatenni
 csv adatot tartalmazó string mezőket felbontani dict-re a json kimenetben
 
 <br />
+
 ---
 ## NJK Manőver Pont
 
