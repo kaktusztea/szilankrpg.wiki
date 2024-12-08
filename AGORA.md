@@ -7,6 +7,13 @@ Kiterjeszti: Nyomozás, Emberismeret
 <br />
 
 ---
+## NJK Manőver Pont
+
+Csak fele MP-t kapnak. Oka: a JK parti végigtolja a kalandot, használja a pontokat, az ellenfelek mindig fullon várják őket.
+
+<br />
+
+---
 ## Inventory rendszer
 
 [Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#inventory-rendszer)
