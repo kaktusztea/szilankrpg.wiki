@@ -2,7 +2,18 @@
 
 ## Új Szabad fortély: Kihallgatás
 
-Kiterjeszti: Nyomozás, Emberismeret
+Kiterjeszti ezeket:
+- Nyomozás képzettség
+- Emberismeret képzettség
+
+Ellenpróbánál:
+- `1.` Kihallgató képzettségpróba dobás
+  - Befolyásolás képzettség + Intelligencia tulajdonság
+  - Kiterjeszti: Kihallgatás
+
+- `2.` Kihallgatott képzettségpróba dobás
+  - Emberismeret képzettség + Önuralom tulajdonság
+  - Kiterjeszti: Kihallgatás
 
 <br />
 
