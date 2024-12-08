@@ -25,7 +25,7 @@ Ellene: Emberismeret + Éneklés? Vagy ez ne adjon? Az éneklés ismerete nem ad
 ---
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
 
-A követelményeiket újra meghatározni enek megfelelően.
+A követelményeiket újra meghatározni ennek megfelelően.
 
 Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
 
