@@ -14,13 +14,6 @@
 <br />
 
 ---
-## Új Szabad fortély: Kihallgatás
-
-Kiterjeszti: Nyomozás, Emberismeret
-
-<br />
-
----
 ## Tápkategóriák
 
 Márk Agórába visszatenni
