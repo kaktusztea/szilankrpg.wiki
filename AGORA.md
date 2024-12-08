@@ -1,6 +1,5 @@
 # Agóra - átbeszélendők személyesen
 
----
 ## Új Szabad fortély: Kihallgatás
 
 Kiterjeszti: Nyomozás, Emberismeret
