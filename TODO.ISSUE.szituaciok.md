@@ -66,8 +66,16 @@ Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa 
 
 ### Átverés
 
-Gyakori eset, hogy a karaktert át akarják verni. Lehet, hogy ezzel még a játékos is tisztában van, de karaktere egyáltalán nem biztos! „Elhittem, amit mondott?” - hangzik el sokszor. Ilyenkor a KM a **Szociális fortélyoknál** leírtaknak megfelelően (előadás sikere, karakterek jelleme, esetleges Szociális fortélyaik) meghatároz egy célszámot, amire a karakternek **Emberismeret** képzettségpróbát kell dobnia. Ha megdobja, akkor nem hitte el a mesét, ha elbukja, akkor lépre ment.\
-**Fontos**: ne feledjük, hogy a célszám meghatározása nagyban függ a karakter személyiségétől és előtörténetétől is!!
+Gyakori eset, hogy a karaktert át akarják verni. Lehet, hogy ezzel még a játékos is tisztában van, de karaktere egyáltalán nem biztos! „Elhittem, amit mondott?” - hangzik el sokszor.
+
+**Befolyásolás képzettség + Intelligencia Tulajdonság** képzettségdobás
+- Normál kiterjesztés: Hazudozás fortély
+- Extra: A KM a játékos előadásának, karakterének jelleme, háttere ismeretében adhat/levonhat extrát.
+
+`VS`
+
+**Emberismeret képzettség + Intelligencia Tulajdonság** képzettségdobás
+- Normál kiterjesztés: Hazudozás fortély
 
 <br />
 
