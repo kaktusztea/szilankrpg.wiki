@@ -61,43 +61,18 @@ Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa 
 <br />
 
 ---
----
-## Szociális szituációk
-
-### Átverés
-
-Gyakori eset, hogy a karaktert át akarják verni. Lehet, hogy ezzel még a játékos is tisztában van, de karaktere egyáltalán nem biztos! „Elhittem, amit mondott?” - hangzik el sokszor.
-
-**Befolyásolás képzettség + Intelligencia Tulajdonság** képzettségdobás
-- Normál kiterjesztés: Hazudozás fortély
-- Extra: A KM a játékos előadásának, karakterének jelleme, háttere ismeretében adhat/levonhat extrát.
-
-`VS`
-
-**Emberismeret képzettség + Intelligencia Tulajdonság** képzettségdobás
-- Normál kiterjesztés: Hazudozás fortély
-
-<br />
-
----
 ### „Mit tudok/tudhatok róla?”
 
-Gyakori kérdés a fenti akár emberre, akár szervezetre – és még sorolhatnánk, mire – vonatkoztatva. A fenti probléma szorosan kapcsolódik több értékhez, illetve az karakter eddigi történetéhez, ezért kockadobással nem meghatározható. Ilyenkor a KM megnézi, van -e a karakternek kapcsolódó **Helyismeret** Háttere, valamint figyelembe veszi a karakterrel idáig történt eseményeket, azaz: volt -e kapcsolata az adott személy ismerőseivel, hozzá kapcsolódó hatalmi csoportokkal, családokkal, stb. amiből ráláthat a dolgokra.
-
-Figyelembe veheti továbbá – ha van – az aktuális kultúrkörre vonatkozó Etikett értékét. Végül a fentiek fényében dönt, és mondja meg, hogy tud-e bizonyos dolgokat, amikre kíváncsi a karakter:
+- Városi jártasság
+  - Kiterjeszti: Helyismeret
+- Etikett
+  - Kiterjeszti: Helyismeret
 
 ⚡Példa:
 ```
 JK: - Ismerem ezt az XY-t?
 KM: - Igen, ő az Ekkorin család vezetője. Úgy hírlik, kapzsi és gyáva is.
 ```
-
-<br />
-
----
-## „Elhittem, amit mondott?”
-
-Lásd: ⭕Átverés⭕
 
 <br />
 
