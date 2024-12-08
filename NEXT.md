@@ -14,13 +14,6 @@
 <br />
 
 ---
-## Tápkategóriák
-
-Márk Agórába visszatenni
-
-<br />
-
----
 ## table converter py
 
 csv adatot tartalmazó string mezőket felbontani dict-re a json kimenetben
