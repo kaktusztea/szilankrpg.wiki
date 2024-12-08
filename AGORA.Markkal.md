@@ -1,6 +1,13 @@
 # AGÓRA Márkkal
 
 ---
+## Táp-kategóriákba sorolni minden ismeretet
+
+[ADR.fortelyok.tap.kategoriai](https://github.com/kaktusztea/km100/wiki/ADR.fortelyok.tap.kategoriai)
+
+<br />
+
+---
 ## 1️⃣ Gyors kezdeményezés  (harci)
 1. fok követelmény: +2 gyors vagy +2 int.
 2. fok követelmény: +2 gyors ÉS +2 int
@@ -18,15 +25,21 @@ Tehát Gyors KÉ
 - `1.fok: +3 KÉ`
 - `2.fok: +6 KÉ`
 
+<br />
+
 ---
 ## 2️⃣ Feketemágia hatása Edzettségre
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
 
+<br />
+
 ---
 ## 3️⃣ Tradíciók jellemzői
 
 [link](STUDY.tradiciok.jellemzoi)
+
+<br />
 
 ---
 ## 4️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
@@ -45,6 +58,7 @@ Ez mondjuk jó motiváció, hogy a Tradíció szintet növeljük (növeli a Var�
 
 Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázslatokat tud ÉS többet, gyorsabban.
 
+<br />
 
 ---
 ## 5️⃣ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
@@ -77,12 +91,15 @@ Most a max Varázskeret: 51 (21 + 15 + 15)
 
 Ne legyen bonyolult és sok számolás.
 
+<br />
+
 ---
 ## 6️⃣ Arkánum képzettségpróba
 
 - Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
 - Lehet, hogy az Erősség és Komplexitás közül a magasabbra kelljen csak próbát dobni?
 
+<br />
 
 ---
 ## 7️⃣ Mágia Komplexitás ÉS Erősség dobálás
@@ -93,6 +110,8 @@ Meghagyjuk így h mindkettőre kell dobni, ha bármelyik szempontból Rizikó va
 
 Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elvész a szuper nehéz, kis energiaigényű varázslat bája.
 
+<br />
+
 ---
 ## 8️⃣ Orvoslás == Gyógyítás Arkánum
 
@@ -102,6 +121,7 @@ Ugyanaz, ami most az Orvoslás, csak besoroljuk a szférák alá.
 
 A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal hatékonyabb.
 
+<br />
 
 ---
 ## 9️⃣ Tradíciók egymás mellett
@@ -109,6 +129,7 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 - Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
 - Mágiatradícióból 1-et vehetsz fel (?)
 
+<br />
 
 ---
 ## 🔟 Max HM
@@ -117,6 +138,7 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 Kipróbáljuk a `MODELL-D`-t.
 
+<br />
 
 ---
 ## 1️⃣1️⃣ Mentálfonál kialakítása fortély
@@ -127,6 +149,8 @@ Bálint: több fokú legyen
 - `1. fok`: nagyon jól ismert másik fél kell, akivel már volt telepátia kapcsolat
 - `2. fok`: tucatszor látott személy, akivel már volt telepátia kapcsolat
 - `3. fok`: egyszer látott személy, akivel már volt telepátia kapcsolat
+
+<br />
 
 ---
 ## 1️⃣2️⃣ Varázslók hatótávja
@@ -140,6 +164,8 @@ Bálint: több fokú legyen
 - Sötétben Aura kinyúlás, másik Aura keresgélése: Észlelés próba
   - Misztikus fortély: messzebbre tudsz kinyúlni
     (szorzót növelje, vagy adjon fixen +métert??)
+
+<br />
 
 ---
 ## 9️⃣9️⃣Vegyes kis kérdések
