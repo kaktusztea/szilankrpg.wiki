@@ -1,7 +1,4 @@
----
 ## Táp kategóriák
-
-Kitenni ADR-be ezt és a korábbi verziót is (lásd pár sorral lejjebb) és azt behivatkozni itt.
 
 Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
 
