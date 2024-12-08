@@ -9,11 +9,7 @@
 ---
 ## [Szituációk](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md) aloldal
 
-- [STUDY: Új Szituációk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok)
-- Nyomozás (csak az ellenpróbás szituk?)
-- Zárnyitás (link a képzettségre? Vagy nem is kell?)
-- Varázslás és mágiaellenállás
-- Passzív mágiaérzékelés
+[TODO/ISSUE: Szituációk](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok) - kidolgozni az itt levő szituációkat.
 
 <br />
 
