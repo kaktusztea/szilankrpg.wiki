@@ -3,7 +3,7 @@
 ---
 ## Táp-kategóriákba sorolni minden ismeretet
 
-[ADR.fortelyok.tap.kategoriai](https://github.com/kaktusztea/km100/wiki/ADR.fortelyok.tap.kategoriai)
+[ADR: Fortélyok táp kategórái](https://github.com/kaktusztea/km100/wiki/ADR.fortelyok.tap.kategoriai)
 
 <br />
 
