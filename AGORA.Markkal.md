@@ -1,6 +1,6 @@
 # AGÓRA Márkkal
 
-## Táp-kategóriákba sorolni minden ismeretet
+## 0️⃣ Táp-kategóriákba sorolni minden ismeretet
 
 [ADR: Fortélyok táp kategórái](https://github.com/kaktusztea/km100/wiki/ADR.fortelyok.tap.kategoriai)
 
