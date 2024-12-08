@@ -1,6 +1,13 @@
 # Agóra - átbeszélendők személyesen
 
 ---
+## Új Szabad fortély: Kihallgatás
+
+Kiterjeszti: Nyomozás, Emberismeret
+
+<br />
+
+---
 ## Inventory rendszer
 
 [Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#inventory-rendszer)
