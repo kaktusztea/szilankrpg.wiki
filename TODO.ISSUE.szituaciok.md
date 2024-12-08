@@ -78,6 +78,12 @@ Faktorok:
 
 Ez milyen szitu?
 
+```
+Fegyvertelen TÉ + Meglepetés
+vs
+Fegyvertelen VÉ
+```
+
 <br />
 
 ---
