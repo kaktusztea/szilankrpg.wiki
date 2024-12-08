@@ -14,13 +14,6 @@
 <br />
 
 ---
-## table converter py
-
-csv adatot tartalmazó string mezőket felbontani dict-re a json kimenetben
-
-<br />
-
----
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
