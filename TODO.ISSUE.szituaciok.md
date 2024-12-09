@@ -12,7 +12,9 @@ Csak az ellenpróbás szituk?
 ---
 ## Zárnyitás
 
-Link a képzettségre? Vagy nem is kell?
+`1.` Alapeset
+
+`2.` Mechanika fortéllyal megtámogatott próba bonyolult esetben? De a bonyolultságra van a skála...
 
 <br />
 
