@@ -3,22 +3,6 @@
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
 ---
-### „Mit tudok/tudhatok róla?”
-
-- Városi jártasság
-  - Kiterjeszti: Helyismeret
-- Etikett
-  - Kiterjeszti: Helyismeret
-
-⚡Példa:
-```
-JK: - Ismerem ezt az XY-t?
-KM: - Igen, ő az Ekkorin család vezetője. Úgy hírlik, kapzsi és gyáva is.
-```
-
-<br />
-
----
 ## Nyomozás
 
 Csak az ellenpróbás szituk?
