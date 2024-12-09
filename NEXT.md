@@ -14,6 +14,11 @@
 <br />
 
 ---
+## Lopakodás/rejtőzés képzettség
+
+[kidolgozni](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
+
+---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részt kidolgozni.
