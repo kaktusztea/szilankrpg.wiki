@@ -28,20 +28,6 @@ Csak az ellenpróbás szituk?
 <br />
 
 ---
-## Varázslás és mágiaellenállás
-
-Leírni.
-
-<br />
-
----
-## Passzív mágiaérzékelés
-
-.
-
-<br />
-
----
 ## „Ki a gyorsabb?”
 
 Ki mozdul elsőnek?
@@ -86,12 +72,24 @@ TODO
 
 <br />
 
-
-
 ---
 ## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md)
 
 Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa leírást.
+
+<br />
+
+---
+## Varázslás és mágiaellenállás
+
+Leírni.
+
+<br />
+
+---
+## Passzív mágiaérzékelés
+
+.
 
 <br />
 
