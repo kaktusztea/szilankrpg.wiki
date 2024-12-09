@@ -3,13 +3,6 @@
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
 ---
-## Nyomozás
-
-Csak az ellenpróbás szituk?
-
-<br />
-
----
 ## Zárnyitás
 
 `1.` Alapeset
