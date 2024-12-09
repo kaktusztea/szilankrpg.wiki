@@ -3,15 +3,6 @@
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
 ---
-## Lopakodás/Rejtőzés vs Észlelés
-
-- Mik a körülmény módosítók?
-- Mi az alapeset?? Azaz mikor dobnak ellenpróbát a felek módosító nélkül?
-  (Fényes nappal, vagy szürkületben? Tömegben, vagy kihalt utcán? Recsegő avaron, vagy sima talajon?)
-
-<br />
-
----
 ## „Ki a gyorsabb?”
 
 Ki mozdul elsőnek?
@@ -60,6 +51,14 @@ TODO
 ## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md)
 
 Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa leírást.
+
+<br />
+
+---
+## Lopakodás/Rejtőzés vs Észlelés
+
+- [kidolgozni a Lopakodás/rejtőzés képzettséget](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
+- utána az ellenpróbás szituációkat
 
 <br />
 
