@@ -3,15 +3,6 @@
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
 ---
-## Harcoló ember mögött settenkedni és Orvtámadást végezni
-
-Faktorok:
-- a harcoló fél forgolódik, könnyű lebukni
-- a harcoló észlelése hogy módosul az alaphoz képest?
-
-<br />
-
----
 ## Ajtóstul nekirontani az ajtónyitó embernek
 
 Ez milyen szitu?
