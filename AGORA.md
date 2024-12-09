@@ -17,6 +17,13 @@ Csak fele MP-t kapnak. Oka: a JK parti végigtolja a kalandot, használja a pont
 <br />
 
 ---
+## Képzettség és Tulajdonság próbák, ellenpróbák
+
+Hogy kezeljük az ilyen helyzeteket?
+
+<br />
+
+---
 ## Inventory rendszer
 
 [Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#inventory-rendszer)
