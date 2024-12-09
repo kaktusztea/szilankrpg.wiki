@@ -3,15 +3,6 @@
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
 ---
-## Zárnyitás
-
-`1.` Alapeset
-
-`2.` Mechanika fortéllyal megtámogatott próba bonyolult esetben? De a bonyolultságra van a skála...
-
-<br />
-
----
 ## Lopakodás/Rejtőzés vs Észlelés
 
 - Mik a körülmény módosítók?
