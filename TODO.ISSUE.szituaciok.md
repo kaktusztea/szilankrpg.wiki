@@ -2,18 +2,6 @@
 
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
----
-## Ajtóstul nekirontani az ajtónyitó embernek
-
-Ez milyen szitu?
-
-```
-Fegyvertelen TÉ + Meglepetés
-vs
-Fegyvertelen VÉ
-```
-
-<br />
 
 ---
 ## Lövész nyúl a nyílpuskáért, támad egy kardos.
