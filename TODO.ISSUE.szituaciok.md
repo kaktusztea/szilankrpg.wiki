@@ -3,11 +3,12 @@
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
 ---
-## „Ki a gyorsabb?”
-
-Ki mozdul elsőnek?
+## „Ki a gyorsabb? Ki mozdul elsőnek?”
 
 KÉ dobás, vagy Gyorsaságpróba?
+
+- Ha harci cselekedet, akkor KÉ.
+- Ha nem harci, akkor Gyorsaságpróba.
 
 <br />
 
