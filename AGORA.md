@@ -1,6 +1,15 @@
 # Agóra - átbeszélendők személyesen
 
 ---
+## Összetett képzettség ellenpróba
+
+Ilyenkor mindkét fél többször dobjon? Vagy csak az egyik?
+
+Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
+
+<br />
+
+---
 ## NJK Manőver Pont
 
 Csak fele MP-t kapnak. Oka: a JK parti végigtolja a kalandot, használja a pontokat, az ellenfelek mindig fullon várják őket.
