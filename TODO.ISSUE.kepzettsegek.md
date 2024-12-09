@@ -20,6 +20,19 @@ Számítson, hogy mennyivel lett meg?
 Számítson, ha biztos tudásból van meg?
 
 ---
+## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
+
+- Mekkora nehézség módosítók kellenek különböző szituációkban
+  - Észrevétlen támadáshoz?
+  - Készületlenség eléréséhez?
+- Pl. nappal kofa piacon, vagy hős a csendes labirintusban parázik
+- Kapcsolódik: ??
+- Normál/Erős Kiterjesztés: ???
+- Biztos tudás, követelmények
+- Próbák
+- Célszámot módosító körülmények
+
+---
 ## Egyensúlyozás, kötéltánc
 
 - Ügyességpróba?
