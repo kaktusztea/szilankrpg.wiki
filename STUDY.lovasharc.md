@@ -9,12 +9,14 @@
 - [Félhátulról, hátulról](https://github.com/kaktusztea/km100/blob/master/md/067_01_lovas_harc_szabalyok.md#f%C3%A9lh%C3%A1tulr%C3%B3l-h%C3%A1tulr%C3%B3l-j%C3%B6v%C5%91-t%C3%A1mad%C3%A1sok) jön egyszerre igen sok támadás ??
 - [Lóról leesés](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lorol_leeses.md): a "Lovas harc" alá link a "[Szituációk](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lorol_leeses.md)" alól.
 
+---
 ### [Lovas Manőverek](https://github.com/kaktusztea/km100/blob/master/md/066_07_lovas_manoverek.md)
 
 - kidolgozni őket
 - a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
 - [Lótáncoltatás](https://github.com/kaktusztea/km100/blob/master/md/067_04_lovas_leglovas_manoverek.md#man%C5%91ver-l%C3%B3t%C3%A1ncoltat%C3%A1s) manőver esetén a Célzás Mozgás szorzója mennyi?
 
+---
 ### [Lovas harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/067_03_lovas_harci_taktikak.md) kidolgozása
 
 - [Lovas roham](https://github.com/kaktusztea/km100/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-roham--l%C3%A9glovas-roham)
