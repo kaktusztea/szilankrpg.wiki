@@ -12,13 +12,13 @@
 - kidolgozni a hiányos részeket.
 - Erő Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
   - CSAK rontás utáni szituban
-  - a mászó szituáció végéig nem tér vissza
-  - `0` ppontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
+  - a mászó szituáció végéig nem tér vissza az Erő
+  - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
 - pihenés a falon
   - 2 próba kell biztos tudásból meglegyen:
     - Edzettség tulajdonságpróba (a fenti körülményektől függ)
-    - Mászás képzettságpróba
-  - körülményektől függ a Nehézség. Van -e kikötés, rendes biztosítás, perem, amin ülni lehet.
+    - Mászás képzettségpróba
+  - körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet.
 
 ---
 ## Lopakodás/rejtőzés képzettség
