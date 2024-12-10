@@ -7,15 +7,10 @@
 <br />
 
 ---
-## Mászás képzettség leírásához
+## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
 
-Erő Tulajdonság bevethető, mint költhető pont rontás utáni szituban Mászás képzettségpróbához bónuszként.
-
-`0` ppontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
-
-
----
-<br />
+- kidolgozni a hiányos részeket.
+- Erő Tulajdonság bevethető, mint költhető pont rontás utáni szituban Mászás képzettségpróbához bónuszként. `0` ppontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
 
 ---
 ## Lopakodás/rejtőzés képzettség
