@@ -7,6 +7,17 @@
 <br />
 
 ---
+## Mászás képzettség leírásához
+
+Erő bevethető, mint költhető pont rontás utáni szituban Mászás képzettségpróbához bónuszként.
+
+`0` ppontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
+
+
+---
+<br />
+
+---
 ## Lopakodás/rejtőzés képzettség
 
 - [kidolgozni](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
