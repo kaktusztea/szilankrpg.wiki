@@ -8,6 +8,9 @@
 
 Hogy megy a KÉ?
 
+- Kardos: `KÉ - (távolság) méterben`
+- Nyilpuskás: `KÉ: -5`
+
 <br />
 
 ---
