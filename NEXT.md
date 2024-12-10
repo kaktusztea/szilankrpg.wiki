@@ -15,6 +15,7 @@
   - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
   - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
 - megállás ÉS pihenés a falon
+  - akkor kell, ha rontás van
   - 2 próba kell biztos tudásból meglegyen:
     - Edzettség tulajdonságpróba (a fenti körülményektől függ)
     - Mászás képzettségpróba
