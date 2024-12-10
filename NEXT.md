@@ -20,6 +20,11 @@
     - Edzettség tulajdonságpróba (a fenti körülményektől függ)
     - Mászás képzettségpróba
   - körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet.
+- rontott mászás próbánál
+  - Új képzettségpróba dobás, ahol Nehézségre `+3`
+  - Edzettség próba: mekkora nehézségre??
+- leesés szituáció
+  - Akrobatika: próba legyen, vagy konstans tolja ki a magasságot, ahonnan le lehet esni?
 
 ---
 ## Lopakodás/rejtőzés képzettség
