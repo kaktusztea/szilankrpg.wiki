@@ -3,13 +3,6 @@
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
 ---
-## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md)
-
-Talán átmozgatni a Szituációk alá a Mászás képzettségnél levő Példa leírást.
-
-<br />
-
----
 ## Lopakodás/Rejtőzés vs Észlelés
 
 - [kidolgozni a Lopakodás/rejtőzés képzettséget](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
