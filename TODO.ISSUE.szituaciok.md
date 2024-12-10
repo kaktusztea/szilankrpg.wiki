@@ -2,17 +2,6 @@
 
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
-
----
-## Lövész nyúl a nyílpuskáért, támad egy kardos.
-
-Hogy megy a KÉ?
-
-- Kardos: `KÉ - (távolság méterben)`
-- Nyilpuskás: `KÉ: -5`
-
-<br />
-
 ---
 ## [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md)
 
