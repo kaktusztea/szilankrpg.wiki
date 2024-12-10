@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Mászás példa szituáció aktualizálása
-
-A dobások hiányoznak itt-ott.
-
-[link](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/maszas_osszetett_pelda.md)
-
----
 ## Lopakodás/rejtőzés képzettség
 
 - [kidolgozni](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
