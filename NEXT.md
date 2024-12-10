@@ -20,6 +20,11 @@ Maradék hiányzó részt kidolgozni.
 <br />
 
 ---
+## [Általános fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md)
+
+Kidolgozni a nyitott problémás fortélyokat.
+
+---
 ---
 ## Hosszútávú terv
 
