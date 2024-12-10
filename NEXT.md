@@ -22,7 +22,7 @@ A dobások hiányoznak itt-ott.
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
-Maradék hiányzó részt kidolgozni.
+Maradék hiányzó részeket kidolgozni.
 
 <br />
 
