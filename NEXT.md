@@ -9,7 +9,7 @@
 ---
 ## Mászás képzettség leírásához
 
-Erő bevethető, mint költhető pont rontás utáni szituban Mászás képzettségpróbához bónuszként.
+Erő Tulajdonság bevethető, mint költhető pont rontás utáni szituban Mászás képzettségpróbához bónuszként.
 
 `0` ppontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
 
