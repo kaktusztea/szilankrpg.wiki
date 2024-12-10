@@ -9,12 +9,12 @@
 ---
 ## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
 
-- kidolgozni a hiányos részeket.
-- Erő Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
+- kidolgozni a hiányos részeket
+- **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
   - CSAK rontás utáni szituban
-  - a mászó szituáció végéig nem tér vissza az Erő
+  - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
   - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
-- pihenés a falon
+- megállás ÉS pihenés a falon
   - 2 próba kell biztos tudásból meglegyen:
     - Edzettség tulajdonságpróba (a fenti körülményektől függ)
     - Mászás képzettségpróba
