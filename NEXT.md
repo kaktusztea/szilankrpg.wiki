@@ -30,6 +30,11 @@ Maradék hiányzó részeket kidolgozni.
 Kidolgozni a nyitott problémás fortélyokat.
 
 ---
+## Fortélyok kapcsolatai
+
+"Kapcsolódó fortély" mezők kitöltése minden fortélynál. Beírni mindegyiket, amelyik bármilyen formában kapcsolatban van vele.
+
+---
 ---
 ## Hosszútávú terv
 
