@@ -7,24 +7,9 @@
 <br />
 
 ---
-## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
+## Mászás képzettség
 
-- kidolgozni a hiányos részeket
-- **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
-  - CSAK rontás utáni szituban
-  - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
-  - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
-- megállás ÉS pihenés a falon
-  - akkor kell, ha rontás van
-  - 2 próba kell biztos tudásból meglegyen:
-    - Edzettség tulajdonságpróba (a fenti körülményektől függ)
-    - Mászás képzettségpróba
-  - körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet.
-- rontott mászás próbánál
-  - Új képzettségpróba dobás, ahol Nehézségre `+3`
-  - Edzettség próba: mekkora nehézségre??
-- leesés szituáció
-  - Akrobatika: próba legyen, vagy konstans tolja ki a magasságot, ahonnan le lehet esni?
+[Kidolgozni. Részletek itt.](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A1sz%C3%A1s-k%C3%A9pzetts%C3%A9g)
 
 ---
 ## Lopakodás/rejtőzés képzettség
