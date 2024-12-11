@@ -7,6 +7,10 @@ Kidolgozni őket.
 ---
 ## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
 
+- Biztos tudás, követelmények: maradék TODO elemek kidolgozása
+- Próbák: maradék TODO elemek kidolgozása
+
+___
 - Edzettségpróba kell, de ha sokat dobatunk, az exponenciálisan csökkenti az esélyt!
 - Ezért legyen szerintem Összetett Edzettségpróba (lásd Összetett tulajdonságpróba) a mászás elején.
 - Menet közben Edzettségpróbák
