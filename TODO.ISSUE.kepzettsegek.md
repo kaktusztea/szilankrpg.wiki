@@ -7,6 +7,16 @@ Kidolgozni őket.
 ---
 ## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
 
+- Edzettségpróba kell, de ha sokat dobatunk, az exponenciálisan csökkenti az esélyt!
+- Ezért legyen szerintem Összetett Edzettségpróba (lásd Összetett tulajdonságpróba) a mászás elején.
+- Menet közben Edzettségpróbák
+  - Milyen gyakran és milyen nehézség ellen?
+- Rontott Edzettségpróba esetén: Újra Mászás képzettségpróba. Az eredeti nehézség + Edzettségpróba rontás különbség ellen.
+- Mekkora nehézségű legyen az Edzettségpróba?
+- Rontott mászás képzettségpróba:
+  - Soron kívüli azonnali Edzettségpróba. Nehézsége: ⭕????⭕
+
+___
 - kidolgozni a hiányos részeket
 - **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
   - CSAK rontás utáni szituban
