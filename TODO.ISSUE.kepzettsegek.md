@@ -5,6 +5,26 @@
 Kidolgozni őket.
 
 ---
+## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
+
+- kidolgozni a hiányos részeket
+- **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
+  - CSAK rontás utáni szituban
+  - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
+  - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
+- megállás ÉS pihenés a falon
+  - akkor kell, ha rontás van
+  - 2 próba kell biztos tudásból meglegyen:
+    - Edzettség tulajdonságpróba (a fenti körülményektől függ)
+    - Mászás képzettségpróba
+  - körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet.
+- rontott mászás próbánál
+  - Új képzettségpróba dobás, ahol Nehézségre `+3`
+  - Edzettség próba: mekkora nehézségre??
+- leesés szituáció
+  - Akrobatika: próba legyen, vagy konstans tolja ki a magasságot, ahonnan le lehet esni?
+
+---
 ## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
 
 Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
@@ -67,6 +87,6 @@ De utána nem lehet 0-ról többet kinöveszteni. Max 1 Udvari / Szint? De akkor
 
 ---
 
-### Kocsihajtás
+## Kocsihajtás
 
 Jelenleg 2 fokú fortély. Legyen inkább képzettség?
