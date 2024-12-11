@@ -5,8 +5,7 @@
 ---
 ## Lopakodás/Rejtőzés vs Észlelés
 
-- [kidolgozni a Lopakodás/rejtőzés képzettséget](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
-- utána az ellenpróbás szituációkat
+Kidolgozás után írni ellenpróbás szituációkat.
 
 <br />
 
