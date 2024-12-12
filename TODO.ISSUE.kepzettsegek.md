@@ -11,24 +11,28 @@ Kidolgozni őket.
 - Próbák: maradék TODO elemek kidolgozása
 
 __
-- Kidolgozni a próba hiányos részeit:
-- Mászás próba elején
-  - Összetett Edzettségpróba kell külön? Nem, ha hosszú az út, akkor az Összetett képzettségpróba (Edzettség Tulajdonsággal) indokolt.
-  - A Mászás próbát Edzettség Tulajdonsággal dobjuk ha hosszú az út. Rövidnél lehet Ügyességgel is, de nincs kőbe vésve.
-- Rontott mászás próbánál
-  - Új képzettségpróba dobás
-    - Nehézség: `+3` az eredeti Nehézséghez képest
-  - **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
-    - CSAK rontás utáni szituban!
-    - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
-    - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
-  - Megállás ÉS pihenés a falon (akkor kell csak, ha rontás van)
-    - 2 próba kell biztos tudásból meglegyen:
-      - Edzettség tulajdonságpróba (a fenti körülményektől függ)
-      - Mászás képzettségpróba  (a fenti körülményektől függ)
-    - körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet. Jellemzően alacsonyabb, mint a Mászás próba eredeti Nehézsége.
-- Leesés szituáció
-  - Akrobatika: próba legyen, vagy konstans tolja ki a magasságot, ahonnan le lehet esni?
+Kidolgozni a próba hiányos részeit:
+
+### Mászás próba elején
+- Összetett Edzettségpróba kell külön? Nem, ha hosszú az út, akkor az Összetett képzettségpróba (Edzettség Tulajdonsággal) indokolt.
+- A Mászás próbát Edzettség Tulajdonsággal dobjuk ha hosszú az út. Rövidnél lehet Ügyességgel is, de nincs kőbe vésve.
+
+### Rontott mászás próbánál
+- Új képzettségpróba dobás: Nehézség: `+3` az eredeti Nehézséghez képest
+- **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
+  - CSAK rontás utáni szituban!
+  - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
+  - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
+
+### Megállás ÉS pihenés a falon
+- akkor kell csak, ha rontás van
+- 2 próba kell biztos tudásból meglegyen:
+  - Edzettség tulajdonságpróba (a fenti körülményektől függ)
+  - Mászás képzettségpróba  (a fenti körülményektől függ)
+- körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet. Jellemzően alacsonyabb, mint a Mászás próba eredeti Nehézsége.
+
+### Leesés szituáció
+- Akrobatika: próba legyen, vagy konstans tolja ki a magasságot, ahonnan le lehet esni?
 
 ---
 ## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
