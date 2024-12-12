@@ -9,8 +9,7 @@ Kidolgozni őket.
 
 - Biztos tudás, követelmények: maradék TODO elemek kidolgozása
 - Próbák: maradék TODO elemek kidolgozása
-___
-- Kidolgozni a hiányos részeket
+- Kidolgozni a próba hiányos részeit. Lásd lenn.
 - **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
   - CSAK rontás utáni szituban
   - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
