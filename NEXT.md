@@ -17,7 +17,7 @@
 ## Lopakodás/rejtőzés képzettség
 
 - [Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
-- [utána szituációkat rá](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok#lopakod%C3%A1srejt%C5%91z%C3%A9s-vs-%C3%A9szlel%C3%A9s)
+- [Utána szituációkat rá](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok#lopakod%C3%A1srejt%C5%91z%C3%A9s-vs-%C3%A9szlel%C3%A9s)
 
 <br />
 
