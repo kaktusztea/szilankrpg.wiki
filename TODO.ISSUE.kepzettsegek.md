@@ -32,6 +32,7 @@ Számítson, ha biztos tudásból van meg?
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
+- Kapcsolódik: [Suhanó árnyék](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/suhano_arnyek.md) fortély
 - Mik a körülmény módosítók?
 - Mi az alapeset?? Azaz mikor dobnak ellenpróbát a felek módosító nélkül? (Fényes nappal, vagy szürkületben? Tömegben, vagy kihalt utcán? Recsegő avaron, vagy sima talajon?)
 - Mekkora nehézség módosítók kellenek különböző szituációkban
