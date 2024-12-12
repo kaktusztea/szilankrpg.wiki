@@ -22,7 +22,7 @@ Kidolgozni őket.
   - körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet.
 - Edzettségpróba
   - legyen alapból is? Szerintem ne. Ha sokat dobatunk, az exponenciálisan csökkenti az esélyt!
-  - Helyette inkább Összetett Edzettségpróba a mászás elején. A Mászás próba Eszettség Tulajdonsággal dobjuk.
+  - Helyette inkább Összetett Edzettségpróba a mászás elején. A Mászás próba Edzettség Tulajdonsággal dobjuk.
 - Rontott mászás próbánál
   - A.) Új képzettségpróba dobás, ahol Nehézségre `+3`
   - B.) Rontott Edzettségpróba esetén: Újra Mászás képzettségpróba. Az eredeti nehézség + Edzettségpróba rontás különbség ellen.
