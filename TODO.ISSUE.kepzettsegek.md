@@ -9,34 +9,26 @@ Kidolgozni őket.
 
 - Biztos tudás, követelmények: maradék TODO elemek kidolgozása
 - Próbák: maradék TODO elemek kidolgozása
-
 ___
-Ezt beolvasztani a harmadik szekcióba:
-- Edzettségpróba kell, de ha sokat dobatunk, az exponenciálisan csökkenti az esélyt!
-- Ezért legyen szerintem Összetett Edzettségpróba (lásd Összetett tulajdonságpróba) a mászás elején.
-- Menet közben Edzettségpróbák
-  - Milyen gyakran és milyen nehézség ellen?
-- Rontott Edzettségpróba esetén: Újra Mászás képzettségpróba. Az eredeti nehézség + Edzettségpróba rontás különbség ellen.
-- Mekkora nehézségű legyen az Edzettségpróba?
-- Rontott mászás képzettségpróba:
-  - Soron kívüli azonnali Edzettségpróba. Nehézsége: ⭕????⭕
-
-___
-- kidolgozni a hiányos részeket
+- Kidolgozni a hiányos részeket
 - **Erő** Tulajdonság bevethető, mint költhető pont Mászás képzettségpróbához bónuszként
   - CSAK rontás utáni szituban
   - a mászó szituáció végéig nem térnek vissza az elköltött Erő pontok
   - `0` pontig lehet lemenni vele. Pihiben 1 jön vissza percenként.
-- megállás ÉS pihenés a falon
+- Megállás ÉS pihenés a falon
   - akkor kell, ha rontás van
   - 2 próba kell biztos tudásból meglegyen:
     - Edzettség tulajdonságpróba (a fenti körülményektől függ)
     - Mászás képzettségpróba
   - körülményektől függ a Nehézség. Van -e kikötés valahova, rendes biztosítás, perem, amin ülni lehet.
-- rontott mászás próbánál
-  - Új képzettségpróba dobás, ahol Nehézségre `+3`
-  - Edzettség próba: mekkora nehézségre??
-- leesés szituáció
+- Edzettségpróba
+  - legyen alapból is? Szerintem ne. Ha sokat dobatunk, az exponenciálisan csökkenti az esélyt!
+  - Helyette inkább Összetett Edzettségpróba a mászás elején. A Mászás próba Eszettség Tulajdonsággal dobjuk.
+- Rontott mászás próbánál
+  - A.) Új képzettségpróba dobás, ahol Nehézségre `+3`
+  - B.) Rontott Edzettségpróba esetén: Újra Mászás képzettségpróba. Az eredeti nehézség + Edzettségpróba rontás különbség ellen.
+  - Edzettség próba: mekkora nehézségre?? Lehet h elég a képzettségpróba Edzettség Tulajdonsággal dobva.
+- Leesés szituáció
   - Akrobatika: próba legyen, vagy konstans tolja ki a magasságot, ahonnan le lehet esni?
 
 ---
