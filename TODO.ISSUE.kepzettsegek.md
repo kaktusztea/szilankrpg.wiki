@@ -44,6 +44,7 @@ Számítson, ha biztos tudásból van meg?
 - Biztos tudás, követelmények
 - Próbák
 - Célszámot módosító körülmények
+- Szituáció: kidolgozni a "Lopakodás vs Észlelés" szitut körülmény módosítókkal. Egy példa is jó lenne bele.
 
 ---
 ## Egyensúlyozás, kötéltánc
