@@ -7,11 +7,8 @@ Kidolgozni őket.
 ---
 ## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
 
-- Biztos tudás, követelmények: maradék TODO elemek kidolgozása
-- Próbák: maradék TODO elemek kidolgozása
-
-__
-Kidolgozni a próba hiányos részeit:
+`1.` Biztos tudás, követelmények: maradék TODO elemek kidolgozása\
+`2.` Próbák: maradék TODO elemek kidolgozása
 
 ### Mászás próba elején
 - Összetett Edzettségpróba kell külön? Nem, ha hosszú az út, akkor az Összetett képzettségpróba (Edzettség Tulajdonsággal) indokolt.
