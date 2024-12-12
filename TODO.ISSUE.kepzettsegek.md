@@ -24,9 +24,9 @@ Kidolgozni őket.
   - legyen alapból is? Szerintem ne. Ha sokat dobatunk, az exponenciálisan csökkenti az esélyt!
   - Helyette inkább Összetett Edzettségpróba a mászás elején. A Mászás próba Edzettség Tulajdonsággal dobjuk.
 - Rontott mászás próbánál
-  - A.) Új képzettségpróba dobás, ahol Nehézségre `+3`
-  - B.) Rontott Edzettségpróba esetén: Újra Mászás képzettségpróba. Az eredeti nehézség + Edzettségpróba rontás különbség ellen.
-  - Edzettség próba: mekkora nehézségre?? Lehet h elég a képzettségpróba Edzettség Tulajdonsággal dobva.
+  - `A.)` Új képzettségpróba dobás, ahol Nehézségre `+3`
+  - `B.)` Az eredeti Nehézség + Edzettségpróba rontás különbség ellen.
+  - `+` Edzettség próba: mekkora nehézségre?? Lehet h elég a képzettségpróba Edzettség Tulajdonsággal dobva.
 - Leesés szituáció
   - Akrobatika: próba legyen, vagy konstans tolja ki a magasságot, ahonnan le lehet esni?
 
