@@ -11,11 +11,15 @@
 
 [Kidolgozni. Részletek itt.](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A1sz%C3%A1s-k%C3%A9pzetts%C3%A9g)
 
+<br />
+
 ---
 ## Lopakodás/rejtőzés képzettség
 
 - [Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
 - [utána szituációkat rá](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.szituaciok#lopakod%C3%A1srejt%C5%91z%C3%A9s-vs-%C3%A9szlel%C3%A9s)
+
+<br />
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
@@ -29,10 +33,14 @@ Maradék hiányzó részeket kidolgozni.
 
 Kidolgozni a nyitott problémás fortélyokat.
 
+<br />
+
 ---
 ## Fortélyok kapcsolatai
 
 "Kapcsolódó fortély" mezők kitöltése minden fortélynál. Beírni mindegyiket, amelyik bármilyen formában kapcsolatban van vele.
+
+<br />
 
 ---
 ---
