@@ -7,8 +7,9 @@ Kidolgozni őket.
 ---
 ## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
 
-`1.` Biztos tudás, követelmények: maradék TODO elemek kidolgozása\
-`2.` Próbák: maradék TODO elemek kidolgozása
+Mászókampók: ⭕?????
+
+Ez adjon pluszt, vagy legyen követelmény a durvább próbákhoz? Ha pluszt ad, az borítja a próbák „behangolt” értékeit.
 
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
