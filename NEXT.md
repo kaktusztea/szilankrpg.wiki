@@ -22,16 +22,16 @@
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+## [Általános fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md)
 
-Maradék hiányzó részeket kidolgozni.
+Kidolgozni a nyitott problémás fortélyokat.
 
 <br />
 
 ---
-## [Általános fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md)
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
-Kidolgozni a nyitott problémás fortélyokat.
+Maradék hiányzó részeket kidolgozni.
 
 <br />
 
