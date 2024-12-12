@@ -10,25 +10,6 @@ Kidolgozni őket.
 `1.` Biztos tudás, követelmények: maradék TODO elemek kidolgozása\
 `2.` Próbák: maradék TODO elemek kidolgozása
 
-### Leesés szituáció: Akrobatika próba
-
-Hogy legyen a Nehézség megállapítva? Konstans tolja ki a magasságot, ahonnan le lehet esni...?
-
----
-## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
-
-Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
-
-A Szabad Hátterek kiváltják. Vagy ha nem is, a két alrendszer átlapolódik, túlbonyolítja a játékmenetet. Nem tudni, mikor melyiket kéne használni.
-
----
-
-## Képzettségpróba
-
-Számítson, hogy mennyivel lett meg?
-
-Számítson, ha biztos tudásból van meg?
-
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
@@ -45,6 +26,20 @@ Számítson, ha biztos tudásból van meg?
 - Próbák
 - Célszámot módosító körülmények
 - Szituáció: kidolgozni a "Lopakodás vs Észlelés" szitut körülmény módosítókkal. Egy példa is jó lenne bele.
+
+---
+## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
+
+Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
+
+A Szabad Hátterek kiváltják. Vagy ha nem is, a két alrendszer átlapolódik, túlbonyolítja a játékmenetet. Nem tudni, mikor melyiket kéne használni.
+
+---
+## Képzettségpróba
+
+Számítson, hogy mennyivel lett meg?
+
+Számítson, ha biztos tudásból van meg?
 
 ---
 ## Egyensúlyozás, kötéltánc
