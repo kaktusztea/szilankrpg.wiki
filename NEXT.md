@@ -29,16 +29,16 @@ Kidolgozni a nyitott problémás fortélyokat.
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+## Fortélyok kapcsolatai
 
-Maradék hiányzó részeket kidolgozni.
+"Kapcsolódó fortély" mezők kitöltése minden fortélynál. Beírni mindegyiket, amelyik bármilyen formában kapcsolatban van vele.
 
 <br />
 
 ---
-## Fortélyok kapcsolatai
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
-"Kapcsolódó fortély" mezők kitöltése minden fortélynál. Beírni mindegyiket, amelyik bármilyen formában kapcsolatban van vele.
+Maradék hiányzó részeket kidolgozni.
 
 <br />
 
