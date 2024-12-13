@@ -17,9 +17,9 @@ Csak fele MP-t kapnak. Oka: a JK parti végigtolja a kalandot, használja a pont
 <br />
 
 ---
-## Képzettség és Tulajdonság próbák, ellenpróbák
+## Képzettség vs Tulajdonság próbák, ellenpróbák
 
-Hogy kezeljük az ilyen helyzeteket?
+Hogy kezeljük az ilyen helyzeteket? Van egyáltalán ilyen?
 
 <br />
 
