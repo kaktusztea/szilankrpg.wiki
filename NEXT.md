@@ -15,13 +15,6 @@
 <br />
 
 ---
-## [Általános fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md)
-
-Kidolgozni a nyitott problémás fortélyokat.
-
-<br />
-
----
 ## Fortélyok kapcsolatai
 
 "Kapcsolódó fortély" mezők kitöltése minden fortélynál. Beírni mindegyiket, amelyik bármilyen formában kapcsolatban van vele.
