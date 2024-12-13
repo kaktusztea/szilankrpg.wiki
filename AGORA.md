@@ -1,5 +1,18 @@
 # Agóra - átbeszélendők személyesen
 
+
+---
+## [Általános fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md)
+
+A maradék nyitottat véglegesíteni.
+
+- [Fejlett szaglás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/fejlett_szaglas.md)
+- [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md)
+- [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md)
+- [Történelemismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tortenelemismeret.md)
+
+<br />
+
 ---
 ## Összetett képzettség ellenpróba
 
