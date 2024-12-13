@@ -11,6 +11,8 @@
 
 "Kapcsolódó fortély" mezők kitöltése minden fortélynál. Beírni mindegyiket, amelyik bármilyen formában kapcsolatban van vele.
 
+Következő: Hamisítás
+
 <br />
 
 ---
