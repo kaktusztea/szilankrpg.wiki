@@ -7,9 +7,7 @@ Kidolgozni őket.
 ---
 ## [Mászás képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md) 
 
-- Meglevő biztos tudás ellenőrzése, frissítése
-- Meglevő Próbák ellenőrzése, frissítése
-- Mászókampók: Ez adjon pluszt, vagy legyen követelmény a durvább próbákhoz? Ha pluszt ad, az borítja a próbák „behangolt” értékeit.
+Mászókampók: Ez adjon pluszt, vagy legyen követelmény a durvább próbákhoz? Ha pluszt ad, az borítja a próbák „behangolt” értékeit.
 
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
