@@ -39,13 +39,6 @@ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 <br />
 
 ---
-## [Kaszabolás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kaszabolas.md)
-
-Kaland tapasztalat: Nagyon táp!🔴
-
-<br />
-
----
 ## [Harci láz](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára.
