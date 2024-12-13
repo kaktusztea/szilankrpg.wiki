@@ -7,11 +7,6 @@
 <br />
 
 ---
-## Leírást aktualizálni a Szabad Fortélyos kiterjesztésekhez
-
-[link](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md#szoci%C3%A1lis-fort%C3%A9lyok)
-
----
 ## Mászás képzettség
 
 [Kidolgozni. Részletek itt.](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#m%C3%A1sz%C3%A1s-k%C3%A9pzetts%C3%A9g)
