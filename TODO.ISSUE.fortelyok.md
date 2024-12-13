@@ -1,12 +1,5 @@
 # Fortélyok TODO
 
-## [Tiszta fej](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tiszta_fej.md)
-
-Ellenpróba kérdéseket kivasalni.
-
-<br />
-
----
 ## Állatcsoport Szabad Fortélyok
 
 Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
