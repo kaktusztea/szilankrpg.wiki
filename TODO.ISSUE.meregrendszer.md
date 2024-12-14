@@ -46,3 +46,8 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 ## [Hatás súlyossága](https://github.com/kaktusztea/km100/blob/master/md/141_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 Jók az értékek a táblázatban?
+
+---
+## Több példaméreg készítése
+
+Meríteni a fenti külső oldalról is.
