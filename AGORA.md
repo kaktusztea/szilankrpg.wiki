@@ -27,6 +27,12 @@ Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
 
 Csak fele MP-t kapnak. Oka: a JK parti végigtolja a kalandot, használja a pontokat, az ellenfelek mindig fullon várják őket.
 
+MODELL-A: fele annyi MP-t kapjanak, mint amennyi járna nekik szabály szerint
+
+MODELL-B: fixen `2 MP`-t kapjanak
+
+MODELL-C: ne kapjanak egyáltalán
+
 <br />
 
 ---
