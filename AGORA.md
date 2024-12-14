@@ -25,13 +25,21 @@ Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
 ---
 ## NJK Manőver Pont
 
-Csak fele MP-t kapnak. Oka: a JK parti végigtolja a kalandot, használja a pontokat, az ellenfelek mindig fullon várják őket.
+A JK parti a kaland során folyamatosan használja pontjait, az ellenfelek mindig fullon várják őket.
+
+Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról indul - ez igazságtalan.
+
+
 
 MODELL-A: fele annyi MP-t kapjanak, mint amennyi járna nekik szabály szerint
 
 MODELL-B: fixen `2 MP`-t kapjanak
 
-MODELL-C: ne kapjanak egyáltalán
+MODELL-C: mindig `0-2` között legyen?
+
+MODELL-D: ne kapjanak egyáltalán
+
+MODELL-E: kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
 
 <br />
 
@@ -122,19 +130,6 @@ Miket?
 A Szabad Fortélyokkal lehet h már túl komplex lenne a helyzet.
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
-
-<br />
-
----
-## NJK Manőver Pontja
-
-A JK a kaland során folyamatosan használja pontjait.
-
-Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról indul - ez igazságtalan.
-
-Esetleg az ellenfelek MP-je mindig `0-2` között legyen?
-
-Alternatíva: NJK kapjon konstans `+1` bónuszt, DE NE legyen Manőver Pontja.
 
 <br />
 
