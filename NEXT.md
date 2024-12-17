@@ -7,6 +7,12 @@
 <br />
 
 ---
+## Szabotőr: ezt átnézni, felülvizsgálni
+
+"Ha egy csapdát akarsz hatástalanítani, vagy mechanikus szerkezetet tönkretenni, akkor Kvantikum képzettségpróbát dobsz, aminek Mechanika követelménye van. Ekkor a Szabotőr fortély megléte esetén erre a dobásra Mechanika fokonként +3 bónuszt kapsz."
+
+
+---
 ## Lopakodás/rejtőzés képzettség
 
 - [Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
