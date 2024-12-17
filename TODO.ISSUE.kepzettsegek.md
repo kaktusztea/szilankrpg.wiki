@@ -23,6 +23,33 @@ Kidolgozni őket.
 - Szituáció: kidolgozni a "Lopakodás vs Észlelés" szitut körülmény módosítókkal. Egy példa is jó lenne bele.
   - Aktív/Passzív észlelés!
 
+### Módosítók
+
+Kérdés: hallás ÉS látás is részt vesz -e a próbában
+
+- Hallás
+  - Alapeset: nem zajos ruha, gyenge alapzaj (pl. tücsök cirip, fáklya ropogás)
+  - Felszerelés:
+    - `+6`: csörgő ruha, fémpáncél
+    - `+3`: nyikorgós ruha
+  - Környezeti zajok
+    - `+3`: süket csend
+    - `-3`: közepesen zajos környezet (nyugisabb piac)
+    - `-6`: hangzavar (üvöltő dervisek, kofák)
+
+- Látás
+  - alapeset: átlagos nappali fény, mozgás a periférián, 10 méterre
+  - Lopakodó helyzete
+    - lopakodó direkt a látótérben: `+6`
+    - mozgás a látótéren kívül: `-6`
+  - Távolság
+    - Alapeset: `10-15` méterre
+    - `1 - 5 méter`: `+6`
+    - `6 - 9 méter`: `+3`
+    - `6 - 9 méter`: `+3`
+    - `16 - 20 méter`: `-3`
+    - `20 - 30 méter`: `-6`
+
 ---
 ## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
 
