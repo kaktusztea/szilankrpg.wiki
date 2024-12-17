@@ -28,7 +28,7 @@ Kidolgozni őket.
 Kérdés: hallás ÉS látás is részt vesz -e a próbában
 
 - Hallás
-  - Alapeset: nem zajos ruha, gyenge alapzaj (pl. tücsök cirip, fáklya ropogás)
+  - Alapeset: nem zajos ruha, gyenge alapzaj (pl. tücsök cirip, fáklya ropogás, erdő hangjai; város halk moraja, szomszédok neszezése)
   - Felszerelés:
     - `+6`: csörgő ruha, fémpáncél
     - `+3`: nyikorgós ruha
