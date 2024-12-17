@@ -50,6 +50,33 @@ Kérdés: hallás ÉS látás is részt vesz -e a próbában
     - `16 - 20 méter`: `-3`
     - `20 - 30 méter`: `-6`
 
+### Biztos tudás, követelmények
+
+| Képzettség szint | Biztos tudás, Speciális <br /><sub>(tanulható fortély, különleges  képesség)</sub> | Követelmény |
+| :--------------- | :--------------------------------------------------------------------------------- | :---------: |
+| Novícius (3)     | ⭕xyz <br /> **Példa**: x                                                           |             |
+| Kismester (6)    | ⭕xyz <br /> **Példa**: x                                                           |             |
+| Mester (9)       | ⭕xyz <br /> **Példa**: x                                                           |             |
+| Nagymester (12)  | ⭕xyz <br /> **Példa**: x                                                           |             |
+| Élő legenda (15) | ⭕xyz <br /> **Példa**: x                                                           |             |
+
+<br />
+
+### Próbák
+
+**Alapeset**: kőpadló, nem zajos ruha, félhomály (közepes fáklyafény), gyenge alapzaj (pl. tücsök cirip, fáklya ropogás)
+
+| Célszám | Példa  |
+| :----------- | :----------- |
+| Könnyű       (6)  | ⭕ |
+| Átlagos      (9)  | ⭕ |
+| Nehéz        (12) | ⭕ |
+| Nagyon nehéz (15) | ⭕ |
+| Rendkívül nehéz (18) | ⭕ |
+| Emberfeletti (21) | ⭕ |
+
+
+
 ---
 ## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
 
