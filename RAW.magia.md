@@ -74,8 +74,13 @@ Metamágia, vagy Időmágia legyen?
 ---
 ## Mágikus fáradás
 
-A mágikus fáradás megjelenhetne KT (Kábulat Pont) „begyűjtésével”
+### MODELL-A
 
+Írogatjuk minden varázslásnál h mekkora erősséget lőttem el. Összeadjuk egy jelenet alatt. Ha elér egy thresholdot, valami fáradás hatás.
+
+### MODELL-B
+
+A mágikus fáradás megjelenhetne KT (Kábulat Pont) „begyűjtésével”.\
 Varázslatra jellemző testi tünetek (pl. tűzvihartól nagy fáradás, test kiszáradás, stb) (ez nem biztos, hogy kell...)
 
 
