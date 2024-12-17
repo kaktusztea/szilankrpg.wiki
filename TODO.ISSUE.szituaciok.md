@@ -10,6 +10,12 @@ Kidolgozás után írni ellenpróbás szituációkat.
 <br />
 
 ---
+## [Álcázás/álruha](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md) vs. Észlelés VAGY Emberismeret??
+
+- Álcázás/álruha véglegesítése
+- Szituációk kidolgozása
+
+---
 ## Varázslás és mágiaellenállás
 
 Leírni.
