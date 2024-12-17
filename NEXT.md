@@ -9,7 +9,7 @@
 ---
 ## [Szabotőr](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szabotor.md): ezt átnézni, felülvizsgálni
 
-"Ha egy csapdát akarsz hatástalanítani, vagy mechanikus szerkezetet tönkretenni, akkor Kvantikum képzettségpróbát dobsz, aminek Mechanika követelménye van. Ekkor a Szabotőr fortély megléte esetén erre a dobásra Mechanika fokonként +3 bónuszt kapsz."
+"Ha egy csapdát akarsz hatástalanítani, vagy mechanikus szerkezetet tönkretenni, akkor Kvantikum képzettségpróbát dobsz, aminek Mechanika követelménye van. Ekkor a Szabotőr fortély megléte esetén erre a dobásra Mechanika fokonként `+3` bónuszt kapsz."
 
 <br />
 
