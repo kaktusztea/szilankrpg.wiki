@@ -112,6 +112,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok/Szabad Hátterek táp-kategóriái](ADR.fortelyok.tap.kategoriai)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
+- [Játékstílus](ADR.jatekstilus)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Pap: Domvik Pap](ADR.domvik.pap)
