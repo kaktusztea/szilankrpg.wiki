@@ -7,15 +7,6 @@
 <br />
 
 ---
-## Fortélyok kapcsolatai
-
-"Kapcsolódó fortély" mezők kitöltése minden fortélynál. Beírni mindegyiket, amelyik bármilyen formában kapcsolatban van vele.
-
-Következő: Kultúrkör kell már **csak**.
-
-<br />
-
----
 ## Lopakodás/rejtőzés képzettség
 
 - [Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
