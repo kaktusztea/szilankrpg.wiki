@@ -21,6 +21,7 @@ Kidolgozni őket.
 - Próbák
 - Célszámot módosító körülmények
 - Szituáció: kidolgozni a "Lopakodás vs Észlelés" szitut körülmény módosítókkal. Egy példa is jó lenne bele.
+  - Aktív/Passzív észlelés!
 
 ---
 ## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
