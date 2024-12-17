@@ -76,6 +76,8 @@ Kérdés: hallás ÉS látás is részt vesz -e a próbában
 | Emberfeletti (21) | ⭕ |
 
 
+<br />
+<br />
 
 ---
 ## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
