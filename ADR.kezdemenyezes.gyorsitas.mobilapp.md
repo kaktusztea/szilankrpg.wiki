@@ -1,4 +1,4 @@
-## Kezdeményezés hangolása/gyorsítása
+## Kezdeményezés hangolása/gyorsítása mobilapp
 
 Ami sok időt visz el a játék során:
 - KÉ dobások utáni sorbarendezés, megjegyzeni/lejegyezni, ki ki után jön.
