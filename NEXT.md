@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Akció db és Fegyver Sebesség kapcsolata
-
-Legyen leírva az [Akció fogalma](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md) oldalán?
-
-<br />
-
----
 ## [Esés magasból](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/eses_magasbol.md)
 
 A módosítók a méter értéket csökkentsék inkább?
