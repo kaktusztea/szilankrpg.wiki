@@ -7,6 +7,20 @@
 <br />
 
 ---
+## [Esés magasból](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/eses_magasbol.md)
+
+A módosítók a méter értéket csökkentsék inkább?
+
+- `5 méterről` hóba: `-3 m = 2m, tehát 3 (alap) +(2x2) = 7`
+- `3+ 5x5 = 28` helyett
+
+Esés Akrobatika dobás
+- Ha megdobja, akkor `0` sérülés??
+- Ha nem, akkor max sérülés???
+
+<br />
+
+---
 ## Lopakodás/rejtőzés képzettség
 
 - [Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
