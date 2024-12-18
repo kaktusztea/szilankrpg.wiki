@@ -20,7 +20,7 @@ Ami sok időt visz el a játék során:
 
 ---
 ---
-### MODELL-B: Mobilapp
+### MODELL-B: Kezdeményezés mobilapp
 
 3 db view + Settings képernyő, oldalt swipe-pal lehet váltani
 
