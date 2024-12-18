@@ -7,6 +7,13 @@
 <br />
 
 ---
+## [Hidegvér](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hidegver.md)
+
+"Kapcsolódik" szekció, mint a [Tiszta fejnél](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tiszta_fej.md)???
+
+<br />
+
+---
 ## [Esés magasból](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/eses_magasbol.md)
 
 A módosítók a méter értéket csökkentsék inkább?
