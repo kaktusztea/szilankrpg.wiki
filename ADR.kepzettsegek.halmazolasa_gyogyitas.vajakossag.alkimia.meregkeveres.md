@@ -4,6 +4,10 @@ Ezeket osztottuk szét a képzettségek között. DONE ✅
 
 Ez egy munkadokumentum volt.
 
+❗Már módosult❗\
+❗Tehát nincs Gyógyítás fortély például❗\
+⭕TODO: Aktualizálni?⭕
+
 Alább "Pszeudo" kategóriák találhatóak, amelyek egy kaland során JK/NJK számára előkerülhetnek. Ezek halmazokba rendezését, kapcsolatát, függőségét is állapítsuk meg és ha ez megvan, akkor lehet a **képzettség/fortély/háttér** rendszerbe illeszteni őket.
 - gyógyítás kézrátétellel
 - gyógyhatású keverékek előállítása
