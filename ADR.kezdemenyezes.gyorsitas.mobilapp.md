@@ -26,29 +26,29 @@ Ami sok időt visz el a játék során:
 
 <br />
 
-#### 1. JK Karakter view
+#### `1.` JK Karakter view
 
-1.1 Névlista
+`1.1` Névlista
 Az aktuálisan használ KÉ látszik a zárójelben.
 
-- Miki  (KÉ: 25)     "-" / "+" gombok. Módosítót vesznek el / adnak hozzá   ; ceruza ikon (szerkesztő mód)
-- Márk  (KÉ: 28)   "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
-- Freevo (KÉ: 21)  "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
+- Miki  (KÉ: 25)     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá egyenként   ; ceruza ikon (szerkesztő mód)
+- Márk  (KÉ: 28)   "
+- Freevo (KÉ: 21)  "
 
-1.2 Karakter szerkesztés
+`1.2` Karakter szerkesztés
 ((Ha rányomsz egy név mellett a ceruza ikonra az 1.1 view-ban.))
 
-Bónusz: `+3`     "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
-- Pusztakezes KÉ: 30   | legyen aktív| gomb   ; törlés gomb
-- Varázslás KÉ: 25        |AKTÍV| label              ; törlés gomb
-- Hosszúkard KÉ: 38    | legyen aktív| gomb   ; törlés gomb
-- Buzogány KÉ:36      | legyen aktív| gomb     ; törlés gomb
-- "Új fegyver gomb"
+Bónusz: `+3`     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
+- Pusztakezes `KÉ: 30`    `"legyen aktív"` gomb   ; `törlés` gomb
+- Varázslás KÉ: 25        `AKTÍV` label           ; `törlés` gomb
+- Hosszúkard KÉ: 38     `"legyen aktív"` gomb   ; `törlés` gomb
+- Buzogány KÉ:36       `"legyen aktív"` gomb   ; `törlés` gomb
+- `"Új fegyver"` gomb
 
 <br />
 
 ---
-#### 2. NJK karakter view
+#### `2.` NJK karakter view
 
 Ua. minden a JK view.
 
@@ -60,17 +60,17 @@ Ua. minden a JK view.
 <br />
 
 ---
-#### 3. Game view
+#### `3.` Game view
 
-"Kezdeményezés" gomb
+`"Kezdeményezés"` gomb
 - megcsinálja a sorsolást és előállítja a listát.
 - "long press": újradobja az adott kört, nem ugrik a "körszámláló" és nem törlődik az előző dobás (pop-up kérdéssel)
 
-1. NJK-béla (45)    (pallos)              `[ ]` - be lehet jelölni, hogy megvolt a támadás
-2. JK Miki  (43)   (Hosszúkard)        `[ ]`
-3. JK Freevo (37) (varázslás)          `[ ]`
+`1.` NJK-béla (`45`)    (pallos)         `[ ]` - be lehet jelölni, hogy megvolt a támadás
+`2.` JK Miki  (`43`)   (Hosszúkard)      `[ ]`
+3. JK Freevo (`37`) (varázslás)          `[ ]`
 
-"History" gomb (előző körök kezdeményezéseit meg lehet nézni)
+`"History"` gomb (előző körök kezdeményezéseit meg lehet nézni)
 
 <br />
 
@@ -78,9 +78,8 @@ Ua. minden a JK view.
 #### 4. Settings menü
 
 - Kockatípus beállítása: `k10`, `k6`, `2k10`, "világos k10, sötét k10`
-- export all to json
-- import all from json
-
+- `export all to json` gomb
+- `import all from json` gomb
 
 <br />
 
