@@ -119,7 +119,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
-- [Kezdeményezés hangolása, gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
+- 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [Mágia modellek](ADR.magia.modellek)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [Pszí integrálása](ADR.pszi)
