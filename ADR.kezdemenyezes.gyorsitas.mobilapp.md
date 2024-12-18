@@ -31,18 +31,18 @@ Ami sok időt visz el a játék során:
 `1.1` Névlista
 Az aktuálisan használ KÉ látszik a zárójelben.
 
-- Miki  (KÉ: 25)     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá egyenként   ; ceruza ikon (szerkesztő mód)
-- Márk  (KÉ: 28)   "
-- Freevo (KÉ: 21)  "
+- Miki  (`KÉ: 25`)     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá egyenként   ; ceruza ikon (szerkesztő mód)
+- Márk  (`KÉ: 28`)   "
+- Freevo (`KÉ: 21`)  "
 
 `1.2` Karakter szerkesztés
 ((Ha rányomsz egy név mellett a ceruza ikonra az 1.1 view-ban.))
 
 Bónusz: `+3`     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
 - Pusztakezes `KÉ: 30`    `"legyen aktív"` gomb   ; `törlés` gomb
-- Varázslás KÉ: 25        `AKTÍV` label           ; `törlés` gomb
-- Hosszúkard KÉ: 38     `"legyen aktív"` gomb   ; `törlés` gomb
-- Buzogány KÉ:36       `"legyen aktív"` gomb   ; `törlés` gomb
+- Varázslás `KÉ: 25`        `AKTÍV` label           ; `törlés` gomb
+- Hosszúkard `KÉ: 38`     `"legyen aktív"` gomb   ; `törlés` gomb
+- Buzogány `KÉ:36`       `"legyen aktív"` gomb   ; `törlés` gomb
 - `"Új fegyver"` gomb
 
 <br />
