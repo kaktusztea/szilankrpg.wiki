@@ -26,7 +26,6 @@ Ami sok időt visz el a játék során:
 
 <br />
 
----
 #### 1. JK Karakter view
 
 1.1 Névlista
