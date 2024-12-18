@@ -50,7 +50,7 @@ Bónusz: `+3`     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
 ---
 #### `2.` NJK karakter view
 
-Ua. minden a JK view.
+Ua. minden, mint a JK view.
 
 - Tetves   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
 - Rühes   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
