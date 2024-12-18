@@ -7,13 +7,6 @@
 <br />
 
 ---
-## [Hidegvér](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hidegver.md)
-
-"Kapcsolódik" szekció, mint a [Tiszta fejnél](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tiszta_fej.md)???
-
-<br />
-
----
 ## Akció db és Fegyver Sebesség kapcsolata
 
 Legyen leírva az [Akció fogalma](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md) oldalán?
