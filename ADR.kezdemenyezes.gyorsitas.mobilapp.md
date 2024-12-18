@@ -80,3 +80,32 @@ Ua. minden a JK view.
 - Kockatípus beállítása: `k10`, `k6`, `2k10`, "világos k10, sötét k10`
 - export all to json
 - import all from json
+
+
+<br />
+
+
+---
+#### Database
+
+```
+## table: character
+id: int
+name: string
+type: 1(jk), 2(nj)
+fegyverek: list
+[
+ {'id': int,    (fk: fegyverek)
+  'KÉ': int     (végső, teljes KÉ ezzel a fegyverrel. Kézzel írjuk be)
+ },
+ {'id': int,
+  'KÉ': int
+ }
+ ...
+]
+
+## table: fegyverek
+id: int
+name: string
+
+```
