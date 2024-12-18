@@ -1,0 +1,82 @@
+## Kezdeményezés hangolása/gyorsítása
+
+Ami sok időt visz el a játék során:
+- KÉ dobások utáni sorbarendezés, megjegyzeni/lejegyezni, ki ki után jön.
+- Jól jelölni az NJK-kat. Ha sok van, nehéz megállapítani, melyik melyik.
+
+<br />
+
+### MODELL-A
+- 1 sor magas, sok oszlopos táblázat:
+
+15 16 17 18 19 20 21 22 23 24 25
+□  □  □
+
+
+- Beírkálni a JK nevek kezdőbetűit
+- Beírkálni az NJK kezdőbetűket: N1, N2
+
+<br />
+
+---
+---
+### MODELL-B: Mobilapp
+
+3 db view + Settings képernyő, oldalt swipe-pal lehet váltani
+
+<br />
+
+---
+#### 1. JK Karakter view
+
+1.1 Névlista
+Az aktuálisan használ KÉ látszik a zárójelben.
+
+- Miki  (KÉ: 25)     "-" / "+" gombok. Módosítót vesznek el / adnak hozzá   ; ceruza ikon (szerkesztő mód)
+- Márk  (KÉ: 28)   "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
+- Freevo (KÉ: 21)  "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
+
+1.2 Karakter szerkesztés
+((Ha rányomsz egy név mellett a ceruza ikonra az 1.1 view-ban.))
+
+Bónusz: `+3`     "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
+- Pusztakezes KÉ: 30   | legyen aktív| gomb   ; törlés gomb
+- Varázslás KÉ: 25        |AKTÍV| label              ; törlés gomb
+- Hosszúkard KÉ: 38    | legyen aktív| gomb   ; törlés gomb
+- Buzogány KÉ:36      | legyen aktív| gomb     ; törlés gomb
+- "Új fegyver gomb"
+
+<br />
+
+---
+#### 2. NJK karakter view
+
+Ua. minden a JK view.
+
+- Tetves   "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
+- Rühes   "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
+- ...
+
+
+<br />
+
+---
+#### 3. Game view
+
+"Kezdeményezés" gomb
+- megcsinálja a sorsolást és előállítja a listát.
+- "long press": újradobja az adott kört, nem ugrik a "körszámláló" és nem törlődik az előző dobás (pop-up kérdéssel)
+
+1. NJK-béla (45)    (pallos)              `[ ]` - be lehet jelölni, hogy megvolt a támadás
+2. JK Miki  (43)   (Hosszúkard)        `[ ]`
+3. JK Freevo (37) (varázslás)          `[ ]`
+
+"History" gomb (előző körök kezdeményezéseit meg lehet nézni)
+
+<br />
+
+---
+#### 4. Settings menü
+
+- export all to json
+- import all from json
