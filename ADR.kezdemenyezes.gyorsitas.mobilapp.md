@@ -55,7 +55,7 @@ Ua. minden, mint a JK view.
 - Tetves   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá ; ceruza ikon (szerkesztő mód) ; `[ ]` résztvevő flag (résztvesz -e a harcban ON/OFF)
 - Rühes   "
 - ...
-
+- `Globál NJK KÉ`  `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá **mindegyik** NJK-hoz
 
 <br />
 
