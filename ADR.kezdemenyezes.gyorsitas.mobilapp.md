@@ -31,7 +31,7 @@ Ami sok időt visz el a játék során:
 `1.1` Névlista
 Az aktuálisan használ KÉ látszik a zárójelben.
 
-- Miki  (`KÉ: 25`)     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá egyenként   ; ceruza ikon (szerkesztő mód)
+- Miki  (`KÉ: 25`)     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá egyenként   ; ceruza ikon (szerkesztő mód) ; `[ ]` résztvevő flag (résztvesz -e a harcban ON/OFF)
 - Márk  (`KÉ: 28`)   "
 - Freevo (`KÉ: 21`)  "
 
@@ -52,8 +52,8 @@ Bónusz: `+3`     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
 
 Ua. minden, mint a JK view.
 
-- Tetves   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
-- Rühes   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
+- Tetves   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá ; ceruza ikon (szerkesztő mód) ; `[ ]` résztvevő flag (résztvesz -e a harcban ON/OFF)
+- Rühes   "
 - ...
 
 
