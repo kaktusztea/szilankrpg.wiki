@@ -77,5 +77,6 @@ Ua. minden a JK view.
 ---
 #### 4. Settings menü
 
+- Kockatípus beállítása: `k10`, `k6`, `2k10`, "világos k10, sötét k10`
 - export all to json
 - import all from json
