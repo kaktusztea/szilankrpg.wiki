@@ -52,8 +52,8 @@ Bónusz: `+3`     `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
 
 Ua. minden a JK view.
 
-- Tetves   "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
-- Rühes   "-" / "+" gombok. Módosítót vesznek el / adnak hozzá
+- Tetves   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
+- Rühes   `"-" / "+"` gombok. Módosítót vesznek el / adnak hozzá
 - ...
 
 
