@@ -46,7 +46,7 @@ Kérdés: hallás ÉS látás is részt vesz -e a próbában
     - Alapeset: `10-15` méterre
     - `1 - 5 méter`: `+6`
     - `6 - 9 méter`: `+3`
-    - `6 - 9 méter`: `+3`
+    - `10 - 15 méter`: `+0`
     - `16 - 20 méter`: `-3`
     - `20 - 30 méter`: `-6`
 
