@@ -27,54 +27,6 @@ Kidolgozni őket.
 
 Kérdés: hallás ÉS látás is részt vesz -e a próbában
 
-- Hallás
-  - Alapeset: nem zajos ruha, gyenge alapzaj (pl. tücsök cirip, fáklya ropogás, erdő hangjai; város halk moraja, szomszédok neszezése)
-  - Felszerelés:
-    - `+6`: csörgő ruha, fémpáncél
-    - `+3`: nyikorgós ruha
-  - Környezeti zajok
-    - `+3`: süket csend
-    - `-3`: közepesen zajos környezet (nyugisabb piac)
-    - `-6`: hangzavar (üvöltő dervisek, kofák)
-
-- Látás
-  - alapeset: átlagos nappali fény, mozgás a periférián, 10 méterre
-  - Lopakodó helyzete
-    - lopakodó direkt a látótérben: `+6`
-    - mozgás a látótéren kívül: `-6`
-  - Távolság
-    - Alapeset: `10-15` méterre
-    - `1 - 5 méter`: `+6`
-    - `6 - 9 méter`: `+3`
-    - `10 - 15 méter`: `+0`
-    - `16 - 20 méter`: `-3`
-    - `20 - 30 méter`: `-6`
-
-### Biztos tudás, követelmények
-
-| Képzettség szint | Biztos tudás, Speciális <br /><sub>(tanulható fortély, különleges  képesség)</sub> | Követelmény |
-| :--------------- | :--------------------------------------------------------------------------------- | :---------: |
-| Novícius (3)     | ⭕xyz <br /> **Példa**: x                                                           |             |
-| Kismester (6)    | ⭕xyz <br /> **Példa**: x                                                           |             |
-| Mester (9)       | ⭕xyz <br /> **Példa**: x                                                           |             |
-| Nagymester (12)  | ⭕xyz <br /> **Példa**: x                                                           |             |
-| Élő legenda (15) | ⭕xyz <br /> **Példa**: x                                                           |             |
-
-<br />
-
-### Próbák
-
-Ennek a képzettségnek a próbadobásai jellemzően ellepróbák.
-
-| Célszám | Példa  |
-| :----------- | :----------- |
-| Könnyű       (6)  | ⭕ |
-| Átlagos      (9)  | Piacon gyorsan kiszúrni a jó rejtekhelyet |
-| Nehéz        (12) | Egy kihalt köztéren jó rejtekhelyet találni |
-| Nagyon nehéz (15) | ⭕ |
-| Rendkívül nehéz (18) | ⭕ |
-| Emberfeletti (21) | ⭕ |
-
 
 <br />
 <br />
