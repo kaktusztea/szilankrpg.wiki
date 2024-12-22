@@ -16,10 +16,6 @@ Kidolgozni őket.
 - Szituáció: kidolgozni a "Lopakodás vs Észlelés" szitut körülmény módosítókkal. Egy példa is jó lenne bele.
   - Aktív/Passzív észlelés!
 
-### Módosítók
-
-Kérdés: hallás ÉS látás is részt vesz -e a próbában
-
 <br />
 <br />
 
