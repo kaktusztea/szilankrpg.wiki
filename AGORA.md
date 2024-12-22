@@ -106,6 +106,7 @@ Jó -e így.
 
 - [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
+<br />
 
 ---
 ## HM mértéke
