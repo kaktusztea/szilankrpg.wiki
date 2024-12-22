@@ -16,7 +16,7 @@
 ---
 ## 065_04: ketkezes harc
 
-Táblázatot sima md-be?
+"Általános szabályok a kétkezes harcra" bekezdés: szétbontani, újraformázni
 
 <br />
 
