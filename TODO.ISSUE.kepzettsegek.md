@@ -27,7 +27,6 @@ Kidolgozni őket.
 
 Kérdés: hallás ÉS látás is részt vesz -e a próbában
 
-
 <br />
 <br />
 
@@ -38,12 +37,16 @@ Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
 
 A Szabad Hátterek kiváltják. Vagy ha nem is, a két alrendszer átlapolódik, túlbonyolítja a játékmenetet. Nem tudni, mikor melyiket kéne használni.
 
+<br />
+
 ---
 ## Képzettségpróba
 
 Számítson, hogy mennyivel lett meg?
 
 Számítson, ha biztos tudásból van meg?
+
+<br />
 
 ---
 ## Egyensúlyozás, kötéltánc
@@ -52,15 +55,21 @@ Számítson, ha biztos tudásból van meg?
 - Mászás képzettségpróba?
 - Akrobatika besegít?
 
+<br />
+
 ---
 ##  Képzettség szint bónuszok fixen
 
 `9, 12, 15` szinteken jöjjenek. Beírni. 
 
+<br />
+
 ---
 ## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
 
 [Link](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
+
+<br />
 
 ---
 
@@ -68,6 +77,7 @@ Számítson, ha biztos tudásból van meg?
 
 [Márk játszótere itt](STUDY.osi.nyelv.ismerete)
 
+<br />
 
 ---
 ## Nyelvismeretekre nincs felső korlát
@@ -76,8 +86,9 @@ Már 1. szinten is fel lehet venni őket bármilyen szinten. Beírni.
 
 De utána nem lehet 0-ról többet kinöveszteni. Max 1 Udvari / Szint? De akkor 1. szinten mindenki beir, amennyit akar. Max: (1+Intelligencia)??
 
----
+<br />
 
+---
 ## Kocsihajtás
 
 Jelenleg 2 fokú fortély. Legyen inkább képzettség?
