@@ -7,7 +7,6 @@ Kidolgozni őket.
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
-- Készületlenség eléréséhez mi kell? Módosítók?
 - Biztos tudás, követelmények
 - Próbák
 
