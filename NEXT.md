@@ -15,6 +15,13 @@
 <br />
 
 ---
+## Táp-kategóriákba rangsorolás
+
+Fortélyok
+
+<br />
+
+---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
