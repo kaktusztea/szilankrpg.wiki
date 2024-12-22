@@ -14,6 +14,48 @@ Kidolgozni őket.
 - Próbák
 
 <br />
+
+---
+---
+## Értékbecslés
+
+- Minél ritkább egy tárgy annál nehezebb.
+- Híres ereklyék ismerete is benne van
+- Dobható vagy biztos tudás?
+
+### Próbák
+
+#### Könnyű (6)
+
+Értékbecslés könnyű tárgyaknál, mint például egyszerű ékszerek.
+
+#### Átlagos (9)
+
+Értékbecslés átlagos tárgyaknál, mint például festmények.
+
+#### Nehéz (12)
+
+Értékbecslés nehéz tárgyaknál, mint például antik fegyverek.
+
+#### Nagyon nehéz (15)
+
+Értékbecslés nagyon nehéz tárgyaknál, mint például ritka szobrok.
+
+#### Rendkívül nehéz (18)
+
+Értékbecslés rendkívül nehéz tárgyaknál, mint például híres műalkotások.
+
+#### Emberfeletti (21)
+
+Értékbecslés emberfeletti tárgyaknál, mint például legendás relikviák.
+
+<br />
+
+### Célszámot módosító körülmények
+
+- Tárgy komplexitása
+- Tárgy ritkasága
+
 <br />
 
 ---
