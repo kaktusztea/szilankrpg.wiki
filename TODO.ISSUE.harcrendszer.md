@@ -36,15 +36,6 @@ Ilyenek lehetnének:
 <br />
 
 ---
-## Támadás erőből nem éri meg
-
-A többszörös túlütés van olyan jó.
-
-Beta megoldás: helyette legyen ez alapból egy harci taktika ("Támadás erőből") és lehessen fortéllyal rátápolni (??)
-
-<br />
-
----
 ## Közrefogás
 
 - Kidolgozni
