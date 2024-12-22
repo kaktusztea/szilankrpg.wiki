@@ -16,7 +16,9 @@
 ---
 ## 065_04: ketkezes harc
 
-"Általános szabályok a kétkezes harcra" bekezdés: szétbontani, újraformázni
+- ez és a "Kétkezes harc" fortély duplikátum!! Enyhén szétcsúszott tartalommal
+  - egybevonni, 1-et megtartani, linkelni köztük
+- "Általános szabályok a kétkezes harcra" bekezdés: szétbontani, újraformázni
 
 <br />
 
