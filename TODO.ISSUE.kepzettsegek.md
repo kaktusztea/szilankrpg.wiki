@@ -12,8 +12,6 @@ Kidolgozni őket.
   - Készületlenség eléréséhez?
 - Biztos tudás, követelmények
 - Próbák
-- Szituáció: kidolgozni a "Lopakodás vs Észlelés" szitut körülmény módosítókkal. Egy példa is jó lenne bele.
-  - Aktív/Passzív észlelés!
 
 <br />
 <br />
