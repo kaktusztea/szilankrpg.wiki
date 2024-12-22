@@ -7,18 +7,18 @@
 <br />
 
 ---
-## Lopakodás/rejtőzés képzettség
-
-[Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
-
-<br />
-
----
 ## 065_04: ketkezes harc
 
 - ez és a "Kétkezes harc" fortély duplikátum!! Enyhén szétcsúszott tartalommal
   - egybevonni, 1-et megtartani, linkelni köztük
 - "Általános szabályok a kétkezes harcra" bekezdés: szétbontani, újraformázni
+
+<br />
+
+---
+## Lopakodás/rejtőzés képzettség
+
+[Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
 
 <br />
 
