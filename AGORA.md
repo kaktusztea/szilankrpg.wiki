@@ -100,6 +100,14 @@ Varázslónak mi adja meg??
 <br />
 
 ---
+## Képezettségek felülvizsgálata
+
+Jó -e így.
+
+- [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
+
+
+---
 ## HM mértéke
 
 Márk: "A jelenlegi 3 Max HM szorzó túlságosan is magas. Ezzel két probléma van.
