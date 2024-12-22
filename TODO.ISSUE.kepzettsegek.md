@@ -8,18 +8,11 @@ Kidolgozni őket.
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
 - Kapcsolódik: [Suhanó árnyék](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/suhano_arnyek.md) fortély
-- Mik a körülmény módosítók?
-- Mi az alapeset?? Azaz mikor dobnak ellenpróbát a felek módosító nélkül? (Fényes nappal, vagy szürkületben? Tömegben, vagy kihalt utcán? Recsegő avaron, vagy sima talajon?)
-  - MODELL-A: kőpadló, nem zajos ruha, félhomály (közepes fáklyafény), gyenge alapzaj (pl. tücsök cirip, fáklya ropogás)
 - Mekkora nehézség módosítók kellenek különböző szituációkban
   - Észrevétlen támadáshoz?
   - Készületlenség eléréséhez?
-- Pl. nappal kofa piacon, vagy hős a csendes labirintusban parázik
-- Kapcsolódik: ??
-- Normál/Erős Kiterjesztés: ???
 - Biztos tudás, követelmények
-- Próbák
-- Célszámot módosító körülmények
+- Próbákek
 - Szituáció: kidolgozni a "Lopakodás vs Észlelés" szitut körülmény módosítókkal. Egy példa is jó lenne bele.
   - Aktív/Passzív észlelés!
 
