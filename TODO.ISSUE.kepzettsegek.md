@@ -9,7 +9,6 @@ Kidolgozni őket.
 
 - Kapcsolódik: [Suhanó árnyék](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/suhano_arnyek.md) fortély
 - Nehézség módosítók
-  - Észrevétlen támadáshoz?
   - Készületlenség eléréséhez?
 - Biztos tudás, követelmények
 - Próbák
