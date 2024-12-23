@@ -7,8 +7,7 @@ Kidolgozni őket.
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
-- Biztos tudás, követelmények
-- Próbák
+- Biztos tudás
 
 <br />
 
