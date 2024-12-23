@@ -18,6 +18,8 @@
 
 Fortélyok
 
+[Fortélyok/Szabad Hátterek táp-kategóriái](https://github.com/kaktusztea/km100/wiki/ADR.fortelyok.tap.kategoriai)
+
 <br />
 
 ---
