@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Lopakodás/rejtőzés képzettség
-
-[Kidolgozni. Részletek itt.](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
-
-<br />
-
----
 ## Táp-kategóriákba rangsorolás
 
 Fortélyok
