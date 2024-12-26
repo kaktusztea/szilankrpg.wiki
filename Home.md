@@ -96,7 +96,6 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### STUDY - Rendszerhangolás
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
-
 - [Bestiárium](STUDY.bestiarium)
 
 <br/>
