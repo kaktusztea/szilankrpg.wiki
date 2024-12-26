@@ -7,9 +7,11 @@ Ami sok időt visz el a játék során:
 <br />
 
 ### MODELL-A
+
+- Nem mobilapp, papírra nyomtatható táblázat
 - 1 sor magas, sok oszlopos táblázat:
 
-15 16 17 18 19 20 21 22 23 24 25
+15 16 17 18 19 20 21 22 23 24 25\
 □  □  □
 
 
