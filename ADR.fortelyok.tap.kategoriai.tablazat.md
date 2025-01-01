@@ -109,3 +109,64 @@
 | [Zeneszerző](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/zeneszerzo.md)                                      |  `1`   |     |     |     |     |     |
 | [Zsonglőrködés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/zsonglorkodes.md)                                |  `1`   |     |     |     |     |     |
 
+
+---
+
+| Kiemelt harci fortélyok                                                                                          | Maxfok | `1` | `2` | `3` | `4` | `5` |
+| ---------------------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
+| [Gyors kezdeményezés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) |  `1`   |     |     |     |     |     |
+| [Harci akrobatika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_akrobatika.md)       |  `2`   |     |     |     |     |     |
+| [Harcos elme](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harcos_elme.md)                 |  `4`   |     |     |     |     |     |
+| [Kétkezes harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/ketkezes_harc.md)             |  `3`   |     |     |     |     |     |
+| [Kétkezesség](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/ketkezesseg.md)                 |  `1`   |     |     |     |     |     |
+| [Mesterfegyver](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/mesterfegyver.md)             |  `3`   |     |     |     |     |     |
+| [Pajzshasználat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/pajzshasznalat.md)           |  `2`   |     |     |     |     |     |
+| [Vértviselet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vertviselet.md)                 |  `3`   |     |     |     |     |     |
+
+
+| Általános harci fortélyok                                                                                                | Maxfok | `1` | `2` | `3` | `4` | `5` |
+| ------------------------------------------------------------------------------------------------------------------------ | :----: | :-: | :-: | :-: | :-: | :-: |
+| [Alakzatharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/alakzatharc.md)                         |  `2`   |     |     |     |     |     |
+| [Belharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/belharc.md)                                 |  `2`   |     |     |     |     |     |
+| [Elsöprő roham](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/elsopro_roham.md)                     |  `1`   |     |     |     |     |     |
+| [Fárasztás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/farasztas.md)                             |  `1`   |     |     |     |     |     |
+| [Fegyverrántás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/fegyverrantas.md)                     |  `2`   |     |     |     |     |     |
+| [Harc helyhez kötve](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harc_helyhez_kotve.md)           |  `1`   |     |     |     |     |     |
+| [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)                   |  `3`   |     |     |     |     |     |
+| [Harci láz](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md)                             |  `2`   |     |     |     |     |     |
+| [Hárítófegyver használat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md) |  `1`   |     |     |     |     |     |
+| [Kaszabolás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kaszabolas.md)                           |  `2`   |     |     |     |     |     |
+| [Kínokozás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kinokozas.md)                             |  `1`   |     |     |     |     |     |
+| [Kitérés lövés elől](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/kiteres_loves_elol.md)           |  `1`   |     |     |     |     |     |
+| [Körkörös harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/korkoros_harc.md)                     |  `1`   |     |     |     |     |     |
+| [Páros harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/paros_harc.md)                           |  `3`   |     |     |     |     |     |
+| [Támadás erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md)                   |  `2`   |     |     |     |     |     |
+| [Természetes fegyver](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/termeszetes.fegyver.md)         |  `1`   |     |     |     |     |     |
+| [Testőr](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/testor.md)                                   |  `2`   |     |     |     |     |     |
+| [Vakharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vakharc.md)                                 |  `3`   |     |     |     |     |     |
+
+
+| Slan harci fortélyok                                                                               | Maxfok | `1` | `2` | `3` | `4` | `5` |
+| -------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
+| [Élő fegyver](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/elo_fegyver.md)    |  `2`   |     |     |     |     |     |
+| [Sárkány ököl](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/sarkany_okol.md) |  `3`   |     |     |     |     |     |
+
+
+| Lovas harci fortélyok                                                                                | Maxfok | `1` | `2` | `3` | `4` | `5` |
+| ---------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
+| [Léglovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/leglovas_harc.md) |  `3`   |     |     |     |     |     |
+| [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md)       |  `3`   |     |     |     |     |     |
+| [Lovas íjászat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_ijaszat.md) |  `2`   |     |     |     |     |     |
+
+
+| Távolsági harci fortélyok                                                                                        | Maxfok | `1` | `2` | `3` | `4` | `5` |
+| ---------------------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
+| [Gyors lövés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/gyors_loves.md)               |  `1`   |     |     |     |     |     |
+| [Gyors újratöltés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/gyors_ujratoltes.md)     |  `1`   |     |     |     |     |     |
+| [Képzett célzás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/kepzett_celzas.md)         |  `1`   |     |     |     |     |     |
+| [Közeli lövés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/kozeli_loves.md)             |  `1`   |     |     |     |     |     |
+| [Lövés futás közben](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/loves_futas_kozben.md) |  `1`   |     |     |     |     |     |
+| [Lövés reflexből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/loves_reflexbol.md)       |  `1`   |     |     |     |     |     |
+| [Mozgó cél mestere](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/mozgo_cel_mestere.md)   |  `1`   |     |     |     |     |     |
+| [Távoli lövés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/tavoli_loves.md)             |  `1`   |     |     |     |     |     |
+
