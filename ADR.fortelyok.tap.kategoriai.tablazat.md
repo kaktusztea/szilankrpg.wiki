@@ -1,4 +1,10 @@
-# Fortélyok erősorrendje
+# Fortélyok táp kategóriáik
+
+- Skála: `1 - 5`
+- `1`: leggyengébb
+- `5`: legtáposabb
+
+<br />
 
 
 | Érzék fortélyok                                                                                                                    | Maxfok | `1` | `2` | `3` | `4` | `5` |
