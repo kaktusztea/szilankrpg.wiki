@@ -7,44 +7,44 @@
 <br />
 
 
-| Érzék fortélyok                                                                                                                    | Maxfok | `1` | `2` | `3` | `4` | `5` |
-| :--------------------------------------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
-| [Barlangi tájékozódás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/barlangi_tajekozodas.md)               |  `1`   | 1f  |     |     |     |     |
-| [Fejlett hallás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/fejlett_hallas.md)                           |  `1`   |     | 1f  |     |     |     |
-| [Fejlett látás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/fejlett_latas.md)                             |  `1`   |     | 1f  |     |     |     |
-| [Fejlett szaglás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/fejlett_szaglas.md)                         |  `1`   |     | 1f  |     |     |     |
-| [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md)                                   |  `2`   | 1f  | 2f  |     |     |     |
-| [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md)                                 . |  `3`   | 1f  | 2f  | 3f  |     |     |
+| Érzék fortélyok                                                                                                                    | Maxfok | `1`  | `2`  | `3`  | `4` | `5` |
+| :--------------------------------------------------------------------------------------------------------------------------------- | :----: | :--: | :--: | :--: | :-: | :-: |
+| [Barlangi tájékozódás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/barlangi_tajekozodas.md)               |  `1`   | `1f` |      |      |     |     |
+| [Fejlett hallás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/fejlett_hallas.md)                           |  `1`   |      | `1f` |      |     |     |
+| [Fejlett látás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/fejlett_latas.md)                             |  `1`   |      | `1f` |      |     |     |
+| [Fejlett szaglás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/fejlett_szaglas.md)                         |  `1`   |      | `1f` |      |     |     |
+| [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md)                                   |  `2`   | `1f` | `2f` |      |     |     |
+| [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md)                                 . |  `3`   | `1f` | `2f` | `3f` |     |     |
 
 
-| Általános fortélyok                                                                                                                | Maxfok | `1` | `2` | `3` | `4` | `5` |
-| :--------------------------------------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
-| [Baráti állatok](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/barati_allatok.md)                         |  `1`   |     |     |     |     |     |
-| [Biztos kezű mászó](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/biztos_kezu_maszo.md)                   |  `1`   |     |     |     |     |     |
-| [Csomózás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/csomozas.md)                                     |  `2`   |     |     |     |     |     |
-| [Éber alvó](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/eber_alvo.md)                                   |  `1`   |     |     |     |     |     |
-| [Fakír](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/fakir.md)                                           |  `1`   |     |     |     |     |     |
-| [Futás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/futas.md)                                           |  `2`   |     |     |     |     |     |
-| [Gyöngyhalász](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/gyongyhalasz.md)                             |  `1`   |     |     |     |     |     |
-| [Hamisítás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hamisitas.md)                                   |  `1`   |     |     |     |     |     |
-| [Hangutánzás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hangutanzas.md)                               |  `3`   |     |     |     |     |     |
-| [Kaméleon](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kameleon.md)                                     |  `1`   |     |     |     |     |     |
-| [Keresés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses.md)                                       |  `2`   |     |     |     |     |     |
-| [Kitartás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kitartas.md)                                     |   1    |     |     |     |     |     |
-| [Kocsihajtás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kocsihajtas.md)                               |  `2`   |     |     |     |     |     |
-| [Kötelékből szabadulás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/csomozas.md)                        |  `2`   |     |     |     |     |     |
-| [Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/nyomolvasas.md)                               |  `2`   |     |     |     |     |     |
-| [Pók](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/pok.md)                                               |  `1`   |     |     |     |     |     |
-| [Sprint](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/sprint.md)                                         |  `1`   |     |     |     |     |     |
-| [Suhanó árnyék](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/suhano_arnyek.md)                           |  `1`   |     |     |     |     |     |
-| [Szabotőr](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szabotor.md)                                     |  `1`   |     |     |     |     |     |
-| [Szájról olvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szajrol_olvasas.md)                       |  `1`   |     |     |     |     |     |
-| [Százarcú](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szazarcu.md)                                     |  `2`   |     |     |     |     |     |
-| [Szerencsés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szerencses.md)                                 |  `1`   |     |     |     |     |     |
-| [Úszás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/uszas.md)                                           |  `2`   |     |     |     |     |     |
-| [Vadember](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/vadember.md)                                     |  `1`   |     |     |     |     |     |
-| [Villámgyors keresés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/villamgyors.kereses.md)               |  `1`   |     |     |     |     |     |
-| [Zártörő](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/zartoro.md)                                     . |  `1`   |     |     |     |     |     |
+| Általános fortélyok                                                                                                                | Maxfok | `1`  | `2`  | `3`  | `4`  | `5` |
+| :--------------------------------------------------------------------------------------------------------------------------------- | :----: | :--: | :--: | :--: | :--: | :-: |
+| [Baráti állatok](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/barati_allatok.md)                         |  `1`   |      |      | `1f` |      |     |
+| [Biztos kezű mászó](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/biztos_kezu_maszo.md)                   |  `1`   |      |      |      |      |     |
+| [Csomózás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/csomozas.md)                                     |  `2`   | `1f` | `2f` |      |      |     |
+| [Éber alvó](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/eber_alvo.md)                                   |  `1`   | `1f` |      |      |      |     |
+| [Fakír](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/fakir.md)                                           |  `1`   | `1f` | `2f` |      |      |     |
+| [Futás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/futas.md)                                           |  `2`   | `1f` |      | `2f` |      |     |
+| [Gyöngyhalász](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/gyongyhalasz.md)                             |  `1`   |      | `1f` |      |      |     |
+| [Hamisítás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hamisitas.md)                                   |  `1`   |      |      |      |      |     |
+| [Hangutánzás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hangutanzas.md)                               |  `3`   | `1f` |      | `2f` |      |     |
+| [Kaméleon](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kameleon.md)                                     |  `1`   |      |      |      |      |     |
+| [Keresés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kereses.md)                                       |  `2`   |      |      |      |      |     |
+| [Kitartás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kitartas.md)                                     |  `1`   |      | `1f` |      |      |     |
+| [Kocsihajtás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/kocsihajtas.md)                               |  `2`   | `1f` | `2f` |      |      |     |
+| [Kötelékből szabadulás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/csomozas.md)                        |  `2`   | `1f` | `2f` |      |      |     |
+| [Nyomolvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/nyomolvasas.md)                               |  `2`   |      |      |      |      |     |
+| [Pók](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/pok.md)                                               |  `1`   |      |      | `1f` |      |     |
+| [Sprint](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/sprint.md)                                         |  `1`   |      | `1f` |      |      |     |
+| [Suhanó árnyék](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/suhano_arnyek.md)                           |  `1`   |      |      | `1f` |      |     |
+| [Szabotőr](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szabotor.md)                                     |  `1`   |      |      |      | `1f` |     |
+| [Szájról olvasás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szajrol_olvasas.md)                       |  `1`   |      |      | `1f` |      |     |
+| [Százarcú](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szazarcu.md)                                     |  `2`   |      |      |      |      |     |
+| [Szerencsés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szerencses.md)                                 |  `1`   |      |      |      |      |     |
+| [Úszás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/uszas.md)                                           |  `2`   | `1f` | `2f` |      |      |     |
+| [Vadember](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/vadember.md)                                     |  `1`   |      |      |      |      |     |
+| [Villámgyors keresés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/villamgyors.kereses.md)               |  `1`   |      |      | `1f` |      |     |
+| [Zártörő](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/zartoro.md)                                     . |  `1`   |      |      | `1f` |      |     |
 
 
 | Tudományos fortélyok                                                                                                                | Maxfok | `1` | `2` | `3` | `4` | `5` |
@@ -56,10 +56,10 @@
 | [Történelemismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tortenelemismeret.md)                  . |  `2`   |     |     |     |     |     |
 
 
-| Befolyástól védő fortélyok                                                                                                             | Maxfok | `1` | `2` | `3` | `4` | `5` |
-| -------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
-| [Hidegvér](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hidegver.md)                                         |  `1`   |     |     |     |     |     |
-| [Tiszta fej](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tiszta_fej.md)                                   . |  `1`   |     |     |     |     |     |
+| Befolyástól védő fortélyok                                                                                                             | Maxfok | `1` | `2` | `3`  | `4` | `5` |
+| -------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :--: | :-: | :-: |
+| [Hidegvér](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/hidegver.md)                                         |  `1`   |     |     | `1f` |     |     |
+| [Tiszta fej](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tiszta_fej.md)                                   . |  `1`   |     |     | `1f` |     |     |
 
 
 | Kiemelt fortélyok                                                                                                               | Maxfok | `1` | `2` | `3` | `4` | `5` |
