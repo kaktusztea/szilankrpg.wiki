@@ -111,7 +111,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Demonológia](ADR.demonologia)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
-- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+- 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Játékstílus](ADR.jatekstilus)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
