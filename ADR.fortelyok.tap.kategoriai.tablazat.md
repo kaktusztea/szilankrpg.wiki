@@ -1,12 +1,16 @@
 # Fortélyok táp kategóriáik
 
+TODO
+- felülvizsgálni a meglevő pontozást
+- kitölteni a hiányzókat
+
+<br />
+
+Szabályok
 - Skála: `1 - 5`
 - `1`: leggyengébb
 - `5`: legtáposabb
 
-<br />
-
-TODO: felülvizsgálni a meglevő pontozást
 
 <br />
 
