@@ -155,17 +155,17 @@ TODO: felülvizsgálni a meglevő pontozást
 | [Vakharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vakharc.md)                                 |  `3`   |     |     |     |     |     |
 
 
-| Slan harci fortélyok                                                                               | Maxfok | `1` | `2` | `3` | `4` | `5` |
-| -------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
-| [Élő fegyver](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/elo_fegyver.md)    |  `2`   |     |     |     |     |     |
-| [Sárkány ököl](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/sarkany_okol.md) |  `3`   |     |     |     |     |     |
+| Slan harci fortélyok                                                                              | Maxfok | `1` | `2` | `3` | `4` | `5` |
+| ------------------------------------------------------------------------------------------------- |:------:|:---:|:---:|:---:|:---:|:---:|
+| [Élő fegyver](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/elo_fegyver.md)   |  `2`   |     |     |     |     |     |
+| [Sárkány ököl](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/sarkany_okol.md) |  `3`   |     |     |     |     |     |
 
 
-| Lovas harci fortélyok                                                                                | Maxfok | `1` | `2` | `3` | `4` | `5` |
-| ---------------------------------------------------------------------------------------------------- | :----: | :-: | :-: | :-: | :-: | :-: |
-| [Léglovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/leglovas_harc.md) |  `3`   |     |     |     |     |     |
-| [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md)       |  `3`   |     |     |     |     |     |
-| [Lovas íjászat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_ijaszat.md) |  `2`   |     |     |     |     |     |
+| Lovas harci fortélyok                                                                                  | Maxfok | `1` | `2` | `3` | `4` | `5` |
+| ------------------------------------------------------------------------------------------------------ |:------:|:---:|:---:|:---:|:---:|:---:|
+| [Léglovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/leglovas_harc.md)   |  `3`   |     |     |     |     |     |
+| [Lovas harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/lovas_harc.md)         |  `3`   |     |     |     |     |     |
+| [Lovas íjászat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md) |  `2`   |     |     |     |     |     |
 
 
 | Távolsági harci fortélyok                                                                                        | Maxfok | `1` | `2` | `3` | `4` | `5` |
