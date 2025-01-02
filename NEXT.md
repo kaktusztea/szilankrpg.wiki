@@ -9,9 +9,10 @@
 ---
 ## Táp-kategóriákba rangsorolás
 
-Fortélyok
 
-[Fortélyok/Szabad Hátterek táp-kategóriái](https://github.com/kaktusztea/km100/wiki/ADR.fortelyok.tap.kategoriai)
+[Fortélyok táp-kategóriái - szabályok](ADR.fortelyok.tap.kategoriai)
+
+[Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 
 <br />
 
