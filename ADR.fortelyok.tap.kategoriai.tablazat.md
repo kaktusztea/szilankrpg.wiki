@@ -1,4 +1,4 @@
-# Fortélyok táp kategóriáik
+# Fortélyok táp kategóriái - értékelő táblázat
 
 TODO
 - felülvizsgálni a meglevő pontozást
