@@ -59,6 +59,12 @@ Hogy kezeljük az ilyen helyzeteket? Van egyáltalán ilyen?
 <br />
 
 ---
+## Összpontosítás képzettség
+
+Mire használjuk, hol?
+Generalizálás.
+
+---
 ## Inventory rendszer
 
 [Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#inventory-rendszer)
