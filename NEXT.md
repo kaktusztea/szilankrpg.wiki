@@ -9,12 +9,42 @@
 ---
 ## Táp-kategóriákba rangsorolás
 
-
 [Fortélyok táp-kategóriái - szabályok](ADR.fortelyok.tap.kategoriai)
 
 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 
 <br />
+
+- Legyen inkább csak 4 fokú a táposság-skála.
+- A 4 fokú fortélyokat 3 fokúvá alakítani. A 4. fokot spéci bónuszba lehetne tenni.
+- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
+
+
+---
+## Páros harc fortély
+
+- 3 ellenfélig nincs túlerőből adódó VÉ csökkenés
+  - ez miért van? Ilyen nincs már.
+- 3 ellenfél felett VÉ:-5 plusz ellenfelenként mindkét alkalmazóra
+  - ez miért van? Ilyen nincs már?
+
+
+Alapeset: TODO
+
+
+---
+## Faith point bevezetése
+
+- Narratív erőforrás
+- Esetleg Manőver Pont is ebbe olvadna bele? De ez nullázná a jól belőtt '0-4' skálát!
+
+
+---
+## Összpontosítás képzettség
+
+Mire használjuk, hol?
+Generalizálás.
+
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
