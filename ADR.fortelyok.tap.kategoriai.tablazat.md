@@ -1,8 +1,8 @@
 # Fortélyok táp kategóriái - értékelő táblázat
 
-TODO
-- felülvizsgálni a meglevő pontozást
-- kitölteni a hiányzókat
+**TODO**:
+- hangolni a pontozást, egyeztetni AGÓRA alkalmával
+- 4 fokúvá alakítani talán. 1: Szabad Fortélyok, 2-4: normál fortélyok 1-3. fokig
 
 <br />
 
