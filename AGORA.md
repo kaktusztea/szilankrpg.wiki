@@ -30,18 +30,26 @@ A JK parti a kaland során folyamatosan használja pontjait, az ellenfelek mindi
 Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról indul - ez igazságtalan.
 
 
+**MODELL-A**: fele annyi MP-t kapjanak, mint amennyi járna nekik szabály szerint
 
-MODELL-A: fele annyi MP-t kapjanak, mint amennyi járna nekik szabály szerint
+**MODELL-B**: fixen `2 MP`-t kapjanak
 
-MODELL-B: fixen `2 MP`-t kapjanak
+**MODELL-C**: mindig `0-2` között legyen?
 
-MODELL-C: mindig `0-2` között legyen?
+**MODELL-D**: ne kapjanak egyáltalán
 
-MODELL-D: ne kapjanak egyáltalán
-
-MODELL-E: kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
+**MODELL-E**: kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
 
 <br />
+
+---
+
+---
+## Faith point bevezetése
+
+- Narratív erőforrás
+- Esetleg Manőver Pont is ebbe olvadna bele? De ez nullázná a MP jól belőtt '0-4' skáláját! Szóval lehet, hogy mégis külön kéne. Viszont az még egy külön érték...
+
 
 ---
 ## Képzettség vs Tulajdonság próbák, ellenpróbák
