@@ -15,8 +15,9 @@
 
 <br />
 
-- Legyen inkább csak 4 fokú a táposság-skála.
-- A 4 fokú fortélyokat 3 fokúvá alakítani. A 4. fokot spéci bónuszba lehetne tenni.
+- Legyen inkább csak `4` fokú a táposság-skála. Adaptálni a táblázatot.
+- A 4 fokú fortélyokat 3 fokúvá alakítani. A `4.fokot` spéci bónuszba lehetne áttenni.
+- Az `1.` táposság szint a Szabad Fortélyok jellemzője legyen.
 - Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
 
 
