@@ -30,23 +30,9 @@
 - 3 ellenfél felett VÉ:-5 plusz ellenfelenként mindkét alkalmazóra
   - ez miért van? Ilyen nincs már?
 
-
 Alapeset: TODO
 
-
----
-## Faith point bevezetése
-
-- Narratív erőforrás
-- Esetleg Manőver Pont is ebbe olvadna bele? De ez nullázná a jól belőtt '0-4' skálát!
-
-
----
-## Összpontosítás képzettség
-
-Mire használjuk, hol?
-Generalizálás.
-
+<br />
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
