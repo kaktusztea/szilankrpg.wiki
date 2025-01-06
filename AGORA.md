@@ -165,7 +165,7 @@ Miket?
 ---
 ## Képzettség összhangok megmaradjanak?
 
-A Szabad Fortélyokkal lehet h már túl komplex lenne a helyzet.
+A Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet.
 
 [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
