@@ -142,17 +142,6 @@ Jó -e így.
 <br />
 
 ---
-## HM mértéke
-
-Márk: "A jelenlegi 3 Max HM szorzó túlságosan is magas. Ezzel két probléma van.
-Az első, hogy a szituáció (alkalmazott harcmodorok, taktikák, fegyverek, fortélyok) kárára túl hangsúlyossá teszi a rendszerben a "nem taktikus" részt.
-A második, hogy a Slan karaktereket matematikailag lehetetleníti el. Ez utóbbira több szinten is csináltam összehasonlításokat, már 4. szinten lehagyja a harcos a Slaneket, magas szinten pedig már chi harcban sincs esélye egy harcművésznek egy harcossal szemben.
-
-Megoldási javaslat: a Max HM szorzót 1-re módosítani. Emellett a chi harc-ot újra kell gondolni, mert még 1-es szorzó mellett is fennáll a probléma."
-
-<br />
-
----
 ##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
 
 Miket?
