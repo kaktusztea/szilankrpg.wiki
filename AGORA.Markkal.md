@@ -2,7 +2,9 @@
 
 ## 0️⃣ Táp-kategóriákba sorolni minden ismeretet
 
-[ADR: Fortélyok táp kategórái](https://github.com/kaktusztea/km100/wiki/ADR.fortelyok.tap.kategoriai)
+- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
+- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+
 
 <br />
 
