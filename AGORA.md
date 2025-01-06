@@ -97,11 +97,21 @@ Generalizálás.
 ---
 ## Nyelvismeret: legyen Szabad Fortély??
 
-- De ez nem terjeszt ki semmit! Kivétel lenne.
-- Nagyon sok nyelv van. Nem "versenyeztetném" a nyelveket egy alrendszerben a tényleg színesítő Szabad Fortélyokkal.
+**MODELL-A** (aktuális)
+- ingyen lehet bármennyi nylevet bármilyen szinten felvenni, KM-mel egyeztetni kell
+- Hátránya: túl lehet tolni könnyen, KM-mel veszekedés, stb.
 
-- Alap
-- Udvari hogy legyen?
+**MODELL-B**
+- legyen minden nyelv Szabad Fortély
+- "Nyelvismeret - toroni - Alap"; Nyelvismeret - toroni - Udvari"
+- Hátránya:
+  - a nyelv fortély nem terjeszt ki semmit (képzettséget)! Kivétel lenne. Alap, Udvari hogy legyen?
+  - a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal. Ez nem jó.
+
+**MODELL-C**
+- legyen egy "Nyelvismeret" képzettség, amit Normál kiterjesztéssel terjesztenek ki a "Nyelv-XY" Szabad Fortélyok.
+- Tehát Nyelvismeret - 6.szint, de nincs meg a toroni, akkor a toronit 3.szinten beszéli (`-3` a Normál kiterjesztésnél a hiány bünti).
+
 
 <br />
 
