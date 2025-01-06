@@ -138,7 +138,9 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 
 [ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
 
-Kipróbáljuk a `MODELL-D`-t.
+Aktuális: `MODELL-D`
+
+Márknak van még egy `MODELL-E` javaslata.
 
 <br />
 
