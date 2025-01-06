@@ -60,10 +60,11 @@ Hogy kezeljük az ilyen helyzeteket? Van egyáltalán ilyen?
 <br />
 
 ---
-## Összpontosítás képzettség
+## [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
 
 Mire használjuk, hol?
-Generalizálás.
+
+Használatának generalizálása.
 
 <br />
 
