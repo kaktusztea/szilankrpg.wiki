@@ -64,6 +64,8 @@ Hogy kezeljük az ilyen helyzeteket? Van egyáltalán ilyen?
 Mire használjuk, hol?
 Generalizálás.
 
+<br />
+
 ---
 ## Inventory rendszer
 
