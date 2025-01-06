@@ -93,3 +93,29 @@ Minden harci fortély fok: `+3 HM` pool.
 ## Megjegyzések
 
 Még megy a vacillálás. Egyelőre kipróbáljuk a `MODELL-D`-t.
+
+---
+
+<br />
+
+## ⚜️`MODELL-E`: Márk II.
+
+Márk: "A jelenlegi 3 Max HM szorzó túlságosan is magas. Ezzel két probléma van.
+
+Az első, hogy a szituáció (alkalmazott harcmodorok, taktikák, fegyverek, fortélyok) kárára túl hangsúlyossá teszi a rendszerben a "nem taktikus" részt.
+
+A második, hogy a **Slan** karaktereket matematikailag lehetetleníti el. Ez utóbbira több szinten is csináltam összehasonlításokat, már `4.szinten` lehagyja a harcos a Slaneket, magas szinten pedig már Chi harcban sincs esélye egy harcművésznek egy harcossal szemben.
+
+### Megoldási javaslat
+
+`Max HM szorzó == 1`
+
+Emellett a Chi harc-ot újra kell gondolni, mert még `1-es` szorzó mellett is fennáll a probléma.
+
+### 🌀Előny-hátrány
+
+- Jó, mert ⭕{érv-1}⭕
+- Jó, mert ⭕{érv-2}⭕
+- Semleges, mert ⭕{érv-1}⭕
+- Rossz, mert ⭕{érv-1}⭕
+- Rossz, mert ⭕{érv-2}⭕
