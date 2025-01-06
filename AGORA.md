@@ -108,7 +108,8 @@ Használatának generalizálása.
 - legyen minden nyelv Szabad Fortély
 - "Nyelvismeret - toroni - Alap"; Nyelvismeret - toroni - Udvari"
 - Hátránya:
-  - a nyelv fortély nem terjeszt ki semmit (képzettséget)! Kivétel lenne. Alap, Udvari hogy legyen?
+  - a nyelv fortély nem terjeszt ki semmit (képzettséget)! Kivétel lenne.
+  - a Szabad Fortélyok 2 fokúak mind. Itt 2 fokról beszélünk (Alap, Udvari). Hogy legyen? Még egy kivétel..
   - a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal. Ez nem jó.
 
 **MODELL-C**
