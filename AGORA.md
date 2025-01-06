@@ -45,13 +45,12 @@ Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról 
 <br />
 
 ---
-
----
 ## Faith point bevezetése
 
 - Narratív erőforrás
 - Esetleg Manőver Pont is ebbe olvadna bele? De ez nullázná a MP jól belőtt '0-4' skáláját! Szóval lehet, hogy mégis külön kéne. Viszont az még egy külön érték...
 
+<br />
 
 ---
 ## Képzettség vs Tulajdonság próbák, ellenpróbák
