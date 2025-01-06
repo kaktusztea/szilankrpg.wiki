@@ -97,7 +97,8 @@ Generalizálás.
 ---
 ## Nyelvismeret: legyen Szabad Fortély??
 
-De ez nem terjeszt ki semmit! Kivétel lenne...
+- De ez nem terjeszt ki semmit! Kivétel lenne.
+- Nagyon sok nyelv van. Nem "versenyeztetném" a nyelveket egy alrendszerben a tényleg színesítő Szabad Fortélyokkal.
 
 - Alap
 - Udvari hogy legyen?
