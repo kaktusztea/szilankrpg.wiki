@@ -12,6 +12,7 @@ Egyelőre kipróbáljuk, hogy váltunk `MODELL-A`-ról `MODELL-D`-re.
 - ❌ `MODELL-B`: Konstans 8 vagy 9 vagy 10
 - ❌ `MODELL-C`: Márk: `(SUM(harcmodor szintek (3.felett csak!)) + harci fortély fokok) x 3`
 - ✅ `MODELL-D`: Márk feat Bálint: `(SUM(harcmodor szintek) + harci fortély fokok) x 3`
+- ❌ `MODELL-E`: Márk II: `Max HM szorzó == 1`
 
 <br />
 
