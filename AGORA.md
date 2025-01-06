@@ -100,7 +100,8 @@ Használatának generalizálása.
 ## Nyelvismeret: legyen Szabad Fortély??
 
 **MODELL-A** (aktuális)
-- ingyen lehet bármennyi nylevet bármilyen szinten felvenni, KM-mel egyeztetni kell
+- ingyen lehet bármennyi nyelvet bármilyen fokon felvenni (Alap, Udvari)
+- KM-mel kell egyeztetni előtörténet szempontjából
 - Hátránya: túl lehet tolni könnyen, KM-mel veszekedés, stb.
 
 **MODELL-B**
