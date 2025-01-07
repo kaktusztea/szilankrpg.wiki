@@ -4,11 +4,14 @@
 ## Mágia célzása
 → [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
+<br />
 
 ---
 ## Erőből és Ügyességből forgatott fegyverek
  - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
  - Karakteralkotóban SP-hez komment?
+
+<br />
 
 ---
 ## Távolsági támadások
@@ -16,6 +19,8 @@
 Itt is legyen `-10` levonás támadásonként?
 
 `CÉ:-10, CÉ:-20, CÉ:-30,...`
+
+<br />
 
 ---
 ## Hajítófegyverek
@@ -35,15 +40,21 @@ Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kife
 Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
 Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 
+<br />
+
 ---
 ## Nyílpuskák
 
 Átütésük van, beírni, ha még nincs meg.
 
+<br />
+
 ---
 ## [Szorzó Méret](https://github.com/kaktusztea/km100/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
 
 [Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
+
+<br />
 
 ---
 ## Távolsági harc - szétbontani 2 aloldalra
@@ -51,20 +62,21 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 - fegyveres
 - mágikus
 
+<br />
+
 ---
 ## Lövészet, Hajítás kaland tapasztalatok
 
 - Lövészet, Hajítás: halálosak. Talán túlságosan is.
-
 - Túl kicsi a fej szorzója (vagy túl nagy???)
 - sima nyíl: átütés milyen legyen? Kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
 - 1.3.12 Lőfegyverek harcértékei (Harcrendszer dok)
     - A Sebzést és Átütést a nyílhegy is meghatározza! ⭕TODO⭕      
     - 1 helyen rögzített „lengő” anyagok könnyen megfoghatják a lövedékeket (pl. száradó ruha).
-        
 - A lőfegyver Sebzés-típusa: Szúró
+- 🟡 Márk: nyílpuskáknál mindegyik kétkezes legyen! Azért egyik sem olyan kicsi, hogy egy kézbe lehessen fogni.
 
-- Márk véleménye: nyílpuskáknál mindegyik kétkezes legyen! Azért egyik sem olyan kicsi, hogy egy kézbe lehessen fogni.
+<br />
 
 ---
 ## km100 célzás szorzó
@@ -73,6 +85,8 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 - Így elkerülhető a negatív átfordulás.
 - Csekkolni, tesztelni.
 
+<br />
+
 ---
 ## Kitérés lövés elől sikertelen
 
@@ -80,10 +94,14 @@ Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is te
 
 A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 
+<br />
+
 ---
 ## Elvétett lövés
 
 Eltalálhat mást! Tömeg % dobás. Legyen?
+
+<br />
 
 ---
 ## Szorzó - Mozgás módosító
