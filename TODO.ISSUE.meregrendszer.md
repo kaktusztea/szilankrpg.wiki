@@ -5,6 +5,10 @@
 <br />
 
 ---
+## Külső URL
+
+Hasznos mérgekkel kapcsolatos M\* oldalak.
+
 ### Példamérgek
 https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf
 
