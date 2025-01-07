@@ -29,6 +29,7 @@ Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
 
 Utólag is bele lehessen tenni az Ellenpróbába, ha látszik, hogy nem sikerült, mint a narratív rendszerekben?
 
+<br />
 
 ---
 ## NJK Manőver Pont
@@ -78,51 +79,35 @@ Használatának generalizálása.
 ---
 ## Inventory rendszer
 
-[Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#inventory-rendszer)
+[Részletek itt](TODO.ISSUE.karakteralkotas#inventory-rendszer)
 
 <br />
 
 ---
 ## Kalandozó képességek
 
-[Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.karakteralkotas#kalandoz%C3%B3k-k%C3%BCl%C3%B6nleges-k%C3%A9pess%C3%A9gei)
+[Részletek itt](TODO.ISSUE.karakteralkotas#kalandoz%C3%B3k-k%C3%BCl%C3%B6nleges-k%C3%A9pess%C3%A9gei)
 
 <br />
 
 ---
 ## Harci fortélyok manőver unlock
 
-[Részletek itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock)
+[Részletek itt](TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock)
 
 <br />
 
 ---
 ## Status alignments
 
-[Bővebben itt](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#status-alignments)
+[Bővebben itt](TODO.ISSUE.harcrendszer#status-alignments)
 
 <br />
 
 ---
-## Nyelvismeret: legyen Szabad Fortély??
+## Nyelvismeret hogy legyen?
 
-**MODELL-A** (aktuális)
-- ingyen lehet bármennyi nyelvet bármilyen fokon felvenni (Alap, Udvari)
-- KM-mel kell egyeztetni előtörténet szempontjából
-- Hátránya: túl lehet tolni könnyen, KM-mel veszekedés, stb.
-
-**MODELL-B**
-- legyen minden nyelv Szabad Fortély
-- "Nyelvismeret - toroni - Alap"; Nyelvismeret - toroni - Udvari"
-- Hátránya:
-  - a nyelv fortély nem terjeszt ki semmit (képzettséget)! Kivétel lenne.
-  - a Szabad Fortélyok 2 fokúak mind. Itt 2 fokról beszélünk (Alap, Udvari). Hogy legyen? Még egy kivétel..
-  - a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal. Ez nem jó.
-
-**MODELL-C**
-- legyen egy "Nyelvismeret" képzettség, amit Normál kiterjesztéssel terjesztenek ki a "Nyelv-XY" Szabad Fortélyok.
-- Tehát Nyelvismeret - 6.szint, de nincs meg a toroni, akkor a toronit 3.szinten beszéli (`-3` a Normál kiterjesztésnél a hiány bünti).
-
+[Bővebben itt](ADR.nyelvismeret)
 
 <br />
 
@@ -184,7 +169,7 @@ Miket?
 
 A Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet.
 
-[link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
+[link](TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
 <br />
 
@@ -238,7 +223,7 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 <br />
 
 ---
-## [Pajzsok, pajzshasználat](https://github.com/kaktusztea/km100/wiki/STUDY.pajzsok.pajzshasznalat)
+## [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
 
@@ -256,14 +241,14 @@ Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erő
 ---
 ## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
 
-[Nyitott problémák - TODO/ISSUE](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.meregrendszer)
+[Nyitott problémák - TODO/ISSUE](TODO.ISSUE.meregrendszer)
 
 <br />
 
 ---
 ## Zuhanás, megégés, zúzódásból adódó sebesülések
 
-Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
 <br />
 
