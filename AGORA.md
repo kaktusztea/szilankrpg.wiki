@@ -164,15 +164,6 @@ A Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet.
 <br />
 
 ---
-## Varázslók Mágikus Akarata
-
-Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
-
-🟡 Márk szerint ne, maradjon az Af.
-
-<br />
-
----
 ## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
 
 21 fölé is tenni próbát??
@@ -216,6 +207,15 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 ## [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
+
+<br />
+
+---
+## Varázslók Mágikus Akarata
+
+Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
+
+🟡 Márk szerint ne, maradjon az Af.
 
 <br />
 
