@@ -55,6 +55,7 @@ Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról 
 
 - Narratív erőforrás
 - Esetleg Manőver Pont is ebbe olvadna bele? De ez nullázná a MP jól belőtt '0-4' skáláját! Szóval lehet, hogy mégis külön kéne. Viszont az még egy külön érték...
+- Ha bevezetjük, akkor a [Szerencsés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/szerencses.md) fortélyt törölnünk kell.
 
 <br />
 
