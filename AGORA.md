@@ -25,6 +25,12 @@ Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
 <br />
 
 ---
+## [Manőver Pont](https://github.com/kaktusztea/km100/blob/master/md/066_02_manover_pontok.md)
+
+Utólag is bele lehessen tenni az Ellenpróbába, ha látszik, hogy nem sikerült, mint a narratív rendszerekben?
+
+
+---
 ## NJK Manőver Pont
 
 A JK parti a kaland során folyamatosan használja pontjait, az ellenfelek mindig fullon várják őket.
