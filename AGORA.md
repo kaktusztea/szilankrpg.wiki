@@ -224,7 +224,7 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 <br />
 
 ---
-## [Lánzsda, Lovas kopják harcértékei](https://github.com/kaktusztea/km100/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
+## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/km100/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
 
 → [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)\
 → [Lovas harc éles anyag](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohartol.md)\
