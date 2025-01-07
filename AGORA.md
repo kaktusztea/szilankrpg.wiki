@@ -155,7 +155,7 @@ Nincs sok értelmük, a pap úgy is meggyógyítja??
 <br />
 
 ---
-## Képezettségek felülvizsgálata
+## Képzettségek felülvizsgálata
 
 Jó -e így.
 
