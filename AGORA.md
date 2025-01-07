@@ -147,7 +147,7 @@ Nincs sok értelmük, a pap úgy is meggyógyítja??
 - `2 KT/óra`
 - `2 ÉP/nap`
 
-## Új fortély 2: ÉP átforgatása KT-ba
+### Új fortély 2: ÉP átforgatása KT-ba
 
 - `1.fok`: `1 ÉP` `KT`-vá forgatható minden sebződésnél
 - `2.fok`: `2 ÉP` `KT`-vá forgatható minden sebződésnél
