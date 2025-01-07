@@ -62,7 +62,7 @@ Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról 
 ---
 ## Képzettség vs Tulajdonság próbák, ellenpróbák
 
-Hogy kezeljük az ilyen helyzeteket? Van egyáltalán ilyen?
+Almát a körtével. Hogy kezeljük az ilyen hibrid helyzeteket? Van egyáltalán ilyen?
 
 <br />
 
