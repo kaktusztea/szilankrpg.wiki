@@ -14,6 +14,7 @@
 - `1.fok`: `1 ÉP` `KT`-vá forgatható minden sebződésnél
 - `2.fok`: `2 ÉP` `KT`-vá forgatható minden sebződésnél
 
+<br />
 
 ---
 ## Állatcsoport Szabad Fortélyok
