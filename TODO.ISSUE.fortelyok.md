@@ -1,5 +1,21 @@
 # Fortélyok TODO
 
+## Gyógyulós fortélyok
+
+❗ Nincs sok értelmük, a pap úgy is meggyógyítja??
+
+### Új fortély 1: Gyorsabb regenerálódás
+
+- `2 KT/óra`
+- `2 ÉP/nap`
+
+### Új fortély 2: ÉP átforgatása KT-ba
+
+- `1.fok`: `1 ÉP` `KT`-vá forgatható minden sebződésnél
+- `2.fok`: `2 ÉP` `KT`-vá forgatható minden sebződésnél
+
+
+---
 ## Állatcsoport Szabad Fortélyok
 
 Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
