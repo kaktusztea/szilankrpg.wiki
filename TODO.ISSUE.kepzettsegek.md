@@ -13,7 +13,6 @@ Kidolgozni őket.
 <br />
 
 ---
----
 ## Értékbecslés
 
 - Minél ritkább egy tárgy annál nehezebb.
