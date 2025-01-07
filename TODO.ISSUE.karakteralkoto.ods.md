@@ -12,11 +12,15 @@
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
 - Pajzs KÉ?
 
+<br />
+
 ---
 ### Várakozik külső függőségre
 
 - Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
 - Mágikus összhang
+
+<br />
 
 ---
 ### Good to Have
@@ -25,6 +29,8 @@
 - Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
 - Sans betű kiirtása
+
+<br />
 
 ---
 ### Google Spreadsheet kompatibilitási hibák
