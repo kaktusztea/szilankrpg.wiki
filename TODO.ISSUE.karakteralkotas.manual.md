@@ -5,7 +5,9 @@
   - arkánumok / szférák  (oszlopok)
   - mágikus fortélyok  (levelek)
 
+<br />
 
+---
 ## Karakteralkotó manual
 
 - Ilyen még nincs, megcsinálni markdown-ban?
@@ -16,6 +18,8 @@ Leírni freetext-ben a karakteralkotás javasolt menetét.
 
 Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokban a képzettségek kiterjesztéseként. Példák.
 
+<br />
+
 ---
 ## [Nyitó oldalra](https://github.com/kaktusztea/km100/blob/master/README.md)
 
@@ -23,6 +27,7 @@ Nulláról építed fel a karakteredet, nincsenek kasztok.
 
 Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt.
 
+<br />
 
 ---
 ## Példakarakterek
