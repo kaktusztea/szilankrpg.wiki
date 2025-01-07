@@ -53,7 +53,7 @@ __
 
 ---
 
-## ⚜️`MODELL-C`: 
+## ⚜️`MODELL-C`: Nyelvismeret képzettség + SzF
 
 Legyen egy "**Nyelvismeret**" képzettség, amit Normál kiterjesztéssel terjesztenek ki a "Nyelv-XY" Szabad Fortélyok.
 
