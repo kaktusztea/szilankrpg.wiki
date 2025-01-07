@@ -9,6 +9,8 @@
 - X darab közepes tárgy
 - Y darab nagy tárgy
 
+<br />
+
 ---
 ## Kalandozók különleges képességei
 
@@ -38,10 +40,14 @@ Van, ami csak Kalandozóknak járjon.
 
 🟢 Bálint: ötlet JK vs NJK: az NJK ne kapjon Manőver Pontot.
 
+<br />
+
 ---
 ## KP / Szint
 
 Lehet, hogy `50` helyett `60 KP/Szint` kell.
+
+<br />
 
 ---
 ## Mágiaellenállás
@@ -50,12 +56,16 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 
 Beírni, ha kész.
 
+<br />
+
 ---
 ## Tradíciók vs Faj Tradíciók
 
 Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 
 → [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/km100/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
+
+<br />
 
 ---
 ## Fajok érzékei
@@ -65,6 +75,8 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 
 Konkrétan ezek szintjei mit adjanak és hogy viszonyuljanak a Vakharchoz. Ebben nem volt egyetértés.
 
+<br />
+
 ---
 
 ## Mágikus tradíciók későbbi tanulása ötlet
@@ -72,11 +84,14 @@ Konkrétan ezek szintjei mit adjanak és hogy viszonyuljanak a Vakharchoz. Ebben
 Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 3. szinttől "aktívak".\
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
 
+<br />
 
 ---
 ## Asztrális mágiaellenállás említése Tulajdonságokban
 
 Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
+
+<br />
 
 ---
 ## Érzékenység tulajdonság mihez kell
