@@ -2,6 +2,8 @@
 
 ### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
 
+<br />
+
 ---
 ## Lopakodás/Rejtőzés vs Észlelés
 
