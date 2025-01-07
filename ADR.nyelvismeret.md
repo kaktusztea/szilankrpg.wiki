@@ -1,51 +1,70 @@
-## Tervezésnapló: {Tartalom, probléma rövid címe}
-**2024-{xx-yy}**
+## Tervezésnapló: Nyelvismeret megvalósítása
+**2025-01-07**
 
-{Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
+A Nyelvismeret eléggé kakkuktojás. Sok nyelv van, nagyon függ a kaland jellegétől, a KM-től, hogy mennyire fontos. Lehet egészen jelentéktelen, vagy nyűg is, de indokolható az ellenkezője is.
+
+Nem biztos, hogy jó "versenyeztetni" más ismeretekkel, viszont külön szabályt hozni rá sem biztos, hogy jó.
 
 ---
 ## Megoldási modellek
 
-- ✅{első modell}
+Még nem választottunk véglegest. ✅ ❌
+
+- ❔`MODELL-A` (aktuális)
   - Ezt választottuk, mert {érvek felsorolása}
   - Jó, mert {pozitív következmények felsorolása}
   - Rossz, mert {negatív következmények felsorolása}
-- ❌{második modell}
-- ❌{harmadik modell}
+- ❔ `MODELL-B`
+- ❔ `MODELL-C`
 
 <br />
 
 ---
-## ⚜️`MODELL-A`: {első modell címe}
+## ⚜️`MODELL-A`: ingyenes  (aktuális)
 
-{példa, leírás}
+Ingyen lehet bármennyi nyelvet bármilyen fokon felvenni (`Alap`, `Udvari`). KM-mel kell egyeztetni előtörténet szempontjából.
 
 ### 🌀Előny-hátrány
 
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
+- Jó, mert egyszerű
+- Jó, mert nem versenyeztetjük más ismeretekkel
+__
+- Rossz, mert külön szabály
+- Rossz, mert ha nincs erőskezű KM, akkor a játékossal elszaladhat a ló.
+- Rossz, mert ha erős is a KM, konfliktusforrás lehet
 
 <br />
 
 
+---
+## ⚜️`MODELL-B`: Szabad Fortély
 
-**MODELL-A** (aktuális)
-- ingyen lehet bármennyi nyelvet bármilyen fokon felvenni (Alap, Udvari)
-- KM-mel kell egyeztetni előtörténet szempontjából
-- Hátránya: túl lehet tolni könnyen, KM-mel veszekedés, stb.
+Legyen minden nyelv Szabad Fortély: "Nyelvismeret - toroni - Alap"; Nyelvismeret - toroni - Udvari"
 
-**MODELL-B**
-- legyen minden nyelv Szabad Fortély
-- "Nyelvismeret - toroni - Alap"; Nyelvismeret - toroni - Udvari"
-- Hátránya:
-  - a nyelv fortély nem terjeszt ki semmit (képzettséget)! Kivétel lenne.
-  - a Szabad Fortélyok 2 fokúak mind. Itt 2 fokról beszélünk (Alap, Udvari). Hogy legyen? Még egy kivétel..
-  - a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal. Ez nem jó.
+### 🌀Előny-hátrány
 
-**MODELL-C**
-- legyen egy "Nyelvismeret" képzettség, amit Normál kiterjesztéssel terjesztenek ki a "Nyelv-XY" Szabad Fortélyok.
-- Tehát Nyelvismeret - 6.szint, de nincs meg a toroni, akkor a toronit 3.szinten beszéli (`-3` a Normál kiterjesztésnél a hiány bünti).
+- Jó, mert nem lesz kivétel szabály
+- Jó, mert határt szabunk a korlátlan nyelvanulásnak ingyen.
+__
+- Rossz, mert a nyelv fortély nem terjeszt ki semmit (képzettséget)! Kivétel lenne.
+- Rossz, mert a Szabad Fortélyok `1` fokúak mind. Itt `2` fokról beszélünk (`Alap`, `Udvari`). Hogy legyen? Még egy kivétel..
+- Rossz, mert a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal.
 
+
+---
+
+## ⚜️`MODELL-C`: 
+
+Legyen egy "**Nyelvismeret**" képzettség, amit Normál kiterjesztéssel terjesztenek ki a "Nyelv-XY" Szabad Fortélyok.
+
+Tehát **Nyelvismeret** - `6.szint`, de nincs meg a toroni, akkor a toronit `3.szinten` beszéli (`-3` a Normál kiterjesztésnél a hiány bünti).
+
+### 🌀Előny-hátrány
+
+- Jó, mert illeszkedik a rendszerbe (képzettségek, Szabad Fortélyok)
+- Jó, mert nem nincs/van elvágólagos van/nincs ismeret. Megengedőbb.
+__
+- Semleges: narratív jelleget ad
+__
+- Rossz, mert az Alap/Udvari probléma továbbra sem megoldott: ez `2 fok`, míg a Szabad Fortélyok mind `1 fokúak`.
+- Rossz, mert a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal.
