@@ -1,0 +1,88 @@
+## Tervezésnapló: Gyors kezdeményezés fortély
+**2025-01-07**
+
+Vita van a bónuszról és hogy hány fokú legyen.
+
+Ha `2 fokú` lesz, lehetne ez a követelmény:
+- `1. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
+- `2. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
+
+🟢 Bálint: `MODELL-E` a favoritom.
+
+---
+## Megoldási modellek
+
+Még nem választottunk.
+
+- ✅`MODELL-X`
+  - Ezt választottuk, mert {érvek felsorolása}
+  - Jó, mert {pozitív következmények felsorolása}
+  - Rossz, mert {negatív következmények felsorolása}
+- ❌`MODELL-X`
+- ❌`MODELL-X`
+
+<br />
+
+---
+## ⚜️`MODELL-A`: 1 fokú, `+4` bónusszal (aktuális)
+
+Legyen 1 fokú fortély, `KÉ:+4` bónuszt adjon.
+
+### 🌀Előny-hátrány
+
+- Jó, mert egyszerű.
+- Rossz, mert nem biztos, hogy jó skála ez.
+
+<br />
+
+---
+## ⚜️`MODELL-B`: Márk 2 fokú, nagy bónusszal
+
+Legyen `2 fokú`, de nagyobb bónusz:
+- `1.fok`: `KÉ:+4`
+- `2.fok`: `KÉ:+8`
+
+### 🌀Előny-hátrány
+
+- Jó, mert ⭕{érv-1}
+- Jó, mert ⭕{érv-2}
+- Semleges, mert ⭕{érv-1}
+- Rossz, mert ⭕{érv-1}
+- Rossz, mert ⭕{érv-2}
+
+<br />
+
+
+---
+## ⚜️`MODELL-C`: 2 fokú, bónusz felezéssel
+
+🔺Szerintem **MODELL-B** túl táp.
+
+Legyen
+- `1.fok`: `KÉ:+2`
+- `2.fok`: `KÉ:+4`
+- ??`3.fok`: `KÉ:+6`  (esetleg legyen `3` fokú)
+
+### 🌀Előny-hátrány
+
+- Jó, mert ⭕{érv-1}
+- Jó, mert ⭕{érv-2}
+- Semleges, mert ⭕{érv-1}
+- Rossz, mert ⭕{érv-1}
+- Rossz, mert ⭕{érv-2}
+
+<br />
+
+---
+## ⚜️`MODELL-D`: 2 fokú, 1 fok ad `KÉ:+3` bónuszt
+
+Matekban így jönne is, ha a `HM` értékével azonos `KP` igényt akarunk:
+- `1 HM = 2KP`
+- `KÉ:+3 == 3x2 = 6 KP`, ami pont egyenlő `1` fortély fok `KP` igényével. Tehát:
+- `1.fok: KÉ:+3`
+- `2.fok: KÉ:+6`
+
+### 🌀Előny-hátrány
+
+- Jó, mert passzol a `KP` igény a HM `KP` igényéhez
+- Rossz, mert ⭕{érv-1}

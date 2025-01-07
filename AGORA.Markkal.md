@@ -9,23 +9,9 @@
 <br />
 
 ---
-## 1️⃣ Gyors kezdeményezés  (harci)
+## 1️⃣ Gyors kezdeményezés (harci fortély) felülvizsgálata
 
-**MODELL-A**
-- `1. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
-- `2. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
-
-**MODELL-B: Márk által javasolt növelés**
-- maradjon `2 fokú`, de nagyobb bónusz: `KÉ:+4`, `KÉ:+8`
-
-**MODELL-C**
-- 🔺Szerintem **MODELL-B** túl táp.
-- Legyen `KÉ:+2`, `KÉ:+4`. Esetleg legyen `3` fokú és lehessen `KÉ:+6` is?
-
-**MODELL-D**
-- Matekban így jönne is, ha a HM-mel azonos értékeket akarunk:
-- `KÉ:+3 == 3x2 = 6 KP  == 1 fortély fok` tehát
-- `1.fok: KÉ:+3`; `2.fok: KÉ:+6`
+[Bővebben itt](ADR.gyors.kezdemenyezes.fortely.md)
 
 <br />
 

@@ -112,7 +112,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-- [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes)
+- [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely.md)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Játékstílus](ADR.jatekstilus)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
