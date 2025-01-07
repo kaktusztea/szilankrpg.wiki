@@ -135,7 +135,7 @@ Márknak van még egy `MODELL-E` javaslata.
 
 A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie
 
-Bálint: több fokú legyen
+🟢 Bálint: több fokú legyen
 - `1. fok`: nagyon jól ismert másik fél kell, akivel már volt telepátia kapcsolat
 - `2. fok`: tucatszor látott személy, akivel már volt telepátia kapcsolat
 - `3. fok`: egyszer látott személy, akivel már volt telepátia kapcsolat
