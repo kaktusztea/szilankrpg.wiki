@@ -7,6 +7,8 @@ Nem biztos, hogy jó "versenyeztetni" más ismeretekkel, viszont külön szabál
 
 🟢 Bálint: Én jelenleg a `MODELL-D` verziót favorizálom.
 
+<br />
+
 ---
 ## Megoldási modellek
 
