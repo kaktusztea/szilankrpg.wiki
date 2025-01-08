@@ -56,10 +56,8 @@ Egy NJK fixen `2 MP`-t kap.
 ### 🌀Előny-hátrány
 
 - Jó, mert ⭕{érv-1}
-- Jó, mert ⭕{érv-2}
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-2}
 
 <br />
 
@@ -71,10 +69,8 @@ Egy NJK `MP` értéke mindig `0-2` között legyen.
 ### 🌀Előny-hátrány
 
 - Jó, mert ⭕{érv-1}
-- Jó, mert ⭕{érv-2}
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-2}
 
 <br />
 
@@ -87,10 +83,8 @@ Ne kapjanak egyáltalán.
 ### 🌀Előny-hátrány
 
 - Jó, mert ⭕{érv-1}
-- Jó, mert ⭕{érv-2}
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-2}
 
 <br />
 
@@ -102,7 +96,5 @@ Kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
 ### 🌀Előny-hátrány
 
 - Jó, mert ⭕{érv-1}
-- Jó, mert ⭕{érv-2}
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-2}
