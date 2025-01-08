@@ -33,9 +33,6 @@ Ingyen lehet bármennyi nyelvet bármilyen fokon felvenni (`Alap`, `Udvari`). KM
 
 - Jó, mert egyszerű
 - Jó, mert nem versenyeztetjük más ismeretekkel
-
-__
-
 - Rossz, mert külön szabály
 - Rossz, mert ha nincs erőskezű KM, akkor a játékossal elszaladhat a ló.
 - Rossz, mert ha erős is a KM, konfliktusforrás lehet
@@ -51,9 +48,6 @@ Legyen minden nyelv Szabad Fortély: "Nyelvismeret - toroni - Alap"; Nyelvismere
 
 - Jó, mert nem lesz kivétel szabály
 - Jó, mert határt szabunk a korlátlan nyelvanulásnak ingyen.
-
-__
-
 - Rossz, mert a nyelv fortély nem terjeszt ki semmit (képzettséget)! Kivétel lenne.
 - Rossz, mert a Szabad Fortélyok `1` fokúak mind. Itt `2` fokról beszélünk (`Alap`, `Udvari`). Hogy legyen? Még egy kivétel..
 - Rossz, mert a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal.
@@ -72,9 +66,6 @@ Tehát **Nyelvismeret** - `6.szint`, de nincs meg a toroni, akkor a toronit `3.s
 
 - Jó, mert illeszkedik a rendszerbe (képzettségek, Szabad Fortélyok)
 - Jó, mert nem nincs/van elvágólagos van/nincs ismeret. Megengedőbb.
-
-__
-
 - Semleges: narratív jelleget ad
 
 __
@@ -99,11 +90,5 @@ Példa:
 - Jó, mert az elosztható pont nagyságrendje jól passzol egy életúthoz: max `15` pont lesz elosztható, ami `15` nyelv Alap szinten, `7` Udvari szinten.
 - Jó, mert egyszerű.
 - Jó, mert a nyelvek nem "versenyeznek" egy alrendszerben a színesítő Szabad Fortélyokkal.
-
-__
-
 - Semleges: nem akkora dráma ez a kivétel szabály. A képzettségrendszerbe jól passzol, onnan származik le a kivétel szabály.
-
-__
-
 - Rossz, mert azért mégiscsak kivétel szabály.
