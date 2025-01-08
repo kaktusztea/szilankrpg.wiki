@@ -21,7 +21,6 @@ Még nem választottunk véglegest. ✅ ❌
 - ❔ `MODELL-B`
 - ❔ `MODELL-C`
 - ❔ `MODELL-D`
-- ❔ `MODELL-E`
 
 <br />
 
@@ -42,28 +41,13 @@ Manőver Pontok =
 
 ### 🌀Előny-hátrány
 
-- Jó, mert ⭕{érv-1}
-- Jó, mert ⭕{érv-2}
-- Semleges, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-2}
-
-<br />
-
----
-## ⚜️`MODELL-B`: Fix `2 MP`
-
-Egy NJK fixen `2 MP`-t kap.
-
-### 🌀Előny-hátrány
-
 - Jó, mert egyszerű
 - Rossz, mert a JK (talán) tud kalkulálni az NJK erőforrásaival
 
 <br />
 
 ---
-## ⚜️`MODELL-C`: mindig `0-2` között
+## ⚜️`MODELL-B`: mindig `0-2` között
 
 Egy NJK `MP` értéke mindig `0-2` között legyen.
 
@@ -77,7 +61,7 @@ Egy NJK `MP` értéke mindig `0-2` között legyen.
 
 
 ---
-## ⚜️`MODELL-D`: Ne kapjon MP-t az NJK
+## ⚜️`MODELL-C`: Ne kapjon MP-t az NJK
 
 Ne kapjanak egyáltalán.
 
@@ -89,7 +73,7 @@ Ne kapjanak egyáltalán.
 <br />
 
 ---
-## ⚜️`MODELL-E`: MP ne legyen, de `+1` bónusz konstans
+## ⚜️`MODELL-D`: MP ne legyen, de `+1` bónusz konstans
 
 Kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
 
