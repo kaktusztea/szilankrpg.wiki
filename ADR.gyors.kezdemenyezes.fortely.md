@@ -7,7 +7,7 @@ Ha `2 fokú` lesz, lehetne ez a követelmény:
 - `1. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
 - `2. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
 
-🟢 Bálint: `MODELL-E` a favoritom.
+🟢 Bálint: `MODELL-D` a favoritom.
 
 ---
 ## Megoldási modellek
@@ -45,10 +45,8 @@ Legyen `2 fokú`, de nagyobb bónusz:
 ### 🌀Előny-hátrány
 
 - Jó, mert ⭕{érv-1}
-- Jó, mert ⭕{érv-2}
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-2}
 
 <br />
 
@@ -66,10 +64,8 @@ Legyen
 ### 🌀Előny-hátrány
 
 - Jó, mert ⭕{érv-1}
-- Jó, mert ⭕{érv-2}
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-2}
 
 <br />
 
