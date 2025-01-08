@@ -1,6 +1,6 @@
 # AGÓRA Márkkal
 
-## 0️⃣ Táp-kategóriákba sorolni minden ismeretet
+## ⚜️ Táp-kategóriákba sorolni minden ismeretet
 
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
@@ -18,28 +18,32 @@ __
 <br />
 
 ---
-## 1️⃣ Gyors kezdeményezés (harci fortély) felülvizsgálata
+## ⚜️ Gyors kezdeményezés (harci fortély) felülvizsgálata
 
 [Bővebben itt](ADR.gyors.kezdemenyezes.fortely)
 
 <br />
 
 ---
-## 2️⃣ Feketemágia hatása Edzettségre
-- Max felső limit Edzettségre? Ez egyszerű
-- próbáljunk ne kivételszabályt csinálni
+## ⚜️ Max HM
+
+[ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+
+Aktuális: `MODELL-D`
+
+Márknak van még egy `MODELL-E` javaslata.
 
 <br />
 
 ---
-## 3️⃣ Tradíciók jellemzői
+## ⚜️ Tradíciók jellemzői
 
 [link](STUDY.tradiciok.jellemzoi)
 
 <br />
 
 ---
-## 4️⃣ Tradíció szintekhez kötött kötelező, aztán elhagyható
+## ⚜️ Tradíció szintekhez kötött kötelező, aztán elhagyható elemei
 
 - komponensek
 - rítus
@@ -58,9 +62,9 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 <br />
 
 ---
-## 5️⃣ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
+## ⚜️ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
 
-## ⚜️ 1. megbeszélés
+## 🔆 1. megbeszélés
 
 Kör elején megkérdezni h "akar valaki" varázsolni?
 - ha igen, akkor 
@@ -75,7 +79,7 @@ At-Will
 - ha átlóg akkor is resetelődik a Varázskeret
 
 
-## ⚜️ 2. megbeszélésre
+## 🔆 2. megbeszélésre
 - Mi lenne, ha max akkora varázslatot lehetne harcban ellőni, ami belefér a Varázskeretbe
 - Át lehetne pakolni Aurafejlesztés képzettség pontokból Varázskeretbe. 1:1 ? 🔺B: ezt ne🔺
 
@@ -91,7 +95,7 @@ Ne legyen bonyolult és sok számolás.
 <br />
 
 ---
-## 6️⃣ Arkánum képzettségpróba
+## ⚜️ Arkánum képzettségpróba
 
 - Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
 - Lehet, hogy az Erősség és Komplexitás közül a magasabbra kelljen csak próbát dobni?
@@ -99,7 +103,7 @@ Ne legyen bonyolult és sok számolás.
 <br />
 
 ---
-## 7️⃣ Mágia Komplexitás ÉS Erősség dobálás
+## ⚜️ Mágia Komplexitás ÉS Erősség dobálás
 
 Ha biztos tudásból van, akkor nem is kell dobni.
 
@@ -110,7 +114,7 @@ Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elv
 <br />
 
 ---
-## 8️⃣ Orvoslás == Gyógyítás Arkánum
+## ⚜️ Orvoslás == Gyógyítás Arkánum
 
 Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
 
@@ -121,7 +125,7 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 <br />
 
 ---
-## 9️⃣ Tradíciók egymás mellett
+## ⚜️ Tradíciók egymás mellett
 
 - Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
 - Mágiatradícióból 1-et vehetsz fel (?)
@@ -129,18 +133,7 @@ A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal ha
 <br />
 
 ---
-## 🔟 Max HM
-
-[ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
-
-Aktuális: `MODELL-D`
-
-Márknak van még egy `MODELL-E` javaslata.
-
-<br />
-
----
-## 1️⃣1️⃣ Mentálfonál kialakítása fortély
+## ⚜️ Mentálfonál kialakítása fortély
 
 A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie
 
@@ -152,7 +145,7 @@ A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a má
 <br />
 
 ---
-## 1️⃣2️⃣ Varázslók hatótávja
+## ⚜️ Varázslók hatótávja
 
 `Aurafejlesztés képzettség x3 méter`
 
@@ -167,6 +160,13 @@ A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a má
 <br />
 
 ---
-## 9️⃣9️⃣Vegyes kis kérdések
+## ⚜️ Feketemágia hatása Edzettségre
+- Max felső limit Edzettségre? Ez egyszerű
+- próbáljunk ne kivételszabályt csinálni
+
+<br />
+
+---
+## ⚜️ Vegyes kis kérdések
 
 Sogron tüze melyik szféra? Anyag vagy Jelenségek?
