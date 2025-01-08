@@ -132,7 +132,7 @@ Jó -e így.
 ---
 ##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
 
-Miket?
+Jelenleg 4 képzettséget. Kell -e több?
 
 <br />
 
