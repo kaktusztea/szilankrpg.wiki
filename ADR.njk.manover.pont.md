@@ -7,6 +7,8 @@ Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról 
 
 Hány Manőver Pontot kapjon egy NJK?
 
+Megjegyzés: [Manőver Pontok számítása](https://github.com/kaktusztea/km100/blob/master/md/066_02_manover_pontok.md). Mindig `[0-4]` között mozog.
+
 ---
 ## Megoldási modellek
 
