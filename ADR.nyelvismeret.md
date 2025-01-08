@@ -67,9 +67,6 @@ Tehát **Nyelvismeret** - `6.szint`, de nincs meg a toroni, akkor a toronit `3.s
 - Jó, mert illeszkedik a rendszerbe (képzettségek, Szabad Fortélyok)
 - Jó, mert nem nincs/van elvágólagos van/nincs ismeret. Megengedőbb.
 - Semleges: narratív jelleget ad
-
-__
-
 - Rossz, mert az Alap/Udvari probléma továbbra sem megoldott: ez `2 fok`, míg a Szabad Fortélyok mind `1 fokúak`.
 - Rossz, mert a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal.
 
