@@ -7,22 +7,6 @@
 <br />
 
 ---
-## Táp-kategóriákba rangsorolás
-
-[Fortélyok táp-kategóriái - szabályok](ADR.fortelyok.tap.kategoriai)
-
-[Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-
-<br />
-
-- Legyen inkább csak `4` fokú a táposság-skála. Adaptálni a táblázatot.
-- A 4 fokú fortélyokat 3 fokúvá alakítani. A `4.fokot` spéci bónuszba lehetne áttenni.
-  - "Harcos elme" az egyetlen ilyen
-- Az `1.` táposság szint a Szabad Fortélyok jellemzője legyen
-- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
-
-
----
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
