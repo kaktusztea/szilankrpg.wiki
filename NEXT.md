@@ -23,18 +23,6 @@
 
 
 ---
-## [Páros harc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/paros_harc.md) fortély
-
-- 3 ellenfélig nincs túlerőből adódó VÉ csökkenés
-  - ez miért van? Ilyen nincs már.
-- 3 ellenfél felett VÉ:-5 plusz ellenfelenként mindkét alkalmazóra
-  - ez miért van? Ilyen nincs már?
-
-Alapeset: TODO
-
-<br />
-
----
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
