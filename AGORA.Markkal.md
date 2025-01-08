@@ -64,7 +64,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 ---
 ## ⚜️ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
 
-## 🔆 1. megbeszélés
+### 🔆 1. megbeszélés
 
 Kör elején megkérdezni h "akar valaki" varázsolni?
 - ha igen, akkor 
@@ -79,12 +79,13 @@ At-Will
 - ha átlóg akkor is resetelődik a Varázskeret
 
 
-## 🔆 2. megbeszélésre
+### 🔆 2. megbeszélésre
 - Mi lenne, ha max akkora varázslatot lehetne harcban ellőni, ami belefér a Varázskeretbe
 - Át lehetne pakolni Aurafejlesztés képzettség pontokból Varázskeretbe. 1:1 ? 🔺B: ezt ne🔺
 
 Most a max Varázskeret: 51 (21 + 15 + 15)
 
+<br />
 
 ### Erős varázslat ellövésének módjai
 1. nagyobb erősség
