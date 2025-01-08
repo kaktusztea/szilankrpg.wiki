@@ -97,5 +97,11 @@ Példa:
 - Jó, mert az elosztható pont nagyságrendje jól passzol egy életúthoz: max `15` pont lesz elosztható, ami `15` nyelv Alap szinten, `7` Udvari szinten.
 - Jó, mert egyszerű.
 - Jó, mert a nyelvek nem "versenyeznek" egy alrendszerben a színesítő Szabad Fortélyokkal.
+
+__
+
 - Semleges: nem akkora dráma ez a kivétel szabály. A képzettségrendszerbe jól passzol, onnan származik le a kivétel szabály.
+
+__
+
 - Rossz, mert azért mégiscsak kivétel szabály.
