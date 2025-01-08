@@ -22,6 +22,8 @@ Ilyenkor mindkét fél többször dobjon? Vagy csak az egyik?
 
 Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
 
+Példa: ügyész vs védőügyvéd záróbeszédei.
+
 <br />
 
 ---
