@@ -80,6 +80,8 @@ __
 - Rossz, mert az Alap/Udvari probléma továbbra sem megoldott: ez `2 fok`, míg a Szabad Fortélyok mind `1 fokúak`.
 - Rossz, mert a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal.
 
+<br />
+
 ---
 ## ⚜️`MODELL-D`: Nyelvismeret képzettség szint pontjainak elosztása
 
