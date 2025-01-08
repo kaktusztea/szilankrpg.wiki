@@ -200,6 +200,33 @@ Maradék hiányzó részt kidolgozni.
 <br />
 
 ---
+## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
+
+[Nyitott problémák - TODO/ISSUE](TODO.ISSUE.meregrendszer)
+
+<br />
+
+---
+## Ősi nyelv ismerete képzettség
+
+→ [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
+
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
+
+A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
+
+→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+
+<br />
+
+---
+## Zuhanás, megégés, zúzódásból adódó sebesülések
+
+Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+
+<br />
+
+---
 ## Varázslók Mágikus Akarata
 
 Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
@@ -218,36 +245,9 @@ Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erő
 <br />
 
 ---
-## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
-
-[Nyitott problémák - TODO/ISSUE](TODO.ISSUE.meregrendszer)
-
-<br />
-
----
-## Zuhanás, megégés, zúzódásból adódó sebesülések
-
-Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
-
-<br />
-
----
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
-
-<br />
-
----
-## Ősi nyelv ismerete képzettség
-
-→ [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
-
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
-
-A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
-
-→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
 
 <br />
 
