@@ -76,3 +76,21 @@ __
 
 - Rossz, mert az Alap/Udvari probléma továbbra sem megoldott: ez `2 fok`, míg a Szabad Fortélyok mind `1 fokúak`.
 - Rossz, mert a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal.
+
+---
+## ⚜️`MODELL-D`: Nyelvismeret képzettség szint pontjainak elosztása
+
+Nyelvismeret minden szintje elosztható tetszőlegesen. Mindegyik szint pont `1 fokot` ad "Nyelv-xy" fortélyra.
+
+Példa:
+- "Nyelv: Ereni" - Alap (`1 pont`)
+- "Nyelv: Ereni" - Udvari (`2 pont`)
+
+
+### 🌀Előny-hátrány
+
+- Jó, mert az elosztható pont nagyságrendje jól passzol egy életúthoz: max `15` pont lesz elosztható, ami `15` nyelv Alap szinten, `7` Udvari szinten.
+- Jó, mert egyszerű.
+- Jó, mert a nyelvek nem "versenyeznek" egy alrendszerben a színesítő Szabad Fortélyokkal.
+- Semleges: nem akkora dráma ez a kivétel szabály. A képzettségrendszerbe jól passzol, onnan származik le a kivétel szabály.
+- Rossz, mert azért mégiscsak kivétel szabály.
