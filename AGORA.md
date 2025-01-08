@@ -34,20 +34,7 @@ Utólag is bele lehessen tenni az Ellenpróbába, ha látszik, hogy nem sikerül
 ---
 ## NJK Manőver Pont
 
-A JK parti a kaland során folyamatosan használja pontjait, az ellenfelek mindig fullon várják őket.
-
-Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról indul - ez igazságtalan.
-
-
-**MODELL-A**: fele annyi MP-t kapjanak, mint amennyi járna nekik szabály szerint
-
-**MODELL-B**: fixen `2 MP`-t kapjanak
-
-**MODELL-C**: mindig `0-2` között legyen?
-
-**MODELL-D**: ne kapjanak egyáltalán
-
-**MODELL-E**: kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
+[Részletek itt](ADR.njk.manover.pont)
 
 <br />
 

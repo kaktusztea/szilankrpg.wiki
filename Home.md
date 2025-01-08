@@ -124,6 +124,7 @@ Ezzel kéne legközelebb foglalkozni.
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [Mágia modellek](ADR.magia.modellek)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
+- [NJK Manőver Pont](ADR.njk.manover.pont)
 - [Nyelvismeret](ADR.nyelvismeret)
 - [Pszí integrálása](ADR.pszi)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
