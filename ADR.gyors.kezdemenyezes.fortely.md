@@ -9,6 +9,8 @@ Ha `2 fokú` lesz, lehetne ez a követelmény:
 
 🟢 Bálint: `MODELL-D` a favoritom.
 
+<br />
+
 ---
 ## Megoldási modellek
 
