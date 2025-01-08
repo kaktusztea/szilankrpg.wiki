@@ -100,14 +100,14 @@ Használatának generalizálása.
 ---
 ## Status alignments
 
-[Bővebben itt](TODO.ISSUE.harcrendszer#status-alignments)
+[Részletek itt](TODO.ISSUE.harcrendszer#status-alignments)
 
 <br />
 
 ---
 ## Nyelvismeret hogy legyen?
 
-[Bővebben itt](ADR.nyelvismeret)
+[Részletek itt](ADR.nyelvismeret)
 
 <br />
 
@@ -125,7 +125,7 @@ Varázslónak mi adja meg??
 ---
 ## Két új gyógyulós fortély
 
-[Bővebben itt](TODO.ISSUE.fortelyok#gy%C3%B3gyul%C3%B3s-fort%C3%A9lyok)
+[Részletek itt](TODO.ISSUE.fortelyok#gy%C3%B3gyul%C3%B3s-fort%C3%A9lyok)
 
 <br />
 
