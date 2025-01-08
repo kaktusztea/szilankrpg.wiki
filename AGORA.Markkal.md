@@ -5,6 +5,15 @@
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 
+__
+- Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot.
+- A 4 fokú fortélyokat 3 fokúvá alakítani. A `4.fokot` spéci bónuszba lehetne áttenni.
+  - "Harcos elme" az egyetlen `4 fokú`!
+- Az `1.` táposság szint a Szabad Fortélyok jellemzője legyen
+- A `2.`  táposság szint a normál fortélyok `1.foka`
+- A `3.`  táposság szint a normál fortélyok `2.foka`
+- A `4.`  táposság szint a normál fortélyok `3.foka`
+- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
 
 <br />
 
