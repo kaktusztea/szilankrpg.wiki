@@ -29,6 +29,8 @@ Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
 
 Utólag is bele lehessen tenni az Ellenpróbába, ha látszik, hogy nem sikerült, mint a narratív rendszerekben?
 
+Ha igen, akkor lehessen tudni, hogy mennyivel nem lett meg? Tehát érdemes -e beletenni. Vagy legyen "vak" a játékos ilyenkor?
+
 <br />
 
 ---
