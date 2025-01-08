@@ -57,9 +57,8 @@ Egy NJK fixen `2 MP`-t kap.
 
 ### 🌀Előny-hátrány
 
-- Jó, mert ⭕{érv-1}
-- Semleges, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-1}
+- Jó, mert egyszerű
+- Rossz, mert a JK (talán) tud kalkulálni az NJK erőforrásaival
 
 <br />
 
@@ -70,9 +69,9 @@ Egy NJK `MP` értéke mindig `0-2` között legyen.
 
 ### 🌀Előny-hátrány
 
-- Jó, mert ⭕{érv-1}
-- Semleges, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-1}
+- Jó, mert jól belőhető
+- Semleges: nem tudom van -e értelme ilyen kis skálán variálni
+- Rossz, mert nem biztos h hoz annyit ez a skála h számolgatni kelljen
 
 <br />
 
@@ -84,9 +83,8 @@ Ne kapjanak egyáltalán.
 
 ### 🌀Előny-hátrány
 
-- Jó, mert ⭕{érv-1}
-- Semleges, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-1}
+- Jó, mert egyszerű
+- Rossz, mert az NJK (KM) nem tud variálni ezzel a változóval
 
 <br />
 
@@ -97,6 +95,6 @@ Kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
 
 ### 🌀Előny-hátrány
 
-- Jó, mert ⭕{érv-1}
-- Semleges, mert ⭕{érv-1}
-- Rossz, mert ⭕{érv-1}
+- Jó, mert egyszerű, gyors
+- Rossz, mert az NJK (KM) nem tud variálni ezzel a változóval
+- Rossz, mert NJK alkotáskor könnyű elfelejteni
