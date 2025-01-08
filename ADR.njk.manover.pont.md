@@ -27,7 +27,16 @@ Még nem választottunk véglegest. ✅ ❌
 ---
 ## ⚜️`MODELL-A`: Fele, mint amennyit a JK kap
 
-Egy NJK fele annyi MP-t kapjon, mint amennyi a JK számára járna.
+Egy NJK fele annyi `MP` javadalmazást kapjon, mint amennyi egy JK számára járna.
+
+```
+Manőver Pontok =
+ ( Közelharc
+ + Kardvívás
+ + Zúzás
+ + Lándzsavívás )
+     / (2x TSz)  ↑
+```
 
 ### 🌀Előny-hátrány
 
