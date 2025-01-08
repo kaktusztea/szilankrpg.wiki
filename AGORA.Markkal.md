@@ -20,7 +20,7 @@ __
 ---
 ## 1️⃣ Gyors kezdeményezés (harci fortély) felülvizsgálata
 
-[Bővebben itt](ADR.gyors.kezdemenyezes.fortely.md)
+[Bővebben itt](ADR.gyors.kezdemenyezes.fortely)
 
 <br />
 
