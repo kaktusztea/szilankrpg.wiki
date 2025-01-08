@@ -14,13 +14,12 @@ Megjegyzés: [Manőver Pontok számítása](https://github.com/kaktusztea/km100/
 
 Még nem választottunk véglegest. ✅ ❌
 
-- ❔`MODELL-A` (aktuális)
+- ❔`MODELL-A`
   - Ezt választottuk, mert {érvek felsorolása}
   - Jó, mert {pozitív következmények felsorolása}
   - Rossz, mert {negatív következmények felsorolása}
 - ❔ `MODELL-B`
 - ❔ `MODELL-C`
-- ❔ `MODELL-D`
 
 <br />
 
@@ -41,27 +40,14 @@ Manőver Pontok =
 
 ### 🌀Előny-hátrány
 
-- Jó, mert egyszerű
-- Rossz, mert a JK (talán) tud kalkulálni az NJK erőforrásaival
-
-<br />
-
----
-## ⚜️`MODELL-B`: mindig `0-2` között
-
-Egy NJK `MP` értéke mindig `0-2` között legyen.
-
-### 🌀Előny-hátrány
-
-- Jó, mert jól belőhető
+- Jó, mert egyszerű, jól belőhető
 - Semleges: nem tudom van -e értelme ilyen kis skálán variálni
 - Rossz, mert nem biztos h hoz annyit ez a skála h számolgatni kelljen
 
 <br />
 
-
 ---
-## ⚜️`MODELL-C`: Ne kapjon MP-t az NJK
+## ⚜️`MODELL-B`: Ne kapjon MP-t az NJK
 
 Ne kapjanak egyáltalán.
 
@@ -73,7 +59,7 @@ Ne kapjanak egyáltalán.
 <br />
 
 ---
-## ⚜️`MODELL-D`: MP ne legyen, de `+1` bónusz konstans
+## ⚜️`MODELL-C`: MP ne legyen, de `+1` bónusz konstans
 
 Kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
 
