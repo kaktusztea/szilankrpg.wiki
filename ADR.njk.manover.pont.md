@@ -1,7 +1,7 @@
 ## Tervezésnapló: NJK Manőver Pontok
 **2025-01-08**
 
-A JK parti a kaland során folyamatosan használja pontjait, az ellenfelek mindig fullon várják őket.
+Amíg a JK parti a kaland során folyamatosan használja Manőver Pontjait, addig az ellenfelek mindig fullon várják őket.
 
 Ha az NJK ellenfél is ugyanazt a javadalmazást kapja, akkor ő mindig maxról indul - ez igazságtalan.
 
