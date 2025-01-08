@@ -40,7 +40,6 @@ __
 
 <br />
 
-
 ---
 ## ⚜️`MODELL-B`: Szabad Fortély
 
@@ -57,6 +56,7 @@ __
 - Rossz, mert a Szabad Fortélyok `1` fokúak mind. Itt `2` fokról beszélünk (`Alap`, `Udvari`). Hogy legyen? Még egy kivétel..
 - Rossz, mert a nyelvek egy alrendszerben "versenyeznek" a színesítő Szabad Fortélyokkal.
 
+<br />
 
 ---
 
