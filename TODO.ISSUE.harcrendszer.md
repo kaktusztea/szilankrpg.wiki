@@ -24,6 +24,8 @@ Ilyenek lehetnének:
 - Varázslás / pszi használat elvesztése
 ...
 
+🟢 Bálint: ez egy konkrét lista legyen konkrét hatásokkal? Ha igen, mire "húzzuk rá"?
+
 <br />
 
 ---
