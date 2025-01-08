@@ -2,7 +2,7 @@
 
 ## Gyógyulós fortélyok
 
-❗ Nincs sok értelmük, a pap úgy is meggyógyítja??
+❗ Nincs sok értelmük, a pap úgy is meggyógyítja?? Ez a [Gyógyítás, gyógyulás](https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md) téma alap szemléletétől függ. Először azt tisztázzuk.
 
 ### Új fortély 1: Gyorsabb regenerálódás
 
