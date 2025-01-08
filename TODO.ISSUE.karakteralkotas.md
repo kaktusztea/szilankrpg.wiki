@@ -38,7 +38,7 @@ Van, ami csak Kalandozóknak járjon.
 - Az NJK készítésnél általában úgy sem Karakteralkotót használja a KM sokszor. A kiemelt NJK pedig legyen ugyanolyan erősség kategóriában. De TSz-szel is hangolható.
 - Kalandozó szerintem ne attól legyen, hogy táposabb számokban, hanem a lore miatt. Ebbe az `1.` pont pl. jó példa.
 
-🟢 Bálint: ötlet JK vs NJK: az NJK ne kapjon Manőver Pontot.
+🟢 Bálint: ötlet JK vs NJK: [az NJK kevesebb Manőver Pontot kapjon](https://github.com/kaktusztea/km100/wiki/ADR.njk.manover.pont).
 
 <br />
 
