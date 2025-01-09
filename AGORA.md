@@ -78,7 +78,7 @@ Ami még eszembe jutott, hogy esetleg a narratív pontok a hátterekhez kapcsol�
 
 Almát a körtével. Hogy kezeljük az ilyen hibrid helyzeteket? Van egyáltalán ilyen?
 
-🟣 Freevo: Milyen példák vannak erre? Nem lehet úgy kezelni, hogy "képzettség vs. képzetlenség" elleni próba? Azaz mindkét esetben ugyanarra a képzettségre kénytelen dobni mindkét játékos, csak ha az egyik játékos képzetlen, ezért az ellenfele +3-at kap? Még fizikai próbáknál is megkaphatná a +3-at, mert ha nincs meg a megfelelő technikája, akkor baszhatja. 
+🟣 Freevo: Milyen példák vannak erre? Nem lehet úgy kezelni, hogy "képzettség vs. képzetlenség" elleni próba? Azaz mindkét esetben ugyanarra a képzettségre kénytelen dobni mindkét játékos, csak az egyik játékos képzetlen, ezért az ellenfele +3-at kap? Még fizikai próbáknál is megkaphatná a +3-at, mert ha nincs meg a megfelelő technikája, akkor baszhatja. 
 
 <br />
 
