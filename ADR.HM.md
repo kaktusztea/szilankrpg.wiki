@@ -99,7 +99,7 @@ Még megy a vacillálás. Egyelőre kipróbáljuk a `MODELL-D`-t.
 
 <br />
 
-## ⚜️`MODELL-E`: Márk II. → `Max HM szorzó == 1`
+## ⚜️`MODELL-E`: Márk II. → `SUM(harcmodor szintek) + harci fortély fokok`
 
 Márk: "A jelenlegi 3 Max HM szorzó túlságosan is magas. Ezzel két probléma van.
 
