@@ -59,7 +59,7 @@ Ha igen, akkor lehessen tudni, hogy mennyivel nem lett meg? Tehát érdemes -e b
 <br />
 
 ---
-## Faith point bevezetése
+## Fate point bevezetése
 
 - Narratív erőforrás
 - Esetleg Manőver Pont is ebbe olvadna bele? De ez nullázná a MP jól belőtt '0-4' skáláját! Szóval lehet, hogy mégis külön kéne. Viszont az még egy külön érték...
