@@ -21,6 +21,7 @@ Még nem választottunk véglegest. ✅ ❌
 - ❔ `MODELL-B`
 - ❔ `MODELL-C`
 - ❔ `MODELL-D`
+- ❔ `MODELL-E`
 
 <br />
 
