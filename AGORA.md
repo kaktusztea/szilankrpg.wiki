@@ -24,6 +24,18 @@ Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
 
 Példa: ügyész vs védőügyvéd záróbeszédei.
 
+🟣 Freevo: Jó lenne több példa erre a fajta dologra. Pl egy lovas üldözés a sivatagon át az ilyennek számít? 
+
+Két variációt tudok mondani, amiket más rendszerekből kölcsönözhetünk:
+
+**1. variáció: Nyílt végű összetett próba**
+
+Ld. GUMSHOE rendszer - Contest mechanika. Mindkét fél ugyanaz ellen a célszám ellen dob. Tehát mint a normál, komplex próbánál, a KM mond egy célszámot az első dobásra, és az azt követő dobások egy fokozattal könnyebbek. Viszont nem azt mondja a KM, hogy akkor még kettő másodlagos próbát kell dobni, hanem nyílt végű a másodlagos próbák száma. Az veszít, aki először elrontja. 
+
+**2. variáció: Megnyert dobások száma**
+
+Ld. FATE rendszer - Contest mechanika. Zárt végű a próbák száma, tehát a KM azt mondja, hogy akkor most 3 egymást követő próbadobásra van szüksége mindkét játékostól (de lehet 5, 7, 9 akármennyi, csak lehetőleg páratlan legyen). A játékosok egymás ellen dobnak, tehát nem fix a célszám. Minden ellendobásnál megjegyezzük (strigulázzuk), melyik játékos dobott nagyobbat, és a teljes próbatételt az nyeri, aki több ellendobást nyert meg.
+
 <br />
 
 ---
