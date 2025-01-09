@@ -286,6 +286,14 @@ Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erő
 
 🟢 Bálint: legalacsonyabb Lopakodásra dobunk (a partiból).
 
+🟣 Freevo: szerintem itt három dolog keveredik és ez nagyon fontos. A segítés más, mint a csapatmunka, és más, mint a "csoportos próbatétel". Én nem kezelném egyben ezt a három dolgot, mert nagyon más vonzataik vannak.
+
+- segítés: egy karakter, aki ért valamihez, segít egy másik karakternek, aki szintén ért az adott dologhoz
+- csapatmunka (pl. építeni egy hatalmas csapdát, amihez kell mechanika, ácsolás, kovácsolás, tervezés, koordináció): egy komplex feladatot többen egyszerre végeztek el, felosztva azt részfeladatokra
+- csoportos próbatétel (pl csoportos lopakodás): egymás megsegítése nélkül (vagy egymást csak korlátozottan segítve) mindannyiótoknak meg teljesíteni kell egy feladatot
+
+Ezt a hármat sztem három különböző módon kell modellezni.
+
 <br />
 
 #### ⚜️ CASE-1: Ne basszuk el
