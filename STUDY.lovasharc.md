@@ -10,10 +10,10 @@
 - [Lóról leesés](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lorol_leeses.md): a "Lovas harc" alá link a "[Szituációk](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lorol_leeses.md)" alól.
 
 ---
-### [Lovas Manőverek](https://github.com/kaktusztea/km100/blob/master/md/066_07_lovas_manoverek.md)
+### [Lovas, léglovas Manőverek](https://github.com/kaktusztea/km100/blob/master/md/067_04_lovas_leglovas_manoverek.md)
 
-- kidolgozni őket
-- a lovasnak melyik harcmodor alapja számítson? Adódjon össze a kettő??
+- kidolgozni még
+- Manőver Alap ugyanaz legyen..? Igen, esetleg az Ellenpróba Nehézségek legyenek alacsonyak..?
 - [Lótáncoltatás](https://github.com/kaktusztea/km100/blob/master/md/067_04_lovas_leglovas_manoverek.md#man%C5%91ver-l%C3%B3t%C3%A1ncoltat%C3%A1s) manőver esetén a Célzás Mozgás szorzója mennyi?
 
 ---
