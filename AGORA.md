@@ -33,6 +33,8 @@ Utólag is bele lehessen tenni az Ellenpróbába, ha látszik, hogy nem sikerül
 
 Ha igen, akkor lehessen tudni, hogy mennyivel nem lett meg? Tehát érdemes -e beletenni. Vagy legyen "vak" a játékos ilyenkor?
 
+🟣 Freevo: én nem tenném lehetővé, hogy utólag is költeni lehessen. Viszont egy dolgot hadd tegyek hozzá: **ha nem lehet utólag is elkölteni, akkor viszont a Végrehajtás fázis ne előzze meg az Ellenpróba fázist. Mégpedig azért, mert épp az a lényeg, hogy a játékosnak előre kell, mindenféle előzetes tudás nélkül felmérnie, hogy érdemes-e belekenni a próbába pontokat. Ha előbb dobjuk ki a Végrehajtást, akkor ezzel "megúszhatja" a pontok költését.
+
 <br />
 
 ---
