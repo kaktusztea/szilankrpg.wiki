@@ -14,7 +14,9 @@
 
 - kidolgozni még
 - Manőver Alap ugyanaz legyen..? Igen, esetleg az Ellenpróba Nehézségek legyenek alacsonyak..?
-- [Lótáncoltatás](https://github.com/kaktusztea/km100/blob/master/md/067_04_lovas_leglovas_manoverek.md#man%C5%91ver-l%C3%B3t%C3%A1ncoltat%C3%A1s) manőver esetén a Célzás Mozgás szorzója mennyi?
+- [Lótáncoltatás](https://github.com/kaktusztea/km100/blob/master/md/067_04_lovas_leglovas_manoverek.md#man%C5%91ver-l%C3%B3t%C3%A1ncoltat%C3%A1s)
+  - ne manőver legyen hanem taktika? Követelménye: Lovaglás/Léglovaglás próba (nem ellenpróba)
+  - manőver esetén a Célzás Mozgás szorzója mennyi?
 
 ---
 ### [Lovas harci taktikák](https://github.com/kaktusztea/km100/blob/master/md/067_03_lovas_harci_taktikak.md) kidolgozása
