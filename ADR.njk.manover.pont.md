@@ -9,6 +9,8 @@ Hány Manőver Pontot kapjon egy NJK?
 
 Megjegyzés: [Manőver Pontok számítása](https://github.com/kaktusztea/km100/blob/master/md/066_02_manover_pontok.md). Mindig `[0-4]` között mozog.
 
+🟣 Freevo: sztem a nameless NPC-k (pl. városőrök, vagy kardozni tudók élőholtak) ne kapjanak manőverpontot. Vagy kapjanak fixen egyet (tehát nem konstans 1 bónusz, hanem 1 ponttal gazdálkodhatnak). A nevezetes NJK-k, akik kidolgozottabb, nagyobb ellenfelek, azok viszont ugyanúgy kapjanak, mint a JK-k, és az se számít, ha a JK-k már "fáradtan" kerülnek vele szembe.
+
 ---
 ## Megoldási modellek
 
