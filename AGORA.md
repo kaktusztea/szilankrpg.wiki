@@ -73,6 +73,8 @@ Szerintem abból a szempontból jó lehet valamiféle narratív dolog, hogy ez j
 
 Ami még eszembe jutott, hogy esetleg a narratív pontok a hátterekhez kapcsolódhatnának, úgy mint a FATE-ben az aspektusok. Így az eddig főleg dekorációs jellegű (leíró, faji) hátterek valamiféle játékmechanikai potenciált kaphatnának. Ezt nem gondoltam át nagyon, de valami olyasmi lehetne, mint ahogy a FATE-ben az elköltött fate pontot meg kell magyarázni azzal, hogy melyik aspektust invokálod, úgy itt is lehetne az, hogy egy elkötött kalandozópont az egy hátteret "aktivál". Pl. törpe vagyok és éppen föld alatt vagyok, tehát megmondom, mennyi a pontos idő!
 
+🟢 Bálint: ez nagyon tetszik!
+
 <br />
 
 ---
