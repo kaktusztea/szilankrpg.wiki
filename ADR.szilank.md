@@ -3,6 +3,8 @@
 ## Tervezésnapló: Szilánk
 **2025-01-10**
 
+Igen, ez a FATE pont szerűség.
+
 A Kalandozókban szunnyadó Szilánk képes a valóságformálásra - ezért vakfolt minden Kalandozó a jósok számára.
 
 A Szilánk egy pontérték, amit csak és kizárólag Kalandozók kapnak, NJK nem kap (kivéve, ha ő is Kalandozó!).
