@@ -116,6 +116,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Játékstílus](ADR.jatekstilus)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
+- [km100 elnevezése](ADR.km100.elnevezese)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Pap: Domvik Pap](ADR.domvik.pap)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
