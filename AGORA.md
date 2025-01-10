@@ -84,13 +84,6 @@ Használatának generalizálása.
 <br />
 
 ---
-## Nyelvismeret hogy legyen?
-
-[Részletek itt](ADR.nyelvismeret)
-
-<br />
-
----
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
 
 Hány Akciója van egy karakternek?
