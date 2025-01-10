@@ -7,6 +7,12 @@
 <br />
 
 ---
+## Karakteralkotó ods
+
+- **Szilánk** pontértéknek cella
+- Nyelvismeret maradt fok számítása
+
+---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
