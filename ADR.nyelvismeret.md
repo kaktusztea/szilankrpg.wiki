@@ -5,7 +5,7 @@ A Nyelvismeret eléggé kakkuktojás. Sok nyelv van, nagyon függ a kaland jelle
 
 Nem biztos, hogy jó "versenyeztetni" más ismeretekkel, viszont külön szabályt hozni rá sem biztos, hogy jó.
 
-🟢 Bálint és 🟡 Márk: a `MODELL-E` verziót favorizáljuk.
+🟢 Bálint: a `MODELL-F` verziót favorizálom.
 
 <br />
 
