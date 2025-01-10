@@ -103,13 +103,6 @@ Használatának generalizálása.
 <br />
 
 ---
-## Kalandozó képességek
-
-[Részletek itt](TODO.ISSUE.karakteralkotas#kalandoz%C3%B3k-k%C3%BCl%C3%B6nleges-k%C3%A9pess%C3%A9gei)
-
-<br />
-
----
 ## Harci fortélyok manőver unlock
 
 [Részletek itt](TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock)

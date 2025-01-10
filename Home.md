@@ -115,6 +115,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Játékstílus](ADR.jatekstilus)
+- [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [km100 elnevezése](ADR.km100.elnevezese)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
