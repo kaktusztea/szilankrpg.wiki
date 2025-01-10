@@ -92,3 +92,5 @@ Ha szeretnénk valamiféle narratív ízt vinni a km100-ba, akkor jól át kell 
 Szerintem abból a szempontból jó lehet valamiféle narratív dolog, hogy ez jelképezheti azt, hogy Yneven a kalandozók tényleg különleges individuumok, akik a saját sorsuk kovácsai. Mivel ők nem vesznek részt a hagyományos értelmben vet lélekkörforgásban, kívül állnak az előre megírt sorson, ezért ők meg tudják változtatni a világ történelmének alakulását. Egy aprócska jelképe lehet ennek egy narratív pont. 
 
 Ami még eszembe jutott, hogy esetleg a narratív pontok a hátterekhez kapcsolódhatnának, úgy mint a FATE-ben az aspektusok. Így az eddig főleg dekorációs jellegű (leíró, faji) hátterek valamiféle játékmechanikai potenciált kaphatnának. Ezt nem gondoltam át nagyon, de valami olyasmi lehetne, mint ahogy a FATE-ben az elköltött fate pontot meg kell magyarázni azzal, hogy melyik aspektust invokálod, úgy itt is lehetne az, hogy egy elkötött kalandozópont az egy hátteret "aktivál". Pl. törpe vagyok és éppen föld alatt vagyok, tehát megmondom, mennyi a pontos idő!
+
+🟢 Bálint: ez nagyon tetszik!
