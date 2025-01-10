@@ -131,6 +131,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Pszí integrálása](ADR.pszi)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Slan](ADR.Slan)
+- [Szilánk](ADR.szilank.md)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 - [VÉ csökkentés](ADR.ve.csokkentes)
