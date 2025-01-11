@@ -6,6 +6,12 @@
 
 <br />
 
+——
+## Szilánk
+
+ADR-ből megcsinálni az éles szócikket. 
+
+
 ---
 ## Karakteralkotó ods
 
