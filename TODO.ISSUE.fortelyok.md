@@ -28,11 +28,11 @@ Bálint: Vakharcban a hangok kezelése értelemezése is benn van! Nem úgy mint
 - Monokrómban látsz
 - Nem látsz árnyékokat
 
-1. fok: Észlelés próba. Minden kör elején kell dobni  - ua mint Infra
+`1.fok`: Észlelés próba. Minden kör elején kell dobni  - ua mint Infra
 
-2.fok: nincs harci levonás (mint Vakharc 3.fok)  - ua mint Infra
-
-2.fok: olvasni tudsz, de bogarászni
+`2.fok`
+- nincs harci levonás (mint Vakharc 3.fok)  - ua mint Infra
+- olvasni tudsz, de bogarászni
 
 <br />
 
