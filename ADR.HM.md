@@ -9,6 +9,8 @@ Hány Harcérték Módosítót (`HM`) lehessen felvenni szintenként?
 - `1.` Kipróbáltuk, hogy váltottunk `MODELL-A`-ról `MODELL-D`-re.
 - `2.`Most kipróbáljuk, hogy váltunk `MODELL-D`-ról `MODELL-E`-re.  (TODO. Még nem történt meg a szabályváltoztatás)
 
+_
+
 - ❌ `MODELL-A`: `6 + Ügyesség`
 - ❌ `MODELL-B`: Konstans 8 vagy 9 vagy 10
 - ❌ `MODELL-C`: Márk: `(SUM(harcmodor szintek (3.felett csak!)) + harci fortély fokok) x 3`
