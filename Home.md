@@ -130,7 +130,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Nyelvismeret](ADR.nyelvismeret)
 - [Pszí integrálása](ADR.pszi)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
-- [Slan](ADR.Slan)
+- [Slan](ADR.slan.md)
 - [Szilánk](ADR.szilank)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)

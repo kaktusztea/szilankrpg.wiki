@@ -1,5 +1,7 @@
 # Slan ADR
 
+[Éles anyag Slan főfejezet](https://github.com/kaktusztea/km100/blob/master/md/110_slan.md)
+
 ## Inputs
 
 1. Magyar Gergely cikkét átnézni (rpg.hu). Ha kész a rendszer megkeresni e-mailben, hogy hajlandó-e adaptálni az ő írását. Ad-e engedélyt, stb.
@@ -11,7 +13,7 @@
 - Sárkány ébredése a mágikus sebzést (5.fok)
 
 ---
-## MODELL-B
+## MODELL-A
 
 A Slan Tradíció képzettség adja - szintekre szétszórva - az egyes különleges Slan diszciplínákat
 
@@ -46,7 +48,7 @@ __
 
 ---
 
-## MODELL-C
+## MODELL-B
 ## Harcművész, Kardművész
 
 - harcmodor megkötés: csak Közelharc, csak Kardvívás (?)
@@ -64,7 +66,9 @@ Mennyivel?
 
 <br />
 
-### Spéci Manőverek: felvehető fortélyok
+### Spéci Manőverek: felvehető slan fortélyok
+
+Lásd [Slan fortélyok](https://github.com/kaktusztea/km100/blob/master/md/046_slan_fortelyok.md) éles fejezet.
 
 Ezen fortélyok használata maga a Chi harc fogalma.
 

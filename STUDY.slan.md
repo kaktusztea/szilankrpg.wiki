@@ -1,6 +1,7 @@
 # Slan
 
-→ [Slan ADR](ADR.Slan) az alternatív ötletek gyűjtőhelye
+→ [Slan ADR](ADR.slan.md) az alternatív ötletek gyűjtőhelye\
+→ [Éles anyag Slan főfejezet](https://github.com/kaktusztea/km100/blob/master/md/110_slan.md)
 
 ## Slan fegyverek
 
@@ -11,9 +12,10 @@
 ---
 ## Slan Tradíció
 
-Primer képzettség, csak 1. szinten vehető fel
+Primer képzettség, csak `1.szinten` vehető fel
 
 ### Követelmények
+
 - előtörténet, iskola, mester
 - ember faj (a Xing nem játszható faj 🙂)
 - Pszí iskola képzettség megléte - nem lehet alacsonyabb, mint a Tradíció szintje
@@ -39,8 +41,9 @@ Ez a 4, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket,
 - Harcmeditáció (slan iskola/arkánum)
 
 ### MODELL-A
+
 - MODE-1: Egyedi (csak 1 arkánum használt)
-- MODE-2:        (egyszerre több arkánum használt)
+- MODE-2:  (egyszerre több arkánum használt)
 
 ### Chi-harc használat - MODE-1: Egyedi
 
