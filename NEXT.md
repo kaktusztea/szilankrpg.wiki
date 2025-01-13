@@ -6,6 +6,20 @@
 
 <br />
 
+## NJK Manőver Pont
+
+[Részletek itt](ADR.njk.manover.pont)
+
+<br />
+
+---
+## Inventory rendszer
+
+[Részletek itt](TODO.ISSUE.karakteralkotas#inventory-rendszer)
+
+<br />
+
+
 ---
 ## Szilánk
 

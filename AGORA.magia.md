@@ -1,57 +1,54 @@
-# AGÓRA Márkkal
+# AGÓRA - Mágia átbeszélendők személyesen
 
-## ⚜️ Táp-kategóriákba sorolni minden ismeretet
+## ⚜️ Mágikus Tradíciók jellemzői
 
-- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
-- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+Leírni nagy vonalakban, hogy milyen mégikus világképet társítunk az egyes mágikus tradíciókhoz.
 
-__
-- Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot.
-- A 4 fokú fortélyokat 3 fokúvá alakítani. A `4.fokot` spéci bónuszba lehetne áttenni.
-  - "Harcos elme" az egyetlen `4 fokú`!
-- Az `1.` táposság szint a Szabad Fortélyok jellemzője legyen
-- A `2.`  táposság szint a normál fortélyok `1.foka`
-- A `3.`  táposság szint a normál fortélyok `2.foka`
-- A `4.`  táposság szint a normál fortélyok `3.foka`
-- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
+[Bővebben itt](STUDY.tradiciok.jellemzoi)
 
 <br />
 
----
-## ⚜️ Gyors kezdeményezés (harci fortély) felülvizsgálata
 
-[Bővebben itt](ADR.gyors.kezdemenyezes.fortely)
+---
+## Varázslók Mágikus Akarata
+
+Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
+
+🟡 Márk szerint ne, maradjon az Af.
 
 <br />
 
+
 ---
-## ⚜️ Max HM
+## [Arkánumok](https://github.com/kaktusztea/km100/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/km100/blob/master/md/050_tradiciok.md)
 
-[ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 
-Aktuális: `MODELL-D`
-
-Márknak van még egy `MODELL-E` javaslata.
+Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
 
 <br />
 
----
-## ⚜️ Tradíciók jellemzői
 
-[link](STUDY.tradiciok.jellemzoi)
+---
+## Varázslás utáni kimerülés - Rizikó varázslatoknál
+
+→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 <br />
 
+
 ---
-## ⚜️ Tradíció szintekhez kötött kötelező, aztán elhagyható elemei
+## ⚜️ Mágikus Tradíció szintekhez kötött kötelező, aztán elhagyható elemei
 
 - komponensek
 - rítus
 - beleélés
 
-Tradíció szint ÉS Összpontosítás szintnek is??
-Vagy csak Tradíció?
-Lehet, hogy ez számokban külön nem jelenne meg, csak lore-ban.
+__
+
+- Tradíció szint ÉS Összpontosítás szintnek is??
+- Vagy csak Tradíció?
+- Lehet, hogy ez számokban külön nem jelenne meg, csak lore-ban.
 
 Pl. Varázskeret 18-tól már nem kellenek komponensek?
 
@@ -88,8 +85,9 @@ Most a max Varázskeret: 51 (21 + 15 + 15)
 <br />
 
 ### Erős varázslat ellövésének módjai
-1. nagyobb erősség
-2. bevállalok +1 varázslási időt: +X Erősség
+
+- `1.` nagyobb erősség
+- `2.` bevállalok +1 varázslási időt: +X Erősség
 
 Ne legyen bonyolult és sok számolás.
 

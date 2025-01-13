@@ -5,10 +5,12 @@ Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket
 [Táp kategória oldal](https://github.com/kaktusztea/km100/wiki/STUDY.Fortelyok.Tap.kategoriai): a korábbi oldal. Az elvek megismerésére még mindig jó.
 
 ### Próbára tehető, jól skálázandó ismeretek
+
 - Primer képzettség
 - Szekunder képzettség
 
 ### Nem próbás ismeretek
+
 - Fortély 4 fokú
 - Fortély 3 fokú
 - Fortély 2 fokú
@@ -52,16 +54,17 @@ Gyakorlatilag tehát a táp mértékétől függően kategorizáljuk őket. (a k
 
 Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a táblázatban megadott értékű KP-mennyiségnek kell lennie.
 
-> ⭕Még nem tudom, melyik oszlopot használjuk, fontos, hogy jól belőjük, mert ehhez kell igazítani majd mindent. Lehet, h az 1.kategóriára is kéne adni valami KP igényt, bár van, aminek nincs követelménye..⭕
+⭕Még nem tudom, melyik oszlopot használjuk, fontos, hogy jól belőjük, mert ehhez kell igazítani majd mindent. Lehet, h az 1.kategóriára is kéne adni valami KP igényt, bár van, aminek nincs követelménye..⭕
 
-|   |   |   |
-|---|---|---|
-|Táp-kategória|1. verzió (teszt)|2. verzió (teszt)|
-|1.kategória|0 KP⭕|0 KP⭕|
-|2.kategória|40 KP|50 KP|
-|3.kategória|80 KP|100 KP|
-|4.kategória|120 KP|150 KP|
-|5.kategória|160 KP|200 KP|
+⭕A KP értékek változtak amióta ez a táblázat elkészült. "Sűrűbb" lett a KP ⭕
+
+| Táp-kategória | 1. verzió (teszt) | 2. verzió (teszt) |
+| ------------- | ----------------- | ----------------- |
+| 1.kategória   | 0 KP⭕            | 0 KP⭕            |
+| 2.kategória   | 40 KP             | 50 KP             |
+| 3.kategória   | 80 KP             | 100 KP            |
+| 4.kategória   | 120 KP            | 150 KP            |
+| 5.kategória   | 160 KP            | 200 KP            |
 
 
 ---
@@ -72,15 +75,14 @@ Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a
 - Tulajdonságok: az alábbi táblázat szerint „számítanak be”:
 
 
-|   |   |   |
-|---|---|---|
-|Tulajdonság|KP érték (1.verzió)|KP érték (2.verzió)|
-|+0|0 KP (⭕?)|0 KP (⭕?)|
-|+1|10 KP|20 KP|
-|+2|30 KP|40 KP|
-|+3|50 KP|60 KP|
-|+4|80 KP|80 KP|
-|+5|100 KP|100 KP|
+| Tulajdonság | KP érték (1.verzió) | KP érték (2.verzió) |
+| ----------- | ------------------- | ------------------- |
+| +0          | 0 KP (⭕?)          | 0 KP (⭕?)          |
+| +1          | 10 KP               | 20 KP               |
+| +2          | 30 KP               | 40 KP               |
+| +3          | 50 KP               | 60 KP               |
+| +4          | 80 KP               | 80 KP               |
+| +5          | 100 KP              | 100 KP              |
 
 ---
 ### ⚡Példa
@@ -93,10 +95,10 @@ Fárasztás
 
 Tegyük fel, hogy az első oszlopot használjuk (**1. verzió**).
 
-Megsaccoljuk, hogy a Fárasztás fortély mennyire tápos és azt mondjuk, hogy pl. ezt a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
+Megsaccoljuk, hogy a **Fárasztás** fortély mennyire tápos és azt mondjuk, hogy pl. ezt a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
 
 Jelenleg:
 
-- Harcmodor-6.szint: `46KP`
-- Ügyesség +1  → `10KP`
+- Harcmodor - `6.szint`: `46KP`
+- Ügyesség `+1`  → `10KP`
 - Összesen: `46+10=56KP`, tehát még `80-56=24KP`-nyi követelményt kéne betenni.

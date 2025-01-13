@@ -11,8 +11,19 @@
 
 🟣 Freevo: Bálint módszere szerintem perfekt. Persze nehéz lesz átgondolni, de sztem kezdjük azzal, hogy besoroljuk a tárgyakat ebbe a három méretkategóriába (kicsi, közepes, nagy). Még annyit hozzátenék, hogy átlag feletti erő kelljen ahhoz, hogy nagy tárgyat cipelhessen magával a karakter. Szóval egy átlagember ne is tudjon magával cipelni nagy tárgyakat, egyáltalán.
 
+- `Pool: 2 + Erő`
+- közepes tárgy: `1 pont`
+- nagy tárgy: `2 pont`
+- Minden túlcsorduló pont: `+ X MGT`
+
+
+
 <br />
 
+---
+## Játék jellege - kísérők
+
+Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovagok.
 
 ---
 ## KP / Szint

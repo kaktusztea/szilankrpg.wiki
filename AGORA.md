@@ -1,6 +1,14 @@
 # Agóra - átbeszélendők személyesen
 
 
+## Max HM
+
+[ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+
+Tesztelni a `MODELL-E` verziót.
+
+<br />
+
 ---
 ## [Általános fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md)
 
@@ -32,14 +40,7 @@ Ld. GUMSHOE rendszer - Contest mechanika. Mindkét fél ugyanaz ellen a célszá
 
 **2. variáció: Megnyert dobások száma**
 
-Ld. FATE rendszer - Contest mechanika. Zárt végű a próbák száma, tehát a KM azt mondja, hogy akkor most 3 egymást követő próbadobásra van szüksége mindkét játékostól (de lehet 5, 7, 9 akármennyi, csak lehetőleg páratlan legyen). A játékosok egymás ellen dobnak, tehát nem fix a célszám. Minden ellendobásnál megjegyezzük (strigulázzuk), melyik játékos dobott nagyobbat, és a teljes próbatételt az nyeri, aki több ellendobást nyert meg.
-
-<br />
-
----
-## NJK Manőver Pont
-
-[Részletek itt](ADR.njk.manover.pont)
+Ld. FATE rendszer - Contest mechanika. Zárt végű a próbák száma, tehát a KM azt mondja, hogy akkor most `3` egymást követő próbadobásra van szüksége mindkét játékostól (de lehet `5, 7, 9` akármennyi, csak lehetőleg páratlan legyen). A játékosok egymás ellen dobnak, tehát nem fix a célszám. Minden ellendobásnál megjegyezzük (strigulázzuk), melyik játékos dobott nagyobbat, és a teljes próbatételt az nyeri, aki több ellendobást nyert meg.
 
 <br />
 
@@ -53,25 +54,35 @@ Almát a körtével. Hogy kezeljük az ilyen hibrid helyzeteket? Van egyáltalá
 <br />
 
 ---
+## Táp-kategóriákba sorolni minden ismeretet
+
+- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
+- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+
+__
+- Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot.
+- "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
+- `1.` táposság szint a Szabad Fortélyok jellemzője legyen
+- `2.` táposság szint a normál fortélyok `1.foka`
+- `3.` táposság szint a normál fortélyok `2.foka`
+- `4.` táposság szint a normál fortélyok `3.foka`
+- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
+
+<br />
+
+---
+## Gyors kezdeményezés (harci fortély) felülvizsgálata
+
+[Bővebben itt](ADR.gyors.kezdemenyezes.fortely)
+
+<br />
+
+---
 ## [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
 
 Mire használjuk, hol?
 
 Használatának generalizálása.
-
-<br />
-
----
-## Inventory rendszer
-
-[Részletek itt](TODO.ISSUE.karakteralkotas#inventory-rendszer)
-
-<br />
-
----
-## Harci fortélyok manőver unlock
-
-[Részletek itt](TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock)
 
 <br />
 
@@ -101,9 +112,19 @@ Varázslónak mi adja meg??
 <br />
 
 ---
+## Gladiátor fortélyok
+
+Több fortély, mind 1 fokúak. Előfeltétel mindegyik: "gladiátor" előtörténet Leíró háttér
+
+- `1.` Éltető tömeg előtt HM bónusz
+- `2.` Bestiák ellen (nem humanoid) jobban harcol??
+
+Kidolgozni konkrétumokra.
+
+---
 ## Képzettségek felülvizsgálata
 
-Jó -e így.
+Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő:
 
 ### Lopakodás/rejtőzés
 - [képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
@@ -120,6 +141,7 @@ Jelenleg 4 képzettséget. Kell -e több?
 
 ---
 ## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
+
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
 
@@ -135,7 +157,7 @@ A Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet.
 <br />
 
 ---
-## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md)
+## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md) skála probléma
 
 21 fölé is tenni próbát??
 
@@ -205,31 +227,6 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 ## Zuhanás, megégés, zúzódásból adódó sebesülések
 
 Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
-
-<br />
-
----
-## Varázslók Mágikus Akarata
-
-Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafejlesztésre.
-
-🟡 Márk szerint ne, maradjon az Af.
-
-<br />
-
----
-## [Arkánumok](https://github.com/kaktusztea/km100/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/km100/blob/master/md/050_tradiciok.md)
-
-Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
-
-Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erősség/Komplexitás módosítóval tudja használni.
-
-<br />
-
----
-## Varázslás utáni kimerülés - Rizikó varázslatoknál
-
-→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 <br />
 

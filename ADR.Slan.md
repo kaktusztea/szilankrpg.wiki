@@ -43,3 +43,76 @@ __
 - (Random ötlet: +5 VÉ csökkentést is okozzon.)
 - Ha Kiáltás diszciplínát alkalmaz a slan, képes lesz puszta kézzel fegyvert törni
 - Aranyharang: Növeli a Fizikai ellenállást! (FME)
+
+---
+
+## MODELL-C
+## Harcművész, Kardművész
+
+- harcmodor megkötés: csak Közelharc, csak Kardvívás (?)
+- ő a dinamikus harcos
+- MGT felső limit
+
+### Több Manőver Pont
+
+Mennyivel?
+
+### Végrehajtás bónusz
+
+- `A.)` Manőver Végrehajtásnál nem `TÉ:+20`, hanem`TÉ:+30`
+- B.) ne `TÉ:+30` hanem + a Slan tradició szintje (`4-15`), mert `3.szinten` és alatta nem jár.
+
+<br />
+
+### Spéci Manőverek: felvehető fortélyok
+
+Ezen fortélyok használata maga a Chi harc fogalma.
+
+ - Hanzó vágása
+ - Lándzsarúgás: az adott támadásra a pengehossz 3
+ - Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak elengedi.
+ - Lefegyverzés/Fegyvertörés: "Sárkány ököl"-ben benne van. Kézzel megfogja a pengét.
+ - Aikidos eldobálja az ellenfelet
+ - SZUMÓ legyen benne valahogy (Márk)
+
+### Aranyharang: fortély vagy képzettség, vagy???
+
+  - csak vért nélkül használható. A Vért ideáját te teremted meg.
+  - van egy alap, alacsony SFÉ
+  - utólag, ha bekapsz egy találatot, akkor mondhatod UTÓLAG, hogy erre költesz egy Chi pontot / Manőver Pontot (?)
+
+### Aranyharang II.
+
+Harcművész Aura képessége: a mágikus fegyver mágikus-sebzését le lehet földelni (a fizikai sebzésre nem vonatkozik, csak a mágikus bónuszra).
+
+<br />
+
+### Slan spéci fortélyok alkalmazása harcban
+
+- `A.` képzettség amire dobunk: Slan Tradíció?
+- `B.` Fix Nehézség, minden új próbálkozás egy encounter alatt egyre nehezebb.
+
+<br />
+
+### Manőver unlock
+
+https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock
+
+CSAK harcművészek a Slan Tradíció által.
+
+<br />
+
+### Slan tradíció
+
+Két fő irány a jellemző
+
+`1.` Manőveres irány: harcosabb jellegű karakter
+- Harci manőverek: mind fortélyok (Slan tradíció követelmény). Ezek is beszámítanak a HM számításba! Így már lehet, hogy nem lesz annyira lemaradva a Harcművész HM-ben.
+  - harcművész fortély-manőverek követelménye: Slan Tradíció egy-egy szintje
+- Harcművész/Kardművész - kardvívás és közelharc-ot is tanulnak általában, mást nem (??)
+
+`2.` Pszí irány: jógi/szerzetes irány
+- lásd [diszciplínák](https://github.com/kaktusztea/km100/wiki/STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
+- ezek mind a **Slan Tradíció** képzettség alá tartoznak
+- kell hozzá a **Pszi-használat** képzettség
+- `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél
