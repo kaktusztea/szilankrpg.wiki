@@ -1,6 +1,6 @@
 # Slan
 
-→ [Slan ADR](ADR.slan.md) az alternatív ötletek gyűjtőhelye\
+→ [Slan ADR](ADR.slan) az alternatív ötletek gyűjtőhelye\
 → [Éles anyag Slan főfejezet](https://github.com/kaktusztea/km100/blob/master/md/110_slan.md)
 
 ## Slan fegyverek
