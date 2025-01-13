@@ -8,7 +8,6 @@ A maradék nyitottat véglegesíteni.
 
 - [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md)
 - [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md)
-- [Történelemismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tortenelemismeret.md)
 
 <br />
 
