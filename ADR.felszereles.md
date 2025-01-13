@@ -10,4 +10,4 @@
 - `Pool: 2 + Erő`
 - közepes tárgy: `1 pont`
 - nagy tárgy: `2 pont`
-- Minden túlcsorduló pont: `+ X MGT`
+- Minden túlcsorduló pont: `+3 MGT`
