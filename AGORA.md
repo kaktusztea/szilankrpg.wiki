@@ -6,8 +6,8 @@
 
 A maradék nyitottat véglegesíteni.
 
-- [Infralátás](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#infral%C3%A1t%C3%A1s-fort%C3%A9ly)
-- [Ultralátás](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#ultral%C3%A1t%C3%A1s-fort%C3%A9ly)
+- [Infralátás](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#infral%C3%A1t%C3%A1s-fort%C3%A9ly) problémái
+- [Ultralátás](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#ultral%C3%A1t%C3%A1s-fort%C3%A9ly) problémái
 
 <br />
 
