@@ -101,11 +101,11 @@ Még megy a vacillálás. Egyelőre kipróbáljuk a `MODELL-D`-t.
 
 ## ⚜️`MODELL-E`: Márk II. → `SUM(harcmodor szintek) + harci fortély fokok`
 
-Márk: "A jelenlegi 3 Max HM szorzó túlságosan is magas. Ezzel két probléma van.
+🟡 Márk: "A jelenlegi 3 Max HM szorzó túlságosan is magas. Ezzel két probléma van.
 
 Az első, hogy a szituáció (alkalmazott harcmodorok, taktikák, fegyverek, fortélyok) kárára túl hangsúlyossá teszi a rendszerben a "nem taktikus" részt.
 
-A második, hogy a **Slan** karaktereket matematikailag lehetetleníti el. Ez utóbbira több szinten is csináltam összehasonlításokat, már `4.szinten` lehagyja a harcos a Slaneket, magas szinten pedig már Chi harcban sincs esélye egy harcművésznek egy harcossal szemben.
+A második, hogy a **Slan** karaktereket matematikailag lehetetleníti el. Ez utóbbira több szinten is csináltam összehasonlításokat, már `4.szinten` lehagyja a harcos a Slaneket, magas szinten pedig már Chi harcban sincs esélye egy harcművésznek egy harcossal szemben."
 
 ### Megoldási javaslat
 
