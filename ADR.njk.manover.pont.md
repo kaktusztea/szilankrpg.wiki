@@ -16,14 +16,13 @@ Megjegyzés: [Manőver Pontok számítása](https://github.com/kaktusztea/km100/
 ---
 ## Megoldási modellek
 
-Még nem választottunk véglegest. ✅ ❌
+A `D` és `E` együtt.
 
-- ❔`MODELL-A`
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
-- ❔ `MODELL-B`
-- ❔ `MODELL-C`
+- ❌ `MODELL-A`
+- ❌ `MODELL-B`
+- ❌ `MODELL-C`
+- ✅ `MODELL-D`
+- ✅ `MODELL-E`
 
 <br />
 
@@ -72,3 +71,24 @@ Kapjanak konstans `+1` bónuszt, DE NE legyen Manőver Pontjuk.
 - Jó, mert egyszerű, gyors
 - Rossz, mert az NJK (KM) nem tud variálni ezzel a változóval
 - Rossz, mert NJK alkotáskor könnyű elfelejteni
+
+---
+## ⚜️`MODELL-D`: Erős NJK ugyanannyit, mint egy JK
+
+A komolyabb, kidolgozottabb, nagyobb ellenfelek, Nem Játékos Karakterek viszont ugyannyi `MP` mennyiséggel rendelkeznek, mint egy **Játékos Karakter**.
+
+### 🌀Előny-hátrány
+
+- Jó, mert egyszerű, nincs külön szabály
+- Rossz, mert az NJK erősebb pozícióból indul
+
+
+---
+## ⚜️`MODELL-E`: névtelen NJK `1 MP` javadalmazás
+
+Névtelen, átlag Nem Játékos Karakterek fixen `1 MP` javadalmazást kapnak.
+
+### 🌀Előny-hátrány
+
+- Jó, mert egyszerű,
+- Rossz, mert külön szabály
