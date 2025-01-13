@@ -10,9 +10,9 @@ Bálint: Vakharcban a hangok kezelése értelemezése is benne van! Nem úgy min
 
 🟡 Márk: Fordított logika: Az Infralátás 2-t váltja ki a Vakharc 1.fok.
 
-1. fok: Észlelés próba. Minden kör elején kell dobni.
+`1.fok`: Észlelés próba. Minden kör elején kell dobni.
 
-2.fok: nincs harci levonás (mint Vakharc 3.fok)
+`2.fok`: nincs harci levonás (mint Vakharc 3.fok)
 - olvasni nem tudsz
 - apró részleteket nem látsz
 - arc felismerése nem megy, de 
