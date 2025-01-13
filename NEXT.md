@@ -19,6 +19,8 @@ ADR-ből megcsinálni az éles szócikket.
 - Nyelvismeret maradt fok számítása
 - Felszerelés keret képlet
 
+<br />
+
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
