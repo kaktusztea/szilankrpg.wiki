@@ -6,13 +6,6 @@
 
 <br />
 
-## Inventory rendszer
-
-[Részletek itt](TODO.ISSUE.karakteralkotas#inventory-rendszer)
-
-<br />
-
-
 ---
 ## Szilánk
 
