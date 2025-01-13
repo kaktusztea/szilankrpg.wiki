@@ -163,7 +163,6 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
   - "fejlesztett akrobatika" - ez a régi "Testsúlyváltoztatás"
   - megáll a a kard pengéjén (magas szint). Lehet más Slan diszciplínákkal kombinálni.
   - Vizen fut, falon mászik
-
   - Mozdíthatatlanság
 - Halálos ujj
   - Harc közben ne legyen alkalmazható
@@ -180,7 +179,7 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
 - Éteriség (Levitáció)
   - Legyen követelménye, ne tudja minden 1.szintű sudribunkó megcsinálni.
 - Pusztító ököl
-  -  +SP-t ad.. (nem biztos h kell ez... ott van a Fegyvermester fortély is..)
+  - `+SP`-t ad.. (nem biztos h kell ez... ott van a Fegyvermester fortély is..)
 
 Újak (ezek is az ömleszett listából):
 - Összpontosítás
