@@ -109,6 +109,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Aura](ADR.aura)
 - [Belharc](ADR.belharc)
 - [Demonológia](ADR.demonologia)
+- [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
