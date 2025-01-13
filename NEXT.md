@@ -17,6 +17,7 @@ ADR-ből megcsinálni az éles szócikket.
 
 - **Szilánk** pontértéknek cella
 - Nyelvismeret maradt fok számítása
+- Felszerelés keret képlet
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
