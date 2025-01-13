@@ -1,5 +1,42 @@
 # Fortélyok TODO
 
+## [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md) fortély
+
+⭕TODO⭕ezzel tápolni lehet, ki lehet hagyni a Vakharc 2. fok felvételét⭕
+
+
+Bálint: Vakharcban a hangok kezelése értelemezése is benne van! Nem úgy mint az Infralátásban, Ultralátásban.
+
+
+🟡 Márk: Fordított logika: Az Infralátás 2-t váltja ki a Vakharc 1.fok.
+
+1. fok: Észlelés próba. Minden kör elején kell dobni.
+
+2.fok: nincs harci levonás (mint Vakharc 3.fok)
+- olvasni nem tudsz
+- apró részleteket nem látsz
+- arc felismerése nem megy, de 
+
+<br />
+
+---
+## [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) fortély
+
+Bálint: Vakharcban a hangok kezelése értelemezése is benn van! Nem úgy mint az Infralátásban, Ultralátásban.
+
+🟡 Márk: Mint nappal, de
+- Monokrómban látsz
+- Nem látsz árnyékokat
+
+1. fok: Észlelés próba. Minden kör elején kell dobni  - ua mint Infra
+
+2.fok: nincs harci levonás (mint Vakharc 3.fok)  - ua mint Infra
+
+2.fok: olvasni tudsz, de bogarászni
+
+<br />
+
+---
 ## Gyógyulós fortélyok
 
 ❗ Nincs sok értelmük, a pap úgy is meggyógyítja?? Ez a [Gyógyítás, gyógyulás](https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md) téma alap szemléletétől függ. Először azt tisztázzuk.
