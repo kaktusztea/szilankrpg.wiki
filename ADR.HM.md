@@ -107,6 +107,9 @@ Az első, hogy a szituáció (alkalmazott harcmodorok, taktikák, fegyverek, for
 
 A második, hogy a **Slan** karaktereket matematikailag lehetetleníti el. Ez utóbbira több szinten is csináltam összehasonlításokat, már `4.szinten` lehagyja a harcos a Slaneket, magas szinten pedig már Chi harcban sincs esélye egy harcművésznek egy harcossal szemben."
 
+🟢 Bálint: az új tervvel, hogy a Harcművész-Manőverek harci fortélyok legyenek, emelkedik a max Harc/Kardművész HM is. Így akár lehetne `x2`.
+
+
 ### Megoldási javaslat
 
 `Max HM szorzó == 1`
