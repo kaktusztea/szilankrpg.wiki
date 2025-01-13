@@ -27,6 +27,8 @@ Ezeket külön-külön fel kell venni
 - Bódultság esetén nem használható, kábaság, súlyos sebesülés esetén Összpontosítás próbával növelhető.
 - A Chi harc mágiaellenállást is ad, mert transz-szerű állapot: +X ME
 
+__
+
 - Chi-harc fortély
   - Max Mf (ami elérhető) kötelező hozzá
   - 1.fok: 5.szintig ad bónuszt (TÉ/VÉ: +5-ig)
