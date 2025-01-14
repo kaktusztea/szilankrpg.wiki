@@ -159,14 +159,20 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
 - Tulajdonság növelés
   - Tulajdonság-növelő pontot ad (NEM Tulajdonság pontot!
   - Átgondolni, mert ezt bazi nehéz számolni játék közben) és sokszor értelme sincs.
+  - Elképesztő reflexek
 - Wuxia
   - "fejlesztett akrobatika" - ez a régi "Testsúlyváltoztatás"
+  - fák tetején végigfutni (testsúlyváltozatás + akrobatika) 
   - megáll a a kard pengéjén (magas szint). Lehet más Slan diszciplínákkal kombinálni.
-  - Vizen fut, falon mászik
-  - Mozdíthatatlanság
+  - Vizen fut, falon mászik, falon felfut
+  - mozdíthatatlanság
+  - a levegőben repülve megtörni a saját lendületedet (ez már spéci extragizda manőver)
+  - kardozás közben akrobatikus rugdosás?
 - Halálos ujj
   - Harc közben ne legyen alkalmazható
   - Késleltetett hatás csak magas szinten
+- "Ötpontos bénító fogás" és ennek a párja, az ötpontos bénaságmegszüntető fogás
+- fegyvertörés kézzel
 - Testuralom
   - Testhőmérséklet növelés/csökkentés is ez alá tartozik
   - Magas szinten alkalmazható
@@ -180,6 +186,8 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
   - Legyen követelménye, ne tudja minden 1.szintű sudribunkó megcsinálni.
 - Pusztító ököl
   - `+SP`-t ad.. (nem biztos h kell ez... ott van a Fegyvermester fortély is..)
+- Elhárítás
+  - a mozdulatok által keltett széllel elhárítani a nyilakat
 
 Újak (ezek is az ömleszett listából):
 - Összpontosítás
