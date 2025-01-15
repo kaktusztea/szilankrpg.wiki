@@ -54,7 +54,7 @@ képzettség szint = bónusz pont
 Aranyharang:   + szint SFÉ és FME (Fizikai mágiaellenállás)
 Belső Idő:     + szint KÉ és Harckeret
 Kiáltás:       + szint SP; ⭕Puszta kéz mágikus sebzése? Mikortól? on/off, vagy fokozatos?⭕ Vagy kössük ezt a Tradíció szinthez?⭕
-Harcmeditáció: + szint TÉ/VÉ
+Harcmeditáció: + szint TÉ/VÉ, tehát nem harcmodornak megfelelő bónuszok, CSAK 1:1 a szint
 ```
 
 ### Chi-harc használat - MODE-2: Kombinált
@@ -113,6 +113,12 @@ A Tradíció mint harcmodor működne.
 Ugyanannyi bónusz, mint a sima harcmodoroknak, de a "fegyverek" spéci technikák, TÉ, VÉ értékkel, esetleg manővereket unlockol (mármint a tradició (harcmodor)).
 
 <br />
+
+### MODELL-E: Kardvívás + Slan Tradíció, mint extra harcmodor
+
+Van egy alap harcmodor annak bónuszaival (pl. Kardvívás).
+
+Plusz mint a MODELL-A esetében a Slan Tradíció mint extra harcmodor működne, ugyanannyi bónuszt adva, mint egy sima harcmodor.
 
 ---
 ---
