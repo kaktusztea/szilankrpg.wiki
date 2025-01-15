@@ -104,7 +104,9 @@ A Tradíció mint harcmodor működne.
 
 Kisebb TÉ/VÉ bonuszok, viszont tud trükköket.
 
-### MODELL-C: Slan harcmodor == Slan Tradíció II.
+<br />
+
+### MODELL-D: Slan harcmodor == Slan Tradíció II.
 
 A Tradíció mint harcmodor működne.
 
