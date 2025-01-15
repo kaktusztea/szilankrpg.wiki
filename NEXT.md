@@ -24,7 +24,7 @@ ADR-ből megcsinálni az éles szócikket.
 ---
 ## Karakteralkotás
 
-step-by-step jobban leír
+[Step-by-step leírás](TODO.ISSUE.karakteralkotas#step-by-step-le%C3%ADr%C3%A1s)
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
