@@ -8,7 +8,7 @@
 
 ## Szilánk
 
-ADR-ből megcsinálni az éles szócikket. 
+[ADR wiki doksiból](ADR.szilank) megcsinálni az éles szócikket. 
 
 <br />
 
