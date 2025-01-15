@@ -22,6 +22,11 @@ ADR-ből megcsinálni az éles szócikket.
 <br />
 
 ---
+## Karakteralkotás
+
+step-by-step jobban leír
+
+---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
