@@ -2,6 +2,21 @@
 
 [Éles anyag Slan főfejezet](https://github.com/kaktusztea/km100/blob/master/md/110_slan.md)
 
+## Mi a Slan?
+- Mi a Slan a M* világán? Mit értünk alatta?
+- Ha valaki ilyet tanul az mit jelent?
+  - Előtörténet megkötések vannak?
+  - Szabály megkötések vannak? (ezzel óvatosan)
+- Hány irányzata van?
+- Harci hatása legyen? Ha igen, mi?
+- Slan diszciplínák
+  - legyenek csoportosítva? (Testkontroll, Wuxia, stb)
+  - mire vonatkozzanak?
+  - harcon kívüli dolgok legyenek?
+  - harcon belüli dolgok legyenek?
+
+
+---
 ## Inputs
 
 1. [Magyar Gergely cikkét](https://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/kasztok/j%C3%A1tszhat%C3%B3-kasztok/harcm%C5%B1v%C3%A9sz-slan-f%C5%91kaszt/harcm%C5%B1v%C3%A9sz/slan-r273/) átnézni. Ha kész a rendszer megkeresni e-mailben, hogy hajlandó-e adaptálni az ő írását. Ad-e engedélyt, stb.
