@@ -98,6 +98,21 @@ Harci alkalmazások:
 
 <br />
 
+### MODELL-C: Slan harcmodor == Slan Tradíció I.
+
+A Tradíció mint harcmodor működne.
+
+Kisebb TÉ/VÉ bonuszok, viszont tud trükköket.
+
+### MODELL-C: Slan harcmodor == Slan Tradíció II.
+
+A Tradíció mint harcmodor működne.
+
+Ugyanannyi bónusz, mint a sima harcmodoroknak, de a "fegyverek" spéci technikák, TÉ, VÉ értékkel, esetleg manővereket unlockol (mármint a tradició (harcmodor)).
+
+<br />
+
+---
 ---
 ### Speciális Slan fortélyok
 
