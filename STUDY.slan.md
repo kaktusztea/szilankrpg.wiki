@@ -120,6 +120,8 @@ Van egy alap harcmodor annak bónuszaival (pl. Kardvívás).
 
 Plusz mint a MODELL-A esetében a Slan Tradíció mint extra harcmodor működne, ugyanannyi bónuszt adva, mint egy sima harcmodor.
 
+<br />
+
 ---
 ---
 ### Speciális Slan fortélyok
