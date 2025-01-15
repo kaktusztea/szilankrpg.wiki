@@ -1,6 +1,11 @@
 # ISSUES
 
 ---
+## Step-by-step leírás
+
+Egy karakter megalkotását leírni az éles doksiban egy példán keresztül.
+
+---
 ## Játék jellege - kísérők
 
 Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovagok.
