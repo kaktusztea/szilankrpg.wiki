@@ -3,9 +3,10 @@
 
 Vita van a bónuszról és hogy hány fokú legyen.
 
-Ha `2 fokú` lesz, lehetne ez a követelmény:
-- `1. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
-- `2. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
+Ha több fokú lesz, lehetne ez a követelmény:
+- `1. fok` követelmény: `+1` Gyorsaság vagy `+1` Intelligencia
+- `2. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
+- `3. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
 
 🟢 Bálint: `MODELL-D` a favoritom.
 
@@ -79,9 +80,9 @@ Matekban így jönne is, ha a `HM` értékével azonos `KP` igényt akarunk:
 - `KÉ:+3 == 3x2 = 6 KP`, ami pont egyenlő `1` fortély fok `KP` igényével. Tehát:
 - `1.fok: KÉ:+3`
 - `2.fok: KÉ:+6`
-- `2.fok: KÉ:+9`   ??
+- `3.fok: KÉ:+9`
 
-Ha `2 fokú` lesz, lehetne ez a követelmény:
+Követelmény:
 - `1. fok` követelmény: `+1` Gyorsaság vagy `+1` Intelligencia
 - `2. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
 - `3. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
