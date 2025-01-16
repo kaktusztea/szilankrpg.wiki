@@ -81,6 +81,12 @@ Matekban így jönne is, ha a `HM` értékével azonos `KP` igényt akarunk:
 - `2.fok: KÉ:+6`
 - `2.fok: KÉ:+9`   ??
 
+Ha `2 fokú` lesz, lehetne ez a követelmény:
+- `1. fok` követelmény: `+1` Gyorsaság vagy `+1` Intelligencia
+- `2. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
+- `3. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
+
+
 ### 🌀Előny-hátrány
 
 - Jó, mert passzol a `KP` igény a HM `KP` igényéhez
