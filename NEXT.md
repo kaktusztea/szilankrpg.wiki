@@ -6,20 +6,23 @@
 
 <br />
 
+
+## Karakteralkotó ods
+
+- **Szilánk** pontértéknek cella
+- Nyelvismeret maradt fok számítása (képlet)❗
+- Felszerelés keret képlet
+
+<br />
+
+---
 ## Szilánk
 
 [ADR wiki doksiból](ADR.szilank) megcsinálni az éles szócikket. 
 
 <br />
 
----
-## Karakteralkotó ods
 
-- **Szilánk** pontértéknek cella
-- Nyelvismeret maradt fok számítása
-- Felszerelés keret képlet
-
-<br />
 
 ---
 ## Karakteralkotás
