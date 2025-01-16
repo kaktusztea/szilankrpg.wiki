@@ -79,6 +79,7 @@ Matekban így jönne is, ha a `HM` értékével azonos `KP` igényt akarunk:
 - `KÉ:+3 == 3x2 = 6 KP`, ami pont egyenlő `1` fortély fok `KP` igényével. Tehát:
 - `1.fok: KÉ:+3`
 - `2.fok: KÉ:+6`
+- `2.fok: KÉ:+9`   ??
 
 ### 🌀Előny-hátrány
 
