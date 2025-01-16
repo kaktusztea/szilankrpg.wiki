@@ -59,9 +59,10 @@ Kérdés: hogy lehessen gyűjteni?
 
 ### 🌀Előny-hátrány
 
-- Jó, mert {érv-1}
+- Jó, mert törekszik a heroikus, epikus fantasy történetmesélése, és jutalmazza a legendás pillanatokat. (🟣 Freevo)
+- Jó, mert narratív komplikációt vezet be a szerepjátékozás révén. Azaz: "ha ki mered játszani a karaktered egy tulajdonságát, akkor a cselekményt bonyolíthatod vele". A narratív pontok (mint a FATE pont) fontos tulajdonsága, hogy a történetmesélést demokratizálja, mert jelentős befolyásolási hatalmat ad a játékosok kezébe. Fontos, hogy ez a JÁTÉKOSOK kezébe adja a hatalmat, nem a KARAKTEREK kezébe. A játékos dönti el, hogy szeretné-e egy Szilánkért cserébe A helyett B irányba elvinni a kalandot. Szóval a "Szilánk" **narratív** funkcióját jól megvalósítja. Röviden: a pont **megszerzésével** saját magam számára negatívan befolyásolom a kalandot, a pont **elköltésével** pozitívan (🟣 Freevo).
 - Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
+- Rossz, mert sok klasszikus MAGUS-os kalandozó számára idegen lehet ez a fajta játékmechanika. Nem csak a vérpistikék idegenkednek attól, hogy úgy játsszanak, hogy direkt "rosszat akarnak" a saját karakterüknek. Régi beidegződés, hogy a játékosok "féltik" a karakterüket, ezért lehet, hogy sokaknak nem működne ez a fajta jutalmazási rendszer. Ebben benne van az, hogy azért a legmélyén az RPG (főleg a MAGUS) sokszor egy power fantasy. Persze lehet egy nevelő célzata is ennek a játékmechanikának.
 
 
 <br />
@@ -70,14 +71,19 @@ Kérdés: hogy lehessen gyűjteni?
 ## ⚜️`MODELL-B` Szilánk gyűjtés mód: játék végén Retro
 
 Kaland végén megbeszélés 5 perc:
-- ki volt az, aki a faját, kasztját, jellemét legjobban kijátszotta?
+- ki volt az, aki a faját, ~kasztját~ leíró háttereit, tradícióját, jellemét legjobban kijátszotta?
 - az alapján 1 Kaladozó Pont a kövi alkalomra
 
 ### 🌀Előny-hátrány
 
-- Jó, mert {érv-1}
+- Jó, mert szorgalmazza, jutalmazza a "jó" szerepjátékot, a karakter kijátszását. Emellett minden játékalkalommal garantáltan lesz egy plusz pontja valakinek, nem függ attól, hogy a kalandban történt-e kellően jelentős esemény (🟣 Freevo).
 - Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
+- Rossz, mert nem jutalmazza a heroikus, epikus fantasy momentumokat (🟣 Freevo).
+- Rossz, mert nem a narratív beleszólási hatalmat jutalmazza (🟣 Freevo). A MODELL-A előnye, hogy nemcsak a pont elköltése teszi lehetővé, hogy befolyásolja a játékos a narratívát, hanem már a pont **megszerzése** is.
+
+## MODELL-C
+
+Valójában nem egy különálló modell, csak egy olyan ötlet, hogy tegyük lehetővé, hogy a Session Zero megbeszélésen a csapat eldöntse, melyik modellt szeretné követni. A MODELL-A a heroikus fantasyt jutalmazza, a MODELL-B a szerepjátékozást, és minden csapatnak meglehet a maga preferenciája.
 
 <br />
 
