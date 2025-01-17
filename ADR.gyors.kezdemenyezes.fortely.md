@@ -17,12 +17,12 @@ Ha több fokú lesz, lehetne ez a követelmény:
 
 Még nem választottunk.
 
-- ✅`MODELL-X`
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
-- ❌`MODELL-X`
-- ❌`MODELL-X`
+- ❌`MODELL-A`: 1 fokú, `KÉ:+4`
+- ❌`MODELL-B`: Márk 2 fokú, nagy `KÉ:+4` per fok
+- ❌`MODELL-C`: 2 fokú, bónusz felezéssel
+- ✅`MODELL-D`: 3 fokú, 1 fok ad `KÉ:+3` bónuszt
+  - Ezt választottuk, mert ugyanúgy skálázódik a KP, mint a HM-nél
+  - Jó, mert jobb a 3 fok, mint az 1, limit van a KÉ értéken, szeparált a TÉ/VÉ értékek növelésétől
 
 <br />
 
@@ -73,7 +73,7 @@ Legyen
 <br />
 
 ---
-## ⚜️`MODELL-D`: 2 fokú, 1 fok ad `KÉ:+3` bónuszt
+## ⚜️`MODELL-D`: 3 fokú, 1 fok ad `KÉ:+3` bónuszt
 
 Matekban így jönne is, ha a `HM` értékével azonos `KP` igényt akarunk:
 - `1 HM = 2KP`
