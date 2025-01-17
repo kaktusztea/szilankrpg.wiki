@@ -7,28 +7,18 @@
 <br />
 
 
-## Karakteralkotó ods
-
-Nyelvismeret maradt fok számítása (képlet)❗
-- megvan a max költhető
-- összeszámolni az Alap (1) és z Udvari (2) fokokat.
-- saját nyelv Alap és pyarroni Alap ingyenes
-
-<br />
-
----
 ## Szilánk
 
 [ADR wiki doksiból](ADR.szilank) megcsinálni az éles szócikket. 
 
 <br />
 
-
-
 ---
 ## Karakteralkotás
 
 [Step-by-step leírás](TODO.ISSUE.karakteralkotas#step-by-step-le%C3%ADr%C3%A1s)
+
+<br />
 
 ---
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
