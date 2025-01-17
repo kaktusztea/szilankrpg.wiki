@@ -90,13 +90,6 @@ Varázslónak mi adja meg??
 <br />
 
 ---
-## Két új gyógyulós fortély
-
-[Részletek itt](TODO.ISSUE.fortelyok#gy%C3%B3gyul%C3%B3s-fort%C3%A9lyok)
-
-<br />
-
----
 ## Gladiátor fortélyok
 
 Több fortély, mind 1 fokúak. Előfeltétel mindegyik: "gladiátor" előtörténet Leíró háttér
