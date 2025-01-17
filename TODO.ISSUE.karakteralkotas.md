@@ -5,10 +5,14 @@
 
 Egy karakter megalkotását leírni az éles doksiban egy példán keresztül.
 
+<br />
+
 ---
 ## Játék jellege - kísérők
 
 Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovagok.
+
+<br />
 
 ---
 ## KP / Szint
