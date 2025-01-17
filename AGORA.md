@@ -56,13 +56,6 @@ __
 <br />
 
 ---
-## Gyors kezdeményezés (harci fortély) felülvizsgálata
-
-[Bővebben itt](ADR.gyors.kezdemenyezes.fortely)
-
-<br />
-
----
 ## [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
 
 Mire használjuk, hol?
