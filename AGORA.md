@@ -39,23 +39,6 @@ Itt arról van szó, hogy lehet -e olyan ellenpróba eset, mikor az egyik félne
 <br />
 
 ---
-## Táp-kategóriákba sorolni minden ismeretet
-
-- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
-- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-
-__
-- Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot.
-- "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
-- `1.` táposság szint a Szabad Fortélyok jellemzője legyen
-- `2.` táposság szint a normál fortélyok `1.foka`
-- `3.` táposság szint a normál fortélyok `2.foka`
-- `4.` táposság szint a normál fortélyok `3.foka`
-- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
-
-<br />
-
----
 ## [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
 
 Mire használjuk, hol?
@@ -92,6 +75,22 @@ Több fortély, mind 1 fokúak. Előfeltétel mindegyik: "gladiátor" előtört�
 
 Kidolgozni konkrétumokra.
 
+---
+## Táp-kategóriákba sorolni minden ismeretet
+
+- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
+- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+
+__
+- Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot.
+- "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
+- `1.` táposság szint a Szabad Fortélyok jellemzője legyen
+- `2.` táposság szint a normál fortélyok `1.foka`
+- `3.` táposság szint a normál fortélyok `2.foka`
+- `4.` táposság szint a normál fortélyok `3.foka`
+- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
+
+<br />
 ---
 ## Képzettségek felülvizsgálata
 
