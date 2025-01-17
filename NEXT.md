@@ -14,6 +14,11 @@ Létrehozni, karakteralkotóba is betenni.
 <br />
 
 ---
+## Gyors kezdeményezés fortély változtatása
+
+[MODELL-D](ADR.gyors.kezdemenyezes.fortely) bevezetése.
+
+---
 ## Szilánk
 
 [ADR wiki doksiból](ADR.szilank) megcsinálni az éles szócikket. 
