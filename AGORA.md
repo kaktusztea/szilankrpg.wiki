@@ -33,6 +33,9 @@ Almát a körtével. Hogy kezeljük az ilyen hibrid helyzeteket? Van egyáltalá
 
 🟣 Freevo: Milyen példák vannak erre? Nem lehet úgy kezelni, hogy "képzettség vs. képzetlenség" elleni próba? Azaz mindkét esetben ugyanarra a képzettségre kénytelen dobni mindkét játékos, csak az egyik játékos képzetlen, ezért az ellenfele +3-at kap? Még fizikai próbáknál is megkaphatná a +3-at, mert ha nincs meg a megfelelő technikája, akkor baszhatja. 
 
+🟢 Bálint: szerintem ezt félreértetted - vagy én nem értem a válaszod 🙂\
+Itt arról van szó, hogy lehet -e olyan ellenpróba eset, mikor az egyik félnek egy Tulajdonságra kéne dobnia (k6 + Tulajdonság), míg a másik számára inkább egy képzettségre kéne dobnia (k10 + képzettség + tulajdonság).
+
 <br />
 
 ---
