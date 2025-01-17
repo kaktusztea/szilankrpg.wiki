@@ -9,9 +9,7 @@
 
 ## Karakteralkotó ods
 
-- **Szilánk** pontértéknek cella
 - Nyelvismeret maradt fok számítása (képlet)❗
-- Felszerelés keret képlet
 
 <br />
 
