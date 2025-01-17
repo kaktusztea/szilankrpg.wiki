@@ -45,6 +45,8 @@ Bálint: Vakharcban a hangok kezelése értelemezése is benn van! Nem úgy mint
 - `1.fok`: `1 ÉP` `KT`-vá forgatható minden sebződésnél
 - `2.fok`: `2 ÉP` `KT`-vá forgatható minden sebződésnél
 
+Gond: a 2. sebzés "felülírja" a KT-kat. Így gyakorlatilag ingyen ÉP-ket kap a 2. sebződéstől kezdve..
+
 <br />
 
 ---
