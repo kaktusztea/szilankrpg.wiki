@@ -188,7 +188,7 @@ Maradék hiányzó részt kidolgozni.
 
 A `MODELL-E` verziót talán tesztelni.
 
-Viszont amíg a Slant nem találjuk, ki addig jegeljük.
+Viszont amíg a Slant nem találjuk ki, addig jegeljük.
 
 <br />
 
