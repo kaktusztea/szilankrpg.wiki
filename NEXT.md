@@ -9,7 +9,10 @@
 
 ## Karakteralkotó ods
 
-- Nyelvismeret maradt fok számítása (képlet)❗
+Nyelvismeret maradt fok számítása (képlet)❗
+- megvan a max költhető
+- összeszámolni az Alap (1) és z Udvari (2) fokokat.
+- saját nyelv Alap és pyarroni Alap ingyenes
 
 <br />
 
