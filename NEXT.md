@@ -18,6 +18,8 @@ Létrehozni, karakteralkotóba is betenni.
 
 [MODELL-D](ADR.gyors.kezdemenyezes.fortely) bevezetése.
 
+<br />
+
 ---
 ## Szilánk
 
