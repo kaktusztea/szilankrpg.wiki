@@ -38,18 +38,12 @@ Bálint: Vakharcban a hangok kezelése értelemezése is benn van! Nem úgy mint
 <br />
 
 ---
-## Gyógyulós fortélyok
-
-❗ Nincs sok értelmük, a pap úgy is meggyógyítja?? Ez a [Gyógyítás, gyógyulás](https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md) téma alap szemléletétől függ. Először azt tisztázzuk.
-
-### Új fortély: Elpusztíthatatlan
+## Új fortély: Elpusztíthatatlan
 
 ÉP átforgatása KT-ba.
 
 - `1.fok`: `1 ÉP` `KT`-vá forgatható minden sebződésnél
 - `2.fok`: `2 ÉP` `KT`-vá forgatható minden sebződésnél
-
-
 
 <br />
 
