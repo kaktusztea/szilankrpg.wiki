@@ -75,6 +75,8 @@ Több fortély, mind 1 fokúak. Előfeltétel mindegyik: "gladiátor" előtört�
 
 Kidolgozni konkrétumokra.
 
+<br />
+
 ---
 ## Táp-kategóriákba sorolni minden ismeretet
 
@@ -91,6 +93,7 @@ __
 - Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
 
 <br />
+
 ---
 ## Képzettségek felülvizsgálata
 
