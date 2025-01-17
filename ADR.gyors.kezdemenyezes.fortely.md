@@ -8,8 +8,6 @@ Ha több fokú lesz, lehetne ez a követelmény:
 - `2. fok` követelmény: `+2` Gyorsaság vagy `+2` Intelligencia
 - `3. fok` követelmény: `+2` Gyorsaság ÉS `+2` Intelligencia
 
-🟢 Bálint: `MODELL-D` a favoritom.
-
 <br />
 
 ---
