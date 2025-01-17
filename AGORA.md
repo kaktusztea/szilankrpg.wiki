@@ -1,25 +1,7 @@
 # Agóra - átbeszélendők személyesen
 
-
-## Max HM
-
-[ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
-
-Tesztelni a `MODELL-E` verziót.
-
 <br />
 
----
-## [Általános fortélyok](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md)
-
-A maradék nyitottat véglegesíteni.
-
-- [Infralátás](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#infral%C3%A1t%C3%A1s-fort%C3%A9ly) problémái
-- [Ultralátás](https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.fortelyok#ultral%C3%A1t%C3%A1s-fort%C3%A9ly) problémái
-
-<br />
-
----
 ## Összetett képzettség ellenpróba
 
 Az [Összetett képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok) jól meg van alkotva, de mi van, ha **ellenpróbára** kerül sor egy ilyen próba során?
@@ -200,6 +182,17 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/ma
 ## [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
+
+<br />
+
+---
+## Max HM
+
+[ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+
+A `MODELL-E` verziót talán tesztelni.
+
+Viszont amíg a Slant nem találjuk, ki addig jegeljük.
 
 <br />
 
