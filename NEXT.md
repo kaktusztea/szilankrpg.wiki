@@ -6,7 +6,14 @@
 
 <br />
 
+---
+[Új fortély: Elpusztíthatatlan](TODO.ISSUE.fortelyok#%C3%BAj-fort%C3%A9ly-elpuszt%C3%ADthatatlan)
 
+Létrehozni, karakteralkotóba is betenni.
+
+<br />
+
+---
 ## Szilánk
 
 [ADR wiki doksiból](ADR.szilank) megcsinálni az éles szócikket. 
