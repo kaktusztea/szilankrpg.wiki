@@ -19,15 +19,6 @@ Ilyenek lehetnének:
 <br />
 
 ---
-## [Vakharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/vakharc.md) fortély
-
-`2.foktól`
-- Hatodik érzék pszí diszciplína hatása
-- Képességnövelés pszí diszciplína hatása
-
-<br />
-
----
 ## Közrefogás
 
 - Kidolgozni
