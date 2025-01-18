@@ -6,12 +6,6 @@
 
 <br />
 
----
-## [Új fortély: Elpusztíthatatlan](TODO.ISSUE.fortelyok#%C3%BAj-fort%C3%A9ly-elpuszt%C3%ADthatatlan)
-
-Létrehozni, karakteralkotóba is betenni.
-
-<br />
 
 ---
 ## Gyors kezdeményezés fortély változtatása
