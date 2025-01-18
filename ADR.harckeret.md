@@ -1,56 +1,83 @@
 ## Tervezésnapló: Harckeret számítása
 **2025-01-17**
 
-A meglevő képlet optimalizálása. KÉ számítson bele valamilyen formában?
+A meglevő képlet optimalizálása. Esetleg a KÉ számítson bele valamilyen formában?
 
 Tervezett cél
 - `3.TSz` karakternek még ne legyen 2 támadása
 - kitalálni, hogy kb hányadik TSz-en hány Tám/kör legyen és mennyi legyen a max elérhető?
 - erre húzni rá a képletet
+- Teszt karakterek készítése
 
 ---
 ## Megoldási modellek
 
-- ✅{első modell}
+❌ ✅
+
+- ❔ {harcmodor szint + Gyorsaság
+- ❔harcmodor szint + Gyorsaság + (KÉ/10)↓
+- ❔⭕{harmadik modell}
+
+__
   - Ezt választottuk, mert {érvek felsorolása}
   - Jó, mert {pozitív következmények felsorolása}
   - Rossz, mert {negatív következmények felsorolása}
-- ❌{második modell}
-- ❌{harmadik modell}
 
 <br />
 
 ---
-## ⚜️`MODELL-A`: {első modell címe}
+## ⚜️`MODELL-A`: harcmodor szint + Gyorsaság
 
-{példa, leírás}
+
+```
+Harckeret régi = harcmodor szint + Gyorsaság
+    (15+5), azaz 20 a top, így egy 4-es Sebességű
+    tőrrel 1 + (20/4) = 6x lehet támadni max
+```
 
 ### 🌀Előny-hátrány
 
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
+- Jó, mert egyszerű
+- Jó, mert lineáris
+- Rossz, mert ⭕{érv-1}
 
 <br />
 
 ---
-## ⚜️`MODELL-B`: {második modell címe}
+## ⚜️`MODELL-B`: harcmodor szint + Gyorsaság + (KÉ/10)↓
 
-{példa, leírás}
+- Lehessen HM-et költeni KÉ-re is
+- Harckeretbe számítson bele a KÉ, így érdemes lenne fejleszteni
+- ez által a támadások számát módosítaná direktben a KÉ
+- Ha lehet költeni KÉ-re HM-et, akkor a [Gyors kezdeményezés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély felesleges.
+
+**Képlet-1**
+
+```
+Harckeret új = harcmodor szint + Gyorsaság + (KÉ/10)↓
+```
+
+Tippre olyan 60 körüli KÉ-t tippelek maxnak, amivel már (20+6) = 26 a Harckeret, így 7 támadás lenne a max.
+
+Lehet, hogy emiatt `+1`-el emelném minden fegyver **Sebesség** értékét.
+Úgy a tőrnek `4` helyett `5` lenne és úgy jönne ki a max `6`, ami bőven elég (szerintem még sok is).
+
+Ne feledjük, hogy nem csak attól gizda valaki, hogy `7x` támad, hanem, hogy közben rengeteg más opciója van magas szinten, hogy végezzen az ellenfelével + ott a **VÉ csökkentés** - a harc egy szekvencia, nem `1` körből áll.
+
+A Harckeret növekedése továbbra is lineáris lenne így, néha `+1` ugrás, mikor a **KÉ** `10`-el osztható lesz.
+
+
 
 ### 🌀Előny-hátrány
 
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
+- Jó, mert így lehetne/érdemes lenne a KÉ-re HM-et tenni (talán), mert plusz támadást érhet
+- Jó, mert ⭕{érv-2}
+- Rossz, mert bonyolít megint
+- Rossz, mert ⭕{érv-2}
 
 <br />
 
 ---
 ## Megjegyzések
 
-{megjegyzéseket ide}
+⭕ {megjegyzéseket ide}
