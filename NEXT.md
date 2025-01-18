@@ -8,13 +8,6 @@
 
 
 ---
-## Gyors kezdeményezés fortély változtatása
-
-[MODELL-D](ADR.gyors.kezdemenyezes.fortely) bevezetése.
-
-<br />
-
----
 ## Szilánk
 
 [ADR wiki doksiból](ADR.szilank) megcsinálni az éles szócikket. 
