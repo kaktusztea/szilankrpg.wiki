@@ -55,6 +55,13 @@ Használatának generalizálása.
 <br />
 
 ---
+## Harckeret képletének szerkesztése
+
+[Bővebben itt](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se).
+
+<br />
+
+---
 ## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
 
 Hány Akciója van egy karakternek?
