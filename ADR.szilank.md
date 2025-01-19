@@ -3,90 +3,101 @@
 ## Tervezésnapló: Szilánk
 **2025-01-10**
 
-Igen, ez a FATE pont szerűség.
-
-A Kalandozókban szunnyadó Szilánk képes a valóságformálásra - ezért vakfolt minden Kalandozó a jósok számára.
-
-A Szilánk egy pontérték, amit csak és kizárólag Kalandozók kapnak, NJK nem kap (kivéve, ha ő is Kalandozó!).
-
-### Mire jó a Szilánk?
-
-⭕TODO: megfogalmazni⭕
-
-- Csak narratív események módosítására, kockadobásra, újradobásra, harc befolyásolására nem, ezekre a **Szerencsés** fortély van.
-- 1 teljes kalandra vonatkozik a keret
-
-### Hol mi használható, Narratív egységek
+Igen, ez a FATE pont szerűség. Nem mindenhol használható.
+ 
+A leírások 🟣 Freevo érdemei. Átfogalmazások, szerkesztés történt csak rajta.
 
 1. Egy encounter (erre Manőver pontokat használjuk)))
 2. Egy jelenet - itt használható Szilánk
 3. Egy kaland  - itt használható Szilánk
 
+<br />
+
+---
+---
+
+Korábban, a Kalandozók bemutatásánál említett, lélekben szunnyadó Szilánk a játékmenetben is megjelenik. Valóságformáló hatása a játékosok számára konkrét előnyökkel jár.
+
+A Szilánk a szabályrendszerben egy pontérték, amit csak és kizárólag Kalandozók kapnak, NJK nem (kivéve, ha ő is Kalandozó!).
+
+### Mire jó?
+
+Egy Szilánk (pont) elhasználásával a játékos képes lesz narratív események módosítására, akár kockadobás megismétlésére is.
+
+FONTOS: **harc befolyásolására a Szilánk NEM alkalmas**, ott a Szerencsés fortély vethető be - amennyiben a karakter rendelkezik vele.
+
 ### Javadalmazás
 
-- Kaland elején `1 pont / JK`
-- Max `3` lehet.
-- Kaland végén `1`-re reset-elődik vissza
-- súlya: Egy kaland során `1`-et szerezni nagy dolog. `2`-t szerezni `1` kaland során epikus.
+```
+- Kaland elején 1 pont / JK
+- Max: 3 Szilánk
+- Kaland végén 1 értékre áll vissza
+```
+
+Minden kaland elején a Szilánk értéke visszaáll `1`-re. A kaland során szerezhető Szilánk, ha a KM úgy ítéli a játékos hűen játssza ki karaktere személyiségét (az ellenfelek lemészárlása nem tartozik ide). Ez lehet konzisztens alakítás, de csúcsjeleneletek, fontos pilanatok is, ahol - akár a parti érdekeivel ellentétesen is -, de karaktere jellemének megferlelően hoz fontos döntést a játékos.
+
+Egy kaland során `1` új Szilánkot szerezni nagy dolognak számít. `2` Szilánk szerezése egy kaland során pedig már epikus cselekedet.
 
 ### Használata: Normál belenyúlás a történetbe: `1 pont`
 
-- ismerem a fogadóst (1 pont költség)
-- mindenkinek van pont elég ló
-- a nőnek pont az esete a JK
-- épp van egy titkosajtó a fogadó szobájában. De ettől még lehet, hogy nem taláják meg, mert elbasszák az Észlelés képzettséget.
-- egy ritka növényt keresek, dobhassak Természetjárást egyáltalán
+Egy (`1`) pontért átlagos változtatásokat eszközölhetsz a történetben. Példák:
+- Ismerem a fogadóst
+- Mindenkinek jut épp elég ló, mikor friss hátasokra váltunk
+- A boltos nőnek épp a férfiideálja a Játékos Karakter
+- Szerencsére épp van egy titkosajtó a fogadó szobájában. Fontos: attól, hogy ott van, még lehet, hogy nem taláják meg, mert elrontják az Észlelés képzettségpróbát
+- "Egy ritka növényt keresek, dobhassak rá Természetjárást, hogy találok -e." Olyan esetben, ahol nem is dobhatna, mert nem őshonos erre a növény
 
 ### Használata: Nagy belenyúlás a történetbe: `2 pont`
 
-- szabály: nem adható össze a 2 pont külön karakter pontjaiból, 1 valakinek kell fedeznie a teljes költséget
-- példa: pont kihallgatom a fekete mágust
-- példa2: épp van egy titkosajtó a halálszekta börtönében
+Fontos: a `2` pont költség NEMadható össze két külön karakter pontjaiból, egy személynek kell fedeznie a teljes költséget!
+
+Példák:
+- "Pont kihallgatom a fekete mágust - gonosz terveiről"
+- Épp van egy titkosajtó a halálszekta börtönében (ezt is meg kell még találni)
 
 
 ---
-## ⚜️`MODELL-A` Szilánk gyűjtés mód: kaland közben
+### ⚜️ Szilánk gyűjtésének módja: `1.` Kaland közben
 
-Kérdés: hogy lehessen gyűjteni?
-- a KM felajánlhatja, hogy ez egy ilyen 
-- ha a JK veti fel, akkor a KM dönt, hogy elfogadja -e a kiemelt szitut és pont szerzést
-- ha a JK csinált egyet magától, akkor utólag adhat a KM
-- Tökéletesen kijátszod a jellemed ÉS emiatt megszívod, de nem a csapat ellen.
-- Kiemelkedő, epikus momentum. Kalandonként általában 1 ilyen van / JK.
-- Ha összeérnek a szálak, stb. akkor 2.
-- következetes jó szerepjátékért
+#### Szilánk gyűjtésének `3` módja
 
+- `1.` a KM felajánlhatja, hogy ez egy kiemelt szituáció, ahol Szilánkot gyűjthet a játékos. Ez a Karakter számára egy hátrányos fordulat, amiben nehéz helyzetbe kerül, de bizonyíthatja rátermettségét. Ha a Játékos elfogadja, akkor a fordulat megtörténik, ő pedig kap egy Szilánkot.
+- `2.` a JK veti fel, hogy egy általa felvázolt nehéz fordulat, szituáció lép fel. Ilyenkor a KM dönt, hogy elfogadja -e a játékos ferlvetését és ezáltal a Szilánk-szerzést.
+- `3.` a JK magától csinál egy kiemelt szituációt - nem feltétlenül Szilánk szerzése céljából -ilyenkor a KM utólag jutalmazhatja Szilánkkal
 
-### 🌀Előny-hátrány
+#### Milyen szituációban szerezhető **Szilánk**?
 
-- Jó, mert törekszik a heroikus, epikus fantasy történetmesélése, és jutalmazza a legendás pillanatokat. (🟣 Freevo)
-- Jó, mert narratív komplikációt vezet be a szerepjátékozás révén. Azaz: "ha ki mered játszani a karaktered egy tulajdonságát, akkor a cselekményt bonyolíthatod vele". A narratív pontok (mint a FATE pont) fontos tulajdonsága, hogy a történetmesélést demokratizálja, mert jelentős befolyásolási hatalmat ad a játékosok kezébe. Fontos, hogy ez a JÁTÉKOSOK kezébe adja a hatalmat, nem a KARAKTEREK kezébe. A játékos dönti el, hogy szeretné-e egy Szilánkért cserébe A helyett B irányba elvinni a kalandot. Szóval a "Szilánk" **narratív** funkcióját jól megvalósítja. Röviden: a pont **megszerzésével** saját magam számára negatívan befolyásolom a kalandot, a pont **elköltésével** pozitívan (🟣 Freevo).
-- Semleges, mert {érv-1}
-- Rossz, mert sok klasszikus MAGUS-os kalandozó számára idegen lehet ez a fajta játékmechanika. Nem csak a vérpistikék idegenkednek attól, hogy úgy játsszanak, hogy direkt "rosszat akarnak" a saját karakterüknek. Régi beidegződés, hogy a játékosok "féltik" a karakterüket, ezért lehet, hogy sokaknak nem működne ez a fajta jutalmazási rendszer. Ebben benne van az, hogy azért a legmélyén az RPG (főleg a MAGUS) sokszor egy power fantasy. Persze lehet egy nevelő célzata is ennek a játékmechanikának (🟣 Freevo).
+- Tökéletesen kijátszod a jellemed ÉS emiatt megszívod, de nem a csapat egészére vonatkozóan
+- Kiemelkedő, epikus momentum. Kalandonként jellemzően `1` ilyen fordul elő egy konkrét Játékos Karakterrel
+- Ha olyan jelenet következik be, ahol több történetszál összeér és ebben a Játékos Karakternek fontos szerepe lett, akkor `2` Szilánk jár.
+- Következetes jó szerepjátékért
 
+### 🌀Előnyei, hátrányai
+
+- **Jó**, mert törekszik a heroikus, epikus fantasy történetmesélése, és jutalmazza a legendás pillanatokat.
+- **Jó**, mert narratív komplikációt vezet be a szerepjátékozás révén. Azaz: "ha ki mered játszani a karaktered egy tulajdonságát, akkor a cselekményt bonyolíthatod vele". A narratív pontok fontos tulajdonsága, hogy a történetmesélést demokratizálja, mert jelentős befolyásolási hatalmat ad a játékosok kezébe. Fontos, hogy ez a **JÁTÉKOSOK** kezébe adja a hatalmat, nem a **KARAKTEREK** kezébe. A játékos dönti el, hogy szeretné-e egy Szilánkért cserébe "**A**" helyett "**B**" irányba elvinni a kalandot. Szóval a "Szilánk" **narratív** funkcióját jól megvalósítja. Röviden: a pont **megszerzésével** saját magam számára negatívan befolyásolom a kalandot, a pont **elköltésével** pozitívan (🟣 Freevo).
+- **Negatív lehet**, mert sok klasszikus M\* kalandozó számára idegen lehet ez a fajta játékmechanika. Nem csak a vérpistikék idegenkednek attól, hogy úgy játsszanak, hogy direkt "rosszat akarnak" a saját karakterüknek. Régi beidegződés, hogy a játékosok "féltik" a karakterüket, ezért lehet, hogy sokaknak nem működne ez a fajta jutalmazási rendszer. Ebben benne van az, hogy azért a legmélyén az RPG (főleg a M\*) sokszor egy power fantasy. Persze ennek a játékmechanikának lehet egy pozitív, nevelő célzata is  (🟣 Freevo).
 
 <br />
 
 ---
-## ⚜️`MODELL-B` Szilánk gyűjtés mód: játék végén Retro
+### ⚜️ Szilánk gyűjtésének módja: `2.` Játék végén, utólag
 
-Kaland végén megbeszélés 5 perc:
-- ki volt az, aki a faját, ~kasztját~ leíró háttereit, tradícióját, jellemét legjobban kijátszotta?
-- az alapján 1 Kaladozó Pont a kövi alkalomra
+A Kaland végén a KM és a Játékosok tartanak egy áttekintést a kalandról, ahol `5` percben megbeszélik, ki volt az, aki karaktere személyiségét, faját, leíró háttereit, tradícióját, jellemét legjobban kijátszotta. Ez alapján a játékos karaktere kap `1` Szilánkot a következő játékalom kezdetekor (a kalandon belül).
 
-### 🌀Előny-hátrány
+### 🌀Előnyei, hátrányai
 
-- Jó, mert szorgalmazza, jutalmazza a "jó" szerepjátékot, a karakter kijátszását. Emellett minden játékalkalommal garantáltan lesz egy plusz pontja valakinek, nem függ attól, hogy a kalandban történt-e kellően jelentős esemény (🟣 Freevo).
-- Semleges, mert {érv-1}
-- Rossz, mert nem jutalmazza a heroikus, epikus fantasy momentumokat (🟣 Freevo).
-- Rossz, mert nem a narratív beleszólási hatalmat jutalmazza. A MODELL-A előnye, hogy nemcsak a pont elköltése teszi lehetővé, hogy befolyásolja a játékos a narratívát, hanem már a pont **megszerzése** is (🟣 Freevo).
+- **Jó**, mert szorgalmazza, jutalmazza a "jó" szerepjátékot, a karakter kijátszását. Emellett minden játékalkalommal garantáltan lesz egy plusz pontja valakinek, nem függ attól, hogy a kalandban történt-e kellően jelentős esemény.
+- **Negatív lehet**, mert nem jutalmazza a heroikus, epikus fantasy momentumokat.
+- **Negatív lehet**, mert nem a narratív beleszólási hatalmat jutalmazza. A MODELL-A előnye, hogy nemcsak a pont elköltése teszi lehetővé, hogy befolyásolja a játékos a narratívát, hanem már a pont **megszerzése** is.
 
-## MODELL-C
+## Opció kaland elején
 
-Valójában nem egy különálló modell, csak egy olyan ötlet, hogy tegyük lehetővé, hogy a Session Zero megbeszélésen a csapat eldöntse, melyik modellt szeretné követni. A MODELL-A a heroikus fantasyt jutalmazza, a MODELL-B a szerepjátékozást, és minden csapatnak meglehet a maga preferenciája (🟣 Freevo).
+A kalandot megelőző áttekintő beszélgetésena csapat eldöntheti, melyik modellt szeretné követni. A `1.` modell a heroikus fantasyt jutalmazza, a `2.` a szerepjátékozást. Minden csapatnak meglehet a maga preferenciája, melyiket szeretné.
 
 <br />
 
+---
 ---
 
 ## Viták jegyzőkönyve
