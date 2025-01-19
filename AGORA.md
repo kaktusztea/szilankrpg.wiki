@@ -57,7 +57,7 @@ Használatának generalizálása.
 ---
 ## Harckeret képletének szerkesztése
 
-[Bővebben itt](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se).
+[Bővebben itt](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
 
 <br />
 
