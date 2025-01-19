@@ -1,5 +1,15 @@
 # TODO
 
+## Harckeret képletének szerkesztése
+
+Bővebben: [ADR: Harckeret](ADR.harckeret)
+
+- Tesztelni az egyes képleteket
+- kitalálni új képleteket
+
+<br />
+
+---
 ## Status alignments
 
 Jelenleg ezek a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben vannak.
