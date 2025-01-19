@@ -77,8 +77,8 @@ Varázslónak mi adja meg??
 
 Több fortély, mind 1 fokúak. Előfeltétel mindegyik: "gladiátor" előtörténet Leíró háttér
 
-- `1.` Éltető tömeg előtt HM bónusz
-- `2.` Bestiák ellen (nem humanoid) jobban harcol??
+- `1.` Éltető tömeg előtt HM bónusz: Gladiátor közönsége
+- `2.` Bestiák ellen (nem humanoid) jobban harcol: Gladiátor bestiái
 
 Kidolgozni konkrétumokra.
 
