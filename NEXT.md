@@ -14,6 +14,13 @@
 <br />
 
 ---
+## Táp kategóriák 4-es felbontásba alakítása
+
+[Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#t%C3%A1p-kateg%C3%B3ri%C3%A1kba-sorolni-minden-ismeretet)
+
+<br />
+
+---
 
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
