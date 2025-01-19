@@ -8,13 +8,6 @@
 
 
 ---
-## Szilánk
-
-[ADR wiki doksiból](ADR.szilank) megcsinálni az éles szócikket. 
-
-<br />
-
----
 ## Karakteralkotás
 
 [Step-by-step leírás](TODO.ISSUE.karakteralkotas#step-by-step-le%C3%ADr%C3%A1s)
