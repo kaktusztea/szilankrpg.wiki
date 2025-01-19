@@ -7,14 +7,6 @@
 <br />
 
 
----
-## Karakteralkotás
-
-[Step-by-step leírás](TODO.ISSUE.karakteralkotas#step-by-step-le%C3%ADr%C3%A1s)
-
-<br />
-
----
 ## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
