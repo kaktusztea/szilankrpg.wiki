@@ -95,6 +95,15 @@ __
 <br />
 
 ---
+## Mi a Slan?
+
+[Bővebben](https://github.com/kaktusztea/km100/wiki/ADR.slan).
+
+Lépjünk hátra kettőt és először tegyük fel a kérdéseket a Slan misztériummal kapcsolatban, majd válaszoljuk meg őket.
+
+<br />
+
+---
 ## Képzettségek felülvizsgálata
 
 Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő:
