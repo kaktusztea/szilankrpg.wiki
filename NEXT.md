@@ -6,13 +6,6 @@
 
 <br />
 
-
-## Gladiátor fortélyok kidolgozása
-
-[Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#gladi%C3%A1tor-fort%C3%A9lyok)
-
-<br />
-
 ---
 ## Táp kategóriák 4-es felbontásba alakítása
 
