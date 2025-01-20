@@ -56,11 +56,12 @@ Szabályok
 
 
 | Tudományos fortélyok                                                                                                                | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
-| ----------------------------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| ----------------------------------------------------------------------------------------------------------------------------------- |:------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 | [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)                                        |  `1`   |         |         |  `1f`   |         |         |
 | [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)                                    |  `2`   |         |  `1f`   |  `2f`   |         |         |
 | [Írástudó](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/irastudo.md)                                      |  `1`   |         |         |  `1f`   |         |         |
 | [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md)                                    |  `2`   |         |  `1f`   |  `2f`   |         |         |
+| [Ősi kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/osi_kulturkor.md)                            |        |  `1f`   |         |         |         |         |
 | [Történelemismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/tortenelemismeret.md)                  . |  `2`   |         |         |  `1f`   |  `2f`   |         |
 
 
@@ -139,12 +140,14 @@ Szabályok
 
 
 | Általános harci fortélyok                                                                                                | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
-| ------------------------------------------------------------------------------------------------------------------------ | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| ------------------------------------------------------------------------------------------------------------------------ |:------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 | [Alakzatharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/alakzatharc.md)                         |  `2`   |         |         |  `1f`   |  `2f`   |         |
 | [Belharc](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/belharc.md)                                 |  `2`   |         |         |         |  `1f`   |  `2f`   |
 | [Elsöprő roham](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/elsopro_roham.md)                     |  `1`   |         |         |  `1f`   |         |         |
 | [Fárasztás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/farasztas.md)                             |  `1`   |         |         |  `1f`   |         |         |
 | [Fegyverrántás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/fegyverrantas.md)                     |  `2`   |         |  `1f`   |  `2f`   |         |         |
+| [Gladiátor bestiái](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/gladiator.bestiai.md)             |        |         |         |  `1f`   |         |         |
+| [Gladiátor közönsége](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/gladiator.kozonsege.md)         |        |         |         |  `1f`   |         |         |
 | [Harc helyhez kötve](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harc_helyhez_kotve.md)           |  `1`   |         |  `1f`   |         |         |         |
 | [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md)                   |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
 | [Harci láz](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md)                             |  `2`   |         |         |  `1f`   |  `2f`   |         |
