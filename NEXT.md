@@ -21,6 +21,13 @@ Aura Alap legyen hozzáadva az Auraerő eredmény oszlophoz
 <br />
 
 ---
+## Kábulat ÉP példák
+
+[Bővebben](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
+
+<br />
+
+---
 ## Táp kategóriák 4-es felbontásba alakítása
 
 [Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#t%C3%A1p-kateg%C3%B3ri%C3%A1kba-sorolni-minden-ismeretet)
