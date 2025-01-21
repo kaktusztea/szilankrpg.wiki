@@ -139,9 +139,7 @@ Jelenleg 4 képzettséget. Kell -e több?
 ---
 ## Képzettség összhangok megmaradjanak?
 
-A Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet.
-
-[link](TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
+[Bővebben](TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
 <br />
 
