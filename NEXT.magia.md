@@ -27,6 +27,13 @@ Filenév számozásuk szakadozott.
 <br />
 
 ---
+## [Mágikus célzás](STUDY.magikus.celzas)
+
+Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
+
+<br />
+
+---
 ## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról. Leginkább az első pár bekezdés, a többi egész jó.
@@ -47,13 +54,6 @@ Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Móds
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??
-
-<br />
-
----
-## [Mágikus célzás](STUDY.magikus.celzas)
-
-Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 
 <br />
 
