@@ -32,6 +32,8 @@ Aura Alap legyen hozzáadva az Auraerő eredmény oszlophoz
 
 [TODO.ISSUE.manoverek](Bővebben)
 
+<br />
+
 ---
 ## Táp kategóriák 4-es felbontásba alakítása
 
