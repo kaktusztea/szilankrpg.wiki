@@ -25,11 +25,11 @@ Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál lev
 ---
 ## Fegyverek minősége
 
-| Fegyverek minősége | Módosítók   |
-| :---: | :---                     |
-| +1-es | KÉ,TÉ,VÉ:+5, SP:+1       |
-| -1-es |-5 KÉ, TÉ, VÉ, -1 sebzés  |
-| -2-es |-10 KÉ,TÉ, VÉ, -3 sebzés? |
+| Fegyverek minősége | Módosítók       |
+| :-----: | :------------------------- |
+| `+1-es` | `KÉ,TÉ,VÉ:+5, SP:+1`       |
+| `-1-es` | `-5 KÉ, TÉ, VÉ, -1 sebzés`  |
+| `-2-es` | `-10 KÉ,TÉ, VÉ, -3 sebzés?` |
 
 → Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
 
