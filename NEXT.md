@@ -7,6 +7,20 @@
 <br />
 
 ---
+## Karakteralkotó ods
+
+Aura Alap legyen hozzáadva az Auraerő eredmény oszlophoz
+
+<br />
+
+---
+## Harckerethez új képleteket
+
+[Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
+
+<br />
+
+---
 ## Táp kategóriák 4-es felbontásba alakítása
 
 [Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#t%C3%A1p-kateg%C3%B3ri%C3%A1kba-sorolni-minden-ismeretet)
