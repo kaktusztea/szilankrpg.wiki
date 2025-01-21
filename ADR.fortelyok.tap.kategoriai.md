@@ -2,8 +2,6 @@
 
 Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
 
-[Táp kategória oldal](https://github.com/kaktusztea/km100/wiki/STUDY.Fortelyok.Tap.kategoriai): a korábbi oldal. Az elvek megismerésére még mindig jó.
-
 ### Próbára tehető, jól skálázandó ismeretek
 
 - Primer képzettség
