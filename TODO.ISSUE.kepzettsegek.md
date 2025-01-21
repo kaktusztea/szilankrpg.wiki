@@ -106,15 +106,6 @@ Számítson, ha biztos tudásból van meg?
 <br />
 
 ---
-## Nyelvismeretekre nincs felső korlát
-
-Már 1. szinten is fel lehet venni őket bármilyen szinten. Beírni.
-
-De utána nem lehet 0-ról többet kinöveszteni. Max 1 Udvari / Szint? De akkor 1. szinten mindenki beir, amennyit akar. Max: (1+Intelligencia)??
-
-<br />
-
----
 ## Kocsihajtás
 
 Jelenleg 2 fokú fortély. Legyen inkább képzettség?
