@@ -1,5 +1,7 @@
 ## Táp kategóriák
 
+[Táp kategória táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+
 Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
 
 ### Próbára tehető, jól skálázandó ismeretek
