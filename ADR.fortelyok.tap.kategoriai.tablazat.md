@@ -2,8 +2,10 @@
 
 **TODO**:
 - hangolni a pontozást, egyeztetni AGÓRA alkalmával
-- `4 fokúvá` alakítani talán. `1`: Szabad Fortélyok, `2-4`: normál fortélyok `1-3. fokai`
 - úgy fel/letápolni az egyes fortélyok fokainak bónuszait, hogy végül mindegyik a megfelelő táp-kategóriába kerüljön
+  - `Táp 1`: Szabad Fortélyok,
+  - `Táp 2-4`: normál fortélyok `1-3. fokai`
+- ha ez magvan, akkor a `Táp 5` kategória meg is szűnhet valszeg.
 
 
 <br />
