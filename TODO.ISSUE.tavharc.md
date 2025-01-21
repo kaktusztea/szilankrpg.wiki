@@ -1,6 +1,13 @@
 # TODO
 
 ---
+## CÉ számítása: Önuralom / Erő beszámítása
+
+[CÉ fejezet](https://github.com/kaktusztea/km100/blob/master/md/071_tavharc_ce.md#c%C3%A9lz%C3%B3-%C3%A9rt%C3%A9k-sz%C3%A1m%C3%ADt%C3%A1sa)
+
+Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban.Mi legyen?
+
+---
 ## Mágia célzása
 → [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
