@@ -40,16 +40,6 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 <br />
 
 ---
-## Fajok érzékei
-
-- [Infralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/infralatas.md) tápolható
-- [Ultralátás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.erzekek/ultralatas.md) hatásai mik legyenek?
-
-Konkrétan ezek szintjei mit adjanak és hogy viszonyuljanak a Vakharchoz. Ebben nem volt egyetértés.
-
-<br />
-
----
 
 ## Mágikus tradíciók későbbi tanulása ötlet
 
