@@ -28,6 +28,11 @@ Aura Alap legyen hozzáadva az Auraerő eredmény oszlophoz
 <br />
 
 ---
+## Maradék nyitott Manőver témákat lezárni
+
+[TODO.ISSUE.manoverek](Bővebben)
+
+---
 ## Táp kategóriák 4-es felbontásba alakítása
 
 [Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#t%C3%A1p-kateg%C3%B3ri%C3%A1kba-sorolni-minden-ismeretet)
