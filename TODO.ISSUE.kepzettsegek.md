@@ -59,9 +59,9 @@ Kidolgozni őket.
 ---
 ## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
 
-Meghagyjuk, vagy már túl bonyolult a Szabad Hátterekkel együtt?
+Meghagyjuk, vagy a Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet?
 
-A Szabad Hátterek kiváltják. Vagy ha nem is, a két alrendszer átlapolódik, túlbonyolítja a játékmenetet. Nem tudni, mikor melyiket kéne használni.
+A Szabad Fortélyok talán kiváltják. Vagy ha nem is, a két alrendszer átlapolódik, túlbonyolítja a játékmenetet. Nem tudni, mikor melyiket kéne használni.
 
 <br />
 
