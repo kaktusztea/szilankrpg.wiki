@@ -7,6 +7,13 @@
 <br />
 
 ---
+## [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
+
+Kidolgozni a hiányzó részeket.
+
+<br />
+
+---
 ## Harckerethez új képleteket
 
 [Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
