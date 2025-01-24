@@ -50,6 +50,8 @@ Kell frissíteni...?
 - előny: könnyű elérés
 - hátrány: még kevesebbet nyitják meg a szabály oldalt
 
+<br />
+
 ---
 ## ADR TODO
 
