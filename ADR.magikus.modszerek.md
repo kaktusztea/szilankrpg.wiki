@@ -1,6 +1,17 @@
-## Mágikus módszerek
+## Varázslás módszerek
 
-[Éles link](https://github.com/kaktusztea/km100/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek)
+[Varázslás módszerek főoldal](https://github.com/kaktusztea/km100/blob/master/md/095_varazslas_modszerek.md)
+
+[Varázslás módszerek fortélyai](https://github.com/kaktusztea/km100/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek)
+
+<br />
+
+---
+## Definíció (kifejteni)
+
+A Varázslás módszerek "unlockolják" összhangok, komponensek használatát.
+
+<br />
 
 ---
 ## Státusz
@@ -10,7 +21,7 @@ Jelenleg mindegyik módszer-fortélynál egy-egy mondat van csak, ami bevezető 
 <br />
 
 ---
-### Ötlet 1.
+### Új módszerek I.
 
 - Hang (?)
 - Fény (?)
