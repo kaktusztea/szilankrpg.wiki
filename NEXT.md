@@ -6,6 +6,52 @@
 
 <br />
 
+## Hátbaszúrás nincs kivezetve mint fogalom
+
+El van dugva a lopakodás/rejtozés vs észlelés alá. Valahogy kivezetni a Szituációknál
+https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lopakodas_rejtozes_es_eszlelese.md
+
+<br />
+
+---
+## Karakteralkotó ods
+
+- Új fegyver: Sárkány ököl (Slan puszta keze)
+
+<br />
+
+---
+## Ősi kultúrkör
+
+Kiterjeszt valamit?
+
+<br />
+
+---
+## Fortélyok kiterjesztéslistája kép
+
+Kell frissíteni...?
+
+<br />
+
+---
+## Táp kategóriák
+
+- Online Excel mindenkinek saját értékelősor vagy fül
+- Hangolás
+  - Mozgó cél mestere: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
+
+<br />
+
+--
+## README.md
+
+- Karakteralkotó ods link ide is??
+- előny: könnyű elérés
+- hátrány: még kevesebbet nyitják meg a szabály oldalt
+
+
+
 ---
 ## ADR TODO
 
