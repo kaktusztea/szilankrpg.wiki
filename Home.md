@@ -38,7 +38,7 @@ Ezzel kéne legközelebb foglalkozni.
 ### STUDY - Mágiarendszer
 - [RAW mágia ötletek](./RAW.magia) 🛠️
 - [RAW varázslatok](RAW.varazslatok) 🛠️
-- [Mágia módszerek](STUDY.magia.modszerek)
+- [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
 
 &#8203;
 
