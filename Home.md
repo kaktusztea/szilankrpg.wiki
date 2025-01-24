@@ -105,10 +105,9 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## ADR doksik
 
+Standard
 - { [ADR template](ADR) }
-- [Aura](ADR.aura)
 - [Belharc](ADR.belharc)
-- [Demonológia](ADR.demonologia)
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
@@ -121,23 +120,28 @@ Ezzel kéne legközelebb foglalkozni.
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [km100 elnevezése](ADR.km100.elnevezese)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
-- [Pap: Domvik Pap](ADR.domvik.pap)
-- [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
-- [Mágia modellek](ADR.magia.modellek)
-- [Mágikus Módszerek](ADR.magikus.modszerek)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [NJK Manőver Pont](ADR.njk.manover.pont)
 - [Nyelvismeret](ADR.nyelvismeret)
-- [Pszí integrálása](ADR.pszi)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Slan](ADR.slan)
 - [Szilánk](ADR.szilank)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
-- [Tradíciók modellezése](ADR.tradiciok.modellezese)
 - [VÉ csökkentés](ADR.ve.csokkentes)
+
+
+Misztikus
+- [Aura](ADR.aura)
+- [Demonológia](ADR.demonologia)
+- [Mágia modellek](ADR.magia.modellek)
+- [Pap: Domvik Pap](ADR.domvik.pap)
+- [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
+- [Pszí integrálása](ADR.pszi)
+- [Varázslás Módszerek](ADR.varazslas.modszerek)
+- [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 
 ---
