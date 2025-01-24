@@ -1,4 +1,4 @@
-## Varázslás módszerek
+# Varázslás módszerek
 
 [Varázslás módszerek főoldal](https://github.com/kaktusztea/km100/blob/master/md/095_varazslas_modszerek.md)
 
