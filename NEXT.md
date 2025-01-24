@@ -87,7 +87,7 @@ Kidolgozni a hiányzó részeket.
 ---
 ## Maradék nyitott Manőver témákat lezárni
 
-[TODO.ISSUE.manoverek](Bővebben)
+[Bővebben](TODO.ISSUE.manoverek)
 
 <br />
 
