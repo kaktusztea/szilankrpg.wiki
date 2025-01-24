@@ -17,6 +17,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+## ADR: mágikus módszerek
+
+Még nincs oldala, csak egy váz az [éles link](https://github.com/kaktusztea/km100/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) doksiban és mindegyik módszer-fortélynál egy mondat, ami bevezető.
+
+<br />
+
+---
 ## Gyógyítás oldalak, Papi Gyógyítás
 
 - egy személyt csak 1x lehet gyógyítani imák között
