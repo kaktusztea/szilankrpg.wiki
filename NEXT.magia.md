@@ -1,4 +1,20 @@
+## Következő lépések a mágia fejlesztésben
+
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
+
+<br />
+
+## Aura
+
+- 094 oldal:
+  - átfogalmazások befejezése
+  - Aurafejlesztés próba: más nevet neki? Ez legyen az Auraerő próba esetleg??
+- Karakteralkotó: Biztos Aura: feltételes formázás a táblázatban rá egy kerettel, vagy háttér színnel. Így nem kell külön cella rá
+- Aura kiterjesztése: lejön az Aura értékéből
+- Aura levonás: annyi levonas rontas esetén, amennyi a kockáztatás volt . a tavolsag a biztos auratol
+- Aura "leengedése". Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.
+
+<br />
 
 ---
 ## Gyógyítás oldalak, Papi Gyógyítás
