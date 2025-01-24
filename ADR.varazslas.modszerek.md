@@ -14,6 +14,12 @@ A Varázslás módszerek "unlockolják" összhangok, komponensek használatát.
 <br />
 
 ---
+### Működés
+
+Parallel a gondolkodás: a Módszer fortélyok kiterjesztik az Arkánum képzettségeket, ahogy a Szabad Fortélyok (is) egyes képzettségeket.
+
+
+---
 ## Státusz
 
 Jelenleg mindegyik módszer-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/fokuszok_emitterek.md)).
@@ -21,19 +27,40 @@ Jelenleg mindegyik módszer-fortélynál egy-egy mondat van csak, ami bevezető 
 <br />
 
 ---
+### Módszerek aktuális listája
+
+- [Áldás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/aldas.md) 🔺
+- [Átok](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/atok.md) 🔺
+- [Bábúmágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/babumagia.md) 🔺
+- [Bájitalok](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/bajitalok.md)
+- [Ceremoniális mágiák](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/ceremonialis.md) 🔺
+- [Dalmágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/dalmagia.md) 🔺
+- [Fókuszok, emitterek](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/fokuszok_emitterek.md) 🔺
+- [Formázás](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/formazas.md) 🔺
+- [Gyertyamágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/gyertyamagia.md) 🔺
+- [Jelmágia, Rúnamágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/jelmagia_runamagia.md) 🔺
+- [Litánia, Rituálé](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/litania_rituale.md) 🔺
+- [Maszkmágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/maszkmagia.md) 🔺
+- [Megkötés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/megkotes.md) / ⭕titkos alkímia? (CX)⭕
+- [Rituális/Tánc mágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/ritualis_tanc.md) 🔺
+- [Szexuálmágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/szexualmagia.md)
+- [Szimpatikus mágia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.magia.modszerek/szimpatikus_magia.md)
+
+
+---
 ### Új módszerek I.
 
 - Hang (?)
 - Fény (?)
 
-Így pl. az Illúziók arkánum is felbontható
+Így pl. az **Illúziók** arkánum is felbontható, nem tudna mindent az alkalmazó egyben rögtön.
 
 <br />
 
 ---
 ### Formázás módszer
 
-Lehet, hogy fel kéne bontani több részre, mert így egyben túl táp.
+Lehet, hogy fel kéne bontani több részre (fortélyra), mert így egyben túl táp.
 
 - Formázás 1: Alap
 - Formázás 2: Komplex
