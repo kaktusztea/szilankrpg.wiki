@@ -14,10 +14,15 @@ TODO
 <br />
 
 ---
-### Működés
+### Működés, kiterjesztés
 
 Parallel a gondolkodás: a Módszer fortélyok kiterjesztik az Arkánum képzettségeket, ahogy a Szabad Fortélyok (is) egyes képzettségeket.
 
+Itt is lehet
+- Normál kiterjesztés
+- Erős kiterjesztés
+
+<br />
 
 ---
 ## Státusz
