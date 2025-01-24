@@ -9,7 +9,7 @@
 ---
 ## Definíció (kifejteni)
 
-A Varázslás módszerek "unlockolják" összhangok, komponensek használatát.
+TODO
 
 <br />
 
@@ -64,3 +64,10 @@ Lehet, hogy fel kéne bontani több részre (fortélyra), mert így egyben túl 
 
 - Formázás 1: Alap
 - Formázás 2: Komplex
+
+<br />
+
+---
+### Kérdések
+
+A Varázslás módszerek "unlockolják" összhangok, komponensek használatát is?
