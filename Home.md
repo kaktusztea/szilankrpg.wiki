@@ -127,6 +127,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [Mágia modellek](ADR.magia.modellek)
+- [Mágikus Módszerek](ADR.magikus.modszerek)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [NJK Manőver Pont](ADR.njk.manover.pont)
 - [Nyelvismeret](ADR.nyelvismeret)
