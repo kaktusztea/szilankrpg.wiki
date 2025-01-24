@@ -1,6 +1,7 @@
 ## Karakteralkotó ODS file
 
 ### Fontos
+- Új fegyver: Sárkány ököl (Slan puszta keze)
 - Varázslás KÉ mező Harcértékek fülre
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
