@@ -43,14 +43,12 @@ Kell frissíteni...?
 
 <br />
 
---
+---
 ## README.md
 
 - Karakteralkotó ods link ide is??
 - előny: könnyű elérés
 - hátrány: még kevesebbet nyitják meg a szabály oldalt
-
-
 
 ---
 ## ADR TODO
