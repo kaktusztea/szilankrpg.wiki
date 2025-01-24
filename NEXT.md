@@ -7,6 +7,13 @@
 <br />
 
 ---
+## ADR TODO
+
+Van minden fontos, folyamatban levő ADR-be TODO elem?
+
+<br />
+
+---
 ## Félkész fortélyok
 
 - [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
