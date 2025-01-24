@@ -16,7 +16,7 @@ https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lopakodas_rejtozes
 ---
 ## Karakteralkotó ods
 
-- Új fegyver: Sárkány ököl (Slan puszta keze)
+Új fegyver: Sárkány ököl (Slan puszta keze)
 
 <br />
 
