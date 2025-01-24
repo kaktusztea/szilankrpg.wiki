@@ -3,6 +3,8 @@
 ## Tervezésnapló: Szilánk
 **2025-01-10**
 
+**KÉSZ** ✅
+
 Igen, ez a FATE pont szerűség. Nem mindenhol használható.
  
 A fejezet kidolgozása 🟣 Freevo érdeme. Csak átfogalmazások, szerkesztés történt.
