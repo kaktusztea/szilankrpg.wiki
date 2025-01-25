@@ -14,13 +14,6 @@ https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lopakodas_rejtozes
 <br />
 
 ---
-## Karakteralkotó ods
-
-Új fegyver: Sárkány ököl (Slan puszta keze)
-
-<br />
-
----
 ## Ősi kultúrkör
 
 Kiterjeszt valamit?
@@ -31,6 +24,15 @@ Kiterjeszt valamit?
 ## Fortélyok kiterjesztéslistája kép
 
 Kell frissíteni...?
+
+<br />
+
+---
+## Szabad Fortélyok
+
+Lehet, hogy túl sok a TSz x fok ingyen.
+
+Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 
 <br />
 
