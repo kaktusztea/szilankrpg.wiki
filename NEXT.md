@@ -13,28 +13,6 @@ https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lopakodas_rejtozes
 
 <br />
 
----
-## Ősi kultúrkör
-
-Kiterjeszt valamit?
-
-<br />
-
----
-## Fortélyok kiterjesztéslistája kép
-
-Kell frissíteni...?
-
-<br />
-
----
-## Szabad Fortélyok
-
-Lehet, hogy túl sok a TSz x fok ingyen.
-
-Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
-
-<br />
 
 ---
 ## Táp kategóriák
@@ -46,18 +24,9 @@ Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 <br />
 
 ---
-## README.md
-
-- Karakteralkotó ods link ide is??
-- előny: könnyű elérés
-- hátrány: még kevesebbet nyitják meg a szabály oldalt
-
-<br />
-
----
 ## ADR TODO
 
-Van minden fontos, folyamatban levő ADR-be TODO elem?
+Van minden fontos, folyamatban levő ADR-ben TODO elem?
 
 <br />
 
@@ -76,6 +45,16 @@ Kidolgozni a hiányzó részeket.
 ## Harckerethez új képleteket
 
 [Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
+
+<br />
+
+
+---
+## Szabad Fortélyok
+
+Lehet, hogy túl sok a TSz x fok ingyen.
+
+Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 
 <br />
 
