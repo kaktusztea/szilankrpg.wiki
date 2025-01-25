@@ -13,16 +13,6 @@ https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lopakodas_rejtozes
 
 <br />
 
-
----
-## Táp kategóriák
-
-- Online Excel mindenkinek saját értékelősor vagy fül
-- Hangolás
-  - Mozgó cél mestere: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
-
-<br />
-
 ---
 ## ADR TODO
 
@@ -62,6 +52,13 @@ Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 ## Kábulat ÉP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
+
+<br />
+
+---
+## Táp kategóriák - Hangolás
+
+- Mozgó cél mestere: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
 
 <br />
 
