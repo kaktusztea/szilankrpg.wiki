@@ -21,11 +21,7 @@ Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet”.
 <br />
 
 ---
-## Félkész fortélyok
-
-- [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md)
-- [Építészet](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/epiteszet.md)
-- [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
+## [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
 
 Kidolgozni a hiányzó részeket.
 
