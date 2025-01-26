@@ -16,7 +16,7 @@ https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lopakodas_rejtozes
 ---
 ## ADR TODO
 
-Van minden fontos, folyamatban levő ADR-ben TODO elem?
+Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet”.
 
 <br />
 
