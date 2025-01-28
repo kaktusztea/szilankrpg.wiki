@@ -7,7 +7,7 @@
 ---
 ## ADR TODO
 
-Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet”.
+Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy AGÓRA alatt.
 
 <br />
 
