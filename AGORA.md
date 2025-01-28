@@ -91,6 +91,8 @@ Kidolgozni konkrétumokra.
 
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+- [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing
+)
 
 __
 - Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot.
