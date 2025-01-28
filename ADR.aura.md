@@ -7,7 +7,7 @@
 ---
 ## Megoldási modellek
 
-- ✅MODELL-A: Aura Alap + dobás AuraErő célszámra
+- ✅MODELL-A: Aura Alap + dobás → Aura célszámra
   - Ezt választottuk, mert dinamikusabb.
   - Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
   - Rossz, mert számolgatósabb.
@@ -19,46 +19,44 @@
 ---
 ## Modellek bemutatása
 
-### ⚜️`MODELL-A`: Aura Alap + dobás AuraErő célszámra
+### ⚜️`MODELL-A`: Aura Alap + dobás Aura célszámra
 
-#### Aura Alap; AuraErő; Aktuális Aura kiszámolása
+#### Aura Alap; Aura kiszámolása
 
 ```
-Aura Alap == Tsz x 2
-
-AuraErő =
-   Aurafejlesztés + Önuralom képzettségpróba
-   a táblázatos célszámokra
+Aura = Aura Alap
+     + Aurafejlesztés próba eredménye
+     - Aura kiterjesztés
 ```
 
 ```
-Aktuális Aura = Aura alap
-              + Aura Erő
-              - Aura kiterjesztés
+Aurafejlesztés próba:
+ Aurafejlesztés + Önuralom +k10
 ```
 
-Az AuraErő egy változó érték, amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurafejlesztés** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a biztos tudást, amit az `1`-es dobás (k10) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem (ez a "Biztos Átütés" a támadó felől, és a "Tudatalatti Mágiaellenállás" a védekező fél felől).
+Az **Aura** egy változó érték, amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurafejlesztés** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a **biztos tudás**t is, amit az `1`-es dobás (`k10`) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem.
 
-| Aurafejlesztés Próba | AuraErő |
-|:--------------------:|:-------:|
-|          3   →       |    2    |
-|          6   →       |    5    |
-|          9   →       |   10    |
-|          12  →       |   15    |
-|          15  →       |   20    |
-|          18  →       |   25    |
-|          21  →       |   30    |
-|          24  →       |   35    |
-|          27  →       |   40    |
-|          30  →       |   45    |
+| Aurafejlesztés Próba<br>⭕TODO: más név? |       Aura       |
+| :-------------------------------------: | :--------------: |
+|                 `3`   →                 | `2 + Aura alap`  |
+|                 `6`   →                 | `5 + Aura alap`  |
+|                 `9`   →                 | `10 + Aura alap` |
+|                 `12`  →                 | `15 + Aura alap` |
+|                 `15`  →                 | `20 + Aura alap` |
+|                 `18`  →                 | `25 + Aura alap` |
+|                 `21`  →                 | `30 + Aura alap` |
+|                 `24`  →                 | `35 + Aura alap` |
+|                 `27`  →                 | `40 + Aura alap` |
+|                 `30`  →                 | `45 + Aura alap` |
 
 ```
 Ha sikerül a próba:
-Aktuális Aura = (2x TSz) + AuraErő
+Aura = érték a táblázatból
 
 Ha nem sikerül a próba:
-Aktuális Aura = (2x TSz)
+Aura = Aura Alap
 ```
+
 
 Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kell meghatározni.
 

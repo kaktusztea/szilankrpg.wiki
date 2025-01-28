@@ -21,8 +21,7 @@ A `D` és `E` együtt.
 - ❌ `MODELL-A`
 - ❌ `MODELL-B`
 - ❌ `MODELL-C`
-- ✅ `MODELL-D`
-- ✅ `MODELL-E`
+- ✅ `MODELL-D` + `MODELL-E`
 
 <br />
 

@@ -105,44 +105,51 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## ADR doksik
 
-Standard
-- { [ADR template](ADR) }
-- [Belharc](ADR.belharc)
-- [Felszerelés, inventory](ADR.felszereles)
-- [Forgószél támadás](ADR.forgoszel.tamadas)
+{ [ADR template](ADR) }
+
+### Standard nyitott ADR
+
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
-- [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
-- [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
+- [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek) - TODO: lezárni. Beírni, melyik lett végül
 - [km100 elnevezése](ADR.km100.elnevezese)
-- [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
-- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
-- [Képzettségek: törölt](ADR.kepzettsegek.torolt)
+- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
+- [Slan](ADR.slan)
+- [Szociális fortélyok](ADR.szocialis.fortelyok) - Aktualizálni, konklúzió, aztán lezárni
+
+### Misztikus nyitott ADR
+
+- [Demonológia](ADR.demonologia)
+- [Varázslás Módszerek](ADR.varazslas.modszerek)
+
+### Lezárt Standard ADR
+
+- [Belharc](ADR.belharc)
+- [Felszerelés, inventory](ADR.felszereles)
+- [Forgószél támadás](ADR.forgoszel.tamadas)
+- [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
+- [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
+- [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [NJK Manőver Pont](ADR.njk.manover.pont)
 - [Nyelvismeret](ADR.nyelvismeret)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
-- [Slan](ADR.slan)
 - [Szilánk](ADR.szilank)
-- [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
+### Lezárt Misztikus ADR
 
-Misztikus
 - [Aura](ADR.aura)
-- [Demonológia](ADR.demonologia)
-- [Mágia modellek](ADR.magia.modellek)
 - [Pap: Domvik Pap](ADR.domvik.pap)
+- [Mágia modellek](ADR.magia.modellek)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Pszí integrálása](ADR.pszi)
-- [Varázslás Módszerek](ADR.varazslas.modszerek)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
-
 
 ---
 ## Harcszimulációk
