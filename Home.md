@@ -46,7 +46,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
 - [Mágia Meta-kategóriák](STUDY.magia.meta.kategoriak)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
-- [Aura képességei](STUDY.magia.Aura.kepessegei)
+- [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
 - [Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 - [Mágikus célzás](STUDY.magikus.celzas)
