@@ -4,15 +4,6 @@
 
 → [MÁGIA NEXT](NEXT.magia)
 
-<br />
-
-## Hátbaszúrás nincs kivezetve mint fogalom
-
-El van dugva a lopakodás/rejtozés vs észlelés alá. Valahogy kivezetni a Szituációknál
-https://github.com/kaktusztea/km100/blob/master/md/szituaciok/lopakodas_rejtozes_es_eszlelese.md
-
-<br />
-
 ---
 ## ADR TODO
 
