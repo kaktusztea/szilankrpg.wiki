@@ -5,6 +5,10 @@
 - Hogyan számoljuk a Mágiaellenállást?
 
 ---
+
+[Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/094_aura_magia_akarata_magiaellenallas.md)
+
+---
 ## Megoldási modellek
 
 - ✅MODELL-A: Aura Alap + dobás → Aura célszámra
