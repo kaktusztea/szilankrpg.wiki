@@ -2,6 +2,16 @@
 
 <br />
 
+
+---
+## [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
+
+Kidolgozni a hiányzó részeket.
+
+<br />
+
+
+---
 ## Összetett képzettség ellenpróba
 
 Az [Összetett képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok) jól meg van alkotva, de mi van, ha **ellenpróbára** kerül sor egy ilyen próba során?
