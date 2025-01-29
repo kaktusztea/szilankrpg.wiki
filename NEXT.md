@@ -19,26 +19,9 @@ Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy
 <br />
 
 ---
-## [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
-
-Kidolgozni a hiányzó részeket.
-
-<br />
-
----
 ## Harckerethez új képleteket
 
 [Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
-
-<br />
-
-
----
-## Szabad Fortélyok
-
-Lehet, hogy túl sok a TSz x fok ingyen.
-
-Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 
 <br />
 
@@ -50,13 +33,6 @@ Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 <br />
 
 ---
-## Táp kategóriák - Hangolás
-
-- Mozgó cél mestere: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
-
-<br />
-
----
 ## Maradék nyitott Manőver témákat lezárni
 
 [Bővebben](TODO.ISSUE.manoverek)
@@ -64,17 +40,23 @@ Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 <br />
 
 ---
-## Táp kategóriák 4-es felbontásba alakítása
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
 
-[Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#t%C3%A1p-kateg%C3%B3ri%C3%A1kba-sorolni-minden-ismeretet)
+Maradék hiányzó részeket kidolgozni.
 
 <br />
 
 ---
+## Táp kategóriák - Hangolás
 
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+- Mozgó cél mestere: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
 
-Maradék hiányzó részeket kidolgozni.
+<br />
+
+---
+## Táp kategóriák 4-es felbontásba alakítása
+
+[Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#t%C3%A1p-kateg%C3%B3ri%C3%A1kba-sorolni-minden-ismeretet)
 
 <br />
 
