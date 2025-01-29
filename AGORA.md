@@ -10,6 +10,14 @@ Kidolgozni a hiányzó részeket.
 
 <br />
 
+---
+## Szabad Fortélyok
+
+Lehet, hogy túl sok a TSz x fok ingyen.
+
+Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
+
+<br />
 
 ---
 ## Összetett képzettség ellenpróba
