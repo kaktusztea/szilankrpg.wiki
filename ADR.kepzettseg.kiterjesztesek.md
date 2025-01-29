@@ -135,7 +135,7 @@ A "Követelmény" és "Kiterjesztés" vegyes használata helyett ezzel az egysé
 
 ```
 SzH nélkül: -3
-Szh magvan: 0   (most)
+Szh megvan: 0   (most)
 ```
 
 Fortélyok:
