@@ -13,6 +13,8 @@
 
 Karakteralkotó ods utánahúzása!
 
+<br />
+
 ---
 ## ADR TODO
 
