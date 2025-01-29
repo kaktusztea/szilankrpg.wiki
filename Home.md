@@ -115,7 +115,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
-- [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek) - TODO: lezárni. Beírni, melyik lett végül
 - [km100 elnevezése](ADR.km100.elnevezese)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
@@ -133,6 +132,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
+- [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
