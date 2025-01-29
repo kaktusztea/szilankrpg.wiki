@@ -5,17 +5,6 @@
 → [MÁGIA NEXT](NEXT.magia)
 
 ---
-## Fegyver Sebesség: emelni 1-et mindegyiken
-
-- Tőr Sebesség: `6`
-- Kard: `7`
-- stb.
-
-Karakteralkotó ods utánahúzása!
-
-<br />
-
----
 ## ADR TODO
 
 Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy AGÓRA alatt.
