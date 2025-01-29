@@ -9,6 +9,9 @@
 
 - Tőr Sebesség: `6`
 - Kard: `7`
+- stb.
+
+Karakteralkotó ods utánahúzása!
 
 ---
 ## ADR TODO
