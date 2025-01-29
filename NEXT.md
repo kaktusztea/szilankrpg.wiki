@@ -21,6 +21,13 @@ Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy
 <br />
 
 ---
+## Harci alakzatharc, Harci alakzatok
+
+[STUDY: Harci alakzatok](STUDY.harci.alakzatok)
+
+<br />
+
+---
 ## [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
 
 Kidolgozni a hiányzó részeket.
