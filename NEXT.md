@@ -12,7 +12,7 @@ Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy
 <br />
 
 ---
-## Harci alakzatharc, Harci alakzatok
+## Alakzatharc, Harci alakzatok
 
 [STUDY: Harci alakzatok](STUDY.harci.alakzatok)
 
