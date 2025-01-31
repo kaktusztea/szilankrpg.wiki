@@ -5,6 +5,19 @@
 → [MÁGIA NEXT](NEXT.magia)
 
 ---
+## Lakat ikon a Követelményekhez, mint a Fortélyoknál
+
+https://github.com/kaktusztea/km100/blob/master/md/066_05_altalanos_manoverek.md
+
+<br />
+
+---
+## Karakteralkotó ods
+biztos aura köré egy vizuális keret
+
+<br />
+
+---
 ## ADR TODO
 
 Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy AGÓRA alatt.
