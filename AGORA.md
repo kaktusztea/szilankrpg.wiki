@@ -77,7 +77,17 @@ Használatának generalizálása.
 
 [Bővebben itt](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
 
+[ADR: Harckeret](ADR.harckeret)
+
 [Lásd még: KÉ adjon dominanciát?](TODO.ISSUE.harcrendszer#kezdem%C3%A9nyez%C3%A9s)
+
+Kapcsolódó ötlet:
+
+Új harci taktika: **Több támadás**
+
+```
++ 1 Harckeret / -10 TÉ
+```
 
 <br />
 
