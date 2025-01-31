@@ -66,14 +66,38 @@ Ne feledjük, hogy nem csak attól gizda valaki, hogy `7x` támad, hanem, hogy k
 
 A Harckeret növekedése továbbra is lineáris lenne így, néha `+1` ugrás, mikor a **KÉ** `10`-el osztható lesz.
 
-
-
 ### 🌀Előny-hátrány
 
 - Jó, mert így lehetne/érdemes lenne a KÉ-re HM-et tenni (talán), mert plusz támadást érhet
 - Jó, mert ⭕{érv-2}
 - Rossz, mert bonyolít megint
 - Rossz, mert ⭕{érv-2}
+
+<br />
+
+---
+## ⚜️`MODELL-C`: (harcmodor szint + Gyorsaság) DE új Harckeret növelő fortéllyal
+
+Marad a régi számítás, de  új fortéllyal lehet tápolni.
+
+### Harckeret növelés - új harci fortély
+
+```
+1.fok: +1 Harckeretre
+2.fok: +2 Harckeretre
+3.fok: +3 Harckeretre
+```
+
+Gyakorlatilag minden fok felvétele "1 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél növeli.
+
+
+### 🌀Előny-hátrány
+
+- Jó, mert egyszerű, nem kell a MODELL-B Harckeret, amikor a KÉ/10 hozzáadódik.
+- Jó, mert párhuzamosan működne ugyanolyan módon és ugyanolyan skálán, mint a Gyors Kezdeményezés. Így nem szükséges őket korellációba hozni.
+- Jó, mert a fortély felvételét jól szét is lehet "húzni" Harcmodor szint követelményekkel (`3, 6, 9`)
+- Jó, mert jól skálázható
+- Rossz, mert ???
 
 <br />
 
