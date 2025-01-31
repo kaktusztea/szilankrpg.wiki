@@ -39,6 +39,11 @@ Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy
 <br />
 
 ---
+## Következő képzettség: [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+
+Kidolgozni
+
+---
 ## Kábulat ÉP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
