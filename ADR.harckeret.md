@@ -14,9 +14,9 @@ Tervezett cél
 
 ❌ ✅
 
-- ❔ {harcmodor szint + Gyorsaság
-- ❔harcmodor szint + Gyorsaság + (KÉ/10)↓
-- ❔⭕{harmadik modell}
+- ❔ `MODELL-A`: (harcmodor szint + Gyorsaság)
+- ❔ `MODELL-B`: (harcmodor szint + Gyorsaság + (KÉ/10)↓)
+- ❔ `MODELL-C`: (harcmodor szint + Gyorsaság) DE új Harckeret növelő fortéllyal
 
 __
   - Ezt választottuk, mert {érvek felsorolása}
@@ -27,7 +27,6 @@ __
 
 ---
 ## ⚜️`MODELL-A`: harcmodor szint + Gyorsaság
-
 
 ```
 Harckeret régi = harcmodor szint + Gyorsaság
@@ -90,6 +89,12 @@ Marad a régi számítás, de  új fortéllyal lehet tápolni.
 
 Gyakorlatilag minden fok felvétele "1 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél növeli.
 
+További dinamika lehetőség Harckeretre:
+
+```
+Új taktika: Több támadás
++ 1 Harckeret / -10 TÉ
+```
 
 ### 🌀Előny-hátrány
 
