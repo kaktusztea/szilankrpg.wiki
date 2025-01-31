@@ -75,11 +75,16 @@ Használatának generalizálása.
 ---
 ## Harckeret képletének szerkesztése
 
-[Bővebben itt](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
+- Tesztelni az egyes képleteket
+- Kitalálni új képleteket
 
 [ADR: Harckeret](ADR.harckeret)
+- MODELL-B (KÉ/10)
+- MODELL-C: fortéllyal kiváltani (új ötlet)
 
 [Lásd még: KÉ adjon dominanciát?](TODO.ISSUE.harcrendszer#kezdem%C3%A9nyez%C3%A9s)
+
+[TODO.ISSUE.harcrendszer rekord](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
 
 Kapcsolódó ötlet:
 
