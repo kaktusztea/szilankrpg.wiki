@@ -107,18 +107,6 @@ Varázslónak mi adja meg??
 <br />
 
 ---
-## Gladiátor fortélyok
-
-Több fortély, mind 1 fokúak. Előfeltétel mindegyik: "gladiátor" előtörténet Leíró háttér
-
-- `1.` Éltető tömeg előtt HM bónusz: Gladiátor közönsége
-- `2.` Bestiák ellen (nem humanoid) jobban harcol: Gladiátor bestiái
-
-Kidolgozni konkrétumokra.
-
-<br />
-
----
 ## Táp-kategóriákba sorolni minden ismeretet
 
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
