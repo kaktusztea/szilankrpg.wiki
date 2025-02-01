@@ -82,9 +82,9 @@ Marad a régi számítás, de  új fortéllyal lehet tápolni.
 ### Harckeret növelés - új harci fortély
 
 ```
-1.fok: +1 Harckeretre
-2.fok: +2 Harckeretre
-3.fok: +3 Harckeretre
+1.fok: +2 Harckeretre
+2.fok: +4 Harckeretre
+3.fok: +6 Harckeretre
 ```
 
 Gyakorlatilag minden fok felvétele "1 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél növeli.
