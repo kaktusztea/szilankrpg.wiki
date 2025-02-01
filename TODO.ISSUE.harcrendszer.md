@@ -4,8 +4,11 @@
 
 Bővebben: [ADR: Harckeret](ADR.harckeret)
 
-- Tesztelni az egyes képleteket
-- kitalálni új képleteket
+Plusz új harci taktika: **Több támadás**
+
+```
++ 1 Harckeret / -10 TÉ
+```
 
 <br />
 
