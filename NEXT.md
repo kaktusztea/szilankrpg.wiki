@@ -25,6 +25,14 @@ Forrás: [ADR.kooperacio](ADR.kooperacio)
 
 <br />
 
+
+---
+## Kábulat ÉP átnevezése mindenhol
+
+Fáradság Pont = `FP` !
+
+<br />
+
 ---
 ## Alakzatharc, Harci alakzatok
 
