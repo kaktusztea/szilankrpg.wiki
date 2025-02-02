@@ -12,15 +12,16 @@ https://github.com/kaktusztea/km100/blob/master/md/066_05_altalanos_manoverek.md
 <br />
 
 ---
-## Karakteralkotó ods
-biztos aura köré egy vizuális keret
+## ADR TODO
+
+Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy AGÓRA alatt.
 
 <br />
 
 ---
-## ADR TODO
+## Kooperáció fejezet a képzettségpróba fejezetbe / után
 
-Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy AGÓRA alatt.
+Forrás: [ADR.kooperacio](ADR.kooperacio)
 
 <br />
 
