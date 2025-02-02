@@ -9,6 +9,9 @@ Plusz új harci taktika: **Több támadás**
 ```
 + 2 Harckeret / -10 TÉ
 ```
+Kör elején dönthető csak el!
+
+Probléma: ez használható gyors VÉ leverésre a harc elején.
 
 <br />
 
