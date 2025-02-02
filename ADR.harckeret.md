@@ -117,4 +117,4 @@ Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
 3.fok: +6 Harckeretre, követelmény: harcmodor - `12.szint`
 ```
 
-Gyakorlatilag minden fok felvétele "1 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél növeli.
+Gyakorlatilag minden fok felvétele "2 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél 2-vel növeli.
