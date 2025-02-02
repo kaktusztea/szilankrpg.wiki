@@ -19,6 +19,13 @@ Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy
 <br />
 
 ---
+## Harckerethez új képleteket
+
+[Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
+
+<br />
+
+---
 ## Kooperáció fejezet a képzettségpróba fejezetbe / után
 
 Forrás: [ADR.kooperacio](ADR.kooperacio)
@@ -42,13 +49,6 @@ Beírni.
 ## Alakzatharc, Harci alakzatok
 
 [STUDY: Harci alakzatok](STUDY.harci.alakzatok)
-
-<br />
-
----
-## Harckerethez új képleteket
-
-[Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
 
 <br />
 
