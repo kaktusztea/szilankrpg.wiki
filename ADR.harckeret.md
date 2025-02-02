@@ -104,9 +104,15 @@ További dinamika lehetőség Harckeretre:
 - Jó, mert jól skálázható
 - Rossz, mert ???
 
+
+
 <br />
 
 ---
-## Megjegyzések
+## ⚜️`MODELL-D`: (Harcmodor - 3 + Gyorsaság)
 
-⭕ {megjegyzéseket ide}
+Fegyver Sebesség értékeket vissza -1-el, ahogy voltak eredetileg.
+
+Ez azért jó, mert a `3` a nullpont ebben is, mint mindenben és `1.szinten` nem lehet `2` támadása senkinek, később viszont nem kell olyan sokat várni.
+
+Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
