@@ -91,10 +91,14 @@ Maradék hiányzó részeket kidolgozni.
 
 Megírni, a konklúziókat beírni a doksiba.
 
+<br />
+
 ---
 ## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/km100/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 
 Aktualizálni. Hogyan építsük ezt be a doksiba?
+
+<br />
 
 ---
 ---
