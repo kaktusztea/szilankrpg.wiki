@@ -17,6 +17,7 @@ Tervezett cél
 - ❔ `MODELL-A`: (harcmodor szint + Gyorsaság)
 - ❔ `MODELL-B`: (harcmodor szint + Gyorsaság + (KÉ/10)↓)
 - ❔ `MODELL-C`: (harcmodor szint + Gyorsaság) DE új Harckeret növelő fortéllyal
+- ❔ `MODELL-D`: (Harcmodor - 3 + Gyorsaság)
 
 __
   - Ezt választottuk, mert {érvek felsorolása}
