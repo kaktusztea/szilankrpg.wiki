@@ -111,7 +111,6 @@ Ezzel kéne legközelebb foglalkozni.
 
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-- [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
@@ -131,6 +130,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Belharc](ADR.belharc)
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
+- [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
