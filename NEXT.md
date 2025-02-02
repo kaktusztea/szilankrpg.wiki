@@ -87,6 +87,11 @@ Maradék hiányzó részeket kidolgozni.
 <br />
 
 ---
+## [ADR.jatekstilus](ADR.jatekstilus)
+
+Megírni, a konklúziókat beírni a doksiba.
+
+---
 ---
 ## Hosszútávú terv
 
