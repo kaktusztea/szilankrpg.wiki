@@ -34,6 +34,11 @@ Fáradság Pont = `FP` !
 <br />
 
 ---
+## Képzettségpróba Vállalás-rontáskor nem muxik a papi gyógyítás.
+
+Beírni.
+
+---
 ## Alakzatharc, Harci alakzatok
 
 [STUDY: Harci alakzatok](STUDY.harci.alakzatok)
