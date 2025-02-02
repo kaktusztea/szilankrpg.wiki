@@ -7,7 +7,7 @@ Bővebben: [ADR: Harckeret](ADR.harckeret)
 Plusz új harci taktika: **Több támadás**
 
 ```
-+ 1 Harckeret / -10 TÉ
++ 2 Harckeret / -10 TÉ
 ```
 
 <br />
