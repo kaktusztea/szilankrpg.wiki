@@ -118,7 +118,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [Slan](ADR.slan)
-- [Szociális fortélyok](ADR.szocialis.fortelyok) - Aktualizálni, konklúzió, aztán lezárni
 
 ### Misztikus nyitott ADR
 
@@ -140,6 +139,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Nyelvismeret](ADR.nyelvismeret)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Szilánk](ADR.szilank)
+- [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
 ### Lezárt Misztikus ADR
