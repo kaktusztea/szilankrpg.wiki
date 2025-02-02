@@ -1,13 +1,30 @@
-## [Általános fortélyok - Szociális fortélyok bekezdés](https://github.com/kaktusztea/km100/blob/master/md/043_altalanos_fortelyok.md#szoci%C3%A1lis-fort%C3%A9lyok)
+## Tervezésnapló: Szociális fortélyok
+**2024-12-14**
 
-### MODELL-A
+{Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
 
-Lesznek Befolyásolás, Emberismeret és őket kiterjesztő Szabad Fortélyok.
+---
+## Megoldási modellek
+
+- ✅ `MODELL-A`: Képzettségek + Szabad fortélyok
+  - Ezt választottuk, mert jó elegy a dobás és a [Szerepjátékos módosító](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md#-szerepj%C3%A1t%C3%A9kos-m%C3%B3dos%C3%ADt%C3%B3) együttes kombinációjával
+  - Jó, mert jól hangolhatóak a szociális képzettségek a Szabad Fortélyokkal
+  - Rossz, mert mégis csak kockadobás szerepjáték helyett
+- ❌ `MODELL-B`: Nincsenek szociális ismeretek, minden szerepjáték
 
 <br />
 
 ---
-### MODELL-B
+### `MODELL-A`: Képzettségek + Szabad fortélyok
+
+Lesznek Befolyásolás, Emberismeret és őket kiterjesztő Szabad Fortélyok.
+
+[Szerepjátékos módosító](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md#-szerepj%C3%A1t%C3%A9kos-m%C3%B3dos%C3%ADt%C3%B3) használatával a szerepjáték-komponens is kiemelhető.
+
+<br />
+
+---
+### `MODELL-B`: Nincsenek szociális ismeretek, minden szerepjáték
 
 Nem használunk szociális képzettségeket az Etiketten kívül, minden szerepjátékból megy.
 
