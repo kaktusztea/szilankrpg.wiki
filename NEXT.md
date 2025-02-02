@@ -77,7 +77,7 @@ Maradék hiányzó részeket kidolgozni.
 ---
 ## Táp kategóriák - Hangolás
 
-- Mozgó cél mestere: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
+**Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
 
 <br />
 
