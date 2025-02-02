@@ -16,8 +16,8 @@ Tervezett cél
 
 - ❔ `MODELL-A`: (harcmodor szint + Gyorsaság)
 - ❔ `MODELL-B`: (harcmodor szint + Gyorsaság + (KÉ/10)↓)
-- ❔ `MODELL-C`: (harcmodor szint + Gyorsaság) DE új Harckeret növelő fortéllyal
-- ❔ `MODELL-D`: (Harcmodor - 3 + Gyorsaság)
+- ❔ `MODELL-C`: (harcmodor szint + Gyorsaság) + új Harckeret növelés fortély
+- ❔ `MODELL-D`: (Harcmodor - 3 + Gyorsaság) + új Harckeret növelés fortély
 
 __
   - Ezt választottuk, mert {érvek felsorolása}
@@ -80,16 +80,6 @@ A Harckeret növekedése továbbra is lineáris lenne így, néha `+1` ugrás, m
 
 Marad a régi számítás, de  új fortéllyal lehet tápolni.
 
-### Harckeret növelés - új harci fortély
-
-```
-1.fok: +2 Harckeretre
-2.fok: +4 Harckeretre
-3.fok: +6 Harckeretre
-```
-
-Gyakorlatilag minden fok felvétele "1 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél növeli.
-
 További dinamika lehetőség Harckeretre:
 
 ```
@@ -105,8 +95,6 @@ További dinamika lehetőség Harckeretre:
 - Jó, mert jól skálázható
 - Rossz, mert ???
 
-
-
 <br />
 
 ---
@@ -117,3 +105,16 @@ Fegyver Sebesség értékeket vissza -1-el, ahogy voltak eredetileg.
 Ez azért jó, mert a `3` a nullpont ebben is, mint mindenben és `1.szinten` nem lehet `2` támadása senkinek, később viszont nem kell olyan sokat várni.
 
 Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
+
+<br />
+
+---
+## Harckeret növelés - új harci fortély
+
+```
+1.fok: +2 Harckeretre, követelmény: harcmodor - `6.szint`
+2.fok: +4 Harckeretre, követelmény: harcmodor - `9.szint`
+3.fok: +6 Harckeretre, követelmény: harcmodor - `12.szint`
+```
+
+Gyakorlatilag minden fok felvétele "1 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél növeli.
