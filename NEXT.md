@@ -6,13 +6,6 @@
 
 
 ---
-## ADR TODO
-
-Minden fontos, folyamatban levő ADR-ben TODO elemekre “ticketet” NEXT, vagy AGÓRA alatt.
-
-<br />
-
----
 ## Harckerethez új képleteket
 
 [Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
