@@ -133,5 +133,5 @@ Gyakorlatilag minden fok felvétele "2 TSz-el közelebb hozza" a plusz támadás
 ## Több támadás taktika (új)
 
 ```
-+ 1 Harckeret / -10 TÉ
++ 2 Harckeret / -10 TÉ
 ```
