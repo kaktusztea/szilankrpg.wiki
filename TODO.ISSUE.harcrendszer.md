@@ -1,17 +1,8 @@
 # TODO
 
-## Harckeret képletének szerkesztése
+## Harckeret képletének modelljét eldönteni
 
 Bővebben: [ADR: Harckeret](ADR.harckeret)
-
-Plusz új harci taktika: **Több támadás**
-
-```
-+ 2 Harckeret / -10 TÉ
-```
-Kör elején dönthető csak el!
-
-Probléma: ez használható gyors VÉ leverésre a harc elején.
 
 <br />
 
