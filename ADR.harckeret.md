@@ -10,6 +10,12 @@ Tervezett cél
 - Teszt karakterek készítése
 
 ---
+## Tesztelő doksik
+
+- [Karakteralkotó - Harckeret tesztelő verzió](https://github.com/kaktusztea/km100/raw/master/segedlet/karakteralkoto_v8.8.3beta_Harckeret.teszt.ods?raw=true)
+- [Harckeret & Támadás/kör statisztikák](https://github.com/kaktusztea/km100/blob/master/work/harckeret_tamadas_per_kor.ods?raw=true)
+
+---
 ## Megoldási modellek
 
 ❌ ✅
