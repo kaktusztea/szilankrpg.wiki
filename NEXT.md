@@ -19,7 +19,6 @@ Forrás: [ADR.kooperacio](ADR.kooperacio)
 
 <br />
 
-
 ---
 ## Kábulat ÉP átnevezése mindenhol
 
@@ -31,6 +30,8 @@ Fáradság Pont = `FP` !
 ## Képzettségpróba Vállalás-rontáskor nem muxik a papi gyógyítás.
 
 Beírni.
+
+<br />
 
 ---
 ## Alakzatharc, Harci alakzatok
