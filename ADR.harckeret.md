@@ -126,3 +126,12 @@ Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
 ```
 
 Gyakorlatilag minden fok felvétele "2 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél 2-vel növeli.
+
+<br />
+
+---
+## Több támadás taktika (új)
+
+```
++ 1 Harckeret / -10 TÉ
+```
