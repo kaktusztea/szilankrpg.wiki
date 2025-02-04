@@ -6,6 +6,9 @@
 
 🟣 Freevo: Itt három dolog keveredik és ez nagyon fontos. A segítés más, mint a csapatmunka, és más, mint a "csoportos próbatétel". Nem kezeljük egyben ezt a három dolgot, mert nagyon más vonzataik vannak.
 
+---
+A csoportos munka, vagy együttműködés több
+
 - ⚜️ CASE-1: Csoportos próbatétel (pl csoportos lopakodás): egymás megsegítése nélkül (vagy egymást csak korlátozottan segítve) mindannyiótoknak meg teljesíteni kell egy feladatot. "Ne csesszük el".
 - ⚜️ CASE-2: Segítés, kooperáció: egy karakter, aki ért valamihez, segít egy másik karakternek, aki szintén ért az adott dologhoz
 - ⚜️ CASE-3: Csapatmunka egy komplex feladat különböző kiosztott részfeladatokkal. Például építeni egy hatalmas csapdát, amihez kell mechanika, ácsolás, kovácsolás, tervezés, koordináció.
