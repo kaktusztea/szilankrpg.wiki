@@ -1,12 +1,5 @@
 # TODO
 
-## Harckeret képletének modelljét eldönteni
-
-Bővebben: [ADR: Harckeret](ADR.harckeret)
-
-<br />
-
----
 ## Status alignments
 
 Jelenleg ezek a [Harci szituációk](https://github.com/kaktusztea/km100/blob/master/md/065_01_harci_helyzetek.md) fejezetben vannak.

@@ -16,6 +16,7 @@ Spciális módosított Karakteralkotó a Harckeret és Támadások számának vi
 
 - [Karakteralkotó ods - Harckeret tesztelő verzió](https://github.com/kaktusztea/km100/raw/master/work/harckeret_tamkor/karakteralkoto_v8.8.3beta_Harckeret.teszt.ods?raw=true)
 - [Harckeret & Támadás/kör statisztikák](https://github.com/kaktusztea/km100/blob/master/work/harckeret_tamkor/harckeret_tamadas_per_kor.ods?raw=true)
+	- [Screenshots](https://github.com/kaktusztea/km100/tree/master/work/harckeret_tamkor): összes táblázat egyben
 
 <br />
 

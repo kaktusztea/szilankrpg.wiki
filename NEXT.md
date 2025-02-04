@@ -4,15 +4,6 @@
 
 → [MÁGIA NEXT](NEXT.magia)
 
-
----
-## Harckerethez új képleteket
-
-[Bővebben](TODO.ISSUE.harcrendszer#harckeret-k%C3%A9plet%C3%A9nek-szerkeszt%C3%A9se)
-
-<br />
-
----
 ## Kooperáció fejezet a képzettségpróba fejezetbe / után
 
 Forrás: [ADR.kooperacio](ADR.kooperacio)
