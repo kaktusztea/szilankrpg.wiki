@@ -2,6 +2,15 @@
 
 <br />
 
+
+## Kooperáció fejezet
+
+[ADR.kooperacio](ADR.kooperacio)
+
+Majdnem kész, egy dolog kérdéses még.
+
+<br />
+
 ---
 ## Harckeret képlet
 
