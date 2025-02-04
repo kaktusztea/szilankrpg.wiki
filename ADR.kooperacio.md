@@ -9,9 +9,9 @@
 ---
 A csoportos munka, vagy együttműködés többféle formában megjelenik a játékban. Ezek típus szerint az alábbiak:
 
-- ⚜️ 1: Csoportos próbatétel (pl csoportos lopakodás): egymás megsegítése nélkül (vagy egymást csak korlátozottan segítve) mindannyiótoknak meg teljesíteni kell egy feladatot. "Ne csesszük el".
+- ⚜️ 1: Csoportos próbatétel (pl csoportos lopakodás): egymás megsegítése nélkül (vagy egymást csak korlátozottan segítve) mindannyiótoknak teljesíteni kell egy feladatot. Azaz a klasszikus "Ne csesszük el" szituáció.
 - ⚜️ 2: Segítés, kooperáció: egy karakter, aki ért valamihez, segít egy másik karakternek, aki szintén ért az adott dologhoz
-- ⚜️ 3: Csapatmunka egy komplex feladat különböző kiosztott részfeladatokkal. Például építeni egy hatalmas csapdát, amihez kell mechanika, ácsolás, kovácsolás, tervezés, koordináció.
+- ⚜️ 3: Csapatmunka egy komplex feladat **különböző** területet felölelő, kiosztott részfeladatokkal. Például építeni egy hatalmas csapdát, amihez kell mechanika, ácsolás, kovácsolás, tervezés, koordináció.
 
 Mindhárom esetet egyedileg kezeljük.
 
@@ -20,9 +20,14 @@ Mindhárom esetet egyedileg kezeljük.
 ---
 ### ⚜️ 1. Csoportos próbatétel ("Ne csesszük el")
 
-Ebben az esetben a “leggyengébb láncszem” határozza meg a próbadobást, azaz aki a legképzetlenebb.
+```
+Ki dob?
+MIN( képzettség + Tulajdonság )
+```
 
-Példa: csoportos Lopakodás.
+Ebben az esetben a “leggyengébb láncszem” határozza meg a próbadobást, azaz aki a csapatban legképzetlenebb. A legalacsonyabb `képzettség szint + Tulajdonság` értékű karakter dobja a próbát. Ha ront, az az egész csapatra negatív hatással van.
+
+⚡ Példa: csoportos Lopakodás.
 
 ### ⭕ MODELL-A (Dávid)
 
@@ -30,7 +35,7 @@ A legalacsonyabb értékekkel (Képzettség szint + Tulajdonság) rendelkező do
 
 ### ⭕ MODELL-B (Bálint)
 
-A legalacsonyabb értékekkel (Képzettség szint + Tulajdonság) rendelkező dobjon **összetett próbát**:
+A legalacsonyabb `Képzettség szint + Tulajdonság` értékekkel rendelkező dobjon **összetett próbát**:
 
 - `1.dobás`: `X` nehézség
 - `2-3-4 dobás`: `X-1` Nehézség
@@ -40,44 +45,38 @@ A legalacsonyabb értékekkel (Képzettség szint + Tulajdonság) rendelkező do
 <br />
 
 ---
-### ⚜️ 2. Segítés, kooperáció, koordinátor
-
-"Összedugjuk a fejünket", hogy sikerüljön valaminek a megcsinálása, elkészítése. 
-
-Karakterek segítenek a "Koordinátornak" - mindenki azonos képzettséghez ért. 
-
-#### Dobás alap, Koordinátor
-
-A Koordinátor dobja a próbát.
+### ⚜️ 2. Kooperáció azonos ismereten belül
 
 ```
-Képzettség-szint + Tulajdonság
-
-Koordinátor:
-  akié a legmagasabb Dobás alap
+Ki dob?
+MAX( Képzettség-szint + Tulajdonság )
 ```
 
-#### Segítők
+"Összedugjuk a fejünket", hogy sikerüljön egy probléma megoldása. Ebben az esetben mindenki ugyanahhoz - a próbában érintett - képzettséghez ért és a csapat tagjai a közös tudás előnyeit hasznosítják. A csapatból az dob, akinek legnagyobb a `Képzettség szint + Tulajdonság` értéke és ehhez jönnek a segítők bónuszai.
 
-Minden segítő `+1` bónuszt ad a dobáshoz, amennyiben megfelel a követelményeknek.
+#### Segítők bónuszai
 
 ```
-→ +1 bónusz / személy
-→ Képzettség-szint + Tulajdonság
++1 bónusz / személy
+
+Max +3 bónusz
+```
+
+Minden segítő `+1` bónuszt ad a dobáshoz, amennyiben megfelel a követelményeknek. Legfeljebb `+3` bónusz érhető így el.
+
+```
+Követelmény:
+(Képzettség-szint + Tulajdonság)
   értéke max 3 pont távolságra lehet
-  a dobó személyétől
+  a dobó személy értékétől
 ```
 
-A csoport által adható bónusznak van felső határa.
+⚡ Példa: legképzettebb személy `Képzettség-szint + Tulajdonság` értéke: `9`\
+Ilyenkor a `8, 7` és `6` értékkel bíró emberek beszámítanak fejenként `+1`-nek. Legfeljebb `+3` bónusz érthető így el, tehát a csoport `9+3 = 12` értékre dob `k10` kockával optimális esetben.
 
-```
-Bónusz limit: +3
-```
+A fent említett `+3` limit növelhető a **Koordináció** fortéllyal.
 
-Példa: koordinátor dobás alapja: `9`\
-Ilyenkor a `8, 7` és `6` értékkel bíró emberek beszámítanak fejenként `+1`-nek. Legfeljebb `+3` bónusz érthető így el, de ez a limit növelhető a Koordináció fortéllyal.
-
-#### Új Fortély: "Koordináció"
+#### Koordinátor - új fortély
 
 ```
 Koordináció Bónusz limitre
@@ -86,7 +85,7 @@ Koordináció Bónusz limitre
 3.fok: +3
 ```
 
-Jól tudsz egy csoportot koordinálni, nagyobb mennyiségű ember tudását a közös cél érdekében harmonizálni. A Koordinációnál levő `+3` Bónusz limitet emelheted meg, így többen tudják már tudásukat a közös cél érdekében bevetni.
+Jól tudsz egy csoportot koordinálni, nagyobb mennyiségű ember tudását a közös cél érdekében harmonizálni. A Kooperáció esetén kapható `+3` maximális bónusz limitet emelheted meg - így többen tudják már tudásukat a közös cél érdekében bevetni, amennyiben teljesítik a Kooperáció követelményeit.
 
 Ez akkor is működik, ha nem te dobsz a próbára, azaz nem neked van a legmagasabb dobás alap értéked, viszont legalább `3.szinten` neked is jártasnak kell lenned az adott képzettségben.
 
@@ -94,7 +93,18 @@ Ez akkor is működik, ha nem te dobsz a próbára, azaz nem neked van a legmaga
 ---
 ### ⚜️ 3. Csapatmunka egy komplex feladat különböző kiosztott részfeladatokkal.
 
-A segítség miatt csökken a végrehajtás ideje.
-Példa: Térkép készítés, ház építése.
+```
+több ismeretre
+- több képzettségpróba
+  célszám (lista) 
+```
 
-⭕TODO⭕
+Ez a leginkább magától értetődő eset. Egy komplex feladatnál több képzettségre, vagy (képzettéség+fortély) kiterjesztés kombinációra lehet szükség.
+
+A KM felsorolja, milyen ismeretekre van szükség és mik külön-külön a célszámok a komplex feladat elvégzéséhez.
+
+Ezt követően a parti "összedobja, amije van". Az esetleges hiányok kezelését a KM kezeli, lehet, hogy az adott részfeladatot csak alacsonyabb szinten tudják megoldani.
+
+A csoportos munka miatt a végrehajtás ideje jelentősen csökkenhet.
+
+⚡Példa: Térkép készítés, ház építése.
