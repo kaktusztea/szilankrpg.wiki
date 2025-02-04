@@ -6,12 +6,6 @@
 
 <br />
 
-## Kooperáció fejezet a képzettségpróba fejezetbe / után
-
-Forrás: [ADR.kooperacio](ADR.kooperacio)
-
-<br />
-
 ---
 ## Kábulat ÉP átnevezése mindenhol
 
