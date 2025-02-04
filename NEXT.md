@@ -4,6 +4,8 @@
 
 → [MÁGIA NEXT](NEXT.magia)
 
+<br />
+
 ## Kooperáció fejezet a képzettségpróba fejezetbe / után
 
 Forrás: [ADR.kooperacio](ADR.kooperacio)
