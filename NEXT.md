@@ -11,6 +11,8 @@
 
 Fáradság Pont = `FP` !
 
+Karakteralkotóban is!
+
 <br />
 
 ---
