@@ -39,7 +39,7 @@ Kidolgozni
 <br />
 
 ---
-## Kábulat ÉP példák
+## FP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
 
