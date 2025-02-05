@@ -10,6 +10,7 @@
 ## Fáradság Pont
 
 - kép frissítése: md/images/03_eletero_lord_gustav_small.png
+  - `K` helyett `F` a rubrikákban
 - Ezek össze-vissza hivatkoznak egymásra. Dedup:
   - https://github.com/kaktusztea/km100/blob/master/md/017_01_ep_kt.md
   - https://github.com/kaktusztea/km100/blob/master/md/061_01_eletero_pont.md
