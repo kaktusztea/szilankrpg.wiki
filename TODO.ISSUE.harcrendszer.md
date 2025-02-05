@@ -58,15 +58,14 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 <br />
 
 ---
-## Kábulat ÉP alkalmazás példa - aktualizálni
+## FP alkalmazás példa - aktualizálni
 
-[link](https://github.com/kaktusztea/km100/blob/master/md/061_02_kabulat_ep.md#-p%C3%A9lda-k%C3%A1bulat-%C3%A9p-alkalmaz%C3%A1s%C3%A1ra)
+[link](https://github.com/kaktusztea/km100/blob/master/md/061_02_faradsag_pont.md#-p%C3%A9lda-fp-alkalmaz%C3%A1s%C3%A1ra)
 
 - leütés
 - mérgezés
 - kábulat
 - verekedés
-
 
 <br />
 
