@@ -19,13 +19,6 @@
 <br />
 
 ---
-## Képzettségpróba Vállalás-rontáskor nem muxik a papi gyógyítás.
-
-Beírni.
-
-<br />
-
----
 ## Alakzatharc, Harci alakzatok
 
 [STUDY: Harci alakzatok](STUDY.harci.alakzatok)
