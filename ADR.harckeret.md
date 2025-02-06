@@ -130,6 +130,17 @@ Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
 
 Gyakorlatilag minden fok felvétele "2 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél 2-vel növeli.
 
+### A fortély függőségei - modellek
+
+Egyes harcmodorok Harckeret értékénèl a "Harckeret növelés" fortély bónusza beszámíthat de van ahol nem, vagy eltérő mértékben - a harcmodor-szint követelmények miatt.
+
+Választott megoldás: `4.`
+
+- Megoldás-1: HM értékhez kötni?
+- Megoldás-2: Gyorsaság értékhez kötni?
+- Megoldás-3: Ne legyen követelmény egyáltalán? Ez eléggé leegyszerűsíti a dolgot. Mondjuk alacsony szinten gond, ha felveszi mind a 3 fokot...? Lehet, hogy nem - ő dönt, hogy mire költi a KP erőforrásait.
+- Megoldás-4: ugyanazok a Tulajdonság követelmények, mint a [Gyors kezdeményezésnél](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md).
+
 <br />
 
 ---
