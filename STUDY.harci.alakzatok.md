@@ -18,3 +18,4 @@ Lehet, hogy nem is kell majd konkrét alakzatokat adaptálni, egyszerűen csak a
 Ami paraméter lehet:
 - alakzatban résztvevők száma
 - támadó vagy védő jellegű az alakzat
+- a legalacsonyabb érték számít itt is. Ez a “a ne csesszük el” csoportos modell
