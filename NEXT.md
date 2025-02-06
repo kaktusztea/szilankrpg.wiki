@@ -21,7 +21,7 @@ Ezek össze-vissza hivatkoznak egymásra. Dedup:
 
 [STUDY: Harci alakzatok](STUDY.harci.alakzatok)
 
-Párod harc fortéllyal legyen egy kaptafa
+Páros harc fortéllyal legyen egy kaptafa
 
 <br />
 
