@@ -9,11 +9,8 @@
 ---
 ## Ábrák frissítése
 
-Kép frissítése:
-- md/images/03_eletero_lord_gustav_small.png
-  - `K` helyett `F` a rubrikákban
-- md/images/06_keretek.sebesseg
-  - Harckeret képlet frissít
+Kép frissítése: `md/images/03_eletero_lord_gustav_small.png`
+- `K` helyett `F` a rubrikákban
 
 <br />
 
