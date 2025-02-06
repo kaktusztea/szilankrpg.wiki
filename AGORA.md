@@ -14,7 +14,11 @@ Majdnem kész, egy dolog kérdéses még.
 ---
 ## Harckeret képlet
 
- [ADR: Harckeret](ADR.harckeret)
+[ADR: Harckeret](ADR.harckeret): `MODELL-D` lett választva jelenleg.
+
+[Több támadás taktika](https://github.com/kaktusztea/km100/wiki/ADR.harckeret#t%C3%B6bb-t%C3%A1mad%C3%A1s-taktika-%C3%BAj)
+- legyen?
+- már van [Harckeret növelés fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harckeret_noveles.md) amúgy
 
 <br />
 
