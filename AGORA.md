@@ -20,6 +20,8 @@ Majdnem kész, egy dolog kérdéses még.
 - legyen?
 - már van [Harckeret növelés fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harckeret_noveles.md) amúgy
 
+[Varázskeretben](https://github.com/kaktusztea/km100/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
+
 <br />
 
 ---
