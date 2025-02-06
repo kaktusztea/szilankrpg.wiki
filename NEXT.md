@@ -7,14 +7,6 @@
 <br />
 
 ---
-## Ábrák frissítése
-
-Kép frissítése: `md/images/03_eletero_lord_gustav_small.png`
-- `K` helyett `F` a rubrikákban
-
-<br />
-
----
 ## ÉP, FP fejezetek dedup
 
 Ezek össze-vissza hivatkoznak egymásra. Dedup:
