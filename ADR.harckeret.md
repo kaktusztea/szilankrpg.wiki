@@ -23,17 +23,12 @@ Spciális módosított Karakteralkotó a Harckeret és Támadások számának vi
 ---
 ## Megoldási modellek
 
-❌ ✅
-
-- ❔ `MODELL-A`: (harcmodor szint + Gyorsaság)
-- ❔ `MODELL-B`: (harcmodor szint + Gyorsaság + (KÉ/10)↓)
-- ❔ `MODELL-C`: (harcmodor szint + Gyorsaság) + új Harckeret növelés fortély
-- ❔ `MODELL-D`: (Harcmodor - 3 + Gyorsaság) + új Harckeret növelés fortély
-
-__
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
+- ❌ `MODELL-A`: (harcmodor szint + Gyorsaság)
+- ❌ `MODELL-B`: (harcmodor szint + Gyorsaság + (KÉ/10)↓)
+- ❌ `MODELL-C`: (harcmodor szint + Gyorsaság) + új Harckeret növelés fortély
+- ✅ `MODELL-D`: (Harcmodor - 3 + Gyorsaság) + új Harckeret növelés fortély
+  - Ezt választottuk, mert itt is bejön a `3.szint`, mint "alap". Ezzel `3.TSz` alatt nem lesz még `1+` támadás.
+  - Jó, mert dinamikus, a fortély passzol a Gyors kezdeményezéssel, de nem kellett őket összekötni
 
 <br />
 
