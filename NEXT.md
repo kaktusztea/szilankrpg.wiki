@@ -7,16 +7,6 @@
 <br />
 
 ---
-## ÉP, FP fejezetek dedup
-
-Ezek össze-vissza hivatkoznak egymásra. Dedup:
-- https://github.com/kaktusztea/km100/blob/master/md/017_01_ep_kt.md
-- https://github.com/kaktusztea/km100/blob/master/md/061_01_eletero_pont.md
-- https://github.com/kaktusztea/km100/blob/master/md/061_02_faradsag_pont.md
-
-<br />
-
----
 ## Alakzatharc, Harci alakzatok
 
 [STUDY: Harci alakzatok](STUDY.harci.alakzatok)
