@@ -7,15 +7,6 @@
 <br />
 
 ---
-## Alakzatharc, Harci alakzatok
-
-[STUDY: Harci alakzatok](STUDY.harci.alakzatok)
-
-Páros harc fortéllyal legyen egy kaptafa
-
-<br />
-
----
 ## Következő képzettség: [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
 Kidolgozni
