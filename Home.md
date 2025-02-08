@@ -115,6 +115,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
 - [km100 elnevezése](ADR.km100.elnevezese)
+- [Kooperáció](ADR.kooperacio.md)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [Slan](ADR.slan)
