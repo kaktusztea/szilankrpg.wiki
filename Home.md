@@ -31,7 +31,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Lovasharc](STUDY.lovasharc)
 - [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
-- [Harci alakzatok](STUDY.harci.alakzatok)
 
 <br/>
 
@@ -109,6 +108,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### Standard nyitott ADR
 
+- [Alakzatharc[(ADR.alakzatharc)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
