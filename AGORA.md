@@ -25,6 +25,14 @@ Majdnem kész, egy dolog kérdéses még.
 <br />
 
 ---
+## Alakzatharc, Harci alakzatok
+
+[ADR: Alakzatharc](ADR.alakzatharc)
+
+
+<br />
+
+---
 ## [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
 
 Kidolgozni a hiányzó részeket.
