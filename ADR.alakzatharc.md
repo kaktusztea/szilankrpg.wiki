@@ -107,6 +107,21 @@ Mindig az alakzat nyeri a személyekkel szemben.
 
 Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
 
+<br />
+
+---
+### Támadások száma
+
+```
+Minden egyéni ellenfélre `1 támadás` jut, akikkel harcolnak.
+```
+
+⭕Nagyon nem mindegy, mert magas az alakzat `VÉ-csökkentése` amúgy is!
+
+Egyértelműsítés:
+- Ha `1` emberrel harcolnak, akkor rá `1`-et támad az alakzat.
+- Ha `3` emberrel harcolnak, akkor mindegyik egyénre `1-1`-et támad az alakzat.
+
 ---
 ### Alakzat `ÉP`
 
