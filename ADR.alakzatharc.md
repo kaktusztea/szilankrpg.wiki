@@ -85,6 +85,8 @@ A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix
 - fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték
 - `+` személyek száma utáni bónusz
 
+<br />
+
 ---
 ### Kezdeményezés szabályai
 
