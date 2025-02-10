@@ -25,8 +25,10 @@ Ami paraméter lehet:
 ```
 
 **SUMMA**
-- Alakzat tagjainak harcérték átlaga
-  - ebben a lovaglás bónuszai is benne vannak, ha lóháton van az alakzat
+- Alakzat tagjainak harcérték átlaga (lovaglás bónuszok is ha hátasokon van az alakzat)
+  - `TÉ`
+  - `VÉ`
+
 - Alakzatharc-képzettség csoportos bónuszai (lásd lenn)
   - `TÉ`
   - `VÉ`
