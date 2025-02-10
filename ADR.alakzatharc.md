@@ -24,13 +24,17 @@ Ami paraméter lehet:
 Átlagos harcérték + Alakzatharc csoportos bónuszai
 ```
 
-**SUMMA**
-- Alakzat tagjainak harcérték átlaga (lovaglás bónuszok is ha hátasokon van az alakzat)
-  - `TÉ`
-  - `VÉ`
-- Alakzatharc-képzettség csoportos bónuszai (lásd lenn)
-  - `TÉ`
-  - `VÉ`
+**TÉ SUMMA**
+- Alakzat tagjainak harcérték `TÉ` átlaga 
+- Alakzatharc-képzettség csoportos bónuszai (lásd lenn) - Támadó-alakzatra
+
+**VÉ SUMMA**
+- Alakzat tagjainak harcérték `VÉ` átlaga (lovaglás bónuszok is ha hátasokon van az alakzat)
+- Alakzatharc-képzettség csoportos bónuszai (lásd lenn) - Védő-alakzatra
+
+**Megjegyzés**
+- Fegyveres harcértékeket vesszük
+- Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon van az alakzat.
 
 <br />
 
@@ -145,6 +149,18 @@ Egyes lényeknél eltérhet ez a szám. Pl. orkok esetén vehetjük `15 ÉP` ér
 ## Alakzat sebzése
 
 A jellemző főfegyver sebzése.
+
+<br />
+
+---
+## Alakzat taktikái, Manőverek
+
+Kizárólag az alábbi taktikák engedélyezettek
+- Támadó
+- Védekező
+- Roham
+
+Manőverek használata nem lehetséges.
 
 <br />
 
