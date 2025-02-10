@@ -30,21 +30,19 @@ Az alakzat tagjainak harcérték átlaga. Ehhez jön bónuszban az Alakzatharc-k
 
 ### Alakzatharc képzettség egyénenként
 
-Egy adott embernek az alakzat részeként mennyinek számít a képzettség-szintje.
+Egy adott embernek az alakzat részeként mennyinek számít az Alakzatharc képzettség-szintje:
 
 Alakzatharc képzettség, amit...
 - (Normál) kiterjeszt: "Támadó-alakzat" fortély (új)
-	- **X bónusz TÉ-re**
+  - **X bónusz TÉ-re**
 - (Normál) kiterjeszt: "Védő-alakzat" fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
-	- **Y bónusz TÉ-re**
+  - **Y bónusz VÉ-re**
 
 <br />
 
 ### Alakzatharc bónuszainak számítása (X és Y)
 
-Alapul vesszük: a fenti értéket minden résztvevőnél az alakzatban.
-
-⭕TODO: képlet⭕
+Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban.
 
 🔆`MODELL-A.)`: Alakzatharc képzettség-szintek **ÁTLAGA** számít
 
@@ -79,8 +77,13 @@ A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix
 ```
 ⭕+3 TÉ;VÉ / fő⭕
 ```
-
 <br />
+
+### Végső bónusz érték
+
+⭕TODO: képlet⭕
+- fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték
+- `+` személyek száma utáni bónusz
 
 ---
 ### Kezdeményezés szabályai
