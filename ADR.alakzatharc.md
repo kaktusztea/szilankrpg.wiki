@@ -20,8 +20,11 @@ Ami paraméter lehet:
 
 ### Alakzatharc képzettség
 
-- (Normál) kiterjeszti: támadó-alakzat fortély (új)
-- (Normál) kiterjeszti: védő-alakzat fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
+Egy adott embernek az alakzat részeként mennyinek számít a képzettség-szintje.
+
+Alakzatharc képzettség, amit...
+- (Normál) kiterjeszt: "Támadó-alakzat" fortély (új)
+- (Normál) kiterjeszt: "Védő-alakzat" fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
 
 <br />
 
