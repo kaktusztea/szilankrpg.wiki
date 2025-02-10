@@ -81,9 +81,10 @@ A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix
 
 ### Végső bónusz érték
 
-⭕TODO: képlet⭕
-- fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték
-- `+` személyek száma utáni bónusz
+**SUMMA**
+- fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték bónusza
+  - ⭕TODO: képlet⭕
+- személyek száma utáni bónusz
 
 <br />
 
