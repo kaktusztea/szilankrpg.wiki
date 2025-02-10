@@ -42,14 +42,16 @@ Ami paraméter lehet:
 
 ## Alakzatharc képzettség-szint egyénenként
 
-Egy adott ember Alakzatharc képzettség-szintje\
-(az alakzat részeként)
+Egy adott ember Alakzatharc képzettség-szintjét az alakzat részeként így állapítható meg:
 
-Alakzatharc képzettség-szint, amit...
-- (Normál) kiterjeszt: "Támadó-alakzat" fortély (új)
-  - **X bónusz TÉ-re**
-- (Normál) kiterjeszt: "Védő-alakzat" fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
-  - **Y bónusz VÉ-re**
+**TÁMADÓ Alakzatharc képzettség-szint**
+- Alakzatharc képzettség
+- Normál kiterjesztéssel: "Támadó-alakzat" fortély (új). Ha nincs meg, akkor szokásos `-3`.
+
+**VÉDŐ Alakzatharc képzettség-szint**
+- Alakzatharc képzettség
+- Normál kiterjesztéssel: "Védő-alakzat" fortély (új). Ha nincs meg, akkor szokásos `-3`.
+  - ⭕esetleg ez nem kell, a képzettségben ez default benne van⭕
 
 <br />
 
