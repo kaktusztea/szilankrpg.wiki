@@ -150,8 +150,8 @@ Ennél nagyobb létszámú összecsapásokat nem modellezünk.
 Minden mint, az `1.ESETBEN`, kivéve...
 
 ```
-VÉ csökkentés/kör: csak `5`
-  + túlerő személyenként `+1` (max: `+5`)
+VÉ csökkentés/kör: 5  (csak)
+  + 1 túlerő személyenként (max: +5)
 ```
 
 <br />
