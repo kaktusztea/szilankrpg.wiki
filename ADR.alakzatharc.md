@@ -142,6 +142,8 @@ Egyértelműsítés:
 - Ha `1` emberrel harcolnak, akkor rá `1`-et támad az alakzat.
 - Ha `3` emberrel harcolnak, akkor mindegyik egyénre `1-1`-et támad az alakzat.
 
+<br />
+
 ---
 ## Alakzat `ÉP`
 
