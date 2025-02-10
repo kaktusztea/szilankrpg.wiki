@@ -155,6 +155,23 @@ A jellemző főfegyver sebzése.
 <br />
 
 ---
+## Fegyverméret kategóriák
+
+Az alakzat jellemző főfegyvere vs egyén pengehosszának különbség.
+
+```
+1 penge különbségnél:
+  VÉ csökkentés: +5 
+
+2 penge` különbségnél:
+  VÉ csökkentés: +10 
+```
+
+Az egyén ugyanúgy kis/nagykockával csökkent, mint normál esetben.
+
+<br />
+
+---
 ## Alakzat taktikái, Manőverek
 
 Kizárólag az alábbi taktikák engedélyezettek
