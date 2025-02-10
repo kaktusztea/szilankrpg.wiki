@@ -97,10 +97,10 @@ Az alakzat tagjainak nagyobb száma inkább a nehezebb megtámadhatóságot (`V�
 
 ### Végső bónusz érték
 
-Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor megvan a **Teljes alakzat Alakzatharc képzettség-szintje**.
+Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor megvan a **Teljes alakzat Alakzatharc képzettség-szintje** (TÁMADÓ és VÉDŐ).
 
 **SUMMA**
-- Alakzatharc-szint érték (külön TÁMADÓ és külön VÉDŐ) bónusza
+- Teljes Alakzatharc-szint érték (külön TÁMADÓ és külön VÉDŐ) bónusza
   - ⭕TODO: képlet⭕
 - személyek száma utáni `VÉ` bónusz
 
@@ -158,9 +158,9 @@ A jellemző főfegyver sebzése.
 ## Alakzat taktikái, Manőverek
 
 Kizárólag az alábbi taktikák engedélyezettek
-- Támadó
-- Védekező
-- Roham
+- Támadó - fixen `TÉ:+10 / VÉ:-20`
+- Védő - fixen `TÉ:+10 / VÉ:-20`
+- Roham - TÉ:+20, VÉ:-40
 
 Manőverek használata nem lehetséges.
 
