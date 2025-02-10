@@ -26,15 +26,15 @@ Ami paraméter lehet:
 
 **TÉ SUMMA**
 - Alakzat tagjainak harcérték `TÉ` átlaga 
-- Alakzatharc-képzettség csoportos bónuszai (lásd lenn) - **Támadó-alakzatra**
+- Alakzatharc-képzettség csoportos TÉ bónusza (**Támadó-alakzatra**)
 
 **VÉ SUMMA**
 - Alakzat tagjainak harcérték `VÉ` átlaga (lovaglás bónuszok is ha hátasokon van az alakzat)
-- Alakzatharc-képzettség csoportos bónuszai (lásd lenn) - **Védő-alakzatra**
+- Alakzatharc-képzettség csoportos VÉ bónusza (**Védő-alakzatra**)
 
 **Megjegyzés**
-- Fegyveres harcértékeket vesszük
-- Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon van az alakzat.
+- Fegyveres `TÉ/VÉ` harcértékeket vesszük
+- Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
 
 <br />
 
@@ -97,7 +97,7 @@ Az alakzat tagjainak nagyobb száma inkább a nehezebb megtámadhatóságot (`V�
 
 ### Végső bónusz érték
 
-Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor megvan a **Teljes alakzat Alakzatharc képzettség-szintje** (TÁMADÓ és VÉDŐ).
+Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor megvannak a **Teljes alakzat Alakzatharc képzettség-szintjei** (**TÁMADÓ** és **VÉDŐ**).
 
 **SUMMA TÉ bónusz**
 - Teljes Alakzatharc-szint érték (TÁMADÓ) bónusza
