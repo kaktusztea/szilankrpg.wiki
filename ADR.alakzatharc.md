@@ -33,7 +33,7 @@ Ez határozza meg a harcérték bónuszokat.
 - az ad X bónuszt TÉ-re (támadó-alakzattal kiterjesztve számít a képzettség-szint)
 - az ad Y bónuszt VÉ-re (védő-alakzattal kiterjesztve számít a képzettség-szint)
 
-🔆B.) VAGY használjuk a már kitalált modellt az [ADR.kooperacio](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Viszont ott a `MAX(Képzettség-szint)` számít. Lehet, hogy itt is jó.
+🔆B.) VAGY használjuk a már kitalált modellt az [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Viszont ott a `MAX(Képzettség-szint)` számít. Lehet, hogy itt is jó.
 
 <br />
 
@@ -46,7 +46,7 @@ Ez határozza meg a harcérték bónuszokat.
 Az alakzat tagjainak harcérték átlaga. Ehhez jön bónuszban a fenit Alakzatharc-képzettség bónusza (`TÉ;VÉ)`.
 
 ⭕ Kinek a harcertékei adják az alapot? A.) vagy B.)?\
-A fenti B.) modell esetén a legnagyobb harcérték számít. Az van szinkronban a [ADR.Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) modellel.
+A fenti B.) modell esetén a legnagyobb harcérték számít. Az van szinkronban a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) modellel.
 
 <br />
 
