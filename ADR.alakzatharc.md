@@ -27,7 +27,7 @@ Ami paraméter lehet:
 **SUMMA**
 - Alakzat tagjainak harcérték átlaga
   - ebben a lovaglás bónuszai is benne vannak, ha lóháton van az alakzat
-- Alakzatharc-képzettség bónusza (`TÉ;VÉ)`. Lásd lenn.
+- Alakzatharc-képzettség csoportos bónusza (`TÉ;VÉ)`. Lásd lenn.
 
 <br />
 
@@ -44,7 +44,7 @@ Alakzatharc képzettség-szint, amit...
 
 <br />
 
-## Alakzatharc bónuszainak számítása (X és Y)
+## Alakzatharc csoportos bónuszainak számítása (X és Y)
 
 Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön TÁMADÓ és VÉDŐ típus szerint.
 
