@@ -44,31 +44,54 @@ Alapul vesszük: a fenti értéket minden résztvevőnél az alakzatban.
 
 ⭕TODO: képlet⭕
 
-🔆`MODELL-A.)` Alakzatharc képzettség-szintek **ÁTLAGA** számít
+🔆`MODELL-A.)`: Alakzatharc képzettség-szintek **ÁTLAGA** számít
 
-🔆`MODELL-B.)` `MAX(Alakzatharc képzettség-szint)` számít.\
-Ez a már kitalált modellt a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Lehet, hogy itt is jó, bár az a modell inkább szellemi képzettségeknél jó...
+```
+AVG (Alakzatharc képzettség-szint)
+```
+
+<br />
+
+🔆`MODELL-B.)`: "[1. Ne csesszük el](ADR.kooperacio#%EF%B8%8F-1-csoportos-pr%C3%B3bat%C3%A9tel-ne-csessz%C3%BCk-el)" kooperáció modell
+
+```
+MIN (Alakzatharc képzettség-szint)
+```
+
+<br />
+
+🔆`MODELL-C.)`: "[2. Kooperáció azonos ismereten belül"](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) kooperáció modell
+
+```
+MAX (Alakzatharc képzettség-szint)
+```
+
+Bár az a modell inkább szellemi képzettségeknél jó...
+
+<br />
 
 #### Személy száma bónusz
 
-A személyek száma is növeli az alakzat harcértékét.
+A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván képzett harcosoknál ez többet kéne adjon. Azt az Alakzatharc képzettség-szintből adódó bónuszokkal szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
 
 ```
 ⭕+3 TÉ;VÉ / fő⭕
 ```
 
+<br />
+
 ---
 ### Kezdeményezés szabályai
 
-Mindig az alakzat nyeri.
+Mindig az alakzat nyeri a személyekkel szemben.
 
 <br />
 
 ---
 ### VÉ csökkentés szabályai
 
-- Egyén NEM csökkent VÉ-t!
-- Alakzat VÉ csökkentése:
+- Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékre (mint az élőhalottaknál)
+- Alakzat `VÉ csökkentése`:
   - ⭕`8 VÉ / kör`  vagy  ⭕`10 VÉ / kör` fixen  (⭕még nem eldöntött melyik⭕)
   - `+ [0-5]`, ami túlerő személyenként `+1`, de max `5`.
 
@@ -77,7 +100,7 @@ Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkent
 ---
 ### Alakzat `ÉP`
 
-Összesített `ÉP` értéke van, tehát az alakzatban levő összes ember `ÉP` értékét egybe vesszük
+Összesített `ÉP` értéke van, tehát az alakzatban levő összes ember `ÉP` értékét egybe vesszük egy "masszába".
 
 Minden ember `10 ÉP`-nek számít. Minden `10. ÉP` elvesztésénél `1` fővel csökken az Alakzat száma. Ez kihat a VÉ csökkentésre és harcértékekre is.
 
