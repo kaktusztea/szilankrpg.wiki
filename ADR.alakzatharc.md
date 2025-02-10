@@ -53,7 +53,7 @@ Alakzatharc képzettség-szint, amit...
 
 ## Alakzatharc csoportos bónuszainak számítása (X és Y)
 
-Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön TÁMADÓ és VÉDŐ típus szerint.
+Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön **TÁMADÓ** és **VÉDŐ** típus szerint.
 
 🔆`MODELL-A.)`: Alakzatharc képzettség-szintek **ÁTLAGA** számít
 
