@@ -139,7 +139,8 @@ Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkent
 ## Támadások száma
 
 ```
-Minden egyéni ellenfélre `1 támadás` jut, akikkel harcolnak.
+Minden egyéni ellenfélre 1-1 támadás jut,
+  akikkel az alakzat harcol.
 ```
 
 Egyértelműsítés:
