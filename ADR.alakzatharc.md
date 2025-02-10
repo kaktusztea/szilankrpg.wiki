@@ -38,6 +38,8 @@ Ez határozza meg a harcérték bónuszokat.
 
 🔆B.) VAGY használjuk a már kitalált modellt a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Viszont ott a `MAX(Képzettség-szint)` számít. Lehet, hogy itt is jó. Bár az inkább szellemi képzettségeknél jó.
 
+Fontos, hogy a személyek száma is harcérték növelő! ⭕Képletbe személyek számát is!⭕
+
 <br />
 
 ### Alakzat harcértékeinek meghatározása
@@ -63,6 +65,14 @@ Mindig az alakzat nyeri.
 
 - Egyén NEM csökkent VÉ-t!
 - Alakzat: `fix ❓8 VÉ❓ vagy ❓10 VÉ❓` + `[0-5]`, ami túlerő személyenként `+1`, de max `5`. Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
+
+### Alakzat `ÉP`
+
+Összesített `ÉP` értéke van, tehát az alakzatban levő összes ember `ÉP` értékét egybe vesszük
+
+Minden ember `10 ÉP`-nek számít. Minden `10. ÉP` elvesztésénél `1` fővel csökken az Alakzat száma. Ez kihat a VÉ csökkentésre és harcértékekre is.
+
+Egyes lényeknél eltérhet ez a szám. Pl. orkok esetén vehetjük `15 ÉP` értékűnek `1` személyt.
 
 <br />
 
