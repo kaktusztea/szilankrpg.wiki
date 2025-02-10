@@ -29,6 +29,7 @@ Majdnem kész, egy dolog kérdéses még.
 
 [ADR: Alakzatharc](ADR.alakzatharc)
 
+Majdnem kész, pár dolog kérdéses még.
 
 <br />
 
