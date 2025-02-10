@@ -60,7 +60,7 @@ MIN (Alakzatharc képzettség-szint)
 
 <br />
 
-🔆`MODELL-C.)`: "[2. Kooperáció azonos ismereten belül"](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) kooperáció modell
+🔆`MODELL-C.)`: "[2. Kooperáció azonos ismereten belül](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl)" kooperáció modell
 
 ```
 MAX (Alakzatharc képzettség-szint)
