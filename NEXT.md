@@ -50,10 +50,11 @@ Megírni, a konklúziókat beírni a doksiba.
 <br />
 
 ---
-##  Nem harci sebződés
+## [Nem harci sebződésel](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
-Itt is számítson a minden `5.FP` már `ÉP` - de sebenként, nem kumulatív!
+Kidolgozni.
 
+<br />
 
 ---
 ## Taktika + Hadászat
