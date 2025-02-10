@@ -117,3 +117,5 @@ Természetesen nem csak fegyverek okozhatnak sérülést, hanem egy mágikus tű
 Zuhanás, zúzódás, egyéb fizikai sérülések esetén a KM meghatároz egy sebzés értéket ugyanúgy, akár egy fegyver esetében. Pl. `K20+5`. Az **SFÉ** ilyen esetekben legtöbbször nem számít, vagy csak igen mérsékelten. Ha számít, akkor általában a **zúzó SFÉ** értéket használjuk, de KM dönt, mivel ahány eset annyiféle.
 
 Zuhanásnál az Akrobatika képzettség csökkentse a sebzést.
+
+Itt is számítson a minden `5.FP` már `ÉP` - de sebenként, nem kumulatív!
