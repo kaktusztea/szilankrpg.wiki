@@ -1,4 +1,4 @@
-## Tervezésnapló: Alakzatharc
+# Tervezésnapló: Alakzatharc
 **2025-02-08**
 
 → [Harci alakzatok főfejezet](https://github.com/kaktusztea/km100/blob/master/md/065_03_harci_alakzatok.md)
@@ -16,7 +16,7 @@ Ami paraméter lehet:
 - lovas alakzatnál a lovasharc extrái
 
 ---
-## ⚜️`1.ESET`: Egyének vs Alakzat
+# ⚜️`1.ESET`: Egyének vs Alakzat
 
 ### Alakzat harcértékeinek meghatározása
 
@@ -30,7 +30,7 @@ Ehhez jön bónuszban az Alakzatharc-képzettség bónusza (`TÉ;VÉ)`. Lásd le
 
 <br />
 
-### Alakzatharc képzettség egyénenként
+## Alakzatharc képzettség egyénenként
 
 Egy adott ember Alakzatharc képzettség-szintje\
 (az alakzat részeként)
@@ -43,7 +43,7 @@ Alakzatharc képzettség-szint, amit...
 
 <br />
 
-### Alakzatharc bónuszainak számítása (X és Y)
+## Alakzatharc bónuszainak számítása (X és Y)
 
 Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön TÁMADÓ és VÉDŐ típus szerint.
 
@@ -73,7 +73,7 @@ Bár az a modell inkább szellemi képzettségeknél jó...
 
 <br />
 
-#### Személy száma `VÉ` bónusz
+### Személy száma `VÉ` bónusz
 
 A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván képzett harcosoknál ez többet kéne adjon, viszont azt az Alakzatharc képzettség-szintből adódó bónuszokkal szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
 
@@ -84,7 +84,7 @@ Miért csak `VÉ`? A támadás bónuszok az Alakzatharc képzettség-szintből j
 ```
 <br />
 
-#### Végső bónusz érték
+### Végső bónusz érték
 
 **SUMMA**
 - fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték (külön TÁMADÓ és külön VÉDŐ) bónusza
@@ -94,14 +94,14 @@ Miért csak `VÉ`? A támadás bónuszok az Alakzatharc képzettség-szintből j
 <br />
 
 ---
-### Kezdeményezés szabályai
+## Kezdeményezés szabályai
 
 Mindig az alakzat nyeri a személyekkel szemben.
 
 <br />
 
 ---
-### VÉ csökkentés szabályai
+## VÉ csökkentés szabályai
 
 - Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékre (mint az élőhalottaknál)
 - Alakzat `VÉ csökkentése`:
@@ -113,7 +113,7 @@ Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkent
 <br />
 
 ---
-### Támadások száma
+## Támadások száma
 
 ```
 Minden egyéni ellenfélre `1 támadás` jut, akikkel harcolnak.
@@ -124,7 +124,7 @@ Egyértelműsítés:
 - Ha `3` emberrel harcolnak, akkor mindegyik egyénre `1-1`-et támad az alakzat.
 
 ---
-### Alakzat `ÉP`
+## Alakzat `ÉP`
 
 Összesített `ÉP` értéke van, tehát az alakzatban levő összes ember `ÉP` értékét egybe vesszük egy "masszába".
 
@@ -135,14 +135,14 @@ Egyes lényeknél eltérhet ez a szám. Pl. orkok esetén vehetjük `15 ÉP` ér
 <br />
 
 ---
-### Alakzat sebzése
+## Alakzat sebzése
 
 A jellemző főfegyver sebzése.
 
 <br />
 
 ---
-## ⚜️`2.ESET`: Alakzat vs Alakzat
+# ⚜️`2.ESET`: Alakzat vs Alakzat
 
 Maximum létszám: `25`❓
 
@@ -158,6 +158,6 @@ VÉ csökkentés/kör: 5  (csak)
 <br />
 
 ---
-## ⚜️Példa alakzat
+# ⚜️Példa alakzat
 
 ⭕TODO⭕
