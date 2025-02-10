@@ -153,3 +153,10 @@ Minden mint, az `1.ESETBEN`, kivéve...
 VÉ csökkentés/kör: csak `5`
   + túlerő személyenként `+1` (max: `+5`)
 ```
+
+<br />
+
+---
+## ⚜️Példa alakzat
+
+⭕TODO⭕
