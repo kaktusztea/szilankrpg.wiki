@@ -43,7 +43,7 @@ Kidolgozni a hiányzó részeket.
 ---
 ## Szabad Fortélyok
 
-Lehet, hogy túl sok a TSz x fok ingyen.
+Lehet, hogy túl sok a `TSz x fok` ingyen.
 
 Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 
