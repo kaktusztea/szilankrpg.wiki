@@ -25,6 +25,8 @@ Ki dob?
  MIN( képzettség + Tulajdonság )
 ```
 
+⭕ Ez inkább CSAK fizikai képzettségeknél jó? ⭕
+
 Ebben az esetben a “leggyengébb láncszem” határozza meg a próbadobást, azaz aki a csapatban legképzetlenebb. A legalacsonyabb `képzettség szint + Tulajdonság` értékű karakter dobja a próbát. Ha ront, az az egész csapatra negatív hatással van.
 
 ⚡ Példa: csoportos Lopakodás.
@@ -51,6 +53,8 @@ A legalacsonyabb `Képzettség szint + Tulajdonság` értékekkel rendelkező do
 Ki dob?
  MAX( Képzettség-szint + Tulajdonság )
 ```
+
+⭕ Ez inkább CSAK szellemi képzettségeknél jó? ⭕
 
 "Összedugjuk a fejünket", hogy sikerüljön egy probléma megoldása. Ebben az esetben mindenki ugyanahhoz - a próbában érintett - képzettséghez ért és a csapat tagjai a közös tudás előnyeit hasznosítják. A csapatból az dob, akinek legnagyobb a `Képzettség szint + Tulajdonság` értéke és ehhez jönnek a segítők bónuszai.
 
