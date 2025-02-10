@@ -36,7 +36,7 @@ Ez határozza meg a harcérték bónuszokat.
 - az ad X bónuszt TÉ-re (támadó-alakzattal kiterjesztve számít a képzettség-szint)
 - az ad Y bónuszt VÉ-re (védő-alakzattal kiterjesztve számít a képzettség-szint)
 
-🔆B.) VAGY használjuk a már kitalált modellt a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Viszont ott a `MAX(Képzettség-szint)` számít. Lehet, hogy itt is jó.
+🔆B.) VAGY használjuk a már kitalált modellt a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Viszont ott a `MAX(Képzettség-szint)` számít. Lehet, hogy itt is jó. Bár az inkább szellemi képzettségeknél jó.
 
 <br />
 
