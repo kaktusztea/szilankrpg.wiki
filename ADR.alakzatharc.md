@@ -24,15 +24,18 @@ Ami paraméter lehet:
 Átlagos harcérték + Alakzatharc bónuszai
 ```
 
-Az alakzat tagjainak harcérték átlaga. Ehhez jön bónuszban az Alakzatharc-képzettség bónusza (`TÉ;VÉ)`. Lásd lenn.
+Az alakzat tagjainak harcérték átlaga (ebben a lovaglás bónuszai is benne vannak, ha lóháton van az alakzat).
+
+Ehhez jön bónuszban az Alakzatharc-képzettség bónusza (`TÉ;VÉ)`. Lásd lenn.
 
 <br />
 
 ### Alakzatharc képzettség egyénenként
 
-Egy adott embernek az alakzat részeként mennyinek számít az Alakzatharc képzettség-szintje:
+Egy adott ember Alakzatharc képzettség-szintje\
+(az alakzat részeként)
 
-Alakzatharc képzettség, amit...
+Alakzatharc képzettség-szint, amit...
 - (Normál) kiterjeszt: "Támadó-alakzat" fortély (új)
   - **X bónusz TÉ-re**
 - (Normál) kiterjeszt: "Védő-alakzat" fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
@@ -42,7 +45,7 @@ Alakzatharc képzettség, amit...
 
 ### Alakzatharc bónuszainak számítása (X és Y)
 
-Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban.
+Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön TÁMADÓ és VÉDŐ típus szerint.
 
 🔆`MODELL-A.)`: Alakzatharc képzettség-szintek **ÁTLAGA** számít
 
@@ -81,10 +84,10 @@ Miért csak `VÉ`? A támadás bónuszok az Alakzatharc képzettség-szintből j
 ```
 <br />
 
-### Végső bónusz érték
+#### Végső bónusz érték
 
 **SUMMA**
-- fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték bónusza
+- fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték (külön TÁMADÓ és külön VÉDŐ) bónusza
   - ⭕TODO: képlet⭕
 - személyek száma utáni `VÉ` bónusz
 
@@ -116,8 +119,6 @@ Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkent
 Minden egyéni ellenfélre `1 támadás` jut, akikkel harcolnak.
 ```
 
-⭕Nagyon nem mindegy, mert magas az alakzat `VÉ-csökkentése` amúgy is!
-
 Egyértelműsítés:
 - Ha `1` emberrel harcolnak, akkor rá `1`-et támad az alakzat.
 - Ha `3` emberrel harcolnak, akkor mindegyik egyénre `1-1`-et támad az alakzat.
@@ -143,7 +144,7 @@ A jellemző főfegyver sebzése.
 ---
 ## ⚜️`2.ESET`: Alakzat vs Alakzat
 
-Maximum létszám: `25`❓ .
+Maximum létszám: `25`❓
 
 Ennél nagyobb létszámú összecsapásokat nem modellezünk.
 
