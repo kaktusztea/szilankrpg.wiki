@@ -18,57 +18,63 @@ Ami paraméter lehet:
 ---
 ## ⚜️`1.ESET`: Egyének vs Alakzat
 
-### Alakzatharc képzettség
-
-Egy adott embernek az alakzat részeként mennyinek számít a képzettség-szintje.
-
-Alakzatharc képzettség, amit...
-- (Normál) kiterjeszt: "Támadó-alakzat" fortély (új)
-- (Normál) kiterjeszt: "Védő-alakzat" fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
-
-<br />
-
-### Alakzat átlagos Alakzatharc-képzettség értéke
-
-⭕TODO: képlet⭕
-
-⭕Személyek száma is harcérték növelő!⭕
-
-Ez határozza meg a harcérték bónuszokat.
-
-🔆`MODELL-A.)` A résztvevők **Alakzatharc** képzettség-szint átlaga számít (kiterjesztéssel).
-- az ad X bónuszt TÉ-re (támadó-alakzattal kiterjesztve számít a képzettség-szint)
-- az ad Y bónuszt VÉ-re (védő-alakzattal kiterjesztve számít a képzettség-szint)
-
-🔆`MODELL-B.)` VAGY használjuk a már kitalált modellt a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Viszont ott a `MAX(Képzettség-szint)` számít. Lehet, hogy itt is jó. Bár az inkább szellemi képzettségeknél jó.
-
-
-<br />
-
 ### Alakzat harcértékeinek meghatározása
 
 ```
 Átlagos harcérték + Alakzatharc bónuszai
 ```
 
-Az alakzat tagjainak harcérték átlaga. Ehhez jön bónuszban a fenit Alakzatharc-képzettség bónusza (`TÉ;VÉ)`.
-
-⭕ Kinek a harcertékei adják az alapot? A.) vagy B.)?\
-A fenti B.) modell esetén a legnagyobb harcérték számít. Az van szinkronban a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) modellel.
+Az alakzat tagjainak harcérték átlaga. Ehhez jön bónuszban az Alakzatharc-képzettség bónusza (`TÉ;VÉ)`. Lásd lenn.
 
 <br />
 
+### Alakzatharc képzettség egyénenként
+
+Egy adott embernek az alakzat részeként mennyinek számít a képzettség-szintje.
+
+Alakzatharc képzettség, amit...
+- (Normál) kiterjeszt: "Támadó-alakzat" fortély (új)
+	- **X bónusz TÉ-re**
+- (Normál) kiterjeszt: "Védő-alakzat" fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
+	- **Y bónusz TÉ-re**
+
+### Alakzatharc bónuszainak számítása (X és Y)
+
+Alapul vesszük: a fenti értéket minden résztvevőnél az alakzatban.
+
+⭕TODO: képlet⭕
+
+🔆`MODELL-A.)` Alakzatharc képzettség-szintek **ÁTLAGA** számít
+
+🔆`MODELL-B.)` `MAX(Alakzatharc képzettség-szint)` számít.\
+Ez a már kitalált modellt a [Kooperáció](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl) fejezetből. Lehet, hogy itt is jó, bár az a modell inkább szellemi képzettségeknél jó...
+
+#### Személy száma bónusz
+
+A személyek száma is növeli az alakzat harcértékét.
+
+```
+⭕+3 TÉ;VÉ / fő⭕
+```
+
+---
 ### Kezdeményezés szabályai
 
 Mindig az alakzat nyeri.
 
 <br />
 
+---
 ### VÉ csökkentés szabályai
 
 - Egyén NEM csökkent VÉ-t!
-- Alakzat: `fix ❓8 VÉ❓ vagy ❓10 VÉ❓` + `[0-5]`, ami túlerő személyenként `+1`, de max `5`. Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
+- Alakzat VÉ csökkentése:
+  - ⭕`8 VÉ / kör`  vagy  ⭕`10 VÉ / kör` fixen  (⭕még nem eldöntött melyik⭕)
+  - `+ [0-5]`, ami túlerő személyenként `+1`, de max `5`.
 
+Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
+
+---
 ### Alakzat `ÉP`
 
 Összesített `ÉP` értéke van, tehát az alakzatban levő összes ember `ÉP` értékét egybe vesszük
@@ -80,15 +86,22 @@ Egyes lényeknél eltérhet ez a szám. Pl. orkok esetén vehetjük `15 ÉP` ér
 <br />
 
 ---
+### Alakzat sebzése
+
+A jellemző főfegyver sebzése.
+
+<br />
+
+---
 ## ⚜️`2.ESET`: Alakzat vs Alakzat
 
-Maximum létszám: `25`❓ . Ennél nagyobb létszámú összecsapásokat nem modellezünk.
+Maximum létszám: `25`❓ .
 
-- Összesített `ÉP`: az alakzatban levő összes ember `ÉP` értékét egybe vesszük
-  - minden ember `10 ÉP`-nek számít
-- Alakzat harcértéke: átlagos harcérték (minden résztvevő átlaga)
-  - `1 db` KÉ, TÉ, VÉ érték van. A VÉ is így csökken
-- VÉ csökkentés: `5/kör + létszám különbség (max 5)`
-- Sebzés: jellemző főfegyver sebzése
-- Sérülés elszenvedésével az összesített `ÉP` csökken → létszám csökken `10`-enként
-- Sérüléssel a VÉ csökkentés bónusz is csökken (amennyire változik a létszám az ellenfélhez képest)
+Ennél nagyobb létszámú összecsapásokat nem modellezünk.
+
+Minden mint, az `1.ESETBEN`, kivéve...
+
+```
+VÉ csökkentés/kör: csak `5`
+  + túlerő személyenként `+1` (max: `+5`)
+```
