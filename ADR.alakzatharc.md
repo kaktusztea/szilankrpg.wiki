@@ -21,13 +21,15 @@ Ami paraméter lehet:
 ### Alakzat harcértékeinek meghatározása
 
 ```
-Átlagos harcérték + Alakzatharc bónuszai
+Átlagos harcérték + Alakzatharc csoportos bónuszai
 ```
 
 **SUMMA**
 - Alakzat tagjainak harcérték átlaga
   - ebben a lovaglás bónuszai is benne vannak, ha lóháton van az alakzat
-- Alakzatharc-képzettség csoportos bónusza (`TÉ;VÉ)`. Lásd lenn.
+- Alakzatharc-képzettség csoportos bónuszai (lásd lenn)
+  - `TÉ`
+  - `VÉ`
 
 <br />
 
