@@ -177,7 +177,8 @@ Az egyén ugyanúgy kis/nagykockával csökkent, mint normál esetben.
 Kizárólag az alábbi taktikák engedélyezettek
 - Támadó - fixen `TÉ:+10 / VÉ:-20`
 - Védő - fixen `TÉ:+10 / VÉ:-20`
-- Roham - TÉ:+20, VÉ:-40
+- Roham - `TÉ:+20`, `VÉ:-40`
+- Fárasztó - `+5`; sebzés helyett  `+10` VÉ csökkentés
 
 Manőverek használata nem lehetséges.
 
