@@ -38,6 +38,8 @@ Alakzatharc képzettség, amit...
 - (Normál) kiterjeszt: "Védő-alakzat" fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
 	- **Y bónusz TÉ-re**
 
+<br />
+
 ### Alakzatharc bónuszainak számítása (X és Y)
 
 Alapul vesszük: a fenti értéket minden résztvevőnél az alakzatban.
