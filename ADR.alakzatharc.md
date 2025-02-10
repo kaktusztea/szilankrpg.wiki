@@ -40,7 +40,7 @@ Ami paraméter lehet:
 
 <br />
 
-## Alakzatharc képzettség-szint egyénenként
+## Alakzatharc képzettség-szint - az alakzat tagjának egyéni értéke
 
 Egy adott ember Alakzatharc képzettség-szintjét az alakzat részeként így állapítható meg:
 
