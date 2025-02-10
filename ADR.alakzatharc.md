@@ -16,43 +16,37 @@ Ami paraméter lehet:
 - lovas alakzatnál a lovasharc extrái
 
 ---
-## Megoldási modellek
-
-- ✅{első modell}
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
-- ❌{második modell}
-- ❌{harmadik modell}
-
-<br />
-
----
-## ⚜️`MODELL-A`: képzettség kiterjesztésekkel
+## ⚜️`1.ESET`: Egyének alakzat ellen
 
 ### Alakzatharc képzettség
 
 - (Normál) kiterjeszti: támadó-alakzat fortély (új)
 - (Normál) kiterjeszti: védő-alakzat fortély (új) - esetleg ez nem kell, a képzettségben ez default benne van
 
-### Közös érték meghatározása
+### Alakzat átlagos Alakzatharc-képzettség értéke
 
-A.) A résztvevők képzettség-szint átlaga számít (kiterjesztéssel).
-- az ad X bónuszt TÉ-re (támadó-alakzattal kiterjesztve)
-- az ad Y bónuszt VÉ-re (védő-alakzattal kiterjesztve)
+Ez határozza meg a harcérték bónuszokat.
+
+A.) A résztvevők **Alakzatharc** képzettség-szint átlaga számít (kiterjesztéssel).
+- az ad X bónuszt TÉ-re (támadó-alakzattal kiterjesztve számít a képzettség-szint)
+- az ad Y bónuszt VÉ-re (védő-alakzattal kiterjesztve számít a képzettség-szint)
 
 B.) VAGY használjuk a már kitalált modellt a [ADR.kooperacio](ADR.kooperacio.md) fejezetből. Viszont ott a `MAX(Képzettség-szint)` számít. Lehet, hogy itt is jó.
 
+### Alakzat harcértékeinek meghatározása
 
-### Harcerték alapja
+Az alakzat tagjainak harcérték átlaga. Ehhez jön bónuszban a fenit Alakzatharc-képzettség bónusza (`TÉ;VÉ)`.
 
 ⭕ Kinek a harcertékei adják az alapot? A fenti B.) modell esetén a legnagyobb harcérték számít.
 
-### Extra VÉ csökkentés
+### Kezdeményezés szabályai
 
-Minden tag után +1 VÉ csökkentés okozás, ami nem jár ha másik alakzattal kerülnek szembe - csak a létszám különbség alapján.
+Mindig az alakzat nyeri.
 
-Maximum limit plusz VÉ csökkentésre: `+5` (?) Ahányan egyszerre hozzáférnek.
+### VÉ csökkentés szabályai
+
+- Egyén NEM csökkent VÉ-t!
+- Alakzat: `fix 10 VÉ` + `[0-5]`, ami túlerő személyenként `+1`, de max `5`. Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
 
 ### 🌀Előny-hátrány
 
@@ -65,11 +59,9 @@ Maximum limit plusz VÉ csökkentésre: `+5` (?) Ahányan egyszerre hozzáférne
 <br />
 
 ---
-## ⚜️`MODELL-B`: Alakzat vs alakzat
+## ⚜️`2.ESET`: Alakzat vs Alakzat
 
-Alakzat vs alakzat esetnél lehetne ezt használni.
-
-Maximum létszám: `25`. Ennél nagyobb létszámú összecsapásokat nem modellezünk.
+Maximum létszám: `25`❓ . Ennél nagyobb létszámú összecsapásokat nem modellezünk.
 
 - Összesített `ÉP`: az alakzatban levő összes ember `ÉP` értékét egybe vesszük
 	- minden ember `10 ÉP`-nek számít
@@ -88,11 +80,3 @@ Maximum létszám: `25`. Ennél nagyobb létszámú összecsapásokat nem modell
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-2}
-
----
-## ⚜️`MODELL-C`: Egyének alakzat ellen
-
-- Lásd `MODELL-B`
-- Az egyén nem csökkent VÉ-t!
-- Az alakzat csökkent VÉ-t az egyénen
-
