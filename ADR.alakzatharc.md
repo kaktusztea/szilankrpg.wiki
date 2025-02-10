@@ -52,6 +52,8 @@ B.) VAGY használjuk a már kitalált modellt a [ADR.kooperacio](ADR.kooperacio.
 
 Minden tag után +1 VÉ csökkentés okozás, ami nem jár ha másik alakzattal kerülnek szembe - csak a létszám különbség alapján.
 
+Maximum limit plusz VÉ csökkentésre: `+5` (?) Ahányan egyszerre hozzáférnek.
+
 ### 🌀Előny-hátrány
 
 - Jó, mert a B.) illeszkedik a Kooperáció modellbe
@@ -63,13 +65,21 @@ Minden tag után +1 VÉ csökkentés okozás, ami nem jár ha másik alakzattal 
 <br />
 
 ---
-## ⚜️`MODELL-B`: Összesített `ÉP` határoz meg mindent
+## ⚜️`MODELL-B`: Alakzat vs alakzat
 
-Az alakzatban levő összes ember összesített `ÉP` értéke adja az alakzat harcértékek alapját.
+Alakzat vs alakzat esetnél lehetne ezt használni.
 
-Sérüléssel az összesített `ÉP` csökken.
+Maximum létszám: `25`. Ennél nagyobb létszámú összecsapásokat nem modellezünk.
 
-Sérüléssel a harcérték bónusz is csökken.
+- Összesített `ÉP`: az alakzatban levő összes ember `ÉP` értékét egybe vesszük
+	- minden ember `10 ÉP`-nek számít
+- Alakzat harcértéke: átlagos harcérték (minden résztvevő átlaga)
+	- `1 db` KÉ, TÉ, VÉ érték van. A VÉ is így csökken
+- VÉ csökkentés: `5/kör + létszám különbség (max 5)`
+- Sebzés: jellemző főfegyver sebzése
+- Sérülés elszenvedésével az összesített `ÉP` csökken → létszám csökken `10`-enként
+- Sérüléssel a VÉ csökkentés bónusz is csökken (amennyire változik a létszám az ellenfélhez képest)
+
 
 ### 🌀Előny-hátrány
 
@@ -78,3 +88,11 @@ Sérüléssel a harcérték bónusz is csökken.
 - Semleges, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-1}
 - Rossz, mert ⭕{érv-2}
+
+---
+## ⚜️`MODELL-C`: Egyének alakzat ellen
+
+- Lásd `MODELL-B`
+- Az egyén nem csökkent VÉ-t!
+- Az alakzat csökkentz VÉ-t
+
