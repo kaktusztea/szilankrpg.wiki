@@ -94,5 +94,5 @@ Maximum létszám: `25`. Ennél nagyobb létszámú összecsapásokat nem modell
 
 - Lásd `MODELL-B`
 - Az egyén nem csökkent VÉ-t!
-- Az alakzat csökkentz VÉ-t
+- Az alakzat csökkent VÉ-t az egyénen
 
