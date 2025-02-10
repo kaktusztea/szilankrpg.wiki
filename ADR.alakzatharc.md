@@ -70,12 +70,14 @@ Bár az a modell inkább szellemi képzettségeknél jó...
 
 <br />
 
-#### Személy száma bónusz
+#### Személy száma `VÉ` bónusz
 
-A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván képzett harcosoknál ez többet kéne adjon. Azt az Alakzatharc képzettség-szintből adódó bónuszokkal szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
+A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván képzett harcosoknál ez többet kéne adjon, viszont azt az Alakzatharc képzettség-szintből adódó bónuszokkal szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
+
+Miért csak `VÉ`? A támadás bónuszok az Alakzatharc képzettség-szintből jönnek, az alakzat számossága a nehezebb megtámadhatóságot ((és ugye a durvább `VÉ-csökkentést`)) adja.
 
 ```
-⭕+3 TÉ;VÉ / fő⭕
+⭕+3 VÉ / fő⭕
 ```
 <br />
 
@@ -84,7 +86,7 @@ A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix
 **SUMMA**
 - fenti valamelyik (választott) modellből kiesett Alakzatharc-szint érték bónusza
   - ⭕TODO: képlet⭕
-- személyek száma utáni bónusz
+- személyek száma utáni `VÉ` bónusz
 
 <br />
 
