@@ -62,7 +62,7 @@ Mindig az alakzat nyeri.
 ### VÉ csökkentés szabályai
 
 - Egyén NEM csökkent VÉ-t!
-- Alakzat: `fix 10 VÉ` + `[0-5]`, ami túlerő személyenként `+1`, de max `5`. Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
+- Alakzat: `fix ❓8 VÉ❓ vagy ❓10 VÉ❓` + `[0-5]`, ami túlerő személyenként `+1`, de max `5`. Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
 
 <br />
 
