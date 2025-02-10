@@ -39,9 +39,14 @@ Ez határozza meg a harcérték bónuszokat.
 
 ### Alakzat harcértékeinek meghatározása
 
+```
+Átlagos harcérték + Alakzatharc bónuszai
+```
+
 Az alakzat tagjainak harcérték átlaga. Ehhez jön bónuszban a fenit Alakzatharc-képzettség bónusza (`TÉ;VÉ)`.
 
-⭕ Kinek a harcertékei adják az alapot? A fenti B.) modell esetén a legnagyobb harcérték számít.
+⭕ Kinek a harcertékei adják az alapot? A.) vagy B.)?\
+A fenti B.) modell esetén a legnagyobb harcérték számít. Az van szinkronban a [Kooperáció](ADR.kooperacio) modellel.
 
 <br />
 
