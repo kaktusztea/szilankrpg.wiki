@@ -34,7 +34,7 @@ Ami paraméter lehet:
 - Alakzat tagjainak harcérték `VÉ` átlaga (lovaglás bónuszok is ha hátasokon van az alakzat)
 - Alakzatharc-képzettség csoportos VÉ bónusza (**Védő-alakzatra**)
 
-**Megjegyzés**
+🔆**Megjegyzés**
 - Fegyveres `TÉ/VÉ` harcértékeket vesszük
 - Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
 
