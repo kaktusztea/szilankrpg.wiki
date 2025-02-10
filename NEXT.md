@@ -50,7 +50,7 @@ Megírni, a konklúziókat beírni a doksiba.
 <br />
 
 ---
-## [Nem harci sebződésel](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+## [Nem harci sebződések](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
 Kidolgozni.
 
