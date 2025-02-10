@@ -40,7 +40,7 @@ Ami paraméter lehet:
 
 <br />
 
-## Alakzatharc képzettség egyénenként
+## Alakzatharc képzettség-szint egyénenként
 
 Egy adott ember Alakzatharc képzettség-szintje\
 (az alakzat részeként)
