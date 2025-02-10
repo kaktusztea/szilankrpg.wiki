@@ -176,7 +176,7 @@ Az alakzat jellemző főfegyvere vs egyén pengehosszának különbség.
 1 penge különbségnél:
   VÉ csökkentés: +5 
 
-2 penge` különbségnél:
+2 penge különbségnél:
   VÉ csökkentés: +10 
 ```
 
