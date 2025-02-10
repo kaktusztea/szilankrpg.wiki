@@ -103,7 +103,7 @@ Mindig az alakzat nyeri a személyekkel szemben.
 <br />
 
 ---
-## VÉ csökkentés szabályai
+## VÉ regenerálódás és VÉ csökkentés szabályai
 
 - Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékre (mint az élőhalottaknál)
 - Alakzat `VÉ csökkentése`:
