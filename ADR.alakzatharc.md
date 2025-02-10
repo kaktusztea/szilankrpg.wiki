@@ -153,6 +153,8 @@ Ennél nagyobb létszámú összecsapásokat nem modellezünk.
 Minden mint, az `1.ESETBEN`, kivéve...
 
 ```
+1 támadás / kör minden alakzatnak
+
 VÉ csökkentés/kör: 5  (csak)
   + 1 túlerő személyenként (max: +5)
 ```
