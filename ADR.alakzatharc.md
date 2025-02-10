@@ -15,6 +15,8 @@ Ami paraméter lehet:
 - támadó, védő jellegű
 - lovas alakzatnál a lovasharc extrái
 
+<br />
+
 ---
 # ⚜️`1.ESET`: Egyének vs Alakzat
 
