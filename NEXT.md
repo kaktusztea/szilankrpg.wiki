@@ -11,6 +11,14 @@
 
 Kidolgozni
 
+Biztos tudás
+- ugrástávolság felmérése. Minél kevesebb támpont, annál nehezebb.
+- ellenfél át tudja -e ugrani akkora súllyal az adott távolságot
+
+Próba
+- Felugrani valahova
+- Leesés (szituációval bekötve, nem kell külön)
+
 <br />
 
 ---
@@ -40,6 +48,17 @@ Maradék hiányzó részeket kidolgozni.
 Megírni, a konklúziókat beírni a doksiba.
 
 <br />
+
+---
+##  Nem harci sebződés
+
+Itt is számítson a minden `5.FP` már `ÉP` - de sebenként, nem kumulatív!
+
+
+---
+## Taktika + Hadászat
+
+Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
 
 ---
 ## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/km100/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
