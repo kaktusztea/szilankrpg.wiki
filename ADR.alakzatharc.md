@@ -118,7 +118,7 @@ Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor me
 ---
 ## Kezdeményezés szabályai
 
-Mindig az alakzat nyeri a személyekkel szemben.
+Mindig az alakzat nyeri a kezdeményzést a személyekkel szemben.
 
 <br />
 
