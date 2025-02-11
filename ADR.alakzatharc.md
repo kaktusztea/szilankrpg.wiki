@@ -102,6 +102,10 @@ Az alakzat tagjainak nagyobb száma inkább a nehezebb megtámadhatóságot (`V�
 
 Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor megvannak a **Teljes alakzat Alakzatharc képzettség-szintjei** (**TÁMADÓ** és **VÉDŐ**).
 
+#### 🔆`MODELL-A`: `TÉ; VÉ bónusz`
+
+A Teljes Alakzatharc-szint érték (TÁMADÓ ÉS VÉDŐ) `TÉ és VÉ` harcérték növelést okoz az alakzatnak.
+
 **SUMMA TÉ bónusz**
 - Teljes Alakzatharc-szint érték (TÁMADÓ) bónusza
   - ⭕TODO: képlet: `Támadó képzettség-szint → képlet → +TÉ`⭕
@@ -112,6 +116,18 @@ Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor me
 - Teljes Alakzatharc-szint érték (VÉDŐ) bónusza
   - ⭕TODO: képlet: `Védő képzettség-szint → képlet → +VÉ`⭕
 - személyek száma utáni `VÉ` bónusz
+
+<br />
+
+#### 🔆`MODELL-B`: `VÉ` csökkentés bónusz
+
+Minél képzettebb az alakzat az Alakzatharcban, annál több `VÉ` csökkentést tudnak okozni.
+
+```
+VÉ csökkentés == Teljes Alakzatharc-szint érték
+```
+
+⭕Probléma: így nincs TÁMADÓ és VÉDŐ érték és a két új fortélynak sincs értelme⭕
 
 <br />
 
