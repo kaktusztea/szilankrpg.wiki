@@ -51,7 +51,6 @@ Egy adott ember Alakzatharc képzettség-szintje az alakzat részeként így ál
 **VÉDŐ Alakzatharc képzettség-szint**
 - Alakzatharc képzettség
 - Normál kiterjesztéssel: "Védő-alakzat" fortély (új). Ha nincs meg, akkor szokásos `-3`.
-  - ⭕esetleg ez nem kell, a képzettségben ez default benne van⭕
 
 <br />
 
