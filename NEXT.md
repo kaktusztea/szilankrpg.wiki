@@ -7,6 +7,18 @@
 <br />
 
 ---
+## Példa alakzatok
+
+Alakzatharchoz csinálni néhányat.
+
+- átlag városőrök
+- kis falanx
+- 3 fős skirmisher alakulat (2 lándzsa, 1 nagy kard)
+- Panthal massza
+
+<br />
+
+---
 ## FP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#fp-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
