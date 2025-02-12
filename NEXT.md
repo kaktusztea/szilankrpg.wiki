@@ -21,13 +21,6 @@
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
-
-Maradék hiányzó részeket kidolgozni.
-
-<br />
-
----
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
 Megírni, a konklúziókat beírni a doksiba.
