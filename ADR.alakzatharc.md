@@ -33,6 +33,7 @@ Ami paraméter lehet:
 **VÉ SUMMA**
 - Alakzat tagjainak harcérték `VÉ` átlaga (lovaglás bónuszok is ha hátasokon van az alakzat)
 - Alakzatharc-képzettség csoportos VÉ bónusza (**Védő-alakzatra**)
+- Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő`)
 
 🔆**Megjegyzés**
 - Fegyveres `TÉ/VÉ` harcértékeket vesszük
