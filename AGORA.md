@@ -203,6 +203,13 @@ Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás,
 <br />
 
 ---
+## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/km100/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
+
+Aktualizálni. Hogyan építsük ezt be a doksiba?
+
+<br />
+
+---
 ## [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 [Kultúrkörök lehetséges listája](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): Kidolgozni/befejezni
