@@ -7,14 +7,6 @@
 <br />
 
 ---
-## Következő képzettség: [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
-
-Próba
-- Felugrani valahova
-
-<br />
-
----
 ## FP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#fp-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
