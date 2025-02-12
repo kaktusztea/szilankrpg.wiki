@@ -121,14 +121,17 @@ Varázslónak mi adja meg??
 - [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing
 )
 
-__
-- Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot.
+### Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot?
+
 - "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
 - `1.` táposság szint a Szabad Fortélyok jellemzője legyen
 - `2.` táposság szint a normál fortélyok `1.foka`
 - `3.` táposság szint a normál fortélyok `2.foka`
 - `4.` táposság szint a normál fortélyok `3.foka`
 - Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
+
+### Hangolás
+- **Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
 
 <br />
 
