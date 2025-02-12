@@ -9,15 +9,8 @@
 ---
 ## Következő képzettség: [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
-Kidolgozni
-
-Biztos tudás
-- ugrástávolság felmérése. Minél kevesebb támpont, annál nehezebb.
-- ellenfél át tudja -e ugrani akkora súllyal az adott távolságot
-
 Próba
 - Felugrani valahova
-- Leesés (szituációval bekötve, nem kell külön)
 
 <br />
 
