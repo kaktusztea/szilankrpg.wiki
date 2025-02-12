@@ -47,22 +47,6 @@ Aktualizálni. Hogyan építsük ezt be a doksiba?
 <br />
 
 ---
-## Táp kategóriák
-
-### Táp kategóriák 4-es felbontásba alakítása
-
-Nem biztos, hogy kell.
-
-[Bővebben](https://github.com/kaktusztea/km100/wiki/AGORA#t%C3%A1p-kateg%C3%B3ri%C3%A1kba-sorolni-minden-ismeretet)
-
-
-### Hangolás
-
-**Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
-
-<br />
-
----
 ---
 ## Hosszútávú terv
 
