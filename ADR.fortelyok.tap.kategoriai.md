@@ -4,6 +4,8 @@
 
 [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 
+<br />
+
 Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
 
 ### Próbára tehető, jól skálázandó ismeretek
