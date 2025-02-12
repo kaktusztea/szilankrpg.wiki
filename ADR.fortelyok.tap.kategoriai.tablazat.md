@@ -1,5 +1,7 @@
 # Fortélyok táp kategóriái - értékelő táblázat
 
+[Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing
+
 **TODO**:
 - hangolni a pontozást, egyeztetni AGÓRA alkalmával
 - úgy fel/letápolni az egyes fortélyok fokainak bónuszait, hogy végül mindegyik a megfelelő táp-kategóriába kerüljön
