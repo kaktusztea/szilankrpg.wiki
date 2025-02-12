@@ -64,8 +64,7 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 
 - leütés
 - mérgezés
-- kábulat
-- verekedés
+
 
 <br />
 
