@@ -169,6 +169,13 @@ Jelenleg 4 képzettséget. Kell -e több?
 <br />
 
 ---
+## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+
+Maradék hiányzó részeket kidolgozni.
+
+<br />
+
+---
 ## Képzettség összhangok megmaradjanak?
 
 [Bővebben](TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
