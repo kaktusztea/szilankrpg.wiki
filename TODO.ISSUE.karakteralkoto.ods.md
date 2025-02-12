@@ -1,7 +1,6 @@
 ## Karakteralkotó ODS file
 
 ### Fontos
-- Biztos Aura köré egy vizuális kiemelő keretet
 - Új fegyver: Sárkány ököl (Slan puszta keze)
 - Varázslás KÉ mező Harcértékek fülre
 - Vértviselet MGT értékek (3) automatizálása
