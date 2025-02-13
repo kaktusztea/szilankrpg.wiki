@@ -1,7 +1,15 @@
 # Agóra - átbeszélendők személyesen
 
-<br />
+### Komment jelölők
 
+🟡 Márk\
+🟣 Freevo\
+🔵 Miki\
+🔴 Attila\
+⚫ Dávid\
+🟢 Bálint
+
+<br />
 
 ## Kooperáció fejezet
 
