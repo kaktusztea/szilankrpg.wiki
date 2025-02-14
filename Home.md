@@ -111,6 +111,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Alakzatharc](ADR.alakzatharc)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+- [FP (Fáradtság Pont)](ADR.FP)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
