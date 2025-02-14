@@ -12,6 +12,8 @@
 Új szituáció: magasságba felugrani\
 Ugyanúgy négyzezes nehézség a távolsággal (méter).
 
+<br />
+
 ---
 ## FP példák
 
