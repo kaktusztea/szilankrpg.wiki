@@ -2,16 +2,16 @@
 
 ### WORK
 
-- [Pszí ÉLES doksi fejezet](https://github.com/kaktusztea/km100/blob/master/md/080_pszi.md)
-- [ADR: Pszí integrálása](https://github.com/kaktusztea/km100/wiki/ADR.pszi)
+- [Pszí ÉLES doksi fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_pszi.md)
+- [ADR: Pszí integrálása](https://github.com/kaktusztea/szilankrpg/wiki/ADR.pszi)
 - [RAW Pszí](RAW.pszi) - felhasználni fejlesztéshez, ami jó, azt ide
 
 ### Pszí diszciplínák
 
-- [Pszí diszciplínák ÉLES doksi](https://github.com/kaktusztea/km100/blob/master/md/081_pszi_diszciplinak.md)
+- [Pszí diszciplínák ÉLES doksi](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_pszi_diszciplinak.md)
 - [Pszí diszciplínák táblázata STUDY](STUDY.pszi.diszciplinak)\
 más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun). A táblázatok tartalmainak átnézése. Kidobni, ami nem kell, összevonni, amit lehet, kiegyensúlyozni. Ezek után az egyes diszciplínák kifejtése.
-- [Kráni pszí](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true) - ⭕ezeket még a fenti táblázatba is betenni
+- [Kráni pszí](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true) - ⭕ezeket még a fenti táblázatba is betenni
 
 ---
 ---
@@ -27,18 +27,18 @@ más rendszerekből is összegereblyézve, ami érdekes lehet (Codex, Shadowrun)
 **A többi (lent) a fenti iskola "kiterjesztése". Ez a lista "összefogja" a követelményeiket.**
 
 - Dzsenn pszí
-  - [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_02_dzsenn_tradicio.md) képzettség része (adja ingyen)
-  - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/hatterek.faji/dzsenn.md) Faj-Háttér
+  - [Dzsenn tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md) képzettség része (adja ingyen)
+  - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.faji/dzsenn.md) Faj-Háttér
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Dzsenn Tradíció)`
   - Spéci diszciplínákat lásd a Dzsenn tradíció leírásánál
 - Kyr/Varázslói pszí
-  - [Magasmágia tradíció](https://github.com/kaktusztea/km100/blob/master/md/051_01_magasmagia.md) képzettség része (adja ingyen)
+  - [Magasmágia tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_01_magasmagia.md) képzettség része (adja ingyen)
   - Spéci diszciplínákat lásd a "Magasmágia tradíció" leírásánál (⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️))
   - Követelmény: Pszí használat képzettség
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Magasmágia Tradíció)`
   - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí használat" képzettség) minimum 3.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
-  - [Slan tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_04_slan_tradicio.md) képzettség része (adja ingyen)
+  - [Slan tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_04_slan_tradicio.md) képzettség része (adja ingyen)
   - Spéci diszciplínákat lásd a "Slan tradíció" leírásánál
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Slan Tradíció)`
   - Chi harc diszciplínái: ezek külön **képzettségek**: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️

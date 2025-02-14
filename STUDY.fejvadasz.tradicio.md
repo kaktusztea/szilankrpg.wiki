@@ -34,7 +34,7 @@ Legendás és rettegett gorviki fejvadász stílus, amely jellemzően végtagoka
 - Erőbónusz, Mesterfegyver és más **SP** bónuszok nem számítanak
 - TÉ: "Fejvadász Tradíció" szintje `1:1` hozzáadódik
 - VÉ: "Fejvadász Tradíció" szintje `1:1` hozzáadódik
-- [Területre/Pontra támadás](https://github.com/kaktusztea/km100/blob/master/md/066_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s) manőver Ellenpróbára: `+3`.
+- [Területre/Pontra támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s) manőver Ellenpróbára: `+3`.
 - Támadás/kör: pont annyi, amennyi az ellenfél(felek) támadásainak száma az alkalmazó felé összesen, mivel ő csak reagál a támadásokra.
 - Minden felé irányuló támadás előtt a kobratáncos dob először egy kivételes, **megelőző** támadást. Ha az sikeres (sebző), akkor az ellenfél elveszíti a támadását.
 

@@ -1,6 +1,6 @@
 # TODO
 
-### [Manőverek főoldal](https://github.com/kaktusztea/km100/blob/master/md/066_00_manoverek.md)
+### [Manőverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_00_manoverek.md)
 
 ---
 ## Statikus módositók Manőverekre
@@ -41,4 +41,4 @@ Beírni. Formázást kitalálni, nem tudom, hogy lehet ne táblázatosítani. Le
 ---
 ## Lovas, léglovas manőverek
 
-[Kidolgozni](https://github.com/kaktusztea/km100/blob/master/md/067_04_lovas_leglovas_manoverek.md)
+[Kidolgozni](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_leglovas_manoverek.md)

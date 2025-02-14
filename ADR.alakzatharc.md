@@ -1,9 +1,9 @@
 # Tervezésnapló: Alakzatharc
 **2025-02-08**
 
-→ [Harci alakzatok főfejezet](https://github.com/kaktusztea/km100/blob/master/md/065_03_harci_alakzatok.md)
+→ [Harci alakzatok főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harci_alakzatok.md)
 
-→ [Alakzatharc fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/alakzatharc.md)
+→ [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md)
 
 Hogyan modellezzük a csoportos, alakzatba szerveződött harci erők értékeit, viselkedését?
 

@@ -3,13 +3,13 @@
 Olyan "képzettségek" és "mágikus" képességek, amik pont annyi tápot adnak, ami a játékot gördülékenyebbé teszi. A tipikusan "baszakodós" dolgokat lehetne gördülékenyebbé tenni ezáltal. Lehet árnyalni. A jelhordozók meg sokkal több tápot kapnak.
 
 
-## ✅ [Szilánk](https://github.com/kaktusztea/km100/blob/master/md/017_00_szarmaztatott_ertekek.md)
+## ✅ [Szilánk](https://github.com/kaktusztea/szilankrpg/blob/master/md/017_00_szarmaztatott_ertekek.md)
 
 Narratív pontok, amelyet csak a Játékos Karakterek kapnak.
 
 
 ---
-### ✅ [Gyorsabb gyógyulás](https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md)
+### ✅ [Gyorsabb gyógyulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_gyogyitas_gyogyulas.md)
 
 A többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg).
 

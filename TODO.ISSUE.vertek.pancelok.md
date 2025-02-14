@@ -1,6 +1,6 @@
 # Vértek, Páncélok TODO
 
-### [Vérek, páncélok főoldal](https://github.com/kaktusztea/km100/blob/master/md/069_00_vertek_pancelok.md)
+### [Vérek, páncélok főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_00_vertek_pancelok.md)
 
 <br />
 

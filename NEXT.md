@@ -61,21 +61,21 @@ Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
   - Átolvasni a kész fejezeteket
 - `2.` Karakteralkotás manual step-by-step
   - Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `3.` [Képzettségek](https://github.com/kaktusztea/km100/blob/master/md/031_kepzettseglista.md) kidolgozása egyenként
+- `3.` [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md) kidolgozása egyenként
   - Követelmények (legyenek Tulajdonságok és enyhék)
   - Biztos tudás
   - Próbák
   - Bónuszok
   - Fortélyok (mint kiterjesztés és mint bónusz)
-- `4.`[Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/040_fortelyok.md)
+- `4.`[Fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md)
   - hiányos fortélyok befejezése (🔺 jelölővel)
   - [ADR: Fortélyok táp-kategóriáinak](ADR.fortelyok.tap.kategoriai) meghatározása
 - `5.` Harcrendszer
   - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
-  - [Manőverek](https://github.com/kaktusztea/km100/blob/master/md/066_00_manoverek.md) befejezése
-  - [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/068_00_fegyverek.md) hiányzó értékeinek kidolgozása: már csak a lovas fegyverek vannak hátra
+  - [Manőverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_00_manoverek.md) befejezése
+  - [Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md) hiányzó értékeinek kidolgozása: már csak a lovas fegyverek vannak hátra
   - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése, [Pajzsok](STUDY.pajzsok.pajzshasznalat) értékeinek véglegesítése
 - `6.` Mágia
-  - [Mágia célzás](https://github.com/kaktusztea/km100/wiki/STUDY.magikus.celzas)
+  - [Mágia célzás](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magikus.celzas)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából

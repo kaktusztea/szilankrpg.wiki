@@ -1,6 +1,6 @@
 # Hátterek TODO/ISSUE
 
-## [Karma Hátterek](https://github.com/kaktusztea/km100/blob/master/md/025_karma_hatterek.md)
+## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md)
 
 Vannak köztük hiányosak.
 

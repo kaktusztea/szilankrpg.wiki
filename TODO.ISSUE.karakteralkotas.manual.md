@@ -21,7 +21,7 @@ Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokb
 <br />
 
 ---
-## [Nyitó oldalra](https://github.com/kaktusztea/km100/blob/master/README.md)
+## [Nyitó oldalra](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
 
 Nulláról építed fel a karakteredet, nincsenek kasztok.
 
@@ -34,5 +34,5 @@ Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt
 
 Kellenek "gyári", kész karakterek - hasonlóak a kaszt alapú példákhoz - hogy egy kezdő is bele tudjon ugrani.
 
-Link rá az [Áttekintés](https://github.com/kaktusztea/km100/blob/master/md/003_attekintes.md) oldalon.
+Link rá az [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/003_attekintes.md) oldalon.
 

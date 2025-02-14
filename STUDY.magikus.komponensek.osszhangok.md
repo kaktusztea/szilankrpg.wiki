@@ -2,7 +2,7 @@
 
 ### Komponens kategóriák
 
-**[Éles anyag](https://github.com/kaktusztea/km100/blob/master/096_magikus_komponensek_osszhangok.md)**
+**[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/096_magikus_komponensek_osszhangok.md)**
 
 ---
 
@@ -41,7 +41,7 @@ Grimoire hátlapot is feldolgozni.
 ---
 ## TODO-2
 
-Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/km100/wiki/STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
+Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
 - egyesíteni a munkadoksival
 - menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradíciónak külön metamágiája van.
 

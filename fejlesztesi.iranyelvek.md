@@ -30,7 +30,7 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 ---
 
 ## Képzettségek leírásához
-→ [Képzettség template](https://github.com/kaktusztea/km100/blob/master/md/template/kepzettseg_template.md)
+→ [Képzettség template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md)
 
 Amit ki kell dolgozni minden képzettségnél:
 
@@ -47,7 +47,7 @@ Amit ki kell dolgozni minden képzettségnél:
 - Példákat írni az egyes képzettségpróba-nehézségekre
 - Az adott szinteken mit tud biztos tudásból a karakter
 - Képzettségek egyes szintjei által adott speciális bónuszok
-  - Ezek lehetnek tanulandó fortélyok (`15 KP`) vagy [Szabad Fortélyok](https://github.com/kaktusztea/km100/blob/master/md/042_szabad_fortelyok.md)
+  - Ezek lehetnek tanulandó fortélyok (`15 KP`) vagy [Szabad Fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/042_szabad_fortelyok.md)
   - Ne adjanak hatalmas tápot, legyen sokkal fontosabb a hangulatosos, misztikus, "élmény" vonal
   - Példa: Lopózás/rejtőzés `12.szint` vagy `15.szint`(?): nem hagy nyomot a hóban (lásd mortelek). 
   - esetleg az adott szintekhez oda lehet írni, hogy az a szint melyik fortély (egyik) követelménye
@@ -58,7 +58,7 @@ Amit ki kell dolgozni minden képzettségnél:
 ---
 ## Fortélyok létrehozásához, leírásához
 
-- Nincs szükség +500db máshonnan átemelt fortélyra. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Leíró Háttér](https://github.com/kaktusztea/km100/blob/master/md/024_leiro_hatterek.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma Háttérként](https://github.com/kaktusztea/km100/blob/master/md/025_karma_hatterek.md). Tehát nem kell, hogy sok Fortély legyen.
+- Nincs szükség +500db máshonnan átemelt fortélyra. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Leíró Háttér](https://github.com/kaktusztea/szilankrpg/blob/master/md/024_leiro_hatterek.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma Háttérként](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md). Tehát nem kell, hogy sok Fortély legyen.
 
 - Nem csak reformálás szempontjából kell végigmenni a fortélyokon, hanem az „Én felvenném -e”, illetve az „Egy NJK-nak a KM felvenné -e” típusú gondolatmenetet. Ami felesleges, vagy életképtelen, azt szüntessük meg.
 

@@ -1,6 +1,6 @@
 # TODO
 
-### [Szituációk főoldal](https://github.com/kaktusztea/km100/blob/master/md/150_szituaciok.md)
+### [Szituációk főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
 <br />
 
@@ -12,7 +12,7 @@ Kidolgozás után írni ellenpróbás szituációkat.
 <br />
 
 ---
-## [Álcázás/álruha](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md) vs. Észlelés VAGY Emberismeret??
+## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md) vs. Észlelés VAGY Emberismeret??
 
 - Álcázás/álruha véglegesítése
 - Szituációk kidolgozása
@@ -20,7 +20,7 @@ Kidolgozás után írni ellenpróbás szituációkat.
 <br />
 
 ---
-## [Esés magasból](https://github.com/kaktusztea/km100/blob/master/md/szituaciok/eses_magasbol.md)
+## [Esés magasból](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md)
 
 A meglevő szituációra `MODELL-B`:
 

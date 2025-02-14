@@ -21,8 +21,8 @@
 ## Progress: Képzettségek, Fortélyok, Hátterek
 
 - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
-- [Képzettséglista](https://github.com/kaktusztea/km100/blob/master/md/031_kepzettseglista.md)
-- [Misztikus és mágia fortélyok](https://github.com/kaktusztea/km100/blob/master/md/045_misztikus_magia_fortelyok.md) 
+- [Képzettséglista](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md)
+- [Misztikus és mágia fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) 
 
 ---
 ### STUDY - NEXT
@@ -58,7 +58,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Tradíciók egyedi jellemzői](STUDY.tradiciok.jellemzoi)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Istenek jellemzői](STUDY.istenek.jellemzoi)
-  - [Papi varázslatok DRAFT](https://github.com/kaktusztea/km100/wiki/STUDY.varazslatok.pap)
+  - [Papi varázslatok DRAFT](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.varazslatok.pap)
     - [Dreina pap varázslatai](STUDY.papvarazslat.dreina)
     - [Ellana pap varázslatai](STUDY.papvarazslat.ellana)
     - [Krad pap varázslatai](STUDY.papvarazslat.krad)
@@ -95,7 +95,7 @@ Ezzel kéne legközelebb foglalkozni.
 <br/>
 
 ### STUDY - Rendszerhangolás
-- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/km100/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
+- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Bestiárium](STUDY.bestiarium)
 
 <br/>
@@ -160,15 +160,15 @@ Ezzel kéne legközelebb foglalkozni.
 ---
 ## Karakteralkotó eszközök, segédletek
 
-→ [/segedlet](https://github.com/kaktusztea/km100/tree/master/segedlet) és [/work](https://github.com/kaktusztea/km100/tree/master/work) könyvtárakban
+→ [/segedlet](https://github.com/kaktusztea/szilankrpg/tree/master/segedlet) és [/work](https://github.com/kaktusztea/szilankrpg/tree/master/work) könyvtárakban
 
-- [Karakterlakotó](https://github.com/kaktusztea/km100/blob/master/md/start.md#karakteralkot%C3%B3)
-- [NJK karakterlap odt](https://github.com/kaktusztea/km100/blob/master/md/start.md#m%C3%A1sodlagos-karakterlapok)
-- [vlookup_kepletek](https://github.com/kaktusztea/km100/blob/master/archive/odt.work/vlookup_kepletek.txt)
+- [Karakterlakotó](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#karakteralkot%C3%B3)
+- [NJK karakterlap odt](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#m%C3%A1sodlagos-karakterlapok)
+- [vlookup_kepletek](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/vlookup_kepletek.txt)
 
 ---
 ## Archív
 
-[/archive könyvtár](https://github.com/kaktusztea/km100/tree/master/archive)
-- [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
-- [LEZART_prob_todo.odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
+[/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
+- [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
+- [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)

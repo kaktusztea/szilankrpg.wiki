@@ -10,7 +10,7 @@
 
 ## Összhang – mágikus karma
 
-Ha jó, ide migrálni: [Karmák](https://github.com/kaktusztea/km100/blob/master/md/025_karma_hatterek.md#-m%C3%A1gikus-%C3%B6sszhang)
+Ha jó, ide migrálni: [Karmák](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md#-m%C3%A1gikus-%C3%B6sszhang)
 
 Nem kerülnek KP-ba, a KM adja, vagy a játékos egyezik meg a KM-el, hogy felvehesse.
 Mintha ilyen lenne az Ars Magícában, de nem biztos... Szóval olyasmi, hogy lehessen külön karmákat felvenni/kapni, hogy pl. „**Esőben varázsló**”, vagy „**Tömegben varázsló**”.

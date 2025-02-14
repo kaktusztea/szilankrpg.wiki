@@ -6,7 +6,7 @@ Hogy modellezzük a Belharc ismeretét? Milyen előnyöket adjon?
 ---
 ## Megoldási modellek
 
-- ✅MODELL-A: [Belharc fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/belharc.md)
+- ✅MODELL-A: [Belharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/belharc.md)
   - Jó, mert egyszerűbb. Harcban könnyebben számolható.
 - ❌MODELL-B: Belharc mint képzettség
 

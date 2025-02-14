@@ -32,13 +32,13 @@ Kidolgozni őket, kapcsolatukat az arkánumokkal
 Papi Gyógyítást végre 1 helyre tenni. Van vagy 4 gyógyítás oldal, egybegyúrni őket...
 
 Doksik
-- https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md
-- https://github.com/kaktusztea/km100/blob/master/md/magia.papi.varazslatok/sebgyogyitas.md
-- https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/orvoslas.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/130_gyogyitas_gyogyulas.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.papi.varazslatok/sebgyogyitas.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek/orvoslas.md
 
 Wiki oldalak
-- https://github.com/kaktusztea/km100/wiki/STUDY.gyogyitas.gyogyulas
-- https://github.com/kaktusztea/km100/wiki/STUDY.papimagia.eletero.gyogyitas
+- https://github.com/kaktusztea/szilankrpg/wiki/STUDY.gyogyitas.gyogyulas
+- https://github.com/kaktusztea/szilankrpg/wiki/STUDY.papimagia.eletero.gyogyitas
 
 <br />
 
@@ -60,14 +60,14 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 ## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról. Leginkább az első pár bekezdés, a többi egész jó.
-- https://github.com/kaktusztea/km100/blob/master/md/092_magia_alapszabalyok.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/092_magia_alapszabalyok.md
 
 Mágia alrendszerekkel összefésülni:
-- https://github.com/kaktusztea/km100/blob/master/md/004_alrendszerek.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/004_alrendszerek.md
 
 Módszerek megnyitnak lehetőségeket összhangokra:
-- https://github.com/kaktusztea/km100/blob/master/md/095_varazslas_modszerek.md
-- https://github.com/kaktusztea/km100/blob/master/md/096_magikus_komponensek_osszhangok.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/095_varazslas_modszerek.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/096_magikus_komponensek_osszhangok.md
 
 Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolatáról.
 
@@ -150,7 +150,7 @@ A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksi
 <br />
 
 ---
-## [Elemi Mágia](https://github.com/kaktusztea/km100/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
+## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
 
@@ -198,14 +198,14 @@ Első: Magasmágia - anyagmágia
 - Grimoire: Ideamágia, Természetes Anyagok mágiája
 - Ars Magícát is átolvasni hozzá
 - Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
-  - szétbontani, az új [szféra/iskola](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) struktúrába illeszteni.
+  - szétbontani, az új [szféra/iskola](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magia.szferak.iskolak) struktúrába illeszteni.
 
 <br />
 
 ---
 ## Defensis meditáció (CX)
 
-- Az új mágia [szféra/iskola](https://github.com/kaktusztea/km100/wiki/STUDY.magia.szferak.iskolak) struktúrába?
+- Az új mágia [szféra/iskola](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magia.szferak.iskolak) struktúrába?
 - Lehet, hogy ezeket mágikus fortélyba tenném ki.
 
 Formulák

@@ -1,10 +1,10 @@
 Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
-[Gyűjtő TODO](https://github.com/kaktusztea/km100/wiki/NEXT.magia#gy%C3%B3gy%C3%ADt%C3%A1s-oldalak-papi-gy%C3%B3gy%C3%ADt%C3%A1s)
+[Gyűjtő TODO](https://github.com/kaktusztea/szilankrpg/wiki/NEXT.magia#gy%C3%B3gy%C3%ADt%C3%A1s-oldalak-papi-gy%C3%B3gy%C3%ADt%C3%A1s)
 
-Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/130_gyogyitas_gyogyulas.md)
+Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_gyogyitas_gyogyulas.md)
 - [Papi mágia Gyógyítás / Sebgyógyítás](STUDY.papimagia.eletero.gyogyitas) (STUDY)
-- [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség
+- [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség
 
 
 ---
@@ -17,7 +17,7 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
 
 ---
 ---
-## [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség
+## [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség
 
 - Ez még hiányzik:
   - "Betegségek kezelése"
@@ -33,7 +33,7 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
 
 
 **Speciális** (⭕Ez nagyon táp, valahova máshova áttenni⭕):
-- ⭕15. szint: képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](https://github.com/kaktusztea/km100/blob/master/md/025_karma_hatterek.md#-bukott-gy%C3%B3gy%C3%ADt%C3%B3) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
+- ⭕15. szint: képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md#-bukott-gy%C3%B3gy%C3%ADt%C3%B3) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
 
 <br />
  
@@ -75,4 +75,4 @@ Készítésükhöz mi kell?
 # Archív
 
 `TODO_HARC_#38.` ticket alatt egy (túl) részletes modell volt a gyógyulásra - sebek típusától függően, de elvetettük.\
-Archiválva ide: [LEZART_prob_todo.odt](https://github.com/kaktusztea/km100/blob/master/archive/done__LEZART_prob_todo.odt?raw=true)
+Archiválva ide: [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/done__LEZART_prob_todo.odt?raw=true)

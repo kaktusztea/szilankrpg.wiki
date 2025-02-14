@@ -6,7 +6,7 @@
 
 ---
 
-[Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/094_aura_magia_akarata_magiaellenallas.md)
+[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/094_aura_magia_akarata_magiaellenallas.md)
 
 ---
 ## Megoldási modellek
@@ -104,7 +104,7 @@ Aura = 4 x 3 = 12
 ---
 ### ⚜️`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
-[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/km100/raw/master/archive/odt.work/Aura.keplet_modell.b.ods?raw=true)
+[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/szilankrpg/raw/master/archive/odt.work/Aura.keplet_modell.b.ods?raw=true)
 
 #### 🌀Előny-hátrány (C)
 

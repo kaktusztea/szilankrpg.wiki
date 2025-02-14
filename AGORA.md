@@ -24,11 +24,11 @@ Majdnem kész, egy dolog kérdéses még.
 
 [ADR: Harckeret](ADR.harckeret): `MODELL-D` lett választva jelenleg.
 
-[Több támadás taktika](https://github.com/kaktusztea/km100/wiki/ADR.harckeret#t%C3%B6bb-t%C3%A1mad%C3%A1s-taktika-%C3%BAj)
+[Több támadás taktika](https://github.com/kaktusztea/szilankrpg/wiki/ADR.harckeret#t%C3%B6bb-t%C3%A1mad%C3%A1s-taktika-%C3%BAj)
 - legyen?
-- már van [Harckeret növelés fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harckeret_noveles.md) amúgy
+- már van [Harckeret növelés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) amúgy
 
-[Varázskeretben](https://github.com/kaktusztea/km100/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
+[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
 <br />
 
@@ -42,7 +42,7 @@ Majdnem kész, pár dolog kérdéses még.
 <br />
 
 ---
-## [Mechanika](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
+## [Mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
 
 Kidolgozni a hiányzó részeket.
 
@@ -60,7 +60,7 @@ Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 ---
 ## Összetett képzettség ellenpróba
 
-Az [Összetett képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok) jól meg van alkotva, de mi van, ha **ellenpróbára** kerül sor egy ilyen próba során?
+Az [Összetett képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok) jól meg van alkotva, de mi van, ha **ellenpróbára** kerül sor egy ilyen próba során?
 
 Ilyenkor mindkét fél többször dobjon? Vagy csak az egyik?
 
@@ -95,7 +95,7 @@ Itt arról van szó, hogy lehet -e olyan ellenpróba eset, mikor az egyik félne
 <br />
 
 ---
-## [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
+## [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
 
 Mire használjuk, hol?
 
@@ -111,7 +111,7 @@ Használatának generalizálása.
 <br />
 
 ---
-## [Akciók](https://github.com/kaktusztea/km100/blob/master/md/063_04_akcio_fogalma.md)
+## [Akciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_04_akcio_fogalma.md)
 
 Hány Akciója van egy karakternek?
 
@@ -146,7 +146,7 @@ Varázslónak mi adja meg??
 ---
 ## Mi a Slan?
 
-[Bővebben](https://github.com/kaktusztea/km100/wiki/ADR.slan).
+[Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan).
 
 Lépjünk hátra kettőt és először tegyük fel a kérdéseket a Slan misztériummal kapcsolatban, majd válaszoljuk meg őket.
 
@@ -158,21 +158,21 @@ Lépjünk hátra kettőt és először tegyük fel a kérdéseket a Slan miszté
 Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő:
 
 ### Lopakodás/rejtőzés
-- [képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
+- [képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
   - [TODO](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
-- [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+- [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
 <br />
 
 ---
-##  [Helyismeret](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
+##  [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
 
 Jelenleg 4 képzettséget. Kell -e több?
 
 <br />
 
 ---
-## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
+## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
 
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
@@ -180,7 +180,7 @@ Jelenleg 4 képzettséget. Kell -e több?
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/km100/wiki/STUDY.lovasharc)
+## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
 
@@ -194,7 +194,7 @@ Maradék hiányzó részeket kidolgozni.
 <br />
 
 ---
-## [Képzettségpróba](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md) skála probléma
+## [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md) skála probléma
 
 21 fölé is tenni próbát??
 
@@ -211,26 +211,26 @@ Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás,
 <br />
 
 ---
-## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/km100/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
+## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/szilankrpg/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 
 Aktualizálni. Hogyan építsük ezt be a doksiba?
 
 <br />
 
 ---
-## [Kultúrkör](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md)
+## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
-[Kultúrkörök lehetséges listája](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): Kidolgozni/befejezni
+[Kultúrkörök lehetséges listája](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): Kidolgozni/befejezni
 
-A [Történelemismeret képzettség](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.tudomanyos/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/km100/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
+A [Történelemismeret képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.tudomanyos/tortenelemismeret.md) alól átmásoltam a [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft) alá a régiókat. Azokat szinkronba hozni a Kultúrkörökkel⭕ Mindkét helyen átírni, ha megvan.
 
 <br />
 
 ---
-## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/km100/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
+## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
 
-→ [Fegyverek](https://github.com/kaktusztea/km100/blob/master/md/067_fegyverek.md)\
-→ [Lovas harc éles anyag](https://github.com/kaktusztea/km100/blob/master/md/066_harc_lohartol.md)\
+→ [Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_fegyverek.md)\
+→ [Lovas harc éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_harc_lohartol.md)\
 → [Lovas harc kidolgozandók](STUDY.lovasharc)
 
 - Lándzsa (spear)
@@ -250,7 +250,7 @@ Maradék hiányzó részt kidolgozni.
 ---
 ## Max HM
 
-[ADR: HM](https://github.com/kaktusztea/km100/wiki/ADR.HM)
+[ADR: HM](https://github.com/kaktusztea/szilankrpg/wiki/ADR.HM)
 
 A `MODELL-E` verziót talán tesztelni.
 
@@ -259,7 +259,7 @@ Viszont amíg a Slant nem találjuk ki, addig jegeljük.
 <br />
 
 ---
-## [Méregrendszer](https://github.com/kaktusztea/km100/blob/master/md/140_meregrendszer.md)
+## [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
 [Nyitott problémák - TODO/ISSUE](TODO.ISSUE.meregrendszer)
 
@@ -270,11 +270,11 @@ Viszont amíg a Slant nem találjuk ki, addig jegeljük.
 
 → [STUDY oldal](STUDY.osi.nyelv.ismerete) (**M**)
 
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/km100/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
 
 A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
-→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
 
 <br />
 

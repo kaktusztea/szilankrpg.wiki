@@ -53,7 +53,7 @@ Alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erőssé
 ---
 ## Összpontosítás képzettség
 
-→ [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek/osszpontositas.md)
+→ [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek/osszpontositas.md)
 
 "Pszí és mágia alkalmazása nehéz körülmények között, rázós helyzetekben. Olyan helyzetekben, amelyek a külvilág kizárását igénylik. Normál, nyugodt helyzetben nem kell használni! A diszciplínák alkalmazásainak szintje nem függ ezen képzettségtől."
 

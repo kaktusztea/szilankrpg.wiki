@@ -4,7 +4,7 @@
 
 ### Freevo kommentje, 2024. 06. 26.
 
-Re: [Papi mágia világkép](https://github.com/kaktusztea/km100/blob/master/md/101_papi.magia.vilagkep.md)
+Re: [Papi mágia világkép](https://github.com/kaktusztea/szilankrpg/blob/master/md/101_papi.magia.vilagkep.md)
 
 Akármelyik változat mellett is döntünk, a következő kérdéseket gondoljuk végig mindegyik variáció esetén: 
 
@@ -57,7 +57,7 @@ Mágia Erőssége == Kisszféra. Ha kisebb hatással is idézi meg, az Erősség
 ---
 ## Mágia Átütés erősítése
 
-Lásd: [Mágia akarata](https://github.com/kaktusztea/km100/blob/master/md/102_papi.magia.alapszabalyok.md#papi-m%C3%A1gia-akarata)
+Lásd: [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_papi.magia.alapszabalyok.md#papi-m%C3%A1gia-akarata)
 
 - ceremoniával       (Ez (Ceremónia) menjen a Komponensek / Összhangok alá!!)
 - Nyugalmi varázslatból csinálhatsz erősebbet Ceremoniálissal

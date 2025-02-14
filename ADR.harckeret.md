@@ -14,8 +14,8 @@ Tervezett cél
 
 Spciális módosított Karakteralkotó a Harckeret és Támadások számának viszonyára.
 
-- [Karakteralkotó ods - Harckeret tesztelő verzió](https://github.com/kaktusztea/km100/raw/master/work/harckeret_tamkor/karakteralkoto_v8.8.3beta_Harckeret.teszt.ods?raw=true)
-- [Harckeret & Támadás/kör statisztikák](https://github.com/kaktusztea/km100/blob/master/work/harckeret_tamkor/harckeret_tamadas_per_kor.ods?raw=true) - [Screenshots](https://github.com/kaktusztea/km100/tree/master/work/harckeret_tamkor) (összes táblázat egyben)
+- [Karakteralkotó ods - Harckeret tesztelő verzió](https://github.com/kaktusztea/szilankrpg/raw/master/work/harckeret_tamkor/karakteralkoto_v8.8.3beta_Harckeret.teszt.ods?raw=true)
+- [Harckeret & Támadás/kör statisztikák](https://github.com/kaktusztea/szilankrpg/blob/master/work/harckeret_tamkor/harckeret_tamadas_per_kor.ods?raw=true) - [Screenshots](https://github.com/kaktusztea/szilankrpg/tree/master/work/harckeret_tamkor) (összes táblázat egyben)
 
 <br />
 
@@ -54,7 +54,7 @@ Harckeret régi = harcmodor szint + Gyorsaság
 - Lehessen HM-et költeni KÉ-re is
 - Harckeretbe számítson bele a KÉ, így érdemes lenne fejleszteni
 - ez által a támadások számát módosítaná direktben a KÉ
-- Ha lehet költeni KÉ-re HM-et, akkor a [Gyors kezdeményezés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély felesleges.
+- Ha lehet költeni KÉ-re HM-et, akkor a [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély felesleges.
 
 **Képlet-1**
 
@@ -133,7 +133,7 @@ Választott megoldás: `4.`
 - Megoldás-1: HM értékhez kötni?
 - Megoldás-2: Gyorsaság értékhez kötni?
 - Megoldás-3: Ne legyen követelmény egyáltalán? Ez eléggé leegyszerűsíti a dolgot. Mondjuk alacsony szinten gond, ha felveszi mind a 3 fokot...? Lehet, hogy nem - ő dönt, hogy mire költi a KP erőforrásait.
-- Megoldás-4: ugyanazok a Tulajdonság követelmények, mint a [Gyors kezdeményezésnél](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md).
+- Megoldás-4: ugyanazok a Tulajdonság követelmények, mint a [Gyors kezdeményezésnél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md).
 
 <br />
 

@@ -41,7 +41,7 @@ Kérdés:
 ---
 
 
-Eddig feldolgozott, osztályozott fortélyok: [Márk, Bálint értékelései](https://github.com/kaktusztea/km100/tree/master/work/fortelyok_tap_kategorizalas/)
+Eddig feldolgozott, osztályozott fortélyok: [Márk, Bálint értékelései](https://github.com/kaktusztea/szilankrpg/tree/master/work/fortelyok_tap_kategorizalas/)
 
 ## Alapelvek fortélyok kidolgozásához
 

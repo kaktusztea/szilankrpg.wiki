@@ -7,7 +7,7 @@
 ## Megoldási modellek
 
 - ✅ `MODELL-A`: Képzettségek + Szabad fortélyok
-  - Ezt választottuk, mert jó elegy a dobás és a [Szerepjátékos módosító](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md#-szerepj%C3%A1t%C3%A9kos-m%C3%B3dos%C3%ADt%C3%B3) együttes kombinációjával
+  - Ezt választottuk, mert jó elegy a dobás és a [Szerepjátékos módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md#-szerepj%C3%A1t%C3%A9kos-m%C3%B3dos%C3%ADt%C3%B3) együttes kombinációjával
   - Jó, mert jól hangolhatóak a szociális képzettségek a Szabad Fortélyokkal
   - Rossz, mert mégis csak kockadobás szerepjáték helyett
 - ❌ `MODELL-B`: Nincsenek szociális ismeretek, minden szerepjáték
@@ -19,7 +19,7 @@
 
 Lesznek Befolyásolás, Emberismeret és őket kiterjesztő Szabad Fortélyok.
 
-[Szerepjátékos módosító](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md#-szerepj%C3%A1t%C3%A9kos-m%C3%B3dos%C3%ADt%C3%B3) használatával a szerepjáték-komponens is kiemelhető.
+[Szerepjátékos módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md#-szerepj%C3%A1t%C3%A9kos-m%C3%B3dos%C3%ADt%C3%B3) használatával a szerepjáték-komponens is kiemelhető.
 
 <br />
 

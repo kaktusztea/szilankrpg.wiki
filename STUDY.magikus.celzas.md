@@ -6,7 +6,7 @@ A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
 Lásd: Elemi mágia - Formulák - Őselem idézése
 (lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba)
 
-## [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
+## [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
 
 Ez a fortély milyen tápot ad egyáltalán? A gyorsabb lövedéket eddig is el lehetett lőni: magasabb Komplexitás igénnyel
 

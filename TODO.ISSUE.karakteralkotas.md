@@ -24,7 +24,7 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 ---
 ## Mágiaellenállás
 
-→ [Link](https://github.com/kaktusztea/km100/blob/master/md/017_03_magiaellenallas.md)
+→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/017_03_magiaellenallas.md)
 
 Beírni, ha kész.
 
@@ -35,7 +35,7 @@ Beírni, ha kész.
 
 Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 
-→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/km100/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
+→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
 
 <br />
 

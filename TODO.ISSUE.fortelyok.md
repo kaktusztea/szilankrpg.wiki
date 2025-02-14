@@ -10,7 +10,7 @@ Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedte
 <br />
 
 ---
-## [Éneklés](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
+## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
 
 Befolyásolást is terjessze ki? (énekkel elbájolni)
 
@@ -42,7 +42,7 @@ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 <br />
 
 ---
-## [Harci láz](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_laz.md)
+## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára.
 

@@ -1,7 +1,7 @@
 # Slan
 
 → [Slan ADR](ADR.slan) az alternatív ötletek gyűjtőhelye\
-→ [Éles anyag Slan főfejezet](https://github.com/kaktusztea/km100/blob/master/md/110_slan.md)
+→ [Éles anyag Slan főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/110_slan.md)
 
 ## Slan fegyverek
 
@@ -25,7 +25,7 @@ Primer képzettség, csak `1.szinten` vehető fel
 
 - **Hatodik érzék-szerű hatása van**: mikor meglepetés szitu van a Slan alkalmazó ellen, ugyanúgy dob Észlelés ellenpróbát ÉS pluszban dobhat egy ugyanolyan ellenpróbát a Slan Tradícióval IS. Ha bármelyik sikerül, megvan a próba.
 - fel kell venni a Pszi alkalmazás képzettséget is hogy a Diszíciplínákat használhassuk
-- [Harcos elme](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harcos_elme.md) - `4.fok` követelmény: `12.szint`
+- [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) - `4.fok` követelmény: `12.szint`
 
 ---
 ## Slan Chi-harc
@@ -128,11 +128,11 @@ Plusz mint a MODELL-A esetében a Slan Tradíció mint extra harcmodor működne
 
 Ezek nem technikák!
 
-#### ⭕[Élő fegyver](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/elo_fegyver.md)
+#### ⭕[Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)
 
 Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc puszta kézzel” fejezetét! Így a Puszta kéz harcértékei: `KÉ:0`, `TÉ:0`, `VÉ:0` lesz.
 
-#### [Sárkány ököl](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.slan/sarkany_okol.md)
+#### [Sárkány ököl](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/sarkany_okol.md)
 
 Puszta kéz negatív harcértékeinek csökkenése.
 

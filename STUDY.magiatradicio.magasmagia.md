@@ -1,4 +1,4 @@
-Ide migrálni a **07 Mágia main** ([odt](https://github.com/kaktusztea/km100/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true), [pdf](https://github.com/kaktusztea/km100/blob/master/archive/pdf/km100_07_magia__main.pdf?raw=true)) doksit.
+Ide migrálni a **07 Mágia main** ([odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.7.odt?raw=true), [pdf](https://github.com/kaktusztea/szilankrpg/blob/master/archive/pdf/km100_07_magia__main.pdf?raw=true)) doksit.
 
 ---
 ## Magasmágia hagyományok
@@ -13,7 +13,7 @@ Miben térjenek el?
 ---
 ## Magasmágia arkánumok
 - (([Metamágia](STUDY.magia.metamagia)))
-- [Elemi mágia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md)
+- [Elemi mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md)
 - Természetes anyagok mágiája
   - Ideamágia
 - Asztrálmágia
@@ -32,7 +32,7 @@ Miben térjenek el?
 - Külső síkok lényeinek idézése
   - Demonológia
   - Dzsinnek
-  - [Szeráfok, szerafisták](https://github.com/kaktusztea/km100/wiki/RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
+  - [Szeráfok, szerafisták](https://github.com/kaktusztea/szilankrpg/wiki/RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
   - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
     - nagyon nehéz
 - Sors Érzékelés

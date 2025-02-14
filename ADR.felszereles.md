@@ -1,6 +1,6 @@
 ## Felszerelés
 
-[Éles anyag](https://github.com/kaktusztea/km100/blob/master/md/012_kalandozok_elotortenet_szemelyiseg_felszereles.md#felszerel%C3%A9s)
+[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/012_kalandozok_elotortenet_szemelyiseg_felszereles.md#felszerel%C3%A9s)
 
 ---
 🟢 Bálint: legyen egyszerű

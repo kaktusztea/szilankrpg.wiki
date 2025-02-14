@@ -6,9 +6,9 @@ Hogyan modellezzük, hogy ha extra sebzést akar a karakter bevinni úgy, hogy �
 ---
 ## Megoldási modellek
 
-- ✅MODELL-A: [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) ad bónuszt [Területre/Pontra Támadás](https://github.com/kaktusztea/km100/blob/master/md/065_03_altalanos_manoverek.md#ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s) manőver használata során
+- ✅MODELL-A: [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) ad bónuszt [Területre/Pontra Támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_altalanos_manoverek.md#ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s) manőver használata során
   - Ezt választottuk, mert 
-  - Megjegyzés: már van [Támadás erőből](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/tamadas_erobol.md) fortély, amit lehet használni  `TÉ → SP` átváltásra
+  - Megjegyzés: már van [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md) fortély, amit lehet használni  `TÉ → SP` átváltásra
 - ❌MODELL-B: Harci taktika legyen: Sebző Taktika, `+1 SP → -3 TÉ`
 
 <br />
@@ -18,7 +18,7 @@ Hogyan modellezzük, hogy ha extra sebzést akar a karakter bevinni úgy, hogy �
 
 ### ⚜️`MODELL-A`: Harci anatómia ad bónuszt
 
-Ha van [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély, az ad bónuszt sikeres [Területre/Pontra Támadás](https://github.com/kaktusztea/km100/blob/master/md/065_03_altalanos_manoverek.md#ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s) Manőver, vagy [Orvtámadás](https://github.com/kaktusztea/km100/blob/master/md/064_02_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) esetén `SP:+2` (csak vértmentes ponton).
+Ha van [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély, az ad bónuszt sikeres [Területre/Pontra Támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_altalanos_manoverek.md#ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s) Manőver, vagy [Orvtámadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) esetén `SP:+2` (csak vértmentes ponton).
 
 `SP:+2 / fok`
 
@@ -39,9 +39,9 @@ A hatékony támadás helyett mindent feláldozol a minél nagyobb sebzés okoz�
 +1 SP → -3 TÉ
 ```
 
-A [Harci anatómia](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély fokai a fenti TÉ büntetés mértékét csökkentik.
+A [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély fokai a fenti TÉ büntetés mértékét csökkentik.
 
-A plusz `SP` értéke legfeljebb az [Élettan](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.altalanos/elettan.md) képzettség szintjével megegyező lehet.
+A plusz `SP` értéke legfeljebb az [Élettan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/elettan.md) képzettség szintjével megegyező lehet.
 
 Ez a taktika kizárólag a **Kezdeményező taktikával** kombinálható, mással nem.
 

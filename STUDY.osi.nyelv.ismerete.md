@@ -63,8 +63,8 @@ Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkr
 **Leírás**: xyz
 
 Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Tradíció megléte. Például:
-- [Amund tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_01_amund_tradicio.md)
-- [Dzsenn tradíció](https://github.com/kaktusztea/km100/blob/master/md/053_02_dzsenn_tradicio.md)
+- [Amund tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_01_amund_tradicio.md)
+- [Dzsenn tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)
 
 <br />
 
@@ -100,4 +100,4 @@ Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Tradíció megléte.
 ---
 
 
-*Megjegyzés a kidolgozáshoz: [Összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok). Bizonyos képzettségek "besegíthetnek" az adott képzettségbe, ezt nevezzük Összhangnak. Amennyiben ilyen előfordul az adott képzettségnél, akkor a "Próbák" bekezdés fölé illesszünk be egy "Összhangok" bekezdést.*
+*Megjegyzés a kidolgozáshoz: [Összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok). Bizonyos képzettségek "besegíthetnek" az adott képzettségbe, ezt nevezzük Összhangnak. Amennyiben ilyen előfordul az adott képzettségnél, akkor a "Próbák" bekezdés fölé illesszünk be egy "Összhangok" bekezdést.*

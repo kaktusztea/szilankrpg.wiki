@@ -49,7 +49,7 @@ Kapcsolódik: [Fortélyok táp kategóriái](ADR.fortelyok.tap.kategoriai)
 
 ### Képzettség template
 
-[Lásd itt](https://github.com/kaktusztea/km100/blob/master/md/template/kepzettseg_template.md)
+[Lásd itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md)
 
 ---
 ## MODELL-B

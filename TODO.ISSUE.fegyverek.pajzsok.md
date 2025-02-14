@@ -1,6 +1,6 @@
 # TODO
 
-### [Fegyverek főoldal](https://github.com/kaktusztea/km100/blob/master/md/068_00_fegyverek.md)
+### [Fegyverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
 ---
 ## Tőrkard:
@@ -59,7 +59,7 @@ Pengehosszok
 <br />
 
 ---
-### [Meneth](https://github.com/kaktusztea/km100/blob/master/md/068_03_kardvivo_fegyverek.md)
+### [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
 
 Milyen speciális tulajdonságot adjon?
 
@@ -119,7 +119,7 @@ Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 ---
 ## Hárítófegyverek
 
-Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
 
 - Alkarvédő
   - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)

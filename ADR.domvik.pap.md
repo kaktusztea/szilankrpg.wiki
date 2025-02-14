@@ -4,7 +4,7 @@ Végül merítettünk a MODELL-B-ből pár ötletet, de aztán Domvik arcainak m
 
 ### MODELL-A ✅
 
-[Domvik pap varázslatai](https://github.com/kaktusztea/km100/blob/master/md/103_papi.varazslatok.md#domvik-pap-var%C3%A1zslatai)
+[Domvik pap varázslatai](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_papi.varazslatok.md#domvik-pap-var%C3%A1zslatai)
 
 ---
 ### MODELL-B ❌

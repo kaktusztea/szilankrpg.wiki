@@ -3,7 +3,7 @@
 ---
 ## CÉ számítása: Önuralom / Erő beszámítása
 
-[CÉ fejezet](https://github.com/kaktusztea/km100/blob/master/md/071_tavharc_ce.md#c%C3%A9lz%C3%B3-%C3%A9rt%C3%A9k-sz%C3%A1m%C3%ADt%C3%A1sa)
+[CÉ fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9lz%C3%B3-%C3%A9rt%C3%A9k-sz%C3%A1m%C3%ADt%C3%A1sa)
 
 Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban.Mi legyen?
 
@@ -57,9 +57,9 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 <br />
 
 ---
-## [Szorzó Méret](https://github.com/kaktusztea/km100/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
+## [Szorzó Méret](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
 
-[Plusz tárgyak/objektumok](https://github.com/kaktusztea/km100/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
+[Plusz tárgyak/objektumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
 
 <br />
 

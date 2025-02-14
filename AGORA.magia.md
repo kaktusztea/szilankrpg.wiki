@@ -20,7 +20,7 @@ Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafej
 
 
 ---
-## [Arkánumok](https://github.com/kaktusztea/km100/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/km100/blob/master/md/050_tradiciok.md)
+## [Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/050_tradiciok.md)
 
 Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 
@@ -59,7 +59,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 <br />
 
 ---
-## ⚜️ [Varázskeret](https://github.com/kaktusztea/km100/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
+## ⚜️ [Varázskeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
 
 ### 🔆 1. megbeszélés
 

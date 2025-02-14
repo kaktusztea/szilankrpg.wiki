@@ -1,6 +1,6 @@
 # Slan ADR
 
-[Éles anyag Slan főfejezet](https://github.com/kaktusztea/km100/blob/master/md/110_slan.md)
+[Éles anyag Slan főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/110_slan.md)
 
 ## Mi a Slan?
 - Mi a Slan a M* világán? Mit értünk alatta?
@@ -83,7 +83,7 @@ Mennyivel?
 
 ### Spéci Manőverek: felvehető slan fortélyok
 
-Lásd [Slan fortélyok](https://github.com/kaktusztea/km100/blob/master/md/046_slan_fortelyok.md) éles fejezet.
+Lásd [Slan fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/046_slan_fortelyok.md) éles fejezet.
 
 Ezen fortélyok használata maga a Chi harc fogalma.
 
@@ -115,7 +115,7 @@ Harcművész Aura képessége: a mágikus fegyver mágikus-sebzését le lehet f
 
 ### Manőver unlock
 
-https://github.com/kaktusztea/km100/wiki/TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock
+https://github.com/kaktusztea/szilankrpg/wiki/TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock
 
 CSAK harcművészek a Slan Tradíció által.
 
@@ -131,7 +131,7 @@ Két fő irány a jellemző
 - Harcművész/Kardművész - kardvívás és közelharc-ot is tanulnak általában, mást nem (??)
 
 `2.` Pszí irány: jógi/szerzetes irány
-- lásd [diszciplínák](https://github.com/kaktusztea/km100/wiki/STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
+- lásd [diszciplínák](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
 - ezek mind a **Slan Tradíció** képzettség alá tartoznak
 - kell hozzá a **Pszi-használat** képzettség
 - `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél

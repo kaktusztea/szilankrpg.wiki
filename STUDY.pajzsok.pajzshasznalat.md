@@ -1,6 +1,6 @@
 ## Pajzsok, Pajzshasználat
 
-- [Pajzshasználat fortély](https://github.com/kaktusztea/km100/blob/master/md/fortelyok.harci/pajzshasznalat.md)
+- [Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)
 
 |**Pajzs**|**SP**|**Átütés**|**Pengehossz**|**KÉ**|**TÉ**|**VÉ**|**Sebesség**|**Speciális**|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|

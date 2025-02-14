@@ -4,7 +4,7 @@ Az alábbi eszközök felügyelik, biztosítják a dokumentáció jó állapotá
 
 Obsidian editor Dataview, ami ellenőrzi, hogy vannak -e gazdátlan, nem linkelt oldalak.
 
-https://github.com/kaktusztea/km100/blob/master/md/views/note_health.md
+https://github.com/kaktusztea/szilankrpg/blob/master/md/views/note_health.md
 
 <br />
 
@@ -14,8 +14,8 @@ Jelenleg megtalálja, de filterezni a találatokat. Nyitottam bug ticketet: [lin
 
 Ezt egy Github Workflow Action ellenőrzi minden `git push` alkalmával: az `md` könyvtár összes ".md" állományát vizsgálja át a [Linkspector](https://github.com/UmbrellaDocs/linkspector) nevű Github project segítségével. Az anchor linkeket is ellenőrzi.
 
-- Action: https://github.com/kaktusztea/km100/actions/workflows/linkspector.yml
-- Config: https://github.com/kaktusztea/km100/blob/master/.linkspector.yml
+- Action: https://github.com/kaktusztea/szilankrpg/actions/workflows/linkspector.yml
+- Config: https://github.com/kaktusztea/szilankrpg/blob/master/.linkspector.yml
 
 km100.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue ticketet](https://github.com/UmbrellaDocs/linkspector/issues/68).
 

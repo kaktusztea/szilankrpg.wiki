@@ -7,7 +7,7 @@ Kidolgozni őket.
 <br />
 
 ---
-## [Lopakodás/rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
+## [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
 - Biztos tudás (TODO)
 - Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
@@ -57,7 +57,7 @@ Kidolgozni őket.
 <br />
 
 ---
-## [Képzettség összhangok](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
+## [Képzettség összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
 
 Meghagyjuk, vagy a Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet?
 
@@ -93,7 +93,7 @@ Számítson, ha biztos tudásból van meg?
 ---
 ## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
 
-[Link](https://github.com/kaktusztea/km100/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
+[Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
 
 <br />
 
