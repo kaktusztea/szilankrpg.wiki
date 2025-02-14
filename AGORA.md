@@ -11,6 +11,16 @@
 
 <br />
 
+---
+## [ADR: FP (Fáradtság Pont)](https://github.com/kaktusztea/szilankrpg/wiki/ADR.FP)
+
+🟣Freevo bevállalta 🙁 
+
+[Éles anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md)
+
+<br />
+
+---
 ## Kooperáció fejezet
 
 [ADR.kooperacio](ADR.kooperacio)
