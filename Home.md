@@ -1,4 +1,4 @@
-# Szilánk RPG work
+# Szilánk RPG fejlesztő portál
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
