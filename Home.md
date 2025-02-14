@@ -1,4 +1,4 @@
-# km100 work
+# Szilánk RPG work
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
@@ -114,7 +114,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
-- [km100 elnevezése](ADR.km100.elnevezese)
 - [Kooperáció](ADR.kooperacio)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)

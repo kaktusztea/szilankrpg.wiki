@@ -4,7 +4,7 @@ A fejlesztéshez szükség van munka-sémákra, fogalmazás- és felépítésbel
 
 ---
 
-## A km100 filozófiájának sarokkövei
+## A Szilánk filozófiájának sarokkövei
 
 Nagyfokú realitás, a lehető legtöbb számolást igénylő részlet karakteralkotási időbe való tolásával. "Másodhegedűs" szerep, azaz a mesélő "keze alá dolgozó", görülékeny rendszer. Az első mindig a misztikus, kalandos történet hangulata és annak karakterei - a rendszer csak "aláteszi" a kereteket.
 

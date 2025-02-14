@@ -86,7 +86,7 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 <br />
 
 ---
-## km100 célzás szorzó
+## Célzás szorzó
 
 - Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
 - Így elkerülhető a negatív átfordulás.

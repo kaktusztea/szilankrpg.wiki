@@ -17,7 +17,7 @@ Ezt egy Github Workflow Action ellenőrzi minden `git push` alkalmával: az `md`
 - Action: https://github.com/kaktusztea/szilankrpg/actions/workflows/linkspector.yml
 - Config: https://github.com/kaktusztea/szilankrpg/blob/master/.linkspector.yml
 
-km100.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue ticketet](https://github.com/UmbrellaDocs/linkspector/issues/68).
+szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue ticketet](https://github.com/UmbrellaDocs/linkspector/issues/68).
 
 
 <br />

@@ -1,4 +1,4 @@
-Az alábbi projekteket tervezzük km100-hoz:
+Az alábbi projekteket tervezzük a Szilánk RPG-hez:
 
 - karakteralkotó (pyscript)
 - vértgenerátor (pyscript)
