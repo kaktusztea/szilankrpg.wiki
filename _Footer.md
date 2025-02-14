@@ -1,1 +1,1 @@
-[km100 szabályrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md)&nbsp;&nbsp;&nbsp;⚜️&nbsp;&nbsp;&nbsp;[Fejlesztő portál](https://github.com/kaktusztea/szilankrpg/wiki)
+[Szilánk RPG szabályrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md)&nbsp;&nbsp;&nbsp;⚜️&nbsp;&nbsp;&nbsp;[Fejlesztő portál](https://github.com/kaktusztea/szilankrpg/wiki)
