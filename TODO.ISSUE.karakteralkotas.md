@@ -24,7 +24,7 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 ---
 ## Mágiaellenállás
 
-→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/017_03_magiaellenallas.md)
+→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/017_04_magiaellenallas.md)
 
 Beírni, ha kész.
 
