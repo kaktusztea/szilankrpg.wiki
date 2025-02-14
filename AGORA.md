@@ -16,7 +16,7 @@
 
 🟣Freevo bevállalta 🙂 
 
-[Éles anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md)
+[Éles anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) - inputnak
 
 <br />
 
