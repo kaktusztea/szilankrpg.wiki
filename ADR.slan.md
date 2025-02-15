@@ -9,7 +9,7 @@
 - Átolvasni: [STUDY: Slan](STUDY.slan)
 - Először is tisztázni:
   - a M* féle Slant akarjuk megvalósítani?
-  - Akarunk a Slan-féle szabály kötöttségeket is? (pl. 1 harcmodor használat csak)
+  - Akarjuk -e a lore szerinti Slan szabály-kötöttségeket is vagy nem? (pl. 1 harcmodor használat csak)
 - Mi a Slan a M* világán? Mit értünk alatta?
 - Ha valaki ilyet tanul az mit jelent?
   - Előtörténet megkötések vannak?
