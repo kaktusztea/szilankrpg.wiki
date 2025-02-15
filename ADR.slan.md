@@ -11,6 +11,7 @@
   - a M* féle Slant akarjuk megvalósítani?
   - Akarjuk -e a lore szerinti Slan szabály-kötöttségeket is vagy nem? (pl. 1 harcmodor használat csak)
 - Mi a Slan a M* világán? Mit értünk alatta?
+  - Kezdeti 2 Tradíció modell ötletet [lásd lenn](#slan-trad%C3%ADci%C3%B3)
 - Ha valaki ilyet tanul az mit jelent?
   - Előtörténet megkötések vannak?
   - Szabály megkötések vannak? (ezzel óvatosan)
