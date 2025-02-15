@@ -58,7 +58,7 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 <br />
 
 ---
-## FP alkalmazás példa - aktualizálni
+## FP alkalmazás példák
 
 [link](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md#-p%C3%A9lda-fp-alkalmaz%C3%A1s%C3%A1ra)
 
