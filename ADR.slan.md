@@ -2,15 +2,21 @@
 
 [Éles anyag Slan főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/110_slan.md)
 
+[STUDY: SLAN](STUDY.slan)❗
+
 ## Mi a Slan?
+
+- Először is tisztázni:
+  - a M* féle Slant akarjuk megvalósítani?
+  - Akarunk a Slan-féle szabály kötöttségeket is? (pl. 1 harcmodor használat csak)
 - Mi a Slan a M* világán? Mit értünk alatta?
 - Ha valaki ilyet tanul az mit jelent?
   - Előtörténet megkötések vannak?
   - Szabály megkötések vannak? (ezzel óvatosan)
 - Hány irányzata van?
 - Harci hatása legyen? Ha igen, mi?
-- Slan diszciplínák
-  - legyenek csoportosítva? (Testkontroll, Wuxia, stb)
+- [Slan diszciplínák](STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
+  - legyenek csoportosítva, mint a fenti linken? (Testkontroll, Wuxia, stb)
   - mire vonatkozzanak?
   - harcon kívüli dolgok legyenek?
   - harcon belüli dolgok legyenek?
