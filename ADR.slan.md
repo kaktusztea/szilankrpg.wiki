@@ -2,10 +2,11 @@
 
 [Éles anyag Slan főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/110_slan.md)
 
-[STUDY: SLAN](STUDY.slan)❗
+[STUDY: SLAN](STUDY.slan)
 
 ## Mi a Slan?
 
+- Átolvasni: [STUDY: Slan](STUDY.slan)
 - Először is tisztázni:
   - a M* féle Slant akarjuk megvalósítani?
   - Akarunk a Slan-féle szabály kötöttségeket is? (pl. 1 harcmodor használat csak)
