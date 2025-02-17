@@ -11,7 +11,7 @@ https://drive.google.com/file/d/1aMYKImjTJYW9fgu_xzeuagBDxsI59eFM/view?usp=shari
 <br />
 
 ---
-### Ailtas vélemény
+### Bálint vélemény
 
 Játékos központú, DE a játékosnak a karakter értékeinek megfelelően kell játszania. Ha alacsony az Intelligenciája, akkor butaságokat csinál, ha vakmerő, akkor nem gyanakszik mindenhol csapdára, stb. Lásd Kelin a Syle, aki meggondolatlanul, azonnal reagál szinte mindig.
 
