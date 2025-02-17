@@ -7,14 +7,6 @@
 <br />
 
 ---
-## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
-
-Új szituáció: magasságba felugrani\
-Ugyanúgy négyzezes nehézség a távolsággal (méter).
-
-<br />
-
----
 ## FP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#fp-alkalmaz%C3%A1s-p%C3%A9lda---aktualiz%C3%A1lni)
