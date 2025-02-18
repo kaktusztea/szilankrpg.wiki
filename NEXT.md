@@ -7,6 +7,20 @@
 <br />
 
 ---
+## re-tag new commits
+
+Minden elveszett tag-re
+
+<br />
+
+---
+## Képzettségpróba: kombinált itt is?
+
+Mint a Tulajdonságpróbánál
+
+<br />
+
+---
 ## FP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#fp-alkalmaz%C3%A1s-p%C3%A9ld%C3%A1k)
