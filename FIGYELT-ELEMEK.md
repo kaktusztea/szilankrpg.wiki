@@ -14,6 +14,8 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 
 [ADR: HM](https://github.com/kaktusztea/szilankrpg/wiki/ADR.HM)
 
+Figyelni, hogy az aktuális modell jól működik -e.
+
 <br />
 
 ---
