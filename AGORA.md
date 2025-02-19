@@ -12,7 +12,7 @@
 <br />
 
 ---
-## ADR: FP (Fáradtság Pont dokumentálása
+## ADR: FP (Fáradtság Pont) dokumentálása
 
 🟣Freevo bevállalta 🙂
 
