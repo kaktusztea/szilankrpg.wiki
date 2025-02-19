@@ -22,6 +22,11 @@
 <br />
 
 ---
+## Képzettségpróba - kombinált próba
+
+Itt is legyen kombinált próba, [mint a Tulajdonságpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_02_tulajdonsagproba.md#kombin%C3%A1lt-pr%C3%B3b%C3%A1k), vagy az már túl bonyolult?
+
+---
 ## Kooperáció fejezet
 
 [ADR.kooperacio](ADR.kooperacio)
