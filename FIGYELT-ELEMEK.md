@@ -10,10 +10,19 @@ Ide kerülnek azok a tesztelendő változtatások, amelyek működését külön
 A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kifejtett, vonatkozó szekcióra.
 
 ---
+## HM számítása
+
+[ADR: HM](https://github.com/kaktusztea/szilankrpg/wiki/ADR.HM)
+
+<br />
+
+---
 
 ## Harcrendszer
 
 [VÉ csökkentés modellek közül melyik működik jól?](ADR.ve.csokkentes)
+
+<br />
 
 ---
 ## Statisztikák
