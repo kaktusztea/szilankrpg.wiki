@@ -9,7 +9,11 @@
 ---
 ## re-tag new commits
 
-Minden elveszett tag-re
+Minden elveszett tag-re.
+
+Use GitPython pip package
+- [docs](https://gitpython.readthedocs.io/en/stable/)
+- [Github page](https://github.com/gitpython-developers/GitPython)
 
 <br />
 
