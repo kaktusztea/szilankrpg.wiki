@@ -229,6 +229,8 @@ VÉ csökkentés/kör: 5  (csak)
   + 1 túlerő személyenként (max: +5)
 ```
 
+⭕TODO: a VÉ itt is visszaáll minden kör elején vagy nem...?
+
 <br />
 
 ---
