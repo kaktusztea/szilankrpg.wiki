@@ -9,11 +9,8 @@
 ---
 ## re-tag new commits
 
-Minden elveszett tag-re.
-
-Use GitPython pip package
-- [docs](https://gitpython.readthedocs.io/en/stable/)
-- [Github page](https://github.com/gitpython-developers/GitPython)
+- Minden detached tag-et áttenni a master branch-en levő azonos commitra
+- [retag_szilank.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/retag_szilank.py)
 
 <br />
 
