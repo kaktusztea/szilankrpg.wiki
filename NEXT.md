@@ -7,6 +7,13 @@
 <br />
 
 ---
+## [Alakzatharc ADR](ADR.alakzatharc) hozzáigazítása [Kooperáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md) fejezehez
+
+TODO
+
+<br />
+
+---
 ## re-tag new commits
 
 - Minden detached tag-et áttenni a master branch-en levő azonos commitra
