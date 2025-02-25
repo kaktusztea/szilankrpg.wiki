@@ -24,7 +24,7 @@
 ---
 ## [Kooperáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md)
 
-Csoportos fizikai próbatétel esetén: [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély könnyítsen valahogy??
+[Csoportos fizikai próbatétel](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) esetén a [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély könnyítsen valahogy??
 
 <br />
 
