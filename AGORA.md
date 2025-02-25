@@ -22,22 +22,6 @@
 <br />
 
 ---
-## Képzettségpróba - kombinált próba
-
-Itt is legyen kombinált próba, [mint a Tulajdonságpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_02_tulajdonsagproba.md#kombin%C3%A1lt-pr%C3%B3b%C3%A1k), vagy az már túl bonyolult?
-
-<br />
-
----
-## Kooperáció fejezet
-
-[ADR.kooperacio](ADR.kooperacio)
-
-Majdnem kész, egy dolog kérdéses még.
-
-<br />
-
----
 ## Harckeret képlet
 
 [ADR: Harckeret](ADR.harckeret): `MODELL-D` lett választva jelenleg.
@@ -56,22 +40,6 @@ Majdnem kész, egy dolog kérdéses még.
 [ADR: Alakzatharc](ADR.alakzatharc)
 
 Majdnem kész, pár dolog kérdéses még.
-
-<br />
-
----
-## [Mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md) fortély
-
-Kidolgozni a hiányzó részeket.
-
-<br />
-
----
-## Szabad Fortélyok
-
-Lehet, hogy túl sok a `TSz x fok` ingyen.
-
-Lehet, hogy a fele is elég...? De lehet, hogy mégis jó így..
 
 <br />
 
