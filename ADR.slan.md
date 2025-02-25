@@ -25,6 +25,22 @@
 
 
 ---
+### Slan tradíció
+
+Két fő irány a jellemző
+
+`1.` Manőveres irány: harcosabb jellegű karakter
+- Harci manőverek: mind fortélyok (Slan tradíció követelmény). Ezek is beszámítanak a HM számításba! Így már lehet, hogy nem lesz annyira lemaradva a Harcművész HM-ben.
+  - harcművész fortély-manőverek követelménye: Slan Tradíció egy-egy szintje
+- Harcművész/Kardművész - kardvívás és közelharc-ot is tanulnak általában, mást nem (??)
+
+`2.` Pszí irány: jógi/szerzetes irány
+- lásd [diszciplínák](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
+- ezek mind a **Slan Tradíció** képzettség alá tartoznak
+- kell hozzá a **Pszi-használat** képzettség
+- `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél
+
+---
 ## Inputs
 
 1. [Magyar Gergely cikkét](https://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/kasztok/j%C3%A1tszhat%C3%B3-kasztok/harcm%C5%B1v%C3%A9sz-slan-f%C5%91kaszt/harcm%C5%B1v%C3%A9sz/slan-r273/) átnézni. Ha kész a rendszer megkeresni e-mailben, hogy hajlandó-e adaptálni az ő írását. Ad-e engedélyt, stb.
@@ -35,8 +51,25 @@
 - Sárkány tánca a HM bónuszokat (4.fok)
 - Sárkány ébredése a mágikus sebzést (5.fok)
 
+
 ---
 ## MODELL-A
+
+3 fő sztereotípia
+- Shaolin pap  (harcművész)
+- Szamuráj     (kardművész)
+- Ninja == Fejvadász  (megtartsuk -e?)
+
+
+### Slan fortélyok
+
+1. harci szitukra, helyzetekre specializált Slan fortélyok
+2. kiegészítő fortélyok
+
+
+
+---
+## MODELL-B
 
 A Slan Tradíció képzettség adja - szintekre szétszórva - az egyes különleges Slan diszciplínákat
 
@@ -129,17 +162,3 @@ CSAK harcművészek a Slan Tradíció által.
 
 <br />
 
-### Slan tradíció
-
-Két fő irány a jellemző
-
-`1.` Manőveres irány: harcosabb jellegű karakter
-- Harci manőverek: mind fortélyok (Slan tradíció követelmény). Ezek is beszámítanak a HM számításba! Így már lehet, hogy nem lesz annyira lemaradva a Harcművész HM-ben.
-  - harcművész fortély-manőverek követelménye: Slan Tradíció egy-egy szintje
-- Harcművész/Kardművész - kardvívás és közelharc-ot is tanulnak általában, mást nem (??)
-
-`2.` Pszí irány: jógi/szerzetes irány
-- lásd [diszciplínák](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
-- ezek mind a **Slan Tradíció** képzettség alá tartoznak
-- kell hozzá a **Pszi-használat** képzettség
-- `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél
