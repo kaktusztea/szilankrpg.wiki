@@ -115,7 +115,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
-- [Kooperáció](ADR.kooperacio)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [Slan](ADR.slan)
@@ -135,6 +134,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
+- [Kooperáció](ADR.kooperacio)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [NJK Manőver Pont](ADR.njk.manover.pont)
 - [Nyelvismeret](ADR.nyelvismeret)
