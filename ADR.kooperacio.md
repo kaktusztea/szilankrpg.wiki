@@ -51,7 +51,7 @@ Minden társ `-1` büntetést ad a dobáshoz, amennyiben megfelel a lenti követ
 ⚡ Példa: legképzetlenebb személy `Képzettség-szint + Tulajdonság` értéke: `4`\
 Ilyenkor a `5, 6` és `7` értékkel bíró emberek beszámítanak fejenként `-1` büntetés pontnak. Legfeljebb `-3` büntetés pont érthető így el összesen, tehát a csoport `4-3 = 1` értékre dob `k10` kockával legrosszabb esetben.
 
-⭕TODO: [Koordinátor](fortelyok.altalanos/koordinator.md) fortély könnyítsen valahogy??
+⭕TODO: [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély könnyítsen valahogy??
 
 <br />
 
