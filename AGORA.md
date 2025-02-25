@@ -22,6 +22,11 @@
 <br />
 
 ---
+## [Kooperáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md)
+
+Csoportos fizikai próbatétel esetén: **Koordinátor** fortély könnyítsen valahogy??
+
+---
 ## Harckeret képlet
 
 [ADR: Harckeret](ADR.harckeret): `MODELL-D` lett választva jelenleg.
