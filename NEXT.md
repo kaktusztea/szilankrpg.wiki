@@ -14,6 +14,13 @@ TODO
 <br />
 
 ---
+##  [Alakzatharc ADR](ADR.alakzatharc) átvezetése éles doksiba
+
+TODO
+
+<br />
+
+---
 ## re-tag new commits
 
 - Minden detached tag-et áttenni a master branch-en levő azonos commitra
