@@ -18,45 +18,52 @@ Mindhárom esetet egyedileg kezeljük.
 <br />
 
 ---
-### ⚜️ 1. Csoportos próbatétel ("Ne csesszük el")
+### ⚜️ 1. Csoportos fizikai próbatétel
+
+Ez a "Ne csesszük el" típusú próba. ⚡ Példa: csoportos Lopakodás.
 
 ```
 Ki dob?
  MIN( képzettség + Tulajdonság )
 ```
 
-⭕ Ez inkább CSAK fizikai képzettségeknél jó? ⭕
 
 Ebben az esetben a “leggyengébb láncszem” határozza meg a próbadobást, azaz aki a csapatban legképzetlenebb. A legalacsonyabb `képzettség szint + Tulajdonság` értékű karakter dobja a próbát. Ha ront, az az egész csapatra negatív hatással van.
 
-⚡ Példa: csoportos Lopakodás.
+#### Segítők büntetései
 
-### ⭕ MODELL-A (Dávid)
+```
+-1 büntetés / személy
 
-A legalacsonyabb értékekkel (Képzettség szint + Tulajdonság) rendelkező dobjon.
+Max -3 büntetés
+```
 
-### ⭕ MODELL-B (Bálint)
+Minden segítő `-1` büntetést ad a dobáshoz, amennyiben megfelel a követelményeknek. Legfeljebb `-3` büntetés érhető így el.
 
-A legalacsonyabb `Képzettség szint + Tulajdonság` értékekkel rendelkező dobjon **összetett próbát**:
+#### Segítő követelménye
 
-- `1.dobás`: `X` nehézség
-- `2-3-4 dobás`: `X-1` Nehézség
-  - hogy hányszor kell pluszban dobni 1-el alacsonyabb Nehézségre, az arányos azzal, hogy mennyire sokan vannak a csoportban.
-  - NEM 1:1 növekedés, hanem 3 főnél: +1 dobás, 6 főnél: +2, ...
+```
+(Képzettség-szint + Tulajdonság)
+  értéke max 3 pont távolságra van
+  a dobó személy értékétől
+```
+
+⚡ Példa: legképzetlenebb személy `Képzettség-szint + Tulajdonság` értéke: `4`\
+Ilyenkor a `5, 6` és `7` értékkel bíró emberek beszámítanak fejenként `-1` büntetés pontnak. Legfeljebb `-3` büntetés pont érthető így el összesen, tehát a csoport `4-3 = 1` értékre dob `k10` kockával legrosszabb esetben.
+
+⭕TODO: **Koordinátor** fortély könnyítsen valahogy??
 
 <br />
 
 ---
-### ⚜️ 2. Kooperáció azonos ismereten belül
+### ⚜️ 2. Csoportos szellemi próbatétel
 
 ```
 Ki dob?
  MAX( Képzettség-szint + Tulajdonság )
 ```
 
-⭕ Ez inkább CSAK szellemi képzettségeknél jó? ⭕
-
-"Összedugjuk a fejünket", hogy sikerüljön egy probléma megoldása. Ebben az esetben mindenki ugyanahhoz - a próbában érintett - képzettséghez ért és a csapat tagjai a közös tudás előnyeit hasznosítják. A csapatból az dob, akinek legnagyobb a `Képzettség szint + Tulajdonság` értéke és ehhez jönnek a segítők bónuszai.
+"Összedugjuk a fejünket", hogy sikerüljön egy szellemi probléma megoldása. Ebben az esetben mindenki ugyanahhoz - a próbában érintett - képzettséghez ért és a csapat tagjai a közös tudás előnyeit hasznosítják. A csapatból az dob, akinek legnagyobb a `Képzettség szint + Tulajdonság` értéke és ehhez jönnek a segítők bónuszai.
 
 #### Segítők bónuszai
 
@@ -81,7 +88,7 @@ Ilyenkor a `8, 7` és `6` értékkel bíró emberek beszámítanak fejenként `+
 
 A fent említett `+3` limit növelhető a **Koordinátor** fortéllyal.
 
-#### Koordinátor - új fortély
+#### Koordinátor fortély
 
 ```
 Koordináció Bónusz limitre
@@ -100,7 +107,7 @@ Ez akkor is működik, ha nem te dobsz a próbára, azaz nem neked van a legmaga
 
 ```
 több ismeretre
-- több képzettségpróba
+→ több képzettségpróba
   célszám (lista) 
 ```
 
