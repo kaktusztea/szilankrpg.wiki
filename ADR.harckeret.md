@@ -114,7 +114,8 @@ Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
 <br />
 
 ---
-## Harckeret növelés - új harci fortély
+---
+## [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) fortély ✅
 
 ```
 1.fok: +2 Harckeretre, követelmény: harcmodor - `6.szint`
@@ -124,26 +125,14 @@ Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
 
 Gyakorlatilag minden fok felvétele "2 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél 2-vel növeli.
 
-### A fortély függőségei - modellek
-
-Egyes harcmodorok Harckeret értékénèl a "Harckeret növelés" fortély bónusza beszámíthat de van ahol nem, vagy eltérő mértékben - a harcmodor-szint követelmények miatt.
-
-Választott megoldás: `4.`
-
-- Megoldás-1: HM értékhez kötni?
-- Megoldás-2: Gyorsaság értékhez kötni?
-- Megoldás-3: Ne legyen követelmény egyáltalán? Ez eléggé leegyszerűsíti a dolgot. Mondjuk alacsony szinten gond, ha felveszi mind a 3 fokot...? Lehet, hogy nem - ő dönt, hogy mire költi a KP erőforrásait.
-- Megoldás-4: ugyanazok a Tulajdonság követelmények, mint a [Gyors kezdeményezésnél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md).
-
-<br />
-
 ---
-## Több támadás taktika (új)
+## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) ✅
 
 ```
-+ 2 Harckeret / -10 TÉ
++1 támadás
+
+Minden támadásodnál
+  kiskockás VÉ csökkentést
+  szenvedsz el
+
 ```
-
-Kör elején dönthető csak el!
-
-Probléma: ez használható gyors VÉ leverésre a harc elején.
