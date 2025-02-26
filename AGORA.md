@@ -22,31 +22,16 @@
 <br />
 
 ---
+## Slan
+
+[Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan)
+
+<br />
+
+---
 ## [Kooperáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md)
 
 [Csoportos fizikai próbatétel](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) esetén a [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély könnyítsen valahogy?
-
-<br />
-
----
-## Harckeret képlet
-
-[ADR: Harckeret](ADR.harckeret): `MODELL-D` lett választva jelenleg.
-
-[Több támadás taktika](https://github.com/kaktusztea/szilankrpg/wiki/ADR.harckeret#t%C3%B6bb-t%C3%A1mad%C3%A1s-taktika-%C3%BAj)
-- legyen?
-- már van [Harckeret növelés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) amúgy
-
-[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
-
-<br />
-
----
-## Alakzatharc, Harci alakzatok
-
-[ADR: Alakzatharc](ADR.alakzatharc)
-
-Majdnem kész, pár dolog kérdéses még.
 
 <br />
 
@@ -84,6 +69,30 @@ Almát a körtével. Hogy kezeljük az ilyen hibrid helyzeteket? Van egyáltalá
 
 🟢 Bálint: szerintem ezt félreértetted - vagy én nem értem a válaszod 🙂\
 Itt arról van szó, hogy lehet -e olyan ellenpróba eset, mikor az egyik félnek egy Tulajdonságra kéne dobnia (k6 + Tulajdonság), míg a másik számára inkább egy képzettségre kéne dobnia (k10 + képzettség + tulajdonság).
+
+<br />
+
+---
+##  [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
+
+Jelenleg 4 képzettséget. Kell -e több?
+
+<br />
+
+---
+## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
+
+- Valami rendes név kéne neki
+- Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
+
+<br />
+
+---
+## Alakzatharc, Harci alakzatok
+
+[ADR: Alakzatharc](ADR.alakzatharc)
+
+Majdnem kész, pár dolog kérdéses még.
 
 <br />
 
@@ -137,11 +146,9 @@ Varázslónak mi adja meg??
 <br />
 
 ---
-## Mi a Slan?
+## [ADR: Harckeret](ADR.harckeret)
 
-[Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan).
-
-Lépjünk hátra kettőt és először tegyük fel a kérdéseket a Slan misztériummal kapcsolatban, majd válaszoljuk meg őket.
+[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
 <br />
 
@@ -156,21 +163,6 @@ Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A 
 
 ### Akrobatika
 - [képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
-
-<br />
-
----
-##  [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
-
-Jelenleg 4 képzettséget. Kell -e több?
-
-<br />
-
----
-## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
-
-- Valami rendes név kéne neki
-- Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
 
 <br />
 
