@@ -140,14 +140,53 @@ Mindig az alakzat nyeri a kezdeményzést a személyekkel szemben.
 <br />
 
 ---
-## VÉ regenerálódás és VÉ csökkentés szabályai
+## VÉ regenerálódás
 
-- Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékre (mint az élőhalottaknál)
-- Alakzat `VÉ csökkentése`:
-  - ⭕`8 VÉ / kör`  vagy  ⭕`10 VÉ / kör` fixen  (⭕még nem eldöntött melyik⭕)
-  - `+ [0-5]`, ami túlerő személyenként `+1`, de max `5`.
+Az Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékére (mint az élőhalottaknál).
 
-Tehát az egyén számára legrosszabb esetben minden körben `-15 VÉ csökkentést` szenved el.
+Látható, hogy `1` körön belül kell annyira "leverni" az alakzat Védő Értékét, hogy aztán találatot érhessünk el.
+
+Tipp: erre használható esetlegesen a Plusz támadás taktika. ⭕TODO: relative link⭕
+
+<br />
+
+---
+## VÉ csökkentés és pengeméret különbségek
+
+Az alakzat jellemző főfegyvere vs egyén pengehosszának különbsége adja a pengeméret különbség megállapítását.
+
+### Alakzat VÉ csökkentése (fix értékek)
+
+```
+-2 penge különbség (alakzaté)
+  VÉ csökkentés: 3
+
+-1 penge különbség (alakzaté)
+  VÉ csökkentés: 5
+
+Azonos pengehossznál:
+  VÉ csökkentés: 7
+
++1 penge különbség (alakzaté)
+  VÉ csökkentés: 10
+
++2 penge különbség (alakzaté)
+  VÉ csökkentés: 15
+```
+
+#### Túlerő módosítója
+
+```
+3 fő: +0 VÉ csökkentés
+4 fő: +1 VÉ csökkentés
+5+ fő: +2 VÉ csökkentés
+```
+
+Tehát az egyén számára legrosszabb esetben minden körben `-17 VÉ csökkenést` szenved el.
+
+### Egyén VÉ csökkentése
+
+Az alakzat ellen harcoló **egyén** ugyanúgy kis/nagykockával csökkent, mint normál harc esetében - pengeméret különbségtől függően.
 
 <br />
 
@@ -184,23 +223,6 @@ A jellemző főfegyver sebzése.
 <br />
 
 ---
-## Fegyverméret kategóriák
-
-Az alakzat jellemző főfegyvere vs egyén pengehosszának különbség.
-
-```
-1 penge különbségnél:
-  VÉ csökkentés: 5 
-
-2 penge különbségnél:
-  VÉ csökkentés: 10 
-```
-
-Az egyén ugyanúgy kis/nagykockával csökkent, mint normál esetben.
-
-<br />
-
----
 ## Alakzat taktikái, Manőverek
 
 Kizárólag az alábbi taktikák engedélyezettek
@@ -216,7 +238,7 @@ Manőverek használata nem lehetséges.
 ---
 # ⚜️`2.ESET`: Alakzat vs Alakzat
 
-Maximum létszám: `25`❓
+Maximum létszám: `20`❓
 
 Ennél nagyobb létszámú összecsapásokat nem modellezünk.
 
@@ -227,9 +249,9 @@ Minden mint, az `1.ESETBEN`, kivéve...
 
 VÉ csökkentés/kör: 5  (csak)
   + 1 túlerő személyenként (max: +5)
-```
 
-⭕TODO: a VÉ itt is visszaáll minden kör elején vagy nem...?
+A VÉ értéke NEM áll vissza kör elején
+```
 
 <br />
 
