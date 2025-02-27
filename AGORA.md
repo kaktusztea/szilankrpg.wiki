@@ -63,12 +63,17 @@ Almát a körtével. Hogy kezeljük az ilyen hibrid helyzeteket? Van egyáltalá
 🟢 Bálint: szerintem ezt félreértetted - vagy én nem értem a válaszod 🙂\
 Itt arról van szó, hogy lehet -e olyan ellenpróba eset, mikor az egyik félnek egy Tulajdonságra kéne dobnia (k6 + Tulajdonság), míg a másik számára inkább egy képzettségre kéne dobnia (k10 + képzettség + tulajdonság).
 
+
+Próbáljuk vagy Tulajdonságpróba vagy Képzettsépróbába erőltetni ✅
+
 <br />
 
 ---
 ##  [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
 
 Jelenleg 4 képzettséget. Kell -e több?
+
+Ennyi, nem kell több ✅
 
 <br />
 
@@ -77,6 +82,8 @@ Jelenleg 4 képzettséget. Kell -e több?
 
 - Valami rendes név kéne neki
 - Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
+
+"Titkos szervezet: Suttyóbarátok" ✅
 
 <br />
 
@@ -93,8 +100,9 @@ Majdnem kész, pár dolog kérdéses még.
 ## [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
 
 Mire használjuk, hol?
+Több fortélynak is követelménye ✅
 
-Használatának generalizálása.
+Használatának generalizálása: már megvan, a leírásában ott van.
 
 <br />
 
@@ -110,9 +118,9 @@ Használatának generalizálása.
 
 Hány Akciója van egy karakternek?
 
-Fegyveresnek a fegyvertől függő támadás adja meg.
+Fegyveresnek a fegyvertől függő támadás adja meg. Harckeret ✅
 
-Varázslónak mi adja meg??
+Varázslónak mi adja meg?? Varázskeret ✅
 
 <br />
 

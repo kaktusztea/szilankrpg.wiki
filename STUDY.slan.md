@@ -204,6 +204,8 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
   - gyorsabban növeszti a szakállát, körmét
   - izzad, elpattant magában hajszálereket
   - szabályozza a szívverését
+  - megváltoztatja a szemszínét
+  - bélmozgást szabályoz
 - Tetszhalál
   - Magas szinten alkalmazható
 - Jelentéktelenség

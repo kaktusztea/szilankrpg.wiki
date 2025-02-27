@@ -117,7 +117,8 @@ Minden biztos tudásból megy
 "1 inches ütés" - belharcban tudja csak használni, de ott előnyt ad.
 
 **Fortély-2.**
-Aranyharang feltétel: csak vért nélkül
+Aranyharang
+feltétel: csak vért nélkül
   - minden sebzés csökkenti
   - ha levédte a sebet, akkor -1 SFÉ
   - ha bement a seb, akkor -2 SFÉ
@@ -128,6 +129,7 @@ Chi csapás
   - 1 körig nem támad
   - alap harcértékek
   - Chi nagyságú +SP
+  - lehet kombinálni 
 
 **Fortély-4.**
 Biztos kéz (3 fokú)
@@ -135,19 +137,59 @@ Biztos kéz (3 fokú)
   - 2.fok: 3-es dobást újradobhatod sebzésdobásnál (köv: Chi: 9.szint)
   - 3.fok: 5-es dobást újradobhatod sebzésdobásnál (köv: Chi: 12.szint)
 
+**Fortély-5.**
+Átütés (3.fok)
+Hatás: plusz átütés értéket kap a kéz/kard
+- 1.fok: Chi / 4 Átütés
+- 2.fok: Chi / 2 Átütés
+- 3.fok: Chi 1:1 Átütés
+
+**Fortély-6.**
+Slan fegyverrántás
+???
+
+
+
+
 <br />
 
 #### 🔆KATEGÓRIA-2. Hátrány kiegyenlítő Slan fortélyok
 
-- puszta kéz kard értékét éri el
-- puszta kéz "pengehossza" nagyobb mint +0
-
-- meglepetés szitukban dobhasson, hogy nem lepik meg
+`1.` - puszta kéz kard értékét éri el
+`2.` - puszta kéz "pengehossza" nagyobb mint +0
+`3.` - meglepetés szitukban dobhasson, hogy nem lepik meg
   - ha elrontja az Észlelést akkor erre IS dobhat
   - Mint az Észlelésnél
 
+`4.` Tulajdonság növelés (fizikai)
+- csak harcon kívül
+- 1 akcióra tudja használni
+- `1.fok`:  1 pontot tudsz módosítani
+- `2.fok`:  2 pontot tudsz módosítani (te döntöd el)
+- `3.fok`:  3 pontot tudsz módosítani (te döntöd el)
+
+`5.`Testuralom (1 fokú)
+Chi `6-9` - szétosztani ezek között
+  - Testhőmérséklet növelés/csökkentés is ez alá tartozik
+  - Magas szinten alkalmazható
+  - gyorsabban növeszti a szakállát, körmét
+  - izzad, elpattant magában hajszálereket
+  - szabályozza a szívverését
+  - megváltoztatja a szemszínét
+  - bélmozgást szabályoz
+
+`6.` Könnyű léptek (wuxia)
+- Csökkenti az Esés magasból kategóriáját
+- testsúlycsökkentés
+- Akrobatika próba Nehézségét csökkenti 1 kategóriával (3)
+- Követelmény: Összpontosítás képzettség
+-`1.fok`: `-3`
+-`2.fok`: `-6`: testmagasságod x2 méter magasra fel tudsz futni a falon. Oldalirányban végig tudsz futni a falon (Akrobatika szint x2) méter
+-`3.fok`: `-9`, lehetőség: fűszálon áll, vízen futás, bármely magasságból lehet dobni esésre
 
 <br />
+
+
 
 ---
 ## MODELL-B
