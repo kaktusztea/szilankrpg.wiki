@@ -18,9 +18,108 @@ Ami paraméter lehet:
 <br />
 
 ---
+# Alakzatharcot érintő fortélyok
+
+Meglevő [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md): ez szűnjön meg.
+
+## Támadó-alakzat fortély
+
+Kiterjeszti: Alakzatharc-képzettség (Normál)
+
+
+```
+1.fok: alapértékkel használhatod az Alakzatharc képzettséget
+2.fok: +2 bónusz Alakzatharc képzettségre
+```
+
+## Védekező-alakzat fortély
+
+Kiterjeszti: Alakzatharc-képzettség (Normál)
+
+```
+1.fok: alapértékkel használhatod az Alakzatharc képzettséget
+2.fok: +2 bónusz Alakzatharc képzettségre
+```
+
+<br />
+
+---
 # ⚜️`1.ESET`: Egyének vs Alakzat
 
-### Alakzat harcértékeinek meghatározása
+## Alakzat tagjának Alakzatharc képzettség-szintje
+
+Egy adott ember Alakzatharc képzettség-szintjének az alakzat részeként `2` verziója van:
+- támadó szint
+- védekező szint
+
+**TÁMADÓ Alakzatharc képzettség-szint**
+- Alakzatharc képzettség (alakzat tagjáé)
+- Normál kiterjesztéssel: 🔆**Támadó-alakzat** fortély.
+	- Ha nincs meg, akkor szokásos `-3` szint
+	- `1.fok`: képzettség alapértéke
+	- `2.fok`: képzettség alapértéke `+2 szint`
+
+**VÉDŐ Alakzatharc képzettség-szint**
+- Alakzatharc képzettség
+- Normál kiterjesztéssel: 🔆Védő-alakzat fortély.
+	- Ha nincs meg, akkor szokásos `-3` szint
+	- `1.fok`: képzettség alapértéke
+	- `2.fok`: képzettség alapértéke `+2 szint`
+
+### ⚡Példa: Borz, a zsoldos Alakzatharc szint értékei a falaxon belül
+
+- Alakzatharc: `6.szint`
+- **Támadó-alakzat** fortély: `1.fok`
+- **Védő-alakzat** fortély: `2.fok`
+
+Ekkor Borz
+- Támadó Alakzatharc szintje: `6.szint`
+	- mert a **Támadó-alakzat** : `1.fok` nullázza a `-3` büntit
+- Védő Alakzatharc szintje: `8.szint`
+	- mert `6.szint +2`
+	- mert a **Védő-alakzat** : `2.fok` már `+2` bónuszt ad
+
+<br />
+
+## Alakzatharc csoportos bónuszainak számítása (Támadó és Védekező)
+
+Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön **TÁMADÓ** és **VÉDŐ** típus szerint, majd ezekből meghatározzuk a teljes alakzat **Alakzatharc képzettség-szint** értékét (**TÁMADÓ** és **VÉDŐ** típus szerint itt is). 
+
+A fenti  "[Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel)" típusú kooperációs modellt használjuk az **Alakzatharc** képzettségre.
+
+```
+TÁMADÓ Alakzatharc képzettség-szint
+
+VÉDEKEZŐ Alakzatharc képzettség-szint
+```
+
+### ⚡Példa: 5 fős alakzat
+
+Borz
+- TÁMADÓ Alakzatharc képzettség-szint: `6`
+- VÉDEKEZŐ Alakzatharc képzettség-szint: `8`
+
+Tetves
+- TÁMADÓ Alakzatharc képzettség-szint: `7`
+- VÉDEKEZŐ Alakzatharc képzettség-szint: `7`
+
+Rühes
+- TÁMADÓ Alakzatharc képzettség-szint: `8`
+- VÉDEKEZŐ Alakzatharc képzettség-szint: `7`
+
+<br />
+
+TÁMADÓ Alakzatharc képzettség-szint (csoportos): `4`
+- leggyengébb TÁMADÓ: `6`
+- mindkét társ `3`-on belül van, tehát tehát `-(2x1)` bünti
+
+VÉDEKEZŐ Alakzatharc képzettség-szint (csoportos): `5`
+- leggyengébb VÉDEKEZŐ: `7`
+- mindkét társ `3`-on belül van, tehát tehát `-(2x1)` bünti
+
+<br />
+
+## Alakzat harcértékeinek meghatározása
 
 ```
 Átlagos harcérték + Alakzatharc csoportos bónuszai
@@ -28,60 +127,23 @@ Ami paraméter lehet:
 
 **TÉ SUMMA**
 - Alakzat tagjainak harcérték `TÉ` átlaga 
-- Alakzatharc-képzettség csoportos TÉ bónusza (**Támadó-alakzatra**)
+- `TÉ bónusz`
+	- Alakzatharc-képzettség csoportos TÉ bónusza (**Támadó-alakzatra**)
+	- `TÉ` bónusz úgy működik, mintha egy extra harcmodorból adódó érték lenne
+	- ⭕`MODELL-X`: `TÉ` bónusz úgy működik, mintha egy extra harcmodorból adódó érték lenne
+	- ⭕`MODELL-Y`: VÉ csökkentés == Teljes Alakzatharc-szint érték
+		- ⭕Probléma: így nincs TÁMADÓ és VÉDŐ érték és a két új fortélynak sincs értelme⭕
 
 **VÉ SUMMA**
 - Alakzat tagjainak harcérték `VÉ` átlaga (lovaglás bónuszok is ha hátasokon van az alakzat)
-- Alakzatharc-képzettség csoportos VÉ bónusza (**Védő-alakzatra**)
+- `VÉ bónusz`
+	- Alakzatharc-képzettség csoportos VÉ bónusza (**Védő-alakzatra**)
+	- ⭕`MODELL-X`: `VÉ` bónusz úgy működik, mintha egy extra harcmodorból adódó érték lenne
 - Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő`)
 
 🔆**Megjegyzés**
 - Fegyveres `TÉ/VÉ` harcértékeket vesszük
 - Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
-
-<br />
-
-## Alakzatharc képzettség-szint - az alakzat tagjának egyéni értéke
-
-Egy adott ember Alakzatharc képzettség-szintje az alakzat részeként így állapítható meg:
-
-**TÁMADÓ Alakzatharc képzettség-szint**
-- Alakzatharc képzettség
-- Normál kiterjesztéssel: "Támadó-alakzat" fortély (új). Ha nincs meg, akkor szokásos `-3`.
-
-**VÉDŐ Alakzatharc képzettség-szint**
-- Alakzatharc képzettség
-- Normál kiterjesztéssel: "Védő-alakzat" fortély (új). Ha nincs meg, akkor szokásos `-3`.
-
-<br />
-
-## Alakzatharc csoportos bónuszainak számítása (X és Y)
-
-Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön **TÁMADÓ** és **VÉDŐ** típus szerint, majd ezekből meghatározzuk a teljes alakzat **Alakzatharc képzettség-szint** értékét (**TÁMADÓ** és **VÉDŐ** típus szerint itt is) .
-
-🔆`MODELL-A.)`: Alakzatharc képzettség-szintek **ÁTLAGA** számít
-
-```
-AVG (Alakzatharc képzettség-szint)
-```
-
-<br />
-
-🔆`MODELL-B.)`: "[1. Ne csesszük el](ADR.kooperacio#%EF%B8%8F-1-csoportos-pr%C3%B3bat%C3%A9tel-ne-csessz%C3%BCk-el)" kooperáció modell
-
-```
-MIN (Alakzatharc képzettség-szint)
-```
-
-<br />
-
-🔆`MODELL-C.)`: "[2. Kooperáció azonos ismereten belül](ADR.kooperacio#%EF%B8%8F-2-kooper%C3%A1ci%C3%B3-azonos-ismereten-bel%C3%BCl)" kooperáció modell
-
-```
-MAX (Alakzatharc képzettség-szint)
-```
-
-Bár az a modell inkább szellemi képzettségeknél jó...
 
 <br />
 
@@ -99,38 +161,6 @@ Az alakzat tagjainak nagyobb száma inkább a nehezebb megtámadhatóságot (`V�
 
 <br />
 
-### Végső bónusz érték
-
-Ha a fenti valamelyik `A/B/C` modellből kiválasztottuk a megfelelőt, akkor megvannak a **Teljes alakzat Alakzatharc képzettség-szintjei** (**TÁMADÓ** és **VÉDŐ**).
-
-#### 🔆`MODELL-A`: `TÉ; VÉ bónusz`
-
-A Teljes Alakzatharc-szint érték (TÁMADÓ ÉS VÉDŐ) `TÉ és VÉ` harcérték növelést okoz az alakzatnak.
-
-**SUMMA TÉ bónusz**
-- Teljes Alakzatharc-szint érték (TÁMADÓ) bónusza
-  - ⭕TODO: képlet: `Támadó képzettség-szint → képlet → +TÉ`⭕
-
-<br />
-
-  **SUMMA VÉ bónusz**
-- Teljes Alakzatharc-szint érték (VÉDŐ) bónusza
-  - ⭕TODO: képlet: `Védő képzettség-szint → képlet → +VÉ`⭕
-- személyek száma utáni `VÉ` bónusz
-
-<br />
-
-#### 🔆`MODELL-B`: `VÉ` csökkentés bónusz
-
-Minél képzettebb az alakzat az Alakzatharcban, annál több `VÉ` csökkentést tudnak okozni.
-
-```
-VÉ csökkentés == Teljes Alakzatharc-szint érték
-```
-
-⭕Probléma: így nincs TÁMADÓ és VÉDŐ érték és a két új fortélynak sincs értelme⭕
-
-<br />
 
 ---
 ## Kezdeményezés szabályai

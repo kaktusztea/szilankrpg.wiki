@@ -1,6 +1,8 @@
 ## Tervezésnapló: Kooperáció, egymás segítése és csapatmunka
 **2025-02-01**
 
+✅ Beírva [éles doksiba](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md).
+
 - Hogyan dobjunk, ha egy karakter besegít egy másiknak?
 - Hogyan működjön, ha a csapat valamit közösen csinál? Például "csoportos lopakodás".
 
