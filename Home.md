@@ -4,6 +4,8 @@
 
 → [LATER](LATER) • [FIGYELT ELEMEK](FIGYELT-ELEMEK) • [OUT OF SYNC](OUT-OF-SYNC) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
+→ [Feature teszt lista](feature.teszt)
+
 ---
 ## TODO, ISSUES
 
