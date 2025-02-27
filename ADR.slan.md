@@ -41,6 +41,8 @@ Két fő irány a jellemző
 - kell hozzá a **Pszi-használat** képzettség
 - `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél
 
+<br />
+
 ---
 ## Inputs
 
@@ -70,6 +72,8 @@ Fő sztereotípiák (nem feltétlenül slan alapú mind)
 - "részeges" kungfu mester
 - taiqi mester
 - jógi
+
+<br />
 
 ### Kérdések, megjegyzések
 
