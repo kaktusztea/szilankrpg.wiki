@@ -11,13 +11,7 @@
 
 - hozzáigazítása [Kooperáció csoportos fizikai](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) modellhez
 - [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) hozzáigazítása
-
-<br />
-
----
-##  [Alakzatharc ADR](ADR.alakzatharc) átvezetése éles doksiba
-
-TODO
+- Alakzatharc ADR átvezetése éles doksiba
 
 <br />
 
