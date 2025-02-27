@@ -25,7 +25,7 @@
 
 
 ---
-### Slan tradíció
+### Slan tradícióról általános gondolatok
 
 Két fő irány a jellemző
 
@@ -55,16 +55,81 @@ Két fő irány a jellemző
 ---
 ## MODELL-A
 
-3 fő sztereotípia
-- Shaolin pap  (harcművész)
+
+Fő sztereotípiák (nem feltétlenül slan alapú mind)
+- Shaolin szerzetes (harcművész)
 - Szamuráj     (kardművész)
-- Ninja == Fejvadász  (megtartsuk -e?)
+- Ninja
+	- ez maga a Fejvadász vagy más?
+	- árnymágia (Quars)
+- "Pai Mei"
+- Thai boxos
+- Sumo birkózó
+- karatés/kungfus
+- taiqi mester
+- jógi
+
+### Kérdések, megjegyzések
+
+- Fontos, hogy tudjon hasznos tagja lenni a csapatnak. Bár... NJK-nak is jó lehet.
+- Szerintem ezeket a felvett Slan-követelményes fortélyok teszik egyedivé.
+- Legyenek egymást kizáró fortélyok? Lehet h csak bonyolítana.
+
+
+### Harcművész Tradíció
+
+Harcművész Tradíció legyen a mostani "Slan tradíció" helyett? Nevezzük át?
+- A "mennyire vagy harcművész" kérdésre ad választ?
+- Lore: `Chi == Aura`
+- `Chi = MIN(Harcművészet tradíció szint, Aurafejlesztés szint)`
+- Minden képesség biztos tudásból mehessen, aminek alkalmazási szintje a fenti szint Chi értéke lesz
+- Manőver bónusz - hogy legyen?
+  - a.) Tradíció minden 3. szintje ad +1 Manőver Alapot (6.TSz-től kezdve)
+  - b.) Vagy Manőver Pontot adjon, amit el tud használni?
+- meglepetés szitukban dobhasson, hogy nem lepik meg
+  - TODO: mi legyen a Nehézség, stb?
+- Ha csökken az Aura, akkor csökkennek ezek a bónuszok is
+- Aurát is csökkenthet a képesség használat. Vagy ha magasabb fokon akarja használni??
 
 
 ### Slan fortélyok
 
-1. harci szitukra, helyzetekre specializált Slan fortélyok
-2. kiegészítő fortélyok
+Kiterjesztés modellben működnek!
+Vannak Normál és Erős kiterjesztések is. 2.foktól ugye már bónusz jár.
+
+- Mindegyik fortély beleszámít a Max HM számításába.
+- a fortélyok egyes fokainak követelményei legyenek Chi szint értékhez (is) rendelve!
+
+
+#### KATEGÓRIA-1. Harci szitukra, helyzetekre specializált Slan fortélyok
+
+**Fortély-1.** 
+"1 inches ütés" - belharcban tudja csak használni, de ott előnyt ad.
+
+**Fortély-2.**
+Aranyharang feltétel: csak vért nélkül
+  - minden sebzés csökkenti
+  - ha levédte a sebet, akkor -1 SFÉ
+  - ha bement a seb, akkor -2 SFÉ
+  - 2.fokon: ha Teljes védekezés taktikába mész, csak falhoz szorított VÉ-t kapsz, de visszatöltődik a teljes SFÉ
+
+**Fortély-3.**
+Chi csapás
+  - 1 körig nem támad
+  - alap harcértékek
+  - Chi nagyságú +SP
+
+**Fortély-4.**
+Biztos kéz (3 fokú)
+  - 1.fok: 1-es dobást újradobhatod sebzésdobásnál (köv: Chi: 6.szint)
+  - 2.fok: 3-es dobást újradobhatod sebzésdobásnál (köv: Chi: 9.szint)
+  - 3.fok: 5-es dobást újradobhatod sebzésdobásnál (köv: Chi: 12.szint)
+
+
+#### KATEGÓRIA-2. Hátrány kiegyenlítő Slan fortélyok
+
+- puszta kéz kard értékét éri el
+- puszta kéz "pengehossza" nagyobb mint +0
 
 
 
@@ -104,7 +169,7 @@ __
 
 ---
 
-## MODELL-B
+## MODELL-C
 ## Harcművész, Kardművész
 
 - harcmodor megkötés: csak Közelharc, csak Kardvívás (?)
