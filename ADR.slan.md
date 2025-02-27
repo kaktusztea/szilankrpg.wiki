@@ -108,6 +108,7 @@ Vannak Normál és Erős kiterjesztések is. 2.foktól ugye már bónusz jár.
 - Mindegyik fortély beleszámít a Max HM számításába.
 - a fortélyok egyes fokainak követelményei legyenek Chi szint értékhez (is) rendelve!
 
+<br />
 
 #### 🔆KATEGÓRIA-1. Harci szitukra, helyzetekre specializált Slan fortélyok
 
@@ -133,6 +134,7 @@ Biztos kéz (3 fokú)
   - 2.fok: 3-es dobást újradobhatod sebzésdobásnál (köv: Chi: 9.szint)
   - 3.fok: 5-es dobást újradobhatod sebzésdobásnál (köv: Chi: 12.szint)
 
+<br />
 
 #### 🔆KATEGÓRIA-2. Hátrány kiegyenlítő Slan fortélyok
 
