@@ -91,12 +91,11 @@ Harcművész Tradíció legyen a mostani "Slan tradíció" helyett? Nevezzük á
 - `Chi = MIN(Harcművészet tradíció szint, Aurafejlesztés szint)`
 - Minden képesség biztos tudásból mehessen, aminek alkalmazási szintje a fenti szint Chi értéke lesz
 - Manőver bónusz - hogy legyen?
-  - a.) Tradíció minden 3. szintje ad +1 Manőver Alapot (6.TSz-től kezdve)
+  - a.) Tradíció minden 3. szintje ad +1 Manőver Alapot (6.TSz-től kezdve)  - legyen ez ✅
   - b.) Vagy Manőver Pontot adjon, amit el tud használni?
-- meglepetés szitukban dobhasson, hogy nem lepik meg
-  - TODO: mi legyen a Nehézség, stb?
 - Ha csökken az Aura, akkor csökkennek ezek a bónuszok is
-- Aurát is csökkenthet a képesség használat. Vagy ha magasabb fokon akarja használni??
+- Aurát is csökkenthet a képesség használat.
+- Minden biztos tudásból megy
 
 <br />
 
@@ -104,6 +103,8 @@ Harcművész Tradíció legyen a mostani "Slan tradíció" helyett? Nevezzük á
 
 Kiterjesztés modellben működnek!
 Vannak Normál és Erős kiterjesztések is. 2.foktól ugye már bónusz jár.
+
+Minden biztos tudásból megy
 
 - Mindegyik fortély beleszámít a Max HM számításába.
 - a fortélyok egyes fokainak követelményei legyenek Chi szint értékhez (is) rendelve!
@@ -140,6 +141,11 @@ Biztos kéz (3 fokú)
 
 - puszta kéz kard értékét éri el
 - puszta kéz "pengehossza" nagyobb mint +0
+
+- meglepetés szitukban dobhasson, hogy nem lepik meg
+  - ha elrontja az Észlelést akkor erre IS dobhat
+  - Mint az Észlelésnél
+
 
 <br />
 

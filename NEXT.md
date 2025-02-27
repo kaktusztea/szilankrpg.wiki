@@ -22,9 +22,9 @@
 Új fortély, ami csökkenti a plusz támadások `TÉ:-10` büntijét.
 
 ```
-1.fok: TÉ:-8
-2.fok: TÉ:-6
-3.fok: TÉ:-4
+1.fok: TÉ:-9
+2.fok: TÉ:-7
+3.fok: TÉ:-5
 ```
 
 <br />
