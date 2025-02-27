@@ -29,13 +29,6 @@
 <br />
 
 ---
-## [Kooperáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md)
-
-[Csoportos fizikai próbatétel](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) esetén a [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély könnyítsen valahogy?
-
-<br />
-
----
 ## Összetett képzettség ellenpróba
 
 Az [Összetett képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok) jól meg van alkotva, de mi van, ha **ellenpróbára** kerül sor egy ilyen próba során?
