@@ -77,6 +77,7 @@ Fő sztereotípiák (nem feltétlenül slan alapú mind)
 - Szerintem ezeket a felvett Slan-követelményes fortélyok teszik egyedivé.
 - Legyenek egymást kizáró fortélyok? Lehet h csak bonyolítana.
 
+<br />
 
 ### Harcművész Tradíció
 
@@ -93,6 +94,7 @@ Harcművész Tradíció legyen a mostani "Slan tradíció" helyett? Nevezzük á
 - Ha csökken az Aura, akkor csökkennek ezek a bónuszok is
 - Aurát is csökkenthet a képesség használat. Vagy ha magasabb fokon akarja használni??
 
+<br />
 
 ### Slan fortélyok
 
@@ -103,7 +105,7 @@ Vannak Normál és Erős kiterjesztések is. 2.foktól ugye már bónusz jár.
 - a fortélyok egyes fokainak követelményei legyenek Chi szint értékhez (is) rendelve!
 
 
-#### KATEGÓRIA-1. Harci szitukra, helyzetekre specializált Slan fortélyok
+#### 🔆KATEGÓRIA-1. Harci szitukra, helyzetekre specializált Slan fortélyok
 
 **Fortély-1.** 
 "1 inches ütés" - belharcban tudja csak használni, de ott előnyt ad.
@@ -128,7 +130,7 @@ Biztos kéz (3 fokú)
   - 3.fok: 5-es dobást újradobhatod sebzésdobásnál (köv: Chi: 12.szint)
 
 
-#### KATEGÓRIA-2. Hátrány kiegyenlítő Slan fortélyok
+#### 🔆KATEGÓRIA-2. Hátrány kiegyenlítő Slan fortélyok
 
 - puszta kéz kard értékét éri el
 - puszta kéz "pengehossza" nagyobb mint +0
