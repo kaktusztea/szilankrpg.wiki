@@ -16,6 +16,19 @@
 <br />
 
 ---
+## Támadás TÉ bünti csökkentő fortély
+
+Új fortély, ami csökkenti a plusz támadások `TÉ:-10` büntijét.
+
+```
+1.fok: TÉ:-8
+2.fok: TÉ:-6
+3.fok: TÉ:-4
+```
+
+<br />
+
+---
 ## re-tag new commits
 
 - Minden detached tag-et áttenni a master branch-en levő azonos commitra
