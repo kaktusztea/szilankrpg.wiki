@@ -10,7 +10,7 @@
 ## [Alakzatharc ADR](ADR.alakzatharc)
 
 - hozzáigazítása [Kooperáció csoportos fizikai](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) modellhez
-- Új fortélyok: Támadó alakzat, Védő alakzat
+- Új fortélyok: Támadó alakzat, Védekező alakzat
 - [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) hozzáigazítása
 - Alakzatharc ADR átvezetése éles doksiba
 
