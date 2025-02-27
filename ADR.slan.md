@@ -23,6 +23,7 @@
   - harcon kívüli dolgok legyenek?
   - harcon belüli dolgok legyenek?
 
+<br />
 
 ---
 ### Slan tradícióról általános gondolatok
@@ -51,10 +52,10 @@ Két fő irány a jellemző
 - Sárkány tánca a HM bónuszokat (4.fok)
 - Sárkány ébredése a mágikus sebzést (5.fok)
 
+<br />
 
 ---
 ## MODELL-A
-
 
 Fő sztereotípiák (nem feltétlenül slan alapú mind)
 - Shaolin szerzetes (harcművész)
@@ -132,7 +133,7 @@ Biztos kéz (3 fokú)
 - puszta kéz kard értékét éri el
 - puszta kéz "pengehossza" nagyobb mint +0
 
-
+<br />
 
 ---
 ## MODELL-B
@@ -168,8 +169,9 @@ __
 - Ha Kiáltás diszciplínát alkalmaz a slan, képes lesz puszta kézzel fegyvert törni
 - Aranyharang: Növeli a Fizikai ellenállást! (FME)
 
----
+<br />
 
+---
 ## MODELL-C
 ## Harcművész, Kardművész
 
@@ -225,6 +227,3 @@ Harcművész Aura képessége: a mágikus fegyver mágikus-sebzését le lehet f
 https://github.com/kaktusztea/szilankrpg/wiki/TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock
 
 CSAK harcművészek a Slan Tradíció által.
-
-<br />
-
