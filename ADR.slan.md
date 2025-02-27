@@ -66,6 +66,7 @@ Fő sztereotípiák (nem feltétlenül slan alapú mind)
 - Thai boxos
 - Sumo birkózó
 - karatés/kungfus
+- "részeges" kungfu mester
 - taiqi mester
 - jógi
 
