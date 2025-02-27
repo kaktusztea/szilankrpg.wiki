@@ -10,6 +10,15 @@ Sok féle harcművész létrehozása
 
 <br />
 
+
+---
+## Kooperáció tesztek
+
+- Képzettségekre
+- Alakzatharcra
+
+<br />
+
 ---
 ## Alakzatharc teszt
 
