@@ -16,7 +16,6 @@ Sok féle harcművész létrehozása
 Támadó és Védő alkazat fortélyok használatával.
 
 1. Egyén vs alakzat
-
 2. Alakzat vs Alakzat
 
 <br />
