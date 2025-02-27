@@ -20,3 +20,13 @@ Támadó és Védő alkazat fortélyok használatával.
 2. Alakzat vs Alakzat
 
 <br />
+
+---
+## Lovas harc
+
+- gyalogos vs lovas
+- lovas vs lovas
+- lóhátról
+- léglovasként
+- lovas/léglovas manőverek használata
+- taktikák használata
