@@ -43,7 +43,9 @@
 ---
 ## Esés magasból szituáció
 
+Vannak még problémák a képlettel..
 
+[Bővebben](TODO.ISSUE.szituaciok#es%C3%A9s-magasb%C3%B3l)
 
 ---
 ## FP példák
