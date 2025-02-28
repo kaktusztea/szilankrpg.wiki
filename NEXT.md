@@ -7,6 +7,12 @@
 <br />
 
 ---
+## Dedup VÉ csökkentés oldalak
+
+- [063_03_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_03_vedo_ertek_csokkentese.md)
+- [064_02_04_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_04_vedo_ertek_csokkentese.md)
+
+---
 ## [Alakzatharc ADR](ADR.alakzatharc)
 
 - hozzáigazítása [Kooperáció csoportos fizikai](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) modellhez
