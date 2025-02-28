@@ -22,6 +22,13 @@
 <br />
 
 ---
+## Képzettség összhangok megmaradjanak?
+
+[Bővebben](TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
+
+<br />
+
+---
 ## Slan
 
 [Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan)
@@ -100,13 +107,6 @@ Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A 
 ## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
-
-<br />
-
----
-## Képzettség összhangok megmaradjanak?
-
-[Bővebben](TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
 
 <br />
 
