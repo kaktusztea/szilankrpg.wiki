@@ -29,80 +29,11 @@
 <br />
 
 ---
-## Összetett képzettség ellenpróba
-
-Az [Összetett képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok) jól meg van alkotva, de mi van, ha **ellenpróbára** kerül sor egy ilyen próba során?
-
-Ilyenkor mindkét fél többször dobjon? Vagy csak az egyik?
-
-Az esélyek eléggé elmásznak, ha nem egyenlő számban dobnak.
-
-Példa: ügyész vs védőügyvéd záróbeszédei.
-
-🟣 Freevo: Jó lenne több példa erre a fajta dologra. Pl egy lovas üldözés a sivatagon át az ilyennek számít? 
-
-Két variációt tudok mondani, amiket más rendszerekből kölcsönözhetünk:
-
-**1. variáció: Nyílt végű összetett próba**
-
-Ld. GUMSHOE rendszer - Contest mechanika. Mindkét fél ugyanaz ellen a célszám ellen dob. Tehát mint a normál, komplex próbánál, a KM mond egy célszámot az első dobásra, és az azt követő dobások egy fokozattal könnyebbek. Viszont nem azt mondja a KM, hogy akkor még kettő másodlagos próbát kell dobni, hanem nyílt végű a másodlagos próbák száma. Az veszít, aki először elrontja. 
-
-**2. variáció: Megnyert dobások száma**
-
-Ld. FATE rendszer - Contest mechanika. Zárt végű a próbák száma, tehát a KM azt mondja, hogy akkor most `3` egymást követő próbadobásra van szüksége mindkét játékostól (de lehet `5, 7, 9` akármennyi, csak lehetőleg páratlan legyen). A játékosok egymás ellen dobnak, tehát nem fix a célszám. Minden ellendobásnál megjegyezzük (strigulázzuk), melyik játékos dobott nagyobbat, és a teljes próbatételt az nyeri, aki több ellendobást nyert meg.
-
-<br />
-
----
-## Képzettség vs Tulajdonság próbák, ellenpróbák
-
-Almát a körtével. Hogy kezeljük az ilyen hibrid helyzeteket? Van egyáltalán ilyen?
-
-🟣 Freevo: Milyen példák vannak erre? Nem lehet úgy kezelni, hogy "képzettség vs. képzetlenség" elleni próba? Azaz mindkét esetben ugyanarra a képzettségre kénytelen dobni mindkét játékos, csak az egyik játékos képzetlen, ezért az ellenfele +3-at kap? Még fizikai próbáknál is megkaphatná a +3-at, mert ha nincs meg a megfelelő technikája, akkor baszhatja. 
-
-🟢 Bálint: szerintem ezt félreértetted - vagy én nem értem a válaszod 🙂\
-Itt arról van szó, hogy lehet -e olyan ellenpróba eset, mikor az egyik félnek egy Tulajdonságra kéne dobnia (k6 + Tulajdonság), míg a másik számára inkább egy képzettségre kéne dobnia (k10 + képzettség + tulajdonság).
-
-
-Próbáljuk vagy Tulajdonságpróba vagy Képzettsépróbába erőltetni ✅
-
-<br />
-
----
-##  [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) Szabad fortély miket terjeszt ki?
-
-Jelenleg 4 képzettséget. Kell -e több?
-
-Ennyi, nem kell több ✅
-
-<br />
-
----
-## "[Titkos szervezeti kultúra](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/titkos_szervezeti_kultura.md)" Szabad Fortély
-
-- Valami rendes név kéne neki
-- Ezeket a képzettségeket terjeszti ki: Etikett, és még ... ??? Egy bandatagnak lehet ilyen, de Etikettje nem valószínű.
-
-"Titkos szervezet: Suttyóbarátok" ✅
-
-<br />
-
----
 ## Alakzatharc, Harci alakzatok
 
 [ADR: Alakzatharc](ADR.alakzatharc)
 
 Majdnem kész, pár dolog kérdéses még.
-
-<br />
-
----
-## [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettség
-
-Mire használjuk, hol?
-Több fortélynak is követelménye ✅
-
-Használatának generalizálása: már megvan, a leírásában ott van.
 
 <br />
 
@@ -132,6 +63,15 @@ Használatának generalizálása: már megvan, a leírásában ott van.
 
 ### Hangolás
 - **Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
+
+<br />
+
+---
+## Minion szabály
+
+Hogy kezeljük a minionok mészárlását a harcban.
+
+A "boss", vagy "alfőnök" ellenségeket én nem különböztetném meg, ez nem videojáték.
 
 <br />
 
