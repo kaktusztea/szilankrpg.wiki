@@ -22,16 +22,43 @@ Kidolgozás után írni ellenpróbás szituációkat.
 ---
 ## [Esés magasból](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md)
 
-A meglevő szituációra `MODELL-B`:
+A mostani a négyzetre emeléssel nem jó.
+
+Esés Akrobatika dobás
+- Ha megdobja, akkor `0` sérülés??
+- Ha nem, akkor max sérülés???
+
+Tulajdonságok:
+- Ügyesség
+- Edzettség
 
 A módosítók a "méter" értéket csökkentsék inkább?
 
 - `5 méterről` hóba: `-3 m = 2m, tehát 3 (alap) +(2x2) = 7`
 - `3+ 5x5 = 28` helyett
 
-Esés Akrobatika dobás
-- Ha megdobja, akkor `0` sérülés??
-- Ha nem, akkor max sérülés???
+### Kérdések
+- Biztos tudásból: annyi méter magasból, amennyi az Akrobatika képzettséged ???
+- Max 10-15 méter a valóságban, de 3 métertől már nagyon nehezedik.
+
+### `MODELL-A`: sávos Akrobatika próba Nehézség
+
+```
+1-3m: y:
+4-6: x?
+...
+```
+
+### `MODELL-B`: konkrét értékek Akrobatika próba Nehézség
+
+```
+ x: 6
+ 1m: 9
+ 2m: 12
+ 3m: 15
+ 4m: 18
+10m: 21
+```
 
 <br />
 
