@@ -114,17 +114,6 @@ Használatának generalizálása: már megvan, a leírásában ott van.
 <br />
 
 ---
-## [Akciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_04_akcio_fogalma.md)
-
-Hány Akciója van egy karakternek?
-
-Fegyveresnek a fegyvertől függő támadás adja meg. Harckeret ✅
-
-Varázslónak mi adja meg?? Varázskeret ✅
-
-<br />
-
----
 ## Táp-kategóriákba sorolni minden ismeretet
 
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)

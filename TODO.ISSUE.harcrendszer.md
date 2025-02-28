@@ -14,6 +14,9 @@ Ilyenek lehetnének:
 - Varázslás / pszi használat elvesztése
 ...
 
+Akciót használjon el egy hátrány elhárítása, pl. szemedből kitörlöd a vért.
+
+
 🟢 Bálint: ez egy konkrét lista legyen konkrét hatásokkal? Ha igen, mire "húzzuk rá"?
 
 <br />
