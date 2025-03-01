@@ -7,6 +7,15 @@
 <br />
 
 ---
+## Esés magasból szituáció
+
+Vannak még pár nyitott kérdés.
+
+[Bővebben](TODO.ISSUE.szituaciok#es%C3%A9s-magasb%C3%B3l)
+
+<br />
+
+---
 ## [Alakzatharc ADR](ADR.alakzatharc)
 
 - hozzáigazítása [Kooperáció csoportos fizikai](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) modellhez
@@ -24,15 +33,6 @@
 - zero tag: 0.4.2.7 (64708f01acdf89de31ed68a71304809dee2ba12a)
 - First detached tag: 0.4.2.9 (64708f01acdf89de31ed68a71304809dee2ba12a)
 - First detached commit: 64708f01acdf89de31ed68a71304809dee2ba12a
-
-<br />
-
----
-## Esés magasból szituáció
-
-Vannak még problémák a képlettel..
-
-[Bővebben](TODO.ISSUE.szituaciok#es%C3%A9s-magasb%C3%B3l)
 
 <br />
 
