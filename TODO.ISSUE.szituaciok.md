@@ -22,13 +22,11 @@ Kidolgozás után írni ellenpróbás szituációkat.
 ---
 ## [Esés magasból](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md)
 
-Esés Akrobatika dobás
-
 ### Módosítók
 - páncélban nehezebb: `+1-6`
 
 ### Kérdések
-- Ha megdobja, akkor `0` sérülés?
+- Ha megdobja, akkor `0` sérülés
 - Ha nem, akkor mennyi sérülés?
 
 <br />
