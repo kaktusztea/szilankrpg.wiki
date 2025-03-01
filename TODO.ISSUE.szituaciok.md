@@ -41,6 +41,9 @@ A módosítók a "méter" értéket csökkentsék inkább?
 - Biztos tudásból: annyi méter magasból, amennyi az Akrobatika képzettséged ???
 - Max 10-15 méter a valóságban, de 3 métertől már nagyon nehezedik.
 
+### Módosítók
+- páncélban sokkal nehezebb (nem MGT-zünk!)
+
 ### `MODELL-A`: sávos Akrobatika próba Nehézség
 
 ```
