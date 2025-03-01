@@ -34,7 +34,7 @@ Manőver példák aktualizáltak?
 ---
 ## Manővereket az ingame segédletbe
 
-Beírni. Formázást kitalálni, nem tudom, hogy lehet ne táblázatosítani. Lehet, hogy nem is kell.
+Beírni. Formázást kitalálni, nem tudom, hogy lehetne táblázatosítani. Lehet, hogy nem is kell.
 
 <br />
 
