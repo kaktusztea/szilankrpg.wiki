@@ -29,10 +29,8 @@ Esés Akrobatika dobás
 - A módosítók a "méter" értéket csökkentsék inkább?
 
 ### Kérdések
-- Biztos tudásból: annyi méter magasból, amennyi az Akrobatika képzettséged ???
-- Max 10-15 méter a valóságban, de 3 métertől már nagyon nehezedik.
-- Ha megdobja, akkor `0` sérülés??
-- Ha nem, akkor max sérülés???
+- Ha megdobja, akkor `0` sérülés?
+- Ha nem, akkor mennyi sérülés?
 
 <br />
 
