@@ -25,8 +25,7 @@ Kidolgozás után írni ellenpróbás szituációkat.
 Esés Akrobatika dobás
 
 ### Módosítók
-- páncélban sokkal nehezebb (nem MGT-zünk!)
-- A módosítók a "méter" értéket csökkentsék inkább?
+- páncélban nehezebb: `+1-6`
 
 ### Kérdések
 - Ha megdobja, akkor `0` sérülés?
