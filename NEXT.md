@@ -71,12 +71,7 @@ Megírni, a konklúziókat beírni a doksiba.
 
 Alakzatharchoz csinálni néhányat, ha megvan a végső modell.
 
-Lehet, hogy nem is kell végül.
-
-- átlag városőrök
-- kis falanx
-- 3 fős skirmisher alakulat (2 lándzsa, 1 nagy kard)
-- Panthal massza
+Csak a létszám és a csapattagok Támadó, Védekező ismerete számít.
 
 <br />
 
