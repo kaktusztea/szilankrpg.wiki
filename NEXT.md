@@ -7,15 +7,6 @@
 <br />
 
 ---
-## Esés magasból szituáció
-
-Van még pár nyitott kérdés.
-
-[Bővebben](TODO.ISSUE.szituaciok#es%C3%A9s-magasb%C3%B3l)
-
-<br />
-
----
 ## [Alakzatharc ADR](ADR.alakzatharc)
 
 - hozzáigazítása [Kooperáció csoportos fizikai](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) modellhez
