@@ -80,6 +80,8 @@ Hogy kezeljük a minionok mészárlását a harcban.
 
 A "boss", vagy "alfőnök" ellenségeket én nem különböztetném meg, ez nem videojáték.
 
+Vannak már [Csataszabályok](https://github.com/kaktusztea/szilankrpg/blob/a9140d74bbf7d5749199a53b966628e0d7634f41/md/064_01_harc_menete_osszefoglalas.md#csataszab%C3%A1lyok).
+
 <br />
 
 ---
