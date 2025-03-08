@@ -10,6 +10,14 @@ Sok féle harcművész létrehozása
 
 <br />
 
+---
+## Harc teszt vezetővel
+
+Milyen ha a csapatnak van egy vezetője és a többiek engedelmeskednek neki?
+
+Kéne egy ilyen harc.
+
+<br />
 
 ---
 ## Kooperáció tesztek
