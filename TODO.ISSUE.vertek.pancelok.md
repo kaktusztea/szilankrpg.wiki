@@ -1,6 +1,13 @@
 # Vértek, Páncélok TODO
 
-### [Vérek, páncélok főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_00_vertek_pancelok.md)
+[Vértek, páncélok főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_00_vertek_pancelok.md)
+
+<br />
+
+---
+## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
+
+Képzettségpróbáknál is csökkenjen a büntetés?
 
 <br />
 
