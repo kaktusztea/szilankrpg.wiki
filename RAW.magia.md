@@ -126,6 +126,9 @@ Például Boszorkánymesteri mágiában: apró hatások az áldozaton
 
 Hogy tudjon aprókat is varázzolni, ne csak kombájn mód legyen.
 
+megcseréli a jobb-balkezességet
+
+
 ---
 ## Elemi erő
 

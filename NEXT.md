@@ -7,6 +7,15 @@
 <br />
 
 ---
+## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
+
+Újragondolni a bónuszokat. Nagyon sok számolást igényelnek.
+
+Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 büntit amire kell.
+
+<br />
+
+---
 ## [Alakzatharc ADR](ADR.alakzatharc)
 
 - hozzáigazítása [Kooperáció csoportos fizikai](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) modellhez
