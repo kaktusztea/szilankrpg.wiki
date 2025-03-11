@@ -120,7 +120,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [Slan](ADR.slan)
-- [Status alignments](ADR.status.alignments.md)
+- [Status alignments](ADR.status.alignments)
 - [Több támadás modell](ADR.tobb.tamadas.modell)
 
 ### Misztikus nyitott ADR
