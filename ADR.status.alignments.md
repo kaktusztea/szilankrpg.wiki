@@ -10,8 +10,6 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 - Előny 2: 3x dobhat, a legnagyobb számít (átlag: 75)
 - Hátrány 1: 2x dob, a kisebb számít, ?? Védekezésnél: dupla VÉ csökk??
 - Hátrány 2: 3x dob, a kisebb számít
-
-
 - Lassulás
   - Felére csökken a megtehető távolság
   - harcon belül
