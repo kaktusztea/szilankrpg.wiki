@@ -3,6 +3,8 @@
 
 Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 
+<br />
+
 ---
 ## ⚜️Hatások
 
@@ -52,10 +54,13 @@ Jellemzők:
 
 Minden Harci helyzet egy speciális Státusz, de nem úgy hívjuk, mert nem a "kigyógyulós" fajta.
 
+<br />
 
 ### Beszorított helyzet
 
 Jó, ahogy van
+
+<br />
 
 ### Fegyverrántás
 
@@ -64,27 +69,32 @@ Jó, ahogy van
 - Fegyverméret, szitu függő h van -e bünti
 - KÉ: Hátrány-1
 
+<br />
 
 ### Félelem alatt
 
 - Pl. Befolyásolás - félelemkeltés képzettség ellenpróbával lehet ilyet elérni
 - Teljes Védekezés taktika kötelező:   TODO (link)
 
+<br />
 
 ### Félhátulról támadás
 
 Előny 1 Támadásra
 
+<br />
 
 ### Hátulról támadás
 
 Előny 2 Támadásra
 
+<br />
 
 ### Félhomályban
 
 Hátrány 1 (mindenkire)
 
+<br />
 
 ### Ájulás
 
@@ -95,6 +105,7 @@ Hátrány 1 (mindenkire)
 - Beszédképtelenség
 - Gondolkodás képtelenség
 
+<br />
 
 ### Bénultság
 
@@ -103,6 +114,7 @@ Hátrány 1 (mindenkire)
 - Beszédképtelenség          ⭕(legyen ez is??)⭕
 - Szellemi képességeket tud használni, amikhez nem kell beszéd komponens
 
+<br />
 
 ### Földön fekve
 
@@ -110,11 +122,13 @@ Hátrány 1 (mindenkire)
  - védekezésben: Hátrány 2
 	 - ez hogy legyen?? Ott nem dobok.
 
+<br />
 
 ### Helyhez kötve
 
 Hátrány-1
 
+<br />
 
 ### Rettegés
 
@@ -122,6 +136,7 @@ Hátrány-1
 - Csak mágia vagy démonok hatására
 - CSAK Teljes Védekezés taktikát használhatsz. (Félelem 2)
 
+<br />
 
 ### Bénító félelem
 
@@ -130,12 +145,14 @@ Hátrány-1
 - véd ellene: Szilánk (aki kalandozó)
 - csak a mozgás jellege adja a VÉ-t
 
+<br />
 
 ### Harag
 
 - (Gyűlölet-1)
 - jó ahogy van
 
+<br />
 
 ### Gyűlölet
 
@@ -144,12 +161,15 @@ Hátrány-1
 - kötelező Öngyilkos roham taktika
 - utána sima roham ha van hely
 
+<br />
+
 ### Őrjöngés
 
 - (Gyűlölet 3)
 - mint a Berserk
 - de már mindenkit megtámadsz, akit látsz
 
+<br />
 
 ### Bódultság
 
@@ -158,6 +178,7 @@ Hátrány-1
 - nincs biztos tudásból (at-will) varázslás
 - kivéve pap: ők részegen is tök jól varázsolnak
 
+<br />
 
 ### Kábultság
 
@@ -165,6 +186,7 @@ Hátrány-1
 - Hátrány 2
 - Varázslás képesség elvesztése
 
+<br />
 
 ### Obszesszió
 
@@ -172,12 +194,14 @@ Hátrány-1
   - Előny-1 minden dobásra, ami a megszállottság tárgyához kapcsolódik
   - Hátrány-1: minden másra
 
+<br />
 
 ### Eufória
 
   - A karakter euforikus állapotban van, talán valamilyen sikerélmény vagy varázslat hatására.
   - Ilyenkor túlzottan magabiztos, esetleg meggondolatlan döntéseket hozhat.
 
+<br />
 
 ### Inspiráció
 
@@ -186,22 +210,26 @@ Hátrány-1
   - Előny-1 kreatív tevékenységekre
   - Hátrány-1 koncentrációt igénylő feladatokra
 
+<br />
 
 ### Mérgezés
 
 - körönként 1 ÉP⭕
 
+<br />
 
 ### Harc láthatatlanul
 
 - Előny-1: ??⭕
   (Harc láthatatlan ellenfél ellen: a másik kapja az előnyt)
 
+<br />
 
 ### Megrendültség
 
 - (Sokk-1)
 
+<br />
 
 ### Sokk
 
@@ -212,21 +240,25 @@ Hátrány-1
 
 x
 
+<br />
 
 ### Nihil
 
 x
 
+<br />
 
 ### PTSD
 
 x
 
+<br />
 
 ### Orwella érintése
 
 x
 
+<br />
 
 ### Fogékony
 
