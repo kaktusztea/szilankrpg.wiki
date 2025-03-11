@@ -1,5 +1,15 @@
 ## Karakteralkotó ODS file
 
+
+### Interaktív
+- szakítunk a statikus, "nyomtatható" modellel
+- Legyen interaktív, lehessen ki/bekapcsolni status-okat
+- Sebesüles TÉ büntiket beleszámolni a harcértékekebe
+- Előny/Hátrány legördülőből
+  - condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
+- kockadobás mechanizmust beépíteni
+
+
 ### Fontos
 - Új fegyver: Sárkány ököl (Slan puszta keze)
 - Varázslás KÉ mező Harcértékek fülre
