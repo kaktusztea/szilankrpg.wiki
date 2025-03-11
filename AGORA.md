@@ -22,6 +22,15 @@
 <br />
 
 ---
+## Status alignments
+
+[Részletek itt](TODO.ISSUE.harcrendszer#status-alignments)
+
+[ADR: Status alignments](ADR.status.alignments)
+
+<br />
+
+---
 ## Esés/zuhanás, megégés, zúzódásból adódó sebesülések
 
 Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
@@ -41,13 +50,6 @@ Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#n
 [ADR: Alakzatharc](ADR.alakzatharc)
 
 Majdnem kész, pár dolog kérdéses még.
-
-<br />
-
----
-## Status alignments
-
-[Részletek itt](TODO.ISSUE.harcrendszer#status-alignments)
 
 <br />
 
