@@ -236,6 +236,8 @@ Hátrány-1
 - (Sokk-2)
 - Külön legyen a Rettegéstől?
 
+<br />
+
 ### Optimizmus
 
 x
