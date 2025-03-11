@@ -21,6 +21,12 @@
 
 <br />
 
+---
+## Esés/zuhanás, megégés, zúzódásból adódó sebesülések
+
+Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+
+<br />
 
 ---
 ## Slan
@@ -188,10 +194,3 @@ Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://githu
 A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 → [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
-
-<br />
-
----
-## Esés/zuhanás, megégés, zúzódásból adódó sebesülések
-
-Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
