@@ -90,6 +90,8 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 ---
 ## Nem harci sebződések
 
+Ez is `k20+X`. Kéne pár irányelv. 
+
 - [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_08_sebzodes_hatasa.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
 - [Esés magasból szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md#sebes%C3%BCl%C3%A9s-es%C3%A9s-ut%C3%A1n) hiányzó része
 
