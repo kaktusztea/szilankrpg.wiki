@@ -21,12 +21,6 @@
 
 <br />
 
----
-## Képzettség összhangok megmaradjanak?
-
-[Bővebben](TODO.ISSUE.kepzettsegek#k%C3%A9pzetts%C3%A9g-%C3%B6sszhangok-legyenek)
-
-<br />
 
 ---
 ## Slan
