@@ -5,8 +5,16 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 
 <br />
 
+## Kérdések
+
+- Hogyan adódhatnak össze az előnyök? Pl. 2db Előny-2 hogy adódik össze?
+
+<br />
+
 ---
 ## ⚜️Hatások
+
+Egyszerre több is rajta lehet egy karakteren.
 
 - Előny 1: 2x dobhat, a nagyobb számít (átlag: 67)
 - Előny 2: 3x dobhat, a legnagyobb számít (átlag: 75)
