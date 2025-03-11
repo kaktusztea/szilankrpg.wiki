@@ -24,8 +24,6 @@
 ---
 ## Status alignments
 
-[Részletek itt](TODO.ISSUE.harcrendszer#status-alignments)
-
 [ADR: Status alignments](ADR.status.alignments)
 
 [Harci szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) 
