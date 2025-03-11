@@ -9,6 +9,7 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 
 - Hogyan adódhatnak össze az előnyök? Pl. 2db Előny-2 hogy adódik össze?
 - Akciót használjon el egy hátrány elhárítása, pl. szemedből kitörlöd a vért?
+- Előny/Hátrány hogy hasson a VÉ csökkentésre?
 
 <br />
 
