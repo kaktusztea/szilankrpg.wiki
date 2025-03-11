@@ -99,8 +99,32 @@ az ingerekre, érzésekre könnyebben elérnek. Enyhe bágyatság.
 
 <br />
 
+### Obszesszió
+
+  - A karakter megszállottá válik egy dolog vagy személy iránt. Ez motivációt adhat, de a megszállottság elvakíthatja és rossz döntésekhez vezethet.
+  - Előny-1 minden dobásra, ami a megszállottság tárgyához kapcsolódik
+  - Hátrány-1: minden másra
+
+<br />
+
+### Eufória
+
+  - A karakter euforikus állapotban van, talán valamilyen sikerélmény vagy varázslat hatására.
+  - Ilyenkor túlzottan magabiztos, esetleg meggondolatlan döntéseket hozhat.
+
+<br />
+
+### Inspiráció
+
+  - A karaktert valami inspirálja (egy műalkotás, egy táj, egy beszélgetés).
+  - Ez kreatív energiákat szabadíthat fel, de akár a figyelmét is elvonhatja a fontos dolgokról.
+  - Előny-1 kreatív tevékenységekre
+  - Hátrány-1 koncentrációt igénylő feladatokra
+
+<br />
+
 ---
-## ⚜️Meglevő Harci helyzetek (státuszok)
+## ⚜️ Harci helyzetek (ezek is státuszok)
 
 Minden Harci helyzet egy speciális Státusz, de nem úgy hívjuk, mert nem a "kigyógyulós" fajta.
 
@@ -168,9 +192,9 @@ Hátrány 1 (mindenkire)
 
 ### Földön fekve
 
- - Támadásra: Hátrány-1
- - védekezésben: Hátrány 2
-	 - ez hogy legyen?? Ott nem dobok.
+- Támadásra: Hátrány-1
+- védekezésben: Hátrány 2
+  - ez hogy legyen?? Ott nem dobok.
 
 <br />
 
@@ -235,30 +259,6 @@ Hátrány-1
 - pocsolya részegség
 - Hátrány 2
 - Varázslás képesség elvesztése
-
-<br />
-
-### Obszesszió
-
-  - A karakter megszállottá válik egy dolog vagy személy iránt. Ez motivációt adhat, de a megszállottság elvakíthatja és rossz döntésekhez vezethet.
-  - Előny-1 minden dobásra, ami a megszállottság tárgyához kapcsolódik
-  - Hátrány-1: minden másra
-
-<br />
-
-### Eufória
-
-  - A karakter euforikus állapotban van, talán valamilyen sikerélmény vagy varázslat hatására.
-  - Ilyenkor túlzottan magabiztos, esetleg meggondolatlan döntéseket hozhat.
-
-<br />
-
-### Inspiráció
-
-  - A karaktert valami inspirálja (egy műalkotás, egy táj, egy beszélgetés).
-  - Ez kreatív energiákat szabadíthat fel, de akár a figyelmét is elvonhatja a fontos dolgokról.
-  - Előny-1 kreatív tevékenységekre
-  - Hátrány-1 koncentrációt igénylő feladatokra
 
 <br />
 
