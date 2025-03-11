@@ -1,27 +1,5 @@
 # TODO
 
-## Status alignments
-
-Jelenleg ezek a [Harci szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) fejezetben vannak.
-
-Felülvizsgálni az értékeket?
-
-Ilyenek lehetnének:
-- Többszörös támadás elvesztése
-- Kezdeményezésben az utolsó
-- Mozgásképtelenség
-- Felére csökken a megtehető távolság
-- Varázslás / pszi használat elvesztése
-...
-
-Akciót használjon el egy hátrány elhárítása, pl. szemedből kitörlöd a vért.
-
-
-🟢 Bálint: ez egy konkrét lista legyen konkrét hatásokkal? Ha igen, mire "húzzuk rá"?
-
-<br />
-
----
 ## Közrefogás
 
 - Kidolgozni
