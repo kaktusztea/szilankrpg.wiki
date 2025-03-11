@@ -8,6 +8,7 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 ## Kérdések
 
 - Hogyan adódhatnak össze az előnyök? Pl. 2db Előny-2 hogy adódik össze?
+- Akciót használjon el egy hátrány elhárítása, pl. szemedből kitörlöd a vért?
 
 <br />
 
@@ -54,6 +55,14 @@ Jellemzők:
   - Pl. aki láthatatlan
   - akinek levágták a karját, stb.
 - Karma hátterek is okozhatnak status alignementet
+
+<br />
+
+### Vakság
+
+<br />
+
+### Vakság félig
 
 <br />
 
