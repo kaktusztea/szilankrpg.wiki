@@ -79,13 +79,6 @@ Vannak már [Csataszabályok](https://github.com/kaktusztea/szilankrpg/blob/a914
 <br />
 
 ---
-## [ADR: Harckeret](ADR.harckeret)
-
-[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
-
-<br />
-
----
 ## Képzettségek felülvizsgálata
 
 Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő:
@@ -157,6 +150,13 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/szilankrpg/bl
 ## [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
 
 Maradék hiányzó részt kidolgozni.
+
+<br />
+
+---
+## [ADR: Harckeret](ADR.harckeret)
+
+[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
 <br />
 
