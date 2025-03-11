@@ -63,9 +63,13 @@ Jellemzők:
 
 ### Vakság
 
+x
+
 <br />
 
 ### Vakság félig
+
+x
 
 <br />
 
