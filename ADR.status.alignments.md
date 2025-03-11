@@ -49,6 +49,36 @@ Jellemzők:
 
 <br />
 
+### Optimizmus
+
+x
+
+<br />
+
+### Nihil
+
+x
+
+<br />
+
+### PTSD
+
+x
+
+<br />
+
+### Orwella érintése
+
+x
+
+<br />
+
+### Fogékony
+
+az ingerekre, érzésekre könnyebben elérnek. Enyhe bágyatság.
+
+<br />
+
 ---
 ## ⚜️Meglevő Harci helyzetek (státuszok)
 
@@ -235,33 +265,3 @@ Hátrány-1
 
 - (Sokk-2)
 - Külön legyen a Rettegéstől?
-
-<br />
-
-### Optimizmus
-
-x
-
-<br />
-
-### Nihil
-
-x
-
-<br />
-
-### PTSD
-
-x
-
-<br />
-
-### Orwella érintése
-
-x
-
-<br />
-
-### Fogékony
-
-az ingerekre, érzésekre könnyebben elérnek. Enyhe bágyatság.
