@@ -14,9 +14,17 @@
 Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 büntit amire kell.
 
 ```
-1.fok még csak ME, Tulajdonság előnyöket
-2.fok: Előny-1 harcra (támadás, sebzés), Hátrány-1 VÉ, ME dobásra: Előny-1
-3.fok: Előny-2 harcra (támadás, sebzés), Hátrány-2 VÉ, ME dobásra: Előny-2
+1.fok
+- még csak ME
+- Tulajdonság előnyök
+2.fok
+- támadás, sebzés: Előny-1
+- VÉ: Hátrány-1
+- ME dobásra: Előny-1
+3.fok
+- támadás, sebzés: Előny-2
+- VÉ: Hátrány-2
+- ME dobásra: Előny-2
 ```
 
 <br />
