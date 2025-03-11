@@ -33,7 +33,7 @@
 ---
 ## Esés/zuhanás, megégés, zúzódásból adódó sebesülések
 
-Ez is `k20+X`. Kéne pár irányelv. Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
 <br />
 
