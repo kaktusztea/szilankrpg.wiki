@@ -42,16 +42,6 @@ Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 b�
 <br />
 
 ---
-## re-tag new commits
-
-- Minden detached tag-et áttenni a master branch-en levő azonos commitra
-- [retag_szilank.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/retag_szilank.py)
-- zero tag: 0.4.2.7 (64708f01acdf89de31ed68a71304809dee2ba12a)
-- First detached tag: 0.4.2.9 (b42590dcd6227bec99a07341c358aec16a67934d)
-
-<br />
-
----
 ## FP példák
 
 [Bővebben](TODO.ISSUE.harcrendszer#fp-alkalmaz%C3%A1s-p%C3%A9ld%C3%A1k)
