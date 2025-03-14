@@ -74,7 +74,7 @@ Csak a létszám és a csapattagok Támadó, Védekező ismerete számít.
 ---
 ## [Nem harci sebződések](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
-Kidolgozni.
+Kidolgozni rá legalább 1 modellt.
 
 <br />
 
