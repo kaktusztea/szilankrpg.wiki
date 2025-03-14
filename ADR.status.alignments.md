@@ -12,6 +12,7 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 - Milyen Státuszoknál legyen a VÉ csökkentésre Előny-1/2 vagy Hátrány-1/2 és mit jelentsen?
   - `kiskocka-1 - kiskocka - nagykocka → nagykocka +1`
   - a fenti skálán lehet ugrálni fel-le
+- Ha nem ad plusz `TÉ`, vagy mínusz `VÉ`módosítót egy-egy harci helyzet, csak újradobást (Előny), akkor bejöhet olyan szitu, hogy nem tudom meglepetésből se eltalálni a tápos ellenfelet. Mondjuk nyomhatok Támadó Taktikát, az igaz...
 
 <br />
 
