@@ -25,7 +25,7 @@ Meglevő [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/ma
 ## Támadó-alakzat fortély
 
 Kiterjeszti: Alakzatharc-képzettség (Normál)
-
+⭕TODO⭕
 
 ```
 1.fok: alapértékkel használhatod az Alakzatharc képzettséget
@@ -33,6 +33,8 @@ Kiterjeszti: Alakzatharc-képzettség (Normál)
 ```
 
 ## Védekező-alakzat fortély
+
+⭕TODO⭕
 
 Kiterjeszti: Alakzatharc-képzettség (Normál)
 
@@ -44,9 +46,39 @@ Kiterjeszti: Alakzatharc-képzettség (Normál)
 <br />
 
 ---
-# ⚜️`1.ESET`: Egyének vs Alakzat
+## Alakzat csoportos képzettség-szint számítása
 
-## Alakzat tagjának Alakzatharc képzettség-szintje
+```
+Alakzatharc képzettség-szint
+ - csoportos fizikai próbatétel szerint
+```
+
+Alapul vesszük: a fenti **Alakzatharc képzettség-szint** értéket minden résztvevőnél az alakzatban a "[Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel)" típusú kooperációs modellt használva.
+⭕TODO⭕
+
+## Alakzat csoportos Támadó szintje
+
+```
+Alakzat képzettség-szint
+
+Kiterjeszti:
+  MIN(Támadó-alakzat fortély)
+```
+
+Az alakzat összes tagja közül a legalacsonyabb 🔆**Támadó-alakzat** fortély fok számít (0, 1, 2. fok).
+
+Ez terjeszti ki az Alakzatharc képzettséget.⭕TODO⭕
+
+Normál kiterjesztéssel: 🔆**Támadó-alakzat** fortély.
+  - Ha nincs meg, akkor szokásos `-3` szint
+  - `1.fok`: képzettség alapértéke
+  - `2.fok`: képzettség alapértéke `+2 szint`
+ ⭕TODO⭕
+
+# ⚜️Alakzat tagjának Alakzatharc képzettség-szintje
+
+⭕TODO⭕ Mindent ez alatt átdolgozni.
+
 
 Egy adott ember Alakzatharc képzettség-szintjének az alakzat részeként `2` verziója van:
 - támadó szint
@@ -81,17 +113,6 @@ Ekkor Borz
 
 <br />
 
-## Alakzatharc csoportos bónuszainak számítása (Támadó és Védekező)
-
-Alapul vesszük: a fenti Alakzatharc képzettség-szint értéket minden résztvevőnél az alakzatban külön **TÁMADÓ** és **VÉDŐ** típus szerint, majd ezekből meghatározzuk a teljes alakzat **Alakzatharc képzettség-szint** értékét (**TÁMADÓ** és **VÉDŐ** típus szerint itt is). 
-
-A fenti  "[Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel)" típusú kooperációs modellt használjuk az **Alakzatharc** képzettségre.
-
-```
-TÁMADÓ Alakzatharc képzettség-szint
-
-VÉDEKEZŐ Alakzatharc képzettség-szint
-```
 
 ### ⚡Példa: 5 fős alakzat
 
