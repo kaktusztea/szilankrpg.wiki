@@ -3,6 +3,15 @@
 ### [Manőverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_00_manoverek.md)
 
 ---
+## Manővereket lehessen támadó/védő taktikával együtt végezni?
+
+Elvileg nem (??). Csekkolni a leírást.
+
+Manőver példák aktualizáltak?
+
+<br />
+
+---
 ## Statikus módositók Manőverekre
 
 Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
@@ -12,15 +21,6 @@ Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
 - Legyen szinkronban minden hátulról végrehajtott manőver: `-4` nehézséggel a szemből végzetthez képest.
 - Pl. a Belharcba kerüles bónusza Nehézsége: `10-4`
 - Pl2. a Leütés hátulról Nehézsége: `10-4` (fej)
-
-<br />
-
----
-## Manővereket lehessen támadó/védő taktikával együtt végezni?
-
-Elvileg nem (??). Csekkolni a leírást.
-
-Manőver példák aktualizáltak?
 
 <br />
 
