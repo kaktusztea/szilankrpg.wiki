@@ -6,15 +6,6 @@
 
 <br />
 
----
-## [Alakzatharc ADR](ADR.alakzatharc)
-
-- hozzáigazítása [Kooperáció csoportos fizikai](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) modellhez
-- Új fortélyok: Támadó alakzat, Védekező alakzat (még csak ADR-ben! Meg kell beszélni)
-- [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) hozzáigazítása
-- Alakzatharc ADR átvezetése éles doksiba (Ha már átbeszéltük)
-
-<br />
 
 ---
 ## FP példák
@@ -63,11 +54,9 @@ Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 b�
 <br />
 
 ---
-## Példa alakzatok
+## [Alakzatharc ADR](ADR.alakzatharc)
 
-Alakzatharchoz csinálni néhányat, ha megvan a végső modell.
-
-Csak a létszám és a csapattagok Támadó, Védekező ismerete számít.
+Átvezetése éles doksiba (Ha már átbeszéltük)
 
 <br />
 
