@@ -21,6 +21,27 @@ Megírni, a konklúziókat beírni a doksiba.
 <br />
 
 ---
+## [Nem harci sebződések](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+
+Kidolgozni rá legalább 1 modellt.
+
+<br />
+
+---
+## Taktika + Hadászat
+
+Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
+
+<br />
+
+---
+## [Alakzatharc ADR](ADR.alakzatharc)
+
+Átvezetése éles doksiba (Ha már átbeszéltük)
+
+<br />
+
+---
 ## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Újragondolni a bónuszokat. Nagyon sok számolást igényelnek.
@@ -42,27 +63,6 @@ Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 b�
 - VÉ: Hátrány-2
 - ME dobásra: Előny-2
 ```
-
-<br />
-
----
-## [Nem harci sebződések](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
-
-Kidolgozni rá legalább 1 modellt.
-
-<br />
-
----
-## Taktika + Hadászat
-
-Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
-
-<br />
-
----
-## [Alakzatharc ADR](ADR.alakzatharc)
-
-Átvezetése éles doksiba (Ha már átbeszéltük)
 
 <br />
 
