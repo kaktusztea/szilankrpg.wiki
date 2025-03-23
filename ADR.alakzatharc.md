@@ -162,7 +162,7 @@ Az Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékére (mi
 
 Látható, hogy `1` körön belül kell annyira "leverni" az alakzat Védő Értékét, hogy aztán találatot érhessünk el.
 
-Tipp: erre használható esetlegesen a Plusz támadás taktika. ⭕TODO: relative link⭕
+Tipp: erre használható esetlegesen a [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika).
 
 <br />
 
