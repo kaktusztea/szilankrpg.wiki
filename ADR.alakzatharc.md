@@ -45,8 +45,8 @@ Ami paraméter lehet:
 ⚜️ **Alakzatszint**
 - [Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) szerint a csapat **Alakzatharc képzettség** átlaga
     - Parancsnok fortély enyhít a csoportos büntetéseken
-- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Támadófok**  → Támadószint
-- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Védekezőfok** → Védekezőszint
+- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Támadófok**  → ⚜️Támadószint
+- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Védekezőfok** → ⚜️Védekezőszint
 
 
 ---
