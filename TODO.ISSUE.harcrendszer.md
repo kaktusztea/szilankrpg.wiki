@@ -39,17 +39,6 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 <br />
 
 ---
-## FP alkalmazás példák
-
-[link](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md#-p%C3%A9lda-fp-alkalmaz%C3%A1s%C3%A1ra)
-
-- leütés
-- mérgezés
-
-
-<br />
-
----
 ## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
 
 - [S4 kategória sebesülés](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_03_sebesules.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
