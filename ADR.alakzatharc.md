@@ -116,7 +116,7 @@ Csámpa
 🔆**Alakzat TÉ értéke**
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
 - `TÉ bónusz`
-    - **Támadószint** (`1`) mint egy extra harcmodorból adódó érték
+    - **Támadószint** (`1`) mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
     - `TÉ: -20` (`1.szinten` még büntetés van (a tagok inkább zavarják még egymást))
 
 
