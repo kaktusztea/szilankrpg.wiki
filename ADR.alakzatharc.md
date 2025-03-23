@@ -18,7 +18,7 @@ Ami paraméter lehet:
 <br />
 
 ---
-## TODO
+## Változások (TODO)
 
 - Új képzettség: Alakzatharc
 - [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) kettéválik
