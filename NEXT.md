@@ -46,13 +46,6 @@ Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 b�
 <br />
 
 ---
-## [Alakzatharc ADR](ADR.alakzatharc)
-
-Átvezetése éles doksiba (Ha már átbeszéltük)
-
-<br />
-
----
 ## [Nem harci sebződések](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
 Kidolgozni rá legalább 1 modellt.
@@ -63,6 +56,13 @@ Kidolgozni rá legalább 1 modellt.
 ## Taktika + Hadászat
 
 Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
+
+<br />
+
+---
+## [Alakzatharc ADR](ADR.alakzatharc)
+
+Átvezetése éles doksiba (Ha már átbeszéltük)
 
 <br />
 
