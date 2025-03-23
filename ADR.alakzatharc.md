@@ -20,8 +20,10 @@ Ami paraméter lehet:
 ---
 ## TODO
 
-- Meglevő [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) szűnjön meg.
-- Legyen új képzettség: Alakzatharc
+- Meglevő [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) váljon ketté
+  - Támadó-alakzat fortély
+  - Védekező-alakzat fortély
+- Új képzettség: Alakzatharc
 
 <br />
 
