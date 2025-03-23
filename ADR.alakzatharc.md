@@ -20,13 +20,14 @@ Ami paraméter lehet:
 ---
 ## TODO
 
-- Meglevő [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) váljon ketté
+- Új képzettség: Alakzatharc
+- [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) kettéválik
   - Támadó-alakzat fortély
   - Védekező-alakzat fortély
 - Új: Parancsnok fortély: a [csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) esetén csökkenti a büntit
   - [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély megmarad a Csoportos szellemi próbatétel tápolására
   - ez a fortély a fizikai büntetéseit csökkenti
-- Új képzettség: Alakzatharc
+
 
 <br />
 
