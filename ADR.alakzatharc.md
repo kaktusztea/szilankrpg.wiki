@@ -23,6 +23,8 @@ Ami paraméter lehet:
 - Meglevő [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) szűnjön meg.
 - Legyen új képzettség: Alakzatharc
 
+<br />
+
 ---
 ## Alakzat egyedi jellemzői
 
