@@ -29,6 +29,8 @@ Ami paraméter lehet:
   - ez a fortély a [csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) esetén csökkenti a büntit
 - írni néhány példát: falanx, testudo, stb. Ezek egyedi szabályokban nem jelennek meg, de meg lehet említeni, hogy inkább támadó, vagy védekező jellegűek.
 
+⭕TODO: ha élesbe megy, abszolút linkek cseréje relatív linkekre⭕
+
 <br />
 
 ---
@@ -54,11 +56,11 @@ Ami paraméter lehet:
 
 **TÉ SUMMA**
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
-- `TÉ bónusz`: **Támadószint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md) ⭕TODO: relatív link⭕
+- `TÉ bónusz`: **Támadószint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
 
 **VÉ SUMMA**
 - Alakzat tagjainak fegyveres `VÉ` átlaga 
-- `VÉ bónusz`:  **Védekezőszint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md) ⭕TODO: relatív link⭕
+- `VÉ bónusz`:  **Védekezőszint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
 - Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő`)
 
 🔆**Megjegyzés**
