@@ -27,7 +27,7 @@ Ami paraméter lehet:
 - Új: **Parancsnok** fortély
   - [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély megmarad a Csoportos szellemi próbatétel tápolására
   - ez a fortély a [csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) esetén csökkenti a büntit
-
+- írni néhány példát: falanx, testudo, stb. Ezek egyedi szabályokban nem jelennek meg, de meg lehet említeni, hogy inkább támadó, vagy védekező jellegűek.
 
 <br />
 
