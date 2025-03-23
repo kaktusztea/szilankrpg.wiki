@@ -7,18 +7,11 @@
 
 Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
 
-**Hátulról**: `-4`-et ad a **Nehézségre** mindig.
-
-<br />
-
----
-## "Hátulról" - work módosító
-
-Legyen szinkronban minden hátulról végrehajtott manőver: `-4` nehézséggel a szemből végzetthez képest.
-
-Pl. a Belharcba kerüles bónusza Nehézsége: `10-4`
-
-Pl2. a Leütés hátulról Nehézsége: `10-4` (fej)
+**Hátulról**
+- `-4`-et ad a **Nehézségre** mindig.
+- Legyen szinkronban minden hátulról végrehajtott manőver: `-4` nehézséggel a szemből végzetthez képest.
+- Pl. a Belharcba kerüles bónusza Nehézsége: `10-4`
+- Pl2. a Leütés hátulról Nehézsége: `10-4` (fej)
 
 <br />
 
