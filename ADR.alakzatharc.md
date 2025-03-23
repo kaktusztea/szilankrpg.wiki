@@ -117,7 +117,7 @@ Csámpa
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
 - `TÉ bónusz`
     - **Támadószint** (`1`) mint egy extra harcmodorból adódó érték
-    - `TÉ: -20` (`1.szinten` még büntetés van, a tagok egymás zavarják)
+    - `TÉ: -20` (`1.szinten` még büntetés van (a tagok inkább zavarják még egymást))
 
 
 🔆**Alakzat VÉ értéke**
