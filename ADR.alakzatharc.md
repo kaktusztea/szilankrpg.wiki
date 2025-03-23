@@ -17,105 +17,49 @@ Ami paraméter lehet:
 
 <br />
 
-
 ---
 ## TODO
 
 - Meglevő [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) szűnjön meg.
 - Legyen új képzettség: Alakzatharc
 
-
-
 ---
-## Az alakzat csoportos Támadó szintje
+## Alakzat egyedi jellemzői
 
-```
-Alakzatharc képzettség-szint
- → csoportos fizikai próbatétel szerint
-```
+⚜️ **Támadófok**
+- `MIN(Támadó-alakzat fortély)`
+- Legalacsonyabb **Támadó-alakzat** fortély foka (csapattagok között)
 
- A fenti **Alakzatharc képzettség-szint** értéket a "[Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel)" típusú kooperációs modellt használva állapítjuk meg.
+⚜️ **Védekezőfok**
+- `MIN(Védekező-alakzat fortély)`
+- Legalacsonyabb **Védekező-alakzat** fortély foka (csapattagok között)
 
-```
-Alakzat csoportos képzettség-szint
-→ Kiterjeszti:  MIN(Támadó-alakzat fortély)
-```
+⚜️ **Alakzatszint**
+- [Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) szerint a csapat **Alakzatharc képzettség** átlaga
+    - Parancsnok fortély enyhít a csoportos büntetéseken
+- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Támadófok**  → Támadószint
+- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Védekezőfok** → Védekezőszint
 
-Alakzat csoportos képzettség-szintjét Normál módban kiterjeszti a Támadó-alakzat fortély.\
-Az alakzat összes résztvevő karaktere közül a legalacsonyabb 🔆**Támadó-alakzat** fortély fok számít (`0, 1, 2. fok`).
-  - `0.fok`: szokásos `-3` szint büntetés
-  - `1.fok`: képzettség alapértéke
-  - `2.fok`: képzettség alapértéke `+2 szint`
-
-```
-TÉ bónusz =
-  Támadó képzettség-szint
-  mint harcmodor
-```
-
-<br />
-
----
-## Az alakzat csoportos Védekező szintje
-
-```
-Alakzatharc képzettség-szint
- → csoportos fizikai próbatétel szerint
-```
-
- A fenti **Alakzatharc képzettség-szint** értéket a "[Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel)" típusú kooperációs modellt használva állapítjuk meg.
-
-```
-Alakzat csoportos képzettség-szint
-→ Kiterjeszti:  MIN(Védekező-alakzat fortély)
-```
-
-Alakzat csoportos képzettség-szintjét Normál módban kiterjeszti a **Védekező-alakzat** fortély.\
-Az alakzat összes résztvevő karaktere közül a legalacsonyabb 🔆**Védekező-alakzat** fortély fok számít (`0, 1, 2. fok`).
-  - `0.fok`: szokásos `-3` szint büntetés
-  - `1.fok`: képzettség alapértéke
-  - `2.fok`: képzettség alapértéke `+2 szint`
-
-```
-VÉ bónusz =
-  Védekező képzettség-szint
-  mint harcmodor
-```
-
-<br />
 
 ---
 ## Alakzat harcértékeinek meghatározása
 
-```
-Átlagos harcérték
-  + Alakzatharc csoportos bónuszai
-  (TÉ és VÉ külön)
-```
-
 **TÉ SUMMA**
-- Alakzat tagjainak `TÉ` átlaga 
-- Lovaglás bónuszok is beszámítanak ha hátasokon van az alakzat
-- `TÉ bónusz`
-	- Alakzatharc-képzettség csoportos TÉ bónusza (**Támadó-alakzatra**)
-	- `TÉ` bónusz úgy működik, mintha egy extra harcmodorból adódó érték lenne
+- Alakzat tagjainak fegyveres `TÉ` átlaga 
+- `TÉ bónusz`: **Támadószint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md) ⭕TODO: relatív link⭕
 
 **VÉ SUMMA**
-- Alakzat tagjainak `VÉ` átlaga 
-- Lovaglás bónuszok is beszámítanak ha hátasokon van az alakzat
-- `VÉ bónusz`
-	- Alakzatharc-képzettség csoportos VÉ bónusza (**Védő-alakzatra**)
-	- `VÉ` bónusz úgy működik, mintha egy extra harcmodorból adódó érték lenne
+- Alakzat tagjainak fegyveres `VÉ` átlaga 
+- `VÉ bónusz`:  **Védekezőszint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md) ⭕TODO: relatív link⭕
 - Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő`)
 
 🔆**Megjegyzés**
-- Fegyveres `TÉ/VÉ` harcértékeket vesszük
 - Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
 
 <br />
 
 ---
-## ⚡Példa: 5 fős alakzat
+## ⚡Példa: 4 fős alakzat
 
 Borz
 - Alakzatharc: `6.szint`
@@ -132,23 +76,50 @@ Rühes
 - Támadó-alakzat fortély: `0.fok`
 - Védekező-alakzat fortély: `2.fok`
 
+Csámpa
+- Alakzatharc: `10.szint`
+- Támadó-alakzat fortély: `1.fok`
+- Védekező-alakzat fortély: `2.fok`
+
 <br />
 
-TÁMADÓ Alakzatharc képzettség-szint (csoportos): `1`
-- `1 == 6 -(2x1) -3`
+---
+⚡Támadófok: `0`
+- `MIN(2; 1; 0; 1)`
+
+⚡Védekezőfok: `2`
+- `MIN(2; 2; 2; 2)`
+
+⚡Alakzatszint: `6 - (2x1) → 4`
 - legalacsonyabb képzettség: `6`
-- mindkét társ `3`-on belül van, tehát tehát `-(2x1)` büntetés
-- Kiterjeszti: MIN(Támadó-alakzat fortély): `0.fok` →  `-3` büntetés
+- két társ van `3` szint "távon" belül, tehát tehát `-(2x1)` büntetés
+
+⚡Támadószint: `1`
+- Alakzatszint (`4`): kiterjeszti **Támadófok** (`0`)
+- `0.fok: -3 büntetés`
+- `4 - 3 → 1`
+
+⚡Védekezőszint: `6`
+- Alakzatszint (`4`): kiterjeszti **Védekezőfok** (`2`)
+- `2.fok: +2 bónusz`
+- `4 + 2 → 6`
+
+---
+🔆**Alakzat TÉ értéke**
+- Alakzat tagjainak fegyveres `TÉ` átlaga 
+- `TÉ bónusz`
+    - **Támadószint** (`1`) mint egy extra harcmodorból adódó érték
+    - `TÉ: -20` (`1.szinten` még büntetés van, a tagok egymás zavarják)
 
 
-VÉDEKEZŐ Alakzatharc képzettség-szint (csoportos): `6`
-- `6 == 6 -(2x1) +2`
-- legalacsonyabb képzettség: `6`
-- mindkét társ `3`-on belül van, tehát tehát `-(2x1)` büntetés
-- Kiterjeszti: MIN(Védekező-alakzat fortély): `2.fok` →  `+2` bónusz
-
-⭕TODO: TÉ bónusz, VÉ bónusz meghatározása⭕
-⭕TODO: végső harcérték meghatározása⭕
+🔆**Alakzat VÉ értéke**
+- Alakzat tagjainak fegyveres `VÉ` átlaga 
+- `VÉ bónusz`
+    - **Védekezőszint** (`6`) mint egy extra harcmodorból adódó érték
+    - `VÉ: +9`
+- `VÉ bónusz - tagok száma után`
+    - `4` fős a csapat, `VÉ: +3/fő`
+    - `VÉ: +12`
 
 <br />
 
