@@ -1,28 +1,55 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+## Mágia és varázslás hossz, komponensek és alignments
+
+Grimoire mágia 4 szintje
+- Rítus - Beleélés - Összpontosítás - ??
+- ezekre is hassanak a status alignment-ek!
+- Ha már magas tudású és nem kell rítus, akkor azt már nem lehet zavarni
+
+- VAGY: a mellékhatások legyenek erősebbek minél nagyobb a Komplexitás 
+- VAGY: mágia Erőssége minél magasabb, annál nagyobb a mellékhatás
+
+- Erősség és Komplexitás:
+  - az Erősség csak biztos tudásból mehessen - így megspórolunk egy dobást
+
+
+Hangulat, összhang
+- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
+
+<br />
+
+---
 ## Manahasználat hatása
 
 - Valamelyik Tradíció legyen mana-junkie. Minél gyakrabban használja, annál nehezebben kontrollálja.
 - Manafertőzés (ugyanez, más mechanika)
 - "Channeling" képzettség vagy fortély: minél magasabb, annál tisztábban tudja átengedni magán a manát. Annál kevésbé rombolja a fizikai testét a mana.
 
+<br />
+
 ---
 ## Elemi mágia - Kitörés
 
 Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
+
+<br />
 
 ---
 ## Élő gondolatolvasás harc közben
 
 bónuszt ad
 
+<br />
 
 ---
 ## Mágiaérzékelés
 
 Hova tartozik, mi a menete? Metamágia formula? Aurafejlesztés próba?
 
+<br />
 
+---
 ## Térmágia
 
 Mágiacsapdák
@@ -101,21 +128,29 @@ Szerintem `max +/-50%`
 Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
 Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni. Mennyire érződik a mana felvonása. Vagy ha nem felvonja hanem rögtön varázsol is.
 
+<br />
+
 ---
 
 ## Halottbeszéltetés
 Halottbeszéltetés (testbe visszaidézve könnyebb)
+
+<br />
 
 ---
 ## Tapadás/tapadósság mágia
 
 Összhangok, követelmények
 
+<br />
+
 ---
 ## Mágikus érzékelés
 
 Minél alaposabb, annál manaigényesebb körönként. 1-5?
 Szint == Nehézség??
+
+<br />
 
 ---
 ## Apró varázslatok
@@ -128,16 +163,21 @@ Hogy tudjon aprókat is varázzolni, ne csak kombájn mód legyen.
 
 megcseréli a jobb-balkezességet
 
+<br />
 
 ---
 ## Elemi erő
 
 Az ütések gyengítsék! Ennek is 3 féle SFÉ-je legyen? Szúrás ellen a leggyengébb. Vágás, zúzás ellen kb. ugyanakkora.
 
+<br />
+
 ---
 ## Mágikus jelek védelmei
 
 Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap mágia ellen?
+
+<br />
 
 ---
 ## Jelmágia visszafogása
@@ -146,17 +186,20 @@ Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap m�
 
 - az ilyen tárgyak zavarjanak bele a varázslásba (ha több van belőlük)
 
+<br />
 
 ---
 ## Mágia pool
 
 Egy adott hatás mana igénye nem konstans. Ez egy keret, amiből egy adott tartományon belül fenntartható egy konstans állapot. Pl. enyhe öröm, kártevők távoltartása.
 
+<br />
 
 ---
 ## Mágia előkészítése és megbízhatóság
 Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 
+<br />
 
 ---
 ## Manaháló
@@ -168,10 +211,14 @@ Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-1
 3: 2x manaköltség
 4: 1,5x manaköltség
 
+<br />
+
 ---
 ## Varázslás mellékhatások
 
 Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
+
+<br />
 
 ---
 ## Varázslatok "érlelése"
@@ -180,11 +227,14 @@ Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
 
 Játéktechnikailag még nem tudom, mi értelme lenne, de jól hangzik :)
 
+<br />
+
 ---
 ## Varázsló aura jellege
 
 A varázsló személyiségétől, aurájától függően mást és mást érezhet az áldozat, ha a mágia aktiválódik rajta. Ha a varázsló odafigyel ennek elrejtésére (+3 szegmens pl.) akkor az áldozat nem érzi ezt.
 
+<br />
 
 ---
 ## Ceremoniális mágiák
@@ -197,6 +247,8 @@ Pár alapkoncepció:
 - Varázsatok „megkötése”, tárgyba foglalása
 - M*-os könyvekből ötleteket átemelni a játékba (varázslatok, hangulati elemek)
 
+<br />
+
 ---
 ## Idegen ceremoniális mágiák
 
@@ -206,15 +258,21 @@ Olyanok, amelyeket alapból nem ismer a varázshasználó, hiába ismer egy haso
 
 Kérdés, hogy hogyan alkalmazhasson, más mágiákat.
 
+<br />
+
 ---
 ## Varázslatok időtartama
 
 Valamilyen reform kéne a mostani helyett, mert az elég béna.
 
+<br />
+
 ---
 ## Drágakőmágia és Rúnamágia
 
 Drágakőmágia és Rúnamágia külön mágiaiskola lesz, képzettségként megszűnnek.
+
+<br />
 
 ---
 ## Szeráfi mágiák
@@ -229,11 +287,14 @@ Drágakőmágia és Rúnamágia külön mágiaiskola lesz, képzettségként meg
 - Avatár
 - Nagyon kevés szabály, inkább hangulati festés
 
+<br />
+
 ---
 ## Babonák beépítése
 
 Például víz felett rossz aludni, stb
 
+<br />
 
 ---
 ## Villámmágia
@@ -241,9 +302,9 @@ Például víz felett rossz aludni, stb
 Villámot kontrollálni is tudni kell.
 
 Sokkal randomabb legyen a sebzés (ez már ÉP!!)
-- Nem villámmester: SP/X ÉP.
-- Villámmester: SP/Y ÉP
-ahol Y<X
+- Nem villámmester: `SP/X ÉP`.
+- Villámmester: `SP/Y ÉP`
+ahol `Y<X`
 
 Most nem sebezhet ÉP-t a villám. Ez hülyeség.
 - Villámmester
@@ -251,6 +312,7 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
   - legyenek villámrúnák, amik felrajzolhatóak (kézre, testre, tárgyra(?))
 - Villám lövés után ózon szag terjenghet a varázsló körül. Esetleg ha magas szintű, akkor folyamatosan.
 
+<br />
 
 ---
 ### Mágia sebzése
@@ -259,7 +321,7 @@ Noro:\
 "Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagyméretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az Fp-t, vagy erősíteni kell az Fp/Ép átváltást (pld kitörésnél minden 4 Fp után 1 Ép teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
 Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bármi mást feltételezni"
 
-
+<br />
 
 ---
 ### Asztrálmágia
@@ -277,6 +339,7 @@ Vegyes ötletek.
   - Ehhez lehetne követelmény valamilyen alacsonyabb szintű művészet
 - Alacsony szinten a varázslón is átmegy gyengén az érzelem, amit kiváltani akar. ??
 
+<br />
 
 ---
 ## Asztrálvilág lények, varázslás
@@ -291,6 +354,7 @@ Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző ha
 
 Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsíkon és könnyen rájuk akadnak asztrállények. Hely Aura vs JK Aura.
 
+<br />
 
 ---
 ### Mentálmágia
@@ -300,10 +364,14 @@ Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsí
 - Állatokra asztrál- és mentálmágia követelmény
   - Természetjárás? Idomítás?
 
+<br />
+
 ---
 ### Fénymágia
 
 Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön ugyanazt megcsinálni, mint a bárdmágiát alkalmazónak és a nehézsége is magasabb legyen. (vagy csak a nehézség legyen magasabb...?)
+
+<br />
 
 ---
 ### Csendmágia
@@ -334,6 +402,8 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
 - a távolság függvényében 
   - intenzívebben halkul a hang (tehát, ha a sima beszédet eddig 10m-ről közepesen jól lehetett hallani, akkor most már csak rosszul)
 
+<br />
+
 ---
 ## "Varázsló/boszorkány iskolák"
 
@@ -348,6 +418,8 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
 - Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)  
   - Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
   - És adjanak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_).
+
+<br />
 
 ---
 ## Mágia taniskolákat meghatározni az egyes Tradíciók alá
