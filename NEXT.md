@@ -6,14 +6,6 @@
 
 <br />
 
-
----
-## FP példák
-
-[Bővebben](TODO.ISSUE.harcrendszer#fp-alkalmaz%C3%A1s-p%C3%A9ld%C3%A1k)
-
-<br />
-
 ---
 ## Maradék nyitott Manőver témákat lezárni
 
