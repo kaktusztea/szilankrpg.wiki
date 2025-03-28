@@ -39,16 +39,18 @@ Ami paraméter lehet:
 ⚜️ **Támadófok**
 - `MIN(Támadó-alakzat fortély)`
 - Legalacsonyabb **Támadó-alakzat** fortély foka (csapattagok között)
+- Bónusz `+2 / fok`
 
 ⚜️ **Védekezőfok**
 - `MIN(Védekező-alakzat fortély)`
 - Legalacsonyabb **Védekező-alakzat** fortély foka (csapattagok között)
+- Bónusz `+2 / fok`
 
 ⚜️ **Alakzatszint**
 - [Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) szerint a csapat **Alakzatharc képzettség** átlaga
     - Parancsnok fortély enyhít a csoportos büntetéseken
-- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Támadófok**  → ⚜️Támadószint
-- [Normál kiterjesztés](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_01_kepzettsegek_fortelyok_kapcsolata.md#-21-norm%C3%A1l-kiterjeszt%C3%A9s): **Védekezőfok** → ⚜️Védekezőszint
+- ⚜️Támadószint: `Alakzatszint + Támadófok bónusz`
+- ⚜️Védekezőszint: `Alakzatszint + Védekezőfok bónusz`
 
 
 ---
@@ -104,29 +106,29 @@ Csámpa
 - legalacsonyabb képzettség: `6`
 - két társ van `3` szint "távon" belül, tehát tehát `-(2x1)` büntetés
 
-⚡Támadószint: `1`
+⚡Támadószint: `4`
 - Alakzatszint (`4`): kiterjeszti **Támadófok** (`0`)
-- `0.fok: -3 büntetés`
-- `4 - 3 → 1`
+- `0.fok: nincs bónusz`
+- `4 + 0 = 4`
 
-⚡Védekezőszint: `6`
+⚡Védekezőszint: `8`
 - Alakzatszint (`4`): kiterjeszti **Védekezőfok** (`2`)
-- `2.fok: +2 bónusz`
-- `4 + 2 → 6`
+- `2.fok: +4 bónusz`
+- `4 + 4 = 8`
 
 ---
 🔆**Alakzat TÉ értéke**
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
 - `TÉ bónusz`
-    - **Támadószint** (`1`) mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
-    - `TÉ: -20` (`1.szinten` még büntetés van (a tagok inkább zavarják még egymást))
+    - **Támadószint** (`4`) mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
+    - `TÉ: +3` (`4.szinten` ennyi bónusz jár)
 
 
 🔆**Alakzat VÉ értéke**
 - Alakzat tagjainak fegyveres `VÉ` átlaga 
 - `VÉ bónusz`
-    - **Védekezőszint** (`6`) mint egy extra harcmodorból adódó érték
-    - `VÉ: +9`
+    - **Védekezőszint** (`8`) mint egy extra harcmodorból adódó érték
+    - `VÉ: +15`
 - `VÉ bónusz - tagok száma után`
     - `4` fős a csapat, `VÉ: +3/fő`
     - `VÉ: +12`
