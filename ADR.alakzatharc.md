@@ -1,9 +1,7 @@
 # Tervezésnapló: Alakzatharc
 **2025-02-08**
 
-→ [Harci alakzatok főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_alakzatharc.md)
-
-→ [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md)
+→ [Harc alakzatban főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
 Hogyan modellezzük a csoportos, alakzatba szerveződött harci erők értékeit, viselkedését?
 
@@ -18,58 +16,47 @@ Ami paraméter lehet:
 <br />
 
 ---
-## Változások (TODO)
+## Harc alakzatban
 
-- Új képzettség: Alakzatharc
-- [Alakzatharc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzatharc.md) kettéválik
-  - **Támadó-alakzat** fortély
-  - **Védekező-alakzat** fortély
-- Új: **Parancsnok** fortély
-  - [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély megmarad a Csoportos szellemi próbatétel tápolására
-  - ez a fortély a [csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) esetén csökkenti a büntit
-- írni néhány példát: falanx, testudo, stb. Ezek egyedi szabályokban nem jelennek meg, de meg lehet említeni, hogy inkább támadó, vagy védekező jellegűek.
+Mikor összehangoltan, csoportban mozognak harcosok, akkor komoly előnyt képesek kiépíteni. Az egyén feladata ellenük nagyon nehézzé válik, ilyenkor leginkább egy másik alakzat az, ami hatékonyan képes lehet vele felvenni a harcot.
 
-⭕TODO: ha élesbe megy, abszolút linkek cseréje relatív linkekre⭕
+Az alakzat tagjai küzdhetnek különféle harcmodorokban - a lényeg az összeszokottság. Nem készítünk külön szabályokat az összeszokottság mértékének módosítóira - egy heroikus rendszerben valószínűleg összeszokott csapat indít csak csoportos támadást.
 
-<br />
-
----
 ## Alakzat egyedi jellemzői
 
 ⚜️ **Támadófok**
-- `MIN(Támadó-alakzat fortély)`
-- Legalacsonyabb **Támadó-alakzat** fortély foka (csapattagok között)
+- `MIN(`Támadó-alakzat` fortély)`
+- Legalacsonyabb [Támadó-alakzat](fortelyok.harci/alakzat_tamado.md) fortély foka (csapattagok között)
 - Bónusz `+2 / fok`
 
 ⚜️ **Védekezőfok**
 - `MIN(Védekező-alakzat fortély)`
-- Legalacsonyabb **Védekező-alakzat** fortély foka (csapattagok között)
+- Legalacsonyabb [Védekező-alakzat](fortelyok.harci/alakzat_vedekezo.md) fortély foka (csapattagok között)
 - Bónusz `+2 / fok`
 
 ⚜️ **Alakzatszint**
-- [Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) szerint a csapat **Alakzatharc képzettség** átlaga
-- Parancsnok⭕ fortély enyhít a csoportos büntetéseken
+- [Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) szerint a csapat [Alakzatharc](kepzettsegek.primer.harci/alakzatharc.md) képzettség átlaga
+- [Parancsnok](fortelyok.harci/parancsnok.md) fortély enyhít a csoportos büntetéseken
 
 ---
 
-⚜️Támadószint: `Alakzatszint + Támadófok bónusz`
+⚜️**Támadószint**: `Alakzatszint + Támadófok bónusz`
 
-⚜️Védekezőszint: `Alakzatszint + Védekezőfok bónusz`
+⚜️**Védekezőszint**: `Alakzatszint + Védekezőfok bónusz`
 
 ---
 ## Alakzat harcértékeinek meghatározása
 
 **TÉ SUMMA**
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
-- `TÉ bónusz`: **Támadószint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
+- `TÉ bónusz`: **Támadószint** mint egy extra [harcmodorból adódó érték](062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
 
 **VÉ SUMMA**
 - Alakzat tagjainak fegyveres `VÉ` átlaga 
-- `VÉ bónusz`:  **Védekezőszint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
+- `VÉ bónusz`:  **Védekezőszint** mint egy extra [harcmodorból adódó érték](062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
 - ⭕Legyen?⭕Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő;  max +30 VÉ`)
 
-🔆**Megjegyzés**
-- Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
+🔆**Megjegyzés**: [Lovaglás bónuszai](067_01_lovas_harc_szabalyok.md#lovasl%C3%A9glovas-harc%C3%A9rt%C3%A9kek-kisz%C3%A1m%C3%ADt%C3%A1sa) is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
 
 <br />
 
@@ -99,6 +86,8 @@ Csámpa
 <br />
 
 ---
+## ⚡Harcértékek: 4 fős alakzat
+
 ⚡Támadófok: `0`
 - `MIN(2; 1; 0; 1)`
 
@@ -122,7 +111,7 @@ Csámpa
 ---
 🔆**Alakzat TÉ értéke**
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
-- `TÉ bónusz`: **Támadószint** (`4`) mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
+- `TÉ bónusz`: **Támadószint** (`4`) mint egy extra [harcmodorból adódó érték](062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
     - `TÉ: +3` (`4.szinten` ennyi bónusz jár)
 
 🔆**Alakzat VÉ értéke**
@@ -143,7 +132,7 @@ Csámpa
  Max 30 (3 x 10)
 ```
 
-A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván felmerül, hogy egy képzett harcosoknál ez többet kéne adjon, **viszont** ezt az Alakzatharc képzettség-szintből adódó bónuszokkal szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
+A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván felmerül, hogy egy képzett harcosoknál ez többet kéne adjon, **viszont** ezt az [Alakzatharc](kepzettsegek.primer.harci/alakzatharc.md) képzettség-szintből [adódó bónuszokkal](062_02_harcmodor_kepzettsegek_es_bonuszaik.md) szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
 
 Miért csak `VÉ` bónuszt ad?\
 Mert a támadás bónuszok az **Alakzatharc képzettség-szintből** jönnek.\
@@ -166,7 +155,7 @@ Az Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékére (mi
 
 Látható, hogy `1` körön belül kell annyira "leverni" az alakzat Védő Értékét, hogy aztán találatot érhessünk el.
 
-Tipp: erre használható esetlegesen a [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika).
+Tipp: erre használható esetlegesen a [Plusz támadás taktika](065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika).
 
 <br />
 
@@ -272,3 +261,5 @@ VÉ csökkentés/kör: 5  (csak)
 
 A VÉ értéke NEM áll vissza kör elején
 ```
+
+
