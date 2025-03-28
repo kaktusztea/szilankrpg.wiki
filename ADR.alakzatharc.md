@@ -66,7 +66,7 @@ Ami paraméter lehet:
 **VÉ SUMMA**
 - Alakzat tagjainak fegyveres `VÉ` átlaga 
 - `VÉ bónusz`:  **Védekezőszint** mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
-- Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő`)
+- ⭕Legyen?⭕Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő;  max +30 VÉ`)
 
 🔆**Megjegyzés**
 - Lovaglás bónuszok is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
@@ -122,16 +122,13 @@ Csámpa
 ---
 🔆**Alakzat TÉ értéke**
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
-- `TÉ bónusz`
-    - **Támadószint** (`4`) mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
+- `TÉ bónusz`: **Támadószint** (`4`) mint egy extra [harcmodorból adódó érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
     - `TÉ: +3` (`4.szinten` ennyi bónusz jár)
-
 
 🔆**Alakzat VÉ értéke**
 - Alakzat tagjainak fegyveres `VÉ` átlaga 
-- `VÉ bónusz`
-    - **Védekezőszint** (`8`) mint egy extra harcmodorból adódó érték
-    - `VÉ: +15`
+- `VÉ bónusz`: **Védekezőszint** (`8`) mint egy extra harcmodorból adódó érték
+    - `VÉ: +15` (`8.szinten` ennyi bónusz jár)
 - `VÉ bónusz - tagok száma után`
     - `4` fős a csapat, `VÉ: +3/fő`
     - `VÉ: +12`
@@ -142,7 +139,8 @@ Csámpa
 ## Személyek száma utáni `VÉ` bónusz
 
 ```
-⭕+3 VÉ / fő
++3 VÉ / fő
+ Max 30 (3 x 10)
 ```
 
 A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván felmerül, hogy egy képzett harcosoknál ez többet kéne adjon, **viszont** ezt az Alakzatharc képzettség-szintből adódó bónuszokkal szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
@@ -163,6 +161,7 @@ Mindig az alakzat nyeri a kezdeményzést a személyekkel szemben.
 ---
 ## VÉ regenerálódás
 
+⭕TODO: ez legyen?⭕
 Az Alakzat `VÉ` értéke minden kör elején visszaáll eredeti értékére (mint az élőhalottaknál).
 
 Látható, hogy `1` körön belül kell annyira "leverni" az alakzat Védő Értékét, hogy aztán találatot érhessünk el.
