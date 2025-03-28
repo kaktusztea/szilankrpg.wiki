@@ -110,7 +110,6 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### Standard nyitott ADR
 
-- [Alakzatharc](ADR.alakzatharc)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [FP (Fáradtság Pont)](ADR.FP)
@@ -130,6 +129,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### Lezárt Standard ADR
 
+- [Alakzatharc](ADR.alakzatharc)
 - [Belharc](ADR.belharc)
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
