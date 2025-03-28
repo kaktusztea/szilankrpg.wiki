@@ -45,15 +45,6 @@ Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 <br />
 
 ---
-## Alakzatharc, Harci alakzatok
-
-[ADR: Alakzatharc](ADR.alakzatharc)
-
-Majdnem kész, pár dolog kérdéses még.
-
-<br />
-
----
 ## Táp-kategóriákba sorolni minden ismeretet
 
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
