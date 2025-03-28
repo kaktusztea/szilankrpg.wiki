@@ -7,11 +7,6 @@
 <br />
 
 ---
-## Alakzatharc
-
-Fortélyok
-
----
 ## Maradék nyitott Manőver témákat lezárni
 
 [Bővebben](TODO.ISSUE.manoverek)
