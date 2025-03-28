@@ -48,10 +48,13 @@ Ami paraméter lehet:
 
 ⚜️ **Alakzatszint**
 - [Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) szerint a csapat **Alakzatharc képzettség** átlaga
-    - Parancsnok fortély enyhít a csoportos büntetéseken
-- ⚜️Támadószint: `Alakzatszint + Támadófok bónusz`
-- ⚜️Védekezőszint: `Alakzatszint + Védekezőfok bónusz`
+- Parancsnok⭕ fortély enyhít a csoportos büntetéseken
 
+---
+
+⚜️Támadószint: `Alakzatszint + Támadófok bónusz`
+
+⚜️Védekezőszint: `Alakzatszint + Védekezőfok bónusz`
 
 ---
 ## Alakzat harcértékeinek meghatározása
