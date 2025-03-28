@@ -35,13 +35,6 @@ Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
 <br />
 
 ---
-## [Alakzatharc ADR](ADR.alakzatharc)
-
-Átvezetése éles doksiba (Ha már átbeszéltük)
-
-<br />
-
----
 ## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Újragondolni a bónuszokat. Nagyon sok számolást igényelnek.
