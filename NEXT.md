@@ -6,6 +6,16 @@
 
 <br />
 
+
+---
+## Szilánk fejlesztési elv
+
+Ynev világa az inspiráció, de nem köt minket a lore, bármikor átírhatjuk, módosíthatjuk.
+A mágia, pszi, szakrális világképét is - így egyedivé varázsolhatjuk és mégsem köt minket az ETK.
+Beírni.
+
+<br />
+
 ---
 ## Maradék nyitott Manőver témákat lezárni
 
