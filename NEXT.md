@@ -7,7 +7,8 @@
 <br />
 
 
-Kooperáció: a bónusz adó fortélyok használatát is beírni a kiterjesztősök mellé
+---
+## Kooperáció: a bónusz adó fortélyok használatát is beírni a kiterjesztősök mellé
 (ugyanaz a mechanika)
 
 <br />
