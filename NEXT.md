@@ -14,6 +14,15 @@
 <br />
 
 ---
+## Fegyverrántás harci helyzet
+
+univerzálissá tenni
+- fegyvertelen vs fegyvertelen
+- fegyvertelen vs fegyveres
+
+<br />
+
+---
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
 Megírni, a konklúziókat beírni a doksiba.
