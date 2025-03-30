@@ -8,9 +8,9 @@
 
 
 ---
-## Taktika + Hadászat
+## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) + Taktikák
 
-Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
+Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
 
 <br />
 
