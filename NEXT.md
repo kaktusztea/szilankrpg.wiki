@@ -8,6 +8,13 @@
 
 
 ---
+## Taktika + Hadászat
+
+Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
+
+<br />
+
+---
 ## Maradék nyitott Manőver témákat lezárni
 
 [Bővebben](TODO.ISSUE.manoverek)
@@ -25,13 +32,6 @@ Megírni, a konklúziókat beírni a doksiba.
 ## [Nem harci sebződések](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
 Kidolgozni rá legalább 1 modellt.
-
-<br />
-
----
-## Taktika + Hadászat
-
-Kidolgozni a Taktika fortélyok bónuszait, előnyeit.
 
 <br />
 
