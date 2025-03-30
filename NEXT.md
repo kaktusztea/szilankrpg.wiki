@@ -7,14 +7,6 @@
 <br />
 
 ---
-## Kooperáció
-
-A bónusz adó fortélyok használatát is beírni a kiterjesztősök mellé
-(ugyanaz a mechanika)
-
-<br />
-
----
 ## Szilánk fejlesztési elv
 
 Ynev világa az inspiráció, de nem köt minket a lore, bármikor átírhatjuk, módosíthatjuk.
