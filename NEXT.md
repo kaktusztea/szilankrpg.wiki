@@ -7,18 +7,18 @@
 <br />
 
 ---
-## Maradék nyitott Manőver témákat lezárni
-
-[Bővebben](TODO.ISSUE.manoverek)
-
-<br />
-
----
 ## Fegyverrántás harci helyzet
 
 univerzálissá tenni
 - fegyvertelen vs fegyvertelen
 - fegyvertelen vs fegyveres
+
+<br />
+
+---
+## Maradék nyitott Manőver témákat lezárni
+
+[Bővebben](TODO.ISSUE.manoverek)
 
 <br />
 
