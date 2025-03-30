@@ -17,18 +17,20 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
 
 ---
 ---
-## [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség
+## Orvoslás képzettség
 
-- Ez még hiányzik:
-  - "Betegségek kezelése"
-  - próbák
+Lásd: [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md)
+
+Ez még hiányzik:
+- "Betegségek kezelése"
+- próbák
 
 
 ### Általánosságok
 
 - Kultúrkörhöz kötött (kuruzslók, lápi javasasszony, stb).
 - ⭕egyes szintekhez rendelt **biztos tudás** képességek megállapítása⭕
-- saját energiát ad át - KT pontok
+- saját energiát ad át - FP pontok
 - saját magát tudja gyógyítani?
 
 
@@ -40,11 +42,11 @@ Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktu
 ---
 ## Gyógyitalok
 
-→ Sebzés kategóriát gyógyit (ÉP- KT). Erősségtől függ:
-- `1`: 1 S kategóriát (az aktuálisat) begyógyít (ÉP → KT);
-- `2`: 2 S kategóriát begyógyít (ÉP → KT);
-- `3`: 3 S kategóriát begyógyít (ÉP → KT);
-- `4`: 4 S kategóriát begyógyít (ÉP → KT); Csonkolt végtag újra összenő a testtel
+→ Sebzés kategóriát gyógyit (ÉP- FP). Erősségtől függ:
+- `1`: 1 S kategóriát (az aktuálisat) begyógyít (ÉP → FP);
+- `2`: 2 S kategóriát begyógyít (ÉP → FP);
+- `3`: 3 S kategóriát begyógyít (ÉP → FP);
+- `4`: 4 S kategóriát begyógyít (ÉP → FP); Csonkolt végtag újra összenő a testtel
 - `5`: ???
 
 ### TODO
