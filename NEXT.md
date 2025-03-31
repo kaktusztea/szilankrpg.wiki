@@ -24,10 +24,18 @@
 
 <br />
 
+—-
+## Kooperáció Észlelés
+
+Ez is a szellemihez menjen
+
+
 ---
 ## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) + Taktikák
 
 Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
+
+Fejvadász: közös észlelésrr bónusz
 
 <br />
 
