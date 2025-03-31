@@ -29,6 +29,7 @@
 
 Ez is a szellemihez menjen
 
+<br />
 
 ---
 ## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) + Taktikák
