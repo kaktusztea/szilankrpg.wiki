@@ -7,14 +7,14 @@
 <br />
 
 ---
-## Fegyverrántás
+## [rántá](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s)
 
 A közös részeket kiemelni előre.
 
 <br />
 
 ---
-## Alakzatharc
+## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
 - TODO részeket wikibe
 - harci taktikákat használhat az alakzat (melyikeket?)
