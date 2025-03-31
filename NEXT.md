@@ -7,7 +7,7 @@
 <br />
 
 ---
-## [rántá](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s)
+## [Fegyverrántás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s)
 
 A közös részeket kiemelni előre.
 
