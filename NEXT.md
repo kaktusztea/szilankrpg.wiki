@@ -6,6 +6,20 @@
 
 <br />
 
+---
+## Fegyverrántás
+
+A közös részeket kiemelni előre.
+
+<br />
+
+---
+## Alakzatharc
+
+- TODO részeket wikibe
+- harci taktikákat használhat az alakzat (melyikeket?)
+
+<br />
 
 ---
 ## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) + Taktikák
