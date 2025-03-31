@@ -24,7 +24,7 @@
 
 <br />
 
-—-
+---
 ## Kooperáció Észlelés
 
 Ez is a szellemihez menjen
