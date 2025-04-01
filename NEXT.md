@@ -21,7 +21,7 @@ Leírni, hogy a képzettségekkel kapcsolatos fortélyok
 - A közös részeket kiemelni előre.
 
 - `3.`Meglepetésből, vagy észrevétlen fegyverrántás
-  - észrevétlen: marad
+  - észrevétlen: marad, ahogy van
   - Meglepetés helyett: KÉ itt is, de kapok `KÉ+10`-et. Így egy nagyon profi harcos, ha meglepik, képes lehet még akkor is előbb támadni
 
 <br />
