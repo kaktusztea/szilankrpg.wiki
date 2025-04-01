@@ -29,15 +29,15 @@ Leírni, hogy a képzettségekkel kapcsolatos fortélyok
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
-- TODO részeket wikibe
-- harci taktikákat használhat az alakzat (melyikeket?)
+- TODO részeket WORK wikibe (harcrendszer)
+- melyik harci taktikákat használhat egy alakzat?
 
 <br />
 
 ---
 ## Kooperáció Észlelés
 
-Ez is a szellemihez menjen
+Csoportos észlelés - ez is a csoportos szellemi kooperációhoz tartozzon
 
 <br />
 
