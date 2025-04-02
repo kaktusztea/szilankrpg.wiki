@@ -13,6 +13,7 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
   - `kiskocka-1 - kiskocka - nagykocka → nagykocka +1`
   - a fenti skálán lehet ugrálni fel-le
 - Ha nem ad plusz `TÉ`, vagy mínusz `VÉ`módosítót egy-egy harci helyzet, csak újradobást (Előny), akkor bejöhet olyan szitu, hogy nem tudom meglepetésből se eltalálni a tápos ellenfelet. Mondjuk nyomhatok Támadó Taktikát, az igaz...
+- random ötlet: `+k10` kockák Előny-1/2 esetén. Hátránya, hogy nem univerzális (pl. Védekezésre, Tulajdonságpróbára, Képzettségpróbára, stb nem jó)
 
 <br />
 
