@@ -7,30 +7,10 @@
 <br />
 
 ---
-## Fortélyok bevezető
-
-Leírni, hogy a képzettségekkel kapcsolatos fortélyok
-- A) bónuszt adnak
-- B) Kiterjesztenek
-
-<br />
-
----
-## [Fegyverrántás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s)
-
-- A közös részeket kiemelni előre.
-
-- `3.`Meglepetésből, vagy észrevétlen fegyverrántás
-  - észrevétlen: marad, ahogy van
-  - Meglepetés helyett: KÉ itt is, de kapok `KÉ+10`-et. Így egy nagyon profi harcos, ha meglepik, képes lehet még akkor is előbb támadni
-
-<br />
-
----
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
 - TODO részeket WORK wikibe (harcrendszer)
-- melyik harci taktikákat használhat egy alakzat?
+- melyik harci taktikákat használhatja egy alakzat?
 
 <br />
 
