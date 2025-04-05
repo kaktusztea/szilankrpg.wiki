@@ -11,7 +11,6 @@
 
 - Példában legyen Parancsnok fortélya az egyik tagnak
 - TODO részeket WORK wikibe (harcrendszer)
-- melyik harci taktikákat használhatja egy alakzat?
 
 <br />
 
