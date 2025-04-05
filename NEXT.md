@@ -9,6 +9,7 @@
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
+- Példában legyen Parancsnok fortélya az egyik tagnak
 - TODO részeket WORK wikibe (harcrendszer)
 - melyik harci taktikákat használhatja egy alakzat?
 
