@@ -22,6 +22,13 @@
 <br />
 
 ---
+## [Harc alakzatban VÉ visszanyerése](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#v%C3%A9-regener%C3%A1l%C3%B3d%C3%A1s)
+
+Az alakzat melyik modell szerint nyerje vissza körönként a VÉ pontjait?
+
+<br />
+
+---
 ## Status alignments
 
 [ADR: Status alignments](ADR.status.alignments)
