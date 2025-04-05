@@ -27,6 +27,8 @@
 - [Alakzat VÉ visszanyerése](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#v%C3%A9-regener%C3%A1l%C3%B3d%C3%A1s): az alakzat melyik modell szerint nyerje vissza körönként a VÉ pontjait?
 - [személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
 - [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat): max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
+- Lehessen Fárasztás taktikát használni az alakzat ellen? Szerintem ne.
+- Milyen taktikákat lehessen használni az alakzat ellen? 
 - Meg lehessen lepni az alakzatot? Legyen Csoportos szellemi Észlelés próba?
 
 
