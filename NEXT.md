@@ -7,14 +7,6 @@
 <br />
 
 ---
-## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
-
-- Példában legyen Parancsnok fortélya az egyik tagnak
-- TODO részeket WORK wikibe (harcrendszer)
-
-<br />
-
----
 ## Kooperáció Észlelés
 
 Csoportos észlelés - ez is a csoportos szellemi kooperációhoz tartozzon
