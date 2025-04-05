@@ -18,7 +18,7 @@ Csoportos észlelés - ez is a csoportos szellemi kooperációhoz tartozzon
 
 Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
 
-Fejvadász: közös észlelésrr bónusz
+Fejvadász taktika: közös észlelésre bónusz
 
 <br />
 
