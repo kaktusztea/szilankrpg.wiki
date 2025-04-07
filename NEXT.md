@@ -7,6 +7,21 @@
 <br />
 
 ---
+## Támadás helyett Mozgás
+
+Ugyanannyi métert mozoghat, amennyi a Mozgás értéke.
+
+---
+## Alakzatharc
+
+- VÉ csökk csökk `-5` legyen. Mert ez olyan mint a Harcos elme nem létező `5.foka`.
+- A Harcos elme `4.fok` bónusza is legyen esetleg érvényes: Védekező harcban nincs `VÉ csökkenése` az alakzatnak, ha Teljes Védekezés taktikában van.
+- Épületen belül nem lehet alakzatharcolni, kell egy x terület.
+- Alakzat minimum létszám: `3`
+
+<br />
+
+---
 ## Kooperáció Észlelés
 
 Csoportos észlelés - ez is a csoportos szellemi kooperációhoz tartozzon
