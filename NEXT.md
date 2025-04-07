@@ -6,6 +6,19 @@
 
 <br />
 
+---
+## Csoportos képzettségpróba
+
+### Csoportos szellemi képzettségpróba
+
+Lehet, hogy alapból a legmagasabb képzettség számítson, DE ne legyen bónusz további tagok miatt.
+
+A Koordinátor fortély növelje a lehetséges keretet nulláról: `[1;2;3]`
+
+### Képzettséglista
+
+Milyen képzettségeknél lehet csoportos próbát dobni?
+
 
 ---
 ## Taktikák
@@ -25,15 +38,6 @@ __
   - Lovaglás csoportos képzettségpróbróbáknál csökkenti a büntiket
 - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md)
   - Észlelés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Észleléses fejezetbe)
-
-<br />
-
----
-## Csoportos szellemi képzettségpróba
-
-Lehet, hogy alapból a legmagasabb képzettség számítson, DE ne legyen bónusz további tagok miatt.
-
-A Koordinátor fortély növelje a lehetséges keretet nulláról: `[1;2;3]`
 
 <br />
 
