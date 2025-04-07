@@ -7,21 +7,12 @@
 <br />
 
 ---
-## Kooperáció Észlelés
-
-Csoportos észlelés - ez is a csoportos szellemi kooperációhoz tartozzon?
-
-Koordinátor NE adjon kooperáció bónuszt?? Csoport észlelése nagyon durva lenne így?
-
-<br />
-
----
 ## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) + Taktikák
 
 Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
 
 Fejvadász taktika:
-- Észlelés csoportos fizikai képzettsépróbára - mint a Parancsnok/Koordinátor
+- Észlelés csoportos fizikai képzettsépróbára - mint a Parancsnok/Koordinátor (beírni minden Észleléses fejezetbe)
 - Lopakodás/rejtőzés csoportos fizikai képzettsépróbára
 
 <br />
