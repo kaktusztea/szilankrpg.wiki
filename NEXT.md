@@ -13,7 +13,7 @@ Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
 
 Fejvadász taktika:
 - Észlelés csoportos fizikai képzettsépróbára - mint a Parancsnok/Koordinátor (beírni minden Észleléses fejezetbe)
-- Lopakodás/rejtőzés csoportos fizikai képzettsépróbára
+- Lopakodás/rejtőzés csoportos fizikai képzettsépróbára  - mint a Parancsnok/Koordinátor (beírni minden Lopakodós/Észlelős fejezetbe)
 
 <br />
 
