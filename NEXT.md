@@ -28,6 +28,8 @@ Milyen Tulajdonság számítson?
   - A.) Átlag
   - B.) Legjobb a társaságból
 
+<br />
+
 ---
 ## Koordinátor fortély
 
