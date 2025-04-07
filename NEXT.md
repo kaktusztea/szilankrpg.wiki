@@ -18,7 +18,23 @@ A Koordinátor fortély növelje a lehetséges keretet nulláról: `[1;2;3]`
 ### Képzettséglista
 
 Milyen képzettségeknél lehet csoportos próbát dobni?
-
+- Alakzatharc
+- Akrobatika
+- Mászás
+- Lovaglás
+- Léglovaglás
+- Észlelés
+- Hajózás
+- Nyomozás
+- Szakma
+- Vajákosság
+- Álcázás/Álruha
+- Lopakodás/Rejtőzés
+- Előadóművészet
+- Hadászat
+- Orvoslás
+- Kvantikum
+- Lexikum
 
 ---
 ## Taktikák
