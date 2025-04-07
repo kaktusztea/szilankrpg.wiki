@@ -110,6 +110,11 @@ Meghagyjuk így h mindkettőre kell dobni, ha bármelyik szempontból Rizikó va
 
 Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elvész a szuper nehéz, kis energiaigényű varázslat bája.
 
+### MODELL-X
+
+- Erősség: `1` db szám
+- Komplexitás: összeadni a szinteket. Az összesített **túlcsorgásra** kell Vállalás dobást tenni `k10`-zel. Ha nincs meg: rontás. Számít, hogymennyivel nincs meg (lásd Márk táblázata)
+
 <br />
 
 ---
