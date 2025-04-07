@@ -42,7 +42,8 @@ Esetleg ezt is szétbontani, mint a fizikaiakat (lásd lenn)? Jelenleg a szellem
 ---
 ## Taktikák
 
-- [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) képzettséget terjesztik ki. Leírni
+- [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) képzettséget terjesztik ki.
+  - ha több fokúak lesznek, akkor ugye `2. fokon` jár `+2`, `2.fokon` jár `+4` már.
 - Csoportos fizikai képzettségpróba büntetéseit tompítja mind + egyéb extrák
 - Többfokúvá tenni őket (3?) most, hogy már harci fortélyok
 - Kidolgozni az egyéb extra bónuszokat, előnyöket
