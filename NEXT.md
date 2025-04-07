@@ -7,6 +7,19 @@
 <br />
 
 ---
+## Karakteralkotó
+
+Szabad Fortélyokból → Harci fortélyokba
+- Taktika: Fejvadászok vezetése
+- Taktika: Íjász
+- Taktika Nehézlovas
+- Taktika: Testőrség
+- Taktika: Útonállás, rajtaütés
+
+Átnevezett fortély:
+  - Parancsnok → Taktika: Parancsnok
+
+---
 ## Csoportos szellemi képzettségpróba
 
 Lehet, hogy alapból a legmagasabb képzettség számítson, DE ne legyen bónusz további tagok miatt.
