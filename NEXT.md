@@ -11,7 +11,7 @@
 
 Csak tudományos képzettségekre vonatkozzon. Felsorolni a képzettségeket.
 
-Esetleg ezt is szétbontani, mint a fizikaiakat (lásd lenn)? Jelenleg a szellemi csoportos képzettségpróbák sokkal könnyebbek, mint a fizikaiak.
+Esetleg ezt is szétbontani, mint a fizikaiakat (lásd lenn)? Jelenleg a szellemi csoportos képzettségpróbák sokkal könnyebbek, mint a fizikaiak. Ez érthető, de hogy `1 db` fortély elég rájuk, az még további tápolás.
 
 <br />
 
