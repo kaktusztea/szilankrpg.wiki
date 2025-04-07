@@ -21,6 +21,10 @@ __
   - Bónusz lovasrohamra
   - Lovaglás csoportos képzettségpróbróbáknál csökkenti a büntiket
 
+__
+- Átnézni a fizikai képzettségeket, hogy milyen hasonló "Taktika" fortélyt lehet rájuk alkalmazni
+
+
 <br />
 
 ---
