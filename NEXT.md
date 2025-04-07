@@ -7,6 +7,15 @@
 <br />
 
 ---
+## Koordinátor fortély
+
+Csak tudományos képzettségekre vonatkozzon. Felsorolni a képzettségeket.
+
+Esetleg ezt is szétbontani, mint a fizikaiakat (lásd lenn)? Jelenleg a szellemi csoportos képzettségpróbák sokkal könnyebbek, mint a fizikaiak.
+
+<br />
+
+---
 ## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) + Taktikák
 
 Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
@@ -38,13 +47,6 @@ Milyen Tulajdonság számítson?
 - szellemi:
   - A.) Átlag
   - B.) Legjobb a társaságból
-
-<br />
-
----
-## Koordinátor fortély
-
-Csak tudományos képzettségekre vonatkozzon. Felsorolni a képezttségeket.
 
 <br />
 
