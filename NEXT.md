@@ -20,7 +20,16 @@ Koordinátor NE adjon kooperáció bónuszt?? Csoport észlelése nagyon durva l
 
 Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
 
-Fejvadász taktika: közös észlelésre bónusz
+Fejvadász taktika:
+- Észlelés csoportos fizikai képzettsépróbára - mint a Parancsnok/Koordinátor
+- Lopakodás/rejtőzés csoportos fizikai képzettsépróbára
+
+<br />
+
+---
+## Koordinátor fortély
+
+Csak tudományos képzettségekre vonatkozzon. Felsorolni a képezttségeket.
 
 <br />
 
