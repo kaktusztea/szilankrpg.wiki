@@ -9,7 +9,9 @@
 ---
 ## Kooperáció Észlelés
 
-Csoportos észlelés - ez is a csoportos szellemi kooperációhoz tartozzon
+Csoportos észlelés - ez is a csoportos szellemi kooperációhoz tartozzon?
+
+Koordinátor NE adjon kooperáció bónuszt?? Csoport észlelése nagyon durva lenne így?
 
 <br />
 
