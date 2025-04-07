@@ -38,11 +38,13 @@ Esetleg ezt is szétbontani, mint a fizikaiakat (lásd lenn)? Jelenleg a szellem
 <br />
 
 ---
-## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) + Taktikák
+## Taktikák
 
-Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
-
-- Minden **Taktika: xyz** fortélyt átmozgatni a Harci fortélyok közé a Szabad Fortélyból.
+- [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) képzettséget terjesztik ki. Leírni
+- Csoportos fizikai képzettségpróba büntetéseit tompítja mind + egyéb extrák
+- Többfokúvá tenni őket (3?) most, hogy már harci fortélyok
+- Kidolgozni az egyéb extra bónuszokat, előnyöket
+- Átnézni a fizikai képzettségeket, hogy milyen hasonló csoportos bünti csökkentő fortélyt lehet rájuk alkalmazni
 
 __
 - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md)
@@ -52,10 +54,6 @@ __
   - Lovaglás csoportos képzettségpróbróbáknál csökkenti a büntiket
 - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md)
   - Észlelés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Észleléses fejezetbe)
-
-__
-- Átnézni a fizikai képzettségeket, hogy milyen hasonló "Taktika" fortélyt lehet rájuk alkalmazni
-
 
 <br />
 
