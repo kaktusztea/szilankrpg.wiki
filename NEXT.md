@@ -9,39 +9,87 @@
 ---
 ## Csoportos képzettségpróba
 
+### MODELL-B
+
+- Csoportos fizikai: legalacsonyabb képzettség számít
+    - "vezető" fortély: `1`-el közelíti a max képzettség szintet (a bénából is kihozza a jobbik énjét, a csapat "felhúzza" őt)
+- Csoportos szellemi: legmagasabb képzettség számít
+    - "vezető" fortély: `1`-el növeli a bónusz érték ablakot (összedugjuk a fejünket és olyat is tudunk, amit egyedül nem)
+
+Ez így csökkenti a szakadékot a fizikai és szellemi között nagy szakadékot.
+
+### Koordinátor fortély
+
+Szűnjön meg, külön fortélyokká váljon szét - képzettségenként.
+
 ### Csoportos szellemi képzettségpróba
 
 Lehet, hogy alapból a legmagasabb képzettség számítson, DE ne legyen bónusz további tagok miatt.
 
-A Koordinátor fortély növelje a lehetséges keretet nulláról: `[1;2;3]`
+Limit növelés
+- A.) maradjon 3 (ekkor 3 fokú fortély lesz)
+- B.) max 2 (ekkor 2 fokú fortély lesz)
+- C.) 2 fokú, de +2-t ad minden fok (max +4) - a fizikainál gond lehet, mert akkor a büntit is le kell vinni `-4`-re..
 
-### Képzettséglista
 
-Milyen képzettségeknél lehet csoportos próbát dobni?
+### Fizikai képzettségek, csoportos próba lehetőségével
+
+Külön fejezetet ennek!
+
+Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen fortély csökkenti a társak büntetését?
+
 - Alakzatharc
-- Akrobatika
-- Mászás
+    - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md)
 - Lovaglás
-- Léglovaglás
-- Észlelés
-- Hajózás
-- Nyomozás
-- Szakma
-- Vajákosság
-- Álcázás/Álruha
+    - [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md) (3) (átnevezni?)
 - Lopakodás/Rejtőzés
+    - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md) (3)
+- Léglovaglás
+    - ⭕
+- Hajózás
+    - ÚJ: Kapitány
+- Akrobatika
+    - ⭕ Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
 - Előadóművészet
-- Hadászat
+    - ÚJ: Rendező (3)
+- Szakma
+    - ÚJ: Céhmester
+
+Taktikák: melyik van már hozzárendelve képzettséghez?
+
+```
+        Taktika: Fejvadászok vezetése
+        Taktika: Nehézlovas
+        Taktika: Parancsnok
+        Taktika: Testőrség
+Taktika: Íjász
+Taktika: Útonállás, rajtaütés
+```
+
+### Szellemi képzettségek, csoportos próba lehetőségével
+
+Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen fortély növeli a társak számát, akik bónuszt adhatnak?
+
+- Észlelés
+    - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md) (3)
+- Nyomozás
+    - ÚJ: ⭕
+- Vajákosság
+    - ⭕
 - Orvoslás
+    - ÚJ: Főorvos
 - Kvantikum
+    - ÚJ: Professzor
 - Lexikum
+    - ÚJ: Bölcselő (?)
+
 
 ---
 ## Taktikák
 
 - [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) képzettséget terjesztik ki.
   - ha több fokúak lesznek, akkor ugye `2. fokon` jár `+2`, `2.fokon` jár `+4` már.
-- Csoportos fizikai képzettségpróba büntetéseit tompítja mind + egyéb extrák
+- Csoportos fizikai képzettségpróba büntetéseit tompítják vagy szellemi limitet emelnek + egyéb extrák
 - Többfokúvá tenni őket (3?) most, hogy már harci fortélyok
 - Kidolgozni az egyéb extra bónuszokat, előnyöket
 - Átnézni a fizikai képzettségeket, hogy milyen hasonló csoportos bünti csökkentő fortélyt lehet rájuk alkalmazni
@@ -57,14 +105,6 @@ __
 
 <br />
 
----
-## Koordinátor fortély
-
-Csak tudományos képzettségekre vonatkozzon. Felsorolni a képzettségeket.
-
-Esetleg ezt is szétbontani, mint a fizikaiakat (lásd lenn)? Jelenleg a szellemi csoportos képzettségpróbák sokkal könnyebbek, mint a fizikaiak. Ez érthető, de hogy `1 db` fortély elég rájuk, az még további tápolás.
-
-<br />
 
 ---
 ## Karakteralkotó
