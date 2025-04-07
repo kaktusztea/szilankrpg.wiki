@@ -11,6 +11,8 @@
 
 Ugyanannyi métert mozoghat, amennyi a Mozgás értéke.
 
+<br />
+
 ---
 ## Alakzatharc
 
