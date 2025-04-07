@@ -7,7 +7,7 @@
 <br />
 
 ---
-## Alakzatharc
+## Harc alakzatban
 
 - VÉ csökk csökk `-5` legyen. Mert ez olyan mint a Harcos elme nem létező `5.foka`.
 - A Harcos elme `4.fok` bónusza is legyen esetleg érvényes: Védekező harcban nincs `VÉ csökkenése` az alakzatnak, ha Teljes Védekezés taktikában van.
