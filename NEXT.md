@@ -29,7 +29,7 @@ Esetleg ezt is szétbontani, mint a fizikaiakat (lásd lenn)? Jelenleg a szellem
 
 Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
 
-- Parancsnok átnevezése: Taktika: Parancsnok - csak Alakzatharcra vonatkozzon, ne minden fizikaira
+- Minden **Taktika: xyz** fortélyt átmozgatni a Harci fortélyok közé a Szabad Fortélyból.
 
 __
 - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md)
