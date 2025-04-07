@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Támadás helyett Mozgás
-
-Ugyanannyi métert mozoghat, amennyi a Mozgás értéke.
-
-<br />
-
----
 ## Alakzatharc
 
 - VÉ csökk csökk `-5` legyen. Mert ez olyan mint a Harcos elme nem létező `5.foka`.
