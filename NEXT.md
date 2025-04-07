@@ -18,6 +18,17 @@ Fejvadász taktika:
 <br />
 
 ---
+## Csoportos képzettségpróba
+
+Milyen Tulajdonság számítson?
+- fizikai:
+  - A.) Átlag
+  - B.) Legrosszabb a társaságból
+- szellemi:
+  - A.) Átlag
+  - B.) Legjobb a társaságból
+
+---
 ## Koordinátor fortély
 
 Csak tudományos képzettségekre vonatkozzon. Felsorolni a képezttségeket.
