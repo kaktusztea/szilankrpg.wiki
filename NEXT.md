@@ -25,7 +25,7 @@ Kidolgozni a kiterjesztő Taktika fortélyok bónuszait, előnyeit.
 __
 - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md)
   - Lopakodás/rejtőzés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Lopakodós/Észlelős fejezetbe)
-- [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md):
+- [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md)
   - Bónusz lovasrohamra
   - Lovaglás csoportos képzettségpróbróbáknál csökkenti a büntiket
 - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md)
