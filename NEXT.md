@@ -7,6 +7,15 @@
 <br />
 
 ---
+## Csoportos szellemi képzettségpróba
+
+Lehet, hogy alapból a legmagasabb képzettség számítson, DE ne legyen bónusz további tagok miatt.
+
+A Koordinátor fortély növelje a lehetséges keretet: `[1;2;3]`
+
+<br />
+
+---
 ## Koordinátor fortély
 
 Csak tudományos képzettségekre vonatkozzon. Felsorolni a képzettségeket.
