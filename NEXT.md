@@ -11,7 +11,7 @@
 
 Lehet, hogy alapból a legmagasabb képzettség számítson, DE ne legyen bónusz további tagok miatt.
 
-A Koordinátor fortély növelje a lehetséges keretet: `[1;2;3]`
+A Koordinátor fortély növelje a lehetséges keretet nulláról: `[1;2;3]`
 
 <br />
 
