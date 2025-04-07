@@ -19,6 +19,8 @@ Szabad Fortélyokból → Harci fortélyokba
 Átnevezett fortély:
   - Parancsnok → Taktika: Parancsnok
 
+<br />
+
 ---
 ## Csoportos szellemi képzettségpróba
 
