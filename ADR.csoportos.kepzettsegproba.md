@@ -31,10 +31,11 @@ Mindhárom esetet egyedileg kezeljük.
 ### MODELL-A21
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
-  - ??
+  - NINCS alapból bünti tagok után
+  - "vezető" fortély: 3 fokú, fokonként `1` szinttel csökkenti a bünti ablakot 3-ról egész 0-ig (3.fok) azokra akik `3` szinten belül vannak
 - Csoportos szellemi: legmagasabb képzettség számít
   - NINCS alapból bónusz tagok után
-  - "vezető" fortély: 3 fokú, fokonként  `+1` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
+  - "vezető" fortély: 3 fokú, fokonként `+1` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
 
 ---
 ### MODELL-A22
