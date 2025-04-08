@@ -49,10 +49,10 @@ Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
     - "ne b.sszuk el" szitu
-    - "vezető" fortély: `1`-el közelíti a max képzettség szintet (bénából is kihozza a jobbik énjét, a csapat "felhúzza" őt)
+    - "vezető" fortély: `+1/fok`, de nem lehet nagyobb, mint a legmagasabb képzettség szint (a bénából is kihozza a jobbik énjét, a csapat "felhúzza" őt)
 - Csoportos szellemi: legmagasabb képzettség számít
     - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
-    - "vezető" fortély: `1`-el növeli a bónusz érték LEHETŐSÉG ablakot (aki `3` értéken belül van, az adHAT `+1`-et)
+    - "vezető" fortély: `+1/fok`, ha van `3` értéken belül ember (fokonként)
 
 ---
 ### MODELL-C
