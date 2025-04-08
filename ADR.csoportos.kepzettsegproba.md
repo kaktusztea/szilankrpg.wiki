@@ -80,6 +80,8 @@ Klasszikus kepzettség kiterjesztés fortéllyal, csak itt a csoportos képzetts
 
 Szűnjön meg, külön fortélyokká váljon szét képzettségenként 1-1 "vezető" fortélyra.
 
+<br />
+
 ---
 ### Fizikai képzettségek, csoportos próba lehetőségével
 
