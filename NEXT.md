@@ -9,6 +9,15 @@
 ---
 ## Csoportos képzettségpróba
 
+### MODELL-A
+
+- Csoportos fizikai: legalacsonyabb képzettség számít
+  - aki `3` ponton belül van, az további `-1` szint büntit okoz
+  - "vezető" fortély: csökkenti a max `3` főt, aki büntit adhat `1`-el
+- Csoportos szellemi: legmagasabb képzettség számít
+  - aki `3` ponton belül van, az további `+1` szint 
+  - "vezető" fortély: növeli a max `3` főt, aki bónuszt adhat `1`-el
+
 ### MODELL-B
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
