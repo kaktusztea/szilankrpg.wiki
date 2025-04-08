@@ -40,6 +40,8 @@
 ---
 ### MODELL-B
 
+Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
+
 - Csoportos fizikai: legalacsonyabb képzettség számít
     - "ne b.sszuk el" szitu
     - "vezető" fortély: `1`-el közelíti a max képzettség szintet (bénából is kihozza a jobbik énjét, a csapat "felhúzza" őt)
