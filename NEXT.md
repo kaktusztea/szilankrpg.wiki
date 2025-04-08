@@ -12,11 +12,13 @@
 ### MODELL-B
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
-    - "vezető" fortély: `1`-el közelíti a max képzettség szintet (a bénából is kihozza a jobbik énjét, a csapat "felhúzza" őt)
+    - "ne b.sszuk el" szitu
+    - "vezető" fortély: `1`-el közelíti a max képzettség szintet (bénából is kihozza a jobbik énjét, a csapat "felhúzza" őt)
 - Csoportos szellemi: legmagasabb képzettség számít
-    - "vezető" fortély: `1`-el növeli a bónusz érték ablakot (összedugjuk a fejünket és olyat is tudunk, amit egyedül nem)
+    - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
+    - "vezető" fortély: `1`-el növeli a bónusz érték LEHETŐSÉG ablakot (aki `3` értéken belül van, az adHAT `+1`-et)
 
-Ez így csökkenti a szakadékot a fizikai és szellemi között nagy szakadékot.
+Ez így csökkenti a szakadékot a csoportos fizikai és -szellemi között.
 
 ### Koordinátor fortély
 
