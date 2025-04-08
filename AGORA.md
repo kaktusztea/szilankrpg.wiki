@@ -21,7 +21,7 @@
 
 <br />
 
-
+---
 ## Csoportos képzettségpróba
 
 [bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba)
