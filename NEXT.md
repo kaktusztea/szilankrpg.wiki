@@ -19,13 +19,18 @@
   - "vezető" fortély: növeli a max `3` főt, aki bónuszt adhat `1`-el
 
 ---
-### MODELL-A2
+### MODELL-A21
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - ??
 - Csoportos szellemi: legmagasabb képzettség számít
   - NINCS alapból bónusz tagok után
   - "vezető" fortély: 3 fokú, fokonként  `+1` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
+
+---
+### MODELL-A22
+
+Mint az A21, de 2 fokú a fortély és így max +2-vel csökkenti a bünti ablakot vagy növeli a bónusz ablakot. 
 
 ---
 ### MODELL-A3
