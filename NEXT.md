@@ -155,7 +155,7 @@ __
 Szabad Fortélyokból → Harci fortélyokba
 - Taktika: Fejvadászok vezetése
 - Taktika: Íjász
-- Taktika Nehézlovas
+- Taktika: Nehézlovas
 - Taktika: Testőrség
 - Taktika: Útonállás, rajtaütés
 
