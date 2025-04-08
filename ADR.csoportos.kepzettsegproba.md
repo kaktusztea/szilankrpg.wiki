@@ -1,4 +1,4 @@
-## Tervezésnapló: Kooperáció, egymás segítése és csapatmunka
+## Tervezésnapló: Csoportos képzettségpróba
 **2025-02-01**
 
 ✅ Beírva [éles doksiba](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md).

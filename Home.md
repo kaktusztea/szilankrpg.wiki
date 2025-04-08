@@ -110,6 +110,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### Standard nyitott ADR
 
+- [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba.md)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [FP (Fáradtság Pont)](ADR.FP)
@@ -138,7 +139,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
-- [Kooperáció](ADR.kooperacio)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [NJK Manőver Pont](ADR.njk.manover.pont)
 - [Nyelvismeret](ADR.nyelvismeret)
