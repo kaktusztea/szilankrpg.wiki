@@ -18,6 +18,15 @@
     - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
     - "vezető" fortély: `1`-el növeli a bónusz érték LEHETŐSÉG ablakot (aki `3` értéken belül van, az adHAT `+1`-et)
 
+
+### MODELL-C
+
+- Csoportos fizikai: legalacsonyabb képzettség számít
+  - "vezető" fortély: kiterjeszti (Normál)
+- Csoportos szellemi: legmagasabb képzettség számít
+ - "vezető" fortély: kiterjeszti (Normál) (`1.fok: nincs bünti, 2.fok: +2, 3.fok: +4`)
+
+
 Ez így csökkenti a szakadékot a csoportos fizikai és -szellemi között.
 
 ### Koordinátor fortély
