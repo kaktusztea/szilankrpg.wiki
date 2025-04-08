@@ -110,7 +110,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### Standard nyitott ADR
 
-- [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba.md)
+- [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [FP (Fáradtság Pont)](ADR.FP)
