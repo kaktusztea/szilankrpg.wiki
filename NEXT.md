@@ -52,7 +52,7 @@ Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
 ---
 ### MODELL-C
 
-Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
+Klasszikus kepzettség kiterjesztés fortéllyal, csak itt a csoportos képzettség értéket terjesztjük ki.
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - "vezető" fortély: kiterjeszti (Normál)
