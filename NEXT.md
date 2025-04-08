@@ -9,7 +9,7 @@
 ---
 ## Csoportos képzettségpróba
 
-### MODELL-A
+### MODELL-A1
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - aki `3` ponton belül van, az további `-1` szint büntit okoz
@@ -18,6 +18,16 @@
   - aki `3` ponton belül van, az további `+1` szint 
   - "vezető" fortély: növeli a max `3` főt, aki bónuszt adhat `1`-el
 
+---
+### MODELL-A2
+
+- Csoportos fizikai: legalacsonyabb képzettség számít
+  - ??
+- Csoportos szellemi: legmagasabb képzettség számít
+  - NINCS alapból bónusz tagok után
+  - "vezető" fortély: fokonként  `+1` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
+
+---
 ### MODELL-B
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
@@ -27,8 +37,10 @@
     - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
     - "vezető" fortély: `1`-el növeli a bónusz érték LEHETŐSÉG ablakot (aki `3` értéken belül van, az adHAT `+1`-et)
 
-
+---
 ### MODELL-C
+
+Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - "vezető" fortély: kiterjeszti (Normál)
@@ -36,7 +48,10 @@
  - "vezető" fortély: kiterjeszti (Normál) (`1.fok: nincs bünti, 2.fok: +2, 3.fok: +4`)
 
 
-Ez így csökkenti a szakadékot a csoportos fizikai és -szellemi között.
+
+<br />
+
+---
 
 ### Koordinátor fortély
 
