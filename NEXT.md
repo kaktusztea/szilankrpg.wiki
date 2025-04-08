@@ -74,16 +74,7 @@ Klasszikus kepzettség kiterjesztés fortéllyal, csak itt a csoportos képzetts
 
 Szűnjön meg, külön fortélyokká váljon szét - képzettségenként.
 
-### Csoportos szellemi képzettségpróba
-
-Lehet, hogy alapból a legmagasabb képzettség számítson, DE ne legyen bónusz további tagok miatt.
-
-Limit növelés
-- A.) maradjon 3 (ekkor 3 fokú fortély lesz)
-- B.) max 2 (ekkor 2 fokú fortély lesz)
-- C.) 2 fokú, de +2-t ad minden fok (max +4) - a fizikainál gond lehet, mert akkor a büntit is le kell vinni `-4`-re..
-
-
+---
 ### Fizikai képzettségek, csoportos próba lehetőségével
 
 Külön fejezetet ennek!
