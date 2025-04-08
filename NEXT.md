@@ -25,7 +25,17 @@
   - ??
 - Csoportos szellemi: legmagasabb képzettség számít
   - NINCS alapból bónusz tagok után
-  - "vezető" fortély: fokonként  `+1` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
+  - "vezető" fortély: 3 fokú, fokonként  `+1` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
+
+---
+### MODELL-A3
+
+- Csoportos fizikai: legalacsonyabb képzettség számít
+  - ??
+- Csoportos szellemi: legmagasabb képzettség számít
+  - NINCS alapból bónusz tagok után
+  - "vezető" fortély: `2 fokú`, fokonként  `+2` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
+  - max `+4` bónusz (`2.fokon`)
 
 ---
 ### MODELL-B
