@@ -45,19 +45,6 @@ Szabad Fortélyokból → Harci fortélyokba
 <br />
 
 ---
-## Csoportos képzettségpróba
-
-Milyen Tulajdonság számítson?
-- fizikai:
-  - A.) Átlag
-  - B.) Legrosszabb a társaságból
-- szellemi:
-  - A.) Átlag
-  - B.) Legjobb a társaságból
-
-<br />
-
----
 ## Maradék nyitott Manőver témákat lezárni
 
 [Bővebben](TODO.ISSUE.manoverek)
