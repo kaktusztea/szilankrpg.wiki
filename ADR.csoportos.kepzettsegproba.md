@@ -93,27 +93,27 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 16 **vezető** fortély.
 
 - Alakzatharc
-    - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md) - átnevezés: 🔆"Vezető: Alakzatparancsnok"
+  - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md) - átnevezés: 🔆"Vezető: Alakzatparancsnok"
 - Lovaglás
-    - [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md) (3) (átnevezni?) - átnevezés: 🔆"Vezető: Lovaskapitány"
+  - [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md) (3) (átnevezni?) - átnevezés: 🔆"Vezető: Lovaskapitány"
 - Lopakodás/Rejtőzés
-    - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md) (3) - átnevezés: 🔆"Vezető: Strategis ⭕?"
+  - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md) (3) - átnevezés: 🔆"Vezető: Strategis ⭕?"
 - Léglovaglás
-    - Vezető: Léglovaskapitány
+  - 🔆ÚJ: Vezető: Léglovaskapitány
 - Hajózás
-    - Vezető: Hajóskapitány
+  - 🔆ÚJ: Vezető: Hajóskapitány
 - Akrobatika
-    - ⭕ Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
+  - ⭕ Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
 - Előadóművészet
-    - 🔆ÚJ: "Vezető: Rendező" (3)
+  - 🔆ÚJ: "Vezető: Rendező" (3)
 - Szakma
-    - 🔆ÚJ: "Vezető: Céhmester"
+  - 🔆ÚJ: "Vezető: Céhmester"
 - Íjászat
-	- 🔆ÚJ: "Vezető: Íjászparancsnok"
-		- íjászok vezetője
-		- lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
+  - 🔆ÚJ: "Vezető: Íjászparancsnok"
+    - íjászok vezetője
+    - lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
 - ⭕TODO⭕ képzettség
-	- [Taktika: Útonállás, rajtaütés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_utonallas_rajtautes.md) - átnevezés: 🔆"Taktika: Rablóvezér" ⭕Legyen egyáltalán?⭕
+  - [Taktika: Útonállás, rajtaütés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_utonallas_rajtautes.md) - átnevezés: 🔆"Taktika: Rablóvezér" ⭕Legyen egyáltalán?⭕
 
 ### Szellemi képzettségek, csoportos próba lehetőségével
 
@@ -122,15 +122,15 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 - Észlelés
     - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md) (3) - átnevezés: "Vezető: Testőrparancsnok"
 - Nyomozás
-    - 🔆ÚJ: Vezető: Nyomozóhadnagy
+  - 🔆ÚJ: Vezető: Nyomozóhadnagy
 - Vajákosság
-    - 🔆ÚJ: Vezető: Vajákmester
+  - 🔆ÚJ: Vezető: Vajákmester
 - Orvoslás
-    - 🔆ÚJ: Vezető: Főorvos
+  - 🔆ÚJ: Vezető: Főorvos
 - Kvantikum
-    - 🔆ÚJ: Vezető: Professzor
+  - 🔆ÚJ: Vezető: Professzor
 - Lexikum
-    - 🔆ÚJ: Vezető: Bölcselő (?)
+  - 🔆ÚJ: Vezető: Bölcselő (?)
 
 ---
 ---
