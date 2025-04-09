@@ -79,7 +79,7 @@ Klasszikus kepzettség kiterjesztés fortéllyal, csak itt a csoportos képzetts
 ---
 ### Koordinátor fortély
 
-Szűnjön meg, külön fortélyokká váljon szét képzettségenként 1-1 "vezető" fortélyra.
+Külön fortélyokká váljon szét képzettségenként `1-1` "vezető" fortélyra (`16 db`). Lásd alább.
 
 <br />
 
@@ -88,53 +88,49 @@ Szűnjön meg, külön fortélyokká váljon szét képzettségenként 1-1 "veze
 
 Külön csinálni fejezetet ennek!
 
-Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"vezető fortély"** kapcsolódik hozzájuk?
+Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"Vezető-fortély"** kapcsolódik hozzájuk?
+
+16 **vezető** fortély.
 
 - Alakzatharc
-    - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md)
+    - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md) - átnevezés: 🔆"Vezető: Alakzatparancsnok"
 - Lovaglás
-    - [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md) (3) (átnevezni?)
+    - [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md) (3) (átnevezni?) - átnevezés: 🔆"Vezető: Lovaskapitány"
 - Lopakodás/Rejtőzés
-    - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md) (3)
+    - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md) (3) - átnevezés: 🔆"Vezető: Strategis ⭕?"
 - Léglovaglás
-    - ⭕
+    - Vezető: Léglovaskapitány
 - Hajózás
-    - ÚJ: Kapitány
+    - Vezető: Hajóskapitány
 - Akrobatika
     - ⭕ Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
 - Előadóművészet
-    - ÚJ: Rendező (3)
+    - 🔆ÚJ: "Vezető: Rendező" (3)
 - Szakma
-    - ÚJ: Céhmester
-
-Taktikák: melyik van már hozzárendelve képzettséghez?
-
-```
-        Taktika: Fejvadászok vezetése
-        Taktika: Nehézlovas
-        Taktika: Parancsnok
-        Taktika: Testőrség
-Taktika: Íjász
-Taktika: Útonállás, rajtaütés
-```
+    - 🔆ÚJ: "Vezető: Céhmester"
+- Íjászat
+	- 🔆ÚJ: "Vezető: Íjászparancsnok"
+		- íjászok vezetője
+		- lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
+- ⭕TODO⭕ képzettség
+	- [Taktika: Útonállás, rajtaütés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_utonallas_rajtautes.md) - átnevezés: 🔆"Taktika: Rablóvezér" ⭕Legyen egyáltalán?⭕
 
 ### Szellemi képzettségek, csoportos próba lehetőségével
 
 Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen fortély növeli a társak számát, akik bónuszt adhatnak?
 
 - Észlelés
-    - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md) (3)
+    - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md) (3) - átnevezés: "Vezető: Testőrparancsnok"
 - Nyomozás
-    - ÚJ: ⭕
+    - 🔆ÚJ: Vezető: Nyomozóhadnagy
 - Vajákosság
-    - ⭕
+    - 🔆ÚJ: Vezető: Vajákmester
 - Orvoslás
-    - ÚJ: Főorvos
+    - 🔆ÚJ: Vezető: Főorvos
 - Kvantikum
-    - ÚJ: Professzor
+    - 🔆ÚJ: Vezető: Professzor
 - Lexikum
-    - ÚJ: Bölcselő (?)
-
+    - 🔆ÚJ: Vezető: Bölcselő (?)
 
 ---
 ---
