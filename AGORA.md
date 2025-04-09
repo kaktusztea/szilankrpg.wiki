@@ -26,7 +26,14 @@
 
 [bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba)
 
-Melyik modell legyen?
+- Melyik modell legyen?
+- Milyen Tulajdonság számítson?
+  - fizikai:
+    - A.) Átlag
+    - B.) Legrosszabb a társaságból
+  - szellemi:
+    - A.) Átlag
+    - B.) Legjobb a társaságból
 
 <br />
 
