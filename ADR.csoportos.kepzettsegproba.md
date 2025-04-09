@@ -17,7 +17,7 @@ Mindhárom esetet egyedileg kezeljük.
 <br />
 
 ---
-## MODELL-A1
+## MODELL-A1 (aktuális)
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - aki `3` ponton belül van, az további `-1` szint büntit okoz
