@@ -72,7 +72,7 @@ Klasszikus kepzettség kiterjesztés fortéllyal, csak itt a csoportos képzetts
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - "vezető" fortély: kiterjeszti (Normál) (`0.fok: -3`, 1.fok: nincs bünti, `2.fok:+2`, `3.fok:+4`)
 - Csoportos szellemi: legmagasabb képzettség számít
- - "vezető" fortély: kiterjeszti (Normál) (`0.fok: -3`, `1.fok: nincs bünti, 2.fok: +2, 3.fok: +4`)
+  - "vezető" fortély: kiterjeszti (Normál) (`0.fok: -3`, `1.fok: nincs bünti, 2.fok: +2, 3.fok: +4`)
 
 <br />
 
