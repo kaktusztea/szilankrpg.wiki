@@ -128,9 +128,9 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 - Orvoslás
   - 🔆ÚJ: Vezető: Főorvos
 - Kvantikum
-  - 🔆ÚJ: Vezető: Professzor
+  - 🔆ÚJ: Vezető: Tudós
 - Lexikum
-  - 🔆ÚJ: Vezető: Bölcselő (?)
+  - 🔆ÚJ: Vezető: Professzor
 
 ---
 ---
