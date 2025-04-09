@@ -96,8 +96,10 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
   - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md) - átnevezés: 🔆"Vezető: Alakzatparancsnok"
 - Lovaglás
   - [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_nehezlovas.md) (3) (átnevezni?) - átnevezés: 🔆"Vezető: Lovaskapitány"
+      - lásd Harc Alakzatban - hasonló extra TÉ/VÉ harcmodor bónuszok ⭕
 - Lopakodás/Rejtőzés
   - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_fejvadaszok_vezetese.md) (3) - átnevezés: 🔆"Vezető: Strategis ⭕?"
+      - Követelmény a Kráni Strategis pszí-diszciplínákhoz
 - Léglovaglás
   - 🔆ÚJ: Vezető: Léglovaskapitány
 - Hajózás
@@ -120,7 +122,7 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen fortély növeli a társak számát, akik bónuszt adhatnak?
 
 - Észlelés
-    - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_testorseg.md) (3) - átnevezés: 🔆"Vezető: Testőrparancsnok"
+  - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_testorseg.md) (3) - átnevezés: 🔆"Vezető: Testőrparancsnok"
 - Nyomozás
   - 🔆ÚJ: Vezető: Nyomozóhadnagy
 - Vajákosság
