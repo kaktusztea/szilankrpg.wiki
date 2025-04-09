@@ -202,6 +202,13 @@ Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 <br />
 
 ---
+## Apró mágiák
+
+Bizonyos kis mágiákat lehessen mutogatás, kiabálás nélkül is elnyomni. Pl. Tűzvarázsló gyújt/kioltogat apró lángokat.
+
+<br />
+
+---
 ## Manaháló
 
 Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-10 (0: holt, 10: nagyon gazdag) Alap: 5.
