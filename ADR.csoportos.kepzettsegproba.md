@@ -1,7 +1,7 @@
 ## Tervezésnapló: Csoportos képzettségpróba
 **2025-02-01**
 
-✅ Beírva [éles doksiba](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md).
+🚧 Jelenleg MODELL-A1 van beírva az [éles doksiba](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md), de még nem végleges.
 
 - Hogyan dobjunk, ha egy karakter besegít egy másiknak?
 - Hogyan működjön, ha a csapat valamit közösen csinál? Például "csoportos lopakodás".
