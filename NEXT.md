@@ -9,6 +9,7 @@
 ---
 ## Taktikák
 
+- Ezek "vezető" típusú fortélyok legyenek. Ami még nem az, azt azzá tenni.
 - [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) képzettséget terjesztik ki.
   - ha több fokúak lesznek, akkor ugye `2. fokon` jár `+2`, `2.fokon` jár `+4` már.
 - Csoportos fizikai képzettségpróba büntetéseit tompítják vagy szellemi limitet emelnek + egyéb extrák
