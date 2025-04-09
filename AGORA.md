@@ -29,7 +29,7 @@
 - Melyik modell legyen?
 - Milyen Tulajdonság számítson fizikainál?
   - A.) Átlag
- - B.) Legrosszabb a társaságból
+  - B.) Legrosszabb a társaságból
 - Milyen Tulajdonság számítson fizikainál?
   - A.) Átlag
   - B.) Legjobb a társaságból
