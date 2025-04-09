@@ -24,8 +24,8 @@
 ---
 ## Csoportos képzettségpróba
 
-- Csomó új modell van, mert a legutóbb megbeszéltet (MODELL-A1) nem tartom jónak - túl nagy a difi a fizikai és a szellemi között. [Bővebben itt](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba). Melyik modell legyen?
-- Milyen Tulajdonság számítson fizikainál?
+- Csomó új modell van, mert a legutóbb megbeszéltet (MODELL-A1) nem tartom jónak - túl nagy a difi a fizikai és a szellemi között. Melyik modell legyen?
+- Milyen Tulajdonság számítson fizikainál? [Bővebben itt](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba).
   - A.) Átlag
   - B.) Legrosszabb a társaságból
 - Milyen Tulajdonság számítson fizikainál?
