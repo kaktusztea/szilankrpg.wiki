@@ -7,15 +7,6 @@
 <br />
 
 ---
-## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/25.15/md/065_03_harc_alakzatban.md)
-
-Alakzat ellen mit nem lehet?
-- [Fárasztó taktika](https://github.com/kaktusztea/szilankrpg/blob/25.15/md/065_02_harci_taktikak.md#f%C3%A1raszt%C3%B3-taktika-)
-- ???
-
-<br />
-
----
 ## Taktikák
 
 - Ezek "vezető" típusú fortélyok legyenek. Ami még nem az, azt azzá tenni.
