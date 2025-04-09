@@ -7,14 +7,6 @@
 <br />
 
 ---
-## Új fortély fejezet: Vezető fortélyok
-
-- Amik csoportos képzettségpróbánál adnak bónuszt (Taktika: xyz, stb)
-- Általános fortélyok alá
-
-<br />
-
----
 ## Taktikák
 
 - Ezek "vezető" típusú fortélyok legyenek. Ami még nem az, azt azzá tenni.
@@ -49,6 +41,15 @@ Szabad Fortélyokból → Harci fortélyokba
 
 Átnevezett fortély:
   - Parancsnok → Taktika: Parancsnok
+
+<br />
+
+---
+## Új fortély fejezet: Vezető fortélyok
+
+Ha megvan a Csoportos képzettségpróba döntés, utána
+- Amik csoportos képzettségpróbánál adnak bónuszt (Taktika: xyz, stb)
+- Általános fortélyok alá
 
 <br />
 
