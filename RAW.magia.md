@@ -7,8 +7,12 @@ Grimoire mágia 4 szintje
 - ezekre is hassanak a status alignment-ek!
 - Ha már magas tudású és nem kell rítus, akkor azt már nem lehet zavarni
 
+__
+
 - VAGY: a mellékhatások legyenek erősebbek minél nagyobb a Komplexitás 
 - VAGY: mágia Erőssége minél magasabb, annál nagyobb a mellékhatás
+
+__
 
 - Erősség és Komplexitás:
   - az Erősség csak biztos tudásból mehessen - így megspórolunk egy dobást
