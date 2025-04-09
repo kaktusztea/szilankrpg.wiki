@@ -7,6 +7,14 @@
 <br />
 
 ---
+## Új fortély fejezet: Vezető fortélyok
+
+- Amik csoportos képzettségpróbánál adnak bónuszt (Taktika: xyz, stb)
+- Általános fortélyok alá
+
+<br />
+
+---
 ## Taktikák
 
 - Ezek "vezető" típusú fortélyok legyenek. Ami még nem az, azt azzá tenni.
