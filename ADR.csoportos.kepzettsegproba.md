@@ -130,7 +130,7 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 - Kvantikum
   - 🔆ÚJ: Vezető: Tudós
 - Lexikum
-  - 🔆ÚJ: Vezető: Professzor
+  - 🔆ÚJ: Vezető: Bölcsészprofesszor
 
 ---
 ---
