@@ -6,7 +6,7 @@
 
 <br />
 
-## Szárnaztatott értékek oldal
+## Származtatott értékek oldal
 
 Readme.md, start.md és 01_xx nincsenek szinkronban. 
 
