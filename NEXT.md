@@ -6,6 +6,10 @@
 
 <br />
 
+## Szárnaztatott értékek oldal
+
+Readme.md, start.md és 01_xx nincsenek szinkronban. 
+
 ---
 ## Taktikák
 
