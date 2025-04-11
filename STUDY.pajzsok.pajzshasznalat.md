@@ -1,3 +1,0 @@
-## Pajzsok, Pajzshasználat
-
-\-
