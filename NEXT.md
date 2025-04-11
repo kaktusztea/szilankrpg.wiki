@@ -7,53 +7,6 @@
 <br />
 
 ---
-## Taktikák
-
-- Ezek "vezető" típusú fortélyok legyenek. Ami még nem az, azt azzá tenni.
-- [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) képzettséget terjesztik ki.
-  - ha több fokúak lesznek, akkor ugye `2. fokon` jár `+2`, `2.fokon` jár `+4` már.
-- Csoportos fizikai képzettségpróba büntetéseit tompítják vagy szellemi limitet emelnek + egyéb extrák
-- Többfokúvá tenni őket (3?) most, hogy már harci fortélyok
-- Kidolgozni az egyéb extra bónuszokat, előnyöket
-- Átnézni a fizikai képzettségeket, hogy milyen hasonló csoportos bünti csökkentő fortélyt lehet rájuk alkalmazni
-
-__
-- [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md)
-  - Lopakodás/rejtőzés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Lopakodós/Észlelős fejezetbe)
-- [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md)
-  - Bónusz lovasrohamra
-  - Lovaglás csoportos képzettségpróbróbáknál csökkenti a büntiket
-- [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md)
-  - Észlelés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Észleléses fejezetbe)
-
-<br />
-
-
----
-## Karakteralkotó
-
-Szabad Fortélyokból → Harci fortélyokba. Átnevezések!!!
-- Taktika: Fejvadászok vezetése
-- Taktika: Íjász
-- Taktika: Nehézlovas
-- Taktika: Testőrség
-- Taktika: Útonállás, rajtaütés
-
-Átnevezett fortély:
-  - Parancsnok → Taktika: Parancsnok
-
-<br />
-
----
-## Új fortély fejezet: Vezető fortélyok
-
-Ha megvan a Csoportos képzettségpróba döntés, utána
-- Amik csoportos képzettségpróbánál adnak bónuszt (Taktika: xyz, stb)
-- Általános fortélyok alá
-
-<br />
-
----
 ## Maradék nyitott Manőver témákat lezárni
 
 [Bővebben](TODO.ISSUE.manoverek)

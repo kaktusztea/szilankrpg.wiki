@@ -1,16 +1,15 @@
 ## Karakteralkotó ODS file
 
-
-### Interaktív
-- szakítunk a statikus, "nyomtatható" modellel
-- Legyen interaktív, lehessen ki/bekapcsolni status-okat
-- Sebesüles TÉ büntiket beleszámolni a harcértékekebe
-- Előny/Hátrány legördülőből
-  - condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
-- kockadobás mechanizmust beépíteni
-
-
 ### Fontos
+
+- Szabad Fortélyokból → Harci fortélyokba. Átnevezések!!!
+  - Taktika: Fejvadászok vezetése
+  - Taktika: Íjász
+  - Taktika: Nehézlovas
+  - Taktika: Testőrség
+  - Taktika: Útonállás, rajtaütés
+- Átnevezett fortély
+  - Parancsnok → Taktika: Parancsnok
 - **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
@@ -59,3 +58,12 @@ https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se
 ### DEBUG
 
 - Harckeret hangoló külső adatcella (fejlesztéshez)
+
+---
+### Interaktív
+- szakítunk a statikus, "nyomtatható" modellel
+- Legyen interaktív, lehessen ki/bekapcsolni status-okat
+- Sebesüles TÉ büntiket beleszámolni a harcértékekebe
+- Előny/Hátrány legördülőből
+  - condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
+- kockadobás mechanizmust beépíteni

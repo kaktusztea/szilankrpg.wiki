@@ -33,6 +33,13 @@
   - A.) Átlag
   - B.) Legjobb a társaságból
 
+__
+
+- Új fortély fejezet: Vezető fortélyok
+  - Ha megvan a Csoportos képzettségpróba döntés, utána
+  - Amik csoportos képzettségpróbánál adnak bónuszt (Taktika: xyz, stb)
+  - Általános fortélyok alá
+
 <br />
 
 ---
