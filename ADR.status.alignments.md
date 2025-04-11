@@ -101,7 +101,7 @@ x
 
 ### Fogékony
 
-az ingerekre, érzésekre könnyebben elérnek. Enyhe bágyatság.
+az ingerekre, érzésekre könnyebben elérnek. Enyhe bágyadtság.
 
 <br />
 
