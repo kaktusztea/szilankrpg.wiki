@@ -133,7 +133,7 @@ Hátrány: az 1.TSz megint túl erős lenne, nehezebb lesz a sima bokorugrókat 
   - [maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
   - [Manőverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_00_manoverek.md) befejezése
   - [Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md) hiányzó értékeinek kidolgozása: már csak a lovas fegyverek vannak hátra
-  - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése, [Pajzsok](STUDY.pajzsok.pajzshasznalat) értékeinek véglegesítése
+  - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése
 - `6.` Mágia
   - [Mágia célzás](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magikus.celzas)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
