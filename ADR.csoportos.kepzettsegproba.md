@@ -90,7 +90,7 @@ Külön csinálni fejezetet ennek!
 
 Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"Vezető-fortély"** kapcsolódik hozzájuk?
 
-16 **vezető** fortély.
+16 **vezető** fortély. Ezek jellemzően NJK fortélyok.
 
 - Alakzatharc
   - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md) - átnevezés: 🔆"Vezető: Alakzatparancsnok"
@@ -124,7 +124,7 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 - Észlelés
   - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_testorseg.md) (3) - átnevezés: 🔆"Vezető: Testőrparancsnok"
 - Nyomozás
-  - 🔆ÚJ: Vezető: Nyomozóhadnagy
+  - 🔆ÚJ: Vezető: Nyomozóhadnagy / Felügyelő
 - Vajákosság
   - 🔆ÚJ: Vezető: Vajákmester
 - Orvoslás
