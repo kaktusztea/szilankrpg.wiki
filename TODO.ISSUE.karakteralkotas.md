@@ -15,13 +15,6 @@ Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovag
 <br />
 
 ---
-## KP / Szint
-
-Lehet, hogy `50` helyett `60 KP/Szint` kell.
-
-<br />
-
----
 ## Mágiaellenállás
 
 → [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/017_04_magiaellenallas.md)
