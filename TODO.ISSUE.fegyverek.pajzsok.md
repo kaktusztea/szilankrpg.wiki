@@ -3,6 +3,15 @@
 ### [Fegyverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
 ---
+## Pajzsok
+
+Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
+
+[Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)
+
+<br />
+
+---
 ## Tőrkard:
 
 068_fegyverek
