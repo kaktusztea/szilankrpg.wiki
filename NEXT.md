@@ -32,7 +32,7 @@ __
 ---
 ## Karakteralkotó
 
-Szabad Fortélyokból → Harci fortélyokba
+Szabad Fortélyokból → Harci fortélyokba. Átnevezések!!!
 - Taktika: Fejvadászok vezetése
 - Taktika: Íjász
 - Taktika: Nehézlovas
