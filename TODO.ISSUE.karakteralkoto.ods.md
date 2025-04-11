@@ -16,7 +16,7 @@
 - Vértviselet MGT értékek (3) automatizálása
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
-  - A KÉ/TÉ/VÉ levonást is számolja MGT alapján
+  - A KÉ/TÉ levonást is számolja MGT alapján
 - Belharc
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
