@@ -11,12 +11,12 @@
 
 
 ### Fontos
-- Új fegyver: Sárkány ököl (Slan puszta keze)
-- Varázslás KÉ mező Harcértékek fülre
-- Vértviselet MGT értékek (3) automatizálása
+- **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ levonást is számolja MGT alapján
+- Új fegyver: Sárkány ököl (Slan puszta keze)
+- Varázslás KÉ mező Harcértékek fülre
 - Belharc
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
