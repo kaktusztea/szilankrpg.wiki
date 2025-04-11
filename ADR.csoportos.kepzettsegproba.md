@@ -105,7 +105,7 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 - Hajózás
   - 🔆ÚJ: Vezető: Hajóskapitány
 - Akrobatika
-  - ⭕ Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
+  - 🔆ÚJ: Vezető: Artistamester ⭕Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
 - Előadóművészet
   - 🔆ÚJ: "Vezető: Rendező" (3)
 - Szakma
