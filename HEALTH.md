@@ -8,6 +8,7 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/views/note_health.md
 
 <br />
 
+---
 ## Broken markdown links checks
 
 Jelenleg megtalálja, de filterezni a találatokat. Nyitottam bug ticketet: [linkspector #85](https://github.com/UmbrellaDocs/linkspector/issues/85)
@@ -19,9 +20,9 @@ Ezt egy Github Workflow Action ellenőrzi minden `git push` alkalmával: az `md`
 
 szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue ticketet](https://github.com/UmbrellaDocs/linkspector/issues/68).
 
-
 <br />
 
+---
 ## Helyesírás ellenőrzés
 
 Ez még nem aktív, de ezt a python libraryt érdemes majd használni.
