@@ -9,6 +9,15 @@ Ide kerülnek azok a tesztelendő változtatások, amelyek működését külön
 
 A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kifejtett, vonatkozó szekcióra.
 
+<br />
+
+---
+## KP / Szint
+
+Lehet, hogy `50` helyett `60 KP/Szint` kell.
+
+<br />
+
 ---
 ## HM számítása
 
