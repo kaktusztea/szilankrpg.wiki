@@ -32,7 +32,6 @@
 Ezzel kéne legközelebb foglalkozni.
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Lovasharc](STUDY.lovasharc)
-- [Pajzsok, pajzshasználat](STUDY.pajzsok.pajzshasznalat)
 
 <br/>
 
