@@ -6,6 +6,15 @@
 
 <br />
 
+
+---
+## Ingame segédlet
+
+Frissíteni a Harci helyzetek táblázatot.
+
+"Harc állatok ellen"?
+
+
 ---
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
