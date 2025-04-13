@@ -1,6 +1,14 @@
 # Later
 
+## Modellezni, hogy mi lenne, ha csak 7 TSz lenne
 
+Mindent osztunk/szorzunk 3-mal (limitek, Szabad Fortélyok, stb).
+
+Hátrány: az 1.TSz megint túl erős lenne, nehezebb lesz a sima bokorugrókat modellezni.
+
+<br />
+
+---
 ## Képzettség sablon
 
 - Táblázatlanítással hogy nézne ki?
