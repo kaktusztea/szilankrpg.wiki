@@ -188,8 +188,8 @@ A [Történelemismeret képzettség](https://github.com/kaktusztea/szilankrpg/bl
 ---
 ## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
 
-→ [Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_fegyverek.md)\
-→ [Lovas harc éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_harc_lohartol.md)\
+→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)\
+→ [Lovas harc éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_00_harc_hatasrol.md)\
 → [Lovas harc kidolgozandók](STUDY.lovasharc)
 
 - Lándzsa (spear)
