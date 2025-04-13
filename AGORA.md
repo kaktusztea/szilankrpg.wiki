@@ -33,6 +33,15 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 <br />
 
 ---
+## Ez most harci helyzet, kerüljön át a Státuszok közé?
+
+- [Kábult/bódult/megrendült állapot](065_01_harci_helyzetek.md#kábult--bódult--megrendült)
+- [Félelem alatt](065_01_harci_helyzetek.md#félelem-alatt)
+- [Gyűlöletből](065_01_harci_helyzetek.md#gyűlöletből)
+- ??? [Készületlenség](065_01_harci_helyzetek.md#készületlenség) ???
+
+
+---
 ## [Csoportos képzettségpróba](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba)
 
 - Csomó új modell van, mert a legutóbb megbeszéltet (MODELL-A1) nem tartom jónak - túl nagy a difi a fizikai és a szellemi között. Melyik modell legyen?
