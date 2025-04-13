@@ -17,10 +17,8 @@ Megírni, a konklúziókat beírni a doksiba.
 ---
 ## Hosszútávú terv
 
-- `1.` Szöveggondozás
-  - Átolvasni a kész fejezeteket
-- `2.` Karakteralkotás manual step-by-step
-  - Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
+- `1.` Szöveggondozás: átolvasni a kész fejezeteket
+- `2.` Karakteralkotás manual step-by-step: honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `3.` [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md) kidolgozása ([template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md))
 - `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása
 - `5.` Harcrendszer
