@@ -3,7 +3,6 @@
 A fejlesztéshez szükség van munka-sémákra, fogalmazás- és felépítésbeli szabványokra, általános irányelvekre.
 
 ---
-
 ## A Szilánk filozófiájának sarokkövei
 
 Nagyfokú realitás, a lehető legtöbb számolást igénylő részlet karakteralkotási időbe való tolásával. "Másodhegedűs" szerep, azaz a mesélő "keze alá dolgozó", görülékeny rendszer. Az első mindig a misztikus, kalandos történet hangulata és annak karakterei - a rendszer csak "aláteszi" a kereteket.
@@ -28,7 +27,6 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 
 
 ---
-
 ## Képzettségek leírásához
 → [Képzettség template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md)
 
@@ -59,26 +57,18 @@ Amit ki kell dolgozni minden képzettségnél:
 ## Fortélyok létrehozásához, leírásához
 
 - Nincs szükség +500db máshonnan átemelt fortélyra. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Leíró Háttér](https://github.com/kaktusztea/szilankrpg/blob/master/md/024_leiro_hatterek.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma Háttérként](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md). Tehát nem kell, hogy sok Fortély legyen.
-
 - Nem csak reformálás szempontjából kell végigmenni a fortélyokon, hanem az „Én felvenném -e”, illetve az „Egy NJK-nak a KM felvenné -e” típusú gondolatmenetet. Ami felesleges, vagy életképtelen, azt szüntessük meg.
-
 - Kellenének sablon követelmény kategóriák (pl. 6.szint v.melyik képzettségben, stb), hogy ne hasra ütés szerűek legyenek a követelmények. Egységes rendszert használni a fortélyok Követelményeinél.
-
 - A Fortélyok nem kerülnek sok KP-ba (15KP/fok), de soknak van követelménye.
-
 - A Fortélyok lehetőleg ne is nagyon tápoljanak konkrét számértékeket, inkább speciális képességeket, lehetőségeket adjanak.
-
 - Az is opció lehet, hogy bizonyos fortélyok nem bónuszt adnak, hanem opciókat nyitnak meg több képzettségben.
 
-
 ---
-
 ## Alapelvek fortélyok kidolgozásához, Fortély „Táp kategóriák”
 
 → Lásd [ADR: Fortélyok Táp kategóriái oldalt!](ADR.fortelyok.tap.kategoriai)
 
 ---
-
 ## Fegyverek megalkotásához
 
 - Esetleges követelményeket beírni a leírásba. Például: Erő követelmény, Előtörténet, Klán, stb.
@@ -90,3 +80,14 @@ Miért használjuk?
 
 Mindenképpen kell mapping a VÉ csökkenéshez, viszont így jobban tudunk skálázni apró és nagyobb sebesüléseket. Exponenciális a felső tartomány.\
 Az alsóbb traktus kisebbet sebez, a felsőbb nagyobbat. Egységesen k20-al dobni támadást pedig gyorsabb.
+
+---
+## Statikus módositók Manőverekre
+
+Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
+
+**Hátulról**
+- `-4`-et ad a **Nehézségre** mindig.
+- Legyen szinkronban minden hátulról végrehajtott manőver: `-4` nehézséggel a szemből végzetthez képest.
+- Pl. a Belharcba kerüles bónusza Nehézsége: `10-4`
+- Pl2. a Leütés hátulról Nehézsége: `10-4` (fej)
