@@ -21,31 +21,6 @@ Kidolgozni rá legalább 1 modellt.
 <br />
 
 ---
-## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
-
-Újragondolni a bónuszokat. Nagyon sok számolást igényelnek.
-
-Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 büntit amire kell.
-
-```
-1.fok
-- még csak ME
-- Tulajdonság előnyök
-
-2.fok
-- támadás, sebzés: Előny-1
-- VÉ: Hátrány-1
-- ME dobásra: Előny-1
-
-3.fok
-- támadás, sebzés: Előny-2
-- VÉ: Hátrány-2
-- ME dobásra: Előny-2
-```
-
-<br />
-
----
 ## Modellezni, hogy mi lenne, ha csak 7 TSz lenne
 
 Mindent osztunk/szorzunk 3-mal (limitek, Szabad Fortélyok, stb).
