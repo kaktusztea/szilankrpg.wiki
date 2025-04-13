@@ -21,6 +21,13 @@ Kidolgozni rá legalább 1 modellt.
 <br />
 
 ---
+## AGÓRA oldalt felfrissíteni
+
+Aktualizálni.
+
+<br />
+
+---
 ---
 ## Hosszútávú terv
 
