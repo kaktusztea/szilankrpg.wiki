@@ -83,4 +83,11 @@ Zuhanás, zúzódás, egyéb fizikai sérülések esetén a KM meghatároz egy s
 
 A zuhanás okozta sérülés függ a magasságtól, a talaj típusától, a viselt vértezettől.
 
+Ha sikertelen az esés Akrobatika próba, akkor:
+
+```
+Zuhanás SP
+ = Magasság (m)
+```
+
 Itt is számítson a minden `5.FP` már `ÉP` - de sebenként, nem kumulatív!
