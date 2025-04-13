@@ -30,7 +30,6 @@ Megírni, a konklúziókat beírni a doksiba.
   - [Maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
   - [Manőverek](TODO.ISSUE.manoverek) befejezése
   - [Lovas Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md) hiányzó értékeinek kidolgozása
-  - [Vértek](TODO.ISSUE.vertek.pancelok) MGT, SFÉ véglegesítése
 - `6.` Mágia
   - [Mágia célzás](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magikus.celzas)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
