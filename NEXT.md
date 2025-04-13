@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Maradék nyitott Manőver témákat lezárni
-
-[Bővebben](TODO.ISSUE.manoverek)
-
-<br />
-
----
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
 Megírni, a konklúziókat beírni a doksiba.
