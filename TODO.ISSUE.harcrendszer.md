@@ -90,4 +90,4 @@ Zuhanás SP
  = Magasság (m)
 ```
 
-Itt is számítson a minden `5.FP` már `ÉP` - de sebenként, nem kumulatív!
+Legyen `FP` seb? Ha igen, itt is számítson a minden `5.FP` már `ÉP` - de sebenként, nem kumulatív!
