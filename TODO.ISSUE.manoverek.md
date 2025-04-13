@@ -5,6 +5,13 @@
 <br />
 
 ---
+## Sikertelen Manőver nem okoz VÉ csökkentést!
+
+TODO
+
+<br />
+
+---
 ## Statikus módositók Manőverekre
 
 Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
