@@ -40,6 +40,7 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 - [Gyűlöletből](065_01_harci_helyzetek.md#gyűlöletből)
 - ??? [Készületlenség](065_01_harci_helyzetek.md#készületlenség) ???
 
+<br />
 
 ---
 ## [Csoportos képzettségpróba](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba)
