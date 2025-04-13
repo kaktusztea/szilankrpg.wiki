@@ -28,10 +28,16 @@ Figyelni, hogy az aktuális modell jól működik -e.
 <br />
 
 ---
-
 ## Harcrendszer
 
 [VÉ csökkentés modellek közül melyik működik jól?](ADR.ve.csokkentes)
+
+<br />
+
+---
+## Vértek SFÉ, MGT értékei
+
+Megfelelőek, vagy hangoljunk rajtuk még?
 
 <br />
 
