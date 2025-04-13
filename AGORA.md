@@ -38,7 +38,6 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 - [Kábult/bódult/megrendült állapot](065_01_harci_helyzetek.md#kábult--bódult--megrendült)
 - [Félelem alatt](065_01_harci_helyzetek.md#félelem-alatt)
 - [Gyűlöletből](065_01_harci_helyzetek.md#gyűlöletből)
-- ??? [Készületlenség](065_01_harci_helyzetek.md#készületlenség) ???
 
 <br />
 
