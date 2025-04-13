@@ -5,13 +5,6 @@
 <br />
 
 ---
-## Sikertelen Manőver nem okoz VÉ csökkentést!
-
-TODO
-
-<br />
-
----
 ## Manővereket az ingame segédletbe
 
 Beírni. Formázást kitalálni, nem tudom, hogy lehetne táblázatosítani. Lehet, hogy nem is kell.
