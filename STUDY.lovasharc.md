@@ -7,7 +7,6 @@
 - nem harcra trenírozott ló támadásra megbokrosodik! Beírni.
 - [Körbevéve, beszorítva](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_01_lovas_harc_szabalyok.md#k%C3%B6rbev%C3%A9ve-beszor%C3%ADtva-): ??
 - [Félhátulról, hátulról](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_01_lovas_harc_szabalyok.md#f%C3%A9lh%C3%A1tulr%C3%B3l-h%C3%A1tulr%C3%B3l-j%C3%B6v%C5%91-t%C3%A1mad%C3%A1sok) jön egyszerre igen sok támadás ??
-- [Lóról leesés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lorol_leeses.md): a "Lovas harc" alá link a "[Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lorol_leeses.md)" alól.
 
 ---
 ### [Lovas, léglovas Manőverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_leglovas_manoverek.md)
