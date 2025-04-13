@@ -5,15 +5,6 @@
 <br />
 
 ---
-## Manővereket lehessen támadó/védő taktikával együtt végezni?
-
-Elvileg nem (??). Csekkolni a leírást.
-
-Manőver példák aktualizáltak?
-
-<br />
-
----
 ## Statikus módositók Manőverekre
 
 Ezek rejtett, "work" konstans változók, amiket következetesen alkalmazunk.
