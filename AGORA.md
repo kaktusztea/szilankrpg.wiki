@@ -22,6 +22,17 @@
 <br />
 
 ---
+## Manőver Pont "counter" jellegű felhasználása
+
+A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Manővert, akkor - még a dobás előtt - mi is beletehetünk Manőver Pontokat, amelyek emelik a Manőver Nehézségét.
+
+- Maximum `1` MP használtó fel "counter" módon (?)
+- Esetleg csak akkor, ha már láttuk az illetőt ilyen manőver végezni?
+- Óvatosan ezzel, mert ezzel szinte mindig kivédhető az első Manőver (??)
+
+<br />
+
+---
 ## [Csoportos képzettségpróba](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba)
 
 - Csomó új modell van, mert a legutóbb megbeszéltet (MODELL-A1) nem tartom jónak - túl nagy a difi a fizikai és a szellemi között. Melyik modell legyen?
