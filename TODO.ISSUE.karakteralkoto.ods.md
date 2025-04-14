@@ -1,15 +1,6 @@
 ## Karakteralkotó ODS file
 
 ### Fontos
-
-- Szabad Fortélyokból → Harci fortélyokba. Átnevezések!!!
-  - Taktika: Fejvadászok vezetése
-  - Taktika: Íjász
-  - Taktika: Nehézlovas
-  - Taktika: Testőrség
-  - Taktika: Útonállás, rajtaütés
-- Átnevezett fortély
-  - Parancsnok → Taktika: Parancsnok
 - **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
