@@ -6,7 +6,7 @@
 
 <br />
 
-## Karakterlkotó ods
+## Karakteralkotó ods
 
 Pajzs KÉ, TÉ beirni
 
