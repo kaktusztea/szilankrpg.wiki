@@ -6,6 +6,12 @@
 
 <br />
 
+## Karakterlkotó ods
+
+Szabad Fortélyokból → Harci fortélyokba
+
+<br />
+
 ---
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
