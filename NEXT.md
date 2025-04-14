@@ -8,7 +8,7 @@
 
 ## Karakterlkotó ods
 
-Szabad Fortélyokból → Harci fortélyokba
+Pajzs KÉ, TÉ beirni
 
 <br />
 
