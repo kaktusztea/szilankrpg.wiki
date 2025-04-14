@@ -1,6 +1,7 @@
 ## Karakteralkotó ODS file
 
 ### Fontos
+- Pajzs KÉ, TÉ beirni
 - **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
@@ -11,7 +12,6 @@
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
-- Pajzs KÉ?
 - Távharc KÉ-be Önuralom VAGY Erő számít. Most csak Önuralom fixen. [Bővebben](TODO.ISSUE.tavharc#c%C3%A9-sz%C3%A1m%C3%ADt%C3%A1sa-%C3%B6nuralom--er%C5%91-besz%C3%A1m%C3%ADt%C3%A1sa)
 
 <br />
