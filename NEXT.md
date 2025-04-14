@@ -23,7 +23,7 @@ Megírni, a konklúziókat beírni a doksiba.
 - `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása
 - `5.` Harcrendszer
   - [Maradék problémák](TODO.ISSUE.harcrendszer) kivasalása (nincs sok)
-  - [Manőverek](TODO.ISSUE.manoverek) befejezése
+  - [Lovas Manőverek](TODO.ISSUE.manoverek#lovas-l%C3%A9glovas-man%C5%91verek) befejezése
   - [Lovas Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md) hiányzó értékeinek kidolgozása
 - `6.` Mágia
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
