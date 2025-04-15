@@ -7,6 +7,13 @@
 <br />
 
 ---
+## Faji tradíciók
+
+A Krakteralkotóban Tradícióként van említve?
+
+<br />
+
+---
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
 Megírni, a konklúziókat beírni a doksiba.
