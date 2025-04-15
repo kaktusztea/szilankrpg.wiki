@@ -9,7 +9,7 @@
 ---
 ## Faji tradíciók
 
-A Krakteralkotóban Tradícióként van említve?
+A Karakteralkotóban a faj Tradíciók benn vannak?
 
 <br />
 
