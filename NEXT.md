@@ -8,7 +8,9 @@
 
 ## Karakteralkotó ods
 
-Pajzs KÉ, TÉ beirni
+Pajzs választó sorban 2 db TÉ mező kell
+- 1. pajzs TÉ mind főfegyver (a bünti ebben is benne van) ✅
+- 2. TÉ bünti. Minden harcértéket is módosítania kell! - ⭕TODO⭕
 
 <br />
 
