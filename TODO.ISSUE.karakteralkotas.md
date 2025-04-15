@@ -17,7 +17,7 @@ Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovag
 ---
 ## Mágiaellenállás
 
-→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/017_04_magiaellenallas.md)
+→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/018_04_magiaellenallas.md)
 
 Beírni, ha kész.
 
