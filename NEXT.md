@@ -6,6 +6,14 @@
 
 <br />
 
+## Fogalmazások
+
+040_ : Szabad fortélyok fogalma. Már nem csak erre igaz a kiterjesztés
+
+072_ : Hivatkozás a Karakteralkotóbam levő Távolsági VÉ kalkulátorra
+
+<br />
+
 ---
 ## Faji tradíciók
 
