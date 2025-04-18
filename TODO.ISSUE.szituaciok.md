@@ -7,6 +7,8 @@
 ---
 ## Lopakodás/Rejtőzés vs Észlelés
 
+🚧work🚧
+
 Kidolgozás után írni ellenpróbás szituációkat.
 
 <br />
@@ -23,6 +25,8 @@ Kidolgozás után írni ellenpróbás szituációkat.
 
 ---
 ## [Esés magasból](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md)
+
+🚧work🚧
 
 - Ha megdobja, akkor `0` sérülés
 - Ha nem, akkor mennyi sérülés?

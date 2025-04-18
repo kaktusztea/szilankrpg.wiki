@@ -1,5 +1,7 @@
 ## Onboarding leírás
 
+🚧work🚧
+
 - template karaktereket készíteni!
 - mágia struktúra leirás, hogy tiszta legyen egy újoncnak, hogy mit miért kell felvenni
   - tradicio  (alapozás)
@@ -10,6 +12,8 @@
 
 ---
 ## Karakteralkotó manual
+
+🚧work🚧
 
 - Ilyen még nincs, megcsinálni markdown-ban?
 - Képzettséges képet is beletehetjük.
@@ -24,6 +28,8 @@ Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokb
 ---
 ## [Nyitó oldalra](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
 
+🚧work🚧
+
 Nulláról építed fel a karakteredet, nincsenek kasztok.
 
 Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt.
@@ -32,6 +38,8 @@ Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt
 
 ---
 ## Példakarakterek
+
+🚧work🚧
 
 Kellenek "gyári", kész karakterek - hasonlóak a kaszt alapú példákhoz - hogy egy kezdő is bele tudjon ugrani.
 

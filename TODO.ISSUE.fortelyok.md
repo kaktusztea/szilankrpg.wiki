@@ -36,6 +36,8 @@ Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
 ---
 ## Többször felvehető fortélyhoz label
 
+🚧work🚧
+
 Pl.  Szablya; Közelharc, stb
 
 <br />
@@ -51,6 +53,8 @@ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
 ---
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
+
+🚧work🚧
 
 Újragondolni a bónuszokat. Nagyon sok számolást igényelnek. Túl sok módositó egyszerre? Nehéz számolni?
 
@@ -82,12 +86,16 @@ Extra: Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor doba
 ---
 ## Harcos elme
 
+🚧work🚧
+
 A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
 
 <br />
 
 ---
 ## Lövés reflexből
+
+🚧work🚧
 
 Nem túl táp -e 1 fokúnak?
 

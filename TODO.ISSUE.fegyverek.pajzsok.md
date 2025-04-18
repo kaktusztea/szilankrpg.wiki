@@ -5,6 +5,8 @@
 ---
 ## Pajzsok
 
+🚧work🚧
+
 Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
 
 [Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)
@@ -13,6 +15,8 @@ Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkáb
 
 ---
 ## Tőrkard:
+
+🚧work🚧
 
 068_fegyverek
 - "Az áldozat páncéldobás során -1 büntetést szenved el ⭕TODO⭕"
@@ -51,6 +55,8 @@ Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál lev
 ---
 ## Fegyverméretek, szálfegyverek
 
+🚧work🚧
+
 Elnevezések:
 - rövid:         0,3 méterig
 - 0,5 penge: 0,4 - 0,7 méter
@@ -84,6 +90,8 @@ Milyen speciális tulajdonságot adjon?
 
 ---
 ### Garott használat
+
+🚧work🚧
 
 - Csak Közelharc harcmodorban lehet használni
 - Követelmény: Orvtámadás fortély  (1.fok) + Észrevétlen támadás
@@ -127,6 +135,8 @@ Nagy átütés!!
 ---
 ## Parittya
 
+🚧work🚧
+
 Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 
 <br />
@@ -169,6 +179,8 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
 
 ---
 ## Csatabárd
+
+🚧work🚧
 
 Dávid szerint nem elég erős, szarok az értékei :)
 

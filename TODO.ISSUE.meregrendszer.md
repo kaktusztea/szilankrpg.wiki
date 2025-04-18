@@ -29,6 +29,8 @@ https://kalandozok.hu/meregkevero/
 ---
 ## Ellenméreg készítése
 
+🚧work🚧
+
 Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
 
 A célszám == a méreg szintjével és ennyi?
@@ -62,6 +64,8 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 ---
 ## [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) mint hatás
 
+📍AGÓRA📍
+
 Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 
 <br />
@@ -77,5 +81,7 @@ Jók az értékek a táblázatban?
 
 ---
 ## Több példaméreg készítése
+
+🚧work🚧
 
 Meríteni a fenti külső oldalról is.

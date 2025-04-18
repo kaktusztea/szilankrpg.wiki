@@ -12,6 +12,8 @@ Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban. Mi legy
 ---
 ## Mágia célzása
 
+🚧work🚧
+
 → [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
 <br />
@@ -62,6 +64,8 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ---
 ## Nyílpuskák
 
+🚧work🚧
+
 Átütésük van, beírni, ha még nincs meg.
 
 <br />
@@ -69,12 +73,16 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ---
 ## [Szorzó Méret](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
 
+🚧work🚧
+
 [Plusz tárgyak/objektumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
 
 <br />
 
 ---
 ## Távolsági harc - szétbontani 2 aloldalra
+
+🚧work🚧
 
 - fegyveres
 - mágikus
@@ -100,6 +108,8 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ---
 ## Célzás szorzó
 
+🚧work🚧
+
 - Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
 - Így elkerülhető a negatív átfordulás.
 - Csekkolni, tesztelni.
@@ -109,6 +119,8 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ---
 ## Kitérés lövés elől sikertelen
 
+🚧work🚧
+
 Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is tenni, mert nem biztos a találat attól még! Beírni.
 
 A lövész ilyenkor milyen mozgás módosító szorzóval lő?
@@ -117,6 +129,8 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 
 ---
 ## Elvétett lövés
+
+🚧work🚧
 
 Eltalálhat mást! Tömeg % dobás. Legyen?
 

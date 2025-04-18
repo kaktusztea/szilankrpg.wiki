@@ -19,6 +19,8 @@ Kidolgozni őket.
 ---
 ## Értékbecslés
 
+🚧work🚧 
+
 - Minél ritkább egy tárgy annál nehezebb.
 - Híres ereklyék ismerete is benne van
 - Dobható vagy biztos tudás?
@@ -72,6 +74,8 @@ Számítson, ha biztos tudásból van meg?
 ---
 ## Egyensúlyozás, kötéltánc
 
+🚧work🚧
+
 - Ügyességpróba?
 - Mászás képzettségpróba?
 - Akrobatika besegít?
@@ -80,6 +84,8 @@ Számítson, ha biztos tudásból van meg?
 
 ---
 ##  Képzettség szint bónuszok fixen
+
+🚧work🚧
 
 `9, 12, 15` szinteken jöjjenek. Beírni. 
 
