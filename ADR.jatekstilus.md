@@ -10,6 +10,14 @@ https://drive.proton.me/urls/DZB1SQD668#JFmMDkW6MVsX
 
 <br />
 
+### OSG jellemzői
+
+- hiperrealista
+- sandbox
+- a karakterek a partin kívül is "élnek"
+- nincs "morális szabály", ha meghal a karakter, akkor annyi
+- rontott próba is okozhat vesztet
+
 ---
 ### Bálint vélemény
 
