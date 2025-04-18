@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Faji tradíciók
-
-A Karakteralkotóban a faj Tradíciók benn vannak?
-
-<br />
-
----
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
 Megírni, a konklúziókat beírni a doksiba.
