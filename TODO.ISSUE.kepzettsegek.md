@@ -9,6 +9,8 @@ Kidolgozni őket.
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
+📍AGÓRA📍
+
 - Biztos tudás (TODO)
 - Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
 
@@ -57,16 +59,9 @@ Kidolgozni őket.
 <br />
 
 ---
-## [Képzettség összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok) legyenek?
-
-Meghagyjuk, vagy a Szabad Fortélyokkal együtt lehet, hogy már túl komplex lenne a helyzet?
-
-A Szabad Fortélyok talán kiváltják. Vagy ha nem is, a két alrendszer átlapolódik, túlbonyolítja a játékmenetet. Nem tudni, mikor melyiket kéne használni.
-
-<br />
-
----
 ## Képzettségpróba
+
+📍AGÓRA📍
 
 Számítson, hogy mennyivel lett meg?
 
@@ -91,21 +86,7 @@ Számítson, ha biztos tudásból van meg?
 <br />
 
 ---
-## Összetett képzettségpróba, Másodlagos próbadobások - további példákat kidolgozni
-
-[Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszetett-k%C3%A9pzetts%C3%A9gpr%C3%B3ba-m%C3%A1sodlagos-pr%C3%B3badob%C3%A1sok)
-
-<br />
-
----
 
 ## Ősi nyelv ismerete
 
 [Márk játszótere itt](STUDY.osi.nyelv.ismerete)
-
-<br />
-
----
-## Kocsihajtás
-
-Jelenleg 2 fokú fortély. Legyen inkább képzettség?

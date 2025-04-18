@@ -5,12 +5,16 @@
 ---
 ## Állatcsoport Szabad Fortélyok
 
+📍AGÓRA📍
+
 Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
 
 <br />
 
 ---
 ## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
+
+📍AGÓRA📍
 
 Befolyásolást is terjessze ki? (énekkel elbájolni)
 
@@ -20,6 +24,8 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 
 ---
 ## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
+
+📍AGÓRA📍
 
 A követelményeiket újra meghatározni ennek megfelelően.
 
@@ -36,6 +42,8 @@ Pl.  Szablya; Közelharc, stb
 
 ---
 ## Mágikus fortélyok
+
+📍AGÓRA📍
 
 A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
@@ -87,5 +95,7 @@ Nem túl táp -e 1 fokúnak?
 
 ---
 ## Harci akrobatika
+
+📍AGÓRA📍
 
 Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).

@@ -10,6 +10,8 @@ Egy karakter megalkotását leírni az éles doksiban egy példán keresztül.
 ---
 ## Játék jellege - kísérők
 
+📍AGÓRA📍
+
 Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovagok.
 
 <br />
@@ -26,6 +28,8 @@ Beírni, ha kész.
 ---
 ## Tradíciók vs Faj Tradíciók
 
+📍AGÓRA📍
+
 Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 
 → [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
@@ -35,6 +39,8 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 ---
 
 ## Mágikus tradíciók későbbi tanulása ötlet
+
+📍AGÓRA📍
 
 Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 3. szinttől "aktívak".\
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?

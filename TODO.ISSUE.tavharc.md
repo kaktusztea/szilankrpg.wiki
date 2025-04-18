@@ -3,18 +3,24 @@
 ---
 ## CÉ számítása: Önuralom / Erő beszámítása
 
+📍AGÓRA📍
+
 [CÉ fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9lz%C3%B3-%C3%A9rt%C3%A9k-sz%C3%A1m%C3%ADt%C3%A1sa)
 
 Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban. Mi legyen?
 
 ---
 ## Mágia célzása
+
 → [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
 <br />
 
 ---
 ## Erőből és Ügyességből forgatott fegyverek
+
+📍AGÓRA📍
+
  - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
  - Karakteralkotóban SP-hez komment?
 
@@ -22,6 +28,8 @@ Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban. Mi legy
 
 ---
 ## Távolsági támadások
+
+📍AGÓRA📍
 
 Itt is legyen `-10` levonás támadásonként?
 
@@ -31,6 +39,8 @@ Itt is legyen `-10` levonás támadásonként?
 
 ---
 ## Hajítófegyverek
+
+📍AGÓRA📍
 
 ### Nem hajításra készített tárgyaknál
 
@@ -74,6 +84,8 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 ---
 ## Lövészet, Hajítás kaland tapasztalatok
 
+📍AGÓRA📍
+
 - Lövészet, Hajítás: halálosak. Talán túlságosan is.
 - Túl kicsi a fej szorzója (vagy túl nagy???)
 - sima nyíl: átütés milyen legyen? Kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
@@ -112,6 +124,8 @@ Eltalálhat mást! Tömeg % dobás. Legyen?
 
 ---
 ## Szorzó - Mozgás módosító
+
+📍AGÓRA📍
 
 Lassú, egyenletes alá tartozzanak ezek is?
 - Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕

@@ -2,6 +2,8 @@
 
 ## Közrefogás
 
+📍AGÓRA📍
+
 - Kidolgozni
 - Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
 
@@ -41,6 +43,8 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 
 ---
 ## Kezdeményezés
+
+📍AGÓRA📍
 
 → Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
 → A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos

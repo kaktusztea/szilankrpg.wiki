@@ -1,4 +1,5 @@
 ## Onboarding leírás
+
 - template karaktereket készíteni!
 - mágia struktúra leirás, hogy tiszta legyen egy újoncnak, hogy mit miért kell felvenni
   - tradicio  (alapozás)
@@ -34,5 +35,5 @@ Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt
 
 Kellenek "gyári", kész karakterek - hasonlóak a kaszt alapú példákhoz - hogy egy kezdő is bele tudjon ugrani.
 
-Link rá az [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/003_attekintes.md) oldalon.
-
+- Link rá az [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/003_attekintes.md) oldalon.
+- [Átlagemberek harcértékei](TODO.ISSUE.harcrendszer#%C3%A1tlagemberek-szintje-%C3%A9rt%C3%A9kei)

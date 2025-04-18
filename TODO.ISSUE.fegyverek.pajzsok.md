@@ -25,6 +25,8 @@ Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkáb
 ---
 ## Nagyobb szálfegyverek
 
+📍AGÓRA📍
+
 Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál levonások.
 - Eltett
 - Kézben
@@ -33,6 +35,8 @@ Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál lev
 
 ---
 ## Fegyverek minősége
+
+📍AGÓRA📍
 
 | Fegyverek minősége | Módosítók       |
 | :-----: | :------------------------- |
@@ -63,12 +67,16 @@ Pengehosszok
 ---
 ## Közelharcos fegyverek meghatározása
 
+📍AGÓRA📍
+
 → 0,5 pengénél rövidebb fegyverek? Ez jó így?
 
 <br />
 
 ---
 ### [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
+
+📍AGÓRA📍
 
 Milyen speciális tulajdonságot adjon?
 
@@ -92,6 +100,8 @@ Milyen speciális tulajdonságot adjon?
 ---
 ## Harc egyedi fegyverekkel
 
+📍AGÓRA📍
+
 Például: ostor, garott (lásd fenn), korbács
 
 <br />
@@ -99,12 +109,16 @@ Például: ostor, garott (lásd fenn), korbács
 ---
 ## Páncélszúró tőrök!
 
+📍AGÓRA📍
+
 Alacsonyabb harcérték, de van nagy átütése!!
 
 <br />
 
 ---
 ## Alabárd talán a legjobb páncélok ellen
+
+📍AGÓRA📍
 
 Nagy átütés!!
 
@@ -120,6 +134,8 @@ Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 ---
 ## Hajítótőr
 
+📍AGÓRA📍
+
 - Legyen kevésbé halálos. A történelemben se jött be igazán. SFÉ bónusz esetleg..
 - Figyelni rá
 
@@ -127,6 +143,8 @@ Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 
 ---
 ## Hárítófegyverek
+
+📍AGÓRA📍
 
 Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
 
@@ -150,12 +168,6 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
 <br />
 
 ---
-## Fegyvereken végigmenni
-
-Csomó még piros
-
-<br />
-
 ## Csatabárd
 
 Dávid szerint nem elég erős, szarok az értékei :)
@@ -165,6 +177,8 @@ Dávid szerint nem elég erős, szarok az értékei :)
 ---
 ### Másfélkezes szabály
 
+📍AGÓRA📍
+
 Márk észrevétele.
 
 A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert az már egységesítve lett.
@@ -173,5 +187,7 @@ A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert
 
 ---
 ## Alkalmatlan fegyver dobása
+
+📍AGÓRA📍
 
 Fortély legyen?

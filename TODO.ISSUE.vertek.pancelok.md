@@ -7,6 +7,8 @@
 ---
 ## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
 
+📍AGÓRA📍
+
 Képzettségpróbáknál is csökkenjen a büntetés?
 
 <br />

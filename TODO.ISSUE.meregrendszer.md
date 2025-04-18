@@ -44,6 +44,8 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 ---
 ## Mérgek hatása
 
+📍AGÓRA📍
+
 - Másodlagos hatás: A mérgeknek lehet ún. **Másodlagos hatása**, amely a sikeres próba esetén következik be. Ennek hatása legfeljebb a rendes hatásnál 1-el ⭕(2-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕)). Mi legyen az alap?
 - Hatás időtartama: ??
 - Fájdalom mértéke (a fájdalmat okozó mérgeknél): ??
@@ -66,6 +68,8 @@ Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 
 ---
 ## [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
+
+📍AGÓRA📍
 
 Jók az értékek a táblázatban?
 
