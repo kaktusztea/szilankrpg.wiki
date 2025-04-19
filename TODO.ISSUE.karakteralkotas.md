@@ -1,4 +1,4 @@
-# ISSUES
+# Karakterlakotás TODO
 
 ---
 ## Step-by-step leírás
