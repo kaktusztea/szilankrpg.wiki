@@ -1,14 +1,5 @@
 # TODO
 
-## Közrefogás
-
-📍AGÓRA📍
-
-- Kidolgozni
-- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
-
-<br />
-
 ---
 ## Nagy méretű lények
 
@@ -46,16 +37,6 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 
 - [S4 kategória sebesülés](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_03_sebesules.md#s4-kateg%C3%B3ri%C3%A1s-f%C3%A1jdalomt%C5%B1r%C3%A9s)
 - [TODO wiki: Harci láz](https://github.com/kaktusztea/szilankrpg/wiki/TODO.ISSUE.fortelyok#harci-l%C3%A1z)
-
-<br />
-
----
-## Kezdeményezés
-
-📍AGÓRA📍
-
-→ Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
-→ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
 
 <br />
 
@@ -109,3 +90,23 @@ Zuhanás SP
 ```
 
 Legyen `FP` seb? Ha igen, itt is számítson a minden `5.FP` már `ÉP` - de sebenként, nem kumulatív!
+
+<br />
+
+---
+## Közrefogás
+
+📍AGÓRA📍
+
+- Kidolgozni
+- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
+
+<br />
+
+---
+## Kezdeményezés
+
+📍AGÓRA📍
+
+→ Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
+→ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
