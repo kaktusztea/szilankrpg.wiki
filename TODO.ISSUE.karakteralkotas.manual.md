@@ -1,4 +1,4 @@
-# Karakteralkotás manuál
+# Karakteralkotás manuál TODO
 
 ## Step-by-step leírás
 
