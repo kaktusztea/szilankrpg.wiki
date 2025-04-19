@@ -7,16 +7,6 @@ Kidolgozni őket.
 <br />
 
 ---
-## [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
-
-📍AGÓRA📍
-
-- Biztos tudás (TODO)
-- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
-
-<br />
-
----
 ## Értékbecslés
 
 🚧work🚧 
@@ -61,17 +51,6 @@ Kidolgozni őket.
 <br />
 
 ---
-## Képzettségpróba
-
-📍AGÓRA📍
-
-Számítson, hogy mennyivel lett meg?
-
-Számítson, ha biztos tudásból van meg?
-
-<br />
-
----
 ## Egyensúlyozás, kötéltánc
 
 🚧work🚧
@@ -88,6 +67,27 @@ Számítson, ha biztos tudásból van meg?
 🚧work🚧
 
 `9, 12, 15` szinteken jöjjenek. Beírni. 
+
+<br />
+
+---
+## [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
+
+📍AGÓRA📍
+
+- Biztos tudás (TODO)
+- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
+
+<br />
+
+---
+## Képzettségpróba
+
+📍AGÓRA📍
+
+Számítson, hogy mennyivel lett meg?
+
+Számítson, ha biztos tudásból van meg?
 
 <br />
 
