@@ -1,4 +1,4 @@
-# TODO
+# Szituációk TODO
 
 ### [Szituációk főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
