@@ -5,20 +5,20 @@
 <br />
 
 ---
-## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
-
-📍AGÓRA📍
-
-Képzettségpróbáknál is csökkenjen a büntetés?
-
-<br />
-
----
 ### Ár
 
 🚧work🚧
 
 az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
+
+<br />
+
+---
+## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
+
+📍AGÓRA📍
+
+Képzettségpróbáknál is csökkenjen a büntetés?
 
 <br />
 
