@@ -6,7 +6,11 @@
 
 <br />
 
-xyz
+## TODO elemek WORK portálra
+
+Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.
+
+<br />
 
 ---
 ---
