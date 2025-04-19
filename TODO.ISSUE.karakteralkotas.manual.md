@@ -1,3 +1,15 @@
+# Karakteralkotás manuál
+
+---
+## Step-by-step leírás
+
+🚧work🚧
+
+Egy karakter megalkotását leírni az éles doksiban egy példán keresztül.
+
+<br />
+
+---
 ## Onboarding leírás
 
 🚧work🚧
