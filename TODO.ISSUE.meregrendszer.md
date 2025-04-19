@@ -44,6 +44,15 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 <br />
 
 ---
+## Több példaméreg készítése
+
+🚧work🚧
+
+Meríteni a fenti külső oldalról is.
+
+<br />
+
+---
 ## Mérgek hatása
 
 📍AGÓRA📍
@@ -76,12 +85,3 @@ Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 📍AGÓRA📍
 
 Jók az értékek a táblázatban?
-
-<br />
-
----
-## Több példaméreg készítése
-
-🚧work🚧
-
-Meríteni a fenti külső oldalról is.
