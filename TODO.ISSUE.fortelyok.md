@@ -3,51 +3,11 @@
 <br />
 
 ---
-## Állatcsoport Szabad Fortélyok
-
-📍AGÓRA📍
-
-Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
-
-<br />
-
----
-## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
-
-📍AGÓRA📍
-
-Befolyásolást is terjessze ki? (énekkel elbájolni)
-
-Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
-
-<br />
-
----
-## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
-
-📍AGÓRA📍
-
-A követelményeiket újra meghatározni ennek megfelelően.
-
-Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
-
-<br />
-
----
 ## Többször felvehető fortélyhoz label
 
 🚧work🚧
 
 Pl.  Szablya; Közelharc, stb
-
-<br />
-
----
-## Mágikus fortélyok
-
-📍AGÓRA📍
-
-A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
 <br />
 
@@ -80,7 +40,6 @@ Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 b�
 
 Extra: Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára (?)
 
-
 <br />
 
 ---
@@ -98,6 +57,46 @@ A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától f�
 🚧work🚧
 
 Nem túl táp -e 1 fokúnak?
+
+<br />
+
+---
+## Állatcsoport Szabad Fortélyok
+
+📍AGÓRA📍
+
+Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
+
+<br />
+
+---
+## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
+
+📍AGÓRA📍
+
+Befolyásolást is terjessze ki? (énekkel elbájolni)
+
+Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
+
+<br />
+
+---
+## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
+
+📍AGÓRA📍
+
+A követelményeiket újra meghatározni ennek megfelelően.
+
+Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
+
+<br />
+
+---
+## Mágikus fortélyok
+
+📍AGÓRA📍
+
+A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
 <br />
 
