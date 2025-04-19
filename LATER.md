@@ -1,5 +1,13 @@
 # Later
 
+---
+## [ADR.jatekstilus](ADR.jatekstilus)
+
+Megírni, a konklúziókat beírni a doksiba.
+
+<br />
+
+---
 ## Modellezni, hogy mi lenne, ha csak 7 TSz lenne
 
 Mindent osztunk/szorzunk 3-mal (limitek, Szabad Fortélyok, stb).
@@ -14,6 +22,8 @@ Hátrány: az 1.TSz megint túl erős lenne, nehezebb lesz a sima bokorugrókat 
 - Táblázatlanítással hogy nézne ki?
 - Pl. Kétkezes harc
 
+<br />
+
 ---
 ## km20 teszt
 - k100 helyett k20 dobás harcnál
@@ -22,6 +32,8 @@ Hátrány: az 1.TSz megint túl erős lenne, nehezebb lesz a sima bokorugrókat 
 - Mf: leoszt 3-mal (nem 5-tel)!
 - Támadás: k20
 - VÉ csökk??
+
+<br />
 
 ---
 ## nem encode-olt anchor linkek (in-document)
@@ -33,6 +45,8 @@ grep -RE '(\#[a-z].+á[a-z].+\))'         á/é/ö/ü/ó/ő/ú/ű
 
 (\#[a-z].+\))
 ```
+
+<br />
 
 ---
 ## yaml, react, online karaktergenerálás
