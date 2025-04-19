@@ -1,4 +1,4 @@
-# TODO
+# Képzettségek TODO
 
 ## Végigmenni az összes képzettségen
 
