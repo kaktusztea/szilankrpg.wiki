@@ -1,6 +1,5 @@
 # Karakteralkotás manuál
 
----
 ## Step-by-step leírás
 
 🚧work🚧
