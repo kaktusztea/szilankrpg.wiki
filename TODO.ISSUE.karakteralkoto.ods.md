@@ -1,4 +1,4 @@
-## Karakteralkotó ODS file
+## Karakteralkotó ODS file TODO 
 
 ### Fontos
 - Pajzs KÉ, TÉ beirni
