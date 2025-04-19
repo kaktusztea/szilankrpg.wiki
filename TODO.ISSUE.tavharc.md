@@ -1,15 +1,6 @@
 # TODO
 
 ---
-## CÉ számítása: Önuralom / Erő beszámítása
-
-📍AGÓRA📍
-
-[CÉ fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9lz%C3%B3-%C3%A9rt%C3%A9k-sz%C3%A1m%C3%ADt%C3%A1sa)
-
-Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban. Mi legyen?
-
----
 ## Mágia célzása
 
 🚧work🚧
@@ -19,45 +10,33 @@ Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban. Mi legy
 <br />
 
 ---
-## Erőből és Ügyességből forgatott fegyverek
+## Célzás szorzó
 
-📍AGÓRA📍
+🚧work🚧
 
- - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
- - Karakteralkotóban SP-hez komment?
-
-<br />
-
----
-## Távolsági támadások
-
-📍AGÓRA📍
-
-Itt is legyen `-10` levonás támadásonként?
-
-`CÉ:-10, CÉ:-20, CÉ:-30,...`
+- Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
+- Így elkerülhető a negatív átfordulás.
+- Csekkolni, tesztelni.
 
 <br />
 
 ---
-## Hajítófegyverek
+## Kitérés lövés elől sikertelen
 
-📍AGÓRA📍
+🚧work🚧
 
-### Nem hajításra készített tárgyaknál
+Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is tenni, mert nem biztos a találat attól még! Beírni.
 
-- Maximális Hatótávjukhoz hozzáadható: ERŐ
-  - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 
-### Speciális fegyver hajítása
+<br />
 
-Esetleg harci fortély legyen az adott fegyverre?\
-Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani 1-et (pl. egy hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ⭕CÉ-je `2`-vel⭕ emelkedik.
+---
+## Elvétett lövés
 
-### Slan csillag
+🚧work🚧
 
-Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
-Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
+Eltalálhat mást! Tömeg % dobás. Legyen?
 
 <br />
 
@@ -106,33 +85,13 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 <br />
 
 ---
-## Célzás szorzó
+## CÉ számítása: Önuralom / Erő beszámítása
 
-🚧work🚧
+📍AGÓRA📍
 
-- Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
-- Így elkerülhető a negatív átfordulás.
-- Csekkolni, tesztelni.
+[CÉ fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9lz%C3%B3-%C3%A9rt%C3%A9k-sz%C3%A1m%C3%ADt%C3%A1sa)
 
-<br />
-
----
-## Kitérés lövés elől sikertelen
-
-🚧work🚧
-
-Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is tenni, mert nem biztos a találat attól még! Beírni.
-
-A lövész ilyenkor milyen mozgás módosító szorzóval lő?
-
-<br />
-
----
-## Elvétett lövés
-
-🚧work🚧
-
-Eltalálhat mást! Tömeg % dobás. Legyen?
+Jelenleg az Önuralom kerül fixen beszámításra a Karakteralkotóban. Mi legyen?
 
 <br />
 
@@ -144,3 +103,46 @@ Eltalálhat mást! Tömeg % dobás. Legyen?
 Lassú, egyenletes alá tartozzanak ezek is?
 - Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕
 - (Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕
+
+<br />
+
+---
+## Hajítófegyverek
+
+📍AGÓRA📍
+
+### Nem hajításra készített tárgyaknál
+
+- Maximális Hatótávjukhoz hozzáadható: ERŐ
+  - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+
+### Speciális fegyver hajítása
+
+Esetleg harci fortély legyen az adott fegyverre?\
+Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani 1-et (pl. egy hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ⭕CÉ-je `2`-vel⭕ emelkedik.
+
+### Slan csillag
+
+Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
+Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
+
+<br />
+
+---
+## Erőből és Ügyességből forgatott fegyverek
+
+📍AGÓRA📍
+
+ - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
+ - Karakteralkotóban SP-hez komment?
+
+<br />
+
+---
+## Távolsági támadások
+
+📍AGÓRA📍
+
+Itt is legyen `-10` levonás támadásonként?
+
+`CÉ:-10, CÉ:-20, CÉ:-30,...`
