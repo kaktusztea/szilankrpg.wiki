@@ -12,6 +12,24 @@ Pl.  Szablya; Közelharc, stb
 <br />
 
 ---
+## Harcos elme
+
+🚧work🚧
+
+A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
+
+<br />
+
+---
+## Lövés reflexből
+
+🚧work🚧
+
+Nem túl táp -e 1 fokúnak?
+
+<br />
+
+---
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 🚧work🚧
@@ -39,24 +57,6 @@ Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 b�
 ```
 
 Extra: Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára (?)
-
-<br />
-
----
-## Harcos elme
-
-🚧work🚧
-
-A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
-
-<br />
-
----
-## Lövés reflexből
-
-🚧work🚧
-
-Nem túl táp -e 1 fokúnak?
 
 <br />
 
