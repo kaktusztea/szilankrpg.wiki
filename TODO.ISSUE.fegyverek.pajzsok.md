@@ -1,4 +1,4 @@
-# TODO
+# Fegyverek, Pajzsok TODO
 
 ### [Fegyverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
