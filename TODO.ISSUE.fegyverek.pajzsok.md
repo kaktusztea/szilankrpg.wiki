@@ -27,28 +27,11 @@ Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkáb
 <br />
 
 ---
-## Nagyobb szálfegyverek
+## Csatabárd
 
-📍AGÓRA📍
+🚧work🚧
 
-Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál levonások.
-- Eltett
-- Kézben
-
-<br />
-
----
-## Fegyverek minősége
-
-📍AGÓRA📍
-
-| Fegyverek minősége | Módosítók       |
-| :-----: | :------------------------- |
-| `+1-es` | `KÉ,TÉ,VÉ:+5, SP:+1`       |
-| `-1-es` | `-5 KÉ, TÉ, VÉ, -1 sebzés`  |
-| `-2-es` | `-10 KÉ,TÉ, VÉ, -3 sebzés?` |
-
-→ Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
+Dávid szerint nem elég erős, szarok az értékei :)
 
 <br />
 
@@ -71,24 +54,6 @@ Pengehosszok
 <br />
 
 ---
-## Közelharcos fegyverek meghatározása
-
-📍AGÓRA📍
-
-→ 0,5 pengénél rövidebb fegyverek? Ez jó így?
-
-<br />
-
----
-### [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
-
-📍AGÓRA📍
-
-Milyen speciális tulajdonságot adjon?
-
-<br />
-
----
 ### Garott használat
 
 🚧work🚧
@@ -106,38 +71,29 @@ Milyen speciális tulajdonságot adjon?
 <br />
 
 ---
-## Harc egyedi fegyverekkel
-
-📍AGÓRA📍
-
-Például: ostor, garott (lásd fenn), korbács
-
-<br />
-
----
-## Páncélszúró tőrök!
-
-📍AGÓRA📍
-
-Alacsonyabb harcérték, de van nagy átütése!!
-
-<br />
-
----
-## Alabárd talán a legjobb páncélok ellen
-
-📍AGÓRA📍
-
-Nagy átütés!!
-
-<br />
-
----
 ## Parittya
 
 🚧work🚧
 
 Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
+
+<br />
+
+---
+## Közelharcos fegyverek meghatározása
+
+📍AGÓRA📍
+
+→ 0,5 pengénél rövidebb fegyverek? Ez jó így?
+
+<br />
+
+---
+### [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
+
+📍AGÓRA📍
+
+Milyen speciális tulajdonságot adjon?
 
 <br />
 
@@ -178,15 +134,6 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
 <br />
 
 ---
-## Csatabárd
-
-🚧work🚧
-
-Dávid szerint nem elég erős, szarok az értékei :)
-
-<br />
-
----
 ### Másfélkezes szabály
 
 📍AGÓRA📍
@@ -203,3 +150,54 @@ A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert
 📍AGÓRA📍
 
 Fortély legyen?
+
+---
+## Nagyobb szálfegyverek
+
+📍AGÓRA📍
+
+Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál levonások.
+- Eltett
+- Kézben
+
+<br />
+
+---
+## Fegyverek minősége
+
+📍AGÓRA📍
+
+| Fegyverek minősége | Módosítók       |
+| :-----: | :------------------------- |
+| `+1-es` | `KÉ,TÉ,VÉ:+5, SP:+1`       |
+| `-1-es` | `-5 KÉ, TÉ, VÉ, -1 sebzés`  |
+| `-2-es` | `-10 KÉ,TÉ, VÉ, -3 sebzés?` |
+
+→ Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
+
+<br />
+
+---
+## Harc egyedi fegyverekkel
+
+📍AGÓRA📍
+
+Például: ostor, garott (lásd fenn), korbács
+
+<br />
+
+---
+## Páncélszúró tőrök!
+
+📍AGÓRA📍
+
+Alacsonyabb harcérték, de van nagy átütése!!
+
+<br />
+
+---
+## Alabárd talán a legjobb páncélok ellen
+
+📍AGÓRA📍
+
+Nagy átütés!!
