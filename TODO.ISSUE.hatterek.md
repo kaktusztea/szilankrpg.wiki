@@ -1,4 +1,4 @@
-# Hátterek TODO/ISSUE
+# Hátterek TODO
 
 ## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md)
 
@@ -11,5 +11,3 @@ Vannak köztük hiányosak.
 - Gyilkos
 - Összhang
 - Mágikus karma
-
-
