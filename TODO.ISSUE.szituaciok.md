@@ -14,22 +14,22 @@ Kidolgozás után írni ellenpróbás szituációkat.
 <br />
 
 ---
-## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md) vs. Észlelés VAGY Emberismeret??
-
-📍AGÓRA📍
-
-- Álcázás/álruha véglegesítése
-- Szituációk kidolgozása
-
-<br />
-
----
 ## [Esés magasból](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md)
 
 🚧work🚧
 
 - Ha megdobja, akkor `0` sérülés
 - Ha nem, akkor mennyi sérülés?
+
+<br />
+
+---
+## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md) vs. Észlelés VAGY Emberismeret??
+
+📍AGÓRA📍
+
+- Álcázás/álruha véglegesítése
+- Szituációk kidolgozása
 
 <br />
 
