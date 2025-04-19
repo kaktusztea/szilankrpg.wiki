@@ -1,4 +1,4 @@
-# TODO
+# Méregrendszer TODO
 
 ### [Méregrendszer főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
