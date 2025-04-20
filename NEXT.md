@@ -12,7 +12,7 @@ Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.
 
 ```
 cd md
-git --no-pager grep TODO | grep -Ev 'magi|slan|pszi|diszciplin|template|kepzettsegek'
+git --no-pager grep TODO | grep -Ev 'magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
 ```
 
 <br />
