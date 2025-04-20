@@ -18,6 +18,11 @@ https://drive.proton.me/urls/DZB1SQD668#JFmMDkW6MVsX
 - nincs "morális szabály", ha meghal a karakter, akkor annyi
 - rontott próba is okozhat vesztet
 
+### Szilánk
+
+Nem akar főszereplő lenni, amikor kell, a háttérbe húzódik.
+
+
 ---
 ### Bálint vélemény
 
