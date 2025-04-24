@@ -59,7 +59,7 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 __
 
 - Új fortély fejezet: Vezető fortélyok
-  - 3 fő a ‘0’, a fölött lehet bónuszokat szerezni a fortélyokkal - ha vannak annyian. Pl. 5 főnél max +2 érhető el. 
+  - 3 fő a `0`, a fölött lehet bónuszokat szerezni a fortélyokkal - ha vannak annyian. Pl. 5 főnél max +2 érhető el. 
   - Ha megvan a Csoportos képzettségpróba döntés, utána
   - Amik csoportos képzettségpróbánál adnak bónuszt (Taktika: xyz, stb)
   - Általános fortélyok alá
