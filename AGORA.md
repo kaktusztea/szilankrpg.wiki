@@ -28,7 +28,10 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 
 - Maximum `1` MP használtó fel "counter" módon (?)
 - Esetleg csak akkor, ha már láttuk az illetőt ilyen manőver végezni?
-- Óvatosan ezzel, mert ezzel szinte mindig kivédhető az első Manőver és ugye a második próbálkozásra már +2 nehézség van, mert számít rá a megtámadott
+- Óvatosan ezzel, mert
+  - ezzel szinte mindig kivédhető az első Manőver
+  - második próbálkozásra már +2 nehézség van, mert számít rá a megtámadott
+  - ha már látta az ellenfél ezt a karaktert ezt a manővert alkalmazni, akkor is jár a +2
 
 <br />
 
