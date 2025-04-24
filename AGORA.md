@@ -33,7 +33,7 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 <br />
 
 ---
-## Ezek most harci helyzetek, kerüljenek át a Státuszok közé?
+## Ezek most [harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md), kerüljenek át a Státuszok közé?
 
 - [Kábult/bódult/megrendült állapot](065_01_harci_helyzetek.md#kábult--bódult--megrendült)
 - [Félelem alatt](065_01_harci_helyzetek.md#félelem-alatt)
