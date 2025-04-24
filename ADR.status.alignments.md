@@ -48,6 +48,7 @@ Egyszerre több is rajta lehet egy karakteren.
 - Varázslás képesség elvesztése
 - Pszi használat elvesztése
 - Beszédképtelenség
+- X képzettségre nem dobhatsz (auto kudarc)
 
 <br />
 
@@ -60,6 +61,7 @@ Jellemzők:
   - Pl. aki láthatatlan
   - akinek levágták a karját, stb.
 - Karma hátterek is okozhatnak status alignementet
+  - Pl. Hiszékeny-átok: Hátrány-2 Emberismeretre
 
 <br />
 
@@ -206,7 +208,7 @@ Hátrány 1 (mindenkire)
 
 ### Helyhez kötve
 
-Hátrány-1
+Ellenfél Előny-1 Támadó Dobásra
 
 <br />
 
@@ -253,7 +255,7 @@ Hátrány-1
 
 ### Bódultság
 
-- sima részegség
+- pl. sima részegség
 - Hátrány-1
 - nincs biztos tudásból (at-will) varázslás
 - kivéve pap: ők részegen is tök jól varázsolnak
@@ -262,7 +264,7 @@ Hátrány-1
 
 ### Kábultság
 
-- pocsolya részegség
+- pl. pocsolya részegség
 - Hátrány 2
 - Varázslás képesség elvesztése
 
