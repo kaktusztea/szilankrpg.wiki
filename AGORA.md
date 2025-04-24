@@ -49,7 +49,7 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 - Milyen Tulajdonság számítson fizikainál?
   - A.) Átlag
   - B.) Legrosszabb a társaságból
-- Milyen Tulajdonság számítson fizikainál?
+- Milyen Tulajdonság számítson szelleminél?
   - A.) Átlag
   - B.) Legjobb a társaságból
 
