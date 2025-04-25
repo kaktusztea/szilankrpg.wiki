@@ -38,15 +38,6 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 <br />
 
 ---
-## Ezek most [harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md), kerüljenek át a Státuszok közé?
-
-- [Félelem alatt](065_01_harci_helyzetek.md#félelem-alatt)
-- [Gyűlöletből](065_01_harci_helyzetek.md#gyűlöletből)
-- [Kábult/bódult/megrendült állapot](065_01_harci_helyzetek.md#kábult--bódult--megrendült)
-
-<br />
-
----
 ## [Csoportos képzettségpróba](https://github.com/kaktusztea/szilankrpg/wiki/ADR.csoportos.kepzettsegproba)
 
 - Csomó új modell van, mert a legutóbb megbeszéltet (MODELL-A1) nem tartom jónak - túl nagy a difi a fizikai és a szellemi között. Melyik modell legyen?
@@ -84,7 +75,7 @@ __
 ---
 ## Status alignments
 
-[ADR: Status alignments](ADR.status.alignments)
+[ADR: Status alignments](ADR.status.alignments): Az egyes Státuszokat kidolgozni, a Harci helyzeteket az Előny/Hátrány rendszerhez igazítani.
 
 [Harci szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) 
 
