@@ -6,6 +6,13 @@
 
 <br />
 
+## Fortély táp kategóriák táblázat frissítése
+
+Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
+
+<br />
+
+---
 ## TODO elemek WORK portálra
 
 Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.

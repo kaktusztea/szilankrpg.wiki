@@ -33,6 +33,8 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
   - második próbálkozásra már +2 nehézség van, mert számít rá a megtámadott
   - ha már látta az ellenfél ezt a karaktert ezt a manővert alkalmazni, akkor is jár a +2
 
+🔆Agóra eredmény: tesztelni kell élesben
+
 <br />
 
 ---
