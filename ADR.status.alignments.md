@@ -66,23 +66,23 @@ Jellemzők:
 
 ### Rövid lista
 
-Ájulás
-Bénultság
-Eszmélet: (1) Bódultság, (2) Kábultság
-Eufória
-Félelem alatt: (1) Szorongás, (2) Rettegés, (3) Bénító félelem
-Fogékony
-Indulat: (1) Harag, (2) Gyűlölet, (3) Őrjöngés
-Inspiráció
-Késztetés / kísértés
-Kiégettség / Nihil
-Mérgezés
-Obszesszió
-Optimizmus
-Orwella érintése
-Trauma: (1) Lélekrepedés, (2) Lélektörés
-Vakság: (1) Félvak, (2) Teljes vakság
-Zavar: (1) Megrendültség, (2) Sokk
+- Ájulás
+- Bénultság
+- Eszmélet: (1) Bódultság, (2) Kábultság
+- Eufória
+- Félelem alatt: (1) Szorongás, (2) Rettegés, (3) Bénító félelem
+- Fogékony
+- Indulat: (1) Harag, (2) Gyűlölet, (3) Őrjöngés
+- Inspiráció
+- Késztetés / kísértés
+- Kiégettség / Nihil
+- Mérgezés
+- Obszesszió
+- Optimizmus
+- Orwella érintése
+- Trauma: (1) Lélekrepedés, (2) Lélektörés
+- Vakság: (1) Félvak, (2) Teljes vakság
+- Zavar: (1) Megrendültség, (2) Sokk
 
 ---
 ### Ájulás
