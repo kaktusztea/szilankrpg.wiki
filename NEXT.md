@@ -6,6 +6,15 @@
 
 <br />
 
+## Státuszok oldal élesben
+
+Alfejezetek:
+- Hatások
+- Státuszok
+- Harci helyzetek
+
+<br />
+
 ## Fortély táp kategóriák táblázat frissítése
 
 Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
