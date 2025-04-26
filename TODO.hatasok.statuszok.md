@@ -9,6 +9,12 @@ Legyenek ennek is fokai?
 <br />
 
 ---
+## Hatás: Beszédképtelenség
+
+- a mágikus beszéd legyen más, azt ne blokkolja ez a Hatás (?)
+- nem a hangszalagok adják ki a mágikus hangot ??
+
+---
 
 ## Hogyan adódhatnak össze az előnyök?
 
