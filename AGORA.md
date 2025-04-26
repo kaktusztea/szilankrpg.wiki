@@ -217,7 +217,7 @@ Viszont amíg a Slant nem találjuk ki, addig jegeljük.
 ---
 ## [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
-[Nyitott problémák - TODO/ISSUE](TODO.meregrendszer.md)
+[Nyitott problémák - TODO/ISSUE](TODO.meregrendszer)
 
 <br />
 
