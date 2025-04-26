@@ -9,15 +9,15 @@
 ---
 ## TODO, ISSUES
 
-- [Karakteralkotás](TODO.ISSUE.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](TODO.ISSUE.karakteralkoto.ods) &nbsp; - &nbsp; [Karakteralkotás manual](TODO.ISSUE.karakteralkotas.manual)
+- [Karakteralkotás](TODO.karakteralkotas.md) &nbsp; - &nbsp; [Karakteralkotó ods](TODO.karakteralkoto.ods.md) &nbsp; - &nbsp; [Karakteralkotás manual](TODO.karakteralkotas.manual.md)
 
-- [Képzettségek](TODO.ISSUE.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](TODO.ISSUE.fortelyok) &nbsp; - &nbsp; [Hátterek](TODO.ISSUE.hatterek)
+- [Képzettségek](TODO.kepzettsegek.md) &nbsp; - &nbsp; [Fortélyok](TODO.fortelyok.md) &nbsp; - &nbsp; [Hátterek](TODO.hatterek.md)
 
-- [Harcrendszer](TODO.ISSUE.harcrendszer) &nbsp; - &nbsp; [Manőverek](TODO.ISSUE.manoverek) &nbsp; - &nbsp;  [Távharc](TODO.ISSUE.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](./TODO.ISSUE.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](TODO.ISSUE.vertek.pancelok)
+- [Harcrendszer](TODO.harcrendszer.md) &nbsp; - &nbsp; [Manőverek](TODO.manoverek.md) &nbsp; - &nbsp;  [Távharc](TODO.tavharc.md) &nbsp; - &nbsp; [Fegyverek, pajzsok](TODO.fegyverek.pajzsok.md) &nbsp; - &nbsp; [Vértek, Páncélok](TODO.vertek.pancelok.md)
 
-- [Tradíciók](TODO.ISSUE.tradiciok)⛔&nbsp; - &nbsp; [Mágia](TODO.ISSUE.magia)⛔&nbsp; - &nbsp; [Pszí](TODO.ISSUE.pszi)⛔&nbsp; - &nbsp; [Slan](TODO.ISSUE.slan)⛔
+- [Tradíciók](TODO.tradiciok.md)⛔&nbsp; - &nbsp; [Mágia](TODO.magia.md)⛔&nbsp; - &nbsp; [Pszí](TODO.pszi.md)⛔&nbsp; - &nbsp; [Slan](TODO.slan.md)⛔
 
-- [Szituációk, Próbák](./TODO.ISSUE.szituaciok) &nbsp; - &nbsp; [Méregrendszer](TODO.ISSUE.meregrendszer)
+- [Hatások, Státuszok](TODO.hatasok.statuszok.md) &nbsp; - &nbsp; [Szituációk, Próbák](TODO.szituaciok.md) &nbsp; - &nbsp; [Méregrendszer](TODO.meregrendszer.md)
 
 ---
 ## Progress: Képzettségek, Fortélyok, Hátterek

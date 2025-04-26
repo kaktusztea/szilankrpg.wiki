@@ -84,7 +84,7 @@ __
 ---
 ## Esés/zuhanás, megégés, zúzódásból adódó sebesülések
 
-Bővebben: [link](TODO.ISSUE.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+Bővebben: [link](TODO.harcrendszer.md#nem-harci-sebződések)
 
 <br />
 
@@ -135,7 +135,7 @@ Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A 
 
 ### Lopakodás/rejtőzés
 - [képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
-- [TODO](TODO.ISSUE.kepzettsegek#lopakod%C3%A1srejt%C5%91z%C3%A9s)
+- [TODO](TODO.kepzettsegek.md#lopakodásrejtőzés)
 
 ### Akrobatika
 - [képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
@@ -217,7 +217,7 @@ Viszont amíg a Slant nem találjuk ki, addig jegeljük.
 ---
 ## [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
-[Nyitott problémák - TODO/ISSUE](TODO.ISSUE.meregrendszer)
+[Nyitott problémák - TODO/ISSUE](TODO.meregrendszer.md)
 
 <br />
 
