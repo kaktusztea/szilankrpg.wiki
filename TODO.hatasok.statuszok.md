@@ -14,6 +14,8 @@ Legyenek ennek is fokai?
 - a mágikus beszéd legyen más, azt ne blokkolja ez a Hatás (?)
 - nem a hangszalagok adják ki a mágikus hangot ??
 
+<br />
+
 ---
 
 ## Hogyan adódhatnak össze az előnyök?
