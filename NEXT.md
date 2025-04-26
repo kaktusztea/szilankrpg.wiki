@@ -14,6 +14,13 @@ Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
 <br />
 
 ---
+## Hatások, Státuszok
+
+Kidolgozni a hiányzókat
+- [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md)
+- [Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md)
+
+---
 ## TODO elemek WORK portálra
 
 Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.
