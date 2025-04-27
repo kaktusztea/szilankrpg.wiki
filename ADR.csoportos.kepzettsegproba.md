@@ -93,27 +93,23 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 16 **vezető** fortély. Ezek jellemzően NJK fortélyok.
 
 - Alakzatharc
-  - [Taktika: Parancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_parancsnok.md) - átnevezés: 🔆"Vezető: Alakzatparancsnok"
 - Lovaglás
-  - [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_nehezlovas.md) (3) (átnevezni?) - átnevezés: 🔆"Vezető: Lovaskapitány"
-      - lásd Harc Alakzatban - hasonló extra TÉ/VÉ harcmodor bónuszok ⭕
-- Lopakodás/Rejtőzés
-  - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_fejvadaszok_vezetese.md) (3) - átnevezés: 🔆"Vezető: Strategis ⭕?"
-      - Követelmény a Kráni Strategis pszí-diszciplínákhoz
 - Léglovaglás
-  - 🔆ÚJ: Vezető: Léglovaskapitány
-- Hajózás
-  - 🔆ÚJ: Vezető: Hajóskapitány
-- Akrobatika
-  - 🔆ÚJ: Vezető: Artistamester ⭕Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
-- Előadóművészet
-  - 🔆ÚJ: "Vezető: Rendező" (3)
-- Szakma
-  - 🔆ÚJ: "Vezető: Céhmester"
 - Íjászat
   - 🔆ÚJ: "Vezető: Íjászparancsnok"
     - íjászok vezetője
     - lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
+- Lopakodás/Rejtőzés
+  - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_fejvadaszok_vezetese.md) (3) - átnevezés: 🔆"Vezető: Strategis ⭕?"
+      - Követelmény a Kráni Strategis pszí-diszciplínákhoz
+- Hajózás
+  - 🔆ÚJ: Vezető: Hajóskapitány
+- Előadóművészet
+  - 🔆ÚJ: "Vezető: Rendező" (3)
+- Szakma
+  - 🔆ÚJ: "Vezető: Céhmester"
+- Akrobatika
+  - 🔆ÚJ: Vezető: Artistamester ⭕Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
 - ⭕TODO⭕ képzettség
   - [Taktika: Útonállás, rajtaütés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_utonallas_rajtautes.md) - átnevezés: 🔆"Taktika: Rablóvezér" ⭕Legyen egyáltalán?⭕
 
