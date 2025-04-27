@@ -15,6 +15,7 @@
 - Taktika fortélyok átalakítása, törlése
 - kapcsolódó képzettségeknél linkek
 - Csoportosan végezhető képzettségeket listába (fizikai, szellemi). Esetleg külön jelölő szimbólumot nekik.
+- Karakteralkotó ods hozzáigazítása
 
 <br />
 
