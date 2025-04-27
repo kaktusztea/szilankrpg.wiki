@@ -32,6 +32,31 @@ Pl. 2db Előny-2 hogy adódik össze?
 <br />
 
 ---
+## Alábbiakat adaptálni a Státuszokhoz
+
+### 151_meregkeveres_szabalyai.md
+- méreg készítsében a hatásokat adaptálni a Státuszokhoz
+- kifejtett hatásokat adaptálni a Státuszokhoz
+
+### 066_04_manover_vegbevitele.md
+
+- Módosító körülmények | `[-5;+5]` KM által megadott `+/-` érték. Körülmény függő könnyítés / nehezítés. Például "bódulat" esetén.                     
+
+###  kepzettsegek.primer.altalanos/fajdalomtures.md
+- Bódult állapot (áfiumok, kábítószerek hatására):  `[-3; -15]`
+
+### kepzettsegek.szekunder/etikett.md
+- Bódult, részeg állapotban: `[-1; -6]`
+
+### magia.papi.varazslatok/sebgyogyitas.md
+- **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
+- **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
+- **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
+- **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
+
+<br />
+
+---
 ## VÉ csökkentés
 
 Milyen Státuszoknál legyen a VÉ csökkentésre Előny-1/2 vagy Hátrány-1/2 és mit jelentsen?
