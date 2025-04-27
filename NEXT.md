@@ -7,6 +7,16 @@
 <br />
 
 ---
+## [Vezető fortélyok](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel)
+
+- létrehozni őket
+  - nem kell, hogy egy fejezetben legyenek
+  - a harciak mehetnek a harciak alá (ezáltal automatiksan primer képzettségek lesznek)
+- Taktika fortélyok átalakítása, törlése
+- kapcsolódó képzettségeknél linkek
+- Csoportosan végezhető képzettségeket listába (fizikai, szellemi)
+
+---
 ## Fortély táp kategóriák táblázat frissítése
 
 Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
