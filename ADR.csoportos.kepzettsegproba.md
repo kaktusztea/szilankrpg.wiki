@@ -53,7 +53,7 @@ Mint az A21, de 2 fokú a fortély és így max +2-vel csökkenti a bünti ablak
   - max `+4` bónusz (`2.fokon`)
 
 ---
-### MODELL-B
+### MODELL-B ✅
 
 Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
 

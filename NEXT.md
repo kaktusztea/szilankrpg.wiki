@@ -20,6 +20,23 @@
 <br />
 
 ---
+## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
+
+Milyen taktikákat lehessen használni az alakzat ellen? 
+
+Végigmenni rajta, amit én gondoltam, az jó.
+
+<br />
+
+---
+## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
+
+- [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
+- Miki pdf átnézése, onnan szedni a listát!
+
+<br />
+
+---
 ## Fortély táp kategóriák táblázat frissítése
 
 Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
