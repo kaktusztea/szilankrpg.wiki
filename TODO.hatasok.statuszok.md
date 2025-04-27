@@ -2,6 +2,16 @@
 
 <br />
 
+## Új potenciális Státuszok
+
+Megvitatni egyenként. Lehet, hogy meglevő Státuszok már lefedik.
+- Paranoiás - Folyamatosan gyanakszik másokra, és nehezen bízik meg bárkiben.
+- Meggondolatlan - Hajlamos kockázatos döntéseket hozni, még akkor is, ha nincs rá szükség.
+- Függőség - Egy adott dolog vagy személy megszállottja, például egy tárgy, drog vagy vezető.
+- Irigy - Nehezen tűri, ha másnak több van, és hajlamos emiatt rossz döntéseket hozni.
+
+<br />
+
 ## Bénultság Státusz
 
 Legyenek ennek is fokai?
