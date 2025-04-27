@@ -14,7 +14,7 @@
   - a harciak mehetnek a harciak alá (ezáltal automatiksan primer képzettségek lesznek)
 - Taktika fortélyok átalakítása, törlése
 - kapcsolódó képzettségeknél linkek
-- Csoportosan végezhető képzettségeket listába (fizikai, szellemi)
+- Csoportosan végezhető képzettségeket listába (fizikai, szellemi). Esetleg külön jelölő szimbólumot nekik.
 
 <br />
 
