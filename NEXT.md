@@ -16,6 +16,8 @@
 - kapcsolódó képzettségeknél linkek
 - Csoportosan végezhető képzettségeket listába (fizikai, szellemi)
 
+<br />
+
 ---
 ## Fortély táp kategóriák táblázat frissítése
 
