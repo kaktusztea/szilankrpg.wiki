@@ -14,7 +14,7 @@
   - nem kell, hogy egy fejezetben legyenek
   - a harciak mehetnek a harciak alá (ezáltal automatiksan primer képzettségek lesznek)
 - Taktika fortélyok átalakítása, törlése
-- kapcsolódó képzettségeknél linkek
+- Kapcsolódó képzettségeknél linkek: "Kapcsolódik: Vezető: xyz"
 - Csoportosan végezhető képzettségeket listába (fizikai, szellemi). Esetleg külön jelölő szimbólumot nekik.
 - Karakteralkotó ods hozzáigazítása
 
