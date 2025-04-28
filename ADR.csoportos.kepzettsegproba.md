@@ -157,6 +157,8 @@ __
 
 ## MODELL-A1 kifejtve
 
+Végül nem ez lett.
+
 ### ⚜️ 1. Csoportos fizikai próbatétel
 
 ```
