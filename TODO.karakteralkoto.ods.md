@@ -2,6 +2,7 @@
 
 ### Fontos
 - Pajzs KÉ, TÉ beirni
+- Felszerelés keret túllépés MGT számítás
 - **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése

@@ -56,13 +56,6 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 <br />
 
 ---
-## Esés/zuhanás, megégés, zúzódásból adódó sebesülések
-
-Bővebben: [link](TODO.harcrendszer.md#nem-harci-sebződések)
-
-<br />
-
----
 ## Slan
 
 [Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan)
@@ -109,23 +102,6 @@ Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A 
 ## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
 
 Maradék hiányzó részeket kidolgozni.
-
-<br />
-
----
-## [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md) skála probléma
-
-21 fölé is tenni próbát??
-
-Általában legyen 21 felett próba?
-
-Ez az AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
-
-Méregkeverésnél is van 30-ig.
-
-FONTOS: EZT NAGYON fontoljuk meg. Az elv a Nehézségek belövésénél ez volt: 15(max képzettség) +5 (alap max Tulajdonság) értékekkel rendelkező karakter 1-es k10 dobással, tehát BIZTOS TUDÁSBÓL pont meg tudja csinálni a legdurvább próbát. ha e fölé megyünk, az boríthatja ezt a belőtt skálát.
-
-Ha fölé megyünk hogy tekintsünk azokra a Nehézségekre ha a 21 a legendás, szinte lehetetlen szint. Nincs hova fokozni.
 
 <br />
 

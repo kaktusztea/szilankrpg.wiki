@@ -21,11 +21,65 @@
 <br />
 
 ---
+## Csoportos képzettségpróba
+
+[MONITOR](MONITOR.md) alá, hogy jól muxik -e **MODELL-B**
+
+Leírásba: "2 fokú **vezető** fortélyok: +2/fok bónusz"
+
+<br />
+
+---
+## Hadászat fortély
+
+Normál kiterjesztésben ott legyenek a "Vezető: xyz" fortélyok, ez NEM a csoportos képzettségpróba kapcsolat!!
+
+<br />
+
+---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
-Milyen taktikákat lehessen használni az alakzat ellen? 
+#### (Lég)Lovas alakzat és a gyalogos alakzat
+
+A közöttük levő különbséget kidolgozni
+
+sima harcmodor + (lég)lovas harcmodor együtt
+- mindkettő bónusza számít?
+- ugyanúgy kell kiszámolni mindkettőt?
+
+#### Milyen taktikákat lehessen használni az alakzat ellen? 
 
 Végigmenni rajta, amit én gondoltam, az jó.
+
+<br />
+
+---
+## Új harci helyzet: Támadás levegőből
+
+Előny-1: Támadó Dobásra
+
+A roham (zuhanás), az ezen felül van.
+
+<br />
+
+---
+## [Nem harci sebződések](TODO.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+
+Jó, ahogy van, már csak a zuhanás kellett. Mehet élesbe.
+
+Ha van más ötlet, akkor bíerni.
+
+<br />
+
+---
+## [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md) skála probléma
+
+21 fölé is lehet tenni próbát. Utána egy elválasztó vonalat, de lehessen.
+
+- AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
+- Méregkeverésnél is van 30-ig
+
+Nem baj, hogy `21` fölé megy, ilyenkor keressünk csökkentgetős módszereket, ha ilyen helyzetbe kerülünk. Pl. Szakrális emberáldozat csökkenti a próba nehézségét.
 
 <br />
 
