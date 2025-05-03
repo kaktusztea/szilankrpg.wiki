@@ -85,9 +85,13 @@ Kidolgozni őket.
 
 📍AGÓRA📍
 
-Számítson, hogy mennyivel lett meg?
-
 Számítson, ha biztos tudásból van meg?
+
+Számítson, hogy mennyivel lett meg, vagy mennyivel lett rontva?
+
+Példa:
+- `[1;2]` - mérsékelt sikertelenség
+- `>2` - kudarc
 
 <br />
 

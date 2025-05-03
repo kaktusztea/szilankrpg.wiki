@@ -21,6 +21,10 @@ __
 Hangulat, összhang
 - "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
 
+__
+
+Mágia erősség rontja a KÉ-t (mert hosszabb varázsolni az ez erős mágiát)
+
 <br />
 
 ---

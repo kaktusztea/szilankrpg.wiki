@@ -2,7 +2,7 @@
 
 ### Komponens kategóriák
 
-**[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/096_magikus_komponensek_osszhangok.md)**
+**[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_komponensek_osszhangok.md)**
 
 ---
 
@@ -52,11 +52,13 @@ Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/szila
 
 ---
 ### Példák
+
 - Erő megnöveléséhez medvekarom, stb.
 - Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
 
 ---
 ### Jelleg szerint
+
 - együttállás (ideiglenes, alkalmi)
 - elhasználás / feláldozás (pecsét, ami megsemmisül; érzelmet feláldoz)
 - folyamatos (pl. egy ereklye kisugárzása)
