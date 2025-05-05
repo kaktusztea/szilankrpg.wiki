@@ -58,11 +58,11 @@ Mint az A21, de 2 fokú a fortély és így max +2-vel csökkenti a bünti ablak
 Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
-    - "ne b.sszuk el" szitu
-    - "vezető" fortély: `+1 bónusz/fok`, de a végső szint nem lehet nagyobb, mint a csoport tagok közül a legmagasabb képzettség szint. A vezető a bénából is kihozza a jobbik énjét, plusz a csapat "felhúzza" őt.
+  - "ne b.sszuk el" szitu
+  - "vezető" fortély: `+1 bónusz/fok`, de a végső szint nem lehet nagyobb, mint a csoport tagok közül a legmagasabb képzettség szint. A vezető a bénából is kihozza a jobbik énjét, plusz a csapat "felhúzza" őt.
 - Csoportos szellemi: legmagasabb képzettség számít
-    - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
-    - "vezető" fortély: `+1bónusz/fok`, ha van `3` értéken belül ember (fokonként)
+  - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
+  - "vezető" fortély: `+1bónusz/fok`, ha van `3` értéken belül ember (fokonként)
 
 ---
 ### MODELL-C
