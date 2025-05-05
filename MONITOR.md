@@ -28,6 +28,13 @@ Figyelni, hogy az aktuális modell jól működik -e.
 <br />
 
 ---
+## Csoportos képzettségpróba
+
+[MODELL-B](ADR.csoportos.kepzettsegproba#modell-b-): 2 fokú **vezető** fortélyok: +2/fok bónusz.
+
+Jó ez a modell?
+
+---
 ## Harcrendszer
 
 [VÉ csökkentés modellek közül melyik működik jól?](ADR.ve.csokkentes)

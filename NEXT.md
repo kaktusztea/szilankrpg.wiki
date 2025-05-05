@@ -12,20 +12,14 @@
 - létrehozni őket
   - [lista](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel)
   - nem kell, hogy egy fejezetben legyenek
-  - a harciak mehetnek a harciak alá (ezáltal automatikusan primer képzettségek lesznek)
-- Taktika fortélyok átalakítása, törlése
+  - a harciak mehetnek a harciak alá (ezáltal automatiksan primer képzettségek lesznek)
+- Vezető: Útonálló: mire adjon bónuszt??
+- Taktika fortélyok átalakítása, törlése (2 maradt)
+    - Taktika: Íjász
+    - Taktika: Testőrség
 - Kapcsolódó képzettségeknél linkek: "Kapcsolódik: Vezető: xyz"
 - Csoportosan végezhető képzettségeket listába (fizikai, szellemi). Esetleg külön jelölő szimbólumot nekik.
 - Karakteralkotó ods hozzáigazítása
-
-<br />
-
----
-## Csoportos képzettségpróba
-
-[MONITOR](MONITOR.md) alá, hogy jól muxik -e **MODELL-B**
-
-Leírásba: "2 fokú **vezető** fortélyok: +2/fok bónusz"
 
 <br />
 

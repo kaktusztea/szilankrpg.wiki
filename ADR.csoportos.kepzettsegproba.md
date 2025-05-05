@@ -100,18 +100,15 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
     - íjászok vezetője
     - lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
 - Lopakodás/Rejtőzés
-  - [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_fejvadaszok_vezetese.md) (3) - átnevezés: 🔆"Vezető: Strategis ⭕?"
-      - Követelmény a Kráni Strategis pszí-diszciplínákhoz
 - Hajózás
   - 🔆ÚJ: Vezető: Hajóskapitány
 - Előadóművészet
-  - 🔆ÚJ: "Vezető: Rendező" (3)
+  - 🔆ÚJ: "Vezető: Rendező" (2? 3?)
 - Szakma
   - 🔆ÚJ: "Vezető: Céhmester"
 - Akrobatika
   - 🔆ÚJ: Vezető: Artistamester ⭕Legyen? ha igen, milyen esetben jöhet elő összeszokott formában?⭕
-- ⭕TODO⭕ képzettség
-  - [Taktika: Útonállás, rajtaütés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_utonallas_rajtautes.md) - átnevezés: 🔆"Taktika: Rablóvezér" ⭕Legyen egyáltalán?⭕
+- ⭕TODO⭕ képzettség: 🔆"Vezető: Rablóvezér" 
 
 ### Szellemi képzettségek, csoportos próba lehetőségével
 
