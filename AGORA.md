@@ -53,6 +53,8 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 - [Harci helyzeteket](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) az Előny/Hátrány rendszerhez igazítani
 - [TODO.hatasok.statuszok](TODO.hatasok.statuszok)
 
+Hatások:Előny, Hatások:Hátrány: 2 legyen a max?
+
 <br />
 
 
