@@ -33,7 +33,7 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
   - második próbálkozásra már +2 nehézség van, mert számít rá a megtámadott
   - ha már látta az ellenfél ezt a karaktert ezt a manővert alkalmazni, akkor is jár a +2
 
-🔆 Agóra eredmény: tesztelni kell élesben
+🔆 Agóra eredmény: tesztelni kell élesben, ha van más vélemény, jöhet.
 
 <br />
 
@@ -55,12 +55,6 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 
 <br />
 
----
-## Slan
-
-[Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan)
-
-<br />
 
 ---
 ## Táp-kategóriákba sorolni minden ismeretet
@@ -68,7 +62,7 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing
-)
+
 
 ### Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot?
 
@@ -87,7 +81,7 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 ---
 ## Képzettségek felülvizsgálata
 
-Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő:
+Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő kettő:
 
 ### Lopakodás/rejtőzés
 - [képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
@@ -141,6 +135,14 @@ Aktualizálni. Hogyan építsük ezt be a doksiba?
 A `MODELL-E` verziót talán tesztelni.
 
 Viszont amíg a Slant nem találjuk ki, addig jegeljük.
+
+<br />
+
+
+---
+## Slan
+
+[Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan)
 
 <br />
 
