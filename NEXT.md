@@ -20,6 +20,7 @@
 - Kapcsolódó képzettségeknél linkek: "Kapcsolódik: Vezető: xyz"
 - Csoportosan végezhető képzettségeket listába (fizikai, szellemi). Esetleg külön jelölő szimbólumot nekik.
 - Karakteralkotó ods hozzáigazítása
+- Kiterjesztés ábra hozzáigazítása
 
 <br />
 
