@@ -21,6 +21,16 @@
 
 <br />
 
+## Hatások, Státuszok
+
+- [Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md): hiányos Státuszokat kidolgozni
+- [Harci helyzeteket](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) az Előny/Hátrány rendszerhez igazítani
+- [TODO.hatasok.statuszok](TODO.hatasok.statuszok)
+
+Hatások:Előny, Hatások:Hátrány: 2 legyen a max?
+
+<br />
+
 ---
 ## Manőver Pont "counter" jellegű felhasználása
 
@@ -45,18 +55,6 @@ A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Man
 - Meg lehessen lepni az alakzatot? Legyen Csoportos szellemi Észlelés próba?
 
 <br />
-
----
-## Hatások, Státuszok
-
-- [Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md): hiányos Státuszokat kidolgozni
-- [Harci helyzeteket](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) az Előny/Hátrány rendszerhez igazítani
-- [TODO.hatasok.statuszok](TODO.hatasok.statuszok)
-
-Hatások:Előny, Hatások:Hátrány: 2 legyen a max?
-
-<br />
-
 
 ---
 ## Táp-kategóriákba sorolni minden ismeretet
