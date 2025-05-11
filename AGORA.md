@@ -26,6 +26,7 @@
 - [Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md): hiányos Státuszokat kidolgozni
 - [Harci helyzeteket](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) az Előny/Hátrány rendszerhez igazítani
 - [TODO.hatasok.statuszok](TODO.hatasok.statuszok)
+  - [Eszmélet (4) --- Bénultság(2) --- Zavar (3)](TODO.hatasok.statuszok#eszm%C3%A9let-4------b%C3%A9nults%C3%A1g2-------zavar-3)
 
 Hatások:Előny, Hatások:Hátrány: 2 legyen a max?
 
