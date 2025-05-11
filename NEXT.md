@@ -86,6 +86,13 @@ Nem baj, hogy `21` fölé megy, ilyenkor keressünk csökkentgetős módszereket
 
 <br />
 
+
+---
+### Orwella érintése
+
+- Karma Háttér ?
+- Varázslat / varázsklat hatása ?
+
 ---
 ## Fortély táp kategóriák táblázat frissítése
 
