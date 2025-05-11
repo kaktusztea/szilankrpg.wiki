@@ -3,7 +3,28 @@
 <br />
 
 ---
+## Eszmélet (4) ---  Bénultság(2)  ---  Zavar (3)
 
+Ezeket kéne egy masszába gyúrni és egyszerűbb, kevesebb fokú státusz kategóriákat kialakítani. De mindent lefedve.
+
+**Eszmélet**
+- (1) Bódultság
+- (2) Kábultság
+- (3) Ájulás
+- (4) Kóma
+
+**Bénultság**
+- (1) Cselekvőképtelenség
+- (2) Paralízis
+
+**Zavar**
+- (1) Kizökkent
+- (2) Megrendült
+- (3) Sokk
+
+<br />
+
+---
 ## Hogyan adódhatnak össze az előnyök?
 
 Pl. 2 db `Előny-2` hogy adódik össze? Max limit az `Előny-2`?
