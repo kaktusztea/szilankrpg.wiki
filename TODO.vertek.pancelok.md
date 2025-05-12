@@ -5,13 +5,16 @@
 <br />
 
 ---
-### Ár
+### MGT és fizikai próbadobások
 
-🚧work🚧
+📍AGÓRA📍
 
-az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
-
-<br />
+- `0-10`: nincs bünti
+- `11-20`: `Hátrány-1` próbákra
+- `21-30`: `Hátrány-2` próbákra
+- `31-40` : nem dobhat (`Hátrány-3`)
+- `41-50` : dobás levonódik (`Hátrány-4`)
+- `51+` : nagyobb dobás levonódik (`Hátrány-5)
 
 ---
 ## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
@@ -19,6 +22,15 @@ az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehe
 📍AGÓRA📍
 
 Képzettségpróbáknál is csökkenjen a büntetés?
+
+<br />
+
+---
+### Ár
+
+🚧work🚧
+
+az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
 
 <br />
 

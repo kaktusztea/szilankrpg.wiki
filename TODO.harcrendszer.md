@@ -106,5 +106,9 @@ Zuhanás SP
 
 📍AGÓRA📍
 
-→ Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
-→ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
+`1.` Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
+- A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
+
+`2.` Dobás: `k10` helyett `k20`?
+- átgondolni
+- Márk szerint jó lenne a nagyobb randomitás
