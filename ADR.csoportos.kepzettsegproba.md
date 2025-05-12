@@ -95,11 +95,11 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 - Alakzatharc
 - Lovaglás
 - Léglovaglás
+- Lopakodás/Rejtőzés
 - Íjászat
   - 🔆ÚJ: "Vezető: Íjászparancsnok"
     - íjászok vezetője
     - lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
-- Lopakodás/Rejtőzés
 - Hajózás
   - 🔆ÚJ: Vezető: Hajóskapitány
 - Előadóművészet
