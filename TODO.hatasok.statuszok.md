@@ -91,3 +91,50 @@ Gondolatok:
 - **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
 - **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
 - **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
+
+
+---
+---
+## ✨Mágikus státuszok
+
+Kifejteni őket.
+
+### Varázslás képesség elvesztése
+
+- legyen többlépcsős (Hátrány-1,2 Komplexitás dobásra - itt számít, hogy mennyivel cseszte el)
+  - NE IDE - az valamilyen Státusz hatására
+
+### Beszéd, Mozgás komponens hiánya
+
+Ha hiányzik
+- a) beszéd (Némult)
+- b) mozgás komponens (Mozgás - képtelen)
+
+Hatások:
+- gyengébb Erősséggel jön létre a varázslat
+- nagyobb a random hatás esélye
+- hosszabb ideig tart
+
+
+### Láthatatlanság
+
+TODO
+
+### Légiesség
+
+TODO
+
+### kizökkenthetetlenség
+
+kell??
+
+### Őselem túltengése az Aurában
+
+(??)
+
+### Papi fegyver áldása
+
+Csak szakrális esetben legyen ez a modell! Sima "pluszegyes kardnál" plusz harcértékeket adjon.
+
+  - Előny-1: Sebzés
+  - Előny-2: Sebzés
