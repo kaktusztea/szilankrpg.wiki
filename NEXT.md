@@ -13,7 +13,6 @@
   - [lista](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel)
   - nem kell, hogy egy fejezetben legyenek
   - a harciak mehetnek a harciak alá (ezáltal automatiksan primer képzettségek lesznek)
-- Vezető: Útonálló: melyik képzettségre adjon bónuszt??
 - Taktika fortélyok átalakítása, törlése (2 maradt)
     - Taktika: Íjász
     - Taktika: Testőrség
