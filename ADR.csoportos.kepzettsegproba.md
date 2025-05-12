@@ -101,7 +101,6 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
     - íjászok vezetője
     - lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
 - Hajózás
-  - 🔆ÚJ: Vezető: Hajóskapitány
 - Előadóművészet
   - 🔆ÚJ: "Vezető: Rendező" (2? 3?)
 - Szakma
