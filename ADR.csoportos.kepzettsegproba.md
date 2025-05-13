@@ -111,7 +111,7 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen fortély növeli a társak számát, akik bónuszt adhatnak?
 
 - Észlelés
-  - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_testorseg.md) (3) - átnevezés: 🔆"Vezető: Testőrparancsnok"
+  - [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/taktika_testorseg.md) (2) - átnevezés: 🔆"Vezető: Testőrparancsnok"
 - Nyomozás
   - 🔆ÚJ: Vezető: Nyomozóhadnagy / Felügyelő
 - Vajákosság
