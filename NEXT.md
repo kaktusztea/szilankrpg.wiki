@@ -57,6 +57,13 @@ A roham (zuhanás), az ezen felül van.
 <br />
 
 ---
+## Harci helyzetek
+
+Átalakítani őket előny/hátrány modellre.
+
+<br />
+
+---
 ## [Nem harci sebződések](TODO.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
 
 Jó, ahogy van, már csak a zuhanás kellett. Mehet élesbe.
