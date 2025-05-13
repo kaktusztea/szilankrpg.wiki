@@ -104,7 +104,6 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 - Előadóművészet
   - 🔆ÚJ: "Vezető: Rendező" (2? 3?)
 - Szakma
-  - 🔆ÚJ: "Vezető: Céhmester"
 
 ### Szellemi képzettségek, csoportos próba lehetőségével
 
