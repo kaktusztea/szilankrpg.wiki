@@ -96,6 +96,8 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 - Lovaglás
 - Léglovaglás
 - Lopakodás/Rejtőzés
+- Észlelés (szellemi)
+  - Vezető: Testőrparancsnok
 - Íjászat
   - 🔆ÚJ: "Vezető: Íjászparancsnok"
     - íjászok vezetője
