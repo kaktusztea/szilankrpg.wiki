@@ -97,7 +97,7 @@ Nem baj, hogy `21` fölé megy, ilyenkor keressünk csökkentgetős módszereket
 ### Orwella érintése
 
 - Karma Háttér ?
-- Varázslat / varázsklat hatása ?
+- Varázslat / varázslat hatása ?
 
 ---
 ## Fortély táp kategóriák táblázat frissítése
