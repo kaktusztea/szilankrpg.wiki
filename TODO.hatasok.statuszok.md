@@ -25,6 +25,15 @@ Ezeket kéne egy masszába gyúrni és egyszerűbb, kevesebb fokú státusz kate
 <br />
 
 ---
+### Érzet Státusz
+
+Jó így?
+
+(1) Fogékony, (2) Inspirált, (3) Eufórikus, (4) Obszesszív
+
+<br />
+
+---
 ### Új Státusz: Sérült (2)
 
 Hogy milyen hatása van a sérülésnek a Tulajdonság és Képzettségpróbákra, arra van egy új, javasolt módszer.
