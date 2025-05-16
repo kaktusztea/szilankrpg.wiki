@@ -112,7 +112,6 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 
 - Észlelés
 - Nyomozás
-  - 🔆ÚJ: Vezető: Nyomozó
 - Vajákosság
   - 🔆ÚJ: Vezető: Vajákmester
 - Orvoslás
@@ -120,7 +119,6 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 - Kvantikum
   - 🔆ÚJ: Vezető: Tudós
 - Lexikum
-  - 🔆ÚJ: Vezető: Bölcsészprofesszor
 
 ---
 ### Taktikák
