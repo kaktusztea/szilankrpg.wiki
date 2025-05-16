@@ -112,7 +112,7 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 
 - Észlelés
 - Nyomozás
-  - 🔆ÚJ: Vezető: Nyomozóhadnagy / Felügyelő
+  - 🔆ÚJ: Vezető: Nyomozó
 - Vajákosság
   - 🔆ÚJ: Vezető: Vajákmester
 - Orvoslás
