@@ -33,22 +33,6 @@ Hatások:Előny, Hatások:Hátrány: 2 legyen a max?
 <br />
 
 ---
-## Manőver Pont "counter" jellegű felhasználása
-
-A pontok "védekezésre" is használhatóak, azaz ha az ellenfél indít egy Manővert, akkor - még a dobás előtt - mi is beletehetünk Manőver Pontokat, amelyek emelik a Manőver Nehézségét.
-
-- Maximum `1` MP használtó fel "counter" módon (?)
-- Esetleg csak akkor, ha már láttuk az illetőt ilyen manőver végezni?
-- Óvatosan ezzel, mert
-  - ezzel szinte mindig kivédhető az első Manőver
-  - második próbálkozásra már +2 nehézség van, mert számít rá a megtámadott
-  - ha már látta az ellenfél ezt a karaktert ezt a manővert alkalmazni, akkor is jár a +2
-
-🔆 Agóra eredmény: tesztelni kell élesben, ha van más vélemény, jöhet.
-
-<br />
-
----
 ## Harc alakzatban 
 
 - [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?

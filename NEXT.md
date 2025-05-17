@@ -6,16 +6,6 @@
 
 <br />
 
-
----
-## [Nem harci sebződések](TODO.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
-
-Jó, ahogy van, már csak a zuhanás kellett. Mehet élesbe.
-
-Ha van más ötlet, akkor bíerni.
-
-<br />
-
 ---
 ## [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md) skála probléma
 
@@ -60,7 +50,7 @@ TODO
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
-#### (Lég)Lovas alakzat és a gyalogos alakzat
+#### 🔆 (Lég)Lovas alakzat és a gyalogos alakzat
 
 A közöttük levő különbséget kidolgozni
 
@@ -68,7 +58,7 @@ sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
 
-#### Milyen taktikákat lehessen használni az alakzat ellen? 
+#### 🔆 Milyen taktikákat lehessen használni az alakzat ellen? 
 
 Végigmenni rajta, amit én gondoltam, az jó.
 

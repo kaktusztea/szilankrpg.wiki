@@ -67,31 +67,6 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 <br />
 
 ---
-## Nem harci sebződések
-
-🚧work🚧
-
-Ez is `k20+X`. Kéne pár irányelv. 
-
-- [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_08_sebzodes_hatasa.md#zuhan%C3%A1s-meg%C3%A9g%C3%A9s-z%C3%BAz%C3%B3d%C3%A1s-var%C3%A1zslatok-sebz%C3%A9se)
-- [Esés magasból szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md#sebes%C3%BCl%C3%A9s-es%C3%A9s-ut%C3%A1n) hiányzó része
-
-Természetesen nem csak fegyverek okozhatnak sérülést, hanem egy mágikus tűzgolyó, zuhanás a tetőről, stb. A mágikus hatások sebzéseit a [Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/090_magiarendszer.md) fejezetben tárgyaljuk, bővebben lásd ott.
-
-Zuhanás, zúzódás, egyéb fizikai sérülések esetén a KM meghatároz egy sebzés értéket ugyanúgy, akár egy fegyver esetében. Pl. `K20+5`. Az **SFÉ** ilyen esetekben legtöbbször nem számít, vagy csak igen mérsékelten. Ha számít, akkor általában a **zúzó SFÉ** értéket használjuk, de KM dönt, mivel ahány eset annyiféle.
-
-A zuhanás okozta sérülés függ a magasságtól, a talaj típusától, a viselt vértezettől.
-
-Ha sikertelen az esés Akrobatika próba, akkor:
-
-```
-Zuhanás SP
- = Magasság (m)
-```
-
-<br />
-
----
 ## Közrefogás
 
 📍AGÓRA📍
