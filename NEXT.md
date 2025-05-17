@@ -47,7 +47,6 @@ A roham (zuhanás), az ezen felül van.
 
 <br />
 
-
 ---
 ### Orwella érintése
 
@@ -58,8 +57,6 @@ A roham (zuhanás), az ezen felül van.
 ## Fortély táp kategóriák táblázat frissítése
 
 Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
-
-Karakteralkotó ods doksit is.
 
 <br />
 
