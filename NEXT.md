@@ -6,6 +6,28 @@
 
 <br />
 
+
+---
+## [Nem harci sebződések](TODO.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
+
+Jó, ahogy van, már csak a zuhanás kellett. Mehet élesbe.
+
+Ha van más ötlet, akkor bíerni.
+
+<br />
+
+---
+## [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md) skála probléma
+
+21 fölé is lehet tenni próbát. Utána egy elválasztó vonalat, de lehessen.
+
+- AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
+- Méregkeverésnél is van 30-ig
+
+Nem baj, hogy `21` fölé megy, ilyenkor keressünk csökkentgetős módszereket, ha ilyen helyzetbe kerülünk. Pl. Szakrális emberáldozat csökkenti a próba nehézségét.
+
+<br />
+
 ---
 ## [Vezető fortélyok](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel)
 
@@ -69,27 +91,6 @@ A roham (zuhanás), az ezen felül van.
 <br />
 
 ---
-## [Nem harci sebződések](TODO.harcrendszer#nem-harci-sebz%C5%91d%C3%A9sek)
-
-Jó, ahogy van, már csak a zuhanás kellett. Mehet élesbe.
-
-Ha van más ötlet, akkor bíerni.
-
-<br />
-
----
-## [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md) skála probléma
-
-21 fölé is lehet tenni próbát. Utána egy elválasztó vonalat, de lehessen.
-
-- AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
-- Méregkeverésnél is van 30-ig
-
-Nem baj, hogy `21` fölé megy, ilyenkor keressünk csökkentgetős módszereket, ha ilyen helyzetbe kerülünk. Pl. Szakrális emberáldozat csökkenti a próba nehézségét.
-
-<br />
-
----
 ## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 - [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
@@ -108,6 +109,8 @@ Nem baj, hogy `21` fölé megy, ilyenkor keressünk csökkentgetős módszereket
 ## Fortély táp kategóriák táblázat frissítése
 
 Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
+
+Karakteralkotó ods doksit is.
 
 <br />
 
