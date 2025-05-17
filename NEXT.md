@@ -7,24 +7,13 @@
 <br />
 
 ---
-## [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md) skála probléma
+## Csapatban alkalmazható képzettségek
 
-21 fölé is lehet tenni próbát. Utána egy elválasztó vonalat, de lehessen.
+Ezt doksiba külön fejezetbe.
 
-- AuraErő számításnál bejátszik (Aurafejlesztés képzettségpróba).
-- Méregkeverésnél is van 30-ig
+Az alábbi képzettségekre képesek bónuszt adni. Mindegyik képzettségnek saját [Vezető fortélya](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel) van.
 
-Nem baj, hogy `21` fölé megy, ilyenkor keressünk csökkentgetős módszereket, ha ilyen helyzetbe kerülünk. Pl. Szakrális emberáldozat csökkenti a próba nehézségét.
-
-<br />
-
----
-## [Vezető fortélyok](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel)
-
-Ezt doksiba külön fejezetbe:
-
-Az alábbi képzettségekre képesek bónuszt adni. Mindegyik képzettségnek saját "Vezető" fortélya van.
-- Általános
+- Általános képzettségek
     - Alakzatharc
     - Lovaglás
     - Léglovaglás
@@ -33,7 +22,7 @@ Az alábbi képzettségekre képesek bónuszt adni. Mindegyik képzettségnek sa
     - Szakma
     - Íjászat/Lövészet/Ostromlövészet
     - Előadóművészet
-- Harci
+- Harci képzettségek
     - Észlelés
     - Nyomozás
     - Vajákosság
