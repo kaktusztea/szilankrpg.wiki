@@ -9,15 +9,27 @@
 ---
 ## [Vezető fortélyok](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel)
 
-- létrehozni őket
-  - [lista](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel)
-  - nem kell, hogy egy fejezetben legyenek
-  - a harciak mehetnek a harciak alá (ezáltal automatiksan primer képzettségek lesznek)
-- Taktika fortélyok átalakítása, törlése (2 maradt)
-    - Taktika: Íjász
-    - Taktika: Testőrség
-- Kapcsolódó képzettségeknél linkek: "Kapcsolódik: Vezető: xyz"
-- Csoportosan végezhető képzettségeket listába (fizikai, szellemi). Esetleg külön jelölő szimbólumot nekik.
+Ezt doksiba külön fejezetbe:
+
+Az alábbi képzettségekre képesek bónuszt adni. Mindegyik képzettségnek saját "Vezető" fortélya van.
+- Általános
+    - Alakzatharc
+    - Lovaglás
+    - Léglovaglás
+    - Lopakodás/Rejtőzés
+    - Hajózás
+    - Szakma
+    - Íjászat/Lövészet/Ostromlövészet
+    - Előadóművészet
+- Harci
+    - Észlelés
+    - Nyomozás
+    - Vajákosság
+    - Orvoslás
+    - Kvantikum
+    - Lexikum
+
+TODO
 - Karakteralkotó ods hozzáigazítása
 - Kiterjesztés ábra hozzáigazítása
 

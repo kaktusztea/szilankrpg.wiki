@@ -1,8 +1,9 @@
 ## Tervezésnapló: Csoportos képzettségpróba
 **2025-02-01**
 
-🚧 Jelenleg MODELL-A1 van beírva az [éles doksiba](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_kepzettsegproba_kooperacio.md), de még nem végleges.
+✅ Választott: MODELL-B  ([éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_csoportos_kepzettsegproba.md))
 
+Ezekre kerestük a kérdéseket:
 - Hogyan dobjunk, ha egy karakter besegít egy másiknak?
 - Hogyan működjön, ha a csapat valamit közösen csinál? Például "csoportos lopakodás".
 
@@ -16,8 +17,21 @@ Mindhárom esetet egyedileg kezeljük.
 
 <br />
 
+### MODELL-A ✅
+
+Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
+
+- Csoportos fizikai: legalacsonyabb képzettség számít
+  - "ne b.sszuk el" szitu
+  - "vezető" fortély: `+1 bónusz/fok`, de a végső szint nem lehet nagyobb, mint a csoport tagok közül a legmagasabb képzettség szint. A vezető a bénából is kihozza a jobbik énjét, plusz a csapat "felhúzza" őt.
+- Csoportos szellemi: legmagasabb képzettség számít
+  - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
+  - "vezető" fortély: `+1bónusz/fok`, ha van `3` értéken belül ember (fokonként)
+
+<br />
+
 ---
-## MODELL-A1 (aktuális)
+## MODELL-B1
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - aki `3` ponton belül van, az további `-1` szint büntit okoz
@@ -28,7 +42,7 @@ Mindhárom esetet egyedileg kezeljük.
 
 
 ---
-### MODELL-A21
+### MODELL-B21
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - NINCS alapból bünti tagok után
@@ -37,13 +51,9 @@ Mindhárom esetet egyedileg kezeljük.
   - NINCS alapból bónusz tagok után
   - "vezető" fortély: 3 fokú, fokonként `+1` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
 
----
-### MODELL-A22
-
-Mint az A21, de 2 fokú a fortély és így max +2-vel csökkenti a bünti ablakot vagy növeli a bónusz ablakot. 
 
 ---
-### MODELL-A3
+### MODELL-B3
 
 - Csoportos fizikai: legalacsonyabb képzettség számít
   - ??
@@ -52,17 +62,7 @@ Mint az A21, de 2 fokú a fortély és így max +2-vel csökkenti a bünti ablak
   - "vezető" fortély: `2 fokú`, fokonként  `+2` szinttel növeli a LEHETŐSÉGÉT, hogy aki `3` szinten belül van, az `+1` bónuszt adHAT
   - max `+4` bónusz (`2.fokon`)
 
----
-### MODELL-B ✅
-
-Ez csökkenti a szakadékot a csoportos fizikai és -szellemi között.
-
-- Csoportos fizikai: legalacsonyabb képzettség számít
-  - "ne b.sszuk el" szitu
-  - "vezető" fortély: `+1 bónusz/fok`, de a végső szint nem lehet nagyobb, mint a csoport tagok közül a legmagasabb képzettség szint. A vezető a bénából is kihozza a jobbik énjét, plusz a csapat "felhúzza" őt.
-- Csoportos szellemi: legmagasabb képzettség számít
-  - "összedugjuk a fejünket így olyat is meg tudunk csinálni, amit egyedül nem"
-  - "vezető" fortély: `+1bónusz/fok`, ha van `3` értéken belül ember (fokonként)
+<br />
 
 ---
 ### MODELL-C
@@ -77,9 +77,10 @@ Klasszikus kepzettség kiterjesztés fortéllyal, csak itt a csoportos képzetts
 <br />
 
 ---
-### Koordinátor fortély
+### Vezető fortélyok
 
-Külön fortélyokká váljon szét képzettségenként `1-1` "vezető" fortélyra (`16 db`). Lásd alább.
+- [Általanos fortélyok alatt](https://github.com/kaktusztea/szilankrpg/blob/master/md/043_altalanos_fortelyok.md#alvil%C3%A1gi-%C3%A9s-fizikai-fort%C3%A9lyok) a "Vezető: xyz" fortélyok
+- [Harci fortélyok alatt](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md)a "Vezető: xyz" fortélyok
 
 <br />
 
@@ -99,12 +100,9 @@ Milyen képzettségeknél lehet csoportos fizikai próbát dobni és milyen **"V
 - Hajózás
 - Szakma
 - Íjászat
-  - 🔆ÚJ: "Vezető: Íjászparancsnok"
-    - íjászok vezetője
-    - lásd Harc Alakzatban - hasonló extra CÉ harcmodor bónuszok területlövésre ⭕
 - Előadóművészet
-  - 🔆ÚJ: "Vezető: Rendező" (2? 3?)
 
+<br />
 
 ### Szellemi képzettségek, csoportos próba lehetőségével
 
@@ -113,11 +111,8 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 - Észlelés
 - Nyomozás
 - Vajákosság
-  - 🔆ÚJ: Vezető: Vajákmester
 - Orvoslás
-  - 🔆ÚJ: Vezető: Főorvos
 - Kvantikum
-  - 🔆ÚJ: Vezető: Tudós
 - Lexikum
 
 ---

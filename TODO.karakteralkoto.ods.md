@@ -1,6 +1,7 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
+- Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött
 - Pajzs KÉ, TÉ beirni
 - Felszerelés keret túllépés MGT számítás
 - **Vértviselet MGT értékek (3) automatizálása**
