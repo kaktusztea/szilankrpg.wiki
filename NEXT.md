@@ -7,36 +7,6 @@
 <br />
 
 ---
-## Csapatban alkalmazható képzettségek
-
-Ezt doksiba külön fejezetbe.
-
-Az alábbi képzettségekre képesek bónuszt adni. Mindegyik képzettségnek saját [Vezető fortélya](ADR.csoportos.kepzettsegproba#fizikai-k%C3%A9pzetts%C3%A9gek-csoportos-pr%C3%B3ba-lehet%C5%91s%C3%A9g%C3%A9vel) van.
-
-- Általános képzettségek
-    - Alakzatharc
-    - Lovaglás
-    - Léglovaglás
-    - Lopakodás/Rejtőzés
-    - Hajózás
-    - Szakma
-    - Íjászat/Lövészet/Ostromlövészet
-    - Előadóművészet
-- Harci képzettségek
-    - Észlelés
-    - Nyomozás
-    - Vajákosság
-    - Orvoslás
-    - Kvantikum
-    - Lexikum
-
-TODO
-- Karakteralkotó ods hozzáigazítása
-- Kiterjesztés ábra hozzáigazítása
-
-<br />
-
----
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
 #### 🔆 (Lég)Lovas alakzat és a gyalogos alakzat
@@ -56,14 +26,14 @@ Végigmenni rajta, amit én gondoltam, az jó.
 ---
 ## Harci helyzetek
 
-Átalakítani őket előny/hátrány modellre.
+Átalakítani őket Előny/Hátrány modellre.
 
 <br />
 
 ---
 ## Új harci helyzet: Támadás levegőből
 
-Előny-1: Támadó Dobásra
+`Előny-1`: Támadó Dobásra
 
 A roham (zuhanás), az ezen felül van.
 
