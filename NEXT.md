@@ -36,7 +36,7 @@ TODO
 <br />
 
 ---
-## Hadászat fortély
+## [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) fortély
 
 Normál kiterjesztésben ott legyenek a "Vezető: xyz" fortélyok, ez NEM a csoportos képzettségpróba kapcsolat!!
 
