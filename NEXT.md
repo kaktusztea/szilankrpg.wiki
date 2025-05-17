@@ -53,18 +53,18 @@ Végigmenni rajta, amit én gondoltam, az jó.
 <br />
 
 ---
+## Harci helyzetek
+
+Átalakítani őket előny/hátrány modellre.
+
+<br />
+
+---
 ## Új harci helyzet: Támadás levegőből
 
 Előny-1: Támadó Dobásra
 
 A roham (zuhanás), az ezen felül van.
-
-<br />
-
----
-## Harci helyzetek
-
-Átalakítani őket előny/hátrány modellre.
 
 <br />
 
