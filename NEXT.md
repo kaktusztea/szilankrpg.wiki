@@ -9,6 +9,11 @@
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
+#### 🔆 Milyen taktikákat lehessen használni az alakzat ellen? 
+
+Végigmenni rajta, amit én gondoltam, az jó.
+
+
 #### 🔆 (Lég)Lovas alakzat és a gyalogos alakzat
 
 A közöttük levő különbséget kidolgozni
@@ -16,10 +21,6 @@ A közöttük levő különbséget kidolgozni
 sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
-
-#### 🔆 Milyen taktikákat lehessen használni az alakzat ellen? 
-
-Végigmenni rajta, amit én gondoltam, az jó.
 
 <br />
 
