@@ -19,10 +19,14 @@ Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból v
 
 #### 🚧Modell-1
 
-Itt nem csak a Rizikót, hanem 3 esetet írunk le.
+Itt nem csak a Rizikót írjuk le.
 
-- At will varázslatok: ezekre nincs (biztos tudás)
+- At will varázslatok: ezekre nincs kimerülés (mert biztos tudásból megy)
 - Rizikó: `Hátrány-1` X időre. Ha ezen belül varázsol, utána `Hátrány-2` és a cooldown számláló is újraindul
+
+Varázslás hossztól függő kimerülés:
+- Harci
+- Nyugalmi
 - Ceremoniális: minden tipusúra `Hátrány-1` vagy `Hátrány-2` Y ideig
 
 #### 🚧Modell-2
