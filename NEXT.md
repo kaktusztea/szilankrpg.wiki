@@ -59,7 +59,8 @@ A roham (zuhanás), az ezen felül van.
 ---
 ## Fortély táp kategóriák táblázat frissítése
 
-Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is.
+- Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is
+- G. Spreadsheet frissítése is
 
 <br />
 
