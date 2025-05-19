@@ -20,12 +20,12 @@ sima harcmodor + (lég)lovas harcmodor együtt
 ---
 ## Harci helyzetek
 
-Átalakítani őket Előny/Hátrány modellre.
+### Átalakítani őket
 
-<br />
+Előny/Hátrány modellre
 
----
-## Új harci helyzet: Támadás levegőből
+
+### Új harci helyzet: Támadás levegőből
 
 `Előny-1`: Támadó Dobásra
 
