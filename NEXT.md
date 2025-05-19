@@ -54,6 +54,8 @@ A roham (zuhanás), az ezen felül van.
 - Karma Háttér ?
 - Varázslat / varázslat hatása ?
 
+<br />
+
 ---
 ## Fortély táp kategóriák táblázat frissítése
 
