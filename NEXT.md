@@ -7,14 +7,7 @@
 <br />
 
 ---
-## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
-
-#### 🔆 Milyen taktikákat lehessen használni az alakzat ellen? 
-
-Végigmenni rajta, amit én gondoltam, az jó.
-
-
-#### 🔆 (Lég)Lovas alakzat és a gyalogos alakzat
+## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
 A közöttük levő különbséget kidolgozni
 
