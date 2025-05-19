@@ -41,6 +41,14 @@ A roham (zuhanás), az ezen felül van.
 <br />
 
 ---
+## Fortély táp kategóriák táblázat frissítése
+
+- Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is
+- G. Spreadsheet frissítése is
+
+<br />
+
+---
 ## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 - [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
@@ -53,14 +61,6 @@ A roham (zuhanás), az ezen felül van.
 
 - Karma Háttér ?
 - Varázslat / varázslat hatása ?
-
-<br />
-
----
-## Fortély táp kategóriák táblázat frissítése
-
-- Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is
-- G. Spreadsheet frissítése is
 
 <br />
 
