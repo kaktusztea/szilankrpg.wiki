@@ -136,8 +136,8 @@ Szabályok
 
 | Általános harci fortélyok                                                                                                            | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
 | ------------------------------------------------------------------------------------------------------------------------------------ | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| [Alakzat: támadó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_tamado.md)                         |  `2`   |         |         |         |         |         |
-| [Alakzat: védekező](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_vedekezo.md)                     |  `2`   |         |         |         |         |         |
+| [Alakzat: támadó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_tamado.md)                         |  `2`   |    ⭕    |         |         |         |         |
+| [Alakzat: védekező](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_vedekezo.md)                     |  `2`   |    ⭕    |         |         |         |         |
 | [Belharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/belharc.md)                                        |  `2`   |         |         |         |  `1f`   |  `2f`   |
 | [Daráló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/daralo.md)                                          |  `3`   |         |         |         |         |         |
 | [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md)                    |  `2`   |         |         |         |  `1f`   |  `2f`   |
@@ -168,17 +168,17 @@ Szabályok
 | [Testőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/testor.md)                                          |  `2`   |         |  `1f`   |         |  `2f`   |         |
 | [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md)                                        |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
 | [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md)                                |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Vezető: Alakzatparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_alakzatparancsnok.md)     |  `2`   |         |         |         |         |         |
-| [Vezető: Fejvadász strategis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_fejvadasz_strategis.md) |  `2`   |         |         |         |         |         |
-| [Vezető: Íjászparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_ijaszparancsnok.md)         |  `2`   |         |         |         |         |         |
-| [Vezető: Lovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_lovaskapitany.md)             |  `2`   |         |         |         |         |         |
-| [Vezető: Léglovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_leglovaskapitany.md)       |  `2`   |         |         |         |         |         |
-| [Vezető: Testőrparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_testorparancsnok.md)       |  `2`   |         |         |         |         |         |
+| [Vezető: Alakzatparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_alakzatparancsnok.md)     |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Fejvadász strategis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_fejvadasz_strategis.md) |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Íjászparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_ijaszparancsnok.md)         |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Lovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_lovaskapitany.md)             |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Léglovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_leglovaskapitany.md)       |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Testőrparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_testorparancsnok.md)       |  `2`   |    ⭕    |         |         |         |         |
 
 
 
-| Slan harci fortélyok                                                                              | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
-| ------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| Slan harci fortélyok                                                                                   | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
+| ------------------------------------------------------------------------------------------------------ | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
 | [Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)   |  `2`   |    ⭕    |         |         |         |         |
 | [Sárkány ököl](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/sarkany_okol.md) |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
 
