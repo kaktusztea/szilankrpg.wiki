@@ -18,6 +18,14 @@ sima harcmodor + (lég)lovas harcmodor együtt
 <br />
 
 ---
+## [Fortély táp kategóriák](ADR.fortelyok.tap.kategoriai.tablazat) táblázat frissítése
+
+- Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is
+- [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) frissítése is
+
+<br />
+
+---
 ## Harci helyzetek
 
 ### Átalakítani őket
@@ -30,14 +38,6 @@ Előny/Hátrány modellre
 `Előny-1`: Támadó Dobásra
 
 A roham (zuhanás), az ezen felül van.
-
-<br />
-
----
-## [Fortély táp kategóriák](ADR.fortelyok.tap.kategoriai.tablazat) táblázat frissítése
-
-- Ha változnak a fortélyok, frissíteni a táp kategória táblázatot is
-- [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) frissítése is
 
 <br />
 
