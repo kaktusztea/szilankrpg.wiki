@@ -34,14 +34,6 @@ A roham (zuhanás), az ezen felül van.
 <br />
 
 ---
-### Orwella érintése
-
-- Karma Háttér ?
-- Varázslat / varázslat hatása ?
-
-<br />
-
----
 ## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 - [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
