@@ -21,6 +21,11 @@ Vannak köztük hiányosak.
 
 Ezeket átnézni.
 
+### 🟡 Orwella érintése
+
+- Karma Háttér legyen, vagy varázslat , esetleg varázslat hatása?
+- látszik az Aurán
+
 ### 🟡 Szolgalelkű
 
 Nagyhatalmú emberek mellett érzed jól magad. Állandó késztetést érzel a seggnyalásra.
