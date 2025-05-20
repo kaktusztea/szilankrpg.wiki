@@ -7,18 +7,19 @@
 <br />
 
 ---
-## Harci helyzetek
+## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
 ### Átalakítani őket
 
-Előny/Hátrány modellre
+[Előny/Hátrány Hatás-modellre](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md)
 
 
 ### Új harci helyzet: Támadás levegőből
 
-`Előny-1`: Támadó Dobásra
+Hatás:
+- `Előny-1`: Támadó Dobásra
 
-A roham (zuhanás), az ezen felül van.
+A roham (zuhanás) külön, plusz számolandó.
 
 <br />
 
