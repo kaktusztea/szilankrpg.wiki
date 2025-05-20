@@ -21,6 +21,10 @@ Hatás:
 
 A roham (zuhanás) külön, plusz számolandó.
 
+### Harci láz fortély hozzáigazítása
+
+[link](TODO.fortelyok#harci-l%C3%A1z)
+
 <br />
 
 ---
