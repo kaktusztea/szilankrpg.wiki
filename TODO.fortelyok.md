@@ -36,7 +36,7 @@ Nem túl táp -e 1 fokúnak?
 
 Újragondolni a bónuszokat. Nagyon sok számolást igényelnek. Túl sok módositó egyszerre? Nehéz számolni?
 
-A Status Alligments kidolgozása után (mi az Előny-1,2 és Hátrány 1,2) ezt is újradolgozni.
+A Status Alignments kidolgozása után (mi az Előny-1,2 és Hátrány 1,2) ezt is újradolgozni.
 
 Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 büntit amire kell.
 
