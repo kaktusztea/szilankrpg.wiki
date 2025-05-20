@@ -13,13 +13,15 @@
 
 [Előny/Hátrány Hatás-modellre](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md)
 
+<br />
 
 ### Új harci helyzet: Támadás levegőből
 
-Hatás:
-- `Előny-1`: Támadó Dobásra
+Hatás: `Előny-1`: Támadó Dobásra
 
 A roham (zuhanás) külön, plusz számolandó.
+
+<br />
 
 ### Harci láz fortély hozzáigazítása
 
