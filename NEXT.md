@@ -11,7 +11,7 @@
 
 ### Átalakítani őket
 
-[Előny/Hátrány Hatás-modellre](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md)
+[Előny/Hátrány Hatás-modellre](ADR.status.alignments)
 
 <br />
 
