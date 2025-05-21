@@ -30,6 +30,13 @@ A roham (zuhanás) külön, plusz számolandó.
 <br />
 
 ---
+## Előny Hatás formátum
+
+- `Előny+1` - Egy `+` jel esetleg. Nem zavar össze, vagy pont, hogy jobb így?
+- `Hátrány-1`
+
+
+---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
 A közöttük levő különbséget kidolgozni
