@@ -9,7 +9,6 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 
 Bővebben itt: [TODO.hatasok.statuszok](TODO.hatasok.statuszok.md)
 
-
 <br />
 
 ---
@@ -33,180 +32,63 @@ Jellemzők:
 
 ### Rövid lista
 
-- Ájulás
-- Bénultság
-- Eszmélet: (1) Bódultság, (2) Kábultság
-- Eufória
-- Félelem alatt: (1) Szorongás, (2) Rettegés, (3) Bénító félelem
-- Fogékony
+- Áldott / Átkozott (1,2)
+    - Előny/Hátrány (1,2): Tulajdonság
+    - Előny/Hátrány (1,2): Képzettség
+    - Előny/Hátrány (1,2): Viselkedés
+    - Előny/Hátrány (1,2): Érzékek
+    - ⭕Szakrális bélyeg
+- Bénultság: (1) Cselekvőképtelenség, (2) Paralízis
+- Eszmélet: (1) Bódultság, (2) Kábultság, (3) Ájulás, (4) Kóma
+- Érzékvesztés: (1) részleges, (2) teljes
+- Félelem: (1) Szorongás, (2) Rettegés, (3) ⭕ Bénító félelem
+- Fizikai: (1) Fáradtság, (2) ⭕Kimerültség, (3) Elcsigázottság
+- Hangulat: (1) Fogékony, (2) Inspirált, (3) Eufórikus, (4) Obszesszív
 - Indulat: (1) Harag, (2) Gyűlölet, (3) Őrjöngés
-- Inspiráció
-- Késztetés / kísértés
-- Kiégettség / Nihil
-- Mérgezés
-- Obszesszió
-- Optimizmus
-- Orwella érintése
-- Trauma: (1) Lélekrepedés, (2) Lélektörés
-- Vakság: (1) Félvak, (2) Teljes vakság
-- Zavar: (1) Megrendültség, (2) Sokk
+- Késztetés: (1) Sugallat, (2) Vágy, (3) Kényszer
+- Mérgezés\*
+- Szellemi: (1) Kialvatlanság, (2) Eltompultság, (3) Delírium
+- Sérült: (1) S3, (2) S4
+- ⭕Trauma: (1) Lélekrepedés, (2) Lélektörés
+- ⭕Zavar: (1) Kizökkent, (2) Megrendült, (3) Sokk
 
 
 ---
 ---
-
 ## ⚜️ Harci helyzetek (ezek is státuszok)
 
 Minden Harci helyzet egy speciális Státusz, de "térbeli relációkat" szimulál, ezért nem hívjuk Státusznak.
 A Státusz ezzel szemben egy ideiglenes, vagy tartós hatás, a "kigyógyulós" fajta.
 
 ⭕TODO: adaptálni az Előny/Hátrány modellhez a lenti harci helyzeteket⭕
-⭕Jó így, mert ugyan itt nem kap `TÉ/VÉ` módosítókat, de azokat a taktikákkal lehet hangolni⭕
-
-
-### Beszorított helyzet
-
-Jó, ahogy van
-
-<br />
-
-### ⭕ÚJ⭕ Csúszós talaj
-
-- TÉ: Hátrány-2 mindenkinek, aki csúszkál
-
-<br />
-
-### ⭕ÚJ⭕Elvesztett egyensúly
-
-- TÉ: Hátrány-1
-- Ellenfél TÉ: Előny-1
-
-<br />
-
-### Fegyverrántás
+⭕Jó így, mert ugyan itt nem kap `TÉ/VÉ` módosítókat (ez visszavesz némileg), DE azokat a taktikákkal lehet azért növelni⭕
 
 ⭕TODO: fegyvertelenül, míg az ellennél van fegyver. Ez a "Készületlen" igazából?? (átnevezni)⭕
 
-- Fegyverméret, szitu függő h van -e bünti
-- KÉ: Hátrány-1
-
-<br />
-
-### Félhátulról támadás
-
-Előny 1 Támadásra
-
-<br />
-
-### Félhomályban
-
-Hátrány 1 (mindenkire)
-
-<br />
-
-### Földön fekve
-
-- Támadásra: Hátrány-1
-- védekezésben: Hátrány 2
-  - ez hogy legyen?? Ott nem dobok.
-
-<br />
-
-### ~~Gyűlöletből~~ ⭕ÁTMOZGATVA, TÖRÖLNI⭕
-
-x
-
-<br />
-
-### Hátulról támadás
-
-Előny 2 Támadásra
-
-<br />
-
-### ⭕ÚJ⭕Láthatatlanul
-
-- Előny-1: ??⭕
-  (Harc láthatatlan ellenfél ellen: a másik kapja az előnyt)
-
-<br />
-
----
-### Helyhez kötve
-
-Ellenfél Előny-1 Támadó Dobásra
-
-<br />
-
----
-### ~~Kábult/bódult/megrendült állapot~~ ⭕ÁTMOZGATVA, TÖRÖLNI⭕
-
-x
-
-<br />
 
 ---
 
-### Képzetlen fegyverhasználat
-
-x
-
-<br />
-
----
-### Készületlenség
-
-x
-
-<br />
-
----
-### Magasabbról
-
-x
-
-<br />
-
----
-### Meglepetés
-
-x
-
-<br />
-
----
-### Pusztakezes harc
-
-x
-
-<br />
-
----
-### Rosszabbik kézben tartott fegyver
-
-x
-
-<br />
-
----
-### Vadállatok ellen
-
-x
-
-<br />
-
----
-### Védekező takarásban
-
-x
-
-<br />
-
----
-### Védő Érték kiterjesztése másra
-
-x
-
-<br />
-
----
+| Szituáció                                                                                       |                                Módosító                                | Módosító NEW                                                                               | Megjegyzés                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| :---------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------: | ------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Belharci szituáció](#belharci-szituáció)                                                       |                            Lásd a leírást!                             | ⭕                                                                                          | • Bekerülni: [Belharcba kerülés](066_05_altalanos_manoverek.md#belharcba-kerülés) manőverrel<br/>• Kijönni: [Belharcból kibontakozás](066_05_altalanos_manoverek.md#belharcból-kibontakozás) manőverrel<br/>• Mindenki a saját Harcmodorának módosítóival küzd<br/>• [Belharc fortély](fortelyok.harci/belharc.md) bónuszai: `KÉ:+2`, `TÉ/VÉ:+3` fokonként. Csak **Közelharc** harcmodorban jár.<br/>• A `rövid (0)` pengénél nagyobb fegyverek értékei: `0`-ra esnek, sebzésük max: `+1 SP`,  „**Harckeret**” csökken `5`-el. **Erőbónusz** és **MF** fortély bónuszai maradnak.<br/>• Puszta kéz értékei `0`-ra emelkednek<br />• Erőbónusz: `TÉ/VÉ: +10 x Erő` |
+| [Beszorított helyzet](#beszorított-helyzet)                                                     |              Lásd a [leírást](#beszor%C3%ADtott-helyzet)!              | ⭕Jó ahogy van                                                                              | -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| ⭕ÚJ⭕ Csúszós talaj                                                                              |                                                                        | TÉ: Hátrány-2 mindenkinek, aki csúszkál                                                    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ⭕ÚJ⭕Elvesztett egyensúly                                                                        |                                                                        | - TÉ: Hátrány-1<br>- Ellenfél TÉ: Előny-1                                                  |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [Észrevétlen támadás](#észrevétlen-támadás)                                                     |            Áldozat Védő Értéke: mozgás jellegétől függő VÉ             | ⭕                                                                                          | **Célpont mozgás jellegétől függő VÉ**<br/>A támadó más helyzeti/taktika TÉ bónuszt nem kaphat. <br/><br/>Lásd a bővebb leírást.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| [Fegyverrántás](#fegyverrántás)                                                                 | Puszta kezes KÉ  <br/>fegyver-függő levonással:<br/><br/>`[0 ;-10] KÉ` | - Fegyverméret, szitu függő h van -e bünti<br>- KÉ: Hátrány-1                              | Pusztakezes KÉ, módosítóval. A sikeres fegyverrántás után (is) az ellenfél támad.<br />Viszont `10`-el túldobott `KÉ` esetén már maga a fegyverrántó támadhat elsőnek azonnal – teljes harcértékével. További szituációk a részletes leírásnál.<br/><br/>Fegyverrántás fortély bónusza:<br/>`1. fok: +5 KÉ`<br/>`2. fok: +10 KÉ`                                                                                                                                                                                                                                                                                                                                  |
+| [Félhátulról támadás](#félhátulról-támadás)                                                     |                                `TÉ:+10`                                | Előny 1 Támadásra                                                                          | Pajzs VÉ csak akkor számít, ha a pajzsot tartó kéz felőli oldalról jön a csapás.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| [Félhomályban](#félhomályban)                                                                   |                               `VÉ: -20`                                | Hátrány 1 ⭕(mindenkire)                                                                    | Félhomályban kockázatosabb védekezni, a fegyverek mozgása nehezebben látható.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| [Földön fekve](#földön-fekve)                                                                   |                        `KÉ:-10, TÉ:-10, VÉ:-10`                        | - Támadásra: Hátrány-1<br>- védekezésben: Hátrány 2<br>  - ez hogy legyen?? Ott nem dobok. | -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| [Hátulról támadás](#hátulról-támadás)                                                           |                                `TÉ:+20`                                | Előny 2 Támadásra                                                                          | A támadó kapja a módosítót.<br/>Pajzs VÉ nem számít.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| [Helyhez kötve](#helyhez-kötve)                                                                 |                        `KÉ:-10, TÉ:-20, VÉ:-20`                        | Ellenfél Előny-1 Támadó Dobásra                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [Képzetlen fegyverhasználat](#képzetlen-fegyverhasználat)                                       |                `KÉ:-20, TÉ:-30` <br/>`VÉ:-30, CÉ: -30`                 | ⭕                                                                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [Készületlenség](#készületlenség)                                                               |                      Lásd a Meglepetés helyzetet!                      | ⭕                                                                                          | Ha egy karakter készületlen, akkor támadója a Meglepetés szituációnak megfelelő módosítókkal támadhat rá.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| ⭕ÚJ⭕Levegőből támadás                                                                           |                                                                        | `Előny-1`: Támadó Dobásra                                                                  | A roham (zuhanás) külön, plusz számolandó.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| ⭕ÚJ⭕Láthatatlanul                                                                               |                                                                        | - Előny-1: ??⭕<br>  (Harc láthatatlan ellenfél ellen: a másik kapja az előnyt)             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [Magasabbról](#magasabbról)                                                                     |                                `TÉ:+10`                                | ⭕                                                                                          | A támadó kapja a módosítót.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| [Meglepetés](#meglepetés)                                                                       |                                `TÉ:+20`                                | ⭕                                                                                          | A támadó kapja a módosítót.<br/>Pajzs VÉ csak akkor számít, ha a csapás nem hátulról jön.<br/>A `VÉ` csökkentés mindig legalább Nagykocka.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| [Pusztakezes harc](#pusztakezes-harc)                                                           |                        `KÉ:-10, TÉ:-10, VÉ:-10`                        | ⭕                                                                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [Rosszabbik kézben tartott fegyver](#rosszabbik-kézben-tartott-fegyver)                         |                        `KÉ:-10, TÉ:-20, VÉ:-20`                        | ⭕                                                                                          | Kivétel:<br/>• **Kétkezesség** fortély. Csak annyit ad, hogy rosszabbik kézzel is levonás nélkül tudsz harcolni, de csak 1 fegyverrel!!<br/>• **Kétkezes Harc** fortély                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| [Vadállatok ellen](#vadállatok-ellen)                                                           |                            Lásd a leírást!                             | ⭕                                                                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [Védekező takarásban](#védekező-takarásban)                                                     |                `Támadó TÉ: -20`<br/>`Védekező TÉ: -10`                 | ⭕                                                                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [Védő Érték kiterjesztése másra](#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-kiterjeszt%C3%A9se-m%C3%A1sra) |                                                                        | ⭕                                                                                          | `VÉ:-25 VÉ` módosítóval.<br />Levonás csökkenthető a [Testőr](fortelyok.harci/testor.md) fortély tanulásával.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |

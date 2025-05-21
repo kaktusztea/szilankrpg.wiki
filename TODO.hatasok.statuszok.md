@@ -133,7 +133,7 @@ TODO
 
 TODO
 
-### kizökkenthetetlenség
+### Kizökkenthetetlenség
 
 kell??
 
