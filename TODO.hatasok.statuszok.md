@@ -3,59 +3,19 @@
 <br />
 
 ---
-## Státuszok: Eszmélet (4) --  Bénultság(2)  --  Zavar (3)
-
-Ezeket kéne egy masszába gyúrni és egyszerűbb, kevesebb fokú státusz kategóriákat kialakítani. De mindent lefedve.
-
-**Eszmélet**
-- `(1)` Bódultság
-- `(2)` Kábultság
-- `(3)` Ájulás
-- `(4)` Kóma
-
-**Bénultság**
-- `(1)` Cselekvőképtelenség
-- `(2)` Paralízis
-
-**Zavar**
-- `(1)` Kizökkent
-- `(2)` Megrendült
-- `(3)` Sokk
-
-<br />
-
----
-### Érzet Státusz
-
-Jó így?
-
-(1) Fogékony, (2) Inspirált, (3) Eufórikus, (4) Obszesszív
-
-<br />
-
----
-### Új Státusz: Sérült (2)
-
-Hogy milyen hatása van a sérülésnek a Tulajdonság és Képzettségpróbákra, arra van egy új, javasolt módszer.
-
-- Régi: [Sérülés hatása képzettségpróbára](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_03_sebesules.md#s%C3%A9r%C3%BCl%C3%A9s-hat%C3%A1sa-k%C3%A9pzetts%C3%A9gpr%C3%B3b%C3%A1ra)
-- Új, javasolt: [Státusz: Sérült](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-s%C3%A9r%C3%BClt-1-s3)
-
-Tulajdonságpróba
-- Régi: nem is volt a [fejezetében](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_02_tulajdonsagproba.md)
-- Új, javasolt: [Státusz: Sérült](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-s%C3%A9r%C3%BClt-1-s3)
-
----
 ## Hogyan adódhatnak össze az előnyök?
 
-Pl. 2 db `Előny-2` hogy adódik össze? Max limit az `Előny-2`?
+Pl. 2 db `Előny+2` hogy adódik össze? Max limit az `Előny+2`?
 
 A `3.` fok már kreténül néz ki.
 
+
+Döntés: `-2, +2`
+
 <br />
 
 ---
-### Előny, Hátrány
+### Előny, Hátrány   - NEM KELL (archív)
 
 Tovább is lehet skálázni 2-nél (de van értelme ennyire skálázni?)
 

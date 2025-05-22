@@ -26,6 +26,8 @@
 
 Kiterjesztheti a Történelemismeret fortély?
 
+Igen, beírva.
+
 <br />
 
 ---
