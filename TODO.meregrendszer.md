@@ -80,7 +80,7 @@ Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 <br />
 
 ---
-## [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
+## [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 📍AGÓRA📍
 

@@ -21,6 +21,7 @@
 
 <br />
 
+---
 ## Hatások, Státuszok
 
 - [Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md): hiányos Státuszokat kidolgozni
@@ -39,6 +40,85 @@ Hatások: Előny, Hatások: Hátrány
 - [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
 - [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat): max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
 - Meg lehessen lepni az alakzatot? Legyen Csoportos szellemi Észlelés próba?
+
+<br />
+
+---
+## Álcázás/álruha nyitott kérdés
+
+[Bővebben](TODO.szituaciok#%C3%A1lc%C3%A1z%C3%A1s%C3%A1lruha-vs-%C3%A9szlel%C3%A9s-vagy-emberismeret)
+
+<br />
+
+---
+### Képzettségpróba
+
+[Pár apró nyitott kérdés](TODO.kepzettsegek#k%C3%A9pzetts%C3%A9gpr%C3%B3ba)
+
+<br />
+
+---
+## Tradíciók
+
+- [Tradíciók vs Faj Tradíciók](TODO.karakteralkotas#trad%C3%ADci%C3%B3k-vs-faj-trad%C3%ADci%C3%B3k)
+- [Mágikus tradíciók későbbi tanulása ötlet](TODO.karakteralkotas#m%C3%A1gikus-trad%C3%ADci%C3%B3k-k%C3%A9s%C5%91bbi-tanul%C3%A1sa-%C3%B6tlet)
+
+
+---
+## Képzettségek felülvizsgálata
+
+Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő kettő:
+
+### Lopakodás/rejtőzés
+
+- [képzettség oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
+- [TODO: kérdéses elemek Lopakodás/Rejtőzés kapcsán](TODO.kepzettsegek.md#lopakodásrejtőzés)
+
+### Akrobatika
+
+- [képzettség oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+
+<br />
+
+---
+## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
+
+Maradék hiányzó részeket kidolgozni.
+
+<br />
+
+---
+## Harci akrobatika
+
+[Nyitott kérdés](TODO.fortelyok#harci-akrobatika)
+
+<br />
+
+---
+## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/szilankrpg/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
+
+Aktualizálni. Hogyan építsük ezt be a doksiba?
+
+<br />
+
+---
+## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
+
+→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)\
+→ [Lovas harc éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_00_harc_hatasrol.md)\
+→ [Lovas harc kidolgozandók](STUDY.lovasharc)
+
+- Lándzsa (spear)
+- Lovas kopják (lance)
+  - 2 fajta kopja legyen: sima, nehézlovas
+  - általában eltört/beletört találatkor
+
+<br />
+
+---
+## [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
+
+[Nyitott problémák - TODO/ISSUE](TODO.meregrendszer)
 
 <br />
 
@@ -65,48 +145,6 @@ Hatások: Előny, Hatások: Hátrány
 <br />
 
 ---
-## Képzettségek felülvizsgálata
-
-Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő kettő:
-
-### Lopakodás/rejtőzés
-- [képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
-- [TODO](TODO.kepzettsegek.md#lopakodásrejtőzés)
-
-### Akrobatika
-- [képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
-
-<br />
-
----
-## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
-
-Maradék hiányzó részeket kidolgozni.
-
-<br />
-
----
-## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/szilankrpg/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
-
-Aktualizálni. Hogyan építsük ezt be a doksiba?
-
-<br />
-
----
-## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
-
-→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)\
-→ [Lovas harc éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_00_harc_hatasrol.md)\
-→ [Lovas harc kidolgozandók](STUDY.lovasharc)
-
-- Lándzsa (spear)
-- Lovas kopják (lance)
-  - 2 fajta kopja legyen: sima, nehézlovas
-  - általában eltört/beletört találatkor
-
-<br />
-
----
 ## [ADR: Harckeret](ADR.harckeret)
 
 [Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
@@ -129,13 +167,6 @@ Viszont amíg a Slant nem találjuk ki, addig jegeljük.
 ## Slan
 
 [Bővebben](https://github.com/kaktusztea/szilankrpg/wiki/ADR.slan)
-
-<br />
-
----
-## [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
-
-[Nyitott problémák - TODO/ISSUE](TODO.meregrendszer)
 
 <br />
 

@@ -30,7 +30,6 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 <br />
 
 ---
-
 ## Mágikus tradíciók későbbi tanulása ötlet
 
 📍AGÓRA📍
