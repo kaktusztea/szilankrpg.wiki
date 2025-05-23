@@ -2,11 +2,29 @@
 
 <br />
 
+## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
+
+- Minden részletes leírásban (anchor linkek alatt) frissíteni a leírást az új Hatás-modszer szerint
+- [Leírás és anchor link](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) (új)
+    - Csúszós talaj
+    - Elvesztett egyensúly
+    - Levegőből támadás
+    - Láthatatlanul
+- Védő Érték: mozgási jellege és mérete határozza meg // Mozgás jellegétől függő `VÉ`
+  - új linket csinálni
+  - egységes elnevezés
+  - kimozgatni [innen](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s).
+- Belharci szituáció adaptálása az új Hatás modellhez
+
+<br />
+
 ---
 ## Rosszullét (új Státusz)
 
   - `(1)` `Hátrány-1` TÉ dobásra
   - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik
+
+<br />
 
 ---
 ## Akciót használjon el
@@ -38,6 +56,7 @@
 - **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
 - **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
 
+<br />
 
 ---
 ---

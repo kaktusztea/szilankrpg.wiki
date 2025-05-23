@@ -22,6 +22,16 @@
 <br />
 
 ---
+## "Varázslás képesség elvesztése" Hatás
+
+Felbontani, skálázni
+
+- (1) ??
+- (2) Nem megy a Rizikó varázslás
+- (3) Nem megy at At-Will varázslás sem
+
+
+---
 ## Kiterjesztés magyarázatába
 
 Olyan, mint ahogy Tulajdonságot választunk a képzettségpróbánál.
