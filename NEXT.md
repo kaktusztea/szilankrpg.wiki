@@ -62,15 +62,6 @@ sima harcmodor + (lég)lovas harcmodor együtt
 <br />
 
 ---
-## Hatások, Státuszok
-
-Kidolgozni a hiányzókat
-- [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md)
-- [Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md)
-
-<br />
-
----
 ## TODO elemek WORK portálra
 
 Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.
