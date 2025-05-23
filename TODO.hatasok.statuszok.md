@@ -3,18 +3,6 @@
 <br />
 
 ---
-## Hogyan adódhatnak össze az előnyök?
-
-Pl. 2 db `Előny+2` hogy adódik össze? Max limit az `Előny+2`?
-
-A `3.` fok már kreténül néz ki.
-
-
-Döntés: `-2, +2`
-
-<br />
-
----
 ## Rosszullét (új Státusz)
 
   - `(1)` `Hátrány-1` TÉ dobásra
