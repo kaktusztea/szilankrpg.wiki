@@ -27,18 +27,18 @@ Felbontani, skálázni
 <br />
 
 ---
+## Boszmester villám Hatások
+
+Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.
+
+<br />
+
+---
 ## Kiterjesztés magyarázatába
 
 Olyan, mint ahogy Tulajdonságot választunk a képzettségpróbánál.
 
 Nagyon moduláris és rugalmas. Legyen KM opció is. Nem szigorúan kötött a meglevő kiterjesztéslista.
-
-<br />
-
----
-## Boszmester villám
-
-Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.
 
 <br />
 
