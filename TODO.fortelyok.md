@@ -56,7 +56,7 @@ Adjon Előny-1, Előny-2 bónuszt harci dologkra és Hátrány-1, Hátrány-2 b�
 - ME dobásra: Előny-2
 ```
 
-Extra: Minden foka +1-et adjon az S4-es sebesülés kategóriába kerülkor dobandó Fájdalomtűrés próbára (?)
+Extra: Minden foka +1-et adjon az S4-es sebesülés kategóriába kerüléskor dobandó Fájdalomtűrés próbára (?)
 
 <br />
 
