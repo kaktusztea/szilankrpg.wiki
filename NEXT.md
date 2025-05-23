@@ -24,6 +24,7 @@ Felbontani, skálázni
 - (2) Nem megy a Rizikó varázslás
 - (3) Nem megy at At-Will varázslás sem
 
+<br />
 
 ---
 ## Kiterjesztés magyarázatába
