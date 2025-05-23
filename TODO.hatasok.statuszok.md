@@ -15,21 +15,10 @@ Döntés: `-2, +2`
 <br />
 
 ---
-### Előny, Hátrány   - NEM KELL (archív)
+## Rosszullét (új Státusz)
 
-Tovább is lehet skálázni 2-nél (de van értelme ennyire skálázni?)
-
-- `Hátrány-1`: a 2 dobásból a rosszabbikat adod hozzá
-- `Hátrány-2`: a 3 dobásból a legrosszabbat adod hozzá
-- `Hátrány-3`: nem dobhatsz (probléma: itt nincs randomitás!)
-- `Hátrány-4`: az alapértékedből levonódik a dobás
-- `Hátrány-5`: az alapértékedből levonódik a 2 dobásból a legnagyobb
-- `Hátrány-6`: az alapértékedből levonódik a 3 dobásból a legnagyobb
-
-Gondolatok:
-- Ez kiválthatná a skálát is (fix célszám lenne)
-- Inkább ne, mert lassabb!!
-
+  - `(1)` `Hátrány-1` TÉ dobásra
+  - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik
 
 ---
 ## Akciót használjon el

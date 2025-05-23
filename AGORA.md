@@ -24,8 +24,9 @@
 ---
 ## Hatások, Státuszok
 
-- [Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md): hiányos Státuszokat kidolgozni
-- [Harci helyzeteket](ADR.status.alignments#%EF%B8%8F-harci-helyzetek-ezek-is-st%C3%A1tuszok) az Előny/Hátrány rendszerhez igazítani
+- [|Éles anyag| Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md): hiányos Státuszokat kidolgozni
+- [|TODO| Hatások, Státuszok](TODO.hatasok.statuszok): egyedi, konkrét megoldanó problémák
+- [|ADR| Harci helyzetek](ADR.hatasok.statuszok.md#️-harci-helyzetek-ezek-is-státuszok): Előny/Hátrány rendszerhez igazítást befelyezni
 
 <br />
 

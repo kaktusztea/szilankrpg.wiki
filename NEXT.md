@@ -11,15 +11,7 @@
 
 ### Átalakítani őket
 
-[Előny/Hátrány Hatás-modellre](ADR.status.alignments)
-
-<br />
-
-### Új harci helyzet: Támadás levegőből
-
-Hatás: `Előny-1`: Támadó Dobásra
-
-A roham (zuhanás) külön, plusz számolandó.
+[Előny/Hátrány Hatás-modellre](ADR.harci.helyzetek)
 
 <br />
 
@@ -30,11 +22,20 @@ A roham (zuhanás) külön, plusz számolandó.
 <br />
 
 ---
-## Előny Hatás formátum
+## Kiterjesztés magyarázatába
 
-- `Előny+1` - Egy `+` jel esetleg. Nem zavar össze, vagy pont, hogy jobb így?
-- `Hátrány-1`
+Olyan, mint ahogy Tulajdonságot választunk a képzettségpróbánál.
 
+Nagyon moduláris és rugalmas. Legyen KM opció is. Nem szigorúan kötött a meglevő kiterjesztéslista.
+
+<br />
+
+---
+## Boszmester villám
+
+Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.
+
+<br />
 
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
