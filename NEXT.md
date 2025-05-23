@@ -9,15 +9,9 @@
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
-### Átalakítani őket
-
-[Előny/Hátrány Hatás-modellre](ADR.harci.helyzetek)
-
-<br />
-
-### Harci láz fortély hozzáigazítása
-
-[link](TODO.fortelyok#harci-l%C3%A1z)
+- [Harci helyzetek leftovers](TODO.hatasok.statuszok#harci-helyzetek)
+- Új Státusz: [Rosszullét](TODO.hatasok.statuszok#rosszull%C3%A9t-%C3%BAj-st%C3%A1tusz)
+- [Harci láz fortély hozzáigazítása](TODO.fortelyok#harci-l%C3%A1z)
 
 <br />
 
