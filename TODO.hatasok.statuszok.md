@@ -5,7 +5,7 @@
 ## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
 - ❗Minden részletes leírásban (anchor linkek alatt) frissíteni a leírást az új Hatás-modszer szerint
-  - Itt tartottam: [Fegyverrántás váratlanul -- Példák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#meglepet%C3%A9s)
+  - Itt tartottam: [Meglepetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#meglepet%C3%A9s)
 - [Új leírások és anchor linkek létrehozása](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) (új)
     - Csúszós talaj
     - Elvesztett egyensúly
