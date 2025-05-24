@@ -16,6 +16,15 @@
 <br />
 
 ---
+## Harc sötétben
+
+- Hol van ez a fejezet?
+- Vakharc: átdolgozni az új Hatás rendszerre
+- Félhomályban harci helyzet: Vakharc 1.fok nulláza a `Hátrány-1` büntit
+
+<br />
+
+---
 ## "Varázslás képesség elvesztése" Hatás
 
 Felbontani, skálázni
