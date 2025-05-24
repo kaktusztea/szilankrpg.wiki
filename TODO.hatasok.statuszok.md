@@ -4,11 +4,6 @@
 
 ## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
-- [Új leírások és anchor linkek létrehozása](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) (új)
-    - Csúszós talaj
-    - Elvesztett egyensúly
-    - Levegőből támadás
-    - Láthatatlanul
 - Védő Érték: mozgási jellege és mérete határozza meg // Mozgás jellegétől függő `VÉ`
   - új linket csinálni
   - egységes elnevezés
