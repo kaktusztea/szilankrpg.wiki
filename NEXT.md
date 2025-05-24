@@ -20,9 +20,9 @@
 
 Felbontani, skálázni
 
-- (1) ??
+- (1) Kooperatív varázslásban képtelen részt venni
 - (2) Nem megy a Rizikó varázslás
-- (3) Nem megy at At-Will varázslás sem
+- (3) Nem megy at At-Will varázslás sem, Varázstárgy használata/aktiválása: ?
 
 <br />
 
