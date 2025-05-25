@@ -11,7 +11,7 @@
 - Beszorított helyzet adaptálása
   - Jó így, vagy `Hátrány-1,2` TÉ dobásra?
 - Belharci szituáció adaptálása az új Hatás modellhez
-- Segédlet pdf alatt frissítenia Harci helyzetek táblázatot
+- Segédlet pdf alatt frissíteni a Harci helyzetek táblázatot
 
 <br />
 
