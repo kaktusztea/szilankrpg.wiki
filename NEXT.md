@@ -81,6 +81,8 @@ git --no-pager grep TODO | grep -Ev 'magi|misztik|slan|pszi|diszciplin|template|
 git --no-pager grep ⭕  | grep -Ev 'TODO|magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
 ```
 
+A még nem bekötött TODO elemeknél ⭕⭕ (dupla) jelölést alkalmazni az éles doksiban!
+
 <br />
 
 ---
