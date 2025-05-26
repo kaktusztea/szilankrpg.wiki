@@ -94,5 +94,5 @@ kell??
 
 Csak szakrális esetben legyen ez a modell! Sima "pluszegyes kardnál" plusz harcértékeket adjon.
 
-  - Előny-1: Sebzés
-  - Előny-2: Sebzés
+  - Előny+1: Sebzés
+  - Előny+2: Sebzés
