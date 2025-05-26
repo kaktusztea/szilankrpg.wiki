@@ -4,10 +4,6 @@
 
 ## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
-- Védő Érték: mozgási jellege és mérete határozza meg // Mozgás jellegétől függő `VÉ`
-  - új linket csinálni
-  - egységes elnevezés
-  - kimozgatni [innen](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s)
 - Beszorított helyzet adaptálása
   - Jó így, vagy `Hátrány-1,2` TÉ dobásra?
 - Belharci szituáció adaptálása az új Hatás modellhez
