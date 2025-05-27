@@ -4,6 +4,21 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 <br />
 
+---
+## [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
+
+- Kellően gyors harcban?
+- Mennyire molyolós?
+- Mi van ha több Státusz egyszerre súlyt valakit?
+
+---
+## Átlagemberek, városőrök harcértékei
+
+Létrehozni néhányat.
+
+<br />
+
+---
 ## Harcművész karakterek
 
 Sok féle harcművész létrehozása
@@ -13,9 +28,9 @@ Sok féle harcművész létrehozása
 ---
 ## Harc teszt vezetővel
 
-Milyen ha a csapatnak van egy vezetője és a többiek engedelmeskednek neki?
+Milyen ha a csapatnak van egy vezetője és a többiek engedelmesked a döntéseinek?
 
-Kéne egy ilyen harc.
+Kéne egy ilyen harc. A M* jelenleg erősen individualista harc tekintetében. A Szilánk viszont nagyon jól alkalmazható kooperációban.
 
 <br />
 
