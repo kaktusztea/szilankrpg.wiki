@@ -15,6 +15,15 @@
 
 <br />
 
+
+---
+## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
+
+- [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
+- Miki pdf átnézése, onnan szedni a listát!
+
+<br />
+
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
@@ -23,14 +32,6 @@ A közöttük levő különbséget kidolgozni
 sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
-
-<br />
-
----
-## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
-
-- [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
-- Miki pdf átnézése, onnan szedni a listát!
 
 <br />
 
