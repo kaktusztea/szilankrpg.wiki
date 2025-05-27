@@ -6,21 +6,20 @@
 
 <br />
 
+## Kiterjesztés magyarázatába
+
+Olyan, mint ahogy Tulajdonságot választunk a képzettségpróbánál.
+
+Nagyon moduláris és rugalmas. Legyen KM opció is. Nem szigorúan kötött a meglevő kiterjesztéslista.
+
+<br />
+
 ---
 ## Harc sötétben
 
 - Hol van ez a fejezet?
 - Vakharc: átdolgozni az új Hatás rendszerre
 - Félhomályban harci helyzet: `Vakharc - 1.fok` nulláza a `Hátrány-1` büntit
-
-<br />
-
----
-## Kiterjesztés magyarázatába
-
-Olyan, mint ahogy Tulajdonságot választunk a képzettségpróbánál.
-
-Nagyon moduláris és rugalmas. Legyen KM opció is. Nem szigorúan kötött a meglevő kiterjesztéslista.
 
 <br />
 
