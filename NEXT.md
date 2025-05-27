@@ -30,7 +30,7 @@
 ## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
 
 - [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
-- Miki pdf átnézése, onnan szedni a listát!
+- [Aranymetszés pdf](https://kronikak.hu/wp-content/uploads/2023/02/Aranymetszes-karakteralkotas-v1-1.pdf) - 28.oldalon van a lista (Mikitől).
 
 <br />
 
