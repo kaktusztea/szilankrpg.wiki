@@ -25,15 +25,6 @@
 
 <br />
 
-
----
-## [Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.kiemelt/kulturkor.md)
-
-- [Kultúrkör lista](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md#kult%C3%BArk%C3%B6r-lista-draft): kidolgozni/befejezni
-- [Aranymetszés pdf](https://kronikak.hu/wp-content/uploads/2023/02/Aranymetszes-karakteralkotas-v1-1.pdf) - 28.oldalon van a lista (Mikitől).
-
-<br />
-
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
