@@ -12,12 +12,12 @@
 - Félhomályban harci helyzet
   - Hatás: [Vakság - részleges](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-vaks%C3%A1g---r%C3%A9szleges)?
   - `Vakharc - 1.fok` nulláza a `Hátrány-1` büntit
-- Sötétben Státusz
+- Új: "Sötétben" Státusz
   - (1) Szürkületben
     - Hatás: Vakság - részleges
   - (2) Éjsötétben
     - Hatás: Vakság - teljes
-- [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-vaks%C3%A1g---r%C3%A9szleges)
+- [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-vaks%C3%A1g---r%C3%A9szleges) Hatások
   - részleges
   - teljes
   - esetleg legyen 3 fokú? A másik két érzék csak 2 fokú. Bár ez a legfontosabb.
