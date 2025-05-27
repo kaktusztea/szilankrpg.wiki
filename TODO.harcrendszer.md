@@ -69,6 +69,8 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 ---
 ## Harc sötétben
 
+📍AGÓRA📍
+
 - Félhomályban harci helyzet
   - Hatás: [Vakság - részleges](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-vaks%C3%A1g---r%C3%A9szleges)?
   - `Vakharc - 1.fok` nulláza a `Hátrány-1` büntit

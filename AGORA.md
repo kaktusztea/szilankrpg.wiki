@@ -42,7 +42,9 @@
 ---
 ## Harc sötétben
 
-bővebben
+[bővebben](TODO.harcrendszer#harc-s%C3%B6t%C3%A9tben)
+
+<br />
 
 ---
 ## Harc alakzatban 
