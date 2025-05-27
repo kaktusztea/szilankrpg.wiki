@@ -7,6 +7,7 @@
 - Beszorított helyzet adaptálása
   - Jó így, vagy `Hátrány-1,2` TÉ dobásra?
 - Belharci szituáció adaptálása az új Hatás modellhez
+  -pl. "Amennyiben a belharcban levő harcost egy harmadik (vele nem belharcban levő) fél támadja, akkor a belharcos felé a "Helyhez kötve" helyzet `VÉ` büntetéseit szenvedi el, visszatámadni pedig nem tud, hiszen össze van akaszkodva másik ellenfelével."
 - Segédlet pdf alatt frissíteni a Harci helyzetek táblázatot
 
 <br />
