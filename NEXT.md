@@ -7,38 +7,11 @@
 <br />
 
 ---
-## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
-
-- [Harci helyzetek leftovers](TODO.hatasok.statuszok#harci-helyzetek)
-- [Rosszullét](TODO.hatasok.statuszok#rosszull%C3%A9t-%C3%BAj-st%C3%A1tusz) (új Státusz)
-- [Harci láz fortély hozzáigazítása](TODO.fortelyok#harci-l%C3%A1z)
-
-<br />
-
----
 ## Harc sötétben
 
 - Hol van ez a fejezet?
 - Vakharc: átdolgozni az új Hatás rendszerre
 - Félhomályban harci helyzet: `Vakharc - 1.fok` nulláza a `Hátrány-1` büntit
-
-<br />
-
----
-## "Varázslás képesség elvesztése" Hatás
-
-Felbontani, skálázni
-
-- (1) Kooperatív varázslásban képtelen részt venni
-- (2) Nem megy a Rizikó varázslás
-- (3) Nem megy at At-Will varázslás sem, Varázstárgy használata/aktiválása: ?
-
-<br />
-
----
-## Boszmester villám Hatások
-
-Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.
 
 <br />
 

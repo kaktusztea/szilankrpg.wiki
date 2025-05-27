@@ -57,11 +57,20 @@
 
 Kifejteni őket.
 
-### Varázslás képesség elvesztése
+### Varázslás képesség elvesztése - HATÁS
 
-- legyen többlépcsős (Hátrány-1,2 Komplexitás dobásra - itt számít, hogy mennyivel cseszte el)
-  - NE IDE - az valamilyen Státusz hatására
+NE IDE - ez Hatás (valamilyen Státusz hatására)
 
+Legyen többlépcsős (Hátrány-1,2 Komplexitás dobásra - itt számít, hogy mennyivel cseszte el?)
+
+
+Felbontani, skálázni:
+
+- (1) Kooperatív varázslásban képtelen részt venni
+- (2) Nem megy a Rizikó varázslás
+- (3) Nem megy at At-Will varázslás sem, Varázstárgy használata/aktiválása: ?
+
+---
 ### Beszéd, Mozgás komponens hiánya
 
 Ha hiányzik
@@ -96,3 +105,12 @@ Csak szakrális esetben legyen ez a modell! Sima "pluszegyes kardnál" plusz har
 
   - Előny+1: Sebzés
   - Előny+2: Sebzés
+
+<br />
+
+### Boszmester villám Hatások
+
+Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.
+
+<br />
+

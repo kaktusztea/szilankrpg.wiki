@@ -22,6 +22,15 @@
 <br />
 
 ---
+## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
+
+- [Harci helyzetek leftovers](TODO.hatasok.statuszok#harci-helyzetek)
+- [Rosszullét](TODO.hatasok.statuszok#rosszull%C3%A9t-%C3%BAj-st%C3%A1tusz) (új Státusz) - kell ez?
+- [Harci láz fortély](TODO.fortelyok#harci-l%C3%A1z) hozzáigazítása új Hatás modellhez
+
+<br />
+
+---
 ## Hatások, Státuszok
 
 - [|Éles anyag| Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md): hiányos Státuszokat kidolgozni
