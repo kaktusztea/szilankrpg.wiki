@@ -27,6 +27,10 @@ szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue 
 
 ### Github Workflow: Spellcheck
 
+https://github.com/kaktusztea/szilankrpg/actions/workflows/spellcheck.yml
+
+<br />
+
 **.github\spellcheck-config.yaml** 
 ```
 name: Spell Check
