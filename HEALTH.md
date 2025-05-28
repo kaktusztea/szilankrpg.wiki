@@ -23,7 +23,65 @@ szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue 
 <br />
 
 ---
-## Helyesírás ellenőrzés
+## Helyesírás ellenőrzés v1
+
+### Github Workflow: Spellcheck
+
+**.github\spellcheck-config.yaml** 
+```
+name: Spell Check
+on: [push]
+jobs:
+  hunspell:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install Hunspell and Hungarian directionary
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y hunspell hunspell-hu
+
+      - name: Running spellcheck with Hunspell
+        uses: rojopolis/spellcheck-github-actions@0.49.0
+        with:
+          config_path: .github/spellcheck-config.yaml
+          task_name: Markdown
+```
+
+**github\spellcheck-config.yaml** 
+```
+matrix:
+- name: Markdown
+  language: hu_HU
+  spellcheck:
+    - hunspell
+  dictionary:
+    encoding: utf-8
+    words:
+      - .github/unique_hun_words.txt
+  pipeline:
+  - pyspelling.filters.markdown:   # Markdown formázás eltávolítása
+  - pyspelling.filters.html: 
+  sources:
+  - 'md/**/*.md'
+  default_encoding: utf-8
+```
+
+### Lokális futtatás
+
+```
+- source venv
+- pip install pyspelling
+- pyspelling -c .github/spellcheck-config.yaml
+```
+
+<br />
+
+---
+---
+## Helyesírás ellenőrzés v0
 
 Ez még nem aktív, de ezt a python libraryt érdemes majd használni.
 
@@ -35,4 +93,3 @@ h = hunspell.HunspellPy()
 h.spell('működik')    # Returns if word spelleed correctly or not?
 (((True)))
 ```
-
