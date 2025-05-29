@@ -1,5 +1,10 @@
 # Távharc TODO
 
+
+<br />
+
+# WORK 🚧
+
 ---
 ## Mágia célzása
 
@@ -67,6 +72,10 @@ Eltalálhat mást! Tömeg % dobás. Legyen?
 - mágikus
 
 <br />
+
+---
+---
+# AGÓRA📍
 
 ---
 ## Lövészet, Hajítás kaland tapasztalatok
