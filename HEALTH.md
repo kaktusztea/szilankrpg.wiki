@@ -25,6 +25,9 @@ szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue 
 ---
 ## Helyesírás ellenőrzés v1
 
+Probléma összefoglalása:\
+https://gist.github.com/kaktusztea/04c56ac9d4b98a26115c2a30edb42cda
+
 ### Github Workflow: Spellcheck
 
 https://github.com/kaktusztea/szilankrpg/actions/workflows/spellcheck.yml
