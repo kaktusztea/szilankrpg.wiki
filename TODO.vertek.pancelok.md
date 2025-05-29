@@ -4,6 +4,31 @@
 
 <br />
 
+# WORK 🚧
+
+---
+### Ár
+
+🚧work🚧
+
+az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
+
+<br />
+
+---
+### Vért nevek, data files
+
+Ha véglegesek a vért nevek, a data állományokban is átvezetni
+- data/konstansok.yaml
+- data/skeletons/vertezet.yaml
+- md/fortelyok.harci/vertviselet.md
+
+<br />
+
+---
+---
+# AGÓRA📍
+
 ---
 ### MGT és fizikai próbadobások
 
@@ -22,22 +47,3 @@
 📍AGÓRA📍
 
 Képzettségpróbáknál is csökkenjen a büntetés?
-
-<br />
-
----
-### Ár
-
-🚧work🚧
-
-az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
-
-<br />
-
----
-### Vért nevek, data files
-
-Ha véglegesek a vért nevek, a data állományokban is átvezetni
-- data/konstansok.yaml
-- data/skeletons/vertezet.yaml
-- md/fortelyok.harci/vertviselet.md
