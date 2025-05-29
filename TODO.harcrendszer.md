@@ -1,5 +1,9 @@
 # Harcrendszer TODO
 
+<br />
+
+# WORK 🚧
+
 ---
 ## Nagy méretű lények
 
@@ -65,6 +69,11 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 - Elemi Erő aura (már be van írva, nem...?)
 
 <br />
+
+
+---
+---
+# AGÓRA📍
 
 ---
 ## Harc sötétben
