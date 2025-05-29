@@ -6,6 +6,19 @@
 
 <br />
 
+## Agóra oldal átalakítása
+
+Csak linkek a TODO oldalak Agóra bekezdéseire
+
+<br />
+
+---
+## Harci fortélyokon végigmenni
+
+Adaptálni őket az új Hatás rendszerre
+
+<br />
+
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
