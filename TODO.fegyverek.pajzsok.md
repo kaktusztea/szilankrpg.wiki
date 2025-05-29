@@ -2,6 +2,10 @@
 
 ### [Fegyverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
+<br />
+
+# WORK 🚧
+
 ---
 ## Pajzsok
 
@@ -78,6 +82,11 @@ Pengehosszok
 Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
 
 <br />
+
+
+---
+---
+# AGÓRA📍
 
 ---
 ## Közelharcos fegyverek meghatározása

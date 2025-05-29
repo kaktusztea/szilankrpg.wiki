@@ -1,20 +1,51 @@
 # Karakterlakotás TODO
 
+<br />
+
+# WORK 🚧
+
+## Mágiaellenállás
+
+🚧work🚧
+
+→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/018_04_magiaellenallas.md)
+
+Beírni, ha kész.
+
+<br />
+
+---
+## Asztrális mágiaellenállás említése Tulajdonságokban
+
+Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
+
+<br />
+
+---
+## Érzékenység tulajdonság mihez kell
+
+- Intuíció
+- fizikai érzékek
+- állatos képzettségek, pl lovaglás
+- szexuális kultúra
+- fontos az összes művészethez. Bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni maximum.
+- papoknál lenne még kifejezett fontos szerepe
+- sámánok
+- boszorkányok
+- speciális mágikus irányzatok - asztrálmágia, szellemtan, káosziskolák
+
+<br />
+
+---
+---
+# AGÓRA📍
+
 ---
 ## Játék jellege - kísérők
 
 📍AGÓRA📍
 
 Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovagok.
-
-<br />
-
----
-## Mágiaellenállás
-
-→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/018_04_magiaellenallas.md)
-
-Beírni, ha kész.
 
 <br />
 
@@ -38,23 +69,3 @@ Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növ
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
 
 <br />
-
----
-## Asztrális mágiaellenállás említése Tulajdonságokban
-
-Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
-
-<br />
-
----
-## Érzékenység tulajdonság mihez kell
-
-- Intuíció
-- fizikai érzékek
-- állatos képzettségek, pl lovaglás
-- szexuális kultúra
-- fontos az összes művészethez. Bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni maximum.
-- papoknál lenne még kifejezett fontos szerepe
-- sámánok
-- boszorkányok
-- speciális mágikus irányzatok - asztrálmágia, szellemtan, káosziskolák
