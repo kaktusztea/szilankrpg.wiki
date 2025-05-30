@@ -4,6 +4,7 @@
 
 # WORK 🚧
 
+---
 ## Mágiaellenállás
 
 🚧work🚧

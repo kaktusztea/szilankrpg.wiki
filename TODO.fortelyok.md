@@ -62,6 +62,11 @@ Pl.  Szablya; Közelharc, stb
 
 <br />
 
+
+---
+---
+# AGÓRA📍
+
 ---
 ## Állatcsoport Szabad Fortélyok
 

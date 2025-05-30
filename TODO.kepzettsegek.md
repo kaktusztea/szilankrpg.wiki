@@ -1,5 +1,10 @@
 # Képzettségek TODO
 
+<br />
+
+# WORK 🚧
+
+---
 ## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
@@ -70,6 +75,11 @@ Kidolgozni őket.
 
 <br />
 
+
+---
+---
+# AGÓRA📍
+
 ---
 ## [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
 
@@ -96,7 +106,8 @@ Példa:
 <br />
 
 ---
-
 ## Ősi nyelv ismerete
+
+📍AGÓRA📍
 
 [Márk játszótere itt](STUDY.osi.nyelv.ismerete)

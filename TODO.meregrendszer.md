@@ -1,6 +1,6 @@
 # Méregrendszer TODO
 
-### [Méregrendszer főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
+### [Méregrendszer főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
 
 <br />
 
@@ -25,6 +25,8 @@ https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)m
 https://kalandozok.hu/meregkevero/
 
 <br />
+
+# WORK 🚧
 
 ---
 ## Ellenméreg készítése
@@ -51,6 +53,11 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 Meríteni a fenti külső oldalról is.
 
 <br />
+
+
+---
+---
+# AGÓRA📍
 
 ---
 ## Mérgek hatása

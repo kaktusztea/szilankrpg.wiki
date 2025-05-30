@@ -2,6 +2,11 @@
 
 Minden, ami Háttér.
 
+<br />
+
+# WORK 🚧
+
+---
 ## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md)
 
 🚧work🚧

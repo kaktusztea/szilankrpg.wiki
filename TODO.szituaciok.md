@@ -4,6 +4,8 @@
 
 <br />
 
+# WORK 🚧
+
 ---
 ## Lopakodás/Rejtőzés vs Észlelés
 
@@ -22,6 +24,10 @@ Kidolgozás után írni ellenpróbás szituációkat.
 - Ha nem, akkor mennyi sérülés?
 
 <br />
+
+---
+---
+# AGÓRA📍
 
 ---
 ## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md) vs. Észlelés VAGY Emberismeret??

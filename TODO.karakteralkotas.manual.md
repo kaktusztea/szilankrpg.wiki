@@ -1,5 +1,10 @@
 # Karakteralkotás manuál TODO
 
+<br />
+
+# WORK 🚧
+
+---
 ## Step-by-step leírás
 
 🚧work🚧
