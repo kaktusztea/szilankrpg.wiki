@@ -39,7 +39,7 @@ Ha véglegesek a vért nevek, a data állományokban is átvezetni
 - `21-30`: `Hátrány-2` próbákra
 - `31-40` : nem dobhat (`Hátrány-3`)
 - `41-50` : dobás levonódik (`Hátrány-4`)
-- `51+` : nagyobb dobás levonódik (`Hátrány-5)
+- `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
 ---
 ## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
