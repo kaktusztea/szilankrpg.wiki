@@ -106,8 +106,38 @@ Példa:
 <br />
 
 ---
+## Képzettségek felülvizsgálata
+
+Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő kettő:
+
+### Lopakodás/rejtőzés
+
+- [képzettség oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
+- [TODO: kérdéses elemek Lopakodás/Rejtőzés kapcsán](TODO.kepzettsegek.md#lopakodásrejtőzés)
+
+### Akrobatika
+
+- [képzettség oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+
+<br />
+
+---
+## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/szilankrpg/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
+
+Aktualizálni. Hogyan építsük ezt be a doksiba?
+
+<br />
+
+---
 ## Ősi nyelv ismerete
 
 📍AGÓRA📍
 
-[Márk játszótere itt](STUDY.osi.nyelv.ismerete)
+[Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
+
+
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
+
+A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
+
+→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??

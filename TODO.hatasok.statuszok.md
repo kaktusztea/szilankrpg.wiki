@@ -33,6 +33,12 @@
 ---
 # AGÓRA📍
 
+##  Hiányos Státuszokat kidolgozni
+
+[|Éles anyag: Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md)
+
+<br />
+
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
@@ -49,6 +55,13 @@
 
   - `(1)` `Hátrány-1` TÉ dobásra
   - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik
+
+<br />
+
+---
+## [Harci láz fortély](TODO.fortelyok#harci-l%C3%A1z)
+
+Hozzáigazítása új Hatás modellhez
 
 <br />
 

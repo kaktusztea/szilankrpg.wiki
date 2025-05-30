@@ -68,6 +68,58 @@ Pl.  Szablya; Közelharc, stb
 # AGÓRA📍
 
 ---
+## Táp-kategóriákba sorolni minden ismeretet
+
+- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
+- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+- [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing
+
+
+### Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot?
+
+- "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
+- `1.` táposság szint a Szabad Fortélyok jellemzője legyen
+- `2.` táposság szint a normál fortélyok `1.foka`
+- `3.` táposság szint a normál fortélyok `2.foka`
+- `4.` táposság szint a normál fortélyok `3.foka`
+- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
+
+### Hangolás
+- **Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
+
+<br />
+
+---
+## Harci akrobatika
+
+📍AGÓRA📍
+
+Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
+
+<br />
+
+---
+## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/060_16_fegyverek.md#lovas-fegyverek-harc%C3%A9rt%C3%A9kei)
+
+→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)\
+→ [Lovas harc éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_00_harc_hatasrol.md)\
+→ [Lovas harc kidolgozandók](STUDY.lovasharc)
+
+- Lándzsa (spear)
+- Lovas kopják (lance)
+  - 2 fajta kopja legyen: sima, nehézlovas
+  - általában eltört/beletört találatkor
+
+<br />
+
+---
+## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
+
+Maradék hiányzó részeket kidolgozni.
+
+<br />
+
+---
 ## Állatcsoport Szabad Fortélyok
 
 📍AGÓRA📍
@@ -106,10 +158,3 @@ Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
 A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
 <br />
-
----
-## Harci akrobatika
-
-📍AGÓRA📍
-
-Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
