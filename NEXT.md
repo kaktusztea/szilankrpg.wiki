@@ -6,12 +6,6 @@
 
 <br />
 
-## Agóra oldal átalakítása
-
-Csak linkek a TODO oldalak Agóra bekezdéseire
-
-<br />
-
 ---
 ## Harci fortélyokon végigmenni
 
