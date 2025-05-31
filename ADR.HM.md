@@ -14,8 +14,10 @@ _
 - ❌ `MODELL-A`: `6 + Ügyesség`
 - ❌ `MODELL-B`: Konstans 8 vagy 9 vagy 10
 - ❌ `MODELL-C`: Márk: `(SUM(harcmodor szintek (3.felett csak!)) + harci fortély fokok) x 3`
-- ✅? `MODELL-D`: Márk feat Bálint: `(SUM(harcmodor szintek) + harci fortély fokok) x 3`
+- ✅ `MODELL-D`: Márk feat Bálint: `(SUM(harcmodor szintek) + harci fortély fokok) x 3`
 - ❌ `MODELL-E`: Márk II → `SUM(harcmodor szintek) + harci fortély fokok`
+
+Még tesztelni kell, hogy jó -e ez végső megoldásként.
 
 <br />
 
