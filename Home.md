@@ -114,7 +114,6 @@ Ezzel kéne legközelebb foglalkozni.
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [FP (Fáradtság Pont)](ADR.FP)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
-- [Harci helyzetek](ADR.harci.helyzetek)
 - [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
@@ -134,6 +133,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
+- [Harci helyzetek](ADR.harci.helyzetek)
 - [Hatások, Státuszokj](ADR.hatasok.statuszok.md)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
