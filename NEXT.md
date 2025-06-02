@@ -7,9 +7,15 @@
 <br />
 
 ---
-## Harci fortélyokon végigmenni
+## Új Hatás-rendszerre adaptálás
 
-Adaptálni őket az új Hatás rendszerre
+- Hátralevő adaptálandó harci fortélyok
+  - Belharc
+  - Harci láz
+  - Kétkezes harc
+- [Páros, kétkezes hajítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_taktikak.md#p%C3%A1ros-k%C3%A9tkezes-haj%C3%ADt%C3%A1s)
+
+
 
 <br />
 
