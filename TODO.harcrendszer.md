@@ -76,6 +76,23 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 # AGÓRA📍
 
 ---
+## TÉ levonás támadásonként helyett Hátrány-x
+
+📍AGÓRA📍
+
+[Aktuális módszer leírása](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_06_tamadasok_szama_fegyverrel.md#t%C3%A9-levon%C3%A1s-t%C3%A1mad%C3%A1sonk%C3%A9nt)
+
+Alternatív javaslat:
+"`TÉ:-10` levonás minden újabb támadásnál" módszer helyett:
+- `2.támadás`: `Hátrány-1` TÉ dobásra
+- `3.támadás`: `Hátrány-2` TÉ dobásra
+- `4.támadás`: `Hátrány-2` TÉ dobásra → Lehet, hogy elég itt meghúzni a határt és innen már minden plusz támadás `Hátrány-2`-vel menjen
+- `5.támadás`: `Hátrány-2` TÉ dobásra
+- `6.támadás`: `Hátrány-2` TÉ dobásra
+
+<br />
+
+---
 ## Harc sötétben
 
 📍AGÓRA📍
