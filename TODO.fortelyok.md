@@ -23,13 +23,26 @@ Nem túl táp -e 1 fokúnak?
 <br />
 
 ---
-## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
+## Többször felvehető fortélyhoz label
 
 🚧work🚧
 
-Újragondolni a bónuszokat. Nagyon sok számolást igényelnek. Túl sok módositó egyszerre? Nehéz számolni?
+Pl.  Szablya; Közelharc, stb
 
-A Status Alignments kidolgozása után (mi az `Előny+1,2` és `Hátrány 1,2`) ezt is újradolgozni.
+<br />
+
+
+---
+---
+# AGÓRA📍
+
+
+---
+## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
+
+📍AGÓRA📍
+
+Átdolgozni a fokok hatásait a Status Alignments kidolgozása után.
 
 Adjon `Előny+1`, `Előny+2` bónuszt harci dologkra és `Hátrány-1`, `Hátrány-2` büntit amire kell.
 
@@ -54,21 +67,9 @@ Extra: Minden foka `+1`-et adjon az `S4`-es sebesülés kategóriába kerülésk
 <br />
 
 ---
-## Többször felvehető fortélyhoz label
-
-🚧work🚧
-
-Pl.  Szablya; Közelharc, stb
-
-<br />
-
-
----
----
-# AGÓRA📍
-
----
 ## Táp-kategóriákba sorolni minden ismeretet
+
+📍AGÓRA📍
 
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
