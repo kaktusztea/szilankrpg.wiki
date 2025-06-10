@@ -59,3 +59,18 @@ Megfelelőek, vagy hangoljunk rajtuk még?
 - 37 Harci fortély
 - 31 Szabad Fortély
 - 11 Faj Háttér
+
+<br />
+
+---
+## TODO elemek WORK portálra
+
+Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.
+
+```
+cd md
+
+git --no-pager grep TODO | grep -Ev 'magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
+
+git --no-pager grep ⭕  | grep -Ev 'TODO|magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
+```

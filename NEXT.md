@@ -41,19 +41,7 @@ sima harcmodor + (lég)lovas harcmodor együtt
 <br />
 
 ---
-## TODO elemek WORK portálra
 
-Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.
-
-```
-cd md
-git --no-pager grep TODO | grep -Ev 'magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
-git --no-pager grep ⭕  | grep -Ev 'TODO|magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
-```
-
-A még nem bekötött TODO elemeknél ⭕⭕ (dupla) jelölést alkalmazni az éles doksiban!
-
-<br />
 
 ---
 ---

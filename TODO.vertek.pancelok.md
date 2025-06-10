@@ -41,9 +41,18 @@ Ha véglegesek a vért nevek, a data állományokban is átvezetni
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
+<br />
+
 ---
 ## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
 
 📍AGÓRA📍
 
 Képzettségpróbáknál is csökkenjen a büntetés?
+
+<br />
+
+---
+## SFÉ: Páncél struktúrák
+
+[Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)

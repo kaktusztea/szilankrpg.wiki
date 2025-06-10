@@ -146,6 +146,14 @@ Alternatív javaslat:
 - átgondolni
 - Márk szerint jó lenne a nagyobb randomitás
 
+<br />
+
+---
+## Lovasharc
+
+[Hátralevő elemek: lásd STUDY](STUDY.lovasharc)
+
+<br />
 
 ---
 ## [ADR: Harckeret](ADR.harckeret)

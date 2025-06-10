@@ -42,6 +42,13 @@ Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
 # AGÓRA📍
 
 ---
+## Tuajdonságok `+4/+5` foka
+
+[Kidolgozni](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
+
+<br />
+
+---
 ## Játék jellege - kísérők
 
 📍AGÓRA📍
