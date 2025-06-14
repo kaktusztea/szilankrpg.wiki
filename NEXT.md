@@ -7,19 +7,6 @@
 <br />
 
 ---
-## Statisztika generálás
-
-Eloszlás fv rajzolása
-- [Előny/Hátrány](https://github.com/kaktusztea/szilankrpg/blob/master/code/elony_hatrany_eloszlasok.py) megvan
-- régit rajzolni: `TÉ:-10,-20,-30`
-
-Találati esély statisztikákat összehasonlítani
-- Előny-Hátrány modellel
-- régi `TÉ:-10,-20,-30` modellel
-
-<br />
-
----
 ## Új Hatás-rendszerre adaptálás
 
 - Hátralevő adaptálandó harci fortélyok
@@ -39,9 +26,6 @@ sima harcmodor + (lég)lovas harcmodor együtt
 - ugyanúgy kell kiszámolni mindkettőt?
 
 <br />
-
----
-
 
 ---
 ---

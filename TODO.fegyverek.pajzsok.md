@@ -18,19 +18,6 @@ Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkáb
 <br />
 
 ---
-## Tőrkard:
-
-🚧work🚧
-
-068_fegyverek
-- "Az áldozat páncéldobás során -1 büntetést szenved el ⭕TODO⭕"
-  - ez nem világos, hogy mi - tisztázni
-- legyen magas sebzés szúrónál, de csak ott
-- vágásnál sokkal alacsonyabb Sebzés
-
-<br />
-
----
 ## Csatabárd
 
 🚧work🚧
