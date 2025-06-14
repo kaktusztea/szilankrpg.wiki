@@ -11,9 +11,10 @@
 
 🚧work🚧
 
-Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
-
-[Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)
+- Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
+- [Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)
+- [Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra]
+(https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
 
 <br />
 
