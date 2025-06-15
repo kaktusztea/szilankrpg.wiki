@@ -4,6 +4,15 @@
 
 # WORK 🚧
 
+## Új Harci helyzet (Státusz)
+
+🚧work🚧
+
+Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
+
+<br />
+
+---
 ## Alábbiakat adaptálni a Státuszokhoz
 
 🚧work🚧
