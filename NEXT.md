@@ -17,6 +17,7 @@
 ## Új Hatás-rendszerre adaptálás
 
 - [Kétkezes harc szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_04_ketkezes_harc_szabalyai.md)
+  - ezt nem érinti, nem változik semmi
 - [Kétkezes harc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezes_harc.md)
   - alapeset:
     - régi: KÉ, TÉ, VÉ: -10
