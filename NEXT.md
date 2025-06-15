@@ -14,15 +14,6 @@
 <br />
 
 ---
-## Új Hatás-rendszerre adaptálás
-
-- [Páros, kétkezes hajítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_taktikak.md#p%C3%A1ros-k%C3%A9tkezes-haj%C3%ADt%C3%A1s)
-  - alapból: `CÉ` dobásra `Hátrány-1` (mindkét dobásra)
-  - Kétkezességnél: csak az egyikre van `Hátrány-1`
-
-<br />
-
----
 ### Hatások/Státuszok
 
 [Több fejezetet](TODO.hatasok.statuszok#al%C3%A1bbiakat-adapt%C3%A1lni-a-st%C3%A1tuszokhoz) még adaptálni kell.
