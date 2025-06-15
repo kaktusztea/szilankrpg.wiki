@@ -7,6 +7,13 @@
 <br />
 
 ---
+## Ingame segédlet frissítése
+
+[bővebben](TODO.karakteralkotas.manual#seg%C3%A9dlet-harci-helyzetek)
+
+<br />
+
+---
 ## Új Hatás-rendszerre adaptálás
 
 - [Kétkezes harc szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_04_ketkezes_harc_szabalyai.md)
