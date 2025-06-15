@@ -5,6 +5,14 @@
 # WORK 🚧
 
 ---
+## Segédlet: Harci helyzetek
+
+🚧work🚧
+
+A táblázat frissítése az új [doksi táblázat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) szerint (Státusz/Hatás).
+
+
+---
 ## Step-by-step leírás
 
 🚧work🚧
