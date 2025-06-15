@@ -5,15 +5,6 @@
 # WORK 🚧
 
 ---
-## Harcos elme
-
-🚧work🚧
-
-A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
-
-<br />
-
----
 ## Lövés reflexből
 
 🚧work🚧
@@ -63,6 +54,15 @@ Adjon `Előny+1`, `Előny+2` bónuszt harci dologkra és `Hátrány-1`, `Hátrá
 ```
 
 Extra: Minden foka `+1`-et adjon az `S4`-es sebesülés kategóriába kerüléskor dobandó **Fájdalomtűrés** próbára (?)
+
+<br />
+
+---
+## Harcos elme
+
+📍AGÓRA📍
+
+A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
 
 <br />
 

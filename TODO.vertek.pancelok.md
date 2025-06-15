@@ -18,6 +18,8 @@ az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehe
 ---
 ### Vért nevek, data files
 
+🚧work🚧
+
 Ha véglegesek a vért nevek, a data állományokban is átvezetni
 - data/konstansok.yaml
 - data/skeletons/vertezet.yaml

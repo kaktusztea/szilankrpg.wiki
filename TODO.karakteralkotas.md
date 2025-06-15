@@ -16,14 +16,9 @@ Beírni, ha kész.
 <br />
 
 ---
-## Asztrális mágiaellenállás említése Tulajdonságokban
-
-Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
-
-<br />
-
----
 ## Érzékenység tulajdonság mihez kell
+
+🚧work🚧
 
 - Intuíció
 - fizikai érzékek
@@ -36,6 +31,19 @@ Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
 - speciális mágikus irányzatok - asztrálmágia, szellemtan, káosziskolák
 
 <br />
+
+---
+---
+# MÁGIA✨
+
+## Asztrális mágiaellenállás említése Tulajdonságokban
+
+✨mágia✨
+
+Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
+
+<br />
+
 
 ---
 ---

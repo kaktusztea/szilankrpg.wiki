@@ -22,7 +22,7 @@ Vannak köztük hiányosak.
 <br />
 
 ---
-## Potenciális új ötletek
+## Potenciális új Karma-Háttér ötletek
 
 Ezeket átnézni.
 
@@ -35,7 +35,7 @@ Ezeket átnézni.
 
 Nagyhatalmú emberek mellett érzed jól magad. Állandó késztetést érzel a seggnyalásra.
 
-A "nagy emberek" Befolyásolás képzettségpróbájuk ellen Hátrány-1-ed van.
+A "nagy emberek" Befolyásolás képzettségpróbájuk ellen `Hátrány-1` büntetésed van.
 
 ### 🟡 Bölcs Tanító
 

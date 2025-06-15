@@ -16,6 +16,13 @@
 <br />
 
 ---
+### Hatások/Státuszok
+
+[Több fejezetet](TODO.hatasok.statuszok#al%C3%A1bbiakat-adapt%C3%A1lni-a-st%C3%A1tuszokhoz) még adaptálni kell.
+
+<br />
+
+---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
 A közöttük levő különbséget kidolgozni
