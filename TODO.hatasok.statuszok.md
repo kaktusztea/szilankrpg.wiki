@@ -6,6 +6,8 @@
 
 ## Alábbiakat adaptálni a Státuszokhoz
 
+🚧work🚧
+
 ### 151_meregkeveres_szabalyai.md
 - méreg készítsében a hatásokat adaptálni a Státuszokhoz
 - kifejtett hatásokat adaptálni a Státuszokhoz

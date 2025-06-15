@@ -1,6 +1,9 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
+
+🚧work🚧
+
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött
 - Pajzs KÉ, TÉ beirni
 - Felszerelés keret túllépés MGT számítás
@@ -28,6 +31,7 @@
 
 ---
 ### Good to Have
+
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
