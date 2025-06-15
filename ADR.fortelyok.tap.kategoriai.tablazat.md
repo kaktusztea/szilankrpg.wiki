@@ -190,8 +190,8 @@ Szabályok
 | [Lovas íjászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md) |  `2`   |         |         |  `1f`   |  `2f`   |         |
 
 
-| Távolsági harci fortélyok                                                                                        | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
-| ---------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| Távolsági harci fortélyok                                                                                             | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
+| --------------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
 | [Gyors lövés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_loves.md)               |  `1`   |         |         |         |  `1f`   |         |
 | [Gyors újratöltés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_ujratoltes.md)     |  `1`   |         |         |  `1f`   |         |         |
 | [Képzett célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md)         |  `1`   |         |         |         |  `1f`   |         |

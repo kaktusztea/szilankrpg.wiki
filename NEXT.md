@@ -9,9 +9,8 @@
 ---
 ## Új Hatás-rendszerre adaptálás
 
-- Hátralevő adaptálandó harci fortélyok
-  - Belharc
-  - Kétkezes harc
+- [Kétkezes harc szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_04_ketkezes_harc_szabalyai.md)
+- [Kétkezes harc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezes_harc.md)
 - [Páros, kétkezes hajítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_taktikak.md#p%C3%A1ros-k%C3%A9tkezes-haj%C3%ADt%C3%A1s)
 
 <br />
