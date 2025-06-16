@@ -7,6 +7,13 @@
 <br />
 
 ---
+## Új wiki oldal: "Review"
+
+Utólag egyeztetni Agórán. Vagy menjen a MONITOR alá...?
+
+<br />
+
+---
 ### Hatások/Státuszok
 
 - `Előny+1,2` és `Hátrány-1,2` eloszlásfüggvény `k6`, `k10`, `k20` dobásokra.
@@ -14,13 +21,6 @@
 -  Előnyös/Hátrányos helyzetek is Harci helyzetek (Státuszok)!
   - Nagykocka `VÉ` csökkentés / Kiskocka `VÉ` csökkentés - ezek Hatások
   - Beilleszteni rájuk a hivatkozást az Előnyös/Hátrányos helyzet szekcióba és a Harci helyzetek fejezetbe, táblázatba is
-
-<br />
-
----
-## Új wiki oldal: "Review"
-
-Utólag egyeztetni Agórán. Vagy menjen a MONITOR alá...?
 
 <br />
 
