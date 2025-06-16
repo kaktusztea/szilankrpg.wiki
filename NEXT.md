@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Ingame segédlet frissítése
-
-[bővebben](TODO.karakteralkotas.manual#seg%C3%A9dlet-harci-helyzetek)
-
-<br />
-
----
 ### Hatások/Státuszok
 
 - `Előny+1,2` és `Hátrány-1,2` eloszlásfüggvény `k6`, `k10`, `k20` dobásokra.
