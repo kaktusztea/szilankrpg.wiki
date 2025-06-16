@@ -20,7 +20,7 @@
 - [Több fejezetet](TODO.hatasok.statuszok#al%C3%A1bbiakat-adapt%C3%A1lni-a-st%C3%A1tuszokhoz) még adaptálni kell.
 -  Előnyös/Hátrányos helyzetek is Harci helyzetek (Státuszok)!
   - Nagykocka `VÉ` csökkentés / Kiskocka `VÉ` csökkentés - ezek Hatások
-  - beilleszteni rájuk a hivatkozást az Előnyös/Hátrányos helyzet szekcióba és a Harci helyzetek fejezetbe, táblázatba is
+  - Beilleszteni rájuk a hivatkozást az Előnyös/Hátrányos helyzet szekcióba és a Harci helyzetek fejezetbe, táblázatba is
 
 <br />
 
