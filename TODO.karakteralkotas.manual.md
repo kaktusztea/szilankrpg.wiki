@@ -14,6 +14,15 @@ A táblázat frissítése az új [doksi táblázat](https://github.com/kaktuszte
 <br />
 
 ---
+## Karakteralkotás menete (ajánlott)
+
+- `1.` Szabad Fortélyok meghatározása - KM számára odaadni
+- `2.` Szekunder KP elköltése - KM számára odaadni 2.
+- `3.` Sima KP ráköltése (lehet szekunderre is költeni!!) - KM számára odaadni 3.
+
+<br />
+
+---
 ## Step-by-step leírás
 
 🚧work🚧
