@@ -16,9 +16,15 @@ A táblázat frissítése az új [doksi táblázat](https://github.com/kaktuszte
 ---
 ## Karakteralkotás menete (ajánlott)
 
-- `1.` Szabad Fortélyok meghatározása - KM számára odaadni
-- `2.` Szekunder KP elköltése - KM számára odaadni 2.
-- `3.` Sima KP ráköltése (lehet szekunderre is költeni!!) - KM számára odaadni 3.
+Mindegyik lépés után odaadni az eredményt a KM számára külön!
+
+Ezzel a sorrenddel és módszerrel kieszközölhetjük, hogy a játékosok ne üres gyilkológépeket alkossanak.
+
+- `1.` Karakter előtörténete
+- `2.` Karakter jelleme, személyisége, 
+- `3.` Szabad Fortélyok meghatározása
+- `4.` Szekunder KP elköltése
+- `5.` Sima KP ráköltése (lehet szekunderre is költeni!!)
 
 <br />
 
