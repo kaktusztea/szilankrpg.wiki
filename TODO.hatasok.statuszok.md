@@ -17,16 +17,16 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 
 🚧work🚧
 
-### 151_meregkeveres_szabalyai.md
-- méreg készítsében a hatásokat adaptálni a Státuszokhoz
-- kifejtett hatásokat adaptálni a Státuszokhoz
-
 ### 066_04_manover_vegbevitele.md
 
 - Módosító körülmények | `[-5;+5]` KM által megadott `+/-` érték. Körülmény függő könnyítés / nehezítés. Például "bódulat" esetén.                     
 
 ###  kepzettsegek.primer.altalanos/fajdalomtures.md
 - Bódult állapot (áfiumok, kábítószerek hatására):  `[-3; -15]`
+
+### 151_meregkeveres_szabalyai.md
+- méreg készítsében a hatásokat adaptálni a Státuszokhoz
+- kifejtett hatásokat adaptálni a Státuszokhoz
 
 ### kepzettsegek.szekunder/etikett.md
 - Bódult, részeg állapotban: `[-1; -6]`
