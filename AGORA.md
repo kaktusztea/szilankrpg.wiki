@@ -8,6 +8,11 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 Ide kell beírni: [ADR: FP](https://github.com/kaktusztea/szilankrpg/wiki/ADR.FP) - [Éles doksi anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) (inputnak)
 
 ---
+## → [MONITOR](MONITOR)
+
+Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki szerint jó megoldás -e.
+
+---
 ## → [Fegyverek, pajzsok](TODO.fegyverek.pajzsok#ag%C3%B3ra)
 
 ## → [Fortélyok](TODO.fortelyok#ag%C3%B3ra)

@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Új wiki oldal: "Review"
-
-Utólag egyeztetni Agórán. Vagy menjen a MONITOR alá...?
-
-<br />
-
----
 ## Hatások/Státuszok
 
 - `Előny+1,2` és `Hátrány-1,2` eloszlásfüggvény `k6`, `k10`, `k20` dobásokra.
@@ -32,6 +25,14 @@ A közöttük levő különbséget kidolgozni
 sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
+
+<br />
+
+
+---
+## MONITOR update
+
+Amit egyedül csináltam, azokról bejegyzés, hogy Agórán leellenőrizzük.
 
 <br />
 
