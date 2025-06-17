@@ -17,10 +17,6 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 
 🚧work🚧
 
-### 066_04_manover_vegbevitele.md
-
-- Módosító körülmények | `[-5;+5]` KM által megadott `+/-` érték. Körülmény függő könnyítés / nehezítés. Például "bódulat" esetén.                     
-
 ###  kepzettsegek.primer.altalanos/fajdalomtures.md
 - Bódult állapot (áfiumok, kábítószerek hatására):  `[-3; -15]`
 
