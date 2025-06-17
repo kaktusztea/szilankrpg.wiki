@@ -17,10 +17,6 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 
 🚧work🚧
 
-### 151_meregkeveres_szabalyai.md
-- méreg készítsében a hatásokat adaptálni a Státuszokhoz
-- kifejtett hatásokat adaptálni a Státuszokhoz
-
 ### kepzettsegek.szekunder/etikett.md
 - Bódult, részeg állapotban: `[-1; -6]`
 
