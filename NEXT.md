@@ -9,7 +9,6 @@
 ---
 ## Hatások/Státuszok
 
-- `Előny+1,2` és `Hátrány-1,2` eloszlásfüggvény `k6`, `k10`, `k20` dobásokra.
 - [Több fejezetet](TODO.hatasok.statuszok#al%C3%A1bbiakat-adapt%C3%A1lni-a-st%C3%A1tuszokhoz) még adaptálni kell.
 -  [Előnyös/Hátrányos helyzetű fél](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_elonyos_hatranyos_helyzetu_fel.md)
    - ezek is Harci helyzetek (Státuszok)!
