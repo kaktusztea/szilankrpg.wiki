@@ -17,9 +17,6 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 
 🚧work🚧
 
-###  kepzettsegek.primer.altalanos/fajdalomtures.md
-- Bódult állapot (áfiumok, kábítószerek hatására):  `[-3; -15]`
-
 ### 151_meregkeveres_szabalyai.md
 - méreg készítsében a hatásokat adaptálni a Státuszokhoz
 - kifejtett hatásokat adaptálni a Státuszokhoz
