@@ -9,7 +9,6 @@
 ---
 ## Hatások/Státuszok
 
-- [Több fejezetet](TODO.hatasok.statuszok#al%C3%A1bbiakat-adapt%C3%A1lni-a-st%C3%A1tuszokhoz) még adaptálni kell.
 -  [Előnyös/Hátrányos helyzetű fél](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_elonyos_hatranyos_helyzetu_fel.md)
    - ezek is Harci helyzetek (Státuszok)!
    - [Nagykocka/Kiskocka](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_02_kiskocka_nagykocka.md), Nagykocka `VÉ` csökkentés / Kiskocka `VÉ` csökkentés - ezek Hatások
