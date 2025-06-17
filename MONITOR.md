@@ -30,7 +30,7 @@ Figyelni, hogy az aktuális modell jól működik -e.
 ---
 ## Csoportos képzettségpróba
 
-[MODELL-B](ADR.csoportos.kepzettsegproba#modell-b-): 2 fokú **vezető** fortélyok: +2/fok bónusz.
+[MODELL-A](ADR.csoportos.kepzettsegproba#modell-a-): 2 fokú **vezető** fortélyok: +2/fok bónusz.
 
 Jó ez a modell?
 
