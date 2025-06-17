@@ -7,12 +7,11 @@
 <br />
 
 ---
-## Hatások/Státuszok
+## Státusz, Hatás, Kiskocka/Nagykocka VÉ csökk - egybevonni valahogy
 
--  [Előnyös/Hátrányos helyzetű fél](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_elonyos_hatranyos_helyzetu_fel.md)
-   - ezek is Harci helyzetek (Státuszok)!
-   - [Nagykocka/Kiskocka](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_02_kiskocka_nagykocka.md), Nagykocka `VÉ` csökkentés / Kiskocka `VÉ` csökkentés - ezek Hatások
-   - Beilleszteni rájuk a hivatkozást az Előnyös/Hátrányos helyzet szekcióba és a Harci helyzetek fejezetbe, táblázatba is
+- 063_01_elonyos_hatranyos_helyzetu_fel
+- 063_03_vedo_ertek_csokkentese.md
+- 064_02_04_vedo_ertek_csokkentese
 
 <br />
 
