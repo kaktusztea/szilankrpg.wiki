@@ -17,9 +17,6 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 
 🚧work🚧
 
-### kepzettsegek.szekunder/etikett.md
-- Bódult, részeg állapotban: `[-1; -6]`
-
 ### magia.papi.varazslatok/sebgyogyitas.md
 - **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
 - **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
