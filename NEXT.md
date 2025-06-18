@@ -26,6 +26,7 @@ A közöttük levő különbséget kidolgozni.
 sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
+- ötlet: átlaguk számítson és ahhoz jön az alakzatharcos bónusz
 
 <br />
 
