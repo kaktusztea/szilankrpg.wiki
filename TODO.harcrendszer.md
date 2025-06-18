@@ -24,17 +24,6 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 <br />
 
 ---
-## Megterheltség, kimerültség
-
-🚧work🚧
-
-- Kidolgozni
-- "Tartós Kimerültség" tartós `VÉ` csökkenést okozhasson esetleg
-- Nem regenerálódó `FP`
-
-<br />
-
----
 ## S4 kategóriás fájdalomtűrés - Harci láz ad bónuszt?
 
 🚧work🚧
