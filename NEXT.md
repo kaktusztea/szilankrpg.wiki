@@ -30,7 +30,7 @@ sima harcmodor + (lég)lovas harcmodor együtt
 ---
 ## MONITOR update
 
-Amit egyedül csináltam, azokról bejegyzés, hogy Agórán leellenőrizzük.
+Összegyűjteni, hogy mi az, amit egyedül csináltam és azokról bejegyzést készíteni, hogy Agórán leellenőrizzük.
 
 <br />
 
