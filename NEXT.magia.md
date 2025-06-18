@@ -60,14 +60,14 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 ## Mágia alapszabályok újraírása
 
 Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról. Leginkább az első pár bekezdés, a többi egész jó.
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/092_magia_alapszabalyok.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/102_magia_alapszabalyok.md
 
 Mágia alrendszerekkel összefésülni:
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/004_alrendszerek.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/005_alrendszerek.md
 
 Módszerek megnyitnak lehetőségeket összhangokra:
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/095_varazslas_modszerek.md
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/096_magikus_komponensek_osszhangok.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/105_varazslas_modszerek.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_komponensek_osszhangok.md
 
 Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolatáról.
 

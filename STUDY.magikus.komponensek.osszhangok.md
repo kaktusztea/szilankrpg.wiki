@@ -65,6 +65,7 @@ Komponenses részek a Metamágiában: [link](https://github.com/kaktusztea/szila
 
 ---
 ### Hatás szerint
+
 - könnyít (bónusz)
 - követelmény (e nélkül nem megy)
 
@@ -72,6 +73,7 @@ TODO: hogy jelenítsük meg az adatlapon?
 
 ---
 ### Adatmező
+
 Minden varázslatnál lenne ilyen adatmező. Példa:
 ```
 - Komponens/Összhang {bónusz/követelmény}: "együttállás: túlvilági lény jelenléte"
@@ -80,6 +82,7 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 
 ---
 ### Fizikai-természetes kategóriához
+
 Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szintezést
 - tábori felszerelés
 - saját labor
