@@ -18,7 +18,10 @@
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
-A közöttük levő különbséget kidolgozni
+A közöttük levő különbséget kidolgozni.
+
+- [Harc lóhátról](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_00_harc_hatasrol.md)
+- [Lovas harc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/lovas_harc.md)
 
 sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
