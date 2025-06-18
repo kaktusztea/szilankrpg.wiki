@@ -94,7 +94,7 @@ Ua. minden, mint a JK view.
 ## table: character
 id: int
 name: string
-type: 1(jk), 2(nj)
+type: 1(jk), 2(njk)
 fegyverek: list
 [
  {'id': int,    (fk: fegyverek)
