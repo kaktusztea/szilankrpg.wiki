@@ -294,6 +294,4 @@ Harcművész Aura képessége: a mágikus fegyver mágikus-sebzését le lehet f
 
 ### Manőver unlock
 
-https://github.com/kaktusztea/szilankrpg/wiki/TODO.ISSUE.harcrendszer#harci-fort%C3%A9lyok-man%C5%91ver-unlock
-
 CSAK harcművészek a Slan Tradíció által.
