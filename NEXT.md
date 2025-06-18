@@ -9,9 +9,9 @@
 ---
 ## Státusz, Hatás, Kiskocka/Nagykocka VÉ csökk - egybevonni valahogy
 
-- 063_01_elonyos_hatranyos_helyzetu_fel
-- 063_03_vedo_ertek_csokkentese.md
-- 064_02_04_vedo_ertek_csokkentese
+- [063_01_elonyos_hatranyos_helyzetu_fel.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_elonyos_hatranyos_helyzetu_fel.md)
+- [063_03_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_03_vedo_ertek_csokkentese.md)
+- [064_02_04_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_04_vedo_ertek_csokkentese.md)
 
 <br />
 
