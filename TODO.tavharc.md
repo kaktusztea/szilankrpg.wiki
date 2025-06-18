@@ -37,15 +37,6 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 <br />
 
 ---
-## Elvétett lövés
-
-🚧work🚧
-
-Eltalálhat mást! Tömeg % dobás. Legyen?
-
-<br />
-
----
 ## Nyílpuskák
 
 🚧work🚧
@@ -76,6 +67,15 @@ Eltalálhat mást! Tömeg % dobás. Legyen?
 ---
 ---
 # AGÓRA📍
+
+---
+## Elvétett lövés
+
+📍AGÓRA📍
+
+Eltalálhat mást! Tömeg % dobás. Legyen?
+
+<br />
 
 ---
 ## Lövészet, Hajítás kaland tapasztalatok
