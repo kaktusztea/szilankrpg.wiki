@@ -16,16 +16,6 @@ Kidolgozás után írni ellenpróbás szituációkat.
 <br />
 
 ---
-## [Esés magasból](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/eses_magasbol.md)
-
-🚧work🚧
-
-- Ha megdobja, akkor `0` sérülés
-- Ha nem, akkor mennyi sérülés?
-
-<br />
-
----
 ---
 # AGÓRA📍
 
