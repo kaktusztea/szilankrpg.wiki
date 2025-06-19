@@ -32,7 +32,7 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 
 
 ---
-## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
+## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) (Státuszok)
 
 - [Beszorított helyzet](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#beszor%C3%ADtott-helyzet) adaptálása: jó így, vagy `Hátrány-1,2` TÉ dobásra?
 - [Láthatatlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#l%C3%A1thatatlanul): [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md) fortély hatása mi legyen?
