@@ -47,21 +47,27 @@ Adjon `Előny+1`, `Előny+2` bónuszt harci dologkra és `Hátrány-1`, `Hátrá
 
 ```
 1.fok
-- még csak ME
-- Tulajdonság előnyök
+- Támadó taktika: Max TÉ
+- ME dobásra: Előny+1
+- Előny+1: S4 Fájdalomtűrés próbára
+- Rohamból csak az Öngyilkos taktikát használhatja
 
 2.fok
-- támadás, sebzés: Előny+1
-- VÉ: Hátrány-1
-- ME dobásra: Előny+1
+- Támadás, Sebzés: Előny+1
+- Támadó taktika és Öngyilkos Roham TÉ felső limit: +5 (kötelező a max)
+- Rohamból csak az Öngyilkos taktikát használhatja
+- Előny+2: S4 Fájdalomtűrés próbára
+- ME dobásra: Előny+2
 
 3.fok
-- támadás, sebzés: Előny+2
-- VÉ: Hátrány-2
+- Támadó taktika: Max TÉ
+- Támadás, Sebzés: Előny+2
+- Támadó taktika és Öngyilkos Roham TÉ felső limit: +10 (kötelező a max)
+- Rohamból csak az Öngyilkos taktikát használhatja
+- Automatikus siker: S4 Fájdalomtűrés próbára
 - ME dobásra: Előny+2
+- Csak 0 ÉP esetén hagyja abba a támadást
 ```
-
-Extra: Minden foka `+1`-et adjon az `S4`-es sebesülés kategóriába kerüléskor dobandó **Fájdalomtűrés** próbára (?)
 
 <br />
 
