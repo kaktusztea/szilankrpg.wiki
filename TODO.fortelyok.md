@@ -88,6 +88,10 @@ A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától f�
 ### Hangolás
 - **Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
 
+### Harci fortélyok
+
+Követelményeiket újra meghatározni ennek megfelelően. Táp kategóriák belövése és hozzájuk igazítani a követelményeket.
+
 <br />
 
 ---
@@ -96,6 +100,8 @@ A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától f�
 📍AGÓRA📍
 
 Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
+
+De pl. alabárddal már ne? Azt nagyon nehéz.
 
 <br />
 
@@ -114,7 +120,7 @@ Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű p
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
+## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc) STUDY
 
 Maradék hiányzó részeket kidolgozni.
 
@@ -140,16 +146,6 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 
 <br />
 
----
-## Harci fortélyok (is) "beárazása" táp-kategóriák szerint
-
-📍AGÓRA📍
-
-A követelményeiket újra meghatározni ennek megfelelően.
-
-Táp kategóriák belövése és hozzájuk igazítani a követelményeket!!
-
-<br />
 
 ---
 ## Mágikus fortélyok

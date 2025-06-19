@@ -65,14 +65,28 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 # AGÓRA📍
 
 ---
-## TÉ levonás támadásonként helyett Hátrány-x
+## TÉ levonás támadásonként reform
 
 📍AGÓRA📍
 
+
+### MODELL-B (ÚJ)
+
+Álljon meg `-20`-nál.
+
+- `2.támadás`: `TÉ:-10`
+- `3.támadás`: `TÉ:-20`
+- `4.támadás`: `TÉ:-20`
+- `5.támadás`: `TÉ:-20`
+
+### MODELL-A
+
 [Aktuális módszer leírása](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_06_tamadasok_szama_fegyverrel.md#t%C3%A9-levon%C3%A1s-t%C3%A1mad%C3%A1sonk%C3%A9nt)
 
-Alternatív javaslat (nagyon lassít!)
-"`TÉ:-10` levonás minden újabb támadásnál" módszer helyett:
+### MODELL-X (csak ötlet volt, de ne legyen)
+
+Sajnos nagyon lassít!
+
 - `2.támadás`: `Hátrány-1` TÉ dobásra
 - `3.támadás`: `Hátrány-2` TÉ dobásra
 - `4.támadás`: `Hátrány-2` TÉ dobásra → Lehet, hogy elég itt meghúzni a határt és innen már minden plusz támadás `Hátrány-2`-vel menjen
@@ -86,19 +100,10 @@ Alternatív javaslat (nagyon lassít!)
 
 📍AGÓRA📍
 
-- Félhomályban harci helyzet
-  - Hatás: [Vakság - részleges](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-vaks%C3%A1g---r%C3%A9szleges)?
-  - `Vakharc - 1.fok` nulláza a `Hátrány-1` büntit
-- Új: "Sötétben" Státusz
-  - (1) Szürkületben
-    - Hatás: Vakság - részleges
-  - (2) Éjsötétben
-    - Hatás: Vakság - teljes
-- [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-vaks%C3%A1g---r%C3%A9szleges) Hatások
-  - részleges
-  - teljes
-  - esetleg legyen 3 fokú? A másik két érzék csak 2 fokú. Bár ez a legfontosabb.
-- [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md) fortély: átdolgozni az új "Vakság" Hatás rendszerre
+Minden átdolgozva a Hatás rendszerre.
+
+- [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md) fortély `1.foka`: ⭕TODO⭕ mit adjon?
+- Láthatatlanul: átdolgozni ezt is a "Vakság" Hatásra
 
 <br />
 
@@ -139,6 +144,8 @@ Alternatív javaslat (nagyon lassít!)
 
 ---
 ## Lovasharc
+
+📍AGÓRA📍
 
 [Hátralevő elemek: lásd STUDY](STUDY.lovasharc)
 

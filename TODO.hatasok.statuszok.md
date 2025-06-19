@@ -32,23 +32,23 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 
 ##  Hiányos Státuszokat kidolgozni
 
-[|Éles anyag: Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md)
+[Éles anyag: Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md)
 
 <br />
 
 ---
 ## [Harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
-- Beszorított helyzet adaptálása
-  - Jó így, vagy `Hátrány-1,2` TÉ dobásra?
-- Belharci szituáció adaptálása az új Hatás modellhez
-  -pl. "Amennyiben a belharcban levő harcost egy harmadik (vele nem belharcban levő) fél támadja, akkor a belharcos felé a "Helyhez kötve" helyzet `VÉ` büntetéseit szenvedi el, visszatámadni pedig nem tud, hiszen össze van akaszkodva másik ellenfelével."
-- Segédlet pdf alatt frissíteni a Harci helyzetek táblázatot
+Beszorított helyzet adaptálása: jó így, vagy `Hátrány-1,2` TÉ dobásra?
 
 <br />
 
 ---
 ## Rosszullét (új Státusz)
+
+Ne olvasszuk be a [Fizikai (1) Fáradság](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-1-f%C3%A1radts%C3%A1g) és a [Fizikai (2) Kimerültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-2-kimer%C3%BClts%C3%A9g) alá?
+
+VAGY legyen új:
 
   - `(1)` `Hátrány-1` TÉ dobásra
   - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik

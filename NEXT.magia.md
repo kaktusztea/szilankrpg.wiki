@@ -4,6 +4,23 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
+
+---
+## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
+
+Mágikus karmák: összevonni a Komponensek/Összhangokkal??
+
+Jelenleg csomó különböző work doksiban vannak - egységesíteni
+
+ Mágikus Státuszok - Összehangokkal hogy kapcsolódjon?
+- varázsló jellemzői
+  - lelkiállapot
+  - szimpatikus viszont a célponttal
+- környezet
+
+<br />
+
+---
 ## Aura
 
 - 094 oldal:
@@ -70,13 +87,6 @@ Módszerek megnyitnak lehetőségeket összhangokra:
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_komponensek_osszhangok.md
 
 Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolatáról.
-
-<br />
-
----
-## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
-
-Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 
 <br />
 
