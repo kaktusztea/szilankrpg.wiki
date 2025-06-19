@@ -71,7 +71,7 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 
 [Aktuális módszer leírása](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_06_tamadasok_szama_fegyverrel.md#t%C3%A9-levon%C3%A1s-t%C3%A1mad%C3%A1sonk%C3%A9nt)
 
-Alternatív javaslat:
+Alternatív javaslat (nagyon lassít!)
 "`TÉ:-10` levonás minden újabb támadásnál" módszer helyett:
 - `2.támadás`: `Hátrány-1` TÉ dobásra
 - `3.támadás`: `Hátrány-2` TÉ dobásra
