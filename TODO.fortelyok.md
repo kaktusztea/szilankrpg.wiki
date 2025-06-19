@@ -30,6 +30,8 @@ Pl.  Szablya; Közelharc, stb
 ---
 ## [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md)
 
+📍AGÓRA📍
+
 Mit adjon az `1.fok`?
 
 A `2.fok` és `3.fok` jó így szerintem.
@@ -64,11 +66,11 @@ Extra: Minden foka `+1`-et adjon az `S4`-es sebesülés kategóriába kerülésk
 <br />
 
 ---
-## Harcos elme
+## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md)
 
 📍AGÓRA📍
 
-A 4. fokon: körönként **Összpontosítás** próba (ellenfelek számától függ a célszám).
+A 4. fokon: körönként [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba (ellenfelek számától függ a célszám).
 
 <br />
 
