@@ -27,6 +27,12 @@ Pl.  Szablya; Közelharc, stb
 ---
 # AGÓRA📍
 
+---
+## [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md)
+
+Mit adjon az `1.fok`?
+
+A `2.fok` és `3.fok` jó így szerintem.
 
 ---
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
