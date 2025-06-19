@@ -55,7 +55,7 @@ Nagy (0-nál nagyobb pengeméretű) fegyverrel Belharcban
 - [Félelem (3) Bénító félelem](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-f%C3%A9lelem-3-b%C3%A9n%C3%ADt%C3%B3-f%C3%A9lelem)
 - [Fizikai (2) Kimerültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-2-kimer%C3%BClts%C3%A9g)
 - Rosszullét (új)
-  - Ne olvasszuk be a [Fizikai (1) Fáradság](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-1-f%C3%A1radts%C3%A1g) és a [Fizikai (2) Kimerültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-2-kimer%C3%BClts%C3%A9g) alá?
+  - Ne olvasszuk inkább be a [Fizikai (1) Fáradság](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-1-f%C3%A1radts%C3%A1g) és a [Fizikai (2) Kimerültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-2-kimer%C3%BClts%C3%A9g) alá?
   - VAGY legyen külön?
     - `(1)` `Hátrány-1` TÉ dobásra
     - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik
