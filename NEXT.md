@@ -16,6 +16,26 @@ Rosszullét (új) - kész, beirni
 <br />
 
 ---
+
+## Láthatatlanul és Vakharc
+
+[Vakharc](fortelyok.harci/vakharc.md) hatása Védő oldalán:
+- `1.fok`:megszűntet 1 Hátrány védő TÉ-re
+- `2.fok`: megszűntet 1 Előnyt a támadó TÉ-re, 1 Hátrány védő TÉ-re
+- `3.fok`: nullázza a Támadó előnyét és a Védő Hátrányát
+
+Beirni a Vakharchoz is.
+
+<br />
+
+---
+## Új Hatások
+- Egészség kategória `S1`: a teljes kategória feltöltődik új `FP`-kel ⭕TODO: ebből legyen Hatás?⭕
+- Sebzés csökkentett: `k20+0` + Erőbónusz (megmarad)
+
+<br />
+
+---
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Kész, beírni.
@@ -43,6 +63,13 @@ Kész, beírni.
 - ME dobásra: Előny+2
 - Csak 0 ÉP esetén hagyja abba a támadást
 ```
+
+<br />
+
+---
+## Beszoritott helyzet
+- 2 alabárdos: nem kiolt, mindkettő szar.
+- KM dönt, hogyan. Pl. Sikátorban lándzsával 1 iranyban Előny+2 TÉ
 
 <br />
 
