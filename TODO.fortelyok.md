@@ -28,48 +28,6 @@ Pl.  Szablya; Közelharc, stb
 # AGÓRA📍
 
 ---
-## [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md)
-
-📍AGÓRA📍
-
-Mit adjon az `1.fok`?
-
-A `2.fok` és `3.fok` jó így szerintem.
-
----
-## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
-
-📍AGÓRA📍
-
-Kész, beírni.
-
-```
-1.fok
-- Támadó taktika: Max TÉ
-- ME dobásra: Előny+1
-- Előny+1: S4 Fájdalomtűrés próbára
-- Rohamból csak az Öngyilkos taktikát használhatja
-
-2.fok
-- Támadás, Sebzés: Előny+1
-- Támadó taktika és Öngyilkos Roham TÉ felső limit: +5 (kötelező a max)
-- Rohamból csak az Öngyilkos taktikát használhatja
-- Előny+2: S4 Fájdalomtűrés próbára
-- ME dobásra: Előny+2
-
-3.fok
-- Támadó taktika: Max TÉ
-- Támadás, Sebzés: Előny+2
-- Támadó taktika és Öngyilkos Roham TÉ felső limit: +10 (kötelező a max)
-- Rohamból csak az Öngyilkos taktikát használhatja
-- Automatikus siker: S4 Fájdalomtűrés próbára
-- ME dobásra: Előny+2
-- Csak 0 ÉP esetén hagyja abba a támadást
-```
-
-<br />
-
----
 ## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md)
 
 📍AGÓRA📍
