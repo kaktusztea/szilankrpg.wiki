@@ -4,6 +4,8 @@
 
 # WORK 🚧
 
+<br />
+
 ---
 ## Alábbiakat adaptálni a Státuszokhoz
 
