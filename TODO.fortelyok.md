@@ -41,9 +41,7 @@ A `2.fok` és `3.fok` jó így szerintem.
 
 📍AGÓRA📍
 
-Átdolgozni a fokok hatásait a Status Alignments kidolgozása után.
-
-Adjon `Előny+1`, `Előny+2` bónuszt harci dologkra és `Hátrány-1`, `Hátrány-2` büntit amire kell.
+Kész, beírni.
 
 ```
 1.fok
