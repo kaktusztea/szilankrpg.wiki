@@ -9,9 +9,10 @@
 ---
 ## [Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md)
 
-Rosszullét (új) - kész, beirni
-- `(1)` `Hátrány-1` TÉ dobásra, Kezdeményezés - lassú
-- `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik,  Kezdeményezés - nagyon lassú
+- Rosszullét (új) - kész, beirni
+  - `(1)` `Hátrány-1` TÉ dobásra, Kezdeményezés - lassú
+  - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik,  Kezdeményezés - nagyon lassú
+- Státuszok tartalomjegyzék frissítése
 
 <br />
 
@@ -25,6 +26,15 @@ Rosszullét (új) - kész, beirni
 - `3.fok`: nullázza a Támadó előnyét és a Védő Hátrányát
 
 Beirni a Vakharchoz is.
+
+<br />
+
+---
+## Harci helyzetek táblázatban is frissiteni a változásokat
+- Sötét: összesnél
+- Levegőből támadás:
+  - VÉ csökk dupla táblázat
+  - Levegőből lehet fárasztó taktikát csinálni. Ez egy ritka akkumuláló eset.
 
 <br />
 
