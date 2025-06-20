@@ -7,16 +7,6 @@
 <br />
 
 ---
-## [Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md)
-
-- Rosszullét (új) - kész, beirni
-  - `(1)` `Hátrány-1` TÉ dobásra, Kezdeményezés - lassú
-  - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik,  Kezdeményezés - nagyon lassú
-- Státuszok tartalomjegyzék frissítése
-
-<br />
-
----
 
 ## Láthatatlanul és Vakharc
 
@@ -31,6 +21,7 @@ Beirni a Vakharchoz is.
 
 ---
 ## Harci helyzetek táblázatban is frissiteni a változásokat
+
 - Sötét: összesnél
 - Levegőből támadás:
   - VÉ csökk dupla táblázat
@@ -39,9 +30,9 @@ Beirni a Vakharchoz is.
 <br />
 
 ---
-## Új Hatások
-- Egészség kategória `S1`: a teljes kategória feltöltődik új `FP`-kel ⭕TODO: ebből legyen Hatás?⭕
-- Sebzés csökkentett: `k20+0` + Erőbónusz (megmarad)
+## Új Hatás
+
+Sebzés csökkentett: `k20+0` + Erőbónusz (megmarad)
 
 <br />
 
