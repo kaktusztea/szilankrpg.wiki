@@ -7,6 +7,15 @@
 <br />
 
 ---
+## [Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md)
+
+- Rosszullét (új) - kész, beirni
+  - `(1)` `Hátrány-1` TÉ dobásra, Kezdeményezés - lassú
+  - `(2)` `Hátrány-2` TÉ dobásra, `VÉ` veszteség duplázódik,  Kezdeményezés - nagyon lassú
+
+<br />
+
+---
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Kész, beírni.
