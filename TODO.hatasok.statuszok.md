@@ -32,13 +32,6 @@
 <br />
 
 ---
-## [Harci láz fortély](TODO.fortelyok#harci-l%C3%A1z)
-
-Hozzáigazítása új Hatás modellhez
-
-<br />
-
----
 ## Akciót használjon el
 
 ... egy hátrány elhárítása, pl. szemedből kitörlöd a vért?
