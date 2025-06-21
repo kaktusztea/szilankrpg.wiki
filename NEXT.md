@@ -7,6 +7,28 @@
 <br />
 
 ---
+## [Szituáció: Lopakodás/rejtőzés és észlelése](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopakodas_rejtozes_es_eszlelese.md)
+
+- Láthatatlanság hatása szituáció: lopakodás vs észlelés ellenpróbára: `Előny+2`?
+- Ellenpróbáknál 4 "szint" range van: `[Előny+2 ; Hátrány-2]`
+
+<br />
+
+---
+## **Pánik** Státusz
+
+Legyen?
+
+<br />
+
+---
+## Mágikus fegyverek is adhatnak Hatásokat
+
+Milyeneket?
+
+<br />
+
+---
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Speciális 3. fok. Nem lehet rá KP-t költeni.
