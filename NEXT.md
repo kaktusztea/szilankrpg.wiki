@@ -9,31 +9,8 @@
 ---
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
-Kész, beírni.
-
-```
-1.fok
-- Támadó taktika: Max TÉ
-- ME dobásra: Előny+1
-- Előny+1: S4 Fájdalomtűrés próbára
-- Rohamból csak az Öngyilkos taktikát használhatja
-
-2.fok
-- Támadás, Sebzés: Előny+1
-- Támadó taktika és Öngyilkos Roham TÉ felső limit: +5 (kötelező a max)
-- Rohamból csak az Öngyilkos taktikát használhatja
-- Előny+2: S4 Fájdalomtűrés próbára
-- ME dobásra: Előny+2
-
-3.fok
-- Támadó taktika: Max TÉ
-- Támadás, Sebzés: Előny+2
-- Támadó taktika és Öngyilkos Roham TÉ felső limit: +10 (kötelező a max)
-- Rohamból csak az Öngyilkos taktikát használhatja
-- Automatikus siker: S4 Fájdalomtűrés próbára
-- ME dobásra: Előny+2
-- Csak 0 ÉP esetén hagyja abba a támadást
-```
+Speciális 3. fok. Nem lehet rá KP-t költeni.
+Karakteralkotóban kezelni. Csak 2 legyen ott?
 
 <br />
 
@@ -46,7 +23,6 @@ Kész, beírni.
 - [064_02_04_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_04_vedo_ertek_csokkentese.md)
 
 <br />
-
 
 ---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) egyszerűsítések
