@@ -7,36 +7,6 @@
 <br />
 
 ---
-
-## Láthatatlanul és Vakharc
-
-[Vakharc](fortelyok.harci/vakharc.md) hatása Védő oldalán:
-- `1.fok`:megszűntet 1 Hátrány védő TÉ-re
-- `2.fok`: megszűntet 1 Előnyt a támadó TÉ-re, 1 Hátrány védő TÉ-re
-- `3.fok`: nullázza a Támadó előnyét és a Védő Hátrányát
-
-Beirni a Vakharchoz is.
-
-<br />
-
----
-## Harci helyzetek táblázatban is frissiteni a változásokat
-
-- Sötét: összesnél
-- Levegőből támadás:
-  - VÉ csökk dupla táblázat
-  - Levegőből lehet fárasztó taktikát csinálni. Ez egy ritka akkumuláló eset.
-
-<br />
-
----
-## Új Hatás
-
-Sebzés csökkentett: `k20+0` + Erőbónusz (megmarad)
-
-<br />
-
----
 ## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
 
 Kész, beírni.
@@ -64,13 +34,6 @@ Kész, beírni.
 - ME dobásra: Előny+2
 - Csak 0 ÉP esetén hagyja abba a támadást
 ```
-
-<br />
-
----
-## Beszoritott helyzet
-- 2 alabárdos: nem kiolt, mindkettő szar.
-- KM dönt, hogyan. Pl. Sikátorban lándzsával 1 iranyban Előny+2 TÉ
 
 <br />
 
