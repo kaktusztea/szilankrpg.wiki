@@ -7,28 +7,6 @@
 <br />
 
 ---
-## Érzékvesztés Hatás
-
-Nincs kidolgozva maga a hatás. "Érzék"??
-
-<br />
-
----
-## Mágikus fegyverek is adhatnak Hatásokat
-
-Milyeneket?
-
-<br />
-
----
-## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
-
-Speciális 3. fok. Nem lehet rá KP-t költeni.
-Karakteralkotóban kezelni. Csak 2 legyen ott?
-
-<br />
-
----
 ## Státusz, Hatás, Kiskocka/Nagykocka VÉ csökk - egybevonni valahogy
 
 - [063_01_elonyos_hatranyos_helyzetu_fel.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_elonyos_hatranyos_helyzetu_fel.md)
@@ -70,11 +48,18 @@ sima harcmodor + (lég)lovas harcmodor együtt
 
 <br />
 
+---
+## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
+
+Speciális 3. fok. Nem lehet rá KP-t költeni.
+Karakteralkotóban kezelni. Csak 2 legyen ott?
+
+<br />
 
 ---
-## MONITOR update
+## MONITOR oldal update
 
-Összegyűjteni, hogy mi az, amit egyedül csináltam és azokról bejegyzést készíteni, hogy Agórán leellenőrizzük.
+Összegyűjteni, hogy mi az, amit egyedül csináltam és azokról bejegyzést készíteni, hogy Agórán leellenőrizzük közösen, hogy jó -e úgy.
 
 <br />
 
