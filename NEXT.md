@@ -7,17 +7,9 @@
 <br />
 
 ---
-## [Szituáció: Lopakodás/rejtőzés és észlelése](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopakodas_rejtozes_es_eszlelese.md)
+## Érzékvesztés Hatás
 
-- Láthatatlanság hatása szituáció: lopakodás vs észlelés ellenpróbára: `Előny+2`?
-- Ellenpróbáknál 4 "szint" range van: `[Előny+2 ; Hátrány-2]`
-
-<br />
-
----
-## **Pánik** Státusz
-
-Legyen?
+Nincs kidolgozva maga a hatás. "Érzék"??
 
 <br />
 
