@@ -12,7 +12,7 @@
 Előnyös harci helyzetű fél, VÉ csökkentése, Harci helyzetek dedup
 
 - [063_03_elonyos_hatranyos_helyzetu_fel.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_03_elonyos_hatranyos_helyzetu_fel.md)
-- [064_02_04_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_04_vedo_ertek_csokkentese.md)
+- [064_02_03_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_03_vedo_ertek_csokkentese.md)
 - [065_01_harci_helyzetek.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
 
 <br />
