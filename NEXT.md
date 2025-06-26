@@ -7,18 +7,6 @@
 <br />
 
 ---
-## Fegyverméret, VÉ csökkentés
-
-- [064_02_03_vedo_ertek_csokkentese.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_03_vedo_ertek_csokkentese.md)
-  - átdolgozni, de úgy, hogy ugyanilyen áttekinthető legyen
-  - ⚜️Fegyverméret különbség kisebb `1 pengehossznál`
-  - ⚜️ Fegyverméret különbség legalább `1` pengehossz
-  - ⚜️ Fegyverméret különbség legalább `2 pengehossz` 
-- [064_01_harc_menete_osszefoglalas.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_01_harc_menete_osszefoglalas.md) → TÉ < VÉ  → VÉ csökkentés
-
-<br />
-
----
 ## [Harci kör hossza](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md)
 
 Nincs másodpercben meghatározva.
