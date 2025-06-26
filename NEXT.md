@@ -16,7 +16,10 @@ Nincs másodpercben meghatározva.
 ---
 ## Segédlet pdf frissítése
 
-Harci helyzetek táblázat.
+
+Előnyös/Hátrányos helyzet kiirtása az első oldal táblázatában.
+
+Adaptálni a Fegyverméret harci helyzetet és a VÉ csökkentés Hatásokat ide is.
 
 <br />
 
