@@ -14,16 +14,6 @@ Nincs másodpercben meghatározva.
 <br />
 
 ---
-## Segédlet pdf frissítése
-
-
-Előnyös/Hátrányos helyzet kiirtása az első oldal táblázatában.
-
-Adaptálni a Fegyverméret harci helyzetet és a VÉ csökkentés Hatásokat ide is.
-
-<br />
-
----
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) egyszerűsítések
 
 
