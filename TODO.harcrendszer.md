@@ -153,8 +153,8 @@ Sajnos nagyon lassít!
 
 [ADR: HM](https://github.com/kaktusztea/szilankrpg/wiki/ADR.HM)
 
-A `MODELL-E` verziót talán tesztelni.
+A `MODELL-E` verziót használjuk jelenleg. Tesztelni, hogy tényleg jó -e.
 
-Viszont amíg a Slant nem találjuk ki, addig jegeljük.
+Viszont amíg a Slant nem találjuk ki, addig jegeljük ezt a témát.
 
 <br />
