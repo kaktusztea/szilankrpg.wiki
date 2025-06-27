@@ -21,7 +21,7 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 ---
 ## HM számítása
 
-[ADR: HM](https://github.com/kaktusztea/szilankrpg/wiki/ADR.HM)
+[ADR: HM](ADR.HM)
 
 Figyelni, hogy az aktuális modell jól működik -e.
 

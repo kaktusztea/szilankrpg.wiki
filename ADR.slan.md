@@ -36,7 +36,7 @@ Két fő irány a jellemző
 - Harcművész/Kardművész - kardvívás és közelharc-ot is tanulnak általában, mást nem (??)
 
 `2.` Pszí irány: jógi/szerzetes irány
-- lásd [diszciplínák](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
+- lásd [diszciplínák](STUDY.slan#slan-diszcipl%C3%ADn%C3%A1k-list%C3%A1ja)
 - ezek mind a **Slan Tradíció** képzettség alá tartoznak
 - kell hozzá a **Pszi-használat** képzettség
 - `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél

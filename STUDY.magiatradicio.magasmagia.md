@@ -32,7 +32,7 @@ Miben térjenek el?
 - Külső síkok lényeinek idézése
   - Demonológia
   - Dzsinnek
-  - [Szeráfok, szerafisták](https://github.com/kaktusztea/szilankrpg/wiki/RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
+  - [Szeráfok, szerafisták](RAW.magia#szer%C3%A1fi-m%C3%A1gi%C3%A1k) ?
   - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
     - nagyon nehéz
 - Sors Érzékelés

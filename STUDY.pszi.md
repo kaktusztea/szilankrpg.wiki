@@ -3,7 +3,7 @@
 ### WORK
 
 - [Pszí ÉLES doksi fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_pszi.md)
-- [ADR: Pszí integrálása](https://github.com/kaktusztea/szilankrpg/wiki/ADR.pszi)
+- [ADR: Pszí integrálása](ADR.pszi)
 - [RAW Pszí](RAW.pszi) - felhasználni fejlesztéshez, ami jó, azt ide
 
 ### Pszí diszciplínák

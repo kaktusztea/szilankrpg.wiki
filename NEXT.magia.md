@@ -54,8 +54,8 @@ Doksik
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek/orvoslas.md
 
 Wiki oldalak
-- https://github.com/kaktusztea/szilankrpg/wiki/STUDY.gyogyitas.gyogyulas
-- https://github.com/kaktusztea/szilankrpg/wiki/STUDY.papimagia.eletero.gyogyitas
+- STUDY.gyogyitas.gyogyulas
+- STUDY.papimagia.eletero.gyogyitas
 
 <br />
 
@@ -208,14 +208,14 @@ Első: Magasmágia - anyagmágia
 - Grimoire: Ideamágia, Természetes Anyagok mágiája
 - Ars Magícát is átolvasni hozzá
 - Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
-  - szétbontani, az új [szféra/iskola](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magia.szferak.iskolak) struktúrába illeszteni.
+  - szétbontani, az új [szféra/iskola](STUDY.magia.szferak.iskolak) struktúrába illeszteni.
 
 <br />
 
 ---
 ## Defensis meditáció (CX)
 
-- Az új mágia [szféra/iskola](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.magia.szferak.iskolak) struktúrába?
+- Az új mágia [szféra/iskola](STUDY.magia.szferak.iskolak) struktúrába?
 - Lehet, hogy ezeket mágikus fortélyba tenném ki.
 
 Formulák

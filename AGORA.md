@@ -5,7 +5,7 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 ---
 ## ADR: FP dokumentálása - 🟣Freevo 
 
-- [ADR: FP](https://github.com/kaktusztea/szilankrpg/wiki/ADR.FP) (ide kell beírni)
+- [ADR: FP](ADR.FP) (ide kell beírni)
 - [Éles doksi anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) (inputnak)
 
 ---

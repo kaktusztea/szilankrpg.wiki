@@ -59,7 +59,7 @@ Ezzel kéne legközelebb foglalkozni.
 - [Tradíciók egyedi jellemzői](STUDY.tradiciok.jellemzoi)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Istenek jellemzői](STUDY.istenek.jellemzoi)
-  - [Papi varázslatok DRAFT](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.varazslatok.pap)
+  - [Papi varázslatok DRAFT](STUDY.varazslatok.pap)
     - [Dreina pap varázslatai](STUDY.papvarazslat.dreina)
     - [Ellana pap varázslatai](STUDY.papvarazslat.ellana)
     - [Krad pap varázslatai](STUDY.papvarazslat.krad)

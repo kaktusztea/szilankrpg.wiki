@@ -1,6 +1,6 @@
 ## Papi varázslatok
 
-⛔ [Ezek a varázslatok](https://github.com/kaktusztea/szilankrpg/wiki/x%5BAR%5D.papi.magia#ne-legyenek-var%C3%A1zslatok) ne legyenek.
+⛔ [Ezek a varázslatok](ADR.papi.magia.kihagyott.varazslatok) ne legyenek.
 
 ---
 ## Beszélgetés túlvilági lényekkel

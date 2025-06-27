@@ -90,7 +90,7 @@ De pl. alabárddal már ne? Azt nagyon nehéz.
 <br />
 
 ---
-## [Lovasharc](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc) STUDY
+## [Lovasharc](STUDY.lovasharc) STUDY
 
 Maradék hiányzó részeket kidolgozni.
 

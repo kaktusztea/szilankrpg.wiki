@@ -122,7 +122,7 @@ Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A 
 <br />
 
 ---
-## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](https://github.com/kaktusztea/szilankrpg/wiki/ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
+## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
 
 Aktualizálni. Hogyan építsük ezt be a doksiba?
 

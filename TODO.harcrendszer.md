@@ -151,7 +151,7 @@ Sajnos nagyon lassít!
 
 📍AGÓRA📍
 
-[ADR: HM](https://github.com/kaktusztea/szilankrpg/wiki/ADR.HM)
+[ADR: HM](ADR.HM)
 
 A `MODELL-E` verziót használjuk jelenleg. Tesztelni, hogy tényleg jó -e.
 
