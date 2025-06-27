@@ -7,6 +7,14 @@
 <br />
 
 ---
+## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
+
+Speciális 3. fok. Nem lehet rá KP-t költeni.
+Karakteralkotóban kezelni. Csak 2 legyen ott?
+
+<br />
+
+---
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
 A közöttük levő különbséget kidolgozni.
@@ -18,14 +26,6 @@ sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
 - ötlet: átlaguk számítson és ahhoz jön az alakzatharcos bónusz
-
-<br />
-
----
-## [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)
-
-Speciális 3. fok. Nem lehet rá KP-t költeni.
-Karakteralkotóban kezelni. Csak 2 legyen ott?
 
 <br />
 
