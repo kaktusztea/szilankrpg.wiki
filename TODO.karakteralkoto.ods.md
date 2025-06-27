@@ -7,6 +7,7 @@
 - 4 új sor: alap harcértékek / Harcmodor - fegyver nélkül
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött
 - Pajzs KÉ, TÉ beirni
+- Új sor: lovas harcértékek
 - Felszerelés keret túllépés MGT számítás
 - **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
