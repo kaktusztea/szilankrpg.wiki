@@ -1,1 +1,19 @@
-🔆Amíg nincsenek rendesen kidolgozva (STUDY oldalak), addig ide ne írjunk semmit.
+
+## Fejvadász tradíció
+
+x
+
+---
+## Slan tradíció
+
+x
+
+---
+## Dzsenn, Amund
+
+x
+
+---
+## Mágikus
+
+x
