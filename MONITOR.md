@@ -19,18 +19,19 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 <br />
 
 ---
-## HM számítása
+## Max HM számítása
 
-[ADR: HM](ADR.HM)
-
-Figyelni, hogy az aktuális modell jól működik -e.
+- [ADR: HM](ADR.HM)
+- A `MODELL-D` verziót használjuk jelenleg. Figyelni, hogy tényleg jó -e.
+- Márk `MODELL-E` verziója is megfontolandó, de az a Slanhez lenne igazítva.
+- Amíg a Slant nem találjuk ki, addig jegeljük ezt a témát. Fontos: a Slan NE legyen egy rejtett kaszt, mert borít mindent, ha ahhoz idomulunk.
 
 <br />
 
 ---
 ## Csoportos képzettségpróba
 
-[MODELL-A](ADR.csoportos.kepzettsegproba#modell-a-): 2 fokú **vezető** fortélyok: +2/fok bónusz.
+[MODELL-A](ADR.csoportos.kepzettsegproba#modell-a-): `2` fokú **vezető** fortélyok: `+2/fok` bónusz.
 
 Jó ez a modell?
 

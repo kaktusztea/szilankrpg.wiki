@@ -7,13 +7,6 @@
 <br />
 
 ---
-## Melyik HM/szint modell?
-
-Melyiket használjuk most? A TODO: Harcrendszer oldalt és az ADR:HM oldalakat rendbetenni.
-
-<br />
-
----
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
 
 A közöttük levő különbséget kidolgozni.

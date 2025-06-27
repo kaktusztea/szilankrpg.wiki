@@ -145,16 +145,3 @@ Sajnos nagyon lassít!
 [Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
 <br />
-
----
-## Max HM
-
-📍AGÓRA📍
-
-[ADR: HM](ADR.HM)
-
-A `MODELL-E` verziót használjuk jelenleg. Tesztelni, hogy tényleg jó -e.
-
-Viszont amíg a Slant nem találjuk ki, addig jegeljük ezt a témát.
-
-<br />

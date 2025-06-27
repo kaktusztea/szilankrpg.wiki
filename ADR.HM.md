@@ -86,9 +86,12 @@ Ezek adnak pool pontot:
 ---
 ## ⚜️`MODELL-D`: Márk módszer feat. Bálint
 
-Harcmodorok képzettség szint minden képzettség szintje 1:1 adjon: `+3 HM` pool-t.
+```
+(SUM(harcmodor szintek) + harci fortély fokok)  x 3
+```
 
-Minden harci fortély fok: `+3 HM` pool.
+- Harcmodorok képzettség szint minden képzettség szintje 1:1 adjon: `+3 HM` pool-t.
+- Minden harci fortély fok: `+3 HM` pool.
 
 ### 🌀Előny-hátrány
 
@@ -124,7 +127,6 @@ Emellett a Chi harc-ot újra kell gondolni, mert még `1-es` szorzó mellett is 
 ### 🌀Előny-hátrány
 
 - Jó, mert ⭕{érv-1}⭕
-- Jó, mert ⭕{érv-2}⭕
 - Semleges, mert ⭕{érv-1}⭕
-- Rossz, mert ⭕{érv-1}⭕
-- Rossz, mert ⭕{érv-2}⭕
+- Rossz, mert a Slanhez "varrnánk" mindent
+
