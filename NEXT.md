@@ -7,15 +7,7 @@
 <br />
 
 ---
-## [Harci kör hossza](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md)
-
-Nincs másodpercben meghatározva.
-
-<br />
-
----
 ## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) egyszerűsítések
-
 
 Work változóknál kifejteni h ezek csak a számolásra kellenek, játék közben nem használjuk őket.
 Esetleg ha lehet beolvasztani a számolásokba nevesítetlenül?
