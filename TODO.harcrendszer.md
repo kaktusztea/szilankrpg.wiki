@@ -55,6 +55,13 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 # AGÓRA📍
 
 ---
+## [Harci kör hossza](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md)
+
+Nincs másodpercben meghatározva.
+
+<br />
+
+---
 ## TÉ levonás támadásonként reform
 
 📍AGÓRA📍
