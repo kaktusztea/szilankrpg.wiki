@@ -18,6 +18,7 @@ sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
 - ötlet: átlaguk számítson és ahhoz jön az alakzatharcos bónusz
+  - Nem jó, mert a **Lovas harc** fortélyától függ, hogy mennyire számít be a Lovaglás képzettség.
 
 <br />
 
