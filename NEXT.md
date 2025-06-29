@@ -23,6 +23,13 @@ sima harcmodor + (lég)lovas harcmodor együtt
 <br />
 
 ---
+## Lovasharc
+
+[Hátralevők kidolgozása](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.lovasharc)
+
+<br />
+
+---
 ## MONITOR oldal update
 
 Összegyűjteni, hogy mi az, amit egyedül csináltam és azokról bejegyzést készíteni, hogy Agórán leellenőrizzük közösen, hogy jó -e úgy.
