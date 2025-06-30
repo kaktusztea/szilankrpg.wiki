@@ -129,15 +129,6 @@ Sajnos nagyon lassít!
 <br />
 
 ---
-## Lovasharc
-
-📍AGÓRA📍
-
-[Hátralevő elemek: lásd STUDY](STUDY.lovasharc)
-
-<br />
-
----
 ## [ADR: Harckeret](ADR.harckeret)
 
 📍AGÓRA📍

@@ -31,7 +31,6 @@
 
 Ezzel kéne legközelebb foglalkozni.
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- [Lovasharc](STUDY.lovasharc)
 
 <br/>
 
