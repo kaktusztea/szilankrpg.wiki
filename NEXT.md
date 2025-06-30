@@ -17,8 +17,7 @@ A közöttük levő különbséget kidolgozni.
 sima harcmodor + (lég)lovas harcmodor együtt
 - mindkettő bónusza számít?
 - ugyanúgy kell kiszámolni mindkettőt?
-- ötlet: átlaguk számítson és ahhoz jön az alakzatharcos bónusz
-  - Nem jó, mert a **Lovas harc** fortélyától függ, hogy mennyire számít be a Lovaglás képzettség.
+- ötlet: átlaguk számítson és ahhoz jön az alakzatharcos bónusz → Nem jó, mert a **Lovas harc** fortélyától függ, hogy mennyire számít be a Lovaglás képzettség.
 
 <br />
 
@@ -32,7 +31,6 @@ sima harcmodor + (lég)lovas harcmodor együtt
 - `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása
 - `5.` Harcrendszer
   - [Maradék problémák](TODO.harcrendszer) kivasalása (nincs sok)
-  - [Lovas Manőverek](TODO.manoverek.md#lovas-léglovas-manőverek) befejezése
   - [Lovas Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md) hiányzó értékeinek kidolgozása
 - `6.` Mágia
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
