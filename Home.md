@@ -108,11 +108,9 @@ Ezzel kéne legközelebb foglalkozni.
 
 ### Standard nyitott ADR
 
-- [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
 - [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [FP (Fáradtság Pont)](ADR.FP)
-- [Harckeret számítása](ADR.harckeret)
 - [Játékstílus](ADR.jatekstilus)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
@@ -128,11 +126,13 @@ Ezzel kéne legközelebb foglalkozni.
 
 - [Alakzatharc](ADR.alakzatharc)
 - [Belharc](ADR.belharc)
+- [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harci helyzetek](ADR.harci.helyzetek)
+- [Harckeret számítása](ADR.harckeret)
 - [Hatások, Státuszokj](ADR.hatasok.statuszok.md)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
