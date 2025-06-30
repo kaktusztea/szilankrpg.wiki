@@ -6,20 +6,6 @@
 
 <br />
 
----
-## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md): (Lég)Lovas alakzat és a gyalogos alakzatnál
-
-A közöttük levő különbséget kidolgozni.
-
-- [Harc lóhátról](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_01_lovas_harc_szabalyok.md)
-- [Lovas harc fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/lovas_harc.md)
-
-sima harcmodor + (lég)lovas harcmodor együtt
-- mindkettő bónusza számít?
-- ugyanúgy kell kiszámolni mindkettőt?
-- ötlet: átlaguk számítson és ahhoz jön az alakzatharcos bónusz → Nem jó, mert a **Lovas harc** fortélyától függ, hogy mennyire számít be a Lovaglás képzettség.
-
-<br />
 
 ---
 ---
