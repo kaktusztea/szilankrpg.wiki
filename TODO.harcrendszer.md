@@ -38,17 +38,6 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 
 <br />
 
----
-## 00-ás dobás
-
-🚧work🚧
-
-Ellenfél vért SFÉ nem számít. De mi van ezekkel?
-- Aranyharang
-- Elemi Erő aura (már be van írva, nem...?)
-
-<br />
-
 
 ---
 ---
@@ -136,3 +125,12 @@ Sajnos nagyon lassít!
 [Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
 <br />
+
+---
+## 00-ás dobás és mágia
+
+📍AGÓRA📍
+
+Ellenfél vért SFÉ nem számít. De mi van ezekkel?
+- Aranyharang
+- Elemi Erő aura (már be van írva, nem...?)
