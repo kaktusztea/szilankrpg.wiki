@@ -16,23 +16,6 @@ Beírni, ha kész.
 <br />
 
 ---
-## Érzékenység tulajdonság mihez kell
-
-🚧work🚧
-
-- Intuíció
-- fizikai érzékek
-- állatos képzettségek, pl lovaglás
-- szexuális kultúra
-- fontos az összes művészethez. Bárdhoz hasonló karakterek nem működnek alacsony érzékenységgel, ha a karakter mégis ilyet csinál, elmehet a presszóba szintetizátorozni maximum.
-- papoknál lenne még kifejezett fontos szerepe
-- sámánok
-- boszorkányok
-- speciális mágikus irányzatok - asztrálmágia, szellemtan, káosziskolák
-
-<br />
-
----
 ---
 # MÁGIA✨
 
