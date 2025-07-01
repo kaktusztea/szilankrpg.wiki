@@ -4,13 +4,12 @@
 <br />
 
 ---
-## Célzás szorzó
+## Távolsági harc - szétbontani 2 aloldalra
 
 🚧work🚧
 
-- Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
-- Így elkerülhető a negatív átfordulás.
-- Csekkolni, tesztelni.
+- fegyveres
+- mágikus
 
 <br />
 
@@ -44,12 +43,13 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 <br />
 
 ---
-## Távolsági harc - szétbontani 2 aloldalra
+## Célzás szorzó
 
 🚧work🚧
 
-- fegyveres
-- mágikus
+- Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
+- Így elkerülhető a negatív átfordulás.
+- Csekkolni, tesztelni.
 
 <br />
 
