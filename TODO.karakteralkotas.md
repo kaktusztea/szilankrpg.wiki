@@ -4,7 +4,14 @@
 
 # WORK 🚧
 
+\-
+
+<br />
+
 ---
+---
+# MÁGIA✨
+
 ## Mágiaellenállás
 
 🚧work🚧
@@ -14,10 +21,6 @@
 Beírni, ha kész.
 
 <br />
-
----
----
-# MÁGIA✨
 
 ## Asztrális mágiaellenállás említése Tulajdonságokban
 
