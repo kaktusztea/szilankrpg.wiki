@@ -5,6 +5,21 @@
 # WORK 🚧
 
 ---
+## Fegyverek forgatási módja
+
+🚧work🚧
+
+Szűnjön meg teljesen a fegyvereknél a "**Forgatási mód**" (egykezes, kétkezes)? 
+
+Végülis már nem kell semmire. (talán ahhoz, hogy lehet -e pajzzsal együtt használni)
+
+Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legyen a karakteralkotó táblázatával)
+
+→ Forgatási mód pedig megszűnik..?
+
+<br />
+
+---
 ## Nagy méretű lények
 
 🚧work🚧
@@ -22,22 +37,6 @@ Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés
 - Közemberek harcértékei: Példákat írni majd (városőr, paraszt, veterán katona, stb)
 
 <br />
-
----
-## Fegyverek forgatási módja
-
-🚧work🚧
-
-Szűnjön meg teljesen a fegyvereknél a "**Forgatási mód**" (egykezes, kétkezes)? 
-
-Végülis már nem kell semmire. (talán ahhoz, hogy lehet -e pajzzsal együtt használni)
-
-Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legyen a karakteralkotó táblázatával)
-
-→ Forgatási mód pedig megszűnik..?
-
-<br />
-
 
 ---
 ---
