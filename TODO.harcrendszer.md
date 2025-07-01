@@ -33,16 +33,6 @@ Hogy változzon a harcértékük?
 <br />
 
 ---
-## Átlagemberek szintje, értékei
-
-🚧work🚧
-
-- Harcértékeket be kellene lőni
-- Közemberek harcértékei: Példákat írni majd (városőr, paraszt, veterán katona, stb)
-
-<br />
-
----
 ---
 # AGÓRA📍
 
