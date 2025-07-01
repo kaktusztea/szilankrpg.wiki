@@ -147,6 +147,8 @@ A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert
 
 Fortély legyen?
 
+<br />
+
 ---
 ## Nagyobb szálfegyverek
 
@@ -187,7 +189,7 @@ Például: ostor, garott (lásd fenn), korbács
 
 📍AGÓRA📍
 
-Alacsonyabb harcérték, de van nagy átütése!!
+Alacsonyabb harcérték, de automatikus "Pontra támadás" Manőver Ellenpróba siker ha az áldozat a földön van.
 
 <br />
 
