@@ -16,6 +16,8 @@ A táblázat frissítése az új [doksi táblázat](https://github.com/kaktuszte
 ---
 ## Karakteralkotás menete (ajánlott)
 
+🚧work🚧
+
 Mindegyik lépés után odaadni az eredményt a KM számára külön!
 
 Ezzel a sorrenddel és módszerrel kieszközölhetjük, hogy a játékosok ne üres gyilkológépeket alkossanak.
@@ -62,6 +64,16 @@ Egy karakter megalkotását leírni az éles doksiban egy példán keresztül.
 Leírni freetext-ben a karakteralkotás javasolt menetét.
 
 Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokban a képzettségek kiterjesztéseként. Példák.
+
+<br />
+
+---
+## Átlagemberek szintje, értékei
+
+🚧work🚧
+
+- Harcértékeket be kellene lőni
+- Közemberek harcértékei: Példákat írni majd (városőr, paraszt, veterán katona, stb)
 
 <br />
 
