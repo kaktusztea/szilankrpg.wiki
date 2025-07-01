@@ -1,5 +1,13 @@
 # Távharc TODO
 
+<br />
+
+---
+## [Szorzó Méret](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
+
+🚧work🚧
+
+[Plusz tárgyak/objektumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
 
 <br />
 
@@ -11,15 +19,6 @@
 Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is tenni, mert nem biztos a találat attól még! Beírni.
 
 A lövész ilyenkor milyen mozgás módosító szorzóval lő?
-
-<br />
-
----
-## [Szorzó Méret](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
-
-🚧work🚧
-
-[Plusz tárgyak/objektumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
 
 <br />
 
