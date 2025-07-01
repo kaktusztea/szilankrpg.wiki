@@ -40,18 +40,7 @@ fortelyok.harci/harci_anatomia.md:- Csatabárdokkal, buzogányokkal, kétkezes f
 ```
 <br />
 
----
-## Nagy méretű lények
 
-🚧work🚧
-
-Hogy változzon a harcértékük?
-
-- `Fegyverméret - 3,4,5 pengés előny` Új Harci helyzetek?
-- `VÉ csökkentés: Nagykocka + 2,3,4,5` Új Hatások?
-- Erőbónuszból adódó extra `SP`
-
-<br />
 
 ---
 ---
@@ -65,10 +54,22 @@ Nincs másodpercben meghatározva.
 <br />
 
 ---
-## TÉ levonás támadásonként reform
+## Nagy méretű lények
 
 📍AGÓRA📍
 
+Hogy változzon a harcértékük?
+
+- `Fegyverméret - 3,4,5 pengés előny` Új Harci helyzetek?
+- `VÉ csökkentés: Nagykocka + 2,3,4,5` Új Hatások?
+- Erőbónuszból adódó extra `SP`
+
+<br />
+
+---
+## TÉ levonás támadásonként reform
+
+📍AGÓRA📍
 
 ### MODELL-B (ÚJ)
 
