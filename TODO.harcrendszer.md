@@ -24,7 +24,11 @@ Fegyvereknek a Harc doksiban is külön oszlop: harcmodor (hogy szinkronban legy
 
 🚧work🚧
 
-Hogy változzon a harcértékük? Fegyver-méret kategória, VÉ csökk, Sebzés, stb.
+Hogy változzon a harcértékük?
+
+- `Fegyverméret - 3,4,5 pengés előny` Új Harci helyzetek?
+- `VÉ csökkentés: Nagykocka + 2,3,4,5` Új Hatások?
+- Erőbónuszból adódó extra `SP`
 
 <br />
 
