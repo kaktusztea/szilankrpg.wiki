@@ -15,15 +15,6 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 <br />
 
 ---
-## Nyílpuskák
-
-🚧work🚧
-
-Átütésük van, beírni, ha még nincs meg.
-
-<br />
-
----
 ## [Szorzó Méret](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
 
 🚧work🚧
