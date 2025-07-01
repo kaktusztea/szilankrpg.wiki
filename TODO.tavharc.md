@@ -3,17 +3,6 @@
 
 <br />
 
-# WORK 🚧
-
----
-## Mágia célzása
-
-🚧work🚧
-
-→ [STUDY: Mágia célzása](STUDY.magikus.celzas)
-
-<br />
-
 ---
 ## Célzás szorzó
 
@@ -61,6 +50,19 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 
 - fegyveres
 - mágikus
+
+<br />
+
+---
+---
+# MÁGIA ✨
+
+---
+## Mágia célzása
+
+🚧work🚧
+
+→ [STUDY: Mágia célzása](STUDY.magikus.celzas)
 
 <br />
 
