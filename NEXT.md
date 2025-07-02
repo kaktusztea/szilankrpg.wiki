@@ -6,6 +6,12 @@
 
 <br />
 
+---
+## Release állományok
+
+Csak a `start.md` és az `md` könyvtár legyen benne a tar.gz állományokban.
+
+<br />
 
 ---
 ---
