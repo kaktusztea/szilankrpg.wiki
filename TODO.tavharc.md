@@ -5,10 +5,11 @@
 ---
 ## Sima nyíl: átütés milyen legyen?
 
+🚧work🚧
+
 Kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
 
 <br />
-
 
 ---
 ## [Erőből / Ügyességből forgatott fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_fegyverek.md#er%C5%91b%C5%91l--%C3%BCgyess%C3%A9gb%C5%91l-forgatott-fegyverek)
