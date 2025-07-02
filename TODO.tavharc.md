@@ -3,11 +3,31 @@
 <br />
 
 ---
-## [Szorzó Méret](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3)
+## Sima nyíl: átütés milyen legyen?
+
+Kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
+
+<br />
+
+
+---
+## [Erőből / Ügyességből forgatott fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_fegyverek.md#er%C5%91b%C5%91l--%C3%BCgyess%C3%A9gb%C5%91l-forgatott-fegyverek)
 
 🚧work🚧
 
-[Plusz tárgyak/objektumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---m%C3%A9ret-m%C3%B3dos%C3%ADt%C3%B3) kidolgozása
+Megmaradjon? Ha igen, akkor be kell írni a táblázatba. Ha nem, mindenhonnan töröljük.
+
+Vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez? (Karakteralkotóban SP-hez komment?)
+
+<br />
+
+---
+## Lőfegyverek jellemzői
+
+🚧work🚧
+   
+- 1 helyen rögzített „lengő” anyagok könnyen megfoghatják a lövedékeket (pl. száradó ruha). [Beírni ide](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_fegyverek.md).
+- 🟡 Márk: nyílpuskáknál mindegyik kétkezes legyen! Azért egyik sem olyan kicsi, hogy egy kézbe lehessen fogni. [Beírni ide](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_fegyverek.md).
 
 <br />
 
@@ -23,16 +43,6 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 <br />
 
 ---
-## Távolsági harc - szétbontani 2 aloldalra
-
-🚧work🚧
-
-- fegyveres
-- mágikus
-
-<br />
-
----
 ## Célzás szorzó
 
 🚧work🚧
@@ -40,6 +50,16 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 - Ha 1 alá menne: tört szám legyen: 1, 0.5, 0.25, 0.12,…
 - Így elkerülhető a negatív átfordulás.
 - Csekkolni, tesztelni.
+
+<br />
+
+---
+## Távolsági harc - szétbontani 2 aloldalra
+
+🚧work🚧
+
+- fegyveres
+- mágikus
 
 <br />
 
@@ -65,23 +85,7 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 
 📍AGÓRA📍
 
-Eltalálhat mást! Tömeg % dobás. Legyen?
-
-<br />
-
----
-## Lövészet, Hajítás kaland tapasztalatok
-
-📍AGÓRA📍
-
-- Lövészet, Hajítás: halálosak. Talán túlságosan is.
-- Túl kicsi a fej szorzója (vagy túl nagy???)
-- sima nyíl: átütés milyen legyen? Kis sebzés legyen. Szerintem a sima nyílnak ne legyen átütése (Bálint).
-- 1.3.12 Lőfegyverek harcértékei (Harcrendszer dok)
-    - A Sebzést és Átütést a nyílhegy is meghatározza! ⭕TODO⭕      
-    - 1 helyen rögzített „lengő” anyagok könnyen megfoghatják a lövedékeket (pl. száradó ruha).
-- A lőfegyver Sebzés-típusa: Szúró
-- 🟡 Márk: nyílpuskáknál mindegyik kétkezes legyen! Azért egyik sem olyan kicsi, hogy egy kézbe lehessen fogni.
+Eltalálhat mást! Tömeg `%` dobás. Legyen?
 
 <br />
 
@@ -115,7 +119,7 @@ Lassú, egyenletes alá tartozzanak ezek is?
 ### Nem hajításra készített tárgyaknál
 
 - Maximális Hatótávjukhoz hozzáadható: ERŐ
-  - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+- "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
 
 ### Speciális fegyver hajítása
 
@@ -130,16 +134,6 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 <br />
 
 ---
-## Erőből és Ügyességből forgatott fegyverek
-
-📍AGÓRA📍
-
- - ez megmaradjon, vagy mindenhol számítson az Erőbónusz, a kivételeket pedig külön beírjuk a fegyverhez?
- - Karakteralkotóban SP-hez komment?
-
-<br />
-
----
 ## Távolsági támadások
 
 📍AGÓRA📍
@@ -147,3 +141,7 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 Itt is legyen `-10` levonás támadásonként?
 
 `CÉ:-10, CÉ:-20, CÉ:-30,...`
+
+<br />
+
+---
