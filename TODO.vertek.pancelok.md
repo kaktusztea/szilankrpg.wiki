@@ -6,17 +6,7 @@
 
 # WORK 🚧
 
----
-### Vért nevek, data files
-
-🚧work🚧
-
-Ha véglegesek a vért nevek, a data állományokban is átvezetni
-- data/konstansok.yaml
-- data/skeletons/vertezet.yaml
-- md/fortelyok.harci/vertviselet.md
-
-<br />
+\-
 
 ---
 ---
