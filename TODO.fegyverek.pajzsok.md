@@ -53,16 +53,6 @@ Pengehosszok
 <br />
 
 ---
-## Parittya
-
-🚧work🚧
-
-Lehet nagy sebzése, de az SFÉ duplán számítson ellene (vagy SFÉ bónusz)
-
-<br />
-
-
----
 ---
 # AGÓRA📍
 
