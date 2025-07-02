@@ -6,10 +6,9 @@
 
 <br />
 
----
-## Release állományok
+## [Távharc](TODO.tavharc)
 
-Csak a `start.md` és az `md` könyvtár legyen benne a tar.gz állományokban.
+Menjünk végig a work rekordokon.
 
 <br />
 
