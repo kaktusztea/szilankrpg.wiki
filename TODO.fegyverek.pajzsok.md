@@ -18,24 +18,6 @@
 <br />
 
 ---
-## Fegyverméretek, szálfegyverek
-
-🚧work🚧
-
-Elnevezések:
-- rövid:         0,3 méterig
-- 0,5 penge: 0,4 - 0,7 méter
-- 1  penge:   0,8 méter
-
-Pengehosszok
-- kard:        0,75 - 0,9 méter   (0,8 méter)  - 1 penge, HI: 1 penge
-- alabárd:   1,8   - 2,5 méter  (2,1 méter)   - 2,5 penge, HI: 3 penge
-- lándzsa:   1,8   - 3,5 méter  (2,6 méter)  - 3 penge, HI: 4 penge
-- pika:          4   -   7,0 méter  (5,5 méter)  - 7 penge, HI: 8 penge
-
-<br />
-
----
 ### Garott használat
 
 🚧work🚧
