@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Nyílpuska kétkezes mind
-
-🚧work🚧
-   
-🟡 Márk: nyílpuskáknál mindegyik kétkezes legyen! Azért egyik sem olyan kicsi, hogy egy kézbe lehessen fogni. [Beírni ide](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_fegyverek.md).
-
-<br />
-
----
 ## Kitérés lövés elől sikertelen
 
 🚧work🚧
