@@ -7,8 +7,7 @@
 
 🚧work🚧
 
-- Ha a "kitérés lövés elől" sikertelen, akkor még kell célzó dobást is tenni, mert nem biztos a találat attól még! Beírni.
-- A lövész ilyenkor milyen mozgás módosító szorzóval lő?
+A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 
 <br />
 
