@@ -9,7 +9,7 @@
 
 ## `MODELL-A` Számos teszt modell
 
-- [Ötletek](https://www.perplexity.ai/search/asztali-szerepjatek-szabalyren-RvZ4DPfERz6B8l9UyMfrzw)
+[Ötletek](https://www.perplexity.ai/search/asztali-szerepjatek-szabalyren-RvZ4DPfERz6B8l9UyMfrzw)
 
 ## `MODELL-B` 1 alá menő szorzó az Osztót növeli
 
