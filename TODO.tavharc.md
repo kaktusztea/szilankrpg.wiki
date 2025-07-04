@@ -79,9 +79,7 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 
 📍AGÓRA📍
 
-Itt is legyen `-10` levonás támadásonként?
-
-`CÉ:-10, CÉ:-20, CÉ:-30,...`
+Itt is legyen `CÉ:-20` levonás a `2.` támadás után, mint a fegyverek csapkodós módnál?
 
 <br />
 
