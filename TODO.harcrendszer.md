@@ -44,6 +44,8 @@ fortelyok.harci/harci_anatomia.md:- Csatabárdokkal, buzogányokkal, kétkezes f
 ---
 ## Új harci taktika
 
+🚧work🚧
+
 Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
 
 `2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadáara.
