@@ -7,7 +7,7 @@
 <br />
 
 ---
-## [Távharc](TODO.tavharc)
+## [Harcrendszer](TODO.harcrendszer)
 
 Menjünk végig a work rekordokon.
 
