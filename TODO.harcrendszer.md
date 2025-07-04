@@ -53,44 +53,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 # AGÓRA📍
 
 ---
-## [Harci kör hossza](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md)
-
-Nincs másodpercben meghatározva.
-
-<br />
-
----
-## TÉ levonás támadásonként reform
-
-📍AGÓRA📍
-
-### MODELL-B (ÚJ)
-
-Álljon meg `-20`-nál.
-
-- `2.támadás`: `TÉ:-10`
-- `3.támadás`: `TÉ:-20`
-- `4.támadás`: `TÉ:-20`
-- `5.támadás`: `TÉ:-20`
-
-### MODELL-A
-
-[Aktuális módszer leírása](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_06_tamadasok_szama_fegyverrel.md#t%C3%A9-levon%C3%A1s-t%C3%A1mad%C3%A1sonk%C3%A9nt)
-
-### MODELL-X (csak ötlet volt, de ne legyen)
-
-Sajnos nagyon lassít!
-
-- `2.támadás`: `Hátrány-1` TÉ dobásra
-- `3.támadás`: `Hátrány-2` TÉ dobásra
-- `4.támadás`: `Hátrány-2` TÉ dobásra → Lehet, hogy elég itt meghúzni a határt és innen már minden plusz támadás `Hátrány-2`-vel menjen
-- `5.támadás`: `Hátrány-2` TÉ dobásra
-- `6.támadás`: `Hátrány-2` TÉ dobásra
-
-<br />
-
-
----
 ## Harc alakzatban 
 
 📍AGÓRA📍
