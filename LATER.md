@@ -25,6 +25,13 @@ Hátrány: az 1.TSz megint túl erős lenne, nehezebb lesz a sima bokorugrókat 
 <br />
 
 ---
+## [Bestiárium](STUDY.bestiarium)
+
+Belekezdeni.
+
+<br />
+
+---
 ## km20 teszt
 - k100 helyett k20 dobás harcnál
 - Kipróbálni egy új branch-en

@@ -7,7 +7,7 @@
 → [Feature teszt lista](feature.teszt)
 
 ---
-## TODO, ISSUES
+## TODO
 
 - [Karakteralkotás](TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](TODO.karakteralkoto.ods) &nbsp; - &nbsp; [Karakteralkotás manual](TODO.karakteralkotas.manual)
 
@@ -20,24 +20,12 @@
 - [Hatások, Státuszok](TODO.hatasok.statuszok) &nbsp; - &nbsp; [Szituációk, Próbák](TODO.szituaciok) &nbsp; - &nbsp; [Méregrendszer](TODO.meregrendszer)
 
 ---
-## Progress: Képzettségek, Fortélyok, Hátterek
-
-- [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
-- [Képzettséglista](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md)
-- [Misztikus és mágia fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) 
-
----
-### STUDY - NEXT
-
-Ezzel kéne legközelebb foglalkozni.
-- [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-
-<br/>
-
 ### STUDY - Mágiarendszer
+
 - [RAW mágia ötletek](./RAW.magia) 🛠️
 - [RAW varázslatok](RAW.varazslatok) 🛠️
 - [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
+- [Misztikus és mágia fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md)  (Éles anyag skeleton)
 
 &#8203;
 
@@ -74,19 +62,15 @@ Ezzel kéne legközelebb foglalkozni.
 
 <br/>
 
-### STUDY - Szellemi tradíciók
-- [Slan Tradíció/Misztérium](STUDY.slan)
-- [Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
-
-<br/>
-
 ### STUDY - Mágikus tárgyak
+
 - [Varázstárgyak](STUDY.varazstargyak)
 - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
 <br/>
 
 ### STUDY - Pszí
+
 - [Raw pszí](./RAW.pszi)
 - [Pszí](./STUDY.pszi)
 - [Pszí diszciplínák ömlesztve](STUDY.pszi.diszciplinak)
@@ -94,13 +78,7 @@ Ezzel kéne legközelebb foglalkozni.
 
 <br/>
 
-### STUDY - Rendszerhangolás
-- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
-- [Bestiárium](STUDY.bestiarium)
-
-<br/>
-
-
+---
 ---
 ## ADR doksik
 
@@ -156,11 +134,6 @@ Ezzel kéne legközelebb foglalkozni.
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 ---
-## Harcszimulációk
-
-[Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](./HARC.01)
-
----
 ## Karakteralkotó eszközök, segédletek
 
 → [/segedlet](https://github.com/kaktusztea/szilankrpg/tree/master/segedlet) és [/work](https://github.com/kaktusztea/szilankrpg/tree/master/work) könyvtárakban
@@ -175,3 +148,5 @@ Ezzel kéne legközelebb foglalkozni.
 [/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
 - [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
 - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
+- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
+- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01.md)
