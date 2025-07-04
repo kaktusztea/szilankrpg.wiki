@@ -67,16 +67,6 @@ Kidolgozni őket.
 <br />
 
 ---
-##  Képzettség szint bónuszok fixen
-
-🚧work🚧
-
-`9, 12, 15` szinteken jöjjenek. Beírni. 
-
-<br />
-
-
----
 ---
 # AGÓRA📍
 
