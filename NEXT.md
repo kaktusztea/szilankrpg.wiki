@@ -20,7 +20,7 @@ Menjünk végig a work rekordokon.
 - `1.` Szöveggondozás: átolvasni a kész fejezeteket
 - `2.` [Karakteralkotás manual step-by-step](https://github.com/kaktusztea/szilankrpg/wiki/TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `3.` [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md) kidolgozása - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével
-- `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok változtatgatása
+- `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok hangolása
 - `5.` Harcrendszer
   - [Maradék problémák](TODO.harcrendszer) kivasalása (nincs sok)
   - [Lovas Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md) hiányzó értékeinek kidolgozása
