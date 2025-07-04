@@ -25,10 +25,6 @@
 
 ---
 ---
-# MÁGIA ✨
-
----
----
 # AGÓRA📍
 
 ---
@@ -103,6 +99,10 @@ Itt is legyen `-10` levonás támadásonként?
 `CÉ:-10, CÉ:-20, CÉ:-30,...`
 
 <br />
+
+---
+---
+# MÁGIA ✨
 
 ---
 ## Mágia célzása
