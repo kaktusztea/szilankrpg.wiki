@@ -6,6 +6,13 @@
 
 <br />
 
+## Nagy méretű lények
+
+[bővebben](TODO.harcrendszer#nagy-m%C3%A9ret%C5%B1-l%C3%A9nyek)
+
+<br />
+
+---
 ## [Távharc](TODO.tavharc)
 
 Menjünk végig a work rekordokon.
