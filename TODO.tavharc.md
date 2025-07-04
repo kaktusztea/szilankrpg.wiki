@@ -3,39 +3,6 @@
 <br />
 
 ---
-## Célzás szorzó ha `1` alá megy
-
-🚧work🚧
-
-## `MODELL-A` Számos teszt modell
-
-[Ötletek](https://www.perplexity.ai/search/asztali-szerepjatek-szabalyren-RvZ4DPfERz6B8l9UyMfrzw)
-
-## `MODELL-B` 1 alá menő szorzó az Osztót növeli
-
-Nem túl jó.
-
-```
-Szorzó
-- 3x (álló)
-- 0x (mozdulatlan)
-- (-5x) (Óriás)
-```
-
-```
-Távolság: 10 méter
-Fegyver Osztó: 2 (dobótőr) + 2 (átcsorgás Szorzóból) = 4
-
-Cella: 10/4 = 3
-```
-
-```
-VÉ = 1 / 3 = 0
-```
-
-<br />
-
----
 ## Távolsági harc - szétbontani `2` aloldalra
 
 🚧work🚧
