@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Kitérés lövés elől sikertelen eset
-
-🚧work🚧
-
-A lövész ilyenkor milyen mozgás módosító szorzóval lő?
-
-<br />
-
----
 ## Célzás szorzó
 
 🚧work🚧
@@ -37,17 +28,17 @@ A lövész ilyenkor milyen mozgás módosító szorzóval lő?
 # MÁGIA ✨
 
 ---
-## Mágia célzása
-
-🚧work🚧
-
-→ [STUDY: Mágia célzása](STUDY.magikus.celzas)
-
-<br />
-
----
 ---
 # AGÓRA📍
+
+---
+## Kitérés lövés elől sikertelen eset
+
+📍AGÓRA📍
+
+A lövész ilyenkor milyen mozgás módosító szorzóval lő?
+
+<br />
 
 ---
 ## Elvétett lövés
@@ -114,3 +105,8 @@ Itt is legyen `-10` levonás támadásonként?
 <br />
 
 ---
+## Mágia célzása
+
+🚧work🚧
+
+→ [STUDY: Mágia célzása](STUDY.magikus.celzas)
