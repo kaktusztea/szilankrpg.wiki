@@ -2,20 +2,6 @@
 
 <br />
 
-
-
-<br />
-
----
-## Távolsági harc - szétbontani `2` aloldalra
-
-🚧work🚧
-
-- fegyveres
-- mágikus
-
-<br />
-
 ---
 ---
 # AGÓRA📍
