@@ -88,15 +88,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 <br />
 
 ---
-## [ADR: Harckeret](ADR.harckeret)
-
-📍AGÓRA📍
-
-[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
-
-<br />
-
----
 ## 00-ás dobás és mágia
 
 📍AGÓRA📍
@@ -104,3 +95,10 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 - Aranyharang
 - Elemi Erő aura (már be van írva, nem...?)
+
+---
+## [ADR: Harckeret](ADR.harckeret)
+
+📍AGÓRA📍
+
+[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
