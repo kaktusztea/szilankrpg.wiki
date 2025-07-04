@@ -32,6 +32,10 @@
 <br />
 
 ---
+---
+# MÁGIA✨
+
+---
 ## ✨Mágikus státuszok
 
 Kifejteni őket.
@@ -85,6 +89,3 @@ Csak szakrális esetben legyen ez a modell! Sima "pluszegyes kardnál" plusz har
 ### Boszmester villám Hatások
 
 Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.
-
-<br />
-
