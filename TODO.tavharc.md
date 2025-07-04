@@ -11,6 +11,26 @@
 - Így elkerülhető a negatív átfordulás.
 - Csekkolni, tesztelni.
 
+## `MODELL-B` 1 alá menő szorzó az Osztót növeli
+
+```
+Szorzó
+- 3x (álló)
+- 0x (mozdulatlan)
+- (-5x) (Óriás)
+```
+
+```
+Távolság: 10 méter
+Fegyver Osztó: 2 (dobótőr) + 2 (átcsorgás Szorzóból) = 4
+
+Cella: 10/4 = 3
+```
+
+```
+VÉ = 1 / 3 = 0
+```
+
 <br />
 
 ---
