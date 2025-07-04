@@ -30,6 +30,10 @@ Kidolgozás után írni ellenpróbás szituációkat.
 <br />
 
 ---
+---
+# MÁGIA✨
+
+---
 ## Varázslás és mágiaellenállás
 
 Leírni.
