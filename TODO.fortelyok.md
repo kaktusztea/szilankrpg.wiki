@@ -5,15 +5,6 @@
 # WORK 🚧
 
 ---
-## Lövés reflexből
-
-🚧work🚧
-
-Nem túl táp -e 1 fokúnak?
-
-<br />
-
----
 ## Többször felvehető fortélyhoz label
 
 🚧work🚧
@@ -22,6 +13,14 @@ Pl.  Szablya; Közelharc, stb
 
 <br />
 
+---
+## Lövés reflexből
+
+🚧work🚧
+
+Nem túl táp -e 1 fokúnak?
+
+<br />
 
 ---
 ---
