@@ -111,7 +111,7 @@
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harci helyzetek](ADR.harci.helyzetek)
 - [Harckeret számítása](ADR.harckeret)
-- [Hatások, Státuszokj](ADR.hatasok.statuszok.md)
+- [Hatások, Státuszok](ADR.hatasok.statuszok.md)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
