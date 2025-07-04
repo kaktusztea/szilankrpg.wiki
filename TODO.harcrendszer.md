@@ -12,8 +12,8 @@
 Hogy változzon a harcértékük?
 
 - Új Harci helyzet (?): Nagy méretű lény 1;2,3
-- Új Hatás: VÉ csökkentésre: + [1;10]
-- Erőbónusz 1:1 hozzáadódik. Gólem:+10
+- Új Hatás: VÉ csökkentésre: + `[1;10]`
+- Erőbónusz `1:1` hozzáadódik. Gólem:`+10`
 
 <br />
 
