@@ -5,6 +5,17 @@
 # WORK 🚧
 
 ---
+## [Nyitó oldalra](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
+
+🚧work🚧
+
+Nulláról építed fel a karakteredet, nincsenek kasztok.
+
+Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt.
+
+<br />
+
+---
 ## Karakteralkotás menete
 
 A karakterközpontú játékosok számára ajánlott.
@@ -56,7 +67,7 @@ Egy karakter megalkotását leírni az éles doksiban egy példán keresztül.
 
 Leírni freetext-ben a karakteralkotás javasolt menetét.
 
-Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokban a képzettségek kiterjesztéseként. Példák.
+Magyarázni, hogy új, ad-hoc Szabad Fortékyok milyen jól működnek más világokban a képzettségek kiterjesztéseként. Példák.
 
 <br />
 
@@ -67,17 +78,6 @@ Magyarázni h új, ad-hoc Szabad Hátterek milyen jól működnek más világokb
 
 - Harcértékeket be kellene lőni
 - Közemberek harcértékei: Példákat írni majd (városőr, paraszt, veterán katona, stb)
-
-<br />
-
----
-## [Nyitó oldalra](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
-
-🚧work🚧
-
-Nulláról építed fel a karakteredet, nincsenek kasztok.
-
-Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt.
 
 <br />
 
