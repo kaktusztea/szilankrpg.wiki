@@ -28,7 +28,7 @@
 
 📍AGÓRA📍
 
-A lövész ilyenkor milyen mozgás módosító szorzóval lő?
+A lövész ilyenkor milyen [Szorzó - Mozgás módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3) szorzóval lő?
 
 <br />
 
