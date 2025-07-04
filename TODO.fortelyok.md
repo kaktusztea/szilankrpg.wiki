@@ -77,6 +77,8 @@ De pl. alabárddal már ne? Azt nagyon nehéz.
 ---
 ## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
+📍AGÓRA📍
+
 → [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 - Lándzsa (spear)
 - Lovas kopják (lance)
