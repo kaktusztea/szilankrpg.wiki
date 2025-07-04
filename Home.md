@@ -102,6 +102,8 @@
 
 ### Lezárt Standard ADR
 
+<details>
+  <summary> lista </summary>
 - [Alakzatharc](ADR.alakzatharc)
 - [Belharc](ADR.belharc)
 - [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
@@ -123,6 +125,8 @@
 - [Szilánk](ADR.szilank)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [VÉ csökkentés](ADR.ve.csokkentes)
+
+</details>
 
 ### Lezárt Misztikus ADR
 
