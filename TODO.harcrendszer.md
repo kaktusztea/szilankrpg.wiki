@@ -38,9 +38,15 @@ $ git grep --color -i kétkezes | grep -v 068_0
 066_05_altalanos_manoverek.md:**Hatás**: Sebzést dobsz. Zúzó- és kétkezes fegyverek sebzése (SP) `1:1`-ben csökkenti ellenfeled pajzsának **Védő Értékét** (véglegesen).
 fortelyok.harci/harci_anatomia.md:- Csatabárdokkal, buzogányokkal, kétkezes fegyverekkel a fortély nem alkalmazható.
 ```
+
 <br />
 
+---
+## Új harci taktika
 
+Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
+
+<br />
 
 ---
 ---
