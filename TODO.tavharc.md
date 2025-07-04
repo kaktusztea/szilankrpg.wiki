@@ -2,10 +2,7 @@
 
 <br />
 
-[Szorzó - Mozgás módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3)
 
-| Lassú, egyenletes          |   `5x`   | Lassú séta, léptetés lovon.<br />⭕Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕<br />⭕(Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕ |
-| :------------------------- | :------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 <br />
 
@@ -46,9 +43,12 @@ Eltalálhat mást! Tömeg `%` dobás. Legyen?
 
 📍AGÓRA📍
 
+[Szorzó - Mozgás módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3)
+
+| Lassú, egyenletes          |   `5x`   | Lassú séta, léptetés lovon.<br />⭕Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕<br />⭕(Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕ |
+| :------------------------- | :------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
 Lassú, egyenletes alá tartozzanak ezek is?
-- Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕
-- (Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕
 
 <br />
 
