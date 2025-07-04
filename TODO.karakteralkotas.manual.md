@@ -5,7 +5,9 @@
 # WORK 🚧
 
 ---
-## Karakteralkotás menete (ajánlott)
+## Karakteralkotás menete
+
+A karakterközpontú játékosok számára ajánlott.
 
 🚧work🚧
 
