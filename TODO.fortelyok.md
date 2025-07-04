@@ -105,6 +105,9 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 
 <br />
 
+---
+---
+# MÁGIA✨
 
 ---
 ## Mágikus fortélyok
