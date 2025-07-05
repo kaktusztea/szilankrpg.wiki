@@ -96,6 +96,7 @@ Harcművész Tradíció legyen a mostani "Slan tradíció" helyett? Nevezzük á
 - Ha csökken az Aura, akkor csökkennek ezek a bónuszok is
 - Aurát is csökkenthet a képesség használat.
 - Minden biztos tudásból megy
+- `KF`: "Különleges felkészítés" a spéci fegyverekre (Slan kard, stb)
 
 <br />
 

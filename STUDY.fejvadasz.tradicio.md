@@ -41,6 +41,8 @@ Legendás és rettegett gorviki fejvadász stílus, amely jellemzően végtagoka
 
 ### 2. Speciális fegyverhasználat
 
+`KF`: Különleges felkészítés (fortély legyen??)
+
 Például **Sequor**, **Mara Sequor** használat
 
 ⭕Követelmény, kifejtés⭕
