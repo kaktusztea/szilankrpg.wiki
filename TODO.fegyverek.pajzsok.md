@@ -113,7 +113,7 @@ Fortély legyen?
 <br />
 
 ---
-## Nagyobb szálfegyverek
+## Nagyobb [lándzsavívó szálfegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_05_landzsavivo_fegyverek.md#l%C3%A1ndzsav%C3%ADv%C3%B3-fegyverek)
 
 📍AGÓRA📍
 
