@@ -7,7 +7,7 @@
 <br />
 
 ---
-## [TODO: fegyverek, pajzsok](TODO.fegyverek.pajzsok.md)
+## [TODO: fegyverek, pajzsok](TODO.fegyverek.pajzsok)
 
 Menjünk végig a work rekordokon.
 
