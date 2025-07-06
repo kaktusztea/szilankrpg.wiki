@@ -7,7 +7,7 @@
 # WORK 🚧
 
 ---
-### Pajzsok
+## Pajzsok
 
 🚧work🚧
 
@@ -18,7 +18,7 @@
 <br />
 
 ---
-### Másfélkezes szabály
+## Másfélkezes szabály
 
 🚧work🚧
 
@@ -29,7 +29,7 @@ A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert
 <br />
 
 ---
-### Garott használat
+## Garott használat
 
 🚧work🚧
 
@@ -58,7 +58,7 @@ A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert
 <br />
 
 ---
-### [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
+## [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
 
 📍AGÓRA📍
 
