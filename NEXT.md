@@ -7,7 +7,7 @@
 <br />
 
 ---
-## [Harcrendszer](TODO.harcrendszer)
+## [TODO: fegyverek, pajzsok](TODO.fegyverek.pajzsok.md)
 
 Menjünk végig a work rekordokon.
 

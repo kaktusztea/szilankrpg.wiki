@@ -9,15 +9,15 @@
 ---
 ## TODO
 
-- [Karakteralkotás](TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](TODO.karakteralkoto.ods) &nbsp; - &nbsp; [Karakteralkotás manual](TODO.karakteralkotas.manual)
+- [Karakteralkotás](TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](TODO.karakteralkoto.ods)🔺 &nbsp; - &nbsp; [Karakteralkotás manual](TODO.karakteralkotas.manual)🔺
 
-- [Képzettségek](TODO.kepzettsegek) &nbsp; - &nbsp; [Fortélyok](TODO.fortelyok) &nbsp; - &nbsp; [Hátterek](TODO.hatterek)
+- [Képzettségek](TODO.kepzettsegek)🔺 &nbsp; - &nbsp; [Fortélyok](TODO.fortelyok) &nbsp; - &nbsp; [Hátterek](TODO.hatterek)🔺
 
-- [Harcrendszer](TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](TODO.manoverek) &nbsp; - &nbsp;  [Távharc](TODO.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](TODO.fegyverek.pajzsok) &nbsp; - &nbsp; [Vértek, Páncélok](TODO.vertek.pancelok)
+- [Harcrendszer](TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](TODO.manoverek) &nbsp; - &nbsp;  [Távharc](TODO.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](TODO.fegyverek.pajzsok)🔺 &nbsp; - &nbsp; [Vértek, Páncélok](TODO.vertek.pancelok)
 
 - [Tradíciók](TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](TODO.magia)⛔&nbsp; - &nbsp; [Pszí](TODO.pszi)⛔&nbsp; - &nbsp; [Slan](TODO.slan)⛔
 
-- [Hatások, Státuszok](TODO.hatasok.statuszok) &nbsp; - &nbsp; [Szituációk, Próbák](TODO.szituaciok) &nbsp; - &nbsp; [Méregrendszer](TODO.meregrendszer)
+- [Hatások, Státuszok](TODO.hatasok.statuszok)🔺 &nbsp; - &nbsp; [Szituációk, Próbák](TODO.szituaciok)🔺 &nbsp; - &nbsp; [Méregrendszer](TODO.meregrendszer)🔺
 
 ---
 ### STUDY - Mágiarendszer

@@ -22,7 +22,6 @@
 
 🚧work🚧
 
-- Csak Közelharc harcmodorban lehet használni
 - Követelmény: Orvtámadás fortély  (1.fok) + Észrevétlen támadás
 - Sebzés: 1.körben +8 SP, később körönként +4 SP.
 - Szabadulás: 
@@ -43,7 +42,7 @@
 
 📍AGÓRA📍
 
-→ 0,5 pengénél rövidebb fegyverek? Ez jó így?
+→ 0,5 pengénél rövidebb fegyverek? Ez a megfogalmazás jó így?
 
 <br />
 
