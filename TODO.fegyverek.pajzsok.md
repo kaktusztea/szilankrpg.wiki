@@ -18,6 +18,17 @@
 <br />
 
 ---
+### Másfélkezes szabály
+
+🚧work🚧
+
+Márk észrevétele.
+
+A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert az már egységesítve lett.
+
+<br />
+
+---
 ### Garott használat
 
 🚧work🚧
@@ -88,17 +99,6 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
 - Fejvadászkard
   - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
   - spec: ⭕TODO
-
-<br />
-
----
-### Másfélkezes szabály
-
-📍AGÓRA📍
-
-Márk észrevétele.
-
-A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert az már egységesítve lett.
 
 <br />
 
