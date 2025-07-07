@@ -6,16 +6,6 @@
 
 # WORK 🚧
 
-
----
-## Közelharcos fegyverek meghatározása
-
-🚧work🚧
-
-→ 0,5 pengénél rövidebb fegyverek. Beírni.
-
-<br />
-
 ---
 ## Páncélszúró tőrök!
 
