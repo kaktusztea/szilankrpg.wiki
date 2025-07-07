@@ -30,17 +30,6 @@ Frissíteni
 <br />
 
 ---
-## Másfélkezes szabály
-
-🚧work🚧
-
-Márk észrevétele.
-
-A másfélkezes szabályból vegyük ki az Erőbónuszra vonatkozó részt, mert az már egységesítve lett.
-
-<br />
-
----
 ## Garott használat
 
 🚧work🚧
