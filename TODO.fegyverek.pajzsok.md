@@ -8,6 +8,15 @@
 
 
 ---
+## Közelharcos fegyverek meghatározása
+
+🚧work🚧
+
+→ 0,5 pengénél rövidebb fegyverek. Beírni.
+
+<br />
+
+---
 ## Karakteralkotó fegyvertáblázat
 
 🚧work🚧
@@ -48,15 +57,6 @@ Frissíteni
 ---
 ---
 # AGÓRA📍
-
----
-## Közelharcos fegyverek meghatározása
-
-📍AGÓRA📍
-
-→ 0,5 pengénél rövidebb fegyverek? Ez a megfogalmazás jó így?
-
-<br />
 
 ---
 ## [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
