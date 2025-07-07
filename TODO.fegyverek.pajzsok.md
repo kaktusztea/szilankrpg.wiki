@@ -11,7 +11,7 @@
 
 🚧work🚧
 
-Frissíteni. Új Erőbónusz oszlop bejött. A fegyverek VLOOKUP része elcsesződött így. Javítani.
+Frissíteni a betában. Új Erőbónusz oszlop bejött. A fegyverek VLOOKUP része elcsesződött így. Javítani.
 
 
 <br />
