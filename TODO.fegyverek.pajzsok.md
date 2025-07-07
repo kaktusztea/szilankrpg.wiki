@@ -6,6 +6,18 @@
 
 # WORK 🚧
 
+
+---
+## Karakteralkotó fegyvertáblázat
+
+🚧work🚧
+
+Frissíteni
+- új Erőbónusz oszlop
+- 1,5/2 kezes kardoknál a kétkezes és egykezes módok külön rekordot kaptak
+
+<br />
+
 ---
 ## Pajzsok
 
