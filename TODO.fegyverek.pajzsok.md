@@ -29,22 +29,6 @@ Frissíteni
 <br />
 
 ---
-## Garott használat
-
-🚧work🚧
-
-- Követelmény: Orvtámadás fortély  (`1.fok`) + Észrevétlen támadás
-- Sebzés: `1.`körben `+8 SP`, később körönként `+4 SP`.
-- Szabadulás: 
-  - ⭕Belharci szitu?⭕
-  - `TÉ: -30` ; `VÉ: -40`
-- A Garott használója is kiszolgáltatott külső támadó ellen:
-  - Élő pajzs „manőver”: beforgatni magad elé az áldozatot, hogy ne férjenek hozzád. Ezt hogy?
-- Harc helyhez kötve
-
-<br />
-
----
 ---
 # AGÓRA📍
 
