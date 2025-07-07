@@ -111,7 +111,7 @@ Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál lev
 
 📍AGÓRA📍
 
-Például: ostor, garott (lásd fenn), korbács
+Például: ostor, korbács
 
 <br />
 
