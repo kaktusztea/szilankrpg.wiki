@@ -7,15 +7,6 @@
 # WORK 🚧
 
 ---
-## Páncélszúró tőrök!
-
-🚧work🚧
-
-Alacsonyabb harcérték, de automatikus "Pontra támadás" Manőver Ellenpróba siker ha az áldozat a földön van.
-
-<br />
-
----
 ## Karakteralkotó fegyvertáblázat
 
 🚧work🚧
