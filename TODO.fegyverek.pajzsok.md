@@ -11,9 +11,8 @@
 
 🚧work🚧
 
-Frissíteni
-- új Erőbónusz oszlop
-- 1,5/2 kezes kardoknál a kétkezes és egykezes módok külön rekordot kaptak
+Frissíteni. Új Erőbónusz oszlop bejött. A fegyverek VLOOKUP része elcsesződött így. Javítani.
+
 
 <br />
 
