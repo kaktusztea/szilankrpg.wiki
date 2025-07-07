@@ -17,6 +17,15 @@
 <br />
 
 ---
+## Páncélszúró tőrök!
+
+🚧work🚧
+
+Alacsonyabb harcérték, de automatikus "Pontra támadás" Manőver Ellenpróba siker ha az áldozat a földön van.
+
+<br />
+
+---
 ## Karakteralkotó fegyvertáblázat
 
 🚧work🚧
@@ -59,21 +68,14 @@ Frissíteni
 # AGÓRA📍
 
 ---
-## [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
-
-📍AGÓRA📍
-
-Milyen speciális tulajdonságot adjon?
-
-<br />
-
----
 ## Hajítótőr
 
 📍AGÓRA📍
 
-- Legyen kevésbé halálos. A történelemben se jött be igazán. SFÉ bónusz esetleg..
-- Figyelni rá
+- Legyen kevésbé halálos.
+- A történelemben se jött be igazán. SFÉ bónusz esetleg..
+- A hatótávot levettem 10 méterre és az erőbónuszt is korlátoztam.
+- Tudom, hogy ez a klasszik fantasy dobófegyver, de ne legyen ultimate
 
 <br />
 
@@ -108,7 +110,8 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
 
 📍AGÓRA📍
 
-Fortély legyen?
+- Fortély legyen?
+- Erőbónusz: ??
 
 <br />
 
@@ -148,17 +151,19 @@ Például: ostor, garott (lásd fenn), korbács
 <br />
 
 ---
-## Páncélszúró tőrök!
-
-📍AGÓRA📍
-
-Alacsonyabb harcérték, de automatikus "Pontra támadás" Manőver Ellenpróba siker ha az áldozat a földön van.
-
-<br />
-
----
 ## Alabárd talán a legjobb páncélok ellen
 
 📍AGÓRA📍
 
-Nagy átütés!!
+Nagy átütés legyen?
+
+<br />
+
+---
+## [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
+
+📍AGÓRA📍
+
+Milyen speciális tulajdonságot adjon?
+
+<br />
