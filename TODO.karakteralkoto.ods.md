@@ -5,7 +5,7 @@
 🚧work🚧
 
 - 4 új sor: alap harcértékek / Harcmodor - fegyver nélkül
-- Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött
+- Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Pajzs KÉ, TÉ beirni
 - Új sor: lovas harcértékek
 - Felszerelés keret túllépés MGT számítás
