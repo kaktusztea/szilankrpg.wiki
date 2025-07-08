@@ -49,38 +49,26 @@ MIN((VLOOKUP($A31,kezifegyverek_all,4,0), Data.$C$34)
 <br />
 
 ---
-## Hárítófegyverek
+## Hajítófegyverek
 
 📍AGÓRA📍
 
-Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
-
-- Alkarvédő
-  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
-    
-- Köpeny
-  - ⭕TODO
-    
-- Csatakesztyű
-  - ⭕TODO
-    
-- Tonfa
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-    
-- Fejvadászkard
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-
-<br />
-
----
-## Alkalmatlan fegyver dobása
-
-📍AGÓRA📍
+### Nem hajításra készített tárgyaknál / Alkalmatlan fegyver dobása
 
 - Fortély legyen?
 - Erőbónusz: ??
+- Maximális Hatótávjukhoz hozzáadható: ERŐ
+- "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+
+### Speciális fegyver hajítása
+
+Esetleg harci fortély legyen az adott fegyverre?\
+Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani 1-et (pl. egy hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ⭕CÉ-je `2`-vel⭕ emelkedik.
+
+### Slan csillag
+
+Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
+Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 
 <br />
 
@@ -92,21 +80,6 @@ Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktuszt
 Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál levonások.
 - Eltett
 - Kézben
-
-<br />
-
----
-## Fegyverek minősége
-
-📍AGÓRA📍
-
-| Fegyverek minősége | Módosítók       |
-| :-----: | :------------------------- |
-| `+1-es` | `KÉ,TÉ,VÉ:+5, SP:+1`       |
-| `-1-es` | `-5 KÉ, TÉ, VÉ, -1 sebzés`  |
-| `-2-es` | `-10 KÉ,TÉ, VÉ, -3 sebzés?` |
-
-→ Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
 
 <br />
 
@@ -134,5 +107,46 @@ Nagy átütés legyen?
 📍AGÓRA📍
 
 Milyen speciális tulajdonságot adjon?
+
+<br />
+
+---
+## Hárítófegyverek
+
+📍AGÓRA📍
+
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+- Alkarvédő
+  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+    
+- Köpeny
+  - ⭕TODO
+    
+- Csatakesztyű
+  - ⭕TODO
+    
+- Tonfa
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+    
+- Fejvadászkard
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+
+<br />
+
+---
+## Fegyverek minősége
+
+📍AGÓRA📍
+
+| Fegyverek minősége | Módosítók       |
+| :-----: | :------------------------- |
+| `+1-es` | `KÉ,TÉ,VÉ:+5, SP:+1`       |
+| `-1-es` | `-5 KÉ, TÉ, VÉ, -1 sebzés`  |
+| `-2-es` | `-10 KÉ,TÉ, VÉ, -3 sebzés?` |
+
+→ Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
 
 <br />
