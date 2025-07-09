@@ -67,6 +67,19 @@ Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 <br />
 
 ---
+## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+
+📍AGÓRA📍
+
+→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+- Lándzsa (spear)
+- Lovas kopják (lance)
+  - 2 fajta kopja legyen: sima, nehézlovas
+  - általában eltört/beletört találatkor
+
+<br />
+
+---
 ## Nagyobb [lándzsavívó szálfegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_05_landzsavivo_fegyverek.md#l%C3%A1ndzsav%C3%ADv%C3%B3-fegyverek)
 
 📍AGÓRA📍

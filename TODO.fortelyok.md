@@ -61,19 +61,6 @@ De pl. alabárddal már ne? Azt nagyon nehéz.
 <br />
 
 ---
-## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-
-📍AGÓRA📍
-
-→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-- Lándzsa (spear)
-- Lovas kopják (lance)
-  - 2 fajta kopja legyen: sima, nehézlovas
-  - általában eltört/beletört találatkor
-
-<br />
-
----
 ## Állatcsoport Szabad Fortélyok
 
 📍AGÓRA📍
