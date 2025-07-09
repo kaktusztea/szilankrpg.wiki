@@ -44,7 +44,7 @@ Továbbá kell ezekre is:
 <br />
 
 ---
-### [Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
+### [Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 
 #### Ereklyék
 
@@ -57,6 +57,21 @@ Lehet személyiségük, elvárásaik.
 - ereklyének számítanak
 - Csak a hatókörében aktiválódnak a felrúnázott tárgyak.
 - Lehet elvárása, pl. csak Kyr vérű hordozhatja. Ha ez nem teljesül, nem bocsájtja ki az aktiváló hatást.
+
+Ilyeneket tudhatnak pl:
+- Tagadó hatások
+  - Manatagadás
+  - Mágiatagadás
+  - adott arkánum tiltása / gyengítése
+- Aktív okozás
+  - Asztrális/Mentális hatás (Áldás/Átok)
+
+
+**Befogadottak**: rájuk nem vonatkoznak a tiltó hatások
+- Lehetséges feltételek a Befogadott státuszra - ereklyétől függ, hogy milyen feltétele van
+  - Aki szakrális esküt tett a szakrális varázstárgyra (ha szakrális az ereklye)
+  - családtag szövetséges kapcsolat
+  - passzoló jellem
 
 <br />
 

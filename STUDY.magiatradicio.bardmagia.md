@@ -13,7 +13,7 @@ Követelmény:
 - Asztrálmágia
 - Mentálmágia
 - Sors Érzékelés
-- Elemi mégia
+- Elemi mágia
   - Fókuszált fény: ez az 1 formula van benne.
 
 
