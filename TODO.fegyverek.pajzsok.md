@@ -31,6 +31,20 @@
 # AGÓRA📍
 
 ---
+## [Másodlagos sebzési típus, alkalmatlan sebzési típus](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_05_fegyver_sebzes_jellege.md#els%C5%91dleges-sebz%C3%A9si-t%C3%ADpus)
+
+Jelenleg ez van:
+
+```
+TÉ: -10  → másodlagos sebzési típussal
+TÉ: -20  → alkalmatlan sebzési típussal
+```
+
+Használjuk itt a `Hátrány-1` TÉ dobásra módszert, vagy az túl durva felbontás, maradjon a fenti két érték?
+
+<br />
+
+---
 ## Hajítótőr
 
 📍AGÓRA📍
