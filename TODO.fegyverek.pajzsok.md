@@ -7,15 +7,6 @@
 # WORK 🚧
 
 ---
-## Fegyver Erőlimit (új mező)
-
-🚧work🚧
-
-Írni róla a doksiban.
-
-<br />
-
----
 ## Pajzsok
 
 🚧work🚧
