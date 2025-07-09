@@ -13,7 +13,7 @@ Példa: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte
 ---
 ## Mágia hangulat példa #1.
 
-*Ide írd.*
+⭕*Ide írd a mini történeted.*⭕
 
 <br />
 
