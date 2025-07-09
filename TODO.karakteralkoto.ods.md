@@ -5,7 +5,7 @@
 🚧work🚧
 
 - Teljes harcértékek: `KÉ, TÉ/CÉ, VÉ/Osztó` mezők work cellákra bontása
-- 4 új sor: alap harcértékek / Harcmodor - fegyver nélkül
+- `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - fegyver nélkül
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Új sor: lovas harcértékek
 - Felszerelés keret túllépés MGT számítás
