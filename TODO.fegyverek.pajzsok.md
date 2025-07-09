@@ -7,17 +7,11 @@
 # WORK 🚧
 
 ---
-## Karakteralkotó fegyvertáblázat
+## Fegyver Erőlimit (új mező)
 
 🚧work🚧
 
-Frissíteni a betában. Új Erőbónusz oszlop bejött.
-
-A fegyverek SP oszlop része elcsesződött. Javítani plusz az Erőbónusz minimuma számítson.
-
-```
-MIN((VLOOKUP($A31,kezifegyverek_all,4,0), Data.$C$34)
-```
+Írni róla a doksiban.
 
 <br />
 
