@@ -102,6 +102,15 @@ Nagy átütés legyen?
 <br />
 
 ---
+## [Mara-sequor](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
+
+📍AGÓRA📍
+
+Milyen speciális tulajdonságot adjon?
+
+<br />
+
+---
 ## [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
 
 📍AGÓRA📍
