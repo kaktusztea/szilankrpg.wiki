@@ -6,14 +6,16 @@ Jellegzetes mágia jeleneteket leírni, leiratni többiekkel.
 
 Elég egy pár mondatos, hangulatos jelenet. Nem kell szabályhoz kapcsolódniuk.
 
-Példa: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
+Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+
+🟢Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
 
 <br />
 
 ---
 ## Mágia hangulat példa #1.
 
-⭕*Ide írd a mini történeted.*⭕
+⭕ *Ide írd a mini történeted.* ⭕
 
 <br />
 
