@@ -19,7 +19,6 @@
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
-- Távharc KÉ-be Önuralom VAGY Erő számít. Most csak Önuralom fixen. [Bővebben](TODO.tavharc.md#cé-számítása-önuralom--erő-beszámítása)
 
 <br />
 
