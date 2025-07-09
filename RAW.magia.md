@@ -2,9 +2,9 @@
 
 ## Közösségi mágia-hangulat ötletelés
 
-Jellegzetes mágia jeleneteket leírni, leiratni többiekkel.
+Írjunk jellegzetes varázslás-jeleneteket. A cél a hangulat megragadása, semmilyen szabályrendszerhez nem kell alkalmazkodni. Ha sok ilyen összejön, akkor ezek segítségével próbálunk majd hangulatos mágiarendszert alkotni.
 
-Elég egy pár mondatos, hangulatos jelenet. Nem kell szabályhoz kapcsolódniuk.
+Elég egy pár mondatos, hangulatos jelenet.
 
 Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
