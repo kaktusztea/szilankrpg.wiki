@@ -2,6 +2,8 @@
 
 ### [Fegyverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
+### [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
+
 <br />
 
 # WORK 🚧
@@ -46,7 +48,7 @@ TÉ: -20  → alkalmatlan sebzési típussal
   - Hatás: `Hátrány-1` Sebzésdobásra
 - "Sebzés alkalmatlan sebzéstípussal"
   - `Hátrány-2` Sebzésdobásra
-  - `Hátrány-1` TÉ dobásra
+  - `Hátrány-1` `TÉ` dobásra
 
 <br />
 
@@ -79,22 +81,44 @@ Megjegyzés: Automatikusan jár rá a Közeli lövés fortélynál leírt `CÉ:+
 
 📍AGÓRA📍
 
-### Nem hajításra készített tárgyaknál / Alkalmatlan fegyver dobása
+<br />
 
-- Fortély legyen?
+### Nem dobásra készített tárgyak hajítása (új harci helyzet (státusz))
+
+- Hatás:
+  - `Hátrány-1` Sebzésdobásra
+  - `Hátrány-1` `CÉ` dobásra
+
+Kérdések:
+- Fortély legyen hozzá: "Spontán dobó"
+  - Nincs hátrány
 - Erőbónusz: ??
 - Maximális Hatótávjukhoz hozzáadható: ERŐ
 - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
 
-### Speciális fegyver hajítása
+<br />
 
-Esetleg harci fortély legyen az adott fegyverre?\
-Hatása: A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani 1-et (pl. egy hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ⭕CÉ-je `2`-vel⭕ emelkedik.
+### Alkalmatlan fegyver dobása (új harci helyzet (státusz))
 
+- Hatás:
+  - `Hátrány-2` Sebzésdobásra
+  - `Hátrány-2` `CÉ` dobásra
+
+Kérdések:
+- Fortély legyen hozzá: "Speciális fegyver hajítása"
+  -  `1.fok`
+    -  `Hátrány-1` Sebzésdobásra
+    - `Hátrány-1` `CÉ` dobásra
+  - `2.fok`: Nincs hátrány
+  - Megjegyzés: minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver
+    - büntetései csökkennek 
+    - ⭕CÉ-je `2`-vel⭕ emelkedik (fokonként)
+
+<br />
 ### Slan csillag
 
-Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)\
-Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
+- Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)
+- Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
 
 <br />
 
@@ -132,7 +156,7 @@ Például: ostor, korbács
 <br />
 
 ---
-## Alabárd talán a legjobb páncélok ellen
+## [Alabárd](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_05_landzsavivo_fegyverek.md) talán a legjobb páncélok ellen
 
 📍AGÓRA📍
 
@@ -164,6 +188,8 @@ Milyen speciális tulajdonságot adjon?
 📍AGÓRA📍
 
 Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
 
 - Alkarvédő
   - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
