@@ -34,9 +34,9 @@ TÉ: -20  → alkalmatlan sebzési típussal
 ###  `MODELL-B`
 
 Új Harci helyzetek (Státuszok):
-- "Sebzés: másodlagos sebzési típussal"
+- "Sebzés másodlagos sebzéstípussal"
   - Hatás: `Hátrány-1` Sebzésdobásra
-- "Sebzés: alkalmatlan sebzési típussal"
+- "Sebzés alkalmatlan sebzéstípussal"
   - `Hátrány-2` Sebzésdobásra
   - `Hátrány-1` TÉ dobásra
 
