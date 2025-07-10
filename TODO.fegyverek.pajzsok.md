@@ -59,6 +59,7 @@ TÉ: -20  → alkalmatlan sebzési típussal
 - 🚧work🚧Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokoknál van. Kifejteni, vagy utalni rájuk a Harcrendszer alatt is.
 - ⭕ Pajzs TÉ büntiket lehetne növelni.
   - Ez amúgy az "MGT bünti szimuláció", mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
+  - Karakteralkotó ods is kövesse le!
 - Jelenleg konstans módosítók vannak a Tulajdonságpróbákra és Képzettségpróbákra
   - ⭕ Előny/Hátrány Hatás modellre alakítsuk, vagy a mostani túl finom felbontású és nem lehet?
  
@@ -89,13 +90,9 @@ Megjegyzés: Automatikusan jár rá a Közeli lövés fortélynál leírt `CÉ:+
 <br />
 
 ---
-## Hajítófegyverek
+### Nem dobásra készített tárgyak hajítása (új harci helyzet (státusz))
 
 📍AGÓRA📍
-
-<br />
-
-### Nem dobásra készített tárgyak hajítása (új harci helyzet (státusz))
 
 - Hatás:
   - `Hátrány-1` Sebzésdobásra
@@ -110,7 +107,10 @@ Kérdések:
 
 <br />
 
+---
 ### Alkalmatlan fegyver dobása (új harci helyzet (státusz))
+
+📍AGÓRA📍
 
 - Hatás:
   - `Hátrány-2` Sebzésdobásra
@@ -127,7 +127,11 @@ Kérdések:
     - ⭕CÉ-je `2`-vel⭕ emelkedik (fokonként)
 
 <br />
+
+---
 ### Slan csillag
+
+📍AGÓRA📍
 
 - Nevetséges sebzése van, de ha durvább lenne, akkor mindenki ezt használná. (Bár lehet, hogy tényleg nem sebez nagyot...)
 - Esetleg lehetne nagyobb sebzése, de az SFÉ 2x, vagy 3x annyit védjen ellene.
@@ -135,7 +139,7 @@ Kérdések:
 <br />
 
 ---
-## [Lándzsa, Lovas kopják harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
 📍AGÓRA📍
 
