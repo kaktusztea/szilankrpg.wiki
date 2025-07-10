@@ -30,7 +30,7 @@
 
 📍AGÓRA📍
 
-TODO: Jó lesz a `MODELL-B`?
+⭕ TODO: Jó lesz a `MODELL-B`?
 
 ### `MODELL-A` (aktuális)
 
@@ -57,10 +57,10 @@ TÉ: -20  → alkalmatlan sebzési típussal
 
 [Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
 - 🚧work🚧Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokoknál van. Kifejteni, vagy utalni rájuk a Harcrendszer alatt is.
-- Pajzs TÉ büntiket lehetne növelni.
+- ⭕ Pajzs TÉ büntiket lehetne növelni.
   - Ez amúgy az "MGT bünti szimuláció", mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
-- Jelenleg konstans módosítók vannak a  Tulajdonságpróbákra és Képzettségpróbákra
-  - Előny/Hátrány Hatás modellre alakítsuk, vagy a mostani túl finom felbontású és nem lehet?
+- Jelenleg konstans módosítók vannak a Tulajdonságpróbákra és Képzettségpróbákra
+  - ⭕ Előny/Hátrány Hatás modellre alakítsuk, vagy a mostani túl finom felbontású és nem lehet?
  
 <br />
 
@@ -69,10 +69,10 @@ TÉ: -20  → alkalmatlan sebzési típussal
 
 📍AGÓRA📍
 
-- Legyen kevésbé halálos.
-- A történelemben se jött be igazán. SFÉ bónusz esetleg..
+Átalakítottam
+- Legyen kevésbé halálos, a történelemben se jött be igazán. Tudom, hogy ez a klasszik fantasy dobófegyver, de ne legyen ultimate.
 - A hatótávot levettem 10 méterre és az erőbónuszt is korlátoztam.
-- Tudom, hogy ez a klasszik fantasy dobófegyver, de ne legyen ultimate
+- SFÉ bónusz ellene esetleg, mint a parittyánál? (ott dupla az SFÉ)
 
 ```
 SP: +0
