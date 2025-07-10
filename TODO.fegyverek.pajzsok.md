@@ -43,7 +43,7 @@ TÉ: -20  → alkalmatlan sebzési típussal
 <br />
 
 ---
-## Hajítótőr
+## [Hajítótőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_06_hajitofegyverek.md)
 
 📍AGÓRA📍
 
