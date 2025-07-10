@@ -52,6 +52,17 @@ TÉ: -20  → alkalmatlan sebzési típussal
 - A hatótávot levettem 10 méterre és az erőbónuszt is korlátoztam.
 - Tudom, hogy ez a klasszik fantasy dobófegyver, de ne legyen ultimate
 
+```
+SP: +0
+Erőbónusz limit: 1
+Sebzés módja: S
+Átütés: 0
+KÉ: 12
+CÉ: +4
+Osztó: 2
+Hatótáv: 10m
+```
+
 <br />
 
 ---
