@@ -6,20 +6,21 @@
 
 # WORK 🚧
 
-\-
+---
+### Ár
+
+🚧work🚧
+
+az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
+
+OK.
+
+<br />
 
 ---
 ---
 # AGÓRA📍
 
----
-### Ár
-
-📍AGÓRA📍
-
-az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
-
-<br />
 
 ---
 ### MGT és fizikai próbadobások

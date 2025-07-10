@@ -35,6 +35,8 @@ Lassú, egyenletes alá tartozzanak ezek is?
 | Lassú, egyenletes | `5x` | Lassú séta, léptetés lovon.<br />⭕Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕<br />⭕(Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕ |
 | :---------------- | :--: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
+Eredmény: Tömeg mint cél: lassú és nagy, k6 kit talál el.
+
 <br />
 
 ---
@@ -42,14 +44,8 @@ Lassú, egyenletes alá tartozzanak ezek is?
 
 Eltalálhat mást! Tömeg `%` dobás. Legyen?
 
-<br />
-
----
-## Távolsági támadások
-
-📍AGÓRA📍
-
-Itt is legyen `CÉ:-20` levonás a `2.` támadás után, mint a kézifegyvereknél?
+Ez kiemelt helyzet:
+- kiszámolni a Tömeg VÉ-t is. Ha azt eltalálta, akkor társat találtál el. A mellette álló társat találtad el.
 
 <br />
 
