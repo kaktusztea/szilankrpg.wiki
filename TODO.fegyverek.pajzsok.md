@@ -61,6 +61,7 @@ KÉ: 12
 CÉ: +4
 Osztó: 2
 Hatótáv: 10m
+Megjegyzés: Automatikusan jár rá a Közeli lövés fortélynál leírt `CÉ:+10` bónusz ha a célpont Cellaszáma `1`
 ```
 
 <br />
