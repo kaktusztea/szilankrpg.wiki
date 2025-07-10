@@ -21,16 +21,9 @@
 
 <br />
 
----
----
-# AGÓRA📍
-
----
 ## [Másodlagos sebzési típus, alkalmatlan sebzési típus](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_05_fegyver_sebzes_jellege.md#els%C5%91dleges-sebz%C3%A9si-t%C3%ADpus)
 
-📍AGÓRA📍
-
-⭕ TODO: Jó lesz a `MODELL-B`?
+🚧work🚧
 
 ### `MODELL-A` (aktuális)
 
@@ -46,24 +39,22 @@ TÉ: -20  → alkalmatlan sebzési típussal
   - Hatás: `Hátrány-1` Sebzésdobásra
 - "Sebzés alkalmatlan sebzéstípussal"
   - `Hátrány-2` Sebzésdobásra
-  - `Hátrány-1` `TÉ` dobásra
+
+<br />
+
+## Pajzshasználat és büntetései
+
+🚧work🚧
+
+[Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
+
+Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokoknál van. Kifejteni, vagy utalni rájuk a Harcrendszer alatt is.
 
 <br />
 
 ---
-## Pajzshasználat és büntetései
-
-📍AGÓRA📍
-
-[Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
-- 🚧work🚧Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokoknál van. Kifejteni, vagy utalni rájuk a Harcrendszer alatt is.
-- ⭕ Pajzs TÉ büntiket lehetne növelni.
-  - Ez amúgy az "MGT bünti szimuláció", mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
-  - Karakteralkotó ods is kövesse le!
-- Jelenleg konstans módosítók vannak a Tulajdonságpróbákra és Képzettségpróbákra
-  - ⭕ Előny/Hátrány Hatás modellre alakítsuk, vagy a mostani túl finom felbontású és nem lehet?
- 
-<br />
+---
+# AGÓRA📍
 
 ---
 ## [Hajítótőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_06_hajitofegyverek.md)
@@ -90,9 +81,18 @@ Megjegyzés: Automatikusan jár rá a Közeli lövés fortélynál leírt `CÉ:+
 <br />
 
 ---
+## Hajitás képzettség
+
+`12.szint`: minden nem dobásra készitett tárgyat a Dobótőr értékeivel tud dobni (Bullseye).
+
+<br />
+
+---
 ### Nem dobásra készített tárgyak hajítása (új harci helyzet (státusz))
 
 📍AGÓRA📍
+
+Tárgy CÉ: 0
 
 - Hatás:
   - `Hátrány-1` Sebzésdobásra
@@ -100,8 +100,9 @@ Megjegyzés: Automatikusan jár rá a Közeli lövés fortélynál leírt `CÉ:+
 
 Kérdések:
 - Fortély legyen hozzá: "Spontán dobó"
-  - Nincs hátrány
-- Erőbónusz: ??
+  - `1`.fok: Nincs hátrány - OK
+  - `2`.fok: `Osztó: 2`
+- Erőbónusz limit: tárgytól függ, KM dönt
 - Maximális Hatótávjukhoz hozzáadható: ERŐ
 - "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
 
@@ -123,8 +124,8 @@ Kérdések:
     - `Hátrány-1` `CÉ` dobásra
   - `2.fok`: Nincs hátrány
   - Megjegyzés: minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver
-    - büntetései csökkennek 
-    - ⭕CÉ-je `2`-vel⭕ emelkedik (fokonként)
+
+OK
 
 <br />
 
@@ -139,6 +140,31 @@ Kérdések:
 <br />
 
 ---
+## Új Harcmodor: Ostorharc
+
+📍AGÓRA📍
+
+Például: 
+- ostor
+- ostorkard (Urumi) (Mf fortély nélkül esélyesen megvágod magad, 30% eséllye. Ha TÉ dobás 30 alatti)
+- korbács
+
+<br />
+
+---
+## Fegyverek minősége (Ideája)
+
+📍AGÓRA📍
+
+| Fegyverek minősége | Módosítók                   |
+| :----------------: | :-------------------------- |
+|      `+1-es`       | `KÉ:+1; TÉ,CÉ,VÉ:+2; SP:+1` |
+|      `-1-es`       | `KÉ:-1; TÉ,CÉ,VÉ:-2, SP:-1` |
+|      `-2-es`       | `KÉ:-2; TÉ,CÉ,VÉ:-4, SP:-2` |
+
+<br />
+
+---
 ## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
 📍AGÓRA📍
@@ -148,53 +174,6 @@ Kérdések:
 - Lovas kopják (lance)
   - 2 fajta kopja legyen: sima, nehézlovas
   - általában eltört/beletört találatkor
-
-<br />
-
----
-## Nagyobb [lándzsavívó szálfegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_05_landzsavivo_fegyverek.md#l%C3%A1ndzsav%C3%ADv%C3%B3-fegyverek)
-
-📍AGÓRA📍
-
-Legyen MGT értékük? Ne, de Tulajdonságpróba és Képzettségpróbánál levonások.
-- Eltett
-- Kézben
-
-<br />
-
----
-## Harc egyedi fegyverekkel
-
-📍AGÓRA📍
-
-Például: ostor, korbács
-
-<br />
-
----
-## [Alabárd](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_05_landzsavivo_fegyverek.md) talán a legjobb páncélok ellen
-
-📍AGÓRA📍
-
-Nagy átütés legyen?
-
-<br />
-
----
-## [Mara-sequor](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
-
-📍AGÓRA📍
-
-Milyen speciális tulajdonságot adjon?
-
-<br />
-
----
-## [Meneth](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md)
-
-📍AGÓRA📍
-
-Milyen speciális tulajdonságot adjon?
 
 <br />
 
@@ -223,20 +202,5 @@ Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
 - Fejvadászkard
   - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
   - spec: ⭕TODO
-
-<br />
-
----
-## Fegyverek minősége
-
-📍AGÓRA📍
-
-| Fegyverek minősége | Módosítók       |
-| :-----: | :------------------------- |
-| `+1-es` | `KÉ,TÉ,VÉ:+5, SP:+1`       |
-| `-1-es` | `-5 KÉ, TÉ, VÉ, -1 sebzés`  |
-| `-2-es` | `-10 KÉ,TÉ, VÉ, -3 sebzés?` |
-
-→ Számszeríjnál `CÉ:-10` (vagy több) kategóriánként, mert ott súlyosabb a pontatlanság.
 
 <br />
