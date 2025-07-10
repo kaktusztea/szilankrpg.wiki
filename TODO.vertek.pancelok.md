@@ -27,6 +27,8 @@ OK.
 
 📍AGÓRA📍
 
+Következő Agórán közösen.
+
 - `0-10`: nincs bünti
 - `11-20`: `Hátrány-1` próbákra
 - `21-30`: `Hátrány-2` próbákra

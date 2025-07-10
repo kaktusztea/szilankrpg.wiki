@@ -30,6 +30,9 @@
 
 ... egy hátrány elhárítása, pl. szemedből kitörlöd a vért?
 
+Igen.
+1 Akció, vagy 1 kör (égő ruha), vagy Több kör.
+
 <br />
 
 ---

@@ -13,7 +13,7 @@
 # AGÓRA📍
 
 ---
-## Tuajdonságok `+4/+5` foka
+## Tulajdonságok `+4/+5` foka
 
 [Kidolgozni](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
 
@@ -25,6 +25,8 @@
 📍AGÓRA📍
 
 Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovagok.
+
+Eredmény: Kalandozónak általában nincs, setting függő.
 
 <br />
 
@@ -43,6 +45,10 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 ## Mágikus tradíciók későbbi tanulása ötlet
 
 📍AGÓRA📍
+
+Agóra: többen az ésszerű kezelésére. Egy elegáns megoldást keresni.
+Tényleg annyira táp együtt?
+
 
 Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 3. szinttől "aktívak".\
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?

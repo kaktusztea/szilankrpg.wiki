@@ -68,6 +68,8 @@ Ellenfél vért SFÉ nem számít. De mi van ezekkel?
 - Aranyharang
 - Elemi Erő aura (már be van írva, nem...?)
 
+Mindenen átmegy.
+
 ---
 ## [ADR: Harckeret](ADR.harckeret)
 
