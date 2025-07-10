@@ -17,6 +17,13 @@
 <br />
 
 ---
+## Statikus harcérték módosítók egységesítése
+
+Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
+
+<br />
+
+---
 ## Pajzsok
 
 🚧work🚧

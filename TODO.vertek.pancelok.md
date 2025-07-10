@@ -33,6 +33,9 @@ az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehe
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
+Hasonlóan legyen ehhez?
+- [Pajzshasználat fortély - Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
+
 <br />
 
 ---
@@ -40,7 +43,7 @@ az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehe
 
 📍AGÓRA📍
 
-Képzettségpróbáknál is csökkenjen a büntetés?
+Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által?
 
 <br />
 
@@ -48,3 +51,5 @@ Képzettségpróbáknál is csökkenjen a büntetés?
 ## SFÉ: Páncél struktúrák
 
 [Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
+
+---
