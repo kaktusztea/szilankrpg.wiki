@@ -7,6 +7,14 @@
 # WORK 🚧
 
 ---
+## Cellaszám fogalom kivezetése
+
+- [Hajítófegyverek: hajítótőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_06_hajitofegyverek.md)
+- [Közeli lövés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kozeli_loves.md)
+
+<br />
+
+---
 ## Pajzsok
 
 🚧work🚧
