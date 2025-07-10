@@ -1,36 +1,23 @@
 # Fegyverek, Pajzsok TODO
 
+---
+
 ### [Fegyverek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
 ### [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
+
+---
 
 <br />
 
 # WORK 🚧
 
 ---
-## Cellaszám fogalom kivezetése
-
-- [Hajítófegyverek: hajítótőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_06_hajitofegyverek.md)
-- [Közeli lövés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kozeli_loves.md)
-
-<br />
-
----
 ## Statikus harcérték módosítók egységesítése
-
-Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
-
-<br />
-
----
-## Pajzsok
 
 🚧work🚧
 
-- Pajzs TÉ büntiket lehetne növelni. Ez az MGT bünti szimuláció, mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
-- Pajzs TÉ levonás nincs egyértelműsítve csak a fortély fokoknál van. Kifejteni.
-- [Pajzshasználat fortély - Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
+Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
 
 <br />
 
@@ -40,6 +27,10 @@
 
 ---
 ## [Másodlagos sebzési típus, alkalmatlan sebzési típus](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_05_fegyver_sebzes_jellege.md#els%C5%91dleges-sebz%C3%A9si-t%C3%ADpus)
+
+📍AGÓRA📍
+
+TODO: Jó lesz a `MODELL-B`?
 
 ### `MODELL-A` (aktuális)
 
@@ -57,6 +48,20 @@ TÉ: -20  → alkalmatlan sebzési típussal
   - `Hátrány-2` Sebzésdobásra
   - `Hátrány-1` `TÉ` dobásra
 
+<br />
+
+---
+## Pajzshasználat és büntetései
+
+📍AGÓRA📍
+
+[Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
+- 🚧work🚧Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokoknál van. Kifejteni, vagy utalni rájuk a Harcrendszer alatt is.
+- Pajzs TÉ büntiket lehetne növelni.
+  - Ez amúgy az "MGT bünti szimuláció", mert inkább rögtön átváltjuk `TÉ` (és `KÉ`?) büntetésbe.
+- Jelenleg konstans módosítók vannak a  Tulajdonságpróbákra és Képzettségpróbákra
+  - Előny/Hátrány Hatás modellre alakítsuk, vagy a mostani túl finom felbontású és nem lehet?
+ 
 <br />
 
 ---
