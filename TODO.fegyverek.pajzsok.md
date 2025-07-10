@@ -38,7 +38,7 @@ TÉ: -20  → alkalmatlan sebzési típussal
   - Hatás: `Hátrány-1` Sebzésdobásra
 - "Sebzés: alkalmatlan sebzési típussal"
   - `Hátrány-2` Sebzésdobásra
-  - Hatás: `Hátrány-1` TÉ dobásra
+  - `Hátrány-1` TÉ dobásra
 
 <br />
 
