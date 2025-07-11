@@ -182,17 +182,6 @@ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_alta
 <br />
 
 ---
-## Játék jellege - kísérők
-
-📍AGÓRA📍
-
-Van -e a karaktereknek kísérője, fegyverhordozója? Varázslók, papok, lovagok.
-
-Eredmény: Kalandozónak általában nincs, setting függő.
-
-<br />
-
----
 ## Tradíciók vs Faj Tradíciók
 
 📍AGÓRA📍
