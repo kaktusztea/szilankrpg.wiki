@@ -22,8 +22,6 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 → [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
 
-
----
 ## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
 📍AGÓRA📍
@@ -68,7 +66,6 @@ Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
 ---
 # Vértek, Páncélok TODO
 
----
 ### MGT és fizikai próbadobások
 
 📍AGÓRA📍
@@ -101,7 +98,7 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 
 [Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
 
-
+<br />
 
 ---
 ---
@@ -160,13 +157,12 @@ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_alta
 
 [Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
+<br />
 
 ---
 ---
 # Karakterlakotás 📍
 
-
----
 ## Tulajdonságok `+4/+5` foka
 
 [Kidolgozni](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
@@ -208,7 +204,6 @@ Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növ
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
 
 <br />
-
 
 ---
 ---
@@ -281,7 +276,6 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 ---
 # Fortélyok📍
 
----
 ## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md)
 
 📍AGÓRA📍
@@ -401,7 +395,6 @@ Jók az értékek a táblázatban?
 ---
 # Hátterek 📍
 
----
 ## Potenciális új Karma-Háttér ötletek
 
 Ezeket átnézni.
