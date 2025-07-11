@@ -13,6 +13,7 @@
   - Pajzshasználat 3. fok: VÉ:+5
   - TÉ levonások hozzaigazitása
 - [Fegyvertáblázat](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md) módositasok hozzaigazitása
+ - Alabárdot 2 sorba szedni (S/V és Z)
 - [Pajzs fegyvertáblázat](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_09_pajzs_fegyverek.md) értékek hozzaigazitása
 - Slan csillag átnevezve → Dobócsillag
 - Íves: nem csak boolean. `+2SP/fok`. Van `2`-es érték is.
