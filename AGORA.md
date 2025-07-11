@@ -476,7 +476,7 @@ Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy mé
 
 ## [Slan (ADR)](ADR.slan)
 
-## [Slan (STUD)](STUDY.slan)
+## [Slan (STUDY)](STUDY.slan)
 
 <br />
 
