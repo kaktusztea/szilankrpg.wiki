@@ -5,12 +5,6 @@ Hatások és Státuszok, amelyek Hatásokból épülnek fel.
 
 <br />
 
-## ⭕ Kérdések
-
-Bővebben itt: [TODO.hatasok.statuszok](TODO.hatasok.statuszok.md)
-
-<br />
-
 ---
 ## ⚜️ Hatások
 

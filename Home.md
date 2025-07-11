@@ -7,17 +7,34 @@
 → [Feature teszt lista](feature.teszt)
 
 ---
-## TODO
+## Hosszútávú terv
 
-- [Karakteralkotás](TODO.karakteralkotas) &nbsp; - &nbsp; [Karakteralkotó ods](TODO.karakteralkoto.ods)🔺 &nbsp; - &nbsp; [Karakteralkotás manual](TODO.karakteralkotas.manual)🔺
+- `1.` Maradék **TODO** elemek feldolgozása
+  - [NEXT work](NEXT)
+  - [AGÓRA](AGORA)
+- `2.` [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md)
+  - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével
+  - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
+- `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
+- `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok hangolása
+- `5.` [Slan Tradíció/Misztérium](STUDY.slan) kidolgozása
+- `6.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
+- `7.` [Karakteralkotás manual step-by-step](https://github.com/kaktusztea/szilankrpg/wiki/TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
+- `8.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
+- `9.` Szöveggondozás: átolvasni a kész fejezeteket
+- `10.` Mágiarendszerbe belekezdeni
+  - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
+  - [Mágia célzás](STUDY.magikus.celzas)
+  - Mágia kezdeményezés, Rizikó-dobás véglegesítése
+  - Legalább 1 arkánum kidolgozása tesztelés céljából
 
-- [Képzettségek](TODO.kepzettsegek)🔺 &nbsp; - &nbsp; [Fortélyok](TODO.fortelyok) &nbsp; - &nbsp; [Hátterek](TODO.hatterek)🔺
+---
+## Karakteralkotás TODOs
 
-- [Harcrendszer](TODO.harcrendszer) &nbsp; - &nbsp; [Manőverek](TODO.manoverek) &nbsp; - &nbsp;  [Távharc](TODO.tavharc) &nbsp; - &nbsp; [Fegyverek, pajzsok](TODO.fegyverek.pajzsok)🔺 &nbsp; - &nbsp; [Vértek, Páncélok](TODO.vertek.pancelok)
+ - [Karakteralkotó ods](TODO.karakteralkoto.ods) 
+ - [Karakteralkotás manual](TODO.karakteralkotas.manual)
 
-- [Tradíciók](TODO.tradiciok)⛔&nbsp; - &nbsp; [Mágia](TODO.magia)⛔&nbsp; - &nbsp; [Pszí](TODO.pszi)⛔&nbsp; - &nbsp; [Slan](TODO.slan)⛔
-
-- [Hatások, Státuszok](TODO.hatasok.statuszok)🔺 &nbsp; - &nbsp; [Szituációk, Próbák](TODO.szituaciok)🔺 &nbsp; - &nbsp; [Méregrendszer](TODO.meregrendszer)🔺
+<br />
 
 ---
 ### STUDY - Mágiarendszer
@@ -38,6 +55,9 @@
 - [Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 - [Mágikus célzás](STUDY.magikus.celzas)
 - [Mágia sebzése](STUDY.magia.sebzese)
+- [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok.md)
+- [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok.md)
+- [TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas.md)
 
 <br/>
 
@@ -150,3 +170,18 @@
 - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01.md)
+- [TODO: Fortélyok](TODO.fortelyok) 
+- [TODO: Harcrendszer](TODO.harcrendszer)
+- [TODO: Hátterek](TODO.hatterek)
+- [TODO: Képzettségek](TODO.kepzettsegek)
+- [TODO: Manőverek](TODO.manoverek)
+- [TODO: Méregrendszer](TODO.meregrendszer)
+- [TODO: Távharc](TODO.tavharc)
+- [TODO: Fegyverek, pajzsok](TODO.fegyverek.pajzsok)
+- [TODO: Vértek, Páncélok](TODO.vertek.pancelok)
+
+Ideiglenesen itt tartjuk ezeket, míg bele nem kezdünk a témájukba:
+- [Mágia](TODO.magia)
+- [Pszí](TODO.pszi)
+- [Slan](TODO.slan)
+- [Tradíciók](TODO.tradiciok)

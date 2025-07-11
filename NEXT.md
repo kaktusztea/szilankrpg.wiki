@@ -6,31 +6,375 @@
 
 <br />
 
----
-## [TODO: fegyverek, pajzsok](TODO.fegyverek.pajzsok)
+# Fegyverek, harcrendszer 🚧
 
-Menjünk végig a work rekordokon.
+---
+### Hajítás nem dobásra készített tárgyakkal
+
+Nem dobásra készített tárgyak hajítása (új harci helyzet (státusz))
+
+🚧work🚧
+
+DONE
+
+Tárgy CÉ: 0
+
+- Hatás:
+  - `Hátrány-1` Sebzésdobásra
+  - `Hátrány-1` `CÉ` dobásra
+
+Kérdések:
+- Fortély legyen hozzá: "Spontán dobó"
+  - `1`.fok: Nincs hátrány - OK
+  - `2`.fok: `Osztó: 2`
+- Erőbónusz limit: tárgytól függ, KM dönt
+- Maximális Hatótávjukhoz hozzáadható: ERŐ
+- "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
+
+<br />
+
+---
+### Hajítás alkalmatlan fegyverrel (új harci helyzet (státusz))
+
+🚧work🚧
+
+DONE
+
+- Hatás:
+  - `Hátrány-2` Sebzésdobásra
+  - `Hátrány-2` `CÉ` dobásra
+
+Kérdések:
+- Fortély legyen hozzá: "Speciális fegyver hajítása"
+  -  `1.fok`
+    -  `Hátrány-1` Sebzésdobásra
+    - `Hátrány-1` `CÉ` dobásra
+  - `2.fok`: Nincs hátrány
+  - Megjegyzés: minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver
+
+<br />
+
+---
+### Slan csillag
+
+🚧work🚧
+
+DONE
+
+SFÉ 2x, vagy 3x annyit védjen ellene.
+
+<br />
+
+---
+## Cellaszám fogalom kivezetése
+
+🚧work🚧
+
+- [Hajítófegyverek: hajítótőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_06_hajitofegyverek.md)
+- [Közeli lövés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kozeli_loves.md)
+
+<br />
+
+
+---
+### Páncélok Ára
+
+🚧work🚧
+
+az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
+
+OK.
+
+<br />
+
+---
+##  ["Szorzó - Mozgás" módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3)
+
+🚧work🚧
+### Kitérés lövés elől sikertelen eset
+
+A lövész ilyenkor milyen szorzóval lő?
+
+### Többen harcolnak, bármelyik fél eltalálása jó
+
+Közéjük lövés. Mi legyen a "Szorzó - Mozgás"?
+
+Lassú, egyenletes alá tartozzanak ezek is?
+
+| Lassú, egyenletes | `5x` | Lassú séta, léptetés lovon.<br />⭕Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕<br />⭕(Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕ |
+| :---------------- | :--: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
+Eredmény: Tömeg mint cél: lassú és nagy, k6 kit talál el.
+
+<br />
+
+---
+## Elvétett lövés
+
+🚧work🚧
+
+Eltalálhat mást! Tömeg `%` dobás. Legyen?
+
+Ez kiemelt helyzet:
+- kiszámolni a Tömeg VÉ-t is. Ha azt eltalálta, akkor társat találtál el. A mellette álló társat találtad el.
+
+<br />
+
+---
+## Új Harcmodor: Ostorharc
+
+🚧work🚧
+
+DONE
+
+Például: 
+- ostor
+- ostorkard (Urumi) (Mf fortély nélkül esélyesen megvágod magad, 30% eséllye. Ha TÉ dobás 30 alatti)
+- korbács
+
+<br />
+
+---
+## Fegyverek minősége (Ideája)
+
+🚧work🚧
+
+DONE
+
+071_tavharc_ce.md:
+- Módosítók: ide átlinkelni az alábbi értékeket (CÉ)
+
+| Fegyverek minősége | Módosítók                   |
+| :----------------: | :-------------------------- |
+|      `+1-es`       | `KÉ:+1; TÉ,CÉ,VÉ:+2; SP:+1` |
+|      `-1-es`       | `KÉ:-1; TÉ,CÉ,VÉ:-2, SP:-1` |
+|      `-2-es`       | `KÉ:-2; TÉ,CÉ,VÉ:-4, SP:-2` |
+
+<br />
+
+---
+## Íves fegyverek
+
+🚧work🚧
+
+Ha nincs bekezdés neki, csinálni.
+
+Ne csak `[0;1]` legyen, hanem `[˙0;`2]`. Fokonként `SP:+2`.
+
+- Béltépő (2)
+- Dzsambia (1)
+- Kard, dzsenn szablya (1)
+- Kard, handzsár (1)
+- Kard, jatagán (1)
+- Kard, kígyó (1)
+- Kard, szablya (1)
+- Meneth (2)
+- Sequor (1)
+
+<br />
+
+---
+## Statikus harcérték módosítók egységesítése
+
+🚧work🚧
+
+Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
+
+<br />
+
+---
+## Pajzshasználat és büntetései
+
+🚧work🚧
+
+[Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
+
+Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokoknál van. Kifejteni, vagy utalni rájuk a Harcrendszer alatt is.
+
+<br />
+
+## 00-ás dobás és mágia
+
+🚧work🚧
+
+Ellenfél vért SFÉ nem számít. De mi van ezekkel?
+- Aranyharang
+- Elemi Erő aura (már be van írva, nem...?)
+
+DONE: Mindenen átmegy.
 
 <br />
 
 ---
 ---
-## Hosszútávú terv
+# Státuszok 🚧
 
-- `1.` Maradék [TODO](https://github.com/kaktusztea/szilankrpg/wiki#todo) elemek feldolgozása (work és agóra)
-- `2.` [Harcrendszer](TODO.harcrendszer) 
-  - [Maradék problémák](TODO.harcrendszer) kivasalása (nincs sok)
-  - [Lovas Fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md) hiányzó értékeinek kidolgozása
-- `3.` [Karakteralkotás manual step-by-step](https://github.com/kaktusztea/szilankrpg/wiki/TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `4.` [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md) kidolgozása - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével; [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
-- `5.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `6.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok hangolása
-- `7.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
-- `8.` [Slan Tradíció/Misztérium](STUDY.slan) kidolgozása
-- `9.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
-- `10.` Szöveggondozás: átolvasni a kész fejezeteket
-- `11.` Mágiarendszerbe belekezdeni
-  - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
-  - [Mágia célzás](STUDY.magikus.celzas)
-  - Mágia kezdeményezés, Rizikó-dobás véglegesítése
-  - Legalább 1 arkánum kidolgozása tesztelés céljából
+## Akciót használjon el
+
+🚧work🚧
+
+... egy hátrány elhárítása, pl. szemedből kitörlöd a vért?
+
+Igen.
+1 Akció, vagy 1 kör (égő ruha), vagy Több kör.
+
+<br />
+
+## Alábbiakat adaptálni a Státuszokhoz
+
+🚧work🚧
+
+### magia.papi.varazslatok/sebgyogyitas.md
+
+- **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
+- **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
+- **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
+- **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
+
+<br />
+
+---
+---
+# Képzettségek 🚧
+
+
+---
+## Végigmenni az összes képzettségen
+
+Kidolgozni őket.
+
+<br />
+
+---
+## Értékbecslés
+
+🚧work🚧 
+
+- Minél ritkább egy tárgy annál nehezebb.
+- Híres ereklyék ismerete is benne van
+- Dobható vagy biztos tudás?
+
+### Próbák
+
+#### Könnyű (6)
+
+Értékbecslés könnyű tárgyaknál, mint például egyszerű ékszerek.
+
+#### Átlagos (9)
+
+Értékbecslés átlagos tárgyaknál, mint például festmények.
+
+#### Nehéz (12)
+
+Értékbecslés nehéz tárgyaknál, mint például antik fegyverek.
+
+#### Nagyon nehéz (15)
+
+Értékbecslés nagyon nehéz tárgyaknál, mint például ritka szobrok.
+
+#### Rendkívül nehéz (18)
+
+Értékbecslés rendkívül nehéz tárgyaknál, mint például híres műalkotások.
+
+#### Emberfeletti (21)
+
+Értékbecslés emberfeletti tárgyaknál, mint például legendás relikviák.
+
+<br />
+
+### Célszámot módosító körülmények
+
+- Tárgy komplexitása
+- Tárgy ritkasága
+
+<br />
+
+---
+## Egyensúlyozás, kötéltánc
+
+🚧work🚧
+
+- Ügyességpróba?
+- Mászás képzettségpróba?
+- Akrobatika besegít?
+
+<br />
+
+---
+---
+# Méregrendszer
+
+→ [Méregrendszer főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
+
+### MAGUS Kalandozók Méregkeverés Kalkulátor
+https://github.com/nekdolan/meregkeveres
+
+### Kétfokú méregkeverés
+http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/m%C3%A9regkever%C3%A9s-k%C3%A9tfok%C3%BA-r720/
+
+### Ötfokú méregkeverés
+http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/az-ynevi-m%C3%A9regkever%C3%A9s-r714/
+
+### Példamérgek
+https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf
+
+### Méregkeverő
+https://kalandozok.hu/meregkevero/
+
+<br />
+
+---
+## Ellenméreg készítése
+
+🚧work🚧
+
+Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
+
+A célszám == a méreg szintjével és ennyi?
+
+### Hosszabb elkészítés bónuszai
+
+Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy 29-es (max) nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható és úgy már nagyobb az esély, hogy sikerül.
+- Mennyi legyen a max?
+- Mi akardályozza meg a JK-t, hogy "kalandon kívül", előtörténetbe ágyazza ezt az időtartamot?
+
+<br />
+
+---
+## Több példaméreg készítése
+
+🚧work🚧
+
+Meríteni a fenti külső oldalról is.
+
+<br />
+
+---
+---
+## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md)
+
+🚧work🚧
+
+Vannak köztük hiányosak.
+
+- Bajnok
+- Alkoholista
+- Gyilkos
+- Összhang
+- Mágikus karma
+
+<br />
+
+---
+---
+# Szituációk
+
+## Lopakodás/Rejtőzés vs Észlelés
+
+🚧work🚧
+
+Kidolgozás után írni ellenpróbás szituációkat.
+
+<br />
+
+---
