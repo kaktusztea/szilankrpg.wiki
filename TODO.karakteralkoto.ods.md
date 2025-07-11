@@ -3,6 +3,8 @@
 ### Sürgős
 
 🚧work🚧
+
+- Új harcmodor: Ostorharc
 - többször felvehető fortélyokat hogy kezeljük, hova írjuk be az egyedi infót?
 - probléma: Több sorba szedett fegyverek közös MF!!!
    - a.) `count("1K")`. Ezt levonni a `sum(mf)`-ből
