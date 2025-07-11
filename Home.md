@@ -22,7 +22,8 @@
 - `7.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `8.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
 - `9.` Szöveggondozás: átolvasni a kész fejezeteket
-- `10.` Mágiarendszerbe belekezdeni
+- `10.` [Feature tesztek](feature.teszt)
+- `11.` Mágiarendszerbe belekezdeni
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
   - [Mágia célzás](STUDY.magikus.celzas)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
