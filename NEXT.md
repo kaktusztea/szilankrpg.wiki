@@ -75,6 +75,12 @@ SFÉ 2x, vagy 3x annyit védjen ellene.
 
 <br />
 
+---
+## Alabárd
+
+2 sorba szedni (`S/V` és `Z`)
+
+<br />
 
 ---
 ### Páncélok Ára
