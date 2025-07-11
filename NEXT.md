@@ -207,6 +207,19 @@ DONE: Mindenen átmegy.
 
 ---
 ---
+# Segédlet
+
+- Szorzó - méret táblázat frissítése
+- Új harci helyzetek
+  - Sebzéstípus: elsődleges
+  - Sebzéstípus: egyenjogú
+  - Sebzéstípus: másodlagos
+  - Sebzéstípus: alkalmatlan
+
+<br />
+
+---
+---
 # Státuszok 🚧
 
 ## Akciót használjon el
@@ -237,11 +250,47 @@ Igen.
 ---
 # Képzettségek 🚧
 
-
----
 ## Végigmenni az összes képzettségen
 
 Kidolgozni őket.
+
+<br />
+
+---
+## Iparos képzettségek
+
+`3.szintű` iparos
+- max tud: `+1`  - Ilyen **Ideájú** tárgyat csinálni nagyon sok idő alatt
+- lelkiismeretes munka: `0`
+- rutinmunkája: `-1`
+- gyors munka: `-2`
+
+6.szint:
+- max tud: +2
+- lelkiismeretes munka: +1
+- rutin: 0
+- gyors munka: -1
+
+
+9.szint:
+- max tud: +3
+- lelkiismeretes munka: +2
+- rutin: 1
+- gyors munka: 0
+
+
+12.szint
+- max tud: +4
+- lelkiismeretes munka: +3
+- rutin: 2
+- gyors munka: 1
+
+
+15.szint
+- max tud: +5
+- lelkiismeretes munka: +4
+- rutin: 3
+- gyors munka: 2
 
 <br />
 
