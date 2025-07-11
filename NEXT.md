@@ -73,9 +73,9 @@ SFÉ 2x, vagy 3x annyit védjen ellene.
 
 🚧work🚧
 
-az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
+OK, DONE.
 
-OK.
+Az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
 
 <br />
 
@@ -89,14 +89,18 @@ A lövész ilyenkor milyen szorzóval lő?
 
 ### Többen harcolnak, bármelyik fél eltalálása jó
 
-Közéjük lövés. Mi legyen a "Szorzó - Mozgás"?
+Közéjük lövés bármelyik fél eltalálása jó.
+#### "Szorzó - Mozgás"
 
 Lassú, egyenletes alá tartozzanak ezek is?
 
 | Lassú, egyenletes | `5x` | Lassú séta, léptetés lovon.<br />⭕Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕<br />⭕(Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕ |
 | :---------------- | :--: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
-Eredmény: Tömeg mint cél: lassú és nagy, k6 kit talál el.
+DONE: Tömeg mint cél:
+- Mozgás: "lassú, egyenletes"
+- Méret: Nagy ⭕TODO⭕  (-1/2x??)
+- `k6` kit talál el
 
 <br />
 
@@ -107,8 +111,9 @@ Eredmény: Tömeg mint cél: lassú és nagy, k6 kit talál el.
 
 Eltalálhat mást! Tömeg `%` dobás. Legyen?
 
-Ez kiemelt helyzet:
-- kiszámolni a Tömeg VÉ-t is. Ha azt eltalálta, akkor társat találtál el. A mellette álló társat találtad el.
+Ez egy kiemelt helyzet, ezért 2 értéket számolunk:
+- célpont VÉ
+- Ha elvétetted, akkor kiszámoljuk a Tömeg VÉ-jét is. Ha azt eltaláltad, akkor a cél mellett levő társat találtad el.
 
 <br />
 
@@ -121,7 +126,7 @@ DONE
 
 Például: 
 - ostor
-- ostorkard (Urumi) (Mf fortély nélkül esélyesen megvágod magad, 30% eséllye. Ha TÉ dobás 30 alatti)
+- ostorkard (Urumi) (Mf (1) fortély nélkül esélyesen megvágod magad, 30% eséllye. Ha TÉ dobás 30 alatti)
 - korbács
 
 <br />
@@ -166,15 +171,6 @@ Ne csak `[0;1]` legyen, hanem `[˙0;`2]`. Fokonként `SP:+2`.
 <br />
 
 ---
-## Statikus harcérték módosítók egységesítése
-
-🚧work🚧
-
-Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
-
-<br />
-
----
 ## Pajzshasználat és büntetései
 
 🚧work🚧
@@ -185,6 +181,16 @@ Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokokn
 
 <br />
 
+---
+## Statikus harcérték módosítók egységesítése
+
+🚧work🚧
+
+Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
+
+<br />
+
+---
 ## 00-ás dobás és mágia
 
 🚧work🚧
@@ -207,6 +213,8 @@ DONE: Mindenen átmegy.
   - Sebzéstípus: egyenjogú
   - Sebzéstípus: másodlagos
   - Sebzéstípus: alkalmatlan
+  - Hajítás alkalmatlan fegyverrel
+  - Hajítás nem dobásra készített tárgyakkal
 
 <br />
 
