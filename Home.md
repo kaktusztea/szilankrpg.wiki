@@ -24,6 +24,8 @@
 - `9.` Szöveggondozás: átolvasni a kész fejezeteket
 - `10.` [Feature tesztek](feature.teszt)
 - `11.` Mágiarendszerbe belekezdeni
+  - [NEXT magia](NEXT.magia)
+  - [AGÓRA Mágia](AGORA.magia)
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
   - [Mágia célzás](STUDY.magikus.celzas)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
