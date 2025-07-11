@@ -16,7 +16,7 @@
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével
   - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 - `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok hangolása
+- `4.` [Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok hangolása
 - `5.` [Slan Tradíció/Misztérium](STUDY.slan) kidolgozása
 - `6.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
 - `7.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
