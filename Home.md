@@ -19,7 +19,7 @@
 - `4.`[Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok hangolása
 - `5.` [Slan Tradíció/Misztérium](STUDY.slan) kidolgozása
 - `6.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
-- `7.` [Karakteralkotás manual step-by-step](https://github.com/kaktusztea/szilankrpg/wiki/TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
+- `7.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `8.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
 - `9.` Szöveggondozás: átolvasni a kész fejezeteket
 - `10.` Mágiarendszerbe belekezdeni
