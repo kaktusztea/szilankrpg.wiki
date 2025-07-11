@@ -58,17 +58,6 @@ minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerű
 <br />
 
 ---
-### Páncélok Ára
-
-🚧work🚧
-
-OK, DONE.
-
-Az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehetne AZ 1 arany.
-
-<br />
-
----
 ##  ["Szorzó - Mozgás" módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3)
 
 🚧work🚧
