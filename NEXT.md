@@ -14,7 +14,7 @@
 
 DONE
 
-Spontán dobó (kapcsolódó, új fortély. Valami jobb nevet esetleg neki?)
+Új fortély: Alkalmi Hajítás
 - `1`.fok: Nincs hátrány - OK
 - `2`.fok: `Osztó: 2`
 - Erőbónusz limit: tárgytól függ, KM dönt
@@ -37,17 +37,6 @@ DONE
 
 Megjegyzés:\
 minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ... ???
-
-<br />
-
----
-### Slan csillag
-
-🚧work🚧
-
-DONE
-
-SFÉ 2x, vagy 3x annyit védjen ellene.
 
 <br />
 
@@ -83,6 +72,7 @@ Az alap elem (átlagos bőr mellvért) árát meghatározni. Lehet, hogy ez lehe
 ##  ["Szorzó - Mozgás" módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3)
 
 🚧work🚧
+
 ### Kitérés lövés elől sikertelen eset
 
 A lövész ilyenkor milyen szorzóval lő?
@@ -108,6 +98,8 @@ DONE: Tömeg mint cél:
 ## Elvétett lövés
 
 🚧work🚧
+
+DONE
 
 Eltalálhat mást! Tömeg `%` dobás. Legyen?
 
