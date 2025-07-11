@@ -9,27 +9,16 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
-### Hajítás nem dobásra készített tárgyakkal
+### [Hajítás nem dobásra készített tárgyakkal](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#haj%C3%ADt%C3%A1s-nem-dob%C3%A1sra-k%C3%A9sz%C3%ADtett-t%C3%A1rgyakkal)
 
-Nem dobásra készített tárgyak hajítása (új harci helyzet (státusz))
-
-🚧work🚧
 
 DONE
 
-Tárgy CÉ: 0
-
-- Hatás:
-  - `Hátrány-1` Sebzésdobásra
-  - `Hátrány-1` `CÉ` dobásra
-
-Kérdések:
-- Fortély legyen hozzá: "Spontán dobó"
-  - `1`.fok: Nincs hátrány - OK
-  - `2`.fok: `Osztó: 2`
+Spontán dobó (kapcsolódó, új fortély. Valami jobb nevet esetleg neki?)
+- `1`.fok: Nincs hátrány - OK
+- `2`.fok: `Osztó: 2`
 - Erőbónusz limit: tárgytól függ, KM dönt
 - Maximális Hatótávjukhoz hozzáadható: ERŐ
-- "Erő módosító" helyett "Erő" (a KM-segédletből bemásolni)
 
 <br />
 
@@ -40,17 +29,14 @@ Kérdések:
 
 DONE
 
-- Hatás:
-  - `Hátrány-2` Sebzésdobásra
-  - `Hátrány-2` `CÉ` dobásra
+ "Speciális fegyver hajítása" (kapcsolódó, új fortély)
+- `1.fok`
+  - `Hátrány-1` Sebzésdobásra
+  - `Hátrány-1` `CÉ` dobásra
+- `2.fok`: Nincs hátrány
 
-Kérdések:
-- Fortély legyen hozzá: "Speciális fegyver hajítása"
-  -  `1.fok`
-    -  `Hátrány-1` Sebzésdobásra
-    - `Hátrány-1` `CÉ` dobásra
-  - `2.fok`: Nincs hátrány
-  - Megjegyzés: minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver
+Megjegyzés:\
+minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ... ???
 
 <br />
 
