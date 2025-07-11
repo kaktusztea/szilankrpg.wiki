@@ -66,6 +66,15 @@ Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
 <br />
 
 ---
+## Átnézni az összes fegyver harcértéket együtt
+
+📍AGÓRA📍
+
+Jók -e az aktuális értékek.
+
+<br />
+
+---
 ---
 # Vértek, Páncélok TODO
 
