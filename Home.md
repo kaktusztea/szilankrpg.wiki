@@ -86,7 +86,7 @@ x# Szilánk RPG fejlesztő portál
 
 <br />
 
-### Mágiatradíciók és varázslataik
+## Mágiatradíciók és varázslataik
 
 - [Tradíciók egyedi jellemzői](STUDY.tradiciok.jellemzoi)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
