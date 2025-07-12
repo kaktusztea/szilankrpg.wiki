@@ -68,9 +68,9 @@ x# Szilánk RPG fejlesztő portál
 
 - [Mágikus célzás](STUDY.magikus.celzas)
 - [Mágia sebzése](STUDY.magia.sebzese)
-- [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok.md)
-- [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok.md)
-- [TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas.md)
+- [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+- [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
+- [TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas)
 
 <br/>
 
