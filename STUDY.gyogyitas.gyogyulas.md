@@ -35,7 +35,7 @@ Ez még hiányzik:
 
 
 **Speciális** (⭕Ez nagyon táp, valahova máshova áttenni⭕):
-- ⭕15. szint: képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md#-bukott-gy%C3%B3gy%C3%ADt%C3%B3) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
+- ⭕15. szint: képes vagy feltámasztani egy halott elszabású lényt, de ez nem veszélytelen. Megvan rá az esély, hogy a művelet Nekromanciába fordul. Erre annyi % esély lesz, ahány perce a haláleset történt. Ebben az esetben egy [Bukott Gyógyító](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-bukott-gy%C3%B3gy%C3%ADt%C3%B3) Karma Háttér a "jutalmad" és soha többet nem leszel képes gyógyítani, képzettséged visszaesik `8.szintre` és többet nem is növelheted e fölé.
 
 <br />
  
