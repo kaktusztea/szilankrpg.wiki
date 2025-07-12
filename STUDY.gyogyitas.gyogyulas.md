@@ -77,4 +77,4 @@ Készítésükhöz mi kell?
 # Archív
 
 `TODO_HARC_#38.` ticket alatt egy (túl) részletes modell volt a gyógyulásra - sebek típusától függően, de elvetettük.\
-Archiválva ide: [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/done__LEZART_prob_todo.odt?raw=true)
+Archiválva ide: [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true)
