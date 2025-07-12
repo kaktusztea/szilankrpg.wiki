@@ -51,7 +51,7 @@ Papi Gyógyítást végre 1 helyre tenni. Van vagy 4 gyógyítás oldal, egybegy
 Doksik
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/140_gyogyitas_gyogyulas.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.papi.varazslatok/sebgyogyitas.md
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek/orvoslas.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md
 
 Wiki oldalak
 - STUDY.gyogyitas.gyogyulas
