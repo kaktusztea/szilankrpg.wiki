@@ -49,7 +49,7 @@ Kidolgozni őket, kapcsolatukat az arkánumokkal
 Papi Gyógyítást végre 1 helyre tenni. Van vagy 4 gyógyítás oldal, egybegyúrni őket...
 
 Doksik
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/130_gyogyitas_gyogyulas.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/140_gyogyitas_gyogyulas.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.papi.varazslatok/sebgyogyitas.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek/orvoslas.md
 
