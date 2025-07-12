@@ -147,6 +147,12 @@ x# Szilánk RPG fejlesztő portál
 - [Demonológia](ADR.demonologia)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
 
+<br />
+
+—-
+—-
+—-
+
 ### Lezárt Standard ADR
 
 - [Alakzatharc](ADR.alakzatharc)
@@ -173,8 +179,6 @@ x# Szilánk RPG fejlesztő portál
 
 <br />
 
----
----
 ---
 ### Lezárt Misztikus ADR
 
