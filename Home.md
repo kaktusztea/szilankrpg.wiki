@@ -149,10 +149,9 @@
 
 <br />
 
-—-
-—-
-—-
-
+---
+---
+---
 ### Lezárt Standard ADR
 
 - [Alakzatharc](ADR.alakzatharc)
