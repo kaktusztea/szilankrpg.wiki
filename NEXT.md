@@ -189,17 +189,56 @@ Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokokn
 ---
 # Státuszok 🚧
 
-## Akciót használjon el
+## Hátrány megszűntetése
 
 🚧work🚧
 
-... egy hátrány elhárítása, pl. szemedből kitörlöd a vért?
+Szituációk fejezetbe is? ("Hátrány megszűntetése")
 
-Igen.
-1 Akció, vagy 1 kör (égő ruha), vagy Több kör.
+Harci helyzetek fejezetbe
+- egy általános leíró rész 
+- az egyes konkrét Harci helyzeteknél legyen egy "Megszűntetése:" rész.
+
+**Igényelt idő:**
+- `[1;x]` akció
+- `[1;x]` kör
+
+Megszűntetése
+- Harcban: (igényelt idő ide)
+- Harcon kívül: (igényelt idő)
+
 
 <br />
 
+---
+### Új Harci helyzet: Vér elvakít
+
+Szemedbe folyik a vér, korlátoz a látásban és a harcban.
+
+Hatás:
+- Érzék (Látás) - zavart
+- `Hátrány-1`: Támadó dobás
+
+Megszűntetése
+- Harcban: `1` akció felhasználásával kitörölheted a szemedből a vért, ez `1` támadás kihagyását jelenti
+
+<br />
+
+---
+### Új Harci helyzet: Égő ruha (1,2)
+
+Lángra kap a ruhád.
+
+Hatás:
+- `Hátrány-1;2`: Támadó dobás (mennyire ég)
+
+Megszűntetése
+- Harcban: (1): `2-3 kör`, (2) Nem lehetséges
+- Harcon kívül (1): `1 kör`, (2) `1 perc`, külső segítség szükséges
+
+<br />
+
+---
 ## Alábbiakat adaptálni a Státuszokhoz
 
 🚧work🚧

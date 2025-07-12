@@ -1,6 +1,6 @@
 # Varázslás módszerek
 
-[Varázslás módszerek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/095_varazslas_modszerek.md)
+[Varázslás módszerek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_varazslas_modszerek.md)
 
 [Varázslás módszerek fortélyai](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek)
 

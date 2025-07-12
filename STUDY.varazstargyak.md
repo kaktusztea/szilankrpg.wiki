@@ -1,4 +1,4 @@
-### [Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
+### [Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
 
 Mágikus tárgyaknak legyen Aurája
 
@@ -76,6 +76,6 @@ Ilyeneket tudhatnak pl:
 <br />
 
 ---
-### [Szellem által megszállt tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
+### [Szellem által megszállt tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
 
 ⭕TODO⭕

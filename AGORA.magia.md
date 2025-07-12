@@ -118,17 +118,6 @@ Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elv
 <br />
 
 ---
-## ⚜️ Orvoslás == Gyógyítás Arkánum
-
-Orvoslás képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
-
-Ugyanaz, ami most az Orvoslás, csak besoroljuk a szférák alá.
-
-A Pap viszont az Életerő szférát veszi fel. Papi gyógyítás, ami sokkal hatékonyabb.
-
-<br />
-
----
 ## ⚜️ Tradíciók egymás mellett
 
 - Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.

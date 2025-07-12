@@ -1,4 +1,4 @@
-# Szilánk RPG fejlesztő portál
+x# Szilánk RPG fejlesztő portál
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
@@ -40,12 +40,22 @@
 <br />
 
 ---
+## STUDY- Gyógyítás, gyógyulás
+
+- [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
+- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
+
+<br />
+
+---
 ### STUDY - Mágiarendszer
 
 - [RAW mágia ötletek](./RAW.magia) 🛠️
 - [RAW varázslatok](RAW.varazslatok) 🛠️
 - [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
-- [Misztikus és mágia fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md)  (Éles anyag skeleton)
+- Misztikus és mágia fortélyok
+  - [Éles anyag skeleton](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md)
+  - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 
 &#8203;
 
@@ -55,7 +65,7 @@
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
-- [Misztikus Fortélyok](STUDY.misztikus.fortelyok)
+
 - [Mágikus célzás](STUDY.magikus.celzas)
 - [Mágia sebzése](STUDY.magia.sebzese)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok.md)
@@ -73,10 +83,9 @@
     - [Dreina pap varázslatai](STUDY.papvarazslat.dreina)
     - [Ellana pap varázslatai](STUDY.papvarazslat.ellana)
     - [Krad pap varázslatai](STUDY.papvarazslat.krad)
-  - [Életerő, Gyógyítás](STUDY.papimagia.eletero.gyogyitas)
 - [Magasmágia](STUDY.magiatradicio.magasmagia)  ✨  [Varázslatok: Magamágia](STUDY.varazslatok.magas)
 - [Vulgármágia](STUDY.magiatradicio.vulgarmagia) ✨ [Varázslatok: Vulgármágia](STUDY.varazslatok.vulgar)
-- [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) ✨ [Varázslatok: Godoni Tűzmágia](STUDY.varazslatok.tuz) • [Mágia - Tűzmágia sirámok by Stib](./STUDY.magia.tuzmagia.by.Stib)
+- [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) ✨ [Varázslatok: Godoni Tűzmágia](STUDY.varazslatok.tuz) • [Mágia - Tűzmágia sirámok by Stib](STUDY.magia.tuzmagia.by.Stib)
 - [Bárdmágia](STUDY.magiatradicio.bardmagia) ✨ [Varázslatok: Bárdmágia](STUDY.varazslatok.bard)
 - [Illuzionista](STUDY.magiatradicio.illuzionista) ✨ [Varázslatok: Illuzionista](STUDY.varazslatok.illuzionista)
 - [Természeti mágia](STUDY.magiatradicio.termeszeti) ✨ [Varázslatok: Természeti](STUDY.varazslatok.termeszeti)
@@ -85,13 +94,16 @@
 
 <br/>
 
-### STUDY - Mágikus tárgyak
+### STUDY - [Varázstárgyak](STUDY.varazstargyak)
 
-- [Varázstárgyak](STUDY.varazstargyak)
-- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
+- Rúnamágiával felruházott tárgyak
+- Ereklyék
+- Mágikus emitterek
+- Szellem által megszállt tárgyak
 
 <br/>
 
+---
 ### STUDY - Pszí
 
 - [Raw pszí](./RAW.pszi)
@@ -147,6 +159,11 @@
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
+<br />
+
+---
+---
+---
 ### Lezárt Misztikus ADR
 
 - [Aura](ADR.aura)
