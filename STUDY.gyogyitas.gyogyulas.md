@@ -2,7 +2,7 @@ Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 [Gyűjtő TODO](NEXT.magia#gy%C3%B3gy%C3%ADt%C3%A1s-oldalak-papi-gy%C3%B3gy%C3%ADt%C3%A1s)
 
-Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_gyogyitas_gyogyulas.md)
+Főfejezet: [Gyógyítás - Sebgyógyítás, Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_gyogyitas_gyogyulas.md)
 - [Papi mágia Gyógyítás / Sebgyógyítás](STUDY.papimagia.eletero.gyogyitas) (STUDY)
 - [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség
 
