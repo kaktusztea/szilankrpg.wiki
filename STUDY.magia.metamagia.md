@@ -2,13 +2,13 @@ A Metamágia Arkánum (mágiaiskola) azonos a Mágia-tradíció (Átfogó) képz
 
 ## TODO
 
-- Összhangok!!!
+- [Összhangok](STUDY.magikus.komponensek.osszhangok)!!!
   - Varázslat célja
   - Pillanatnyi hangulat
   - helyszín hangulata
   - együttállás
   - beleélés érzete
-- [Mágikus fókuszok, emitterek](./RAW.magia#m%C3%A1gikus-f%C3%B3kuszok-emitterek)
+- [Mágikus fókuszok, emitterek](STUDY.varazstargyak#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 - Mágiaérzékelés
 - Saját mágia megszüntetése: bármikor, energia befektetése nélkül
 - Grimoire-ból még amit lehet

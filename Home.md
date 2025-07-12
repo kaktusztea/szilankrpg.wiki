@@ -41,7 +41,7 @@ x# Szilánk RPG fejlesztő portál
 
 ---
 ---
-## Gyógyítás, gyógyulás (STUDY)
+## Gyógyítás, gyógyulás
 
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
@@ -57,12 +57,7 @@ x# Szilánk RPG fejlesztő portál
 
 <br />
 
-## Mágia és misztikus fortélyok
-
-  - [Éles anyag skeleton](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md)
-  - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
-
-&#8203;
+## Mágikus világkép
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
@@ -72,6 +67,10 @@ x# Szilánk RPG fejlesztő portál
 - [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
 
+<br />
+
+## Mágia mechanika
+
 - [Mágikus célzás](STUDY.magikus.celzas)
 - [Mágia sebzése](STUDY.magia.sebzese)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
@@ -80,7 +79,14 @@ x# Szilánk RPG fejlesztő portál
 
 <br/>
 
-### Mágiatradíciók és varázslataik (STUDY)
+## Mágia és misztikus fortélyok
+
+  - [Éles anyag skeleton](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md)
+  - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
+
+<br />
+
+### Mágiatradíciók és varázslataik
 
 - [Tradíciók egyedi jellemzői](STUDY.tradiciok.jellemzoi)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
@@ -100,7 +106,7 @@ x# Szilánk RPG fejlesztő portál
 
 <br/>
 
-## [Varázstárgyak](STUDY.varazstargyak) (STUDY)
+## [Varázstárgyak](STUDY.varazstargyak)
 
 - Rúnamágiával felruházott tárgyak
 - Ereklyék
@@ -110,7 +116,7 @@ x# Szilánk RPG fejlesztő portál
 <br/>
 
 ---
-## Pszí (STUDY)
+## Pszí
 
 - [Raw pszí](RAW.pszi)
 - [Pszí](STUDY.pszi)
