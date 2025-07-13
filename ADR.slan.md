@@ -226,12 +226,12 @@ Ezeket külön-külön fel kell venni
 __
 
 - Chi-harc fortély
-  - Max Mf (ami elérhető) kötelező hozzá
-  - 1.fok: 5.szintig ad bónuszt (TÉ/VÉ: +5-ig)
-  - 2.fok: 10.szintig ad bónuszt (TÉ/VÉ: +10-ig)
-  - 3.fok: 15.szintig ad bónuszt (TÉ/VÉ: +15-ig)
+  - Max `Mf` fortély (ami elérhető) kötelező hozzá
+  - `1.fok`: `5.szintig` ad bónuszt (`TÉ/VÉ: +5`-ig)
+  - `2.fok`: `10.szintig` ad bónuszt (`TÉ/VÉ: +10`-ig)
+  - `3.fok`: `15.szintig` ad bónuszt (`TÉ/VÉ: +15`-ig)
 - Chi-sebzés
-  - Slan Tradíció / 3 plusz SP
+  - Slan Tradíció / `3` plusz SP
 - Aranyharang
 
 
@@ -243,8 +243,7 @@ __
 <br />
 
 ---
-## MODELL-C
-## Harcművész, Kardművész
+## MODELL-C: Harcművész, Kardművész
 
 - harcmodor megkötés: csak Közelharc, csak Kardvívás (?)
 - ő a dinamikus harcos
@@ -256,8 +255,8 @@ Mennyivel?
 
 ### Végrehajtás bónusz
 
-- `A.)` Manőver Végrehajtásnál nem `TÉ:+20`, hanem`TÉ:+30`
-- B.) ne `TÉ:+30` hanem + a Slan tradició szintje (`4-15`), mert `3.szinten` és alatta nem jár.
+- `A.)` Manőver Végrehajtásnál nem `TÉ:+20`, hanem `TÉ:+30`
+- `B.)` ne `TÉ:+30` hanem + a Slan tradició szintje (`4-15`), mert `3.szinten` és alatta nem jár.
 
 <br />
 
@@ -267,18 +266,18 @@ Lásd [Slan fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/
 
 Ezen fortélyok használata maga a Chi harc fogalma.
 
- - Hanzó vágása
- - Lándzsarúgás: az adott támadásra a pengehossz 3
- - Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak elengedi.
- - Lefegyverzés/Fegyvertörés: "Sárkány ököl"-ben benne van. Kézzel megfogja a pengét.
- - Aikidos eldobálja az ellenfelet
- - SZUMÓ legyen benne valahogy (Márk)
+- Hanzó vágása
+- Lándzsarúgás: az adott támadásra a pengehossz 3
+- Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak elengedi.
+- Lefegyverzés/Fegyvertörés: "Sárkány ököl"-ben benne van. Kézzel megfogja a pengét.
+- Aikidos eldobálja az ellenfelet
+- SZUMÓ legyen benne valahogy (Márk)
 
 ### Aranyharang: fortély vagy képzettség, vagy???
 
-  - csak vért nélkül használható. A Vért ideáját te teremted meg.
-  - van egy alap, alacsony SFÉ
-  - utólag, ha bekapsz egy találatot, akkor mondhatod UTÓLAG, hogy erre költesz egy Chi pontot / Manőver Pontot (?)
+- csak vért nélkül használható. A Vért ideáját te teremted meg.
+- van egy alap, alacsony SFÉ
+- utólag, ha bekapsz egy találatot, akkor mondhatod UTÓLAG, hogy erre költesz egy Chi pontot / Manőver Pontot (?)
 
 ### Aranyharang II.
 
