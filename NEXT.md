@@ -19,6 +19,7 @@ DONE
 - `2`.fok: `Osztó: 2`
 - Erőbónusz limit: tárgytól függ, KM dönt
 - Maximális Hatótávjukhoz hozzáadható: ERŐ
+- Karakteralkotóba betenni
 
 <br />
 
@@ -37,6 +38,8 @@ DONE
 
 Megjegyzés:\
 minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ... ???
+
+Segédletbe betenni!
 
 <br />
 
