@@ -106,3 +106,20 @@ Jelenleg:
 - Harcmodor - `6.szint`: `46KP`
 - Ügyesség `+1`  → `10KP`
 - Összesen: `46+10=56KP`, tehát még `80-56=24KP`-nyi követelményt kéne betenni.
+
+---
+### Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot?
+
+- "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
+- `1.` táposság szint a Szabad Fortélyok jellemzője legyen
+- `2.` táposság szint a normál fortélyok `1.foka`
+- `3.` táposság szint a normál fortélyok `2.foka`
+- `4.` táposság szint a normál fortélyok `3.foka`
+- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
+
+### Hangolás
+- **Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
+
+### Harci fortélyok
+
+Követelményeiket újra meghatározni ennek megfelelően. Táp kategóriák belövése és hozzájuk igazítani a követelményeket.

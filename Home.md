@@ -16,8 +16,8 @@
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével
   - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 - `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `4.` [Fortélyok táp-kategóriáinak](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md) meghatározása, fortély fokok hangolása
-- `5.` [Slan Tradíció/Misztérium](STUDY.slan) kidolgozása
+- `4.` Fortélyok táp-kategóriáinak meghatározása, fortély fokok hangolása: [ADR](ADR.fortelyok.tap.kategoriai), [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+- `5.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
 - `6.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
 - `7.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `8.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
@@ -137,7 +137,6 @@
 - 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 - [FP (Fáradtság Pont)](ADR.FP)
 - [Játékstílus](ADR.jatekstilus)
-- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - talán lezárható? Konklúzió?
 - 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
 - [Több támadás modell](ADR.tobb.tamadas.modell)
@@ -165,6 +164,7 @@
 - [Harckeret számítása](ADR.harckeret)
 - [Hatások, Státuszok](ADR.hatasok.statuszok.md)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
+- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - Konklúzió?
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)

@@ -27,7 +27,7 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 ## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
-📍AGÓRA📍
+
 
 → [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 - Lándzsa (spear)
@@ -39,8 +39,6 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 ---
 ## Hárítófegyverek
-
-📍AGÓRA📍
 
 Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
 
@@ -68,8 +66,6 @@ Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
 ---
 ## Átnézni az összes fegyver harcértéket együtt
 
-📍AGÓRA📍
-
 Jók -e az aktuális értékek.
 
 <br />
@@ -79,8 +75,6 @@ Jók -e az aktuális értékek.
 # Vértek, Páncélok TODO
 
 ### MGT és fizikai próbadobások
-
-📍AGÓRA📍
 
 Következő Agórán közösen.
 
@@ -99,8 +93,6 @@ Hasonlóan legyen ehhez?
 ---
 ## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
 
-📍AGÓRA📍
-
 Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által?
 
 <br />
@@ -118,8 +110,6 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 
 ## Harc alakzatban 
 
-📍AGÓRA📍
-
 - [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
 - [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat): max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
 - Meg lehessen lepni az alakzatot? Ha igen, akkor legyen Csoportos szellemi Észlelés próba?
@@ -128,8 +118,6 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 
 ---
 ## Új harci taktika
-
-📍AGÓRA📍
 
 Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
 
@@ -140,8 +128,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 ---
 ## Közrefogás
 
-📍AGÓRA📍
-
 - Kidolgozni
 - Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
 
@@ -149,8 +135,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 
 ---
 ## Kezdeményezés
-
-📍AGÓRA📍
 
 `1.` Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
 
@@ -164,8 +148,6 @@ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_alta
 
 ---
 ## [ADR: Harckeret](ADR.harckeret)
-
-📍AGÓRA📍
 
 [Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
@@ -184,8 +166,6 @@ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_alta
 ---
 ## Tradíciók vs Faj Tradíciók
 
-📍AGÓRA📍
-
 Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 
 → [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
@@ -195,11 +175,8 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 ---
 ## Mágikus tradíciók későbbi tanulása ötlet
 
-📍AGÓRA📍
-
 Agóra: többen az ésszerű kezelésére. Egy elegáns megoldást keresni.
 Tényleg annyira táp együtt?
-
 
 Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 3. szinttől "aktívak".\
 🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
@@ -210,19 +187,7 @@ Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növ
 ---
 # Képzettségek 📍
 
-## [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
-
-📍AGÓRA📍
-
-- Biztos tudás (TODO)
-- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
-
-<br />
-
----
 ## Képzettségpróba
-
-📍AGÓRA📍
 
 Számítson, ha biztos tudásból van meg?
 
@@ -235,32 +200,19 @@ Példa:
 <br />
 
 ---
-## Képzettségek felülvizsgálata
+###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) felülvizsgálata
 
-Egyenként a meglevő képzettségeket közösen átnézni, hogy jó -e így. A következő kettő:
+- Biztos tudás (TODO)
+- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
 
-### Lopakodás/rejtőzés
+### [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md) felülvizsgálata
 
-- [képzettség oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
-- [TODO: kérdéses elemek Lopakodás/Rejtőzés kapcsán](TODO.kepzettsegek.md#lopakodásrejtőzés)
-
-### Akrobatika
-
-- [képzettség oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
-
-<br />
-
----
-## [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres)
-
-Aktualizálni. Hogyan építsük ezt be a doksiba?
+Átnézni
 
 <br />
 
 ---
 ## Ősi nyelv ismerete
-
-📍AGÓRA📍
 
 [Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
 
@@ -279,44 +231,12 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 ## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md)
 
-📍AGÓRA📍
-
 A 4. fokon: körönként [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba (ellenfelek számától függ a célszám).
 
 <br />
 
 ---
-## Táp-kategóriákba sorolni minden ismeretet
-
-📍AGÓRA📍
-
-- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
-- [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-- [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing
-
-
-### Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot?
-
-- "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
-- `1.` táposság szint a Szabad Fortélyok jellemzője legyen
-- `2.` táposság szint a normál fortélyok `1.foka`
-- `3.` táposság szint a normál fortélyok `2.foka`
-- `4.` táposság szint a normál fortélyok `3.foka`
-- Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
-
-### Hangolás
-- **Mozgó cél mestere**: 3 fokúvá tenni. Minden fok 1x-et csökkent. A 3.fok 2-t (-4x össz)
-
-### Harci fortélyok
-
-Követelményeiket újra meghatározni ennek megfelelően. Táp kategóriák belövése és hozzájuk igazítani a követelményeket.
-
-<br />
-
----
 ## Harci akrobatika
-
-📍AGÓRA📍
 
 Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
 
@@ -327,16 +247,12 @@ De pl. alabárddal már ne? Azt nagyon nehéz.
 ---
 ## Állatcsoport Szabad Fortélyok
 
-📍AGÓRA📍
-
 Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
 
 <br />
 
 ---
 ## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
-
-📍AGÓRA📍
 
 Befolyásolást is terjessze ki? (énekkel elbájolni)
 
@@ -347,8 +263,6 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 ---
 ## Mágikus fortélyok ✨
 
-📍AGÓRA📍
-
 A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
 <br />
@@ -358,8 +272,6 @@ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 # Méregrendszer
 
 ## Mérgek hatása
-
-📍AGÓRA📍
 
 - Másodlagos hatás: A mérgeknek lehet ún. **Másodlagos hatása**, amely a sikeres próba esetén következik be. Ennek hatása legfeljebb a rendes hatásnál 1-el ⭕(2-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕)). Mi legyen az alap?
 - Hatás időtartama: ??
@@ -377,16 +289,12 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 ---
 ## [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) mint hatás
 
-📍AGÓRA📍
-
 Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 
 <br />
 
 ---
 ## [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
-
-📍AGÓRA📍
 
 Jók az értékek a táblázatban?
 
@@ -468,15 +376,6 @@ Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy mé
 
 <br />
 
----
----
-# Slan 📍
-
-## [Slan (ADR)](ADR.slan)
-
-## [Slan (STUDY)](STUDY.slan)
-
-<br />
 
 ---
 ---
@@ -484,13 +383,9 @@ Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy mé
 
 ## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md) vs. Észlelés VAGY Emberismeret??
 
-📍AGÓRA📍
-
 - Álcázás/álruha véglegesítése
 - Szituációk kidolgozása
 
 <br />
 
 ---
-
-
