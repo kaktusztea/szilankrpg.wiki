@@ -133,7 +133,7 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 
 Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
 
-`2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadáara.
+`2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
 
 <br />
 
