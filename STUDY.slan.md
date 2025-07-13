@@ -5,8 +5,8 @@
 
 ## Slan fegyverek
 
-- A karakter 1. tapasztalati szinten csak mesterkardot kapjon
-- Slan kardhoz már elismert harcművésznek kell lennie. Ennek oka: az 1.TSz karakter nálunk nem kiemelkedő erősségű.
+- A karakter `1.` tapasztalati szinten csak mesterkardot kapjon
+- Slan kardhoz már elismert harcművésznek kell lennie. Ennek oka: az `1.TSz` karakter nálunk nem kiemelkedő erősségű.
 - A Slan kard fétis szerű tárgy legyen. Ha nincs meg, ne tudjon (vagy csak korlátozottan) slan technikákat használni. (??)
 
 ---
@@ -32,7 +32,7 @@ Primer képzettség, csak `1.szinten` vehető fel
 
 Az alábbi képzettségek összességét értjük Chi-harc alatt. Ezeket nem lehet magasabb szinten felvenni, mint a Slan Tradíció.
 
-Ez a 4, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket, elkülönülnek a Slan diszciplínától. Kétféle alkalmazásuk létezik: **Egyedi** és **Kombinált**.
+Ez a `4`, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket, elkülönülnek a Slan diszciplínától. Kétféle alkalmazásuk létezik: **Egyedi** és **Kombinált**.
 
 - Aranyharang (slan iskola/arkánum)
 - Belső Idő (slan iskola/arkánum)
@@ -43,11 +43,12 @@ Ez a 4, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket,
 ### MODELL-A
 
 - MODE-1: Egyedi (csak 1 arkánum használt)
-- MODE-2:  (egyszerre több arkánum használt)
+- MODE-2: (egyszerre több arkánum használt)
 
 ### Chi-harc használat - MODE-1: Egyedi
 
 Csak az egyik képzettség bónuszait használja a harcművész a fentiek közül. Ilyenkor
+
 ```
 képzettség szint = bónusz pont
 
@@ -59,7 +60,7 @@ Harcmeditáció: + szint TÉ/VÉ, tehát nem harcmodornak megfelelő bónuszok, 
 
 ### Chi-harc használat - MODE-2: Kombinált
 
-Ekkor több (minumum 2) technikát használ egyszerre a harcművész.
+Ekkor több (minumum `2`) technikát használ egyszerre a harcművész.
 
 ```
 képzettség szint = 1/3 bónusz pont
@@ -79,22 +80,22 @@ Slan Tradíció szintje
 - képzettség szint == bónusz pont (lásd MODE-1 fenn)
 
 **⚡ Példa**
-- Slan Tradíció - 7. szint
-- Aranyharang - 7.szint    (max ennyit tehet rá egy körben)
-- Belső idő - 5.szint      (max ennyit tehet rá egy körben)
-- Kiáltás - 4.szint        (max ennyit tehet rá egy körben)
-- Harcmeditáció - 6.szint  (max ennyit tehet rá egy körben)
+- Slan Tradíció - `7. szint`
+- Aranyharang - `7.szint`    (max ennyit tehet rá egy körben)
+- Belső idő - `5.szint`      (max ennyit tehet rá egy körben)
+- Kiáltás - `4.szint`        (max ennyit tehet rá egy körben)
+- Harcmeditáció - `6.szint`  (max ennyit tehet rá egy körben)
 
 Harci alkalmazások:
 - v1
-  - 3 Aranyharang
-  - 2 Belső idő
-  - 1 Kiáltás
+  - `3` Aranyharang
+  - `2` Belső idő
+  - `1` Kiáltás
 - v2
-  - 7 Aranyharang
+  - `7` Aranyharang
 - v3
-  - 5 Belső idő  (ez a max!)
-  - 2 Kiáltás
+  - `5` Belső idő  (ez a max!)
+  - `2` Kiáltás
 
 <br />
 
@@ -102,7 +103,7 @@ Harci alkalmazások:
 
 A Tradíció mint harcmodor működne.
 
-Kisebb TÉ/VÉ bonuszok, viszont tud trükköket.
+Kisebb `TÉ/VÉ` bonuszok, viszont tud trükköket.
 
 <br />
 
@@ -118,7 +119,7 @@ Ugyanannyi bónusz, mint a sima harcmodoroknak, de a "fegyverek" spéci technik�
 
 Van egy alap harcmodor annak bónuszaival (pl. Kardvívás).
 
-Plusz mint a MODELL-A esetében a Slan Tradíció mint extra harcmodor működne, ugyanannyi bónuszt adva, mint egy sima harcmodor.
+Plusz mint a `MODELL-A` esetében a Slan Tradíció mint extra harcmodor működne, ugyanannyi bónuszt adva, mint egy sima harcmodor.
 
 <br />
 
@@ -136,7 +137,7 @@ Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc pu
 
 Puszta kéz negatív harcértékeinek csökkenése.
 
-#### 5 pontos szívrepesztő technika
+#### `5` pontos szívrepesztő technika
 
 Egyedi, Harcművész-iskola specifikus technika.
 - Még nem tudni, melyik iskoláé lesz.
