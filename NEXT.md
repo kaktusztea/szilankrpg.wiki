@@ -9,21 +9,6 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
-### [Hajítás nem dobásra készített tárgyakkal](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#haj%C3%ADt%C3%A1s-nem-dob%C3%A1sra-k%C3%A9sz%C3%ADtett-t%C3%A1rgyakkal)
-
-
-DONE
-
-Új fortély: Alkalmi Hajítás
-- `1`.fok: Nincs hátrány - OK
-- `2`.fok: `Osztó: 2`
-- Erőbónusz limit: tárgytól függ, KM dönt
-- Maximális Hatótávjukhoz hozzáadható: ERŐ
-- Karakteralkotóba betenni
-
-<br />
-
----
 ### Hajítás alkalmatlan fegyverrel (új harci helyzet (státusz))
 
 🚧work🚧
