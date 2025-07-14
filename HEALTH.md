@@ -28,6 +28,9 @@ szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue 
 Probléma összefoglalása:\
 https://gist.github.com/kaktusztea/04c56ac9d4b98a26115c2a30edb42cda
 
+Libretranslate
+https://libretranslate.com
+
 ### Github Workflow: Spellcheck
 
 https://github.com/kaktusztea/szilankrpg/actions/workflows/spellcheck.yml

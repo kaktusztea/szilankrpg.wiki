@@ -79,7 +79,7 @@
 
 <br/>
 
-## Mágia és misztikus fortélyok
+## Mágikus és misztikus fortélyok
 
   - [Éles anyag skeleton](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md)
   - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
@@ -119,7 +119,7 @@
 ## Pszí
 
 - [Raw pszí](RAW.pszi)
-- [Pszí](STUDY.pszi)
+- [Pszí STUDY](STUDY.pszi)
 - [Pszí diszciplínák ömlesztve](STUDY.pszi.diszciplinak)
   - [Telepátia diszciplína](STUDY.pszi.diszciplina.telepatia)
 
@@ -133,13 +133,12 @@
 
 ### Standard nyitott ADR
 
-- [Fortélyok táp-kategóriái - rendszer](ADR.fortelyok.tap.kategoriai)
-- 🔆 [Fortélyok táp-kategóriái - táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+- **Fortélyok táp-kategóriái**
+  - [Rendszer](ADR.fortelyok.tap.kategoriai)
+  - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
 - [FP (Fáradtság Pont)](ADR.FP)
-- [Játékstílus](ADR.jatekstilus)
-- 🔆 [Kezdeményezés hangolása/gyorsítása, mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
-- [Több támadás modell](ADR.tobb.tamadas.modell)
+- [Játékstílus](ADR.jatekstilus)
 
 ### Misztikus nyitott ADR
 
@@ -164,7 +163,7 @@
 - [Harckeret számítása](ADR.harckeret)
 - [Hatások, Státuszok](ADR.hatasok.statuszok.md)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
-- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) - Konklúzió?
+- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) (Konklúzió?)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
@@ -174,6 +173,8 @@
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Szilánk](ADR.szilank)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
+- [Több támadás, Harckeret modell](ADR.tobb.tamadas.harckeret.modell.md)
+  - egyelőre lezárva, ha van új modell, újranyitni
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
 <br />

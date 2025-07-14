@@ -93,9 +93,9 @@ DONE: Tömeg mint cél:
 
 DONE
 
-Eltalálhat mást! Tömeg `%` dobás. Legyen?
+**Kérdés**: Eltalálhat mást! Tömeg `%` dobás. Legyen?
 
-Ez egy kiemelt helyzet, ezért 2 értéket számolunk:
+**Válasz**: ez egy kiemelt helyzet, ezért 2 értéket számolunk:
 - célpont VÉ
 - Ha elvétetted, akkor kiszámoljuk a Tömeg VÉ-jét is. Ha azt eltaláltad, akkor a cél mellett levő társat találtad el.
 
@@ -122,7 +122,7 @@ Például:
 
 DONE
 
-071_tavharc_ce.md: Módosítók: ide átlinkelni az alábbi értékeket (CÉ)
+[071_tavharc_ce.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md): Módosítók: ide átlinkelni az alábbi értékeket (CÉ)
 
 | Fegyverek minősége | Módosítók                   |
 | :----------------: | :-------------------------- |
@@ -141,15 +141,30 @@ Ha nincs bekezdés neki, csinálni.
 
 Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
 
-- Béltépő (2)
-- Dzsambia (1)
-- Kard, dzsenn szablya (1)
-- Kard, handzsár (1)
-- Kard, jatagán (1)
-- Kard, kígyó (1)
-- Kard, szablya (1)
-- Meneth (2)
-- Sequor (1)
+- Béltépő (`2`)
+- Dzsambia (`1`)
+- Kard, dzsenn szablya (`1`)
+- Kard, handzsár (`1`)
+- Kard, jatagán (`1`)
+- Kard, kígyó (`1`)
+- Kard, szablya (`1`)
+- Meneth (`2`)
+- Sequor (`1`)
+
+<br />
+
+---
+## [Karakteralkotó ods](TODO.karakteralkoto.ods)
+
+A "Sürgős" elemek implementálása.
+
+<br />
+
+---
+## Eloszlás függvény a plusz támadások találati arányaira
+
+- A `2.` támadástól `TÉ:-20` az összes többi támadásra.
+- Miben változik ha `-1` támadás, vagy `-2` támadás megy, de `full TÉ`-vel?
 
 <br />
 

@@ -1,8 +1,8 @@
 ## Táp kategóriák
 
-[Táp kategória táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+#### → [Táp kategória táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
 
-[Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+#### → [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 
 <br />
 

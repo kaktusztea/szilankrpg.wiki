@@ -1,5 +1,11 @@
 # Later
 
+
+---
+## [Kezdeményezés mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
+
+Implementálni.
+
 ---
 ## [ADR.jatekstilus](ADR.jatekstilus)
 
