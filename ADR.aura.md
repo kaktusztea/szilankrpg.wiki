@@ -6,17 +6,17 @@
 
 ---
 
-[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/094_aura_magia_akarata_magiaellenallas.md)
+### → [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_aura_magia_akarata_magiaellenallas.md)
 
 ---
 ## Megoldási modellek
 
-- ✅MODELL-A: Aura Alap + dobás → Aura célszámra
+- ✅`MODELL-A`: `Aura Alap + dobás` → Aura célszámra
   - Ezt választottuk, mert dinamikusabb.
   - Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
   - Rossz, mert számolgatósabb.
-- ❌MODELL-B: TSz és Aurafejlesztés közti fix matematikai kapcsolat
-- ❌MODELL-C: TSz és Aurafejlesztés közti variált matematikai kapcsolat
+- ❌`MODELL-B`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+- ❌`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
 <br />
 
@@ -61,7 +61,6 @@ Ha nem sikerül a próba:
 Aura = Aura Alap
 ```
 
-
 Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kell meghatározni.
 
 
@@ -104,7 +103,7 @@ Aura = 4 x 3 = 12
 ---
 ### ⚜️`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
-[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/szilankrpg/raw/master/archive/odt.work/Aura.keplet_modell.b.ods?raw=true)
+[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/szilankrpg/raw/master/archive/odt.work/aura.modell-b.ods?raw=true)
 
 #### 🌀Előny-hátrány (C)
 
