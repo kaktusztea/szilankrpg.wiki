@@ -154,6 +154,14 @@ Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
 <br />
 
 ---
+## Fegyvereknél új oszlop: KF
+
+- `0` (nincs KF)
+- fejvadász-9 (== Fejvadász tradíció 9.szint a követelmény)
+
+<br />
+
+---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 A "Sürgős" elemek implementálása.
