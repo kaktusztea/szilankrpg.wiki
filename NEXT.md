@@ -15,7 +15,7 @@
 
 DONE
 
- "Speciális fegyver hajítása" (kapcsolódó, új fortély)
+ "Alkalmatlan fegyver hajitasa (x)" (kapcsolódó, új fortély)
 - `1.fok`
   - `Hátrány-1` Sebzésdobásra
   - `Hátrány-1` `CÉ` dobásra
