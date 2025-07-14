@@ -157,7 +157,7 @@ Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
 ## Fegyvereknél új oszlop: KF
 
 - `0` (nincs KF)
-- fejvadász-9 (== “Teadíció: Fejvadász” - ‘9.szint’ a követelmény)
+- fejvadász-9 (== “Tradíció: Fejvadász” - ‘9.szint’ a követelmény)
 
 <br />
 
