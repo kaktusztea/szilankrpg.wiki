@@ -267,13 +267,6 @@ Megszűntetése
 ---
 # Képzettségek 🚧
 
-## Végigmenni az összes képzettségen
-
-Kidolgozni őket.
-
-<br />
-
----
 ## Iparos képzettségek
 
 `3.szintű` iparos
