@@ -9,6 +9,21 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
+## Dobócsillag SP update Karakteralkotóban
+
+<br />
+
+---
+## Hajitofegyverek.md
+
+Az Erőbónusz 1:1 hozzáadódik
+ a hajítófegyverek SP értékéhez.
+
+Ezt törölni.
+
+<br />
+
+---
 ## Átnevezni fortélyt
 
 "Alkalmi hajítás" -- "Alkalmatlan tárgyak hajitasa"
@@ -22,7 +37,7 @@
 
 DONE
 
- "Alkalmatlan fegyver hajitasa (x)" (kapcsolódó, új fortély)
+ "**Alkalmatlan fegyver hajitasa (x)*" (kapcsolódó, új fortély)
 - `1.fok`
   - `Hátrány-1` Sebzésdobásra
   - `Hátrány-1` `CÉ` dobásra
