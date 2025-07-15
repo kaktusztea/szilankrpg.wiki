@@ -6,35 +6,19 @@
 
 <br />
 
+---
+# Szituációk 🚧
+
+Távharc szituációk
+- Többen harcolnak, belelősz a tömegbe (bármelyik fél eltalálása jó)
+  - link a Szorzó - Mozgás táblázatra
+- Célpont sikertelen Gyorsaságpróba kitérést dobott
+  - link a Szorzó - Mozgás táblázatra
+- Elvétett lövés
+
+---
 # Fegyverek, harcrendszer 🚧
 
----
-##  ["Szorzó - Mozgás" módosító](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_szorzo_oszto.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3)
-
-🚧work🚧
-
-### Kitérés lövés elől sikertelen eset
-
-A lövész ilyenkor milyen szorzóval lő?
-
-### Többen harcolnak, bármelyik fél eltalálása jó
-
-Közéjük lövés bármelyik fél eltalálása jó.
-#### "Szorzó - Mozgás"
-
-Lassú, egyenletes alá tartozzanak ezek is?
-
-| Lassú, egyenletes | `5x` | Lassú séta, léptetés lovon.<br />⭕Többen harcolnak, bármelyik fél eltalálása jó. (Közéjük lövés)⭕<br />⭕(Vagy: 3x (álló), méret bónusz (-1/2x). Aztán k6, h kit talált el)⭕ |
-| :---------------- | :--: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-
-DONE: Tömeg mint cél:
-- Mozgás: "lassú, egyenletes"
-- Méret: Nagy ⭕TODO⭕  (-1/2x??)
-- `k6` kit talál el
-
-<br />
-
----
 ## Elvétett lövés
 
 🚧work🚧
