@@ -120,7 +120,7 @@ Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
 
 Példa:
 - `0` (nincs KF)
-- F9: “Tradíció: Fejvadász” - `9.szint` a követelmény
+- `F9`: “Tradíció: Fejvadász” - `9.szint` a követelmény
 
 <br />
 
