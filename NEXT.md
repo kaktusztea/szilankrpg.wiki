@@ -9,7 +9,9 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
-## Dobócsillag SP update Karakteralkotóban
+## Dobócsillag SP
+
+Frissíteni a Karakteralkotóban.
 
 <br />
 
