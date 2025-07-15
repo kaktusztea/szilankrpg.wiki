@@ -338,7 +338,7 @@ Vannak köztük hiányosak.
 
 ---
 ---
-# Szituációk
+# Szituációk II.
 
 ## Lopakodás/Rejtőzés vs Észlelés
 
