@@ -18,8 +18,8 @@ Frissíteni a Karakteralkotóban.
 ---
 ## Hajitofegyverek.md
 
-Az Erőbónusz 1:1 hozzáadódik
- a hajítófegyverek SP értékéhez.
+"Az Erőbónusz 1:1 hozzáadódik
+ a hajítófegyverek SP értékéhez."
 
 Ezt törölni.
 
