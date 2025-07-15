@@ -111,8 +111,16 @@ Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
 ---
 ## Fegyvereknél új oszlop: KF
 
+`(Betűkód)(szám)`
+
+- `F = Tradíció: Fejvadász`
+- `S = Tradíció: Slan`
+- `D = Tradíció: Dzsenn`
+- `A = Tradíció: Amund`
+
+Példa:
 - `0` (nincs KF)
-- fejvadász-9 (== “Tradíció: Fejvadász” - `9.szint` a követelmény)
+- F9: “Tradíció: Fejvadász” - `9.szint` a követelmény
 
 <br />
 
