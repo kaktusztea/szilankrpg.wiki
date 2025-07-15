@@ -9,13 +9,6 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
-## Dobócsillag SP
-
-Frissíteni a Karakteralkotóban.
-
-<br />
-
----
 ## Hajitofegyverek.md
 
 "Az Erőbónusz 1:1 hozzáadódik
