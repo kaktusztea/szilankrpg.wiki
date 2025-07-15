@@ -35,6 +35,21 @@ DONE
 <br />
 
 ---
+---
+# Segédlet
+
+- Szorzó - méret táblázat frissítése
+- Új harci helyzetek
+  - Sebzéstípus: elsődleges
+  - Sebzéstípus: egyenjogú
+  - Sebzéstípus: másodlagos
+  - Sebzéstípus: alkalmatlan
+  - Hajítás alkalmatlan fegyverrel
+  - Hajítás nem dobásra készített tárgyakkal
+
+<br />
+
+---
 ## Új Harcmodor: Ostorharc
 
 🚧work🚧
@@ -134,21 +149,6 @@ Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokokn
 🚧work🚧
 
 Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
-
-<br />
-
----
----
-# Segédlet
-
-- Szorzó - méret táblázat frissítése
-- Új harci helyzetek
-  - Sebzéstípus: elsődleges
-  - Sebzéstípus: egyenjogú
-  - Sebzéstípus: másodlagos
-  - Sebzéstípus: alkalmatlan
-  - Hajítás alkalmatlan fegyverrel
-  - Hajítás nem dobásra készített tárgyakkal
 
 <br />
 
