@@ -9,16 +9,6 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
-## Cellaszám fogalom kivezetése
-
-🚧work🚧
-
-- [Hajítófegyverek: hajítótőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_06_hajitofegyverek.md)
-- [Közeli lövés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kozeli_loves.md)
-
-<br />
-
----
 ## Alabárd
 
 2 sorba szedni (`S/V` és `Z`)
