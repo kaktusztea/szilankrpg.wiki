@@ -9,6 +9,13 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
+## Átnevezni fortélyt
+
+"Alkalmi hajítás" -- "Alkalmatlan tárgyak hajitasa"
+
+<br />
+
+---
 ### Hajítás alkalmatlan fegyverrel (új harci helyzet (státusz))
 
 🚧work🚧
