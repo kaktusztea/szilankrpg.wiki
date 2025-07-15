@@ -9,27 +9,6 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
-### Hajítás alkalmatlan fegyverrel (új harci helyzet (státusz))
-
-🚧work🚧
-
-DONE
-
- "**Alkalmatlan fegyver hajitasa (x)*" (kapcsolódó, új fortély)
-- `1.fok`
-  - `Hátrány-1` Sebzésdobásra
-  - `Hátrány-1` `CÉ` dobásra
-- `2.fok`: Nincs hátrány
-
-Megjegyzés:\
-minden fegyverre külön kell felvenni. A karakter képes bármely (az ésszerűség határain belül) nem kifejezetten hajításra alkalmas fegyverek/tárgyak közül (CÉ=0) kiválasztani `1`-et (pl. egy Hosszúkardot), aminek a hajításában nagy tapasztalatra tesz szert. Kezében e fegyver ... ???
-
-Karakteralkotóba betenni a fortélyt!
-Segédletbe betenni a Harci helyzetet!
-
-<br />
-
----
 ## Cellaszám fogalom kivezetése
 
 🚧work🚧
