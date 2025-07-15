@@ -9,23 +9,6 @@
 # Fegyverek, harcrendszer 🚧
 
 ---
-## Hajitofegyverek.md
-
-"Az Erőbónusz 1:1 hozzáadódik
- a hajítófegyverek SP értékéhez."
-
-Ezt törölni.
-
-<br />
-
----
-## Átnevezni fortélyt
-
-"Alkalmi hajítás" -- "Alkalmatlan tárgyak hajitasa"
-
-<br />
-
----
 ### Hajítás alkalmatlan fegyverrel (új harci helyzet (státusz))
 
 🚧work🚧
