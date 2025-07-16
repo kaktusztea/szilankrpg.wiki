@@ -84,14 +84,6 @@ A "Sürgős" elemek implementálása.
 <br />
 
 ---
-## Eloszlás függvény a plusz támadások találati arányaira
-
-- A `2.` támadástól `TÉ:-20` az összes többi támadásra.
-- Miben változik ha `-1` támadás, vagy `-2` támadás megy, de `full TÉ`-vel?
-
-<br />
-
----
 ## Pajzshasználat és büntetései
 
 🚧work🚧
@@ -161,6 +153,14 @@ Hatás:
 Megszűntetése
 - Harcban: (1): `2-3 kör`, (2) Nem lehetséges
 - Harcon kívül (1): `1 kör`, (2) `1 perc`, külső segítség szükséges
+
+<br />
+
+---
+## Eloszlás függvény a plusz támadások találati arányaira
+
+- A `2.` támadástól `TÉ:-20` az összes többi támadásra.
+- Miben változik ha `-1` támadás, vagy `-2` támadás megy, de `full TÉ`-vel?
 
 <br />
 
