@@ -97,6 +97,9 @@ Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokokn
 
 Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
 
+Ez Harci helyzet legyen, vagy jó így Szituációként?
+- [Lövész nyúl a fegyveréért, támad rá egy harcos](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lovesz_nyul_fegyvereert_tamad_ra_harcos.md)
+
 <br />
 
 ---
