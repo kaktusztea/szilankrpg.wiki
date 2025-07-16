@@ -91,28 +91,6 @@ Ez Harci helyzet legyen, vagy jó így Szituációként?
 <br />
 
 ---
----
-# Státuszok 🚧
-
-## Hátrány megszűntetése
-
-Szituációk fejezetbe is? ("Hátrány megszűntetése")
-
-Harci helyzetek fejezetbe
-- egy általános leíró rész 
-- az egyes konkrét Harci helyzeteknél legyen egy "Megszűntetése:" rész.
-
-**Igényelt idő:**
-- `[1;x]` akció
-- `[1;x]` kör
-
-Megszűntetése
-- Harcban: (igényelt idő ide)
-- Harcon kívül: (igényelt idő)
-
-<br />
-
----
 ### Új Harci helyzet: Vér elvakít
 
 Szemedbe folyik a vér, korlátoz a látásban és a harcban.
@@ -269,8 +247,26 @@ Vannak köztük hiányosak.
 
 ---
 ---
-# Szituációk II.
+# Szituációk 🚧
 
+---
+## Hátrány megszűntetése
+
+Szituációk fejezetbe is? ("Hátrány megszűntetése")
+
+Harci helyzetek fejezetbe
+- egy általános leíró rész 
+- az egyes konkrét Harci helyzeteknél legyen egy "Megszűntetése:" rész.
+
+**Igényelt idő:**
+- `[1;x]` akció
+- `[1;x]` kör
+
+Megszűntetése
+- Harcban: (igényelt idő ide)
+- Harcon kívül: (igényelt idő)
+
+---
 ## Lopakodás/Rejtőzés vs Észlelés
 
 Kidolgozás után írni ellenpróbás szituációkat.
