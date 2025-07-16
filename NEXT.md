@@ -7,9 +7,7 @@
 <br />
 
 ---
-# Szituációk 🚧
-
-## Távharc szituációk
+## Szituáció: Távharc szituációk
 
 - Többen harcolnak, belelősz a tömegbe (bármelyik fél eltalálása jó)
   - link a Szorzó - Mozgás táblázatra
