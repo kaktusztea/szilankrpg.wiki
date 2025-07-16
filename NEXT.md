@@ -7,31 +7,6 @@
 <br />
 
 ---
-## Szituáció: Távharc szituációk
-
-- Célpont sikertelen Gyorsaságpróba kitérést dobott
-  - link a Szorzó - Mozgás táblázatra
-- Elvétett lövés
-
----
-# Fegyverek, harcrendszer 🚧
-
-## Elvétett lövés
-
-🚧work🚧
-
-DONE
-
-**Kérdés**: Eltalálhat mást! Tömeg `%` dobás. Legyen?
-
-**Válasz**: ez egy kiemelt helyzet, ezért 2 értéket számolunk:
-- célpont VÉ
-- Ha elvétetted, akkor kiszámoljuk a Tömeg VÉ-jét is. Ha azt eltaláltad, akkor a cél mellett levő társat találtad el.
-
-<br />
-
----
----
 # Segédlet
 
 - Szorzó - méret táblázat frissítése
@@ -46,6 +21,8 @@ DONE
 <br />
 
 ---
+# Fegyverek, harcrendszer 🚧
+
 ## Új Harcmodor: Ostorharc
 
 🚧work🚧
