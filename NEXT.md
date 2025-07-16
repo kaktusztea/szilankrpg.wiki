@@ -7,20 +7,6 @@
 <br />
 
 ---
-# Segédlet
-
-- Szorzó - méret táblázat frissítése
-- Új harci helyzetek
-  - Sebzéstípus: elsődleges
-  - Sebzéstípus: egyenjogú
-  - Sebzéstípus: másodlagos
-  - Sebzéstípus: alkalmatlan
-  - Hajítás alkalmatlan fegyverrel
-  - Hajítás nem dobásra készített tárgyakkal
-
-<br />
-
----
 # Fegyverek, harcrendszer 🚧
 
 ## Új Harcmodor: Ostorharc
