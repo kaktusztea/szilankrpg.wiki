@@ -9,8 +9,6 @@
 ---
 ## Szituáció: Távharc szituációk
 
-- Többen harcolnak, belelősz a tömegbe (bármelyik fél eltalálása jó)
-  - link a Szorzó - Mozgás táblázatra
 - Célpont sikertelen Gyorsaságpróba kitérést dobott
   - link a Szorzó - Mozgás táblázatra
 - Elvétett lövés
