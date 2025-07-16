@@ -1,9 +1,5 @@
 # Következő lépések a fejlesztésben
 
-→ [Hosszútávú tervek](#hossz%C3%BAt%C3%A1v%C3%BA-terv) • [Karakteralkotó ods tennivalók](TODO.karakteralkoto.ods.md)
-
-→ [MÁGIA NEXT](NEXT.magia)
-
 <br />
 
 ---
