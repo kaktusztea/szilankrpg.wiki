@@ -17,15 +17,13 @@
 ---
 ## Fegyverek minősége (Ideája) - DONE
 
-[071_tavharc_ce.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md): Módosítók: ide átlinkelni az alábbi értékeket (CÉ)
+[Távharc CÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md) módosítók: ide átlinkelni az alábbi értékeket (CÉ)
 
-```
 | Fegyverek minősége | Módosítók                   |
 | :----------------: | :-------------------------- |
 |      `+1-es`       | `KÉ:+1; TÉ,CÉ,VÉ:+2; SP:+1` |
 |      `-1-es`       | `KÉ:-1; TÉ,CÉ,VÉ:-2, SP:-1` |
 |      `-2-es`       | `KÉ:-2; TÉ,CÉ,VÉ:-4, SP:-2` |
-```
 
 <br />
 
