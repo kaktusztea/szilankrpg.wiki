@@ -5,13 +5,9 @@
 ---
 # Fegyverek, harcrendszer 🚧
 
-## Új Harcmodor: Ostorharc
+## Új Harcmodor: Ostorharc - DONE
 
-🚧work🚧
-
-DONE
-
-Például: 
+Új fegyverek: 
 - ostor
 - ostorkard (Urumi) (Mf (1) fortély nélkül esélyesen megvágod magad, 30% eséllye. Ha TÉ dobás 30 alatti)
 - korbács
@@ -19,26 +15,22 @@ Például:
 <br />
 
 ---
-## Fegyverek minősége (Ideája)
-
-🚧work🚧
-
-DONE
+## Fegyverek minősége (Ideája) - DONE
 
 [071_tavharc_ce.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md): Módosítók: ide átlinkelni az alábbi értékeket (CÉ)
 
+```
 | Fegyverek minősége | Módosítók                   |
 | :----------------: | :-------------------------- |
 |      `+1-es`       | `KÉ:+1; TÉ,CÉ,VÉ:+2; SP:+1` |
 |      `-1-es`       | `KÉ:-1; TÉ,CÉ,VÉ:-2, SP:-1` |
 |      `-2-es`       | `KÉ:-2; TÉ,CÉ,VÉ:-4, SP:-2` |
+```
 
 <br />
 
 ---
 ## Íves fegyverek
-
-🚧work🚧
 
 Ha nincs bekezdés neki, csinálni.
 
@@ -82,8 +74,6 @@ A "Sürgős" elemek implementálása.
 ---
 ## Pajzshasználat és büntetései
 
-🚧work🚧
-
 [Pajzshasználat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
 
 Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokoknál van. Kifejteni, vagy utalni rájuk a Harcrendszer alatt is.
@@ -92,8 +82,6 @@ Pajzs TÉ levonások nincsenek leírva a Harcrendszerben, csak a fortély fokokn
 
 ---
 ## Statikus harcérték módosítók egységesítése
-
-🚧work🚧
 
 Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
 
@@ -108,8 +96,6 @@ Ez Harci helyzet legyen, vagy jó így Szituációként?
 
 ## Hátrány megszűntetése
 
-🚧work🚧
-
 Szituációk fejezetbe is? ("Hátrány megszűntetése")
 
 Harci helyzetek fejezetbe
@@ -123,7 +109,6 @@ Harci helyzetek fejezetbe
 Megszűntetése
 - Harcban: (igényelt idő ide)
 - Harcon kívül: (igényelt idő)
-
 
 <br />
 
@@ -166,8 +151,6 @@ Megszűntetése
 ---
 ## Alábbiakat adaptálni a Státuszokhoz
 
-🚧work🚧
-
 ### magia.papi.varazslatok/sebgyogyitas.md
 
 - **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
@@ -195,7 +178,6 @@ Megszűntetése
 - rutin: 0
 - gyors munka: -1
 
-
 9.szint:
 - max tud: +3
 - lelkiismeretes munka: +2
@@ -209,7 +191,6 @@ Megszűntetése
 - rutin: 2
 - gyors munka: 1
 
-
 15.szint
 - max tud: +5
 - lelkiismeretes munka: +4
@@ -220,8 +201,6 @@ Megszűntetése
 
 ---
 ## Egyensúlyozás, kötéltánc
-
-🚧work🚧
 
 - Ügyességpróba?
 - Mászás képzettségpróba?
@@ -255,8 +234,6 @@ https://kalandozok.hu/meregkevero/
 ---
 ## Ellenméreg készítése
 
-🚧work🚧
-
 Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
 
 A célszám == a méreg szintjével és ennyi?
@@ -272,8 +249,6 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 ---
 ## Több példaméreg készítése
 
-🚧work🚧
-
 Meríteni a fenti külső oldalról is.
 
 <br />
@@ -281,8 +256,6 @@ Meríteni a fenti külső oldalról is.
 ---
 ---
 ## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md)
-
-🚧work🚧
 
 Vannak köztük hiányosak.
 
@@ -300,10 +273,4 @@ Vannak köztük hiányosak.
 
 ## Lopakodás/Rejtőzés vs Észlelés
 
-🚧work🚧
-
 Kidolgozás után írni ellenpróbás szituációkat.
-
-<br />
-
----
