@@ -186,6 +186,48 @@ Megszűntetése
 
 ---
 ---
+# Szituációk 🚧
+
+---
+## Hátrány megszűntetése
+
+Szituációk fejezetbe is? ("Hátrány megszűntetése")
+
+Harci helyzetek fejezetbe
+- egy általános leíró rész 
+- az egyes konkrét Harci helyzeteknél legyen egy "Megszűntetése:" rész.
+
+**Igényelt idő:**
+- `[1;x]` akció
+- `[1;x]` kör
+
+Megszűntetése
+- Harcban: (igényelt idő ide)
+- Harcon kívül: (igényelt idő)
+
+---
+## Lopakodás/Rejtőzés vs Észlelés
+
+Kidolgozás után írni ellenpróbás szituációkat.
+
+<br />
+
+---
+---
+## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md)
+
+Vannak köztük hiányosak.
+
+- Bajnok
+- Alkoholista
+- Gyilkos
+- Összhang
+- Mágikus karma
+
+<br />
+
+---
+---
 # Méregrendszer
 
 → [Méregrendszer főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
@@ -226,45 +268,3 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 ## Több példaméreg készítése
 
 Meríteni a fenti külső oldalról is.
-
-<br />
-
----
----
-## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md)
-
-Vannak köztük hiányosak.
-
-- Bajnok
-- Alkoholista
-- Gyilkos
-- Összhang
-- Mágikus karma
-
-<br />
-
----
----
-# Szituációk 🚧
-
----
-## Hátrány megszűntetése
-
-Szituációk fejezetbe is? ("Hátrány megszűntetése")
-
-Harci helyzetek fejezetbe
-- egy általános leíró rész 
-- az egyes konkrét Harci helyzeteknél legyen egy "Megszűntetése:" rész.
-
-**Igényelt idő:**
-- `[1;x]` akció
-- `[1;x]` kör
-
-Megszűntetése
-- Harcban: (igényelt idő ide)
-- Harcon kívül: (igényelt idő)
-
----
-## Lopakodás/Rejtőzés vs Észlelés
-
-Kidolgozás után írni ellenpróbás szituációkat.
