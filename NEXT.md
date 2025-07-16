@@ -28,7 +28,7 @@
 <br />
 
 ---
-## Íves fegyverek
+## Íves fegyverek - DONE
 
 Ha nincs bekezdés neki, csinálni.
 
@@ -47,7 +47,7 @@ Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
 <br />
 
 ---
-## Fegyvereknél új oszlop: KF
+## Fegyvereknél új oszlop: KF - DONE
 
 `(Betűkód)(szám)`
 
@@ -89,7 +89,7 @@ Ez Harci helyzet legyen, vagy jó így Szituációként?
 <br />
 
 ---
-### Új Harci helyzet: Vér elvakít
+### Új Harci helyzet: Vér elvakít - DONE
 
 Szemedbe folyik a vér, korlátoz a látásban és a harcban.
 
@@ -103,7 +103,7 @@ Megszűntetése
 <br />
 
 ---
-### Új Harci helyzet: Égő ruha (1,2)
+### Új Harci helyzet: Égő ruha (1,2) - DONE
 
 Lángra kap a ruhád.
 
