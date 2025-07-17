@@ -27,46 +27,11 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 ## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
-
-
 → [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 - Lándzsa (spear)
 - Lovas kopják (lance)
   - 2 fajta kopja legyen: sima, nehézlovas
   - általában eltört/beletört találatkor
-
-<br />
-
----
-## Hárítófegyverek
-
-Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
-
-Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
-
-- Alkarvédő
-  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
-    
-- Köpeny
-  - ⭕TODO
-    
-- Csatakesztyű
-  - ⭕TODO
-    
-- Tonfa
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-    
-- Fejvadászkard
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-
-<br />
-
----
-## Átnézni az összes fegyver harcértéket együtt
-
-Jók -e az aktuális értékek.
 
 <br />
 
@@ -101,6 +66,32 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 ## SFÉ: Páncél struktúrák
 
 [Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
+
+<br />
+
+---
+## Hárítófegyverek
+
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+Az alábbi fegyverek nincsenek benn még a fegyver-táblázatokban.
+
+- Alkarvédő
+  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+    
+- Köpeny
+  - ⭕TODO
+    
+- Csatakesztyű
+  - ⭕TODO
+    
+- Tonfa
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+    
+- Fejvadászkard
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
 
 <br />
 
@@ -147,9 +138,9 @@ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_alta
 <br />
 
 ---
-## [ADR: Harckeret](ADR.harckeret)
+## Átnézni az összes fegyver harcértéket együtt
 
-[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
+Jók -e az aktuális értékek.
 
 <br />
 
@@ -376,7 +367,6 @@ Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy mé
 
 <br />
 
-
 ---
 ---
 # Szituációk📍
@@ -389,3 +379,6 @@ Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy mé
 <br />
 
 ---
+## [ADR: Harckeret](ADR.harckeret)
+
+[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
