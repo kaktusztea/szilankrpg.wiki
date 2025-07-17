@@ -3,11 +3,10 @@
 Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
 ---
-## ADR: FP dokumentálása - 🟣Freevo 📍
+## ADR: FP dokumentálása - 🟣 Freevo 📍
 
 - [ADR: FP](ADR.FP) (ide kell beírni)
 - [Éles doksi anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) (inputnak)
-
 
 <br />
 
@@ -20,26 +19,7 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 ---
 ---
-# Harcrendszer 📍
-
----
-## Kezdeményezés
-
-DONE
-
- Dobás: `k10` helyett `k20` legyen? Igen.
- 
-<br />
-
----
-## Közrefogás
-
-DONE
-
-- Kidolgozni
-- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
-
-<br />
+# Harcrendszer, fegyverek 📍
 
 ---
 ## Harc alakzatban 
@@ -53,11 +33,6 @@ DONE
 <br />
 
 ---
----
-# Fegyverek, Pajzsok 📍
-
-→ [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
-
 ## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
 → [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
@@ -102,10 +77,7 @@ Jók -e az aktuális értékek.
 <br />
 
 ---
----
-# Vértek, Páncélok 📍
-
-### MGT és fizikai próbadobások
+### MGT és fizikai próbadobások - vértek, pajzsok, nagy fegyverek esetén
 
 Következő Agórán közösen.
 
@@ -144,15 +116,6 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 ## Tulajdonságok `+4/+5` foka
 
 [Kidolgozni](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
-
-<br />
-
----
-## Tradíciók vs Faj Tradíciók
-
-Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
-
-→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
 
 <br />
 
@@ -346,6 +309,16 @@ Hatás:
 - Kontra: A városi környezetben nehezebben alkalmazkodsz, és az emberek furcsának találhatnak.
 
 Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy még jobban illeszkedjenek a történethez és a karakterekhez.
+
+<br />
+
+---
+---
+## Tradíciók vs Faj Tradíciók 📍
+
+Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
+
+→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
 
 <br />
 

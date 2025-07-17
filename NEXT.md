@@ -5,6 +5,23 @@
 ---
 # Fegyverek, harcrendszer 🚧
 
+---
+## Kezdeményezés - DONE
+
+Dobás: `k10` helyett `k20` lesz.
+ 
+<br />
+
+---
+## Közrefogás - DONE
+
+- Kidolgozni
+- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők egy VÉ csökkentés kategóriával nagyobb mértékben csökkentenek VÉ-t.
+  Pl: Kiskockából Nagykocka lesz.
+
+<br />
+
+---
 ## Új Harcmodor: Ostorharc - DONE
 
 Új fegyverek: 
