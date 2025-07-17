@@ -119,7 +119,7 @@ Következő Agórán közösen.
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
 Hasonlóan legyen ehhez?
-- [Pajzshasználat fortély - Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md)
+- [Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md)
 
 <br />
 
