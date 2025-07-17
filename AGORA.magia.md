@@ -8,6 +8,30 @@ Leírni nagy vonalakban, hogy milyen mégikus világképet társítunk az egyes 
 
 <br />
 
+---
+## Mágikus tradíciók későbbi tanulása ötlet
+
+Agóra: többen az ésszerű kezelésére. Egy elegáns megoldást keresni.
+Tényleg annyira táp együtt?
+
+Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 3. szinttől "aktívak".\
+🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
+
+<br />
+
+---
+## [ADR: Harckeret](ADR.harckeret)
+
+[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
+
+<br />
+
+---
+## Mágikus fortélyok ✨
+
+A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
+
+<br />
 
 ---
 ## Varázslók Mágikus Akarata

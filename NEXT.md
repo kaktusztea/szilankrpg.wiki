@@ -117,6 +117,15 @@ Megszűntetése
 <br />
 
 ---
+## Új harci taktika
+
+Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
+
+`2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
+
+<br />
+
+---
 ## Eloszlás függvény a plusz támadások találati arányaira
 
 - A `2.` támadástól `TÉ:-20` az összes többi támadásra.

@@ -18,10 +18,91 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 <br />
 
+---
+---
+# Harcrendszer 📍
+
+## Harc alakzatban 
+
+- [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
+- [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat): max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
+- Meg lehessen lepni az alakzatot? Ha igen, akkor legyen Csoportos szellemi Észlelés próba?
+
+<br />
+
+---
+## Közrefogás
+
+- Kidolgozni
+- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
+
+<br />
+
+---
+## Kezdeményezés
+
+`1.` Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
+
+A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos.
+
+`2.` Dobás: `k10` helyett `k20` legyen?
+- átgondolni
+- Márk szerint jó lenne a nagyobb randomitás
+
+<br />
 
 ---
 ---
-# Vértek, Páncélok TODO
+# Fegyverek, Pajzsok 📍
+
+→ [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
+
+## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+
+→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+- Lándzsa (spear)
+- Lovas kopják (lance)
+  - 2 fajta kopja legyen: sima, nehézlovas
+  - általában eltört/beletört találatkor
+
+<br />
+
+---
+## Hárítófegyverek
+
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
+
+- Alkarvédő
+  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+    
+- Köpeny
+  - ⭕TODO
+    
+- Csatakesztyű
+  - ⭕TODO
+    
+- Tonfa
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+    
+- Fejvadászkard
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+
+<br />
+
+---
+## Átnézni az összes fegyver harcértéket együtt
+
+Jók -e az aktuális értékek.
+
+<br />
+
+---
+---
+# Vértek, Páncélok 📍
 
 ### MGT és fizikai próbadobások
 
@@ -53,97 +134,6 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 
 <br />
 
----
----
-
-# Fegyverek, Pajzsok 📍
-
-→ [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
-
-## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-
-→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-- Lándzsa (spear)
-- Lovas kopják (lance)
-  - 2 fajta kopja legyen: sima, nehézlovas
-  - általában eltört/beletört találatkor
-
-<br />
-
----
-## Hárítófegyverek
-
-Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
-
-Az alábbi fegyverek nincsenek benn még a fegyver-táblázatokban.
-
-- Alkarvédő
-  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
-    
-- Köpeny
-  - ⭕TODO
-    
-- Csatakesztyű
-  - ⭕TODO
-    
-- Tonfa
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-    
-- Fejvadászkard
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-
-<br />
-
----
----
-# Harcrendszer
-
-## Harc alakzatban 
-
-- [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
-- [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat): max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
-- Meg lehessen lepni az alakzatot? Ha igen, akkor legyen Csoportos szellemi Észlelés próba?
-
-<br />
-
----
-## Új harci taktika
-
-Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
-
-`2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
-
-<br />
-
----
-## Közrefogás
-
-- Kidolgozni
-- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
-
-<br />
-
----
-## Kezdeményezés
-
-`1.` Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
-
-A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos
-
-`2.` Dobás: `k10` helyett `k20` legyen?
-- átgondolni
-- Márk szerint jó lenne a nagyobb randomitás
-
-<br />
-
----
-## Átnézni az összes fegyver harcértéket együtt
-
-Jók -e az aktuális értékek.
-
-<br />
 
 ---
 ---
@@ -165,13 +155,45 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 <br />
 
 ---
-## Mágikus tradíciók későbbi tanulása ötlet
+---
+# Fortélyok📍
 
-Agóra: többen az ésszerű kezelésére. Egy elegáns megoldást keresni.
-Tényleg annyira táp együtt?
+## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) - 4.fok
 
-Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növelni (mint minden képzettségnél) és a mágikus Tradíciók 3. szinttől "aktívak".\
-🔆Ez lehet, hogy bonyolít, ritka életút-játék edge-case?
+Jó így?
+
+Követelmény:
+- Önuralom: `+4`
+- Összpontosítás - `12.szint`
+- Harcmodor - `12.szint`
+
+Plusz:
+- Minden körben [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba: (`15 + ellenfelek száma`). Ha a követelmények nem adottak, vagy a próba sikertelen, akkor csak a `3. fok` hatásait kapja meg a karakter.
+
+<br />
+
+---
+## Harci akrobatika
+
+Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
+
+De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
+
+<br />
+
+---
+## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
+
+Befolyásolást is terjessze ki? (énekkel elbájolni)
+
+Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
+
+<br />
+
+---
+## Állatcsoport Szabad Fortélyok
+
+Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
 
 <br />
 
@@ -208,54 +230,11 @@ Példa:
 
 [Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
 
-
 Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
 
 A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 → [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
-
-<br />
-
----
----
-# Fortélyok📍
-
-## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md)
-
-A 4. fokon: körönként [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba (ellenfelek számától függ a célszám).
-
-<br />
-
----
-## Harci akrobatika
-
-Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
-
-De pl. alabárddal már ne? Azt nagyon nehéz.
-
-<br />
-
----
-## Állatcsoport Szabad Fortélyok
-
-Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
-
-<br />
-
----
-## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
-
-Befolyásolást is terjessze ki? (énekkel elbájolni)
-
-Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
-
-<br />
-
----
-## Mágikus fortélyok ✨
-
-A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
 <br />
 
@@ -376,10 +355,3 @@ Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy mé
 
 - Álcázás/álruha véglegesítése
 - Szituációk kidolgozása
-
-<br />
-
----
-## [ADR: Harckeret](ADR.harckeret)
-
-[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
