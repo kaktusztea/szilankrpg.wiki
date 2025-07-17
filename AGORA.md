@@ -74,7 +74,7 @@ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_alta
 
 Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
 
-Az alábbi fegyverek nincsenek benn mégfegyver-táblázatokban.
+Az alábbi fegyverek nincsenek benn még fegyver-táblázatokban.
 
 - Alkarvédő
   - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
