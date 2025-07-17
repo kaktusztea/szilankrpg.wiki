@@ -18,22 +18,6 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 <br />
 
----
----
-
-# Fegyverek, Pajzsok 📍
-
-→ [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
-
-## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-
-→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-- Lándzsa (spear)
-- Lovas kopják (lance)
-  - 2 fajta kopja legyen: sima, nehézlovas
-  - általában eltört/beletört találatkor
-
-<br />
 
 ---
 ---
@@ -66,6 +50,23 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 ## SFÉ: Páncél struktúrák
 
 [Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
+
+<br />
+
+---
+---
+
+# Fegyverek, Pajzsok 📍
+
+→ [Elmélkedés Ynev fegyvereiről és páncéljairól](https://lfg.hu/118700/)
+
+## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+
+→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+- Lándzsa (spear)
+- Lovas kopják (lance)
+  - 2 fajta kopja legyen: sima, nehézlovas
+  - általában eltört/beletört találatkor
 
 <br />
 
