@@ -22,6 +22,20 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 ---
 # Harcrendszer 📍
 
+---
+## Kezdeményezés
+
+`1.` Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
+
+A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos.
+
+`2.` Dobás: `k10` helyett `k20` legyen?
+- átgondolni
+- Márk szerint jó lenne a nagyobb randomitás
+
+<br />
+
+---
 ## Harc alakzatban 
 
 - [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
@@ -37,19 +51,6 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 - Kidolgozni
 - Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
-
-<br />
-
----
-## Kezdeményezés
-
-`1.` Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
-
-A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos.
-
-`2.` Dobás: `k10` helyett `k20` legyen?
-- átgondolni
-- Márk szerint jó lenne a nagyobb randomitás
 
 <br />
 
