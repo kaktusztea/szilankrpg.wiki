@@ -25,14 +25,10 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 ---
 ## Kezdeményezés
 
-`1.` Most akkor vonjuk be a harci dominanciát, vagy csak a "ki üt előbb"-et jelentse?
+DONE
 
-A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#terel%C3%A9s) Manőver miatt fontos.
-
-`2.` Dobás: `k10` helyett `k20` legyen?
-- átgondolni
-- Márk szerint jó lenne a nagyobb randomitás
-
+ Dobás: `k10` helyett `k20` legyen? Igen.
+ 
 <br />
 
 ---
@@ -48,6 +44,8 @@ A [Terelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_alta
 
 ---
 ## Közrefogás
+
+DONE
 
 - Kidolgozni
 - Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők is nagykockával csökkentenek VÉ-t.
@@ -118,8 +116,9 @@ Következő Agórán közösen.
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
-Hasonlóan legyen ehhez?
-- [Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md)
+Hasonlóan legyen a Pajzsokhoz?
+
+→ [Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
 
 <br />
 
