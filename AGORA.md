@@ -36,7 +36,15 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 <br />
 
 ---
-## Harcrendszer: MGT és fizikai próbadobások - vértek, pajzsok, nagy fegyverek esetén
+## Harcrendszer: MGT és fizikai próbadobások
+
+TODO: összegyűjteni a vértek, pajzsok, nagy fegyverek eseteit ide.
+
+####  `MODELL-A`: Hasonlóan legyen a Pajzsokhoz?
+
+→ [Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
+
+####  `MODELL-B`
 
 - `0-10`: nincs bünti
 - `11-20`: `Hátrány-1` próbákra
@@ -45,9 +53,7 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
-Hasonlóan legyen a Pajzsokhoz?
 
-→ [Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
 
 <br />
 
