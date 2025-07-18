@@ -36,7 +36,7 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 <br />
 
 ---
-### ## Harcrendszer: MGT és fizikai próbadobások - vértek, pajzsok, nagy fegyverek esetén
+## Harcrendszer: MGT és fizikai próbadobások - vértek, pajzsok, nagy fegyverek esetén
 
 - `0-10`: nincs bünti
 - `11-20`: `Hátrány-1` próbákra
