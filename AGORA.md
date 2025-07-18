@@ -19,12 +19,15 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 ---
 ---
-# Harcrendszer, fegyverek 📍
-
----
-## Harc alakzatban 
+## Harcrendszer: Harc alakzatban 
 
 - [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
+
+```
++3 VÉ / fő
+ Max 30 (3 x 10)
+```
+
 - [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat)
   - Hogy menjen a Kezdeményezés? Milyen értékkel?
   - max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
@@ -33,53 +36,7 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 <br />
 
 ---
-## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-
-→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-- Lándzsa (spear)
-- Lovas kopják (lance)
-  - 2 fajta kopja legyen: sima, nehézlovas
-  - általában eltört/beletört találatkor
-
-<br />
-
----
-## Hárítófegyverek
-
-Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
-
-Az alábbi fegyverek nincsenek benn még fegyver-táblázatokban.
-
-- Alkarvédő
-  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
-    
-- Köpeny
-  - ⭕TODO
-    
-- Csatakesztyű
-  - ⭕TODO
-    
-- Tonfa
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-    
-- Fejvadászkard
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-
-<br />
-
----
-## Átnézni az összes fegyver harcértéket együtt
-
-Jók -e az aktuális értékek.
-
-<br />
-
----
-### MGT és fizikai próbadobások - vértek, pajzsok, nagy fegyverek esetén
-
-Következő Agórán közösen.
+### ## Harcrendszer: MGT és fizikai próbadobások - vértek, pajzsok, nagy fegyverek esetén
 
 - `0-10`: nincs bünti
 - `11-20`: `Hátrány-1` próbákra
@@ -102,20 +59,13 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 <br />
 
 ---
-## SFÉ: Páncél struktúrák
+## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
-[Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
-
-<br />
-
-
----
----
-# Karakterlakotás 📍
-
-## Tulajdonságok `+4/+5` foka
-
-[Kidolgozni](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
+→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+- Lándzsa (spear)
+- Lovas kopják (lance)
+  - 2 fajta kopja legyen: sima, nehézlovas
+  - általában eltört/beletört találatkor
 
 <br />
 
@@ -159,6 +109,55 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 ## Állatcsoport Szabad Fortélyok
 
 Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
+
+<br />
+
+---
+---
+## Karakterlakotás:  Tulajdonságok `+4/+5` foka
+
+[Kidolgozni őket](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
+
+<br />
+
+---
+---
+## Harcrendszer: Hárítófegyverek
+
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+Az alábbi fegyverek nincsenek benn még fegyver-táblázatokban.
+
+- Alkarvédő
+  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+    
+- Köpeny
+  - ⭕TODO
+    
+- Csatakesztyű
+  - ⭕TODO
+    
+- Tonfa
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+    
+- Fejvadászkard
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+
+<br />
+
+---
+## Harcrendszer: SFÉ, Páncél struktúrák
+
+[Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
+
+<br />
+
+---
+## Harcrendszer: Átnézni az összes fegyver harcértéket együtt
+
+Jók -e az aktuális értékek.
 
 <br />
 
