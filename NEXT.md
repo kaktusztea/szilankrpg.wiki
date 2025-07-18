@@ -37,6 +37,8 @@ Dobás: `k10` helyett `k20` lesz.
 
 Harci helyzetek, KÉ változtak.
 
+<br />
+
 ---
 ## Fegyverek minősége (Ideája) - DONE
 
