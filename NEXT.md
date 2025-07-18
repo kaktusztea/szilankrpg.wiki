@@ -16,8 +16,8 @@ Dobás: `k10` helyett `k20` lesz.
 ## Közrefogás - DONE
 
 - Kidolgozni
-- Szálfegyverest ha közrefogják az 1 pengével kisebb fegyverű ellenfelek, akkor már ők egy VÉ csökkentés kategóriával nagyobb mértékben csökkentenek VÉ-t.
-  Pl: Kiskockából Nagykocka lesz.
+- Szálfegyverest ha közrefogják az 1 pengényi hátrányt semlegesít.
+Pl: Kiskocka vs Nagykocka felállásból Nagykocka vs Nagykocka lesz.
 
 <br />
 
