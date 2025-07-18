@@ -44,7 +44,7 @@ Legalább `1` penge fegyverméret különbségnél:
 - Jó, mert nem 2 körig tart a harc
 - Jó, mert több támadó nem veri le olyan extrém gyorsan a VÉ-t
 - Rossz, mert számolgatósabb
-- Rossz, mert talá túlságosan lassít
+- Rossz, mert talán túlságosan lassít
 
 <br />
 
