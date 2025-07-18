@@ -31,6 +31,12 @@ Dobás: `k10` helyett `k20` lesz.
 
 <br />
 
+## Példaharc aktualizálása
+
+[Példaharc oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md)
+
+Harci helyzetek, KÉ változtak.
+
 ---
 ## Fegyverek minősége (Ideája) - DONE
 
