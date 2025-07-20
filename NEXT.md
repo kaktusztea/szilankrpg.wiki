@@ -3,16 +3,6 @@
 <br />
 
 ---
-# Fegyverek, harcrendszer 🚧
-
----
-## Kezdeményezés - DONE
-
-Dobás: `k10` helyett `k20` lesz.
- 
-<br />
-
----
 ## Közrefogás - DONE
 
 - Kidolgozni
