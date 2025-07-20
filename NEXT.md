@@ -5,7 +5,7 @@
 ---
 ## Közrefogás - DONE
 
-- Kidolgozni
+- Új Harci helyzet
 - Szálfegyverest ha közrefogják az 1 pengényi hátrányt semlegesít.
 Pl: Kiskocka vs Nagykocka felállásból Nagykocka vs Nagykocka lesz.
 
