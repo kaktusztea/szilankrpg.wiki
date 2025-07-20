@@ -7,9 +7,9 @@
 - Új harcmodor: Ostorharc
 - többször felvehető fortélyokat hogy kezeljük, hova írjuk be az egyedi infót?
 - probléma: Több sorba szedett fegyverek közös MF!!!
-   - a.) `count("1K")`. Ezt levonni a `sum(mf)`-ből
-   - b.) új oszlop: beszámít az MF mező? `(0,1)`
-   - c.) legyen olyan érték a `[0,1,2]` fok mellett, hogy `[91, 92, 93]`?
+   - a.) legyen olyan érték a `[0,1,2]` fok mellett, hogy `[1KK, 2KK, 3KK]`. Ezeket nem számolja bele
+   - b.) `count("1K")`. Ezt levonni a `sum(mf)`-ből
+   - c.) új oszlop: beszámít az MF mező? `(0,1)`
 - [Pajzshasznalat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md) fortély
   - Pajzshasználat `3.fok`: `VÉ:+5`
   - TÉ levonások hozzaigazitása
