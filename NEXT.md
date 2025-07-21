@@ -3,6 +3,21 @@
 <br />
 
 ---
+## Státuszok: Hátrány megszűntetése
+
+- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
+- Harci helyzetek fejezetbe
+  - egy általános leíró rész 
+  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
+    - Harcban: (igényelt idő ide)
+    - Harcon kívül: (igényelt idő)
+- Igényelt idő
+  - `[1;x]` akció
+  - `[1;x]` kör
+
+<br />
+
+---
 ### Új Harci helyzet: Vér elvakít - DONE
 
 Szemedbe folyik a vér, korlátoz a látásban és a harcban.
@@ -27,21 +42,6 @@ Hatás:
 Megszűntetése
 - Harcban: (1): `2-3 kör`, (2) Nem lehetséges
 - Harcon kívül (1): `1 kör`, (2) `1 perc`, külső segítség szükséges
-
-<br />
-
----
-## Státuszok: Hátrány megszűntetése
-
-- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
-- Harci helyzetek fejezetbe
-  - egy általános leíró rész 
-  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
-    - Harcban: (igényelt idő ide)
-    - Harcon kívül: (igényelt idő)
-- Igényelt idő
-  - `[1;x]` akció
-  - `[1;x]` kör
 
 <br />
 
