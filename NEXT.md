@@ -5,19 +5,9 @@
 ---
 ## Íves fegyverek - DONE
 
-Ha nincs bekezdés neki, csinálni.
+`SP:+2` / íves fok.
 
-Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`. Karakteralkotót hozzáigazítani.
-
-- Béltépő (`2`)
-- Dzsambia (`1`)
-- Kard, dzsenn szablya (`1`)
-- Kard, handzsár (`1`)
-- Kard, jatagán (`1`)
-- Kard, kígyó (`1`)
-- Kard, szablya (`1`)
-- Meneth (`2`)
-- Sequor (`1`)
+Karakteralkotót hozzáigazítani.
 
 <br />
 
@@ -34,32 +24,6 @@ Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`. Karakteralkotót hozz
 Példa:
 - `0` (nincs KF)
 - `F9`: “Tradíció: Fejvadász” - `9.szint` a követelmény
-
-<br />
-
----
-## Statikus harcérték módosítók egységesítése
-
-Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
-
-Ez Harci helyzet legyen, vagy jó így Szituációként?
-- [Lövész nyúl a fegyveréért, támad rá egy harcos](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lovesz_nyul_fegyvereert_tamad_ra_harcos.md)
-
-<br />
-
----
-## Példaharc aktualizálása
-
-[Példaharc oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md)
-
-Harci helyzetek, KÉ változtak.
-
-<br />
-
----
-## [Karakteralkotó ods](TODO.karakteralkoto.ods)
-
-A "Sürgős" elemek implementálása.
 
 <br />
 
@@ -88,6 +52,32 @@ Hatás:
 Megszűntetése
 - Harcban: (1): `2-3 kör`, (2) Nem lehetséges
 - Harcon kívül (1): `1 kör`, (2) `1 perc`, külső segítség szükséges
+
+<br />
+
+---
+## Statikus harcérték módosítók egységesítése
+
+Összegyűjteni az elszórt statikus harcérték módosítókat és ha lehet [Harci helyzetekké](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md) alakítani ezeket - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) használatával. Jellemőzen `Előny-X, Hátrány-Y` módosítókkal .
+
+Ez Harci helyzet legyen, vagy jó így Szituációként?
+- [Lövész nyúl a fegyveréért, támad rá egy harcos](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lovesz_nyul_fegyvereert_tamad_ra_harcos.md)
+
+<br />
+
+---
+## Példaharc aktualizálása
+
+[Példaharc oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md)
+
+Harci helyzetek, KÉ változtak.
+
+<br />
+
+---
+## [Karakteralkotó ods](TODO.karakteralkoto.ods)
+
+A "Sürgős" elemek implementálása.
 
 <br />
 
