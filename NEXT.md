@@ -3,22 +3,6 @@
 <br />
 
 ---
-## Fegyvereknél új oszlop: KF - DONE
-
-`(Betűkód)(szám)`
-
-- `F = Tradíció: Fejvadász`
-- `S = Tradíció: Slan`
-- `D = Tradíció: Dzsenn`
-- `A = Tradíció: Amund`
-
-Példa:
-- `0` (nincs KF)
-- `F9`: “Tradíció: Fejvadász” - `9.szint` a követelmény
-
-<br />
-
----
 ### Új Harci helyzet: Vér elvakít - DONE
 
 Szemedbe folyik a vér, korlátoz a látásban és a harcban.
@@ -58,6 +42,22 @@ Megszűntetése
 - Igényelt idő
   - `[1;x]` akció
   - `[1;x]` kör
+
+<br />
+
+---
+## Fegyvereknél új oszlop: KF - DONE
+
+`(Betűkód)(szám)`
+
+- `F = Tradíció: Fejvadász`
+- `S = Tradíció: Slan`
+- `D = Tradíció: Dzsenn`
+- `A = Tradíció: Amund`
+
+Példa:
+- `0` (nincs KF)
+- `F9`: “Tradíció: Fejvadász” - `9.szint` a követelmény
 
 <br />
 
