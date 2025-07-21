@@ -12,14 +12,6 @@
 
 <br />
 
-## Példaharc aktualizálása
-
-[Példaharc oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md)
-
-Harci helyzetek, KÉ változtak.
-
-<br />
-
 ---
 ## Fegyverek minősége (Ideája) - DONE
 
@@ -65,6 +57,15 @@ Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
 Példa:
 - `0` (nincs KF)
 - `F9`: “Tradíció: Fejvadász” - `9.szint` a követelmény
+
+<br />
+
+---
+## Példaharc aktualizálása
+
+[Példaharc oldala](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md)
+
+Harci helyzetek, KÉ változtak.
 
 <br />
 
