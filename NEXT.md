@@ -47,6 +47,21 @@ Megszűntetése
 <br />
 
 ---
+## Státuszok: Hátrány megszűntetése
+
+- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
+- Harci helyzetek fejezetbe
+  - egy általános leíró rész 
+  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
+    - Harcban: (igényelt idő ide)
+    - Harcon kívül: (igényelt idő)
+- Igényelt idő
+  - `[1;x]` akció
+  - `[1;x]` kör
+
+<br />
+
+---
 ## Agóra: MGT issue-t kidolgozni
 
 Beírni a vértezetek, pajzsok, nagy fegyverek MGT jellemzőit.
@@ -164,27 +179,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 - Akrobatika besegít?
 
 <br />
-
----
----
-# Szituációk 🚧
-
----
-## Hátrány megszűntetése
-
-Szituációk fejezetbe is? ("Hátrány megszűntetése")
-
-Harci helyzetek fejezetbe
-- egy általános leíró rész 
-- az egyes konkrét Harci helyzeteknél legyen egy "Megszűntetése:" rész.
-
-**Igényelt idő:**
-- `[1;x]` akció
-- `[1;x]` kör
-
-Megszűntetése
-- Harcban: (igényelt idő ide)
-- Harcon kívül: (igényelt idő)
 
 ---
 ## Lopakodás/Rejtőzés vs Észlelés
