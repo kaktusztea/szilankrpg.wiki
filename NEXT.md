@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Íves fegyverek - DONE
-
-`SP:+2` / íves fok.
-
-Karakteralkotót hozzáigazítani.
-
-<br />
-
----
 ## Fegyvereknél új oszlop: KF - DONE
 
 `(Betűkód)(szám)`
