@@ -7,7 +7,7 @@
 
 Ha nincs bekezdés neki, csinálni.
 
-Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`.
+Ne csak `[0;1]` legyen, hanem `[0;2]`. Fokonként `SP:+2`. Karakteralkotót hozzáigazítani.
 
 - Béltépő (`2`)
 - Dzsambia (`1`)
