@@ -3,12 +3,26 @@
 <br />
 
 ---
-## Új Harcmodor: Ostorharc - DONE
+## Fegyverek jellemzői - két fejezet dedup
 
-Új fegyverek: 
-- ostor
-- ostorkard (Urumi) (Mf (1) fortély nélkül esélyesen megvágod magad, 30% eséllye. Ha TÉ dobás 30 alatti)
-- korbács
+- [064_02_05_fegyver_sebzes_jellege.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_05_fegyver_sebzes_jellege.md)
+  - Erőbónusz, Erőhiány, Erőbónusz limit
+  - Sebzés jellege, páncél SFÉ jellege
+  - Sebzéstípus: elsődleges
+  - Sebzéstípus: egyenjogú
+  - Sebzéstípus: másodlagos
+  - Sebzéstípus: alkalmatlan
+  - Átütés
+
+- [068_001_fegyverek_altalanos_szabalyai.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_001_fegyverek_altalanos_szabalyai.md)
+  - Fegyverméretek, általános fegyver-harcértékek
+  - Fegyverméter elnevezések, szabályok
+  - Jellemző pengehosszok
+  - Sebzéstípusok - link mind a 4-re
+  - Különleges fegyver szabály
+  - Puszta kéz
+  - Érintő támadás
+  - Erőbónusz limit: szumma, link a 064_02_05 bekezdésére
 
 <br />
 

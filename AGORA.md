@@ -19,6 +19,25 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 ---
 ---
+## Érintő taktika
+
+Jó így...?
+
+```
+KÉ:0, TÉ:0, VÉ:-10
+```
+
+✅ **Kezdeményező taktikával** együtt
+
+✅ **Kiváró taktikával** együtt
+
+❌ Más taktikával együtt
+
+Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta kézzel sérülést okozó támadást végbevinni. Az Érintő támadásnál a Puszta kéz harcértékei ezért a fentiek. Tehát a támadásra kisebb a büntetés, a védekezés viszont nem változik.
+
+<br />
+
+---
 ## Harcrendszer: Harc alakzatban 
 
 - [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
@@ -53,8 +72,6 @@ TODO: összegyűjteni a vértek, pajzsok, nagy fegyverek eseteit ide.
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
-
-
 <br />
 
 ---
@@ -72,6 +89,13 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 - Lovas kopják (lance)
   - 2 fajta kopja legyen: sima, nehézlovas
   - általában eltört/beletört találatkor
+
+<br />
+
+---
+## [Ostorharcos fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_006_ostorharc_fegyverek.md) harcértékei
+
+Meghatározni őket.
 
 <br />
 
