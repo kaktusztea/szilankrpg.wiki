@@ -48,6 +48,7 @@
 ---
 ### Good to Have
 
+- [import pandas](https://pandas.pydata.org/docs/reference/api/pandas.read_json.html)
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
 - Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
