@@ -79,6 +79,8 @@ Ez Harci helyzet legyen, vagy jó így Szituációként?
 
 Harci helyzetek, KÉ változtak.
 
+"Tetves csak a meglepetés TÉ:+20 bónuszát"
+
 <br />
 
 ---
