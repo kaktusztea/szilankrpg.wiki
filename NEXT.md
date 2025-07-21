@@ -42,7 +42,7 @@ Megszűntetése
 <br />
 
 ---
-### Új Harci helyzet: Égő ruha (1,2) - DONE
+### Új Harci helyzet: Égő ruha (1: Ég,2: Lángol) - DONE
 
 Lángra kap a ruhád.
 
