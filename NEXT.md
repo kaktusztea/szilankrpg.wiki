@@ -3,43 +3,6 @@
 <br />
 
 ---
-## Fegyverek jellemzői - két fejezet dedup
-
-- [064_02_05_fegyver_sebzes_jellege.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_05_fegyver_sebzes_jellege.md)
-  - Erőbónusz, Erőhiány, Erőbónusz limit
-  - Sebzés jellege, páncél SFÉ jellege
-  - Sebzéstípus: elsődleges
-  - Sebzéstípus: egyenjogú
-  - Sebzéstípus: másodlagos
-  - Sebzéstípus: alkalmatlan
-  - Átütés
-
-- [068_001_fegyverek_altalanos_szabalyai.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_001_fegyverek_altalanos_szabalyai.md)
-  - Fegyverméretek, általános fegyver-harcértékek
-  - Fegyverméter elnevezések, szabályok
-  - Jellemző pengehosszok
-  - Sebzéstípusok - link mind a 4-re
-  - Különleges fegyver szabály
-  - Puszta kéz
-  - Érintő támadás
-  - Erőbónusz limit: szumma, link a 064_02_05 bekezdésére
-
-<br />
-
----
-## Fegyverek minősége (Ideája) - DONE
-
-[Távharc CÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md) módosítók: ide átlinkelni az alábbi értékeket (CÉ)
-
-| Fegyverek minősége | Módosítók                   |
-| :----------------: | :-------------------------- |
-|      `+1-es`       | `KÉ:+1; TÉ,CÉ,VÉ:+2; SP:+1` |
-|      `-1-es`       | `KÉ:-1; TÉ,CÉ,VÉ:-2, SP:-1` |
-|      `-2-es`       | `KÉ:-2; TÉ,CÉ,VÉ:-4, SP:-2` |
-
-<br />
-
----
 ## Íves fegyverek - DONE
 
 Ha nincs bekezdés neki, csinálni.

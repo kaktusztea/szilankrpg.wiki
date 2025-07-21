@@ -40,16 +40,16 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 ---
 ## Harcrendszer: Harc alakzatban 
 
-- [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
+`1.` [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
 
 ```
 +3 VÉ / fő
  Max 30 (3 x 10)
 ```
 
-- [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat)
-  - Hogy menjen a Kezdeményezés? Milyen értékkel?
-  - max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
+`2.` [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat)
+- Hogy menjen a Kezdeményezés? Milyen értékkel?
+- max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
 - Meg lehessen lepni az alakzatot? Ha igen, akkor legyen Csoportos szellemi Észlelés próba?
 
 <br />
@@ -84,7 +84,7 @@ Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://g
 ---
 ## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
-→ [Lovas fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
+
 - Lándzsa (spear)
 - Lovas kopják (lance)
   - 2 fajta kopja legyen: sima, nehézlovas
@@ -144,7 +144,7 @@ Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedte
 
 ---
 ---
-## Karakterlakotás:  Tulajdonságok `+4/+5` foka
+## Karakteralkotás:  Tulajdonságok `+4/+5` foka
 
 [Kidolgozni őket](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
 
@@ -208,19 +208,19 @@ Példa:
 <br />
 
 ---
-###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) felülvizsgálata
+###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
 
 - Biztos tudás (TODO)
 - Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
 
-### [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md) felülvizsgálata
+### [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md) képzettség felülvizsgálata
 
 Átnézni
 
 <br />
 
 ---
-## Ősi nyelv ismerete
+## Ősi nyelv ismerete képzettség
 
 [Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
 
