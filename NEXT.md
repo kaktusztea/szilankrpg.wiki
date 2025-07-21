@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Közrefogás - DONE
-
-- Új Harci helyzet
-- Szálfegyverest ha közrefogják az 1 pengényi hátrányt semlegesít.
-Pl: Kiskocka vs Nagykocka felállásból Nagykocka vs Nagykocka lesz.
-
-<br />
-
----
 ## Új Harcmodor: Ostorharc - DONE
 
 Új fegyverek: 
