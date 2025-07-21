@@ -82,6 +82,13 @@ Harci helyzetek, KÉ változtak.
 <br />
 
 ---
+## Távharc segédlet
+
+Frissíteni, vagy beolvasztani a fő Segédletbe.
+
+<br />
+
+---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 A "Sürgős" elemek implementálása.
