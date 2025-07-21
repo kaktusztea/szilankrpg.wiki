@@ -281,7 +281,7 @@ A célszám == a méreg szintjével és ennyi?
 
 Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy 29-es (max) nehézségű méreg fél éven át tartó kísérletezéssel +6 bónusszal dobható és úgy már nagyobb az esély, hogy sikerül.
 - Mennyi legyen a max?
-- Mi akardályozza meg a JK-t, hogy "kalandon kívül", előtörténetbe ágyazza ezt az időtartamot?
+- Mi akadályozza meg a JK-t, hogy "kalandon kívül", előtörténetbe ágyazza ezt az időtartamot?
 
 <br />
 
