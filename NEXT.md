@@ -18,34 +18,6 @@
 <br />
 
 ---
-### Új Harci helyzet: Vér elvakít - DONE
-
-Szemedbe folyik a vér, korlátoz a látásban és a harcban.
-
-Hatás:
-- Érzék (Látás) - zavart
-- `Hátrány-1`: Támadó dobás
-
-Megszűntetése
-- Harcban: `1` akció felhasználásával kitörölheted a szemedből a vért, ez `1` támadás kihagyását jelenti
-
-<br />
-
----
-### Új Harci helyzet: Égő ruha (1: Ég,2: Lángol) - DONE
-
-Lángra kap a ruhád.
-
-Hatás:
-- `Hátrány-1;2`: Támadó dobás (mennyire ég)
-
-Megszűntetése
-- Harcban: (1): `2-3 kör`, (2) Nem lehetséges
-- Harcon kívül (1): `1 kör`, (2) `1 perc`, külső segítség szükséges
-
-<br />
-
----
 ## Fegyvereknél új oszlop: KF - DONE
 
 `(Betűkód)(szám)`
