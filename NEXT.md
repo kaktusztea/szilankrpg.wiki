@@ -18,22 +18,6 @@
 <br />
 
 ---
-## Fegyvereknél új oszlop: KF - DONE
-
-`(Betűkód)(szám)`
-
-- `F = Tradíció: Fejvadász`
-- `S = Tradíció: Slan`
-- `D = Tradíció: Dzsenn`
-- `A = Tradíció: Amund`
-
-Példa:
-- `0` (nincs KF)
-- `F9`: “Tradíció: Fejvadász” - `9.szint` a követelmény
-
-<br />
-
----
 ## Agóra: MGT issue-t kidolgozni
 
 Beírni a vértezetek, pajzsok, nagy fegyverek MGT jellemzőit.
