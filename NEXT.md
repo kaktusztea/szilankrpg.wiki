@@ -49,7 +49,7 @@ Harci helyzetek, KÉ változtak.
 ---
 ## Távharc segédlet
 
-Frissíteni, vagy beolvasztani a fő Segédletbe.
+Frissíteni ÉS beolvasztani a fő Segédletbe.
 
 <br />
 
