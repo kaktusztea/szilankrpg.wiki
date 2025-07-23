@@ -3,21 +3,6 @@
 <br />
 
 ---
-## Státuszok: Hátrány megszűntetése
-
-- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
-- Harci helyzetek fejezetbe
-  - egy általános leíró rész 
-  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
-    - Harcban: (igényelt idő ide)
-    - Harcon kívül: (igényelt idő)
-- Igényelt idő
-  - `[1;x]` akció
-  - `[1;x]` kör
-
-<br />
-
----
 ## Agóra: MGT issue-t kidolgozni
 
 Beírni a vértezetek, pajzsok, nagy fegyverek MGT jellemzőit.
@@ -32,6 +17,21 @@ Beírni a vértezetek, pajzsok, nagy fegyverek MGT jellemzőit.
 Ez Harci helyzet legyen, vagy jó így Szituációként?
 
 [Lövész nyúl a fegyveréért, támad rá egy harcos](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lovesz_nyul_fegyvereert_tamad_ra_harcos.md)
+
+<br />
+
+---
+## Státuszok: Hátrány megszűntetése
+
+- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
+- Harci helyzetek fejezetbe
+  - egy általános leíró rész 
+  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
+    - Harcban: (igényelt idő ide)
+    - Harcon kívül: (igényelt idő)
+- Igényelt idő
+  - `[1;x]` akció
+  - `[1;x]` kör
 
 <br />
 
