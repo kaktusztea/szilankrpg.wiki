@@ -3,6 +3,13 @@
 <br />
 
 ---
+## Távharc segédlet
+
+Frissíteni ÉS beolvasztani a fő Segédletbe.
+
+<br />
+
+---
 ## [Példaharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md) aktualizálása
 
 - Harci helyzetek, KÉ változtak.
@@ -14,13 +21,6 @@
 ## [Sebzés példák](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md)
 
 Még egyet írni.
-
-<br />
-
----
-## Távharc segédlet
-
-Frissíteni ÉS beolvasztani a fő Segédletbe.
 
 <br />
 
