@@ -74,6 +74,8 @@ Vértviselet fortély
  3.fok: -35 MGT
 ```
 
+Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által?
+
 ### [Felszerelés MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/012_kalandozok_elotortenet_szemelyiseg_felszereles.md)
 
 Minden túlcsorduló pont, amely a ****Felszerelés keretet**** negatívba viszi, pontonként `+3 MGT` hatást okoz, amelyre nem vonatkozik a Vértviselet fortély mérséklő hatása.
@@ -119,7 +121,7 @@ A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál 
 `Hátrány-1;2`: amennyiben az adott szituáció megkívánja, KM dönt.
 
 
-####  `MODELL-B` dobásmód
+####  `MODELL-B` dobásmód MGT értékétől függően
 
 - `0-10`: nincs bünti
 - `11-20`: `Hátrány-1` próbákra
@@ -127,13 +129,6 @@ A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál 
 - `31-40` : nem dobhat (`Hátrány-3`)
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
-
-<br />
-
----
-## [Vértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
-
-Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által?
 
 <br />
 
