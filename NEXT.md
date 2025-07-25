@@ -3,6 +3,18 @@
 <br />
 
 ---
+## Státuszokhoz adaptálni az alábbiakhoz 
+
+### magia.papi.varazslatok/sebgyogyitas.md
+
+- **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
+- **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
+- **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
+- **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
+
+<br />
+
+---
 ## Státuszok: Hátrány megszűntetése
 
 - Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
@@ -14,18 +26,6 @@
 - Igényelt idő
   - `[1;x]` akció
   - `[1;x]` kör
-
-<br />
-
----
-## Státuszokhoz adaptálni az alábbiakhoz 
-
-### magia.papi.varazslatok/sebgyogyitas.md
-
-- **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
-- **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
-- **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
-- **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
 
 <br />
 
