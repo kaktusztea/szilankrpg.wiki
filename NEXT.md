@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Segédlet ingame
-
-Frissíteni Harci helyzetek táblázatot.
-
-<br />
-
----
 ## Kiterjesztéslista ábrák frissítése
 
 - [Harci fortélyok kiterjesztéslistája](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_03_harci_fortelyok_kepzettsegkiterjesztes_listaja.md)
