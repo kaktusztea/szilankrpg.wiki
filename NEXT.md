@@ -33,6 +33,18 @@ Még egyet írni.
 <br />
 
 ---
+## Státuszokhoz adaptálni az alábbiakhoz 
+
+### magia.papi.varazslatok/sebgyogyitas.md
+
+- **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
+- **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
+- **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
+- **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
+
+<br />
+
+---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 A "Sürgős" elemek implementálása.
@@ -53,18 +65,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 
 - A `2.` támadástól `TÉ:-20` az összes többi támadásra.
 - Miben változik ha `-1` támadás, vagy `-2` támadás megy, de `full TÉ`-vel?
-
-<br />
-
----
-## Alábbiakat adaptálni a Státuszokhoz
-
-### magia.papi.varazslatok/sebgyogyitas.md
-
-- **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
-- **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
-- **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
-- **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
 
 <br />
 
