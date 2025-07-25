@@ -5,7 +5,17 @@
 ---
 ## Távharc segédlet
 
-Frissíteni ÉS beolvasztani a fő Segédletbe.
+Frissíteni Harci helyzetek táblázatot.
+
+<br />
+
+---
+## Kiterjesztéslista ábrák frissítése
+
+- [Harci fortélyok kiterjesztéslistája](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_03_harci_fortelyok_kepzettsegkiterjesztes_listaja.md)
+- [Általános fortélyok kiterjesztéslistája](https://github.com/kaktusztea/szilankrpg/blob/master/md/038_02_fortelyok_kepzettsegkiterjesztes_listaja.md)
+
+Pajzshasználat már 3 fokú például.
 
 <br />
 
