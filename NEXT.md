@@ -3,23 +3,7 @@
 <br />
 
 ---
-## Státuszok: Hátrány megszűntetése
-
-- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
-- Harci helyzetek fejezetbe
-  - egy általános leíró rész 
-  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
-    - Harcban: (igényelt idő ide)
-    - Harcon kívül: (igényelt idő)
-- Igényelt idő
-  - `[1;x]` akció
-  - `[1;x]` kör
-
-<br />
-
----
 ## [Példaharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md) aktualizálása
-
 
 - Harci helyzetek, KÉ változtak.
 - "Tetves csak a meglepetés TÉ:+20 bónuszát"
@@ -37,6 +21,21 @@ Még egyet írni.
 ## Távharc segédlet
 
 Frissíteni ÉS beolvasztani a fő Segédletbe.
+
+<br />
+
+---
+## Státuszok: Hátrány megszűntetése
+
+- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
+- Harci helyzetek fejezetbe
+  - egy általános leíró rész 
+  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
+    - Harcban: (igényelt idő ide)
+    - Harcon kívül: (igényelt idő)
+- Igényelt idő
+  - `[1;x]` akció
+  - `[1;x]` kör
 
 <br />
 
