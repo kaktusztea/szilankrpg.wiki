@@ -30,13 +30,6 @@
 <br />
 
 ---
-## [Karakteralkotó ods](TODO.karakteralkoto.ods)
-
-A "Sürgős" elemek implementálása.
-
-<br />
-
----
 ## Új harci taktika
 
 Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
@@ -50,6 +43,13 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 
 - A `2.` támadástól `TÉ:-20` az összes többi támadásra.
 - Miben változik ha `-1` támadás, vagy `-2` támadás megy, de `full TÉ`-vel?
+
+<br />
+
+---
+## [Karakteralkotó ods](TODO.karakteralkoto.ods)
+
+A "Sürgős" elemek implementálása.
 
 <br />
 
