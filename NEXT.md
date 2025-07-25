@@ -3,21 +3,6 @@
 <br />
 
 ---
-## [Példaharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md) aktualizálása
-
-- Harci helyzetek, KÉ változtak.
-- "Tetves csak a meglepetés TÉ:+20 bónuszát"
-
-<br />
-
----
-## [Sebzés példák](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md)
-
-Még egyet írni.
-
-<br />
-
----
 ## Státuszok: Hátrány megszűntetése
 
 - Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
