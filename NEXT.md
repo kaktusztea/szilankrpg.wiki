@@ -15,17 +15,10 @@
 <br />
 
 ---
-## Státuszok: Hátrány megszűntetése
+## Eloszlás függvény a plusz támadások találati arányaira
 
-- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
-- Harci helyzetek fejezetbe
-  - egy általános leíró rész 
-  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
-    - Harcban: (igényelt idő ide)
-    - Harcon kívül: (igényelt idő)
-- Igényelt idő
-  - `[1;x]` akció
-  - `[1;x]` kör
+- A `2.` támadástól `TÉ:-20` az összes többi támadásra.
+- Miben változik ha `-1` támadás, vagy `-2` támadás megy, de `full TÉ`-vel?
 
 <br />
 
@@ -39,10 +32,17 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 <br />
 
 ---
-## Eloszlás függvény a plusz támadások találati arányaira
+## Státuszok: Hátrány megszűntetése
 
-- A `2.` támadástól `TÉ:-20` az összes többi támadásra.
-- Miben változik ha `-1` támadás, vagy `-2` támadás megy, de `full TÉ`-vel?
+- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
+- Harci helyzetek fejezetbe
+  - egy általános leíró rész 
+  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
+    - Harcban: (igényelt idő ide)
+    - Harcon kívül: (igényelt idő)
+- Igényelt idő
+  - `[1;x]` akció
+  - `[1;x]` kör
 
 <br />
 
