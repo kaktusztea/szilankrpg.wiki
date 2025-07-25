@@ -199,6 +199,22 @@ Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedte
 <br />
 
 ---
+## Módosítók konvertálása Hatásokká
+
+Meghatározni egy elvet, hogy hol van Előny-Hátrány és hol bónusz/levonás.
+
+- [Hidegvér fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hidegver.md)
+  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
+  - Úgy felvenné bárki?
+- [Képzett célzás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md)
+  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
+  - Úgy felvenné bárki?
+- [Lovas íjászat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md)
+  - Mínuszok helyett legyenek inkább `Hátrány-1` jellegű hatások?
+
+<br />
+
+---
 ---
 ## Karakteralkotás:  Tulajdonságok `+4/+5` foka
 
