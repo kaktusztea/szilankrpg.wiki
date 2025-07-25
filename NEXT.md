@@ -3,7 +3,7 @@
 <br />
 
 ---
-## Távharc segédlet
+## Segédlet ingame
 
 Frissíteni Harci helyzetek táblázatot.
 
