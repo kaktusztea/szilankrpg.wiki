@@ -15,7 +15,6 @@
   - Pajzshasználat `3.fok`: `VÉ:+5`
   - TÉ levonások hozzaigazitása
 - [Pajzs fegyvertáblázat](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_09_pajzs_fegyverek.md) értékek hozzaigazitása
-- Íves: nem csak boolean. `+2SP/fok`. Van `2`-es érték is.
 
 ### Fontos
 - Teljes harcértékek: `KÉ, TÉ/CÉ, VÉ/Osztó` mezők work cellákra bontása
