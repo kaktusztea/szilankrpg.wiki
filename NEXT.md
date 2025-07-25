@@ -3,7 +3,7 @@
 <br />
 
 ---
-## Státuszokhoz adaptálni az alábbiakhoz 
+## Státuszokhoz adaptálni az alábbiakat
 
 ### magia.papi.varazslatok/sebgyogyitas.md
 
