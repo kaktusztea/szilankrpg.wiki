@@ -38,7 +38,7 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 <br />
 
 ---
-## Harcrendszer: Harc alakzatban 
+## Harc alakzatban 
 
 `1.` [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
 
@@ -55,15 +55,71 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 <br />
 
 ---
-## Harcrendszer: MGT és fizikai próbadobások
+---
+## MGT és a fizikai tulajdonság- és képzettség próbadobások
 
-TODO: összegyűjteni a vértek, pajzsok, nagy fegyverek eseteit ide.
+MGT értéket adhat
+- Vértek
+- Pajzsok
+- Nagy fegyverek
 
-####  `MODELL-A`: Hasonlóan legyen a Pajzsokhoz?
+### Páncél MGT
 
-→ [Előny/Hátrány modell a pajzsos Tulajdonságpróbákra és képzettségpróbákra](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md#pajzs-hat%C3%A1sa-fizikai-tulajdons%C3%A1gpr%C3%B3b%C3%A1kra)
+```
+1 MGT → -1 KÉ, TÉ
 
-####  `MODELL-B`
+Vértviselet fortély
+ 1.fok: -15 MGT (könnyűvértre)
+ 2.fok: -30 MGT
+ 3.fok: -35 MGT
+```
+
+### [Felszerelés MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/012_kalandozok_elotortenet_szemelyiseg_felszereles.md)
+
+Minden túlcsorduló pont, amely a ****Felszerelés keretet**** negatívba viszi, pontonként `+3 MGT` hatást okoz, amelyre nem vonatkozik a Vértviselet fortély mérséklő hatása.
+
+### [Pajzs MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md)
+
+Az ****MGT**** jellegű büntetéseket beépítettük a Pajzshasználat `TÉ` levonásaiba - így nem igényelnek játék közbeni számítást.
+
+<br />
+
+---
+### 1️⃣ Mozgást igénylő Képzettségpróbák
+
+#### Vértek fejezetből
+
+```
+1 MGT → -1/5 mozgást igénylő képzettségpróbákra (lefele kerekítve)
+  → MGT értékét NEM csökkenti a Vértviselet fortély!
+```
+
+#### Pajzs hatása fizikai képzettségpróbára
+
+A kézben tartott pajzs hátrányokat okozhat az egyes Képzettségpróbáknál - méretétől függően. Ezt [Státuszként](082_statuszok.md#%EF%B8%8F-pajzs-akad%C3%A1lyoztat%C3%A1sa-1-2) kezeljük.
+
+`Hátrány-1;2`: amennyiben az adott szituáció megkívánja, KM dönt.
+
+<br />
+
+---
+### 2️⃣ Mozgást igénylő Tulajdonságpróbák
+
+#### Vértek fejezetből
+
+```
+Tulajdonságpróbákra alapból nem jár MGT-ből származó büntetés,
+  de helyzet-függően a KM adhat
+```
+
+#### Pajzs hatása fizikai Tulajdonságpróbákra
+
+A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál - méretétől függően. Ezt [Státuszként](082_statuszok.md#%EF%B8%8F-pajzs-akad%C3%A1lyoztat%C3%A1sa-1-2) kezeljük.
+
+`Hátrány-1;2`: amennyiben az adott szituáció megkívánja, KM dönt.
+
+
+####  `MODELL-B` dobásmód
 
 - `0-10`: nincs bünti
 - `11-20`: `Hátrány-1` próbákra
