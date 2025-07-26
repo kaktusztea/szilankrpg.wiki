@@ -18,13 +18,6 @@
 <br />
 
 ---
-## [Karakteralkotó ods](TODO.karakteralkoto.ods)
-
-A "Sürgős" elemek implementálása.
-
-<br />
-
----
 ## Lopakodás/Rejtőzés vs Észlelés
 
 Kidolgozás után írni ellenpróbás szituációkat.
@@ -41,3 +34,8 @@ Vannak köztük hiányosak.
 - Gyilkos
 - Összhang
 - Mágikus karma
+
+---
+## [Karakteralkotó ods](TODO.karakteralkoto.ods)
+
+A "Sürgős" elemek implementálása.
