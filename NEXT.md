@@ -32,7 +32,7 @@ Kidolgozás után írni ellenpróbás szituációkat.
 <br />
 
 ---
-### [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md)
+## [Karma Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md)
 
 Vannak köztük hiányosak.
 
