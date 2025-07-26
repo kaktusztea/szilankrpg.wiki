@@ -3,6 +3,44 @@
 <br />
 
 ---
+# Képzettségek 🚧
+
+## Iparos képzettségek
+
+`3.szintű` iparos
+- max tud: `+1`  - Ilyen **Ideájú** tárgyat csinálni nagyon sok idő alatt
+- lelkiismeretes munka: `0`
+- rutinmunkája: `-1`
+- gyors munka: `-2`
+
+6.szint:
+- max tud: +2
+- lelkiismeretes munka: +1
+- rutin: 0
+- gyors munka: -1
+
+9.szint:
+- max tud: +3
+- lelkiismeretes munka: +2
+- rutin: 1
+- gyors munka: 0
+
+
+12.szint
+- max tud: +4
+- lelkiismeretes munka: +3
+- rutin: 2
+- gyors munka: 1
+
+15.szint
+- max tud: +5
+- lelkiismeretes munka: +4
+- rutin: 3
+- gyors munka: 2
+
+<br />
+
+---
 ## Eloszlás függvény a plusz támadások találati arányaira
 
 - A `2.` támadástól `TÉ:-20` az összes többi támadásra.
@@ -38,45 +76,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 A "Sürgős" elemek implementálása.
-
-<br />
-
----
----
-# Képzettségek 🚧
-
-## Iparos képzettségek
-
-`3.szintű` iparos
-- max tud: `+1`  - Ilyen **Ideájú** tárgyat csinálni nagyon sok idő alatt
-- lelkiismeretes munka: `0`
-- rutinmunkája: `-1`
-- gyors munka: `-2`
-
-6.szint:
-- max tud: +2
-- lelkiismeretes munka: +1
-- rutin: 0
-- gyors munka: -1
-
-9.szint:
-- max tud: +3
-- lelkiismeretes munka: +2
-- rutin: 1
-- gyors munka: 0
-
-
-12.szint
-- max tud: +4
-- lelkiismeretes munka: +3
-- rutin: 2
-- gyors munka: 1
-
-15.szint
-- max tud: +5
-- lelkiismeretes munka: +4
-- rutin: 3
-- gyors munka: 2
 
 <br />
 
