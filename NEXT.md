@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Új harci taktika
-
-Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
-
-`2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
-
-<br />
-
----
 ## Státuszok: Hátrány megszűntetése
 
 - Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
