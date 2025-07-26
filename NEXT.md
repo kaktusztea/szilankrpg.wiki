@@ -5,4 +5,4 @@
 ---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
-A "Sürgős" elemek implementálása
+A "Fontos" elemek implementálása
