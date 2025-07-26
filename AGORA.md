@@ -38,6 +38,15 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 <br />
 
 ---
+## Új harci taktika
+
+Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
+
+`2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
+
+<br />
+
+---
 ## Harc alakzatban 
 
 `1.` [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
