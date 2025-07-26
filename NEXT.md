@@ -3,18 +3,6 @@
 <br />
 
 ---
-## Státuszokhoz adaptálni az alábbiakat
-
-### magia.papi.varazslatok/sebgyogyitas.md
-
-- **3.szint**: minden seb begyógyul (ms), FP mind megmarad (kt). Kábultság/Bódultság állapot S2-S3-S4 kategórában.
-- **4.szint**: ms, kt,  Kábultság/Bódultság állapot állapot S3-S4 kategórában.
-- **5.szint**: ms, kt, Kábultság/Bódultság állapot S4 kategórában.
-- **6.szint**: ms, kt, minden seb begyógyul, **nincs** Kábultság/Bódultság.
-
-<br />
-
----
 ## Eloszlás függvény a plusz támadások találati arányaira
 
 - A `2.` támadástól `TÉ:-20` az összes többi támadásra.
