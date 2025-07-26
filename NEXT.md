@@ -3,8 +3,6 @@
 <br />
 
 ---
-# Képzettségek 🚧
-
 ## Iparos képzettségek
 
 `3.szintű` iparos
