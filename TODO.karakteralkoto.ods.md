@@ -4,7 +4,6 @@
 
 🚧work🚧
 
-- [Pajzshasznalat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md) -  `3.fok`: `VÉ:+5`
 - probléma: Több sorba szedett fegyverek közös MF!!!
    - a.) legyen olyan érték a `[0,1,2]` fok mellett, hogy `[1KK, 2KK, 3KK]`
      - Ezeket nem számolja bele: `=COUNT(C10:C14) - COUNTIF(C10:C14; "*KK*")`
