@@ -4,17 +4,15 @@
 
 🚧work🚧
 
-- többször felvehető fortélyokat hogy kezeljük, hova írjuk be az egyedi infót?
 - probléma: Több sorba szedett fegyverek közös MF!!!
    - a.) legyen olyan érték a `[0,1,2]` fok mellett, hogy `[1KK, 2KK, 3KK]`
      - Ezeket nem számolja bele: `=COUNT(C10:C14) - COUNTIF(C10:C14; "*KK*")`
      - A "1KK"-nak 1-ként, "2KK"-nak 2-ként is működnie kell (bónuszok számítása miatt)
-   - b.) `count("1K")`. Ezt levonni a `sum(mf)`-ből
-   - c.) új oszlop: beszámít az MF mező? `(0,1)`
+   - b.) új oszlop: beszámít az MF mező? `(0,1)`
 - [Pajzshasznalat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md) fortély
   - Pajzshasználat `3.fok`: `VÉ:+5`
   - TÉ levonások hozzaigazitása
-- [Pajzs fegyvertáblázat](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_09_pajzs_fegyverek.md) értékek hozzaigazitása
+- többször felvehető fortélyokat hogy kezeljük, hova írjuk be az egyedi infót?
 
 ### Fontos
 - Teljes harcértékek: `KÉ, TÉ/CÉ, VÉ/Osztó` mezők work cellákra bontása
