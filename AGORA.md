@@ -312,39 +312,6 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 ---
 ---
-# Méregrendszer
-
-## Mérgek hatása
-
-- Másodlagos hatás: A mérgeknek lehet ún. **Másodlagos hatása**, amely a sikeres próba esetén következik be. Ennek hatása legfeljebb a rendes hatásnál 1-el ⭕(2-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕)). Mi legyen az alap?
-- Hatás időtartama: ??
-- Fájdalom mértéke (a fájdalmat okozó mérgeknél): ??
-- Milyen képzettség és milyen képzettségpróba kell
-  - Mérgezés gyógyításához
-  - Mérgezés felismeréséhez
-
-### "Alvás": melyik "Hatás" kategóriába tartozzon?
-
-Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint pl. bódulatot...?
-
-<br />
-
----
-## [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) mint hatás
-
-Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
-
-<br />
-
----
-## [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
-
-Jók az értékek a táblázatban?
-
-<br />
-
----
----
 # Hátterek 📍
 
 ## Potenciális új Karma-Háttér ötletek

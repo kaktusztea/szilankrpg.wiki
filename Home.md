@@ -16,15 +16,16 @@
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével
   - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 - `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `4.` Fortélyok táp-kategóriáinak meghatározása, fortély fokok hangolása: [ADR](ADR.fortelyok.tap.kategoriai), [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-- `5.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
-- `6.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
-- `7.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `8.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `9.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
-- `10.` Szöveggondozás: átolvasni a kész fejezeteket
-- `11.` [Feature tesztek](feature.teszt)
-- `12.` Mágiarendszerbe belekezdeni
+- `4.` [Méregrendszer](TODO.meregrendszer.md)
+- `5.` Fortélyok táp-kategóriáinak meghatározása, fortély fokok hangolása: [ADR](ADR.fortelyok.tap.kategoriai), [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
+- `6.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
+- `7.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
+- `8.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
+- `9.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `10.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
+- `11.` Szöveggondozás: átolvasni a kész fejezeteket
+- `12.` [Feature tesztek](feature.teszt)
+- `13.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
