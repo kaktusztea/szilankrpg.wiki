@@ -198,6 +198,8 @@ Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedte
 
 Meghatározni egy elvet, hogy hol van Előny-Hátrány és hol bónusz/levonás.
 
+Bálint: esetleg ami harci, ott Előny-Hátrány, mert ott lehet a Harci taktikákkal plusz/mínuszt adni. Ami nem harci, ott lehet plusz/mínusz.
+
 - [Hidegvér fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hidegver.md)
   - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
   - Úgy felvenné bárki?
