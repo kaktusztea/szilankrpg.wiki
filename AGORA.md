@@ -172,7 +172,7 @@ Csomó esetnél felesleges. Legyen inkább csak 1 db általános leírás?
 ---
 ## [Ostorharcos fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_006_ostorharc_fegyverek.md) harcértékei
 
-Meghatározni őket.
+Jók a meghatározott értékek?
 
 <br />
 
