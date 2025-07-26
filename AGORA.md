@@ -142,6 +142,23 @@ A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál 
 <br />
 
 ---
+## Státuszok: Hátrány megszűntetése
+
+- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
+- Harci helyzetek fejezetbe minden egyes helyzethez??
+  - egy általános leíró rész 
+  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
+    - Harcban: (igényelt idő ide)
+    - Harcon kívül: (igényelt idő)
+- Igényelt idő
+  - `[1;x]` akció
+  - `[1;x]` kör
+
+Csomó esetnél felesleges. Legyen inkább csak 1 db általános leírás?
+
+<br />
+
+---
 ## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
 
 

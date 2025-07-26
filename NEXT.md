@@ -3,21 +3,6 @@
 <br />
 
 ---
-## Státuszok: Hátrány megszűntetése
-
-- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
-- Harci helyzetek fejezetbe
-  - egy általános leíró rész 
-  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
-    - Harcban: (igényelt idő ide)
-    - Harcon kívül: (igényelt idő)
-- Igényelt idő
-  - `[1;x]` akció
-  - `[1;x]` kör
-
-<br />
-
----
 ## Lopakodás/Rejtőzés vs Észlelés
 
 Kidolgozás után írni ellenpróbás szituációkat.
