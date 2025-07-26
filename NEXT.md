@@ -12,4 +12,4 @@ Kidolgozás után írni ellenpróbás szituációkat.
 ---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
-A "Sürgős" elemek implementálása.
+A "Sürgős" elemek implementálása
