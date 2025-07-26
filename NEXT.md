@@ -83,9 +83,7 @@ A "Sürgős" elemek implementálása.
 ---
 ## Egyensúlyozás, kötéltánc
 
-- Ügyességpróba?
-- Mászás képzettségpróba?
-- Akrobatika besegít?
+Akrobatika képzettségpróba (Ügyességgel) - Átlagos Nehézség
 
 <br />
 
