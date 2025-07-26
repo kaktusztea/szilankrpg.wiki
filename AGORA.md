@@ -340,12 +340,7 @@ Ezeket átnézni.
 - Karma Háttér legyen, vagy varázslat , esetleg varázslat hatása?
 - látszik az Aurán
 
-### 🟡 Szolgalelkű
-
-Nagyhatalmú emberek mellett érzed jól magad. Állandó késztetést érzel a seggnyalásra.
-
-A "nagy emberek" Befolyásolás képzettségpróbájuk ellen `Hátrány-1` büntetésed van.
-
+---
 ### 🟡 Bölcs Tanító
 
 Több karaktert segítettél fejlődni, tanítottál vagy mentoráltál hosszabb időn keresztül.
