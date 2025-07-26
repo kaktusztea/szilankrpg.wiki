@@ -81,13 +81,6 @@ A "Sürgős" elemek implementálása.
 <br />
 
 ---
-## Egyensúlyozás, kötéltánc
-
-Akrobatika képzettségpróba (Ügyességgel) - Átlagos Nehézség
-
-<br />
-
----
 ## Lopakodás/Rejtőzés vs Észlelés
 
 Kidolgozás után írni ellenpróbás szituációkat.
