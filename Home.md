@@ -20,10 +20,11 @@
 - `5.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
 - `6.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
 - `7.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `8.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
-- `9.` Szöveggondozás: átolvasni a kész fejezeteket
-- `10.` [Feature tesztek](feature.teszt)
-- `11.` Mágiarendszerbe belekezdeni
+- `8.` Új sztiuációk meghatározása
+- `9.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
+- `10.` Szöveggondozás: átolvasni a kész fejezeteket
+- `11.` [Feature tesztek](feature.teszt)
+- `12.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
