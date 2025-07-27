@@ -1,5 +1,8 @@
 ## Karakteralkotó ODS file TODO 
 
+### Sürgős
+- Teljes harcértékek képleteinek javítása
+
 ### Fontos
 - Teljes harcértékek: `KÉ, TÉ/CÉ, VÉ/Osztó` mezők work cellákra bontása
 - `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - fegyver nélkül
