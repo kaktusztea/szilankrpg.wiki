@@ -1,7 +1,6 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- többször felvehető fortélyokat hogy kezeljük, hova írjuk be az egyedi infót?
 - Teljes harcértékek: `KÉ, TÉ/CÉ, VÉ/Osztó` mezők work cellákra bontása
 - `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - fegyver nélkül
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
