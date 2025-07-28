@@ -1,9 +1,6 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- Teljes harcértékek: "Fegyver (harcmodor)"
-  - oszlop javítása
-  - a (harcmodor) rész nem jó
 - IFNA, ISNUMBER kiirt
   - Kétkezes Harc Elsődleges fegyver - segédtáblázat
   - Kétkezes Harc Másodlagoss fegyver - segédtáblázat
