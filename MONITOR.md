@@ -43,15 +43,6 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 <br />
 
 ---
-## Csoportos képzettségpróba
-
-[MODELL-A](ADR.csoportos.kepzettsegproba#modell-a-): `2` fokú **vezető** fortélyok: `+2/fok` bónusz.
-
-Jó ez a modell?
-
-<br />
-
----
 ## Harcrendszer
 
 [VÉ csökkentés modellek közül melyik működik jól?](ADR.ve.csokkentes)
