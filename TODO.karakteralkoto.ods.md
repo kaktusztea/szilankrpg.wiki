@@ -4,7 +4,9 @@
 - Teljes harcértékek képleteinek javítása
 
 ### Fontos
-- Teljes harcértékek: `KÉ, TÉ/CÉ, VÉ/Osztó` mezők work cellákra bontása
+- Teljes harcértékek:
+  - Nem kell: ISNUMBER, ISNA
+  - `KÉ, TÉ/CÉ, VÉ/Osztó` mezők work cellákra bontása
 - `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - fegyver nélkül
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Új sor: lovas harcértékek
