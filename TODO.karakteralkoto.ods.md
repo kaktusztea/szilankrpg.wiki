@@ -1,8 +1,5 @@
 ## Karakteralkotó ODS file TODO 
 
-### Sürgős
-- Teljes harcértékek képleteinek javítása
-
 ### Fontos
 - Teljes harcértékek:
   - Nem kell: ISNUMBER, ISNA
