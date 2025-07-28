@@ -5,6 +5,4 @@
 ---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
-Javítani a Teljes harcérték mezőket. 
-
-A "Fontos" elemek implementálása
+A "Fontos" elemek implementálása.
