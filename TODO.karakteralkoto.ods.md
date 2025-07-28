@@ -1,7 +1,6 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Új sor: lovas harcértékek
 - Varázslás KÉ mező Harcértékek fülre
 - Belharc
