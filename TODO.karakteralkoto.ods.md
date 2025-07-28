@@ -9,16 +9,17 @@
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
 - `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - Puszta kéz harcértékeivel (fegyver nélkül)
 - Felszerelés keret túllépés MGT számítás
-- **Vértviselet MGT értékek (3) automatizálása** - HA már megvolt az MGT Agóra!
-  - "Vért Viselve" mező alapján harcértékek módosítása
-  - MGT Erő követelmény ellenőrzése
-  - A KÉ/TÉ levonást is számolja MGT alapján
-- Új fegyver: Sárkány ököl (Slan puszta keze) - HA már megvolt a Slan Agóra!
+
 <br />
 
 ---
 ### Várakozik külső függőségre
 
+- **Vértviselet MGT értékek (3) automatizálása** - Várakozás erre: MGT Agóra
+  - "Vért Viselve" mező alapján harcértékek módosítása
+  - MGT Erő követelmény ellenőrzése
+  - A KÉ/TÉ levonást is számolja MGT alapján
+- Új fegyver: Sárkány ököl (Slan puszta keze) - Várakozás erre: Slan Agóra
 - Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
 - Mágikus összhang
 
