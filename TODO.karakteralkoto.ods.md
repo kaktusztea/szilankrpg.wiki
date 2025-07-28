@@ -1,9 +1,6 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- IFNA, ISNUMBER kiirt
-  - Kétkezes Harc Elsődleges fegyver - segédtáblázat
-  - Kétkezes Harc Másodlagoss fegyver - segédtáblázat
 - `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - fegyver nélkül
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Új sor: lovas harcértékek
