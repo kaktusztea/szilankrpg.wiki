@@ -1,7 +1,7 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - fegyver nélkül
+- `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - Puszta kéz harcértékeivel (fegyver nélkül)
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Új sor: lovas harcértékek
 - Varázslás KÉ mező Harcértékek fülre
