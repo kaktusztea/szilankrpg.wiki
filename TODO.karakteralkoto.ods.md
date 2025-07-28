@@ -1,7 +1,6 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - Puszta kéz harcértékeivel (fegyver nélkül)
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Új sor: lovas harcértékek
 - Varázslás KÉ mező Harcértékek fülre
@@ -9,6 +8,7 @@
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
+- `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - Puszta kéz harcértékeivel (fegyver nélkül)
 - Felszerelés keret túllépés MGT számítás
 - **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
