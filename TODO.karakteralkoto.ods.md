@@ -4,18 +4,17 @@
 - `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - fegyver nélkül
 - Státuszok mezők: dropdown lista, free text oszlop mellé, honnan jött, mit okoz
 - Új sor: lovas harcértékek
+- Varázslás KÉ mező Harcértékek fülre
+- Belharc
+  - Belharc fortély Közelharc követelménye check
+  - Belharc puszta kézzel - új sor a fegyverekhez
+  - Belharc páncélkesztyűvel - új sor a fegyverekhez?
 - Felszerelés keret túllépés MGT számítás
 - **Vértviselet MGT értékek (3) automatizálása**
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ levonást is számolja MGT alapján
 - Új fegyver: Sárkány ököl (Slan puszta keze)
-- Varázslás KÉ mező Harcértékek fülre
-- Belharc
-  - Belharc fortély Közelharc követelménye check
-  - Belharc puszta kézzel - új sor a fegyverekhez
-  - Belharc páncélkesztyűvel - új sor a fegyverekhez?
-
 <br />
 
 ---
