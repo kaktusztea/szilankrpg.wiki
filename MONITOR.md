@@ -71,14 +71,19 @@ Primer képzettség: 54
 
 Szekunder képzettség: 23
 
-### Fortélyok (160)
+### Fortélyok (148)
 
-- Általános fortély: 49
-- Harci fortély: 45
-- Szabad Fortély: 37
-- Kiemelt Fortélyok: 3
-- Faj Háttér: 12
+- Általános: 49
+- Harci: 45
+- Szabad: 37
+- Kiemelt: 3
 - Misztikus: 14
+
+### Hátterek
+
+- Faj: 12
+- Leíró: 56
+- Karma: 12
 
 <br />
 
