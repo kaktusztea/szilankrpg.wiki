@@ -2,7 +2,7 @@
 
 ### Fontos
 - Link a Státuszok oldalra a Sztátuszválasztó fejlécben
-- Varázslás KÉ mező Harcértékek fülre
+- Varázslás KÉ mező Misztikus fülre
 - Belharc
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
