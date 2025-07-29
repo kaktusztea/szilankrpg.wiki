@@ -79,7 +79,7 @@ Szekunder képzettség: 23
 - Kiemelt: 3
 - Misztikus: 14
 
-### Hátterek
+### Hátterek (80)
 
 - Faj: 12
 - Leíró: 56
