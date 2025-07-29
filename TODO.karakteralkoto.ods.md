@@ -1,7 +1,7 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- Link a Státuszok oldalra a Sztátuszválasztó fejlécben
+
 - Varázslás KÉ mező Misztikus fülre
 - Belharc
   - Belharc fortély Közelharc követelménye check
