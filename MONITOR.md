@@ -59,7 +59,7 @@ Megfelelőek, vagy hangoljunk rajtuk még?
 ---
 ## Statisztikák
 
-### Képzettségek
+### Képzettségek (77)
 
 Primer képzettség: 54
 - Harci: 11
@@ -71,7 +71,7 @@ Primer képzettség: 54
 
 Szekunder képzettség: 23
 
-### Fortélyok
+### Fortélyok (146)
 
 - Általános fortély: 49
 - Harci fortély: 45
