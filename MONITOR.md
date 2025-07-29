@@ -59,14 +59,25 @@ Megfelelőek, vagy hangoljunk rajtuk még?
 ---
 ## Statisztikák
 
-⭕Elavult! Frissíteni⭕
+### Képzettségek
 
-- 50 db Primer képzettség (Harci, Misztikus, Kiemelt)
-- 22 db Szekunder képzettség
-- 37 Általános fortély
-- 37 Harci fortély
-- 31 Szabad Fortély
-- 11 Faj Háttér
+Primer képzettség: 54
+- Harci: 11
+- Misztikus: 7
+- Kiemelt: 7
+- Világi: 8
+- Szféra: 7
+- Arkánum: 14
+
+Szekunder képzettség: 23
+
+### Fortélyok
+
+- Általános fortély: 49
+- Harci fortély: 45
+- Szabad Fortély: 37
+- Kiemelt Fortélyok: 3
+- Faj Háttér: 12
 
 <br />
 
