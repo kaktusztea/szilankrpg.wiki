@@ -73,6 +73,7 @@
 
 ## Mágia mechanika
 
+- [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Mágikus célzás](STUDY.magikus.celzas)
 - [Mágia sebzése](STUDY.magia.sebzese)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
