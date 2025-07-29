@@ -1,7 +1,6 @@
 ## Karakteralkotó ODS file TODO 
 
 ### Fontos
-- Új sor: lovas harcértékek
 - Varázslás KÉ mező Harcértékek fülre
 - Belharc
   - Belharc fortély Közelharc követelménye check
