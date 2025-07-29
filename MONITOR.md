@@ -71,13 +71,14 @@ Primer képzettség: 54
 
 Szekunder képzettség: 23
 
-### Fortélyok (148)
+### Fortélyok (164)
 
 - Általános: 49
 - Harci: 45
 - Szabad: 37
 - Kiemelt: 3
 - Misztikus: 14
+- Varázslási módszerek: 16
 
 ### Hátterek (80)
 
