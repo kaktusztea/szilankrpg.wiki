@@ -17,7 +17,7 @@
   - MGT Erő követelmény ellenőrzése
   - A KÉ/TÉ levonást is számolja MGT alapján
 - Új fegyver: Sárkány ököl (Slan puszta keze) - Várakozás erre: Slan Agóra
-- Slan bónusz sor Harci Akrobatika bónusz alá (majd ha végleges lesz)
+- Slan bónusz sor Harci Akrobatika bónusz alá - Várakozás erre: Slan Agóra
 - Mágikus összhang
 
 <br />
