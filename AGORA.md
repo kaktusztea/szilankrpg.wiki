@@ -142,6 +142,13 @@ A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál 
 <br />
 
 ---
+## Minden típusú Befolyásolás ellenszere az Emberismeret legyen?
+
+Szóval ez legyen az ultimate "mágiaellenállás" az összes befolyásolás ellen?
+
+<br />
+
+---
 ## Státuszok: Hátrány megszűntetése
 
 - Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
