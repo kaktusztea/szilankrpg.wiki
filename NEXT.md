@@ -8,10 +8,13 @@
 - [Kötéltánc szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/koteltanc.md)
 - Akrobatika képzettség
 
+<br />
+
 ---
 ## Szilánk logó
 Kör, amiből 9 apró szilánk válik ki a kör kerületén
 
+<br />
 
 ---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
