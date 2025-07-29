@@ -6,7 +6,6 @@
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
-- `4` új sort a Fegyverek fülre: alap harcértékek / Harcmodor - Puszta kéz harcértékeivel (fegyver nélkül)
 
 <br />
 
