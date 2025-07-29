@@ -2,7 +2,6 @@
 
 ### Fontos
 
-- Varázslás KÉ mező Misztikus fülre
 - Belharc
   - Belharc fortély Közelharc követelménye check
   - Belharc puszta kézzel - új sor a fegyverekhez
