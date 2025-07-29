@@ -145,6 +145,7 @@
 ### Misztikus nyitott ADR
 
 - [Demonológia](ADR.demonologia)
+- [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
 
 <br />
