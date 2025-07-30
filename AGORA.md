@@ -19,7 +19,7 @@ Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki s
 
 ---
 ---
-## Érintő taktika
+## [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-)
 
 Jó így...?
 
