@@ -42,8 +42,9 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 
 Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
 
-`2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
+- A: `2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
 
+- B: ‘-1’ támadásért cserébe 1 db levonós támadás már nem levonós lesz
 <br />
 
 ---
