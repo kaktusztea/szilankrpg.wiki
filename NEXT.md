@@ -7,7 +7,7 @@
 
 - [Kötéltánc szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/koteltanc.md)
 - Akrobatika képzettség
-  - "Elugrani egy száguldó lovaskocsi elől." → Nehézség: `9-12-15`: A kitérés lövés elől csak sima Gyorsaságpróba! Ez inkonzisztencia.
+  - "Elugrani egy száguldó lovaskocsi elől." → Nehézség: `9-12-15-18`: A kitérés lövés elől csak sima Gyorsaságpróba! Ez inkonzisztencia.
 
 <br />
 
