@@ -14,7 +14,7 @@
   - [AGÓRA](AGORA)
 - `2.` [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md)
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével
-  - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
+  - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 - `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - `4.` [Méregrendszer](TODO.meregrendszer)
 - `5.` Fortélyok táp-kategóriáinak meghatározása, fortély fokok hangolása: [ADR](ADR.fortelyok.tap.kategoriai), [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
