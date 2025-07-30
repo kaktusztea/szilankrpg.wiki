@@ -16,9 +16,9 @@
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével
   - [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 - `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `4.` [Méregrendszer](TODO.meregrendszer.md)
+- `4.` [Méregrendszer](TODO.meregrendszer)
 - `5.` Fortélyok táp-kategóriáinak meghatározása, fortély fokok hangolása: [ADR](ADR.fortelyok.tap.kategoriai), [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-- `6.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
+- `6.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - `7.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
 - `8.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `9.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
@@ -140,7 +140,7 @@
   - [Rendszer](ADR.fortelyok.tap.kategoriai)
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
 - [FP (Fáradtság Pont)](ADR.FP)
-- [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan.md)
+- [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [Játékstílus](ADR.jatekstilus)
 
 ### Misztikus nyitott ADR
@@ -165,7 +165,7 @@
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harci helyzetek](ADR.harci.helyzetek)
 - [Harckeret számítása](ADR.harckeret)
-- [Hatások, Státuszok](ADR.hatasok.statuszok.md)
+- [Hatások, Státuszok](ADR.hatasok.statuszok)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) (Konklúzió?)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
@@ -177,7 +177,7 @@
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Szilánk](ADR.szilank)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
-- [Több támadás, Harckeret modell](ADR.tobb.tamadas.harckeret.modell.md)
+- [Több támadás, Harckeret modell](ADR.tobb.tamadas.harckeret.modell)
   - egyelőre lezárva, ha van új modell, újranyitni
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
@@ -209,7 +209,7 @@
 - [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
 - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
-- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01.md)
+- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
 - [TODO: Fortélyok](TODO.fortelyok) 
 - [TODO: Harcrendszer](TODO.harcrendszer)
 - [TODO: Hátterek](TODO.hatterek)
