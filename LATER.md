@@ -1,5 +1,11 @@
 # Later
 
+---
+## Szilánk logó
+
+Kör, amiből 9 apró szilánk válik ki a kör kerületén
+
+<br />
 
 ---
 ## [Kezdeményezés mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
