@@ -67,7 +67,9 @@ Egy karakter megalkotását leírni az éles doksiban egy példán keresztül.
 
 Leírni freetext-ben a karakteralkotás javasolt menetét.
 
-Magyarázni, hogy új, ad-hoc Szabad Fortékyok milyen jól működnek más világokban a képzettségek kiterjesztéseként. Példák.
+Magyarázni, hogy lehet egyszerűen modern világokra adaptálni a rendszert.
+- Új ad-hoc Szabad fortélyok meghatározásával a képzettségek kiterjesztéseként (példákkal)
+- Távharc Osztó meghatározásával lőfegyverekre (Távcsöves puska: 10)
 
 <br />
 
