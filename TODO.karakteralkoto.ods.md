@@ -4,8 +4,8 @@
 
 - Belharc
   - Belharc fortély Közelharc követelménye check
-  - Belharc puszta kézzel - új sor a fegyverekhez
   - Belharc páncélkesztyűvel - új sor a fegyverekhez?
+- Plusz 1 fegyver sort betenni
 
 <br />
 
