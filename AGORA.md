@@ -44,7 +44,7 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
 
 - A: `2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
 
-- B: ‘-1’ támadásért cserébe 1 db levonós támadás már nem levonós lesz
+- B: `-1` támadásért cserébe 1 db levonós támadás már nem levonós lesz
 <br />
 
 ---
