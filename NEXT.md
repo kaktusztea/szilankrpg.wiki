@@ -7,6 +7,7 @@
 
 - [Kötéltánc szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/koteltanc.md)
 - Akrobatika képzettség
+  - "Elugrani egy száguldó lovaskocsi elől." - `6.szint`: A kitérés lövés elől csak sima Gyorsaságpróba! Ez inkonzisztencia.
 
 <br />
 
