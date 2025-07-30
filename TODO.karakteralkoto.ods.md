@@ -4,7 +4,9 @@
 
 - Belharc
   - Belharc fortély Közelharc követelménye check
-  - Belharc páncélkesztyűvel - nem kell új sor, beírni a "Puszta kéz Belharcban" kommentbe, hogy SP:+2 páncélkesztyűvel.
+  - Belharc páncélkesztyűvel - nem kell új sor, beírni a "Puszta kéz Belharcban" kommentbe, hogy `SP:+2` páncélkesztyűvel.
+    - Karakteralkotóba
+    - doksi fegyvertáblázatba is
 - Plusz 1 fegyver sort betenni
 
 <br />
