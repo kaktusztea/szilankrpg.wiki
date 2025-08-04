@@ -77,6 +77,8 @@ Felhasználásuk:
 1. Dinamikus markdown generálás a yaml sablonokból (képzettségek, fortélyok) commit hook-ként localban, vagy manuálisan futtatva.
 2. Flask+Jinja alapú karakteralkotó felület, kalkulált értékekkel együtt exportálható karakterlap formátum.
 
+Képzettség adatlap yaml követelmények: ne tegyünk különbséget a tulajdonságok, fortélyok, stb között, dobjuk be őket 1 nagy "üstbe". Így nem kell követelmény típusokat meghatározni
+
 - Itt tartok: Megvan a fortely.yaml skeleton és a template is, valamint a Jinja konvertáló python script is.\
 Működik a Fortélyok yaml-be konvertálása és generálása, csak nagyon lassú az egyes yaml alapú fortély file-ok elkészítése, folyton sémát is kell módosítani.\
 Jelenleg ennél a fortélynál tartok: `Forgószél támadás`.

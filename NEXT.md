@@ -10,6 +10,17 @@ A "Fontos" elemek implementálása.
 <br />
 
 ---
+## Szituáció tesztelése, majd leírása
+
+- Meglepetés + maximális Támadó taktika + Pontra támadás manőver
+- tesztelni a kumulatív bónuszokat
+- a Manővernél a Végrehajtásnál jár a bónusz (Előny+1 Támadó dobásra).
+- Ellenpróbára `-3` Nehézség van most, lehet MP-t is beletenni
+- Extra: Meglepetésnèl még kalandozó se tudhasson "counter" MP-t beletenni!
+
+<br />
+
+---
 ## Képzettségek kidolgozása
 
 Work táblázat oszlopok

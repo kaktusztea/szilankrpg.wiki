@@ -6,6 +6,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 
 ---
+## Fortély: 1:1 konkrét varázslathoz
+
+Azt az konkrét varázslatot gyorsabban tudod létrehozni (`+KÉ`).
+
+<br />
+
+---
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??

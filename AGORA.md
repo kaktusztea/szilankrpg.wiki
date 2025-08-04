@@ -38,6 +38,13 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 <br />
 
 ---
+## [Zavar (3) Sokk](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-zavar-3-sokk)
+
+A kijövős próbát milyen gyakran kelljen/lehet dobni?
+
+<br />
+
+---
 ## Új harci taktika
 
 Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
