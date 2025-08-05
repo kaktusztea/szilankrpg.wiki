@@ -8,10 +8,12 @@ Meglepetés + Maximális Támadó taktika (`TÉ:+15, VÉ:-30`) + Pontra támadá
 
 - Tesztelni, majd leírni.
 - tesztelni a kumulatív bónuszokat
-- Manővernél a Végrehajtásnál jár a Meglepetés bónusza: `Előny+1` Támadó dobásra
-- Ellenpróbába lehet `MP`-t is beletenni
-- Ellenpróbára `-3` Nehézség van most → ez lehet, hogy túl sok bónusz és hagyjuk ki?
-
+- Manőver - Végrehajtás fázis
+  - jár a Meglepetés bónusza: `Előny+1` Támadó dobásra
+  - plusz a szokásos `TÉ:+20`, ami ennél a fázisnál jár (Manőver függő)
+- Ellenpróba
+  - Nehézség: `-3` → ez lehet, hogy túl sok bónusz és hagyjuk ki?
+  - lehet `MP`-t is beletenni
 
 <br />
 
