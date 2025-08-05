@@ -23,4 +23,3 @@ Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15,
 ## [Képzettségek kidolgozása](https://github.com/kaktusztea/szilankrpg/wiki/TODO.kepzettsegek)
 
 Táblázatban vezetni a státuszt.
-

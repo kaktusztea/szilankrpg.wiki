@@ -1,4 +1,4 @@
-# Képzettségek kidolgozása
+# Képzettségek kidolgozása (42)
 
 Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra a meglevő képzettségeket.
 
@@ -12,23 +12,16 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 
 
 ---
-## Primer képzettségek
+## Primer képzettségek (19)
 
-| Harcmodorok                                                                                                               | Bálint work | Agóra státusz |
-| ------------------------------------------------------------------------------------------------------------------------- | ----------- | ------------- |
-| **[Kardvívás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)**                |             |               |
-| **[Közelharc](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)**                |             |               |
-| **[Zúzás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)**                    |             |               |
-| **[Lándzsavívás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)**             |             |               |
-| **[Ostorharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)**           |             |               |
-| **[Hajítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md)**        |             |               |
-| **[Íjászat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md)**        |             |               |
-| **[Lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md)**       |             |               |
-| **[Ostromlövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md)** |             |               |
-| **[Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)**  |             |               |
-| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)           |             |               |
+| Harcmodorok (4)                                                                                                                | Bálint work | Agóra státusz |
+| ------------------------------------------------------------------------------------------------------------------------------ | ----------- | ------------- |
+| **[Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)**                     |             |               |
+| **[Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md)** |             |               |
+| **[Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)**       |             |               |
+| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)                |             |               |
 
-| Kiemelt                                                                                                              | Bálint work | Agóra státusz |
+| Kiemelt (7)                                                                                                          | Bálint work | Agóra státusz |
 | -------------------------------------------------------------------------------------------------------------------- | ----------- | ------------- |
 | [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)         |             |               |
 | [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md) |             |               |
@@ -38,7 +31,7 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 | [Pszí használat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md) |             |               |
 | [Tradíció](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/tradicio.md)             |             |               |
 
-| **Világi**                                                                                                                      | Bálint work | Agóra státusz |
+| **Világi** (8)                                                                                                                  | Bálint work | Agóra státusz |
 | ------------------------------------------------------------------------------------------------------------------------------- | ----------- | ------------- |
 | [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md)                |             |               |
 | [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/emberismeret.md)                |             |               |
@@ -50,7 +43,7 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 | [Ősi nyelv ismerete](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md) 🔁 |             |               |
 
 ---
-## Szekunder képzettségek
+## Szekunder képzettségek (23)
 
 |                                                                                                                   | Bálint work | Agóra státusz |
 | ----------------------------------------------------------------------------------------------------------------- | ----------- | ------------- |
