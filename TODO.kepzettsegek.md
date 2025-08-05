@@ -40,6 +40,8 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 | [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md)                        |             |               |
 | [Ősi nyelv ismerete](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md) 🔁 |             |               |
 
+<br />
+
 ---
 ## Szekunder képzettségek (23)
 
