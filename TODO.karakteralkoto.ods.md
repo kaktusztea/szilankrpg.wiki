@@ -2,7 +2,6 @@
 
 ### Fontos
 
-- Kétkezes harc SP számítás rossz
 - Belharc
   - Belharc fortély Közelharc követelménye check
   - Belharc páncélkesztyűvel - nem kell új sor, beírni a "Puszta kéz Belharcban" kommentbe, hogy `SP:+2` páncélkesztyűvel.
