@@ -8,21 +8,19 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 - Befolyásolás
 - Emberismeret
 - Észlelés
-- stb
-
 
 ---
 ## Primer képzettségek (19)
 
-| Harcmodorok (4)                                                                                                                | Bálint work | Agóra státusz |
-| ------------------------------------------------------------------------------------------------------------------------------ | ----------- | ------------- |
-| **[Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)**                     |             |               |
-| **[Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md)** |             |               |
-| **[Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)**       |             |               |
-| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)                |             |               |
+| Harcmodorok (4)                                                                                                            | Bálint work | Agóra státusz |
+| -------------------------------------------------------------------------------------------------------------------------- |:-----------:|:-------------:|
+| [Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md)                     |     ✅      |  Review kell  |
+| [Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md) |             |               |
+| [Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)       |             |               |
+| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)            |             |               |
 
 | Kiemelt (7)                                                                                                          | Bálint work | Agóra státusz |
-| -------------------------------------------------------------------------------------------------------------------- | ----------- | ------------- |
+| -------------------------------------------------------------------------------------------------------------------- |:-----------:|:-------------:|
 | [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)         |             |               |
 | [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md) |             |               |
 | [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)             |             |               |
@@ -32,7 +30,7 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 | [Tradíció](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/tradicio.md)             |             |               |
 
 | **Világi** (8)                                                                                                                  | Bálint work | Agóra státusz |
-| ------------------------------------------------------------------------------------------------------------------------------- | ----------- | ------------- |
+| ------------------------------------------------------------------------------------------------------------------------------- |:-----------:|:-------------:|
 | [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md)                |             |               |
 | [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/emberismeret.md)                |             |               |
 | [Hadászat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md)                        |             |               |
@@ -46,7 +44,7 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 ## Szekunder képzettségek (23)
 
 |                                                                                                                   | Bálint work | Agóra státusz |
-| ----------------------------------------------------------------------------------------------------------------- | ----------- | ------------- |
+| ----------------------------------------------------------------------------------------------------------------- |:-----------:|:-------------:|
 | [Álcázás/Álruha](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md)     |             |               |
 | [Alkímia](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/alkimia.md)                   |             |               |
 | [Csapdaállítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/csapdaallitas.md)       |             |               |
