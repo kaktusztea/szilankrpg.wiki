@@ -1,14 +1,5 @@
 ## Karakteralkotó ODS file TODO 
 
-### Fontos
-
-- Belharc páncélkesztyűvel - nem kell új sor, beírni a "Puszta kéz Belharcban" kommentbe, hogy `SP:+2` páncélkesztyűvel.
-  - Karakteralkotóba
-  - doksi fegyvertáblázatba is
-
-<br />
-
----
 ### Várakozik külső függőségre
 
 - **Vértviselet MGT értékek (3) automatizálása** - Várakozás erre: [MGT Agóra](AGORA#mgt-%C3%A9s-a-fizikai-tulajdons%C3%A1g--%C3%A9s-k%C3%A9pzetts%C3%A9g-pr%C3%B3badob%C3%A1sok)
