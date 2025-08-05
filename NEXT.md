@@ -4,14 +4,14 @@
 
 ## Szituáció: Meglepetésből pontra támadás max TÉ taktikával
 
-Meglepetés + maximális Támadó taktika + Pontra támadás manőver
+Meglepetés + Maximális Támadó taktika (`TÉ:+15, VÉ:-30`) + Pontra támadás manőver
 
-Tesztelni, majd leírni.
-
+- Tesztelni, majd leírni.
 - tesztelni a kumulatív bónuszokat
-- Manővernél a Végrehajtásnál jár a bónusz (Előny+1 Támadó dobásra).
-- Ellenpróbára `-3` Nehézség van most -- ez lehet, hogy túl sok?
+- Manővernél a Végrehajtásnál jár a Meglepetés bónusza: `Előny+1` Támadó dobásra
 - Ellenpróbába lehet `MP`-t is beletenni
+- Ellenpróbára `-3` Nehézség van most → ez lehet, hogy túl sok bónusz és hagyjuk ki?
+
 
 <br />
 
