@@ -4,7 +4,7 @@
 
 ## Szituáció: Meglepetésből pontra támadás max TÉ taktikával
 
-Meglepetés + Maximális Támadó taktika (`TÉ:+15, VÉ:-30`) + Pontra támadás manőver
+Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15, VÉ:-30`)
 
 - Tesztelni, majd leírni.
 - tesztelni a kumulatív bónuszokat
