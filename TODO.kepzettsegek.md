@@ -9,6 +9,8 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 - Emberismeret
 - Észlelés
 
+<br />
+
 ---
 ## Primer képzettségek (19)
 
