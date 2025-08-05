@@ -2,6 +2,8 @@
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
+→ [TODO: Képzettségek](TODO.kepzettsegek)
+
 → [LATER](LATER) • [MONITOR](MONITOR) • [OUT OF SYNC](OUT-OF-SYNC) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
 → [Feature teszt lista](feature.teszt)
@@ -213,7 +215,6 @@
 - [TODO: Fortélyok](TODO.fortelyok) 
 - [TODO: Harcrendszer](TODO.harcrendszer)
 - [TODO: Hátterek](TODO.hatterek)
-- [TODO: Képzettségek](TODO.kepzettsegek)
 - [TODO: Manőverek](TODO.manoverek)
 - [TODO: Méregrendszer](TODO.meregrendszer)
 - [TODO: Távharc](TODO.tavharc)
