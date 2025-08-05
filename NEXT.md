@@ -2,14 +2,6 @@
 
 <br />
 
----
-## [Karakteralkotó ods](TODO.karakteralkoto.ods)
-
-A "Fontos" elemek implementálása.
-
-<br />
-
----
 ## Szituáció: Meglepetésből pontra támadás max TÉ taktikával
 
 Meglepetés + maximális Támadó taktika + Pontra támadás manőver
