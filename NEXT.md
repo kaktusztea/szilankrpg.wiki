@@ -11,7 +11,7 @@ Meglepetés + Maximális Támadó taktika (`TÉ:+15, VÉ:-30`) + Pontra támadá
 - Manőver - Végrehajtás fázis
   - jár a Meglepetés bónusza: `Előny+1` Támadó dobásra
   - plusz a szokásos `TÉ:+20`, ami ennél a fázisnál jár (Manőver függő)
-- Ellenpróba
+- Manőver - Ellenpróba fázis
   - Nehézség: `-3` → ez lehet, hogy túl sok bónusz és hagyjuk ki?
   - lehet `MP`-t is beletenni
 
