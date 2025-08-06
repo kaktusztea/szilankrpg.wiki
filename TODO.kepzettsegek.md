@@ -26,7 +26,7 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 | [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)         | 90% | `12,15.szint` biztos tudás hiányzik még | Közösen átnézni |
 | [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md) |     |                                         |                 |
 | [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)             | 85% |     Biztos tudás részek hiányoznak      |                 |
-| [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/fajdalomtures.md)   |     |                                         |                 |
+| [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/fajdalomtures.md)   | 80% |     Biztos tudás részek hiányoznak      |                 |
 | [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) |     |                                         |                 |
 | [Pszí használat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md) |     |                                         |                 |
 | [Tradíció](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/tradicio.md)             |     |                                         |                 |
