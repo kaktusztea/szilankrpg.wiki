@@ -210,11 +210,10 @@ Plusz:
 <br />
 
 ---
-## Harci akrobatika
+## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
-Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).
-
-De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
+- A képzettség felülvizsgálata, átnézni
+- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT). De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
 
 <br />
 
@@ -322,10 +321,6 @@ Példa:
 
 - Biztos tudás (TODO)
 - Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
-
-### [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md) képzettség felülvizsgálata
-
-Átnézni
 
 <br />
 
