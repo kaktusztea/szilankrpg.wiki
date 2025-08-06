@@ -213,7 +213,7 @@ Plusz:
 ## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
 - A képzettség felülvizsgálata, átnézni
-- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT). De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
+- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
 
 <br />
 
