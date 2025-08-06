@@ -2,6 +2,10 @@
 
 A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
 
+## Harcmodor
+
+[Mágikus lövészet](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)
+
 ## Mágikus lövedék
 Lásd: Elemi mágia - Formulák - Őselem idézése
 (lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba)
