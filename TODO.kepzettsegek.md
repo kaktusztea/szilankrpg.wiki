@@ -14,12 +14,12 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 ---
 ## Primer képzettségek (19)
 
-| Harcmodorok (4)                                                                                                               | Bálint work | Agóra státusz |
-| ----------------------------------------------------------------------------------------------------------------------------- | :---------: | :-----------: |
-| [Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) 🔁                     |   100% ✅    |  Review kell  |
-| [Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md) 🔁 |   100% ✅    |  Review kell  |
-| [Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)          |             |               |
-| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)               |             |               |
+| Harcmodorok (4)                                                                                                               |                                                     Bálint work                                                     | Agóra státusz |
+| ----------------------------------------------------------------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------------------------: | :-----------: |
+| [Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) 🔁                     |                                                       100% ✅                                                        |  Review kell  |
+| [Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md) 🔁 |                                                       100% ✅                                                        |  Review kell  |
+| [Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)          |                                                          ⭕                                                          |               |
+| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)               | 80%<br>Biztos tudás szintek hiányoznak még.<br>A lényeget a külön fejezet írja le.<br>Lehet, hogy elég kevés extra. |               |
 
 | Kiemelt (7)                                                                                                          | Bálint work | Agóra státusz |
 | -------------------------------------------------------------------------------------------------------------------- |:-----------:|:-------------:|
