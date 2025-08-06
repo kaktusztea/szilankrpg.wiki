@@ -21,7 +21,7 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 | [Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)          |      |             [STUDY: Mágikus célzás](STUDY.magikus.celzas.md)<br>oldalon kell először kidolgozni.             |               |
 | [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)               | 80%  | Biztos tudás szintek hiányoznak még.<br>A lényeget a külön fejezet írja le.<br>Lehet, hogy elég kevés extra. |               |
 
-| Kiemelt (7)                                                                                                          |     |               Bálint work               |  Agóra státusz  |
+| Kiemelt (7)                                                                                                          |  %  |               Bálint work               |  Agóra státusz  |
 | -------------------------------------------------------------------------------------------------------------------- |:---:|:---------------------------------------:|:---------------:|
 | [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)         | 90% | `12,15.szint` biztos tudás hiányzik még | Közösen átnézni |
 | [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md) |     |                                         |                 |
