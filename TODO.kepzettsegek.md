@@ -15,7 +15,7 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 ## Primer képzettségek (19)
 
 | 🔆 **Harci** (4)                                                                                                                |    %    |                                                 Bálint work                                                  |  Agóra státusz  |
-| ------------------------------------------------------------------------------------------------------------------------------- |:-------:|:------------------------------------------------------------------------------------------------------------:|:---------------:|
+|:------------------------------------------------------------------------------------------------------------------------------- |:-------:|:------------------------------------------------------------------------------------------------------------:|:---------------:|
 | [Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) 🔁                       | `100 %` |                                                      ✅                                                      |   Review kell   |
 | [Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md) 🔁   | `100 %` |                                                      ✅                                                      |   Review kell   |
 | [Mágikus lövészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)            |         |             [STUDY: Mágikus célzás](STUDY.magikus.celzas.md)<br>oldalon kell először kidolgozni.             |                 |
