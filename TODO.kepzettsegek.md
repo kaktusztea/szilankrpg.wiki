@@ -32,6 +32,8 @@ Ahol már az új van, ott a 2 új ikont is bevezetni (📖 biztos tudás, próba
 | [Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md) 🔁   | `100 %` |                                                      ✅                                                       |           👀Review kell           |
 | [Tradíció](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/tradicio.md)                        |    ⭕    |                                                      ⭕                                                       |                                   |
 
+<br />
+
 | 🔆 **Misztikus** (4)                                                                                                 |       |                                                                                      |        |
 | :------------------------------------------------------------------------------------------------------------------- | :---: | :----------------------------------------------------------------------------------: | :----: |
 | [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md) | `0 %` |                         ⭕Majd a mágia fejezet kidolgozásakor                         |        |
