@@ -1,6 +1,7 @@
 ## Ősi nyelv ismerete (by Márk)
 
-Átfogó, Primer.\
+Primer képzettség.
+
 18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
 
 Hogy elkezdhesd tanulni, ahhoz kell az alap nyelvet ismerni "Udvari fokon" (2).
