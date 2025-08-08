@@ -51,54 +51,118 @@ Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkr
 És ami az Ősi nyelvek második legnagyobb ereje (a hatalomszavak használata után), hogy a használók ereje összeadódik! Azaz hiába tud csak gyenge varázslatokat létrehozni egy Ősi nyelv beszélő, ha sokan vannak gigászi mágiákat mozgatnak meg. Így építkeztek például a Crantaiak. Ők óriási kőépítményeket emeltek, tömeges kántálással.
 
 ---
-#### 🔴 Ősi nyelv ismerete  (ősi nyelvenként)
+## 🔴 Ősi nyelv ismerete  (ősi nyelvenként)
 
-**Próba:** ⭕dobható / ⭕nincs, csak biztos tudásból
 
-**Domináns Tulajdonságok**: xyz
 
-**Kapcsolódó fortélyok**: xyz
+### ⭕ Próba / Próba speciális
 
-**Bónusz-Háttér**: xyz
+<--- Csak akkor  kell ez a szekció, ha nem dobható --->
 
-**Leírás**: xyz
+⭕Nincs, csak biztos tudásból
+
+### Domináns Tulajdonságok
+
+⭕TODO⭕
+
+### Kapcsolódik
+
+⭕TODO  ((fortély, más képzettség ahol ez a képzettség említve van. Ha nincs, törölni))⭕
+
+### Követelmény
 
 Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Tradíció megléte. Például:
 - [Amund tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_01_amund_tradicio.md)
 - [Dzsenn tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)
 
-<br />
+⭕ ha ez egy fortély, akkor tegyük az "Erős kiterjesztés" szekcióba.⭕
+⭕ ((ha nincs, törölni))
 
-> Biztos tudás, követelmények
+### Normál kiterjesztés
 
-| Képzettség szint | Biztos tudás, Speciális <br /><sub>(tanulható fortély, különleges  képesség)</sub> | Követelmény |
-|:---------------- |:----------------------- |:-----------:|
-| Novícius (3)     | xyz <br /> **Példa**: x |             |
-| Kismester (6)    | xyz <br /> **Példa**: x |             |
-| Mester (9)       | xyz <br /> **Példa**: x |             |
-| Nagymester (12)  | xyz <br /> **Példa**: x |             |
-| Élő legenda (15) | xyz <br /> **Példa**: x |             |
+⭕TODO. Ha nincs, törölni⭕
 
-<br />
+### Erős kiterjesztés
 
-> Próbák
+⭕TODO. Ha nincs, törölni
 
-| Célszám | Példa  |
-| :----------- | :----------- |
-| Könnyű       (6)  | |
-| Átlagos      (9)  | |
-| Nehéz        (12) | |
-| Nagyon nehéz (15) | |
-| Rendkívül nehéz (18) | |
-| Emberfeletti (21) | |
+### Bónuszok
+
+⭕TODO⭕
 
 <br />
-
-> Célszámot módosító körülmények
-
-- ⭕xyz
 
 ---
+### Biztos tudás, követelmények 📖
 
+#### Novívius (3) 📖
 
-*Megjegyzés a kidolgozáshoz: [Összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/036_kepzettsegproba.md#%C3%B6sszhangok). Bizonyos képzettségek "besegíthetnek" az adott képzettségbe, ezt nevezzük Összhangnak. Amennyiben ilyen előfordul az adott képzettségnél, akkor a "Próbák" bekezdés fölé illesszünk be egy "Összhangok" bekezdést.*
+🔒 Követelmény:
+- ⭕Tulajdonság⭕: ⭕`+1`⭕
+- ⭕Képzettség⭕ - ⭕`1.szint`⭕
+
+🌟 Hatás: ⭕TODO: ((Speciális, tanulható fortély, különleges képesség is ide jön))⭕
+
+---
+#### Kismester (6) 📖
+
+🔒 Követelmény: ⭕TODO⭕
+
+🌟 Hatás: ⭕TODO: ((Speciális, tanulható fortély, különleges képesség is ide jön))⭕
+
+---
+#### Mester (9) 📖
+
+🔒 Követelmény: ⭕TODO⭕
+
+🌟 Hatás: ⭕TODO: ((Speciális, tanulható fortély, különleges képesség is ide jön))⭕
+
+---
+#### Nagymester (12) 📖
+
+🔒 Követelmény:  ⭕TODO⭕
+
+🌟 Hatás: ⭕TODO: ((Speciális, tanulható fortély, különleges képesség is ide jön))⭕
+
+---
+#### Élő legenda (15) 📖
+
+🔒 Követelmény:  ⭕TODO⭕
+
+🌟 Hatás: ⭕TODO: ((Speciális, tanulható fortély, különleges képesség is ide jön))⭕
+
+<br />
+
+---
+### Próbák 🎲
+
+#### Könnyű (6) 🎲 
+
+⭕TODO⭕
+
+#### Átlagos (9) 🎲 
+
+⭕TODO⭕
+
+#### Nehéz (12) 🎲 
+
+⭕TODO⭕
+
+#### Nagyon nehéz (15) 🎲 
+
+⭕TODO⭕
+
+#### Rendkívül nehéz (18) 🎲 
+
+⭕TODO⭕
+
+#### Emberfeletti (21) 🎲 
+
+⭕TODO⭕
+
+<br />
+
+---
+### Módosító körülmények
+
+- ⭕TODO⭕
