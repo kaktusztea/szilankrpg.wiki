@@ -17,13 +17,6 @@ Bekezdésessé alakítani? Lehet, hogy nem kell.
 <br />
 
 ---
-## Álcázás Szituáció
-
-Kidolgozni.
-
-<br />
-
----
 ## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
 
 Van már?
@@ -48,6 +41,14 @@ Mindegyiknél szerepel ez:
 "[Kultúrkör](../fortelyok.kiemelt/kulturkor.md): Ha érintett az adott kultúrkör. Enélkül érvényes a levonás mindegyik meglevő művészeti ágra."
 
 Ez a `-3` levonás?
+
+<br />
+
+
+---
+## Szituáció: Álcázás
+
+Kidolgozni.
 
 <br />
 
