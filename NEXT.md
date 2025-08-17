@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Nyelvtanulás képzettség
-
-Beírni h 2 foka van a nyelveknek (Alap, Udvari)
-
-<br />
-
----
 ## KÉ, TÉ, VÉ, CÉ Táblázat
 
 Bekezdésessé alakítani? Lehet, hogy nem kell.
