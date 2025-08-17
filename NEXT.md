@@ -3,13 +3,6 @@
 <br />
 
 ---
-## KÉ, TÉ, VÉ, CÉ Táblázat
-
-Bekezdésessé alakítani? Lehet, hogy nem kell.
-
-<br />
-
----
 ## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
 
 Van már?
