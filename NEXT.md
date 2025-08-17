@@ -24,13 +24,6 @@ Kidolgozni.
 <br />
 
 ---
-## Hajózás
-
-Beírni, hogy sokszor van szükség összetett próbákra.
-
-<br />
-
----
 ## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
 
 Van már?
