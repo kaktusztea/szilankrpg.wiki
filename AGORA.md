@@ -264,7 +264,7 @@ Bálint: esetleg ami harci, ott Előny-Hátrány, mert ott lehet a Harci taktik�
 ---
 ## Karakteralkotás:  Tulajdonságok `+4/+5` foka
 
-[Kidolgozni őket](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md)
+[Kidolgozni őket](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md). Többen együtt.
 
 <br />
 
@@ -333,6 +333,15 @@ Számítson, ha biztos tudásból van meg?  ⚜️ Ne.
 <br />
 
 ---
+## Tradíciók vs Faj Tradíciók 📍
+
+Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
+
+→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
+
+<br />
+
+---
 ## Ősi nyelv ismerete képzettség
 
 [Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
@@ -359,7 +368,7 @@ Ezeket átnézni.
 - látszik az Aurán
 
 ---
-### 🟡 Bölcs Tanító
+### 🟡 Bölcs Tanító ⚜️OK
 
 Több karaktert segítettél fejlődni, tanítottál vagy mentoráltál hosszabb időn keresztül.
 
@@ -368,16 +377,16 @@ Hatás:
 - Kontra: Ha egy tanítványod elárul vagy kudarcot vall, az a te hírnevedet is csorbítja.
 
 ---
-### 🟡 Árnyjáró
+### 🟡 Árnyjáró ⚜️OK
 
 Hosszú időt töltöttél rejtőzködve, árnyékban tevékenykedve, észrevétlenül mozogva.
 
 Hatás:
-- Pro: Könnyebben rejtőzködsz és lopakodsz, az árnyékok szinte a szövetségeseiddé válnak.
-- Kontra: Az emberek nehezen bíznak meg benned, és gyakran gyanakodva tekintenek rád.
+- Pro: Könnyebben rejtőzködsz és lopakodsz, az árnyékok szinte a szövetségeseiddé válnak.  Lopakodás/rejtőzés sötétben: `+3`
+- Kontra: Az emberek nehezen bíznak meg benned, és gyakran gyanakodva tekintenek rád. Befolyásolás próbád (pozitív): `-3`  (amivel pozitív érzést érnél el, pl. bizalom)
 
 ---
-### 🟡 Áldott
+### 🟡 Áldott ⚜️OK
 
 Egy isteni entitás vagy szent hely áldását kaptad meg valamilyen hőstettedért.
 
@@ -386,43 +395,39 @@ Hatás:
 - Kontra: Az áldás elveszhet, ha méltatlanná válsz rá.
 
 ---
-### 🟡 Kalandor
+### 🟡 Áldáshordozó (?) ⚜️OK
+
+Egy nagy erejű entitás hatásait hordozod, ami járhat pozitív (főleg) és  egatív hatásokkal.
+Az áldás/lény nem ellened jött létre, nem kifejezetten számodra szól.
+
+---
+### 🟡 Világlátott ⚜️OK
 
 Számos különböző helyet bejártál, és kalandok során bizonyítottad rátermettségedet.
 
-Hatás:
-- Pro: Könnyebben alkalmazkodsz új helyzetekhez és környezetekhez.
-- Kontra: Gyakran vonzod a bajt, és mások is hajlamosak kihasználni a tapasztalataidat.
+Hatás: Könnyebben alkalmazkodsz új helyzetekhez és környezetekhez. KM figyelmét felhívhatod rá. Nincs rá mechanika.
 
 ---
-### 🟡 Átokhordozó
+### 🟡 Átkozott ⚜️OK
 
-Egy erős átok sújtott, amelyet valamilyen tetteddel érdemeltél ki.
-
-Hatás:
-- Pro: Az átok különleges képességeket is adhat, például immunitást bizonyos hatásokkal szemben.
-- Kontra: Az átok folyamatosan negatív hatással van rád, például balszerencsét hoz vagy gyengíti az aurádat.
+Meg lettél átkozva.
 
 ---
-### 🟡 Természet Gyermeke
+### 🟡 Átokhordozó (?) ⚜️OK
 
-Hosszú időt töltöttél a vadonban, és szoros kapcsolatot alakítottál ki a természettel.
+Egy nagy erejű entitás hatásait hordozod, ami járhat pozitív és (főleg) negatív hatásokkal.
+Az átok/lény nem ellened jött létre, nem kifejezetten ellened szól.
+
+Pl. Aquir ereklye, amitől nem tudsz megszabadulni.
+
+---
+### 🟡 Természet Gyermeke ⚜️OK
+
+Hosszú időt töltöttél a vadonban, és szoros kapcsolatot alakítottál ki a természettel. Nem tájegységhez kötött (!)
 
 Hatás:
-- Pro: Könnyebben boldogulsz a természetben, és az állatok barátságosabbak veled.
+- Pro: Könnyebben boldogulsz a természetben: szerencséd van, és az állatok barátságosabbak veled.
 - Kontra: A városi környezetben nehezebben alkalmazkodsz, és az emberek furcsának találhatnak.
-
-Ezek az ötletek a játék világához és hangulatához igazíthatók, hogy még jobban illeszkedjenek a történethez és a karakterekhez.
-
-<br />
-
----
----
-## Tradíciók vs Faj Tradíciók 📍
-
-Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
-
-→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
 
 <br />
 
@@ -434,3 +439,5 @@ Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
 
 - Álcázás/álruha véglegesítése
 - Szituációk kidolgozása
+
+⚜️ Észlelés
