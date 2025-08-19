@@ -35,6 +35,12 @@ KÉ:0, TÉ:0, VÉ:-10
 
 Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta kézzel sérülést okozó támadást végbevinni. Az Érintő támadásnál a Puszta kéz harcértékei ezért a fentiek. Tehát a támadásra kisebb a büntetés, a védekezés viszont nem változik.
 
+
+⚜️
+- nem csak kézzel, hanem bármivel
+- Nincs sebzés
+- `TÉ:+10`
+
 <br />
 
 ---
@@ -42,16 +48,26 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 
 A kijövős próbát milyen gyakran kelljen/lehet dobni?
 
+⚜️
+- Összpontosítás próba ekkor:
+    - mikor bekapja a sokkot
+    - utána mikor nyugi lesz (VÉ visszanyerés)
+    - rontás esetén utána `20-Önuralom` perc után enyhül 2-esre automatikusan, ami 2 kör után enyhül 1-esre
+- Kihozni belőle
+    - (Emberismeret + Érzékenység) próba vs 12 (Nehéz ellen) - kihozza Zavar (2)-be, ami 2 kör alatt elmúlik
+    - Mágiával kihozni (1, 2, 3 szintet enyhít)
+
 <br />
 
 ---
 ## Új harci taktika
 
-Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átgondolni, modellezni.
+Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra.
 
-- A: `2 támadás` feláldozásáért cserébe nincs `TÉ-20` bünti a többi támadásra.
+#### ⚜️ AGÓRA
 
-- B: `-1` támadásért cserébe 1 db levonós támadás már nem levonós lesz
+`-1` támadásért cserébe `1 db` levonós támadás már nem levonós lesz.
+
 <br />
 
 ---
@@ -64,10 +80,13 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra. Átg
  Max 30 (3 x 10)
 ```
 
+⚜️ Egyelőre legyen ez. MONITOR
+
 `2.` [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat)
 - Hogy menjen a Kezdeményezés? Milyen értékkel?
-- max alakzat létszám, amit még kezelünk mennyi legyen? Most 20.
-- Meg lehessen lepni az alakzatot? Ha igen, akkor legyen Csoportos szellemi Észlelés próba?
+    - ⚜️ Menjen ugyanúgy ,mint a TÉ számítás (Alakzatharc képzettség bónusszal)
+- max alakzat létszám, amit még kezelünk mennyi legyen? Most 20. ⚜️OK
+- Meg lehessen lepni az alakzatot? Ha igen, akkor legyen Csoportos szellemi Észlelés próba? ⚜️ Igen, pont így.
 
 <br />
 
@@ -86,20 +105,29 @@ MGT értéket adhat
 1 MGT → -1 KÉ, TÉ
 
 Vértviselet fortély
- 1.fok: -15 MGT (könnyűvértre)
+ 1.fok: -15 MGT
  2.fok: -30 MGT
  3.fok: -35 MGT
 ```
 
+⚜️ `1.fok`: könnyűvértre - ne, csak erre. Törölni.
+
+
 Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által?
+
+⚜️ Igen.
+
 
 ### [Felszerelés MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/012_kalandozok_elotortenet_szemelyiseg_felszereles.md)
 
 Minden túlcsorduló pont, amely a ****Felszerelés keretet**** negatívba viszi, pontonként `+3 MGT` hatást okoz, amelyre nem vonatkozik a Vértviselet fortély mérséklő hatása.
+⚜️ OK
 
 ### [Pajzs MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md)
 
 Az ****MGT**** jellegű büntetéseket beépítettük a Pajzshasználat `TÉ` levonásaiba - így nem igényelnek játék közbeni számítást.
+
+⚜️ OK
 
 <br />
 
@@ -113,11 +141,15 @@ Az ****MGT**** jellegű büntetéseket beépítettük a Pajzshasználat `TÉ` le
   → MGT értékét NEM csökkenti a Vértviselet fortély!
 ```
 
+⚜️ Ez Sztornó! Helyette Előny/Hátrány.
+
 #### Pajzs hatása fizikai képzettségpróbára
 
 A kézben tartott pajzs hátrányokat okozhat az egyes Képzettségpróbáknál - méretétől függően. Ezt [Státuszként](082_statuszok.md#%EF%B8%8F-pajzs-akad%C3%A1lyoztat%C3%A1sa-1-2) kezeljük.
 
 `Hátrány-1;2`: amennyiben az adott szituáció megkívánja, KM dönt.
+
+⚜️ OK
 
 <br />
 
@@ -128,14 +160,18 @@ A kézben tartott pajzs hátrányokat okozhat az egyes Képzettségpróbáknál 
 
 ```
 Tulajdonságpróbákra alapból nem jár MGT-ből származó büntetés,
-  de helyzet-függően a KM adhat
+  de helyzet-függően a KM adhat 
 ```
+
+⚜️ Hátrány-1,2-vel.
 
 #### Pajzs hatása fizikai Tulajdonságpróbákra
 
 A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál - méretétől függően. Ezt [Státuszként](082_statuszok.md#%EF%B8%8F-pajzs-akad%C3%A1lyoztat%C3%A1sa-1-2) kezeljük.
 
 `Hátrány-1;2`: amennyiben az adott szituáció megkívánja, KM dönt.
+
+⚜️ OK
 
 
 ####  `MODELL-B` dobásmód MGT értékétől függően
@@ -147,47 +183,25 @@ A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál 
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
+#### ⚜️ AGÓRA
+Legyen ez! MODELL-B.
+
+
 <br />
 
 ---
 ## Minden típusú Befolyásolás ellenszere az Emberismeret legyen?
 
-Szóval ez legyen az ultimate "mágiaellenállás" az összes befolyásolás ellen?
+Szóval ez legyen az ultimate "mágiaellenállás" az összes Befolyásolás ellen?
+
+⚜️ Igen, de a Szabad Fortély kiterjesztések büntije itt is számít.
 
 <br />
 
 ---
 ## Státuszok: Hátrány megszűntetése
 
-- Szituációk fejezetbe is esetleg? ("Hátrány megszűntetése")
-- Harci helyzetek fejezetbe minden egyes helyzethez??
-  - egy általános leíró rész 
-  - Megszűntetése (minden egyes konkrét Harci helyzeteknél)
-    - Harcban: (igényelt idő ide)
-    - Harcon kívül: (igényelt idő)
-- Igényelt idő
-  - `[1;x]` akció
-  - `[1;x]` kör
-
-Csomó esetnél felesleges. Legyen inkább csak 1 db általános leírás?
-
-<br />
-
----
-## [Lándzsa, Lovas kopják harcértékeit meghatározni](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lovas_fegyverek.md)
-
-
-- Lándzsa (spear)
-- Lovas kopják (lance)
-  - 2 fajta kopja legyen: sima, nehézlovas
-  - általában eltört/beletört találatkor
-
-<br />
-
----
-## [Ostorharcos fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_006_ostorharc_fegyverek.md) harcértékei
-
-Jók a meghatározott értékek?
+⚜️ Nem kell, KM dönt a kiváltó ok ismerete alapján.
 
 <br />
 
@@ -197,15 +211,9 @@ Jók a meghatározott értékek?
 
 ## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) - 4.fok
 
-Jó így?
+Jó így? Márk szerint nem, Bálint szerint igen. Freevo?
 
-Követelmény:
-- Önuralom: `+4`
-- Összpontosítás - `12.szint`
-- Harcmodor - `12.szint`
-
-Plusz:
-- Minden körben [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba: (`15 + ellenfelek száma`). Ha a követelmények nem adottak, vagy a próba sikertelen, akkor csak a `3. fok` hatásait kapja meg a karakter.
+Minden körben [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba: (`15 + ellenfelek száma`). Ha a követelmények nem adottak, vagy a próba sikertelen, akkor csak a `3. fok` hatásait kapja meg a karakter.
 
 <br />
 
@@ -224,12 +232,13 @@ Befolyásolást is terjessze ki? (énekkel elbájolni)
 
 Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
 
-<br />
+⚜️ Csak mágikus esetben.
 
----
-## Állatcsoport Szabad Fortélyok
+⚜️ Hagyományos esetben az ének 
 
-Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedtek le..?
+⚜️ (Előadóművészet + Csábítás) -nak az éneklés csak a "közvetítő közege".
+
+⚜️ Előadóművészet magas szintje (12+) szellemi/érzelmi Státuszokat okozhat
 
 <br />
 
@@ -238,7 +247,7 @@ Már voltak, de törölve lettek. Miért történt ez? Túl kicsi terület fedte
 
 Meghatározni egy elvet, hogy hol van Előny-Hátrány és hol bónusz/levonás.
 
-Bálint: esetleg ami harci, ott Előny-Hátrány, mert ott lehet a Harci taktikákkal plusz/mínuszt adni. Ami nem harci, ott lehet plusz/mínusz.
+Bálint: esetleg ami harci, ott Előny-Hátrány, mert ott lehet a Harci taktikákkal plusz/mínuszt adni. Ami nem harci, ott lehet Előny-Hátrány.
 
 - [Hidegvér fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hidegver.md)
   - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
@@ -306,13 +315,12 @@ Jók -e az aktuális értékek.
 
 ## Képzettségpróba
 
-Számítson, ha biztos tudásból van meg?
+Számítson, ha biztos tudásból van meg?  ⚜️ Ne.
 
-Számítson, hogy mennyivel lett meg, vagy mennyivel lett rontva?
+⚜️ Ha `6` vagy annál több különbséggel elcseszted, akkor nagyon elcseszted.
 
-Példa:
-- `[1;2]` - mérsékelt sikertelenség
-- `>2` - kudarc
+⚜️ Ha `6` vagy annál több különbséggel sikeres, akkor nagyon nagy siker. KM meséli le.
+
 
 <br />
 
@@ -329,7 +337,7 @@ Példa:
 
 [Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
 
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni.
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
 
 A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
