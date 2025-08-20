@@ -14,7 +14,7 @@
 - `1.` Maradék **TODO** elemek feldolgozása
   - [NEXT work](NEXT)
   - [AGÓRA](AGORA)
-- `2.` [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/031_kepzettseglista.md)
+- `2.` [Képzettségek](TODO.kepzettsegek)
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével. Nem kötelező minden szint biztos tudást és próbát kitölteni. Amit nem töltenénk ki, azt hagyjuk is ki.
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 - `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
