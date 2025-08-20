@@ -11,14 +11,120 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 <br />
 
 ---
-## → [MONITOR](MONITOR) 📍
+---
+## Módosítók konvertálása Hatásokká
 
-Bálint megcsinált, megoldott kérdéses eseteket - csekkoljuk, hogy mindenki szerint jó megoldás -e.
+Meghatározni egy elvet, hogy hol van Előny-Hátrány és hol bónusz/levonás.
+
+Bálint: esetleg ami harci, ott Előny-Hátrány, mert ott lehet a Harci taktikákkal plusz/mínuszt adni. Ami nem harci, ott lehet Előny-Hátrány.
+
+- [Hidegvér fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hidegver.md)
+  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
+  - Úgy felvenné bárki?
+- [Képzett célzás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md)
+  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
+  - Úgy felvenné bárki?
+- [Lovas íjászat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md)
+  - Mínuszok helyett legyenek inkább `Hátrány-1` jellegű hatások?
 
 <br />
 
 ---
+## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortély - 4.fok
+
+Minden körben [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba: (`15 + ellenfelek száma`). Ha a követelmények nem adottak, vagy a próba sikertelen, akkor csak a `3. fok` hatásait kapja meg a karakter.
+
+Jó így?
+- Márk szerint nem
+- Bálint szerint igen
+- Freevo?
+
+<br />
+
 ---
+## Tradíciók vs Faj Tradíciók 📍
+
+Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
+
+→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
+
+<br />
+
+---
+## Ősi nyelv ismerete képzettség
+
+[Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
+
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
+
+A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
+
+→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+
+<br />
+
+---
+## Harcrendszer: Hárítófegyverek
+
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+Az alábbi fegyverek nincsenek benn még fegyver-táblázatokban.
+
+- Alkarvédő
+  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+    
+- Köpeny
+  - ⭕TODO
+    
+- Csatakesztyű
+  - ⭕TODO
+    
+- Tonfa
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+    
+- Fejvadászkard
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+
+<br />
+
+---
+## Harcrendszer: SFÉ, Páncél struktúrák
+
+[Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
+
+<br />
+
+---
+## Harcrendszer: Átnézni az összes fegyver harcértéket együtt
+
+Jók -e az aktuális értékek.
+
+<br />
+
+---
+## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+
+- A képzettség felülvizsgálata, átnézni
+- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
+
+<br />
+
+---
+###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
+
+- Biztos tudás (TODO)
+- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
+
+<br />
+
+
+---
+---
+# KÉSZ
+
+
 ## [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-)
 
 Jó így...?
@@ -206,26 +312,6 @@ Szóval ez legyen az ultimate "mágiaellenállás" az összes Befolyásolás ell
 <br />
 
 ---
----
-# Fortélyok📍
-
-## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) - 4.fok
-
-Jó így? Márk szerint nem, Bálint szerint igen. Freevo?
-
-Minden körben [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba: (`15 + ellenfelek száma`). Ha a követelmények nem adottak, vagy a próba sikertelen, akkor csak a `3. fok` hatásait kapja meg a karakter.
-
-<br />
-
----
-## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
-
-- A képzettség felülvizsgálata, átnézni
-- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
-
-<br />
-
----
 ## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
 
 Befolyásolást is terjessze ki? (énekkel elbájolni)
@@ -242,72 +328,6 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 
 <br />
 
----
-## Módosítók konvertálása Hatásokká
-
-Meghatározni egy elvet, hogy hol van Előny-Hátrány és hol bónusz/levonás.
-
-Bálint: esetleg ami harci, ott Előny-Hátrány, mert ott lehet a Harci taktikákkal plusz/mínuszt adni. Ami nem harci, ott lehet Előny-Hátrány.
-
-- [Hidegvér fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hidegver.md)
-  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
-  - Úgy felvenné bárki?
-- [Képzett célzás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md)
-  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
-  - Úgy felvenné bárki?
-- [Lovas íjászat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md)
-  - Mínuszok helyett legyenek inkább `Hátrány-1` jellegű hatások?
-
-<br />
-
----
----
-## Karakteralkotás:  Tulajdonságok `+4/+5` foka
-
-[Kidolgozni őket](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md). Többen együtt.
-
-<br />
-
----
----
-## Harcrendszer: Hárítófegyverek
-
-Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
-
-Az alábbi fegyverek nincsenek benn még fegyver-táblázatokban.
-
-- Alkarvédő
-  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
-    
-- Köpeny
-  - ⭕TODO
-    
-- Csatakesztyű
-  - ⭕TODO
-    
-- Tonfa
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-    
-- Fejvadászkard
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-
-<br />
-
----
-## Harcrendszer: SFÉ, Páncél struktúrák
-
-[Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
-
-<br />
-
----
-## Harcrendszer: Átnézni az összes fegyver harcértéket együtt
-
-Jók -e az aktuális értékek.
-
-<br />
 
 ---
 ---
@@ -317,40 +337,10 @@ Jók -e az aktuális értékek.
 
 Számítson, ha biztos tudásból van meg?  ⚜️ Ne.
 
-⚜️ Ha `6` vagy annál több különbséggel elcseszted, akkor nagyon elcseszted.
+⚜️ Ha `6` vagy annál több különbséggel (2 tudás fok) elcseszted, akkor nagyon elcseszted.
 
-⚜️ Ha `6` vagy annál több különbséggel sikeres, akkor nagyon nagy siker. KM meséli le.
+⚜️ Ha `6` vagy annál több különbséggel (2 tudás fok) sikeres, akkor nagyon nagy siker. KM meséli le.
 
-
-<br />
-
----
-###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
-
-- Biztos tudás (TODO)
-- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
-
-<br />
-
----
-## Tradíciók vs Faj Tradíciók 📍
-
-Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
-
-→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
-
-<br />
-
----
-## Ősi nyelv ismerete képzettség
-
-[Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
-
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
-
-A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
-
-→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
 
 <br />
 
