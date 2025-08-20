@@ -104,6 +104,8 @@ Jók -e az aktuális értékek.
 <br />
 
 ---
+# Képzettségek 📍
+
 ## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
 - A képzettség felülvizsgálata, átnézni
@@ -143,9 +145,9 @@ Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta k�
 
 
 ⚜️
-- nem csak kézzel, hanem bármivel
+- nem csak kézzel, hanem bármivel érintés
 - Nincs sebzés
-- `TÉ:+10`
+- `TÉ:+10`   - tőrkardos párbajnál ez egy kiskapu! (Bálint)
 
 <br />
 
@@ -330,9 +332,6 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 
 
 ---
----
-# Képzettségek 📍
-
 ## Képzettségpróba
 
 Számítson, ha biztos tudásból van meg?  ⚜️ Ne.
