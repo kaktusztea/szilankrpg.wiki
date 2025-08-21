@@ -7,15 +7,15 @@
 
 Van már?
 
-Milyen Státuszok milyen hatással vannak a Tulajdonságpróbákra, Képzettségpróbákra.
-
-Szellemi és fizikai külön legyen?
+- Milyen Státuszok milyen hatással vannak a Tulajdonságpróbákra, Képzettségpróbákra.
+- Szellemi és fizikai külön legyen?
+- Szociális képzettségpróbákra (13 van)
 
 Módosító körülmények
 - Eszmélet: Bódultság Státusz: Hátrány-1 képzettségpróbára
 - Eszmélet: Kábultság Státusz: Hátrány-2 képzettségpróbára
 
-Ez kell minden képzettség vagy csak hivatkozni a gyüjtő oldalra.
+Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
 
 <br />
 
