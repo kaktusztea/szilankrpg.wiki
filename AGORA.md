@@ -16,7 +16,10 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 
 Meghatározni egy elvet, hogy hol van Előny-Hátrány és hol bónusz/levonás.
 
-Bálint: esetleg ami harci, ott Előny-Hátrány, mert ott lehet a Harci taktikákkal plusz/mínuszt adni. Ami nem harci, ott lehet Előny-Hátrány.
+Mi legyen előny-hátrány és mi plusz/minusz?
+Bálint:
+- a státusz jellegű dolgok (Státuszok, Harci helyzetek) esetén legyen Előny/Hátrány.
+- A többinél pedig plusz/mínusz. Pl. a fortélyok is pluszt adjanak. 
 
 - [Hidegvér fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hidegver.md)
   - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?

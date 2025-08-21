@@ -23,6 +23,8 @@ Jó így?
 
 Jó így?
 
+A `+3 VÉ / fő` extra bónusz jó érték?
+
 <br />
 
 ---
