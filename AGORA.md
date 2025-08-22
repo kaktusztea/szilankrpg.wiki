@@ -14,23 +14,12 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 ---
 ## Módosítók konvertálása Hatásokká
 
-Meghatározni egy elvet, hogy hol van Előny-Hátrány és hol bónusz/levonás.
+Elv:
+- a Státusz jellegű dolgok (Státuszok, Harci helyzetek) esetén használjuk az Előny/Hátrány modellt.
+- A többi esetben (fortély bónusza) pedig plusz/mínusz kontansokat.
 
-Mi legyen előny-hátrány és mi plusz/minusz?
-Bálint:
-- a státusz jellegű dolgok (Státuszok, Harci helyzetek) esetén legyen Előny/Hátrány.
-- A többinél pedig plusz/mínusz. Pl. a fortélyok is pluszt adjanak. 
 
-- [Hidegvér fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hidegver.md)
-  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
-  - Úgy felvenné bárki?
-- [Képzett célzás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md)
-  - Pluszok helyett legyenek inkább `Előny+1` jellegű hatások?
-  - Úgy felvenné bárki?
-- [Lovas íjászat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md)
-  - Mínuszok helyett legyenek inkább `Hátrány-1` jellegű hatások?
 
-<br />
 
 ---
 ## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortély - 4.fok

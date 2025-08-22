@@ -2,6 +2,9 @@
 
 ### Várakozik külső függőségre
 
+- [Mágikus célzás](STUDY.magikus.celzas)
+  - Távharc fegyverek közé: Mágikus lövedék I, II, III ?? Vagy Villám?
+  - Tudni kéne a CÉ meghatározást, Osztót.
 - **Vértviselet MGT értékek (3) automatizálása** - Várakozás erre: [MGT Agóra](AGORA#mgt-%C3%A9s-a-fizikai-tulajdons%C3%A1g--%C3%A9s-k%C3%A9pzetts%C3%A9g-pr%C3%B3badob%C3%A1sok)
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése

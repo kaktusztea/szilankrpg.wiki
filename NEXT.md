@@ -20,6 +20,27 @@ Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
 <br />
 
 ---
+## [Képzett célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md) fortély
+
+- `MODELL-A`: `1` célzással eltöltött kör után `+20 CÉ` módosítót kapsz. Nem additív.  (aktuális modell)
+- `MODELL-B`: Szorzót csökkentse inkább
+
+<br />
+
+---
+## Új Státusz: Lefagyasztott / lassított?
+
+- Lefagyasztott (1)
+  - Mozgás - lassulás
+  - Hátrány-1 támadó dobás
+
+Lefagyasztott (2)
+  - Mozgás - lassulás
+  - Hátrány-2 támadó dobás
+
+<br />
+
+---
 ## `4` képzettség: előadóművészet, etikett, képzőművészet, művészetismeret
 
 Mindegyiknél szerepel ez:
