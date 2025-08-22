@@ -107,15 +107,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra.
 <br />
 
 ---
-## Minden típusú Befolyásolás ellenszere az Emberismeret legyen?
-
-Szóval ez legyen az ultimate "mágiaellenállás" az összes Befolyásolás ellen?
-
-⚜️ Igen, de a Szabad Fortély kiterjesztések büntije itt is számít.
-
-<br />
-
----
 ## Státuszok: Hátrány megszűntetése
 
 ⚜️ Nem kell, KM dönt a kiváltó ok ismerete alapján.
@@ -131,7 +122,7 @@ Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete ne
 
 ⚜️ Csak mágikus esetben.
 
-⚜️ Hagyományos esetben az ének 
+⚜️ Hagyományos esetben az ének csak szórakoztat.
 
 ⚜️ (Előadóművészet + Csábítás) -nak az éneklés csak a "közvetítő közege".
 
