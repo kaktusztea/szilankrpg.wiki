@@ -22,7 +22,7 @@ Effektív MGT büntetés hatása:
 Vélemények:
 - 🟡Márk: Legyen ez. 
 - 🟢Bálint: Biztos? Nagyon kilóg a többiből, minden más Státusznál `Hátrány-2`-nél megállunk. Nem mennék a Hátrány skálázásnál tovább, túl bonyolult. Az én ötletem volt, de annyira nem szeretem 🙂 Valami más, egyszerű büntető mechanika kéne a páncél MGT-hez. A létező max érték amúgy `MGT: 52`. [Lásd a példát](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_07_pancel_peldak.md#p%C3%A9lda-2-legvacakabb-teljes-lemezv%C3%A9rt).
-- 🟣Freevo mit gondolsz?
+- 🟣[@Freevo](https://github.com/FrivalszkyP) mit gondolsz?
 
 <br />
 
