@@ -1,10 +1,18 @@
 ## Karakteralkotó ODS file TODO 
 
+## Csinálható
+
+- **BUG:** 3/5 V/S  helyett 3/5 S/V  (Íves miatt)
+- **BUG**: Harcértékek 48. sor lecsúszott
+- **IMPROVEMENT**: ÉP érték cellát az S kategóriák felett kettébontani, hogy vezethető legyen
+
 ### Várakozik külső függőségre
 
 - [Mágikus célzás](STUDY.magikus.celzas)
-  - Távharc fegyverek közé: Mágikus lövedék I, II, III ?? Vagy Villám?
+  - Távharc fegyverek közé: Mágikus lövedék I, II, III ?? Vagy Villám? - mint fegyverek
   - Tudni kéne a CÉ meghatározást, Osztót.
+  - Belekalkulálni: Mágikus lövedék gyorsítása
+  - Belekalkulálni: Mágikus lövész
 - **Vértviselet MGT értékek (3) automatizálása** - Várakozás erre: [MGT Agóra](AGORA#mgt-%C3%A9s-a-fizikai-tulajdons%C3%A1g--%C3%A9s-k%C3%A9pzetts%C3%A9g-pr%C3%B3badob%C3%A1sok)
   - "Vért Viselve" mező alapján harcértékek módosítása
   - MGT Erő követelmény ellenőrzése

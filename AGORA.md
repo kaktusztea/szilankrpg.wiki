@@ -12,24 +12,18 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 
 ---
 ---
-## Módosítók konvertálása Hatásokká
+## VÉ és ÉP regenerálódás szörnyeknél harc közben
 
-Elv:
-- a Státusz jellegű dolgok (Státuszok, Harci helyzetek) esetén használjuk az Előny/Hátrány modellt.
-- A többi esetben (fortély bónusza) pedig plusz/mínusz kontansokat.
+- [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) szörnyeknél
 
-
-
+<br />
 
 ---
-## [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortély - 4.fok
+## Élőholtak VÉ regenerációja
 
-Minden körben [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) képzettségpróba: (`15 + ellenfelek száma`). Ha a követelmények nem adottak, vagy a próba sikertelen, akkor csak a `3. fok` hatásait kapja meg a karakter.
+Jelenleg: Élőholt VÉ visszaáll minden kör elején.
 
-Jó így?
-- Márk szerint nem
-- Bálint szerint igen
-- Freevo?
+Ez maradjon?
 
 <br />
 
@@ -56,45 +50,21 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 <br />
 
 ---
-## Harcrendszer: Hárítófegyverek
-
-Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
-
-Az alábbi fegyverek nincsenek benn még fegyver-táblázatokban.
-
-- Alkarvédő
-  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
-    
-- Köpeny
-  - ⭕TODO
-    
-- Csatakesztyű
-  - ⭕TODO
-    
-- Tonfa
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-    
-- Fejvadászkard
-  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
-  - spec: ⭕TODO
-
-<br />
-
----
-## Harcrendszer: SFÉ, Páncél struktúrák
+# Harcendszer reviews
+## `1.`SFÉ, Páncél struktúrák review
 
 [Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
 
 <br />
 
 ---
-## Harcrendszer: Átnézni az összes fegyver harcértéket együtt
+## `2.`Összes fegyver harcérték review
 
-Jók -e az aktuális értékek.
+Jók -e az aktuális értékek?
 
 <br />
 
+---
 ---
 # Képzettségek 📍
 
@@ -244,6 +214,7 @@ A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál 
 
 #### ⚜️ AGÓRA
 Legyen ez! MODELL-B.
+Biztos? Nagyon kilóg. Freevo vélemény.
 
 
 <br />

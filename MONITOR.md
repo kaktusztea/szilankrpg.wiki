@@ -12,22 +12,6 @@ A fenti 👀 emoji a doksikban legyen egyben egy URL link is az itt, lejjebb kif
 <br />
 
 ---
-## Harci helyzet: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s-v%C3%A1ratlanul)
-
-Jó így?
-
-<br />
-
----
-## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
-
-Jó így?
-
-A `+3 VÉ / fő` extra bónusz jó érték?
-
-<br />
-
----
 ## KP / Szint
 
 Lehet, hogy `50` helyett `60 KP/Szint` kell.
@@ -45,9 +29,32 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 <br />
 
 ---
-## Harcrendszer
+## Harci helyzet: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s-v%C3%A1ratlanul)
 
-[VÉ csökkentés modellek közül melyik működik jól?](ADR.ve.csokkentes)
+Jó így?
+
+<br />
+
+---
+## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
+
+Jó így?
+
+A `+3 VÉ / fő` extra bónusz jó érték?
+
+<br />
+
+---
+## VÉ csökkentés 
+
+A [modellek közül](ADR.ve.csokkentes) melyik működik jól?
+
+<br />
+
+---
+## ÉP sebzés VÉ csökkentése
+
+A tapasztalatok szerint durva, harcot eldöntő VÉ csökkenést okoz. Figyelni. Esetleg mérsékelni? Legyen egy felső hard limit? (20)?
 
 <br />
 

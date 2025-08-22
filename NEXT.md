@@ -3,6 +3,23 @@
 <br />
 
 ---
+## Módosítók konvertálása Hatásokká
+
+Elv:
+- a Státusz jellegű dolgok (Státuszok, Harci helyzetek) esetén használjuk az Előny/Hátrány modellt.
+- A többi esetben (fortély bónusza) pedig plusz/mínusz kontansokat.
+
+<br />
+
+---
+## Lovas fegyverek fejezet bővítése
+
+- Lovas fegyverekhez beírni h hogyan megy a kard, stb. forgatása lovon.
+- Kopjával egymás mögött vonalban levő ellenfeleket lehet támadni
+
+<br />
+
+---
 ## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
 
 Van már?
@@ -16,6 +33,40 @@ Módosító körülmények
 - Eszmélet: Kábultság Státusz: Hátrány-2 képzettségpróbára
 
 Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
+
+<br />
+
+---
+## Harcmodor
+
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harcmodor.md
+- yaml-el szinkronizálni
+
+<br />
+
+---
+## Harcrendszer: Hárítófegyverek
+
+Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
+
+Az alábbi fegyverek nincsenek benn még fegyver-táblázatokban.
+
+- Alkarvédő
+  - közelharci fegyverek ellen `VÉ:+10`, egykezes, pengefegyverek ellen `VÉ:+5`. Ennél nagyobb fegyverek ellen nem véd. (Ha mindkét karon van, akkor is csak a fenti harcértékek az irányadóak, további bónusz nem jár)
+    
+- Köpeny
+  - ⭕TODO
+    
+- Csatakesztyű
+  - ⭕TODO
+    
+- Tonfa
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
+    
+- Fejvadászkard
+  - értékeit lásd a „Közelharci fegyverek harcértékei” fejezetben
+  - spec: ⭕TODO
 
 <br />
 
@@ -51,6 +102,12 @@ Ez a `-3` levonás?
 
 <br />
 
+---
+## [TODO elemek újabb összegyűjtése](MONITOR#todo-elemek-work-port%C3%A1lra)
+
+NEXT, AGÓRA alá a TODO és ⭕ elemeket (grep)
+
+<br />
 
 ---
 ## Szituáció: Álcázás
