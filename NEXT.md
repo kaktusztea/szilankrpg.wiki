@@ -145,6 +145,19 @@ Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15,
 <br />
 
 ---
-## [Képzettségek kidolgozása](TODO.kepzettsegek)
+# [Képzettségek kidolgozása](TODO.kepzettsegek) 📍
 
-Táblázatban vezetni a státuszt.
+<br />
+
+## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+
+- A képzettség felülvizsgálata, átnézni
+- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
+
+---
+###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
+
+- Biztos tudás (TODO)
+- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
+
+<br />
