@@ -9,7 +9,7 @@
 
 ---
 ---
-## MGT és a fizikai tulajdonság- és képzettség próbadobások
+## MGT hatása fizikai Tulajdonság- és Képzettségpróba dobásokra
 
 Effektív MGT büntetés hatása:
 - `0-10`: nincs bünti
