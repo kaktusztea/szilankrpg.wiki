@@ -3,6 +3,30 @@
 <br />
 
 ---
+## Új harci taktika
+
+⚜️ `-1` támadásért cserébe `1 db` levonós támadás már nem levonós lesz.
+
+<br />
+
+---
+## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
+
+Befolyásolást is terjessze ki? (énekkel elbájolni)
+
+Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
+
+⚜️ Csak mágikus esetben.
+
+⚜️ Hagyományos esetben az ének csak szórakoztat.
+
+⚜️ (Előadóművészet + Csábítás) -nak az éneklés csak a "közvetítő közege".
+
+⚜️ Előadóművészet magas szintje (12+) szellemi/érzelmi Státuszokat okozhat
+
+<br />
+
+---
 ## Módosítók vs Hatások
 
 Elv:
@@ -120,11 +144,20 @@ NEXT, AGÓRA alá a TODO és ⭕ elemeket (grep)
 <br />
 
 ---
-## Szituáció: Álcázás
+## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md)  szituáció
 
 Kidolgozni.
 
-<br />
+Álcázás/álruha vs. Észlelés
+  VAGY
+Álcázás/álruha vs. Emberismeret??
+
+- Álcázás/álruha véglegesítése
+- Szituációk kidolgozása
+
+⚜️ Észlelés
+
+
 
 ---
 ## Szituáció: Meglepetésből pontra támadás max TÉ taktikával
