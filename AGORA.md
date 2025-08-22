@@ -100,26 +100,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra.
 <br />
 
 ---
-## Harc alakzatban 
-
-`1.` [Személyek száma utáni VÉ bónusz](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#szem%C3%A9lyek-sz%C3%A1ma-ut%C3%A1ni-v%C3%A9-b%C3%B3nusz): jó ez a mérték?
-
-```
-+3 VÉ / fő
- Max 30 (3 x 10)
-```
-
-⚜️ Egyelőre legyen ez. MONITOR
-
-`2.` [Alakzat vs alakzat](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-vs-alakzat)
-- Hogy menjen a Kezdeményezés? Milyen értékkel?
-    - ⚜️ Menjen ugyanúgy ,mint a TÉ számítás (Alakzatharc képzettség bónusszal)
-- max alakzat létszám, amit még kezelünk mennyi legyen? Most 20. ⚜️OK
-- Meg lehessen lepni az alakzatot? Ha igen, akkor legyen Csoportos szellemi Észlelés próba? ⚜️ Igen, pont így.
-
-<br />
-
----
 ---
 ## MGT és a fizikai tulajdonság- és képzettség próbadobások
 
@@ -139,24 +119,7 @@ Vértviselet fortély
  3.fok: -35 MGT
 ```
 
-⚜️ `1.fok`: könnyűvértre - ne, csak erre. Törölni.
-
-
-Képzettségpróbáknál is csökkenjen a büntetés, a [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által?
-
-⚜️ Igen.
-
-
-### [Felszerelés MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/012_kalandozok_elotortenet_szemelyiseg_felszereles.md)
-
-Minden túlcsorduló pont, amely a ****Felszerelés keretet**** negatívba viszi, pontonként `+3 MGT` hatást okoz, amelyre nem vonatkozik a Vértviselet fortély mérséklő hatása.
-⚜️ OK
-
-### [Pajzs MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_09_pajzsok_pajzshasznalat.md)
-
-Az ****MGT**** jellegű büntetéseket beépítettük a Pajzshasználat `TÉ` levonásaiba - így nem igényelnek játék közbeni számítást.
-
-⚜️ OK
+- Képzettségpróbáknál is csökken az MGT okozta büntetése  [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által. ⚜️
 
 <br />
 
