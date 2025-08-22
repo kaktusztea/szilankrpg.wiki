@@ -1,6 +1,10 @@
 ## Tervezésnapló: Faji képzettségek, vagy tradíciók
 **2025-08-22
 
+### ⭕TODO: még csak be van hányva ide minden. Formázni, tördelni, beírni, ami hiányzik, több modellre osztani⭕
+
+<br />
+
 {Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
 
 ---
