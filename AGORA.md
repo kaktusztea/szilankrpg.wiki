@@ -65,7 +65,7 @@ Ez maradjon?
 ---
 ## Harcendszer review
 
-Review hangolni az értékeket.
+Átnézni és hangolni az alábbi értékeket.
 
 - ### [SFÉ, Páncél struktúrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
 - ### [Összes fegyver harcértéke](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
