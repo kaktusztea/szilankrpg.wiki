@@ -2,9 +2,9 @@
 
 ## Csinálható
 
-- **BUG:** 3/5 V/S  helyett 3/5 S/V  (Íves miatt)
-- **BUG**: Harcértékek 48. sor lecsúszott
-- **IMPROVEMENT**: ÉP érték cellát az S kategóriák felett kettébontani, hogy vezethető legyen
+- **BUG:** 
+  - 3/5 V/S  helyett 3/5 S/V  (Íves miatt)
+
 
 ### Várakozik külső függőségre
 
