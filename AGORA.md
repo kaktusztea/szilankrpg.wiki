@@ -129,47 +129,6 @@ Jók -e az aktuális értékek.
 ---
 # KÉSZ
 
-
-## [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-)
-
-Jó így...?
-
-```
-KÉ:0, TÉ:0, VÉ:-10
-```
-
-✅ **Kezdeményező taktikával** együtt
-
-✅ **Kiváró taktikával** együtt
-
-❌ Más taktikával együtt
-
-Ha csak meg akarunk érinteni valakit harc közben, az könnyebb, mint puszta kézzel sérülést okozó támadást végbevinni. Az Érintő támadásnál a Puszta kéz harcértékei ezért a fentiek. Tehát a támadásra kisebb a büntetés, a védekezés viszont nem változik.
-
-
-⚜️
-- nem csak kézzel, hanem bármivel érintés
-- Nincs sebzés
-- `TÉ:+10`   - tőrkardos párbajnál ez egy kiskapu! (Bálint)
-
-<br />
-
----
-## [Zavar (3) Sokk](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-zavar-3-sokk)
-
-A kijövős próbát milyen gyakran kelljen/lehet dobni?
-
-⚜️
-- Összpontosítás próba ekkor:
-    - mikor bekapja a sokkot
-    - utána mikor nyugi lesz (VÉ visszanyerés)
-    - rontás esetén utána `20-Önuralom` perc után enyhül 2-esre automatikusan, ami 2 kör után enyhül 1-esre
-- Kihozni belőle
-    - (Emberismeret + Érzékenység) próba vs 12 (Nehéz ellen) - kihozza Zavar (2)-be, ami 2 kör alatt elmúlik
-    - Mágiával kihozni (1, 2, 3 szintet enyhít)
-
-<br />
-
 ---
 ## Új harci taktika
 
