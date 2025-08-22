@@ -4,7 +4,7 @@
 
 Leírni nagy vonalakban, hogy milyen mégikus világképet társítunk az egyes mágikus tradíciókhoz.
 
-[Bővebben itt](STUDY.tradiciok.jellemzoi)
+[Bővebben itt](STUDY.magia.tradiciok.jellemzoi.md)
 
 <br />
 

@@ -81,7 +81,7 @@ Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Móds
 ---
 ## Tradíciók egyedi jellemzői
 
-[link](STUDY.tradiciok.jellemzoi)
+[link](STUDY.magia.tradiciok.jellemzoi.md)
 
 <br />
 

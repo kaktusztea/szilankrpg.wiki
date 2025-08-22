@@ -94,7 +94,7 @@
 
 ## Mágiatradíciók és varázslataik
 
-- [Tradíciók egyedi jellemzői](STUDY.tradiciok.jellemzoi)
+- [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi.md)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Istenek jellemzői](STUDY.istenek.jellemzoi)
   - [Papi varázslatok DRAFT](STUDY.varazslatok.pap)

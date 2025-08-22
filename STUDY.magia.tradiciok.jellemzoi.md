@@ -1,4 +1,4 @@
-## Tradíciók egyedi jellemzői
+## Mágia Tradíciók egyedi jellemzői
 
 Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának jellegét.
 
