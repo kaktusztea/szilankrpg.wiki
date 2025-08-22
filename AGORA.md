@@ -35,7 +35,7 @@ Számítson, ha **biztos tudásból** van meg?  ⚜️ Ne.
 
 ⚜️ Ha `6` vagy annál több különbséggel (2 tudás fok) sikeres, akkor nagyon nagy siker. KM meséli le.
 
-🟣 Freevo vélemény?
+🟣 [@Freevo](https://github.com/FrivalszkyP): mit gondolsz?
 
 <br />
 
