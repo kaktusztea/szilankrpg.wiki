@@ -63,7 +63,7 @@ Ez maradjon?
 <br />
 
 ---
-## Harcendszer review
+## Harcrendszer review
 
 Átnézni és hangolni az alábbi értékeket.
 
