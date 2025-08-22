@@ -149,6 +149,17 @@ Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15,
 
 <br />
 
+## [Ősi nyelv ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
+
+Márk játszótere itt: [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
+
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
+
+A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
+
+→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+
+---
 ## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
 - A képzettség felülvizsgálata, átnézni

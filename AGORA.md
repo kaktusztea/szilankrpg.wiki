@@ -27,38 +27,25 @@ MGT büntetés:
 <br />
 
 ---
-## VÉ és ÉP regenerálódás szörnyeknél harc közben
-
-- [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) szörnyeknél
-
-<br />
-
----
 ## Élőholtak VÉ regenerációja
 
-Jelenleg: Élőholt VÉ visszaáll minden kör elején.
+Jelenleg az élőholtak Védő Értéke visszaáll minden kör elején.
 
 Ez maradjon?
 
 <br />
 
 ---
-## Tradíciók vs Faj Tradíciók vs Faj képzettségek
+## VÉ és ÉP regenerálódás szörnyeknél harc közben
 
-[ADR doksi](ADR.faji.kepzettsegek)
+[Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
 
 <br />
 
 ---
-## Ősi nyelv ismerete képzettség
+## Tradíciók vs Faj Tradíciók vs Faj képzettségek
 
-Márk játszótere itt: [STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
-
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
-
-A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
-
-→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+**[ADR: Faji képzettségek](ADR.faji.kepzettsegek)**
 
 <br />
 
@@ -71,7 +58,6 @@ Review hangolni az értékeket.
 - ### [Összes fegyver harcértéke](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
 <br />
-
 
 ---
 ---
