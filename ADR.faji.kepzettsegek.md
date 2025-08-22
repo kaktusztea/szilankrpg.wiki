@@ -18,6 +18,9 @@
 ---
 ## ⚜️`MODELL-A`: Faji képzettségek
 
+Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
+
+
 - sima kézettséggé alakítani a mostani faji tradíciókat:
   - ne legyen tradíció
   - "Faj: Ember" - ez most Háttér, de legyen "faj-képzettség".

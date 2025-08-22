@@ -3,7 +3,7 @@
 <br />
 
 ---
-## Módosítók konvertálása Hatásokká
+## Módosítók vs Hatások
 
 Elv:
 - a Státusz jellegű dolgok (Státuszok, Harci helyzetek) esetén használjuk az Előny/Hátrány modellt.
@@ -16,6 +16,16 @@ Elv:
 
 - Lovas fegyverekhez beírni h hogyan megy a kard, stb. forgatása lovon.
 - Kopjával egymás mögött vonalban levő ellenfeleket lehet támadni
+
+<br />
+
+
+---
+## [ADR: Faji képzettségek](ADR.faji.kepzettsegek.md)
+
+Rendszerezni a modelleket. Most csak be van hányva oda minden.
+
+Kapcsolódik: [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
 
 <br />
 

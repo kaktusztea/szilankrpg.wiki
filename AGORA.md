@@ -43,18 +43,16 @@ Ez maradjon?
 <br />
 
 ---
-## Tradíciók vs Faj Tradíciók 📍
+## Tradíciók vs Faj Tradíciók vs Faj képzettségek
 
-Csak Faji Tradíció mellé lehet felvenni még egy másik Tradíciót?
-
-→ [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
+[ADR doksi](ADR.faji.kepzettsegek)
 
 <br />
 
 ---
 ## Ősi nyelv ismerete képzettség
 
-[Márk játszótere itt: STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
+Márk játszótere itt: [STUDY.osi.nyelv.ismerete](STUDY.osi.nyelv.ismerete)
 
 Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
 
@@ -65,10 +63,12 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 <br />
 
 ---
-# Harcendszer review
+## Harcendszer review
 
-- ### [SFÉ, Páncél struktúrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k): review hangolni az értékeket
-- ### [Összes fegyver harcérték](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md): review, hangolni az értékeket
+Review hangolni az értékeket.
+
+- ### [SFÉ, Páncél struktúrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
+- ### [Összes fegyver harcértéke](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
 
 <br />
 
