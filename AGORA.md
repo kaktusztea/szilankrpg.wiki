@@ -1,8 +1,5 @@
 # Agóra
 
-Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
-
----
 ## ADR: FP dokumentálása - 🟣 Freevo 📍
 
 - [ADR: FP](ADR.FP) (ide kell beírni)
@@ -22,7 +19,10 @@ MGT büntetés:
 - `41-50` : dobás levonódik (`Hátrány-4`)
 - `51+` : nagyobb dobás levonódik (`Hátrány-5`)
 
-⚜️ Legyen ez. Biztos? Nagyon kilóg. Freevo vélemény.
+⚜️ 
+- Márk: Legyen ez. 
+- Bálint: Biztos? Nagyon kilóg
+- Freevo🟣 vélemény?
 
 <br />
 
