@@ -2,8 +2,9 @@
 
 ## Csinálható
 
-- **BUG:** 
-  - 3/5 V/S  helyett 3/5 S/V  (Íves miatt)
+- Íves bónusz helye jobb vagy bal oldalon
+  - V/S és S/V van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
+  - a bónusz helye most a második helyen van fixen
 
 
 ### Várakozik külső függőségre
