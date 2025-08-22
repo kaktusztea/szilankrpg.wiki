@@ -12,6 +12,21 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 
 ---
 ---
+## MGT és a fizikai tulajdonság- és képzettség próbadobások
+
+MGT büntetés:
+- `0-10`: nincs bünti
+- `11-20`: `Hátrány-1` próbákra
+- `21-30`: `Hátrány-2` próbákra
+- `31-40` : nem dobhat (`Hátrány-3`)
+- `41-50` : dobás levonódik (`Hátrány-4`)
+- `51+` : nagyobb dobás levonódik (`Hátrány-5`)
+
+⚜️ Legyen ez. Biztos? Nagyon kilóg. Freevo vélemény.
+
+<br />
+
+---
 ## VÉ és ÉP regenerálódás szörnyeknél harc közben
 
 - [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) szörnyeknél
@@ -50,23 +65,16 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 <br />
 
 ---
-# Harcendszer reviews
-## `1.`SFÉ, Páncél struktúrák review
+# Harcendszer review
 
-[Hangolni az értékeket](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
-
-<br />
-
----
-## `2.`Összes fegyver harcérték review
-
-Jók -e az aktuális értékek?
+- ### [SFÉ, Páncél struktúrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k): review hangolni az értékeket
+- ### [Összes fegyver harcérték](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md): review, hangolni az értékeket
 
 <br />
 
 ---
 ---
-# Képzettségek 📍
+# Képzettségek kidolgozása 📍
 
 ## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
@@ -83,7 +91,6 @@ Jók -e az aktuális értékek?
 
 <br />
 
-
 ---
 ---
 # KÉSZ
@@ -96,89 +103,6 @@ Kevesebb támadás hatására nincs TÉ levonás a második+ támadásokra.
 #### ⚜️ AGÓRA
 
 `-1` támadásért cserébe `1 db` levonós támadás már nem levonós lesz.
-
-<br />
-
----
----
-## MGT és a fizikai tulajdonság- és képzettség próbadobások
-
-MGT értéket adhat
-- Vértek
-- Pajzsok
-- Nagy fegyverek
-
-### Páncél MGT
-
-```
-1 MGT → -1 KÉ, TÉ
-
-Vértviselet fortély
- 1.fok: -15 MGT
- 2.fok: -30 MGT
- 3.fok: -35 MGT
-```
-
-- Képzettségpróbáknál is csökken az MGT okozta büntetése  [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md) fortély fokjai által. ⚜️
-
-<br />
-
----
-### 1️⃣ Mozgást igénylő Képzettségpróbák
-
-#### Vértek fejezetből
-
-```
-1 MGT → -1/5 mozgást igénylő képzettségpróbákra (lefele kerekítve)
-  → MGT értékét NEM csökkenti a Vértviselet fortély!
-```
-
-⚜️ Ez Sztornó! Helyette Előny/Hátrány.
-
-#### Pajzs hatása fizikai képzettségpróbára
-
-A kézben tartott pajzs hátrányokat okozhat az egyes Képzettségpróbáknál - méretétől függően. Ezt [Státuszként](082_statuszok.md#%EF%B8%8F-pajzs-akad%C3%A1lyoztat%C3%A1sa-1-2) kezeljük.
-
-`Hátrány-1;2`: amennyiben az adott szituáció megkívánja, KM dönt.
-
-⚜️ OK
-
-<br />
-
----
-### 2️⃣ Mozgást igénylő Tulajdonságpróbák
-
-#### Vértek fejezetből
-
-```
-Tulajdonságpróbákra alapból nem jár MGT-ből származó büntetés,
-  de helyzet-függően a KM adhat 
-```
-
-⚜️ Hátrány-1,2-vel.
-
-#### Pajzs hatása fizikai Tulajdonságpróbákra
-
-A kézben tartott pajzs hátrányokat okozhat az egyes Tulajdonságpróbáknál - méretétől függően. Ezt [Státuszként](082_statuszok.md#%EF%B8%8F-pajzs-akad%C3%A1lyoztat%C3%A1sa-1-2) kezeljük.
-
-`Hátrány-1;2`: amennyiben az adott szituáció megkívánja, KM dönt.
-
-⚜️ OK
-
-
-####  `MODELL-B` dobásmód MGT értékétől függően
-
-- `0-10`: nincs bünti
-- `11-20`: `Hátrány-1` próbákra
-- `21-30`: `Hátrány-2` próbákra
-- `31-40` : nem dobhat (`Hátrány-3`)
-- `41-50` : dobás levonódik (`Hátrány-4`)
-- `51+` : nagyobb dobás levonódik (`Hátrány-5`)
-
-#### ⚜️ AGÓRA
-Legyen ez! MODELL-B.
-Biztos? Nagyon kilóg. Freevo vélemény.
-
 
 <br />
 
