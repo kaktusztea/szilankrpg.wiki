@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Lovas fegyverek fejezet bővítése
-
-- Lovas fegyverekhez beírni h hogyan megy a kard, stb. forgatása lovon.
-- Kopjával egymás mögött vonalban levő ellenfeleket lehet támadni
-
-<br />
-
-
----
 ## [ADR: Faji képzettségek](ADR.faji.kepzettsegek.md)
 
 Rendszerezni a modelleket. Most csak be van hányva oda minden.
@@ -23,9 +14,9 @@ Kapcsolódik: [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/sz
 ---
 ## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
 
-Van már?
+Van már ilyen?
 
-- Milyen Státuszok milyen hatással vannak a Tulajdonságpróbákra, Képzettségpróbákra.
+- Milyen Státuszok milyen hatással vannak a Tulajdonságpróbákra, Képzettségpróbákra. Átnézni a meglevő Státuszokat, lehet, hogy be kell tenni a próbák hatásait egyik-másik alá.
 - Szellemi és fizikai külön legyen?
 - Szociális képzettségpróbákra (13 van)
 
