@@ -67,7 +67,6 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 
 ---
 ---
-
 ## [Ősi nyelv ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
 
 Márk játszótere itt: [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)

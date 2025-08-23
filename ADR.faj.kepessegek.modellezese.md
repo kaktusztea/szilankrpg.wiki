@@ -27,7 +27,7 @@ E mellett vannak spéci, táposabb, mágikus hatásokat tudó fajok, mint a dzse
 - nekik is van Faj hátterük ([amund](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/hatterek.faji/amund.md), [dzsenn](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/hatterek.faji/dzsenn.md))
 - plusz a spécijeiket [Szellemi tradíció képzettségekkel](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) modellezzük.
 
-Az ok, amiért ezt bevezettük: csak ott használjuk, ahol mágikus valamilyen hatást tud a faj kifejteni a spécijeivel.
+Az ok, amiért ezt bevezettük: ahol valamilyen mágikus hatást tud a faj kifejteni a spécijeivel, ott csinálunk neki külön Szellemi tradíciót.
 
 ### 🌀Előny-hátrány
 
