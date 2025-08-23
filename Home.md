@@ -94,7 +94,7 @@
 
 ## Mágiatradíciók és varázslataik
 
-- [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi.md)
+- [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [Papi mágia](STUDY.magiatradicio.papimagia)
   - [Istenek jellemzői](STUDY.istenek.jellemzoi)
   - [Papi varázslatok DRAFT](STUDY.varazslatok.pap)
@@ -139,7 +139,7 @@
 
 ### Standard nyitott ADR
 
-- [ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese.md)
+- [ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - **Fortélyok táp-kategóriái**
   - [Rendszer](ADR.fortelyok.tap.kategoriai)
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
