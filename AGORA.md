@@ -27,19 +27,6 @@ Vélemények:
 <br />
 
 ---
-## Képzettségpróba
-
-Számítson, ha **biztos tudásból** van meg?  ⚜️ Ne.
-
-⚜️ Ha `6` vagy annál több különbséggel (2 tudás fok) elcseszted, akkor nagyon elcseszted.
-
-⚜️ Ha `6` vagy annál több különbséggel (2 tudás fok) sikeres, akkor nagyon nagy siker. KM meséli le.
-
-🟣 [@Freevo](https://github.com/FrivalszkyP): mit gondolsz?
-
-<br />
-
----
 ## Élőholtak VÉ regenerációja
 
 Jelenleg az élőholtak Védő Értéke visszaáll minden kör elején.

@@ -3,6 +3,19 @@
 <br />
 
 ---
+## Képzettségpróba
+
+Számítson, ha **biztos tudásból** van meg?  ⚜️ Ne.
+
+⚜️ Ha `6` vagy annál több különbséggel (2 tudás fok) elcseszted, akkor nagyon elcseszted.
+
+⚜️ Ha `6` vagy annál több különbséggel (2 tudás fok) sikeres, akkor nagyon nagy siker. KM meséli le.
+
+🟣 [@Freevo](https://github.com/FrivalszkyP): mit gondolsz?
+
+<br />
+
+---
 ## Új harci taktika
 
 ⚜️ `-1` támadásért cserébe `1 db` levonós támadás már nem levonós lesz.
