@@ -29,15 +29,6 @@ Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
 <br />
 
 ---
-## [Kardvívó Hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md#kard%C3%ADv%C3%B3-h%C3%A1r%C3%ADt%C3%B3fegyverek)
-
-- Köpeny
-- Csatakesztyű
-- Fejvadászkard
-  
-<br />
-
----
 ## [Képzett célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md) fortély
 
 - `MODELL-A`: `1` célzással eltöltött kör után `+20 CÉ` módosítót kapsz. Nem additív.  (aktuális modell)
@@ -90,7 +81,7 @@ Kidolgozni.
 
 ⚜️ Észlelés
 
-
+<br />
 
 ---
 ## Szituáció: Meglepetésből pontra támadás max TÉ taktikával
