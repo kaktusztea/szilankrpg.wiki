@@ -29,14 +29,6 @@ Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
 <br />
 
 ---
-## Harcmodor
-
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harcmodor.md
-- yaml-el szinkronizálni
-
-<br />
-
----
 ## Harcrendszer: Hárítófegyverek
 
 Kapcsolódó fortély: [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)
