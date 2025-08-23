@@ -5,15 +5,10 @@
 ---
 ## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
 
-Van már ilyen?
-
-- Milyen Státuszok milyen hatással vannak a Tulajdonságpróbákra, Képzettségpróbákra. Átnézni a meglevő Státuszokat, lehet, hogy be kell tenni a próbák hatásait egyik-másik alá.
+- Milyen Státuszok milyen hatással vannak a Tulajdonságpróbákra, Képzettségpróbákra.
+- Átnézni a meglevő Státuszokat, lehet, hogy be kell tenni a próbák hatásait egyik-másik alá.
 - Szellemi és fizikai külön legyen?
 - Szociális képzettségpróbákra (13 van)
-
-Módosító körülmények
-- Eszmélet: Bódultság Státusz: Hátrány-1 képzettségpróbára
-- Eszmélet: Kábultság Státusz: Hátrány-2 képzettségpróbára
 
 Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
 
