@@ -37,7 +37,7 @@ Lefagyasztott (2)
 
 Mindegyiknél szerepel ez:
 
-"[Kultúrkör](../fortelyok.kiemelt/kulturkor.md): Ha érintett az adott kultúrkör. Enélkül érvényes a levonás mindegyik meglevő művészeti ágra."
+"[Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md): Ha érintett az adott kultúrkör. Enélkül érvényes a levonás mindegyik meglevő művészeti ágra."
 
 Ez a `-3` levonás?
 
@@ -54,15 +54,8 @@ Ez a `-3` levonás?
 ---
 ## [Mechanika fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md)
 
-- [Szabotőr](szabotor.md) fortély: ⭕
+- [Szabotőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szabotor.md) fortély: ⭕
 - **Hatás** `1,2.fok`: ⭕
-
-<br />
-
----
-## [Ősi kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/osi_kulturkor.md)
-
-Lista bővítése
 
 <br />
 
