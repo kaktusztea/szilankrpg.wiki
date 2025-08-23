@@ -29,14 +29,6 @@ Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
 <br />
 
 ---
-## [Képzett célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md) fortély
-
-- `MODELL-A`: `1` célzással eltöltött kör után `+20 CÉ` módosítót kapsz. Nem additív.  (aktuális modell)
-- `MODELL-B`: Szorzót csökkentse inkább (🟡Márk)
-
-<br />
-
----
 ## Új Státusz: Lefagyasztott / lassított?
 
 - Lefagyasztott (1)
@@ -61,9 +53,25 @@ Ez a `-3` levonás?
 <br />
 
 ---
-## [TODO elemek újabb összegyűjtése](MONITOR#todo-elemek-work-port%C3%A1lra)
+## Bevezető megírása
 
-NEXT, AGÓRA alá a TODO és ⭕ elemeket (grep)
+- [Asztrológia fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/asztrologia.md)
+- [Szobrászat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/szobraszat.md)
+
+<br />
+
+---
+## [Mechanika fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md)
+
+- [Szabotőr](szabotor.md) fortély: ⭕
+- **Hatás** `1,2.fok`: ⭕
+
+<br />
+
+---
+## [Ősi kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/osi_kulturkor.md)
+
+Lista bővítése
 
 <br />
 
@@ -98,6 +106,13 @@ Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15,
     - Ez lehet, hogy túl sok bónusz és hagyjuk ki?
     - Esetleg ez is `Előny+1` dobással menjen inkább?
   - lehet `MP`-t is beletenni
+
+<br />
+
+---
+## [Távharc - 2.példa](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_peldak.md#teh%C3%A1t-a-pr%C3%B3ba)
+
+Megírni.
 
 <br />
 

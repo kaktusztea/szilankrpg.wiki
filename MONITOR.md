@@ -59,9 +59,11 @@ A tapasztalatok szerint durva, harcot eldöntő VÉ csökkenést okoz. Figyelni.
 <br />
 
 ---
-## Vértek SFÉ, MGT értékei
+## Vértek [SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k), [MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md) értékei
 
 Megfelelőek, vagy hangoljunk rajtuk még?
+
+[Különleges fémek MGT mérséklő értékei jók?](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md#2-f%C3%A9malapanyag---mgt)
 
 <br />
 
@@ -105,7 +107,5 @@ Végignézni a doksit és minden TODO bejegyzésből csinálni új elemet.
 ```
 cd md
 
-git --no-pager grep TODO | grep -Ev 'magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
-
-git --no-pager grep ⭕  | grep -Ev 'TODO|magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|https://'
+git --no-pager grep -E 'TODO|⭕' | grep -Ev 'magi|misztik|slan|pszi|diszciplin|template|kepzettsegek|illuzionista|tradicio|https://'
 ```

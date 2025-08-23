@@ -2,6 +2,10 @@
 
 A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
 
+[073_tavharc_taktikak](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_taktikak.md)
+- "Lásd: [Elemi mágia - Formulák - Őselem idézése](kepzettsegek.primer.arkanumok/elemi_magia.md#őselem-idézése)"
+- ⭕TODO⭕ lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba ⭕
+
 ## Harcmodor
 
 [Mágikus lövészet](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)
@@ -34,6 +38,7 @@ A "varázslás"-nak, mint fegyvernek is kell egy távolsági Osztó érték, min
   - a kitéréses Gyorsaságpróbába is kellhet egy új oszlop
   - ha alapból lassú, akkor ezzel is lehet játszani (gyorsítás több manáért), változik a Gyorsaságpróba célszám.
 
+073_tavharc_taktikak.md:⭕TODO⭕ Mágia: lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba ⭕
 
 
 ## Általánosságok
