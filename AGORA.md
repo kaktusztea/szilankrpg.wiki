@@ -45,7 +45,7 @@ Ez maradjon?
 ---
 ## Hárítófegyverek: VÉ értékek felülvizsgálata
 
-- [Közelharci hárítófegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
+- [Közelharci hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
 - [Kardvívó Hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md#kard%C3%ADv%C3%B3-h%C3%A1r%C3%ADt%C3%B3fegyverek)
 
 <br />
