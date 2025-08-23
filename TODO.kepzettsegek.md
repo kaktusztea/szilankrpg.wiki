@@ -64,3 +64,28 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 | [Vajákosság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/vajakossag.md)             | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |                                  Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                                   |               |
 | [Városi jártasság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/varosi_jartassag.md) | ![](https://progress-bar.xyz/25/?&width=80&color=babaca)  |             Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧<br>Módosító körülmények kidolgozandóak 🚧              |               |
 | [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/zarnyitas.md)               | ![](https://progress-bar.xyz/10/?&width=80&color=babaca)  |       Leírás hiányzik 🚧<br>Kiterjesztések hiányoznak 🚧<br>Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧        |               |
+
+---
+---
+
+## [Ősi nyelv ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
+
+Márk játszótere itt: [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
+
+Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
+
+A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
+
+→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+
+---
+## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+
+- A képzettség felülvizsgálata, átnézni
+- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
+
+---
+###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
+
+- Biztos tudás (TODO)
+- Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
