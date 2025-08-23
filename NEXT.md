@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra
-
-Képzettségpróbákra már megvan [itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_02_kepzettsegproba_hatranyok.md).
-
-<br />
-
----
 ## Új Státusz: Lefagyasztott / lassított?
 
 Harci helyzet vagy Státusz?
@@ -32,14 +25,6 @@ Mindegyiknél szerepel ez:
 "[Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md): Ha érintett az adott kultúrkör. Enélkül érvényes a levonás mindegyik meglevő művészeti ágra."
 
 Ez a `-3` levonás?
-
-<br />
-
----
-## Bevezető megírása
-
-- [Asztrológia fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/asztrologia.md)
-- [Szobrászat fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/szobraszat.md)
 
 <br />
 
