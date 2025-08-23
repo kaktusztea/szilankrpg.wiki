@@ -51,9 +51,16 @@ Ez maradjon?
 <br />
 
 ---
-## Tradíciók vs Faj Tradíciók vs Faj képzettségek
+## Fejlett-látás, Fejlett-szaglás, Fejlett-szaglás fortélyok
 
-**[ADR: Faji képzettségek](ADR.faji.kepzettsegek)**
+Csak egyes fajok vehessék fel, ember ne?
+
+<br />
+
+---
+## Faj képességek modellezése
+
+**[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese.md)**
 
 <br />
 

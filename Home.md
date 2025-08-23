@@ -139,6 +139,7 @@
 
 ### Standard nyitott ADR
 
+- [ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese.md)
 - **Fortélyok táp-kategóriái**
   - [Rendszer](ADR.fortelyok.tap.kategoriai)
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆

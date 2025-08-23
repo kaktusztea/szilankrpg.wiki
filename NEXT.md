@@ -3,7 +3,7 @@
 <br />
 
 ---
-## [ADR: Faji képzettségek](ADR.faji.kepzettsegek.md)
+## [ADR: Faji képzettségek](ADR.faj.kepessegek.modellezese.md)
 
 Rendszerezni a modelleket. Most csak be van hányva oda minden.
 
