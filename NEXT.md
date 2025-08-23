@@ -3,39 +3,6 @@
 <br />
 
 ---
-## Élőholtak VÉ csökkenés regenerálódása
-
-Volt már alternatív ötlet rá korábban? Utánanézni.
-
-<br />
-
----
-## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
-
-Befolyásolást is terjessze ki? (énekkel elbájolni)
-
-Ellene: **Emberismeret + Éneklés**? Vagy ez ne adjon? Az éneklés ismerete nem ad segítséget egy igéző ének ellen..
-
-⚜️ Csak mágikus esetben.
-
-⚜️ Hagyományos esetben az ének csak szórakoztat.
-
-⚜️ (Előadóművészet + Csábítás) -nak az éneklés csak a "közvetítő közege".
-
-⚜️ Előadóművészet magas szintje (12+) szellemi/érzelmi Státuszokat okozhat
-
-<br />
-
----
-## Módosítók vs Hatások
-
-Elv:
-- a Státusz jellegű dolgok (Státuszok, Harci helyzetek) esetén használjuk az Előny/Hátrány modellt.
-- A többi esetben (fortély bónusza) pedig plusz/mínusz kontansokat.
-
-<br />
-
----
 ## Lovas fegyverek fejezet bővítése
 
 - Lovas fegyverekhez beírni h hogyan megy a kard, stb. forgatása lovon.
