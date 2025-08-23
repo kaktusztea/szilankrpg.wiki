@@ -3,19 +3,16 @@
 <br />
 
 ---
-## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
+## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra
 
-- Milyen Státuszok milyen hatással vannak a Tulajdonságpróbákra, Képzettségpróbákra.
-- Átnézni a meglevő Státuszokat, lehet, hogy be kell tenni a próbák hatásait egyik-másik alá.
-- Szellemi és fizikai külön legyen?
-- Szociális képzettségpróbákra (13 van)
-
-Ez kell minden képzettségnél vagy csak hivatkozni a gyüjtő oldalra?
+Képzettségpróbákra már megvan [itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_02_kepzettsegproba_hatranyok.md).
 
 <br />
 
 ---
 ## Új Státusz: Lefagyasztott / lassított?
+
+Harci helyzet vagy Státusz?
 
 - Lefagyasztott (1)
   - Mozgás - lassulás
