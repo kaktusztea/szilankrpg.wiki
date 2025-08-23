@@ -3,6 +3,13 @@
 <br />
 
 ---
+## Élőholtak VÉ csökkenés regenerálódása
+
+Volt már alternatív ötlet rá korábban? Utánanézni.
+
+<br />
+
+---
 ## [Éneklés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/enekles.md) Szabad Fortély
 
 Befolyásolást is terjessze ki? (énekkel elbájolni)
