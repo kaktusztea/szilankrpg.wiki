@@ -1,6 +1,8 @@
 ## Tervezésnapló: Faj képességek modellezése
 **2025-08-23**
 
+Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+
 <br />
 
 Hogyan modellezzük a fajok egyedi képességeit, egyedi jellemzőit?
@@ -13,6 +15,8 @@ Jellemzően ez a `3` típus van:
 A jelenlegi `MODELL-A` Faj-Háttérbe tette az első 2 kategóriát lefedő lehetőségeket.
 
 A harmadik (misztikus képességek) túl táp volt ehhez, ezért tettük be [Szellemi tradíciók](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) alá.
+
+<br />
 
 ---
 ## ⚜️`MODELL-A`:  Faj Hátterek + spéci Faj Szellemi-tradíciók (aktuális modell)

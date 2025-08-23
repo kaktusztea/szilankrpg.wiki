@@ -3,15 +3,6 @@
 <br />
 
 ---
-## [ADR: Faji képzettségek](ADR.faj.kepessegek.modellezese.md)
-
-Rendszerezni a modelleket. Most csak be van hányva oda minden.
-
-Kapcsolódik: [Karakter pontok (KP) elosztása](https://github.com/kaktusztea/szilankrpg/blob/0.4.3.3/md/010_karakteralkotas.md#karakter-pontok-kp-eloszt%C3%A1sa) fejezet
-
-<br />
-
----
 ## Gyűjtő oldal: Státuszok hatása Tulajdonságpróbákra, Képzettségpróbákra
 
 Van már ilyen?
