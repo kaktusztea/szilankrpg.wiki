@@ -13,7 +13,4 @@ Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15,
   - jár a Meglepetés bónusza: `Előny+1` Támadó dobásra
   - plusz a szokásos `TÉ:+20`, ami ennél a fázisnál jár (Manőver függő)
 - Manőver - Ellenpróba fázis
-  - Nehézség: `-3`
-    - Ez lehet, hogy túl sok bónusz és hagyjuk ki?
-    - Esetleg ez is `Előny+1` dobással menjen inkább?
-  - lehet `MP`-t is beletenni
+  - nem adunk bónuszt, mert lehet `MP`-t is beletenni
