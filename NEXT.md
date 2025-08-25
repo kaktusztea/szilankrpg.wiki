@@ -18,14 +18,6 @@ Lefagyasztott (2)
 <br />
 
 ---
-## [Mechanika fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md)
-
-- [Szabotőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szabotor.md) fortély: ⭕
-- **Hatás** `1,2.fok`: ⭕
-
-<br />
-
----
 ## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md)  szituáció
 
 Kidolgozni.
