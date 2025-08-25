@@ -3,13 +3,6 @@
 <br />
 
 ---
-## [Távharc - 2.példa](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_peldak.md#teh%C3%A1t-a-pr%C3%B3ba)
-
-Megírni.
-
-<br />
-
----
 ## Új Státusz: Lefagyasztott / lassított?
 
 Harci helyzet vagy Státusz?
