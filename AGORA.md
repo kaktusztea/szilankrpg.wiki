@@ -43,6 +43,13 @@ Vélemények:
 <br />
 
 ---
+## Sebzés okozta `ÉP` és `VÉ` csökkentés
+
+`VÉ` csökkentés megálljon egy hard-limit X értéknél (`X=20`)?
+
+<br />
+
+---
 ## Hárítófegyverek: VÉ értékek felülvizsgálata
 
 - [Közelharci hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
