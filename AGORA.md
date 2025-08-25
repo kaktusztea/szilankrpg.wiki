@@ -9,6 +9,23 @@
 
 ---
 ---
+## Új Státusz: Lefagyasztott / lassított?
+
+Mi legyen a neve?
+
+Harci helyzet vagy Státusz?
+
+Lefagyasztott (1)
+- Mozgás - lassulás
+- Hátrány-1 támadó dobás
+
+Lefagyasztott (2)
+- Mozgás - lassulás
+- Hátrány-2 támadó dobás
+
+<br />
+
+---
 ## Élőholtak VÉ regenerációja
 
 Jelenleg az élőholtak Védő Értéke visszaáll minden kör elején.

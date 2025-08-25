@@ -3,21 +3,6 @@
 <br />
 
 ---
-## Új Státusz: Lefagyasztott / lassított?
-
-Harci helyzet vagy Státusz?
-
-- Lefagyasztott (1)
-  - Mozgás - lassulás
-  - Hátrány-1 támadó dobás
-
-Lefagyasztott (2)
-  - Mozgás - lassulás
-  - Hátrány-2 támadó dobás
-
-<br />
-
----
 ## Szituáció: Meglepetésből pontra támadás max TÉ taktikával
 
 Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15, VÉ:-30`)
