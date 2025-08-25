@@ -9,6 +9,22 @@
 
 ---
 ---
+## Élőholtak VÉ regenerációja
+
+Jelenleg az élőholtak Védő Értéke visszaáll minden kör elején.
+
+Ez maradjon?
+
+<br />
+
+---
+## VÉ és ÉP regenerálódás szörnyeknél harc közben
+
+[Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
+
+<br />
+
+---
 ## MGT hatása fizikai Tulajdonság- és Képzettségpróba dobásokra
 
 Effektív MGT büntetés hatása:
@@ -23,22 +39,6 @@ Vélemények:
 - 🟡Márk: Legyen ez. 
 - 🟢Bálint: Biztos? Nagyon kilóg a többiből, minden más Státusznál `Hátrány-2`-nél megállunk. Nem mennék a Hátrány skálázásnál tovább, túl bonyolult. Az én ötletem volt, de annyira nem szeretem 🙂 Vagy ugyanúgy álljunk meg `Hátrány-2`-nél, vagy valami más, egyszerű büntető mechanika kéne a páncél MGT-hez. A létező max érték amúgy `MGT: 52`. [Lásd a példát](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_07_pancel_peldak.md#p%C3%A9lda-2-legvacakabb-teljes-lemezv%C3%A9rt).
 - 🟣[@Freevo](https://github.com/FrivalszkyP) mit gondolsz?
-
-<br />
-
----
-## Élőholtak VÉ regenerációja
-
-Jelenleg az élőholtak Védő Értéke visszaáll minden kör elején.
-
-Ez maradjon?
-
-<br />
-
----
-## VÉ és ÉP regenerálódás szörnyeknél harc közben
-
-[Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
 
 <br />
 

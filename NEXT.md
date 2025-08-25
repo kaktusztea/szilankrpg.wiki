@@ -3,6 +3,13 @@
 <br />
 
 ---
+## [Távharc - 2.példa](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_peldak.md#teh%C3%A1t-a-pr%C3%B3ba)
+
+Megírni.
+
+<br />
+
+---
 ## Új Státusz: Lefagyasztott / lassított?
 
 Harci helyzet vagy Státusz?
@@ -32,10 +39,3 @@ Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15,
     - Ez lehet, hogy túl sok bónusz és hagyjuk ki?
     - Esetleg ez is `Előny+1` dobással menjen inkább?
   - lehet `MP`-t is beletenni
-
-<br />
-
----
-## [Távharc - 2.példa](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_peldak.md#teh%C3%A1t-a-pr%C3%B3ba)
-
-Megírni.
