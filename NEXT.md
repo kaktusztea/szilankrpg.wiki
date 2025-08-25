@@ -18,17 +18,6 @@ Lefagyasztott (2)
 <br />
 
 ---
-## `4` képzettség: előadóművészet, etikett, képzőművészet, művészetismeret
-
-Mindegyiknél szerepel ez:
-
-"[Kultúrkör](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/kulturkor.md): Ha érintett az adott kultúrkör. Enélkül érvényes a levonás mindegyik meglevő művészeti ágra."
-
-Ez a `-3` levonás?
-
-<br />
-
----
 ## [Mechanika fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md)
 
 - [Szabotőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szabotor.md) fortély: ⭕
