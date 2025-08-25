@@ -18,22 +18,6 @@ Lefagyasztott (2)
 <br />
 
 ---
-## [Álcázás/álruha](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alcazas_alruha.md)  szituáció
-
-Kidolgozni.
-
-Álcázás/álruha vs. Észlelés
-  VAGY
-Álcázás/álruha vs. Emberismeret??
-
-- Álcázás/álruha véglegesítése
-- Szituációk kidolgozása
-
-⚜️ Észlelés
-
-<br />
-
----
 ## Szituáció: Meglepetésből pontra támadás max TÉ taktikával
 
 Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15, VÉ:-30`)
