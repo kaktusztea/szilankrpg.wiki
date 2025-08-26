@@ -24,6 +24,13 @@ A taktikák kör végéig tartanak, nem lehetmenet közben módosítani - kivév
 <br />
 
 ---
+## Tulajdonságpróbánál is számítson a kiemelt siker/kudarc?
+
+Mint a [képzettségpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#sikerkudarc-m%C3%A9rt%C3%A9ke). Ott `+/-6`, Tulajdonságpróbánál `+/-2` különbség.
+
+<br />
+
+---
 ## Új Státusz: Lefagyasztott / lassított?
 
 Mi legyen a neve?
