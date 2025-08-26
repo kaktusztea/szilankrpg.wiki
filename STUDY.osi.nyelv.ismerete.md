@@ -1,5 +1,7 @@
 ## Ősi nyelv ismerete (by Márk)
 
+[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
+
 Primer képzettség.
 
 18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
