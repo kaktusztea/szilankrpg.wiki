@@ -12,7 +12,7 @@
 ## Hosszútávú terv
 
 - `1.` Maradék **TODO** elemek feldolgozása
-  - [NEXT work](NEXT)
+  - [NEXT](NEXT)
   - [AGÓRA](AGORA)
 - `2.` [Képzettségek](TODO.kepzettsegek)
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével. Nem kötelező minden szint biztos tudást és próbát kitölteni. Amit nem töltenénk ki, azt hagyjuk is ki.
