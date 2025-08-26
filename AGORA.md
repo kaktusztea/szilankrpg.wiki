@@ -25,7 +25,8 @@ A taktikák kör végéig tartanak, nem lehetmenet közben módosítani - kivév
 ---
 ## Tulajdonságpróbánál is számítson a kiemelt siker/kudarc?
 
-Mint a [képzettségpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#sikerkudarc-m%C3%A9rt%C3%A9ke). Ott `+/-6`, Tulajdonságpróbánál `+/-2` különbség.
+- [Képzettségpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#sikerkudarc-m%C3%A9rt%C3%A9ke) `+/-6`
+- Tulajdonságpróbánál `+/-2` lenne a különbség
 
 <br />
 
