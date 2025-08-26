@@ -15,3 +15,4 @@ Meglepetés + Pontra támadás manőver + Maximális Támadó taktika (`TÉ:+15,
   - plusz a `TÉ:+15` a Támadó taktikából
 - Manőver - Ellenpróba fázis
   - nem adunk bónuszt, mert lehet `MP`-t is beletenni
+- Ellenfél visszatámadásnál: `VÉ:-30`
