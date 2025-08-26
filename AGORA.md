@@ -15,7 +15,7 @@ KÉ **előtt**, vagy **után** kell megmondani, hogy milyen taktikát használun
 
 Ha változtatunk, akkor a Kezdeményező taktika kivétellé válik, mert azt... "🔆 Kedvezményezés **előtt** kell bejelentened - ebben kivétel."
 
-A taktikák kör végéig tartanak, nem lehetmenet közben módosítani - kivéve ezt a hármat, ahol ez jelölve is van ⇄ szimbólummal:
+A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivéve ezt a hármat, ahol ez jelölve is van ⇄ szimbólummal:
 - Fárasztás
 - Visszafogott taktika
 - Érintő taktika
