@@ -13,11 +13,10 @@
 
 KÉ **előtt**, vagy **után** kell megmondani, hogy milyen taktikát használunk? Jelenleg KÉ előtt.
 
-Ha változtatunk, akkor a Kezdeményező taktika kivétellé válik, mert azt...
-"🔆 Kedvezményezés **előtt** kell bejelentened - ebben kivétel."
+Ha változtatunk, akkor a Kezdeményező taktika kivétellé válik, mert azt... "🔆 Kedvezményezés **előtt** kell bejelentened - ebben kivétel."
 
 A taktikák kör végéig tartanak, nem lehetmenet közben módosítani - kivéve ezt a hármat, ahol ez jelölve is van ⇄ szimbólummal:
-- Fárasztás ⇄
+- Fárasztás
 - Visszafogott taktika
 - Érintő taktika
 
