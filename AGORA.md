@@ -98,7 +98,7 @@ Vélemények:
 <br />
 
 ---
-## Fejlett-látás, Fejlett-szaglás, Fejlett-szaglás fortélyok
+## Fejlett-látás, Fejlett-hallás, Fejlett-szaglás fortélyok
 
 Csak egyes fajok vehessék fel, ember ne?
 
