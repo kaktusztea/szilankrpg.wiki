@@ -5,6 +5,8 @@
 - [ADR: FP](ADR.FP) (ide kell beírni)
 - [Éles doksi anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) (inputnak)
 
+_Freevo: beírtam annyit hogy a döntés miért született meg, dokumentálja alaposabban?_
+
 <br />
 
 ---
@@ -77,7 +79,7 @@ Effektív MGT büntetés hatása:
 Vélemények:
 - 🟡Márk: Legyen ez. 
 - 🟢Bálint: Biztos? Nagyon kilóg a többiből, minden más Státusznál `Hátrány-2`-nél megállunk. Nem mennék a Hátrány skálázásnál tovább, túl bonyolult. Az én ötletem volt, de annyira nem szeretem 🙂 Vagy ugyanúgy álljunk meg `Hátrány-2`-nél, vagy valami más, egyszerű büntető mechanika kéne a páncél MGT-hez. A létező max érték amúgy `MGT: 52`. [Lásd a példát](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_07_pancel_peldak.md#p%C3%A9lda-2-legvacakabb-teljes-lemezv%C3%A9rt).
-- 🟣[@Freevo](https://github.com/FrivalszkyP) mit gondolsz?
+- 🟣Freevo: Igazából a 31-40-es szinttől kezdve már akkora a bünti, hogy a gyakorlatban sztem soha senkinél sem fog előkerülni ez a szabály. Papíron sztem is kreatív ez a Hátrány-3-4-5 megoldás, de teljesen kizárt, hogy a gyakorlatba valaha is át legyen ültetve. Ha ekkora a bünti, akkor biztos, hogy inkább úgy fognak optimalizálni a játékosok, hogy ilyen hátrányuk ne adódjon. Szóval én is támogatom, hogy megálljunk Hátrány-2-nél. Esetleg azt mondhatjuk, hogy 31+-nál a karakter nem dobhat, és kész, de ezt nem kell elnevezni Hátrány-3-nak, lehet egy önmagában álló kemény szabály is. 
 
 <br />
 
