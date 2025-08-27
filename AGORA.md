@@ -69,11 +69,11 @@ Vélemények:
 ## SP to ÉP táblázat egyszerűsítés
 
 - [calc ods doksi](https://github.com/kaktusztea/szilankrpg/raw/master/work/SP_EP_tablazat_modok.ods?raw=true)
-- megszűnne az átváltás és `1 SP = 1 ÉP` lenne.
-- **minden fegyver** sebzésére egységes csökkentés: `-5`
+- megszűnne az átváltó táblázat  és simán `1 SP = 1 ÉP` lenne
+- **minden fegyver** sebzésére egységes csökkentés ennyivel: `-5`
 - Ha a `k20+X SP` dobott értéke `1` alatti, akkor az `0 ÉP` vagy `1 ÉP`... 
-- Tőr pl. `k20-4`, `25%`, hogy max `1 ÉP` a seb. De Erőbónusz persze ezt enyhíti.
-- Páncél SFÉ adaptálás? Csökkentelni azokat is?
+- Tőr sebzése például `k20-4`, azaz `25%`, hogy max `1 ÉP` lesz a seb. De az **Erőbónusz**, meg a **Mesterfegyver** fokai persze ezt enyhíti.
+- Páncél `SFÉ` adaptálás? Csökkentelni az értékeket ott is? Nem lehet egységesen, mert a gyengébb páncéloké elég alacsony.
 
 <br />
 
