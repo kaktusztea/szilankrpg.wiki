@@ -12,6 +12,8 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 - [Visszafogott taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#visszafogott-taktika-) ⇄
 - [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-) ⇄
 
+🟢Bálint: mincs egyértelmű véleményem. Mindazonáltal ez egy nagyon fontos részlet, hiszen ha tudod, hogy ki támad előtted, akkor lehet h más taktikához nyúlsz.
+
 <br />
 
 ---
