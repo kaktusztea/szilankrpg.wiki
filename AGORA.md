@@ -23,7 +23,7 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 <br />
 
 ---
-## Új Státusz: Lefagyasztott / lassított?
+## Új Státusz: Blokkolt // Lefagyasztott // Lassított ?? (1,2)
 
 Mi legyen a neve?
 
