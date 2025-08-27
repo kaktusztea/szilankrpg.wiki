@@ -12,7 +12,7 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 - [Visszafogott taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#visszafogott-taktika-) ⇄
 - [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-) ⇄
 
-🟢Bálint: mincs egyértelmű véleményem. Mindazonáltal ez egy nagyon fontos részlet, hiszen ha tudod, hogy ki támad előtted, akkor lehet h más taktikához nyúlsz.
+🟢Bálint: nincs egyértelmű véleményem. Mindazonáltal ez egy nagyon fontos részlet, hiszen ha tudod, hogy ki támad előtted, akkor lehet h más taktikához nyúlsz.
 
 <br />
 
@@ -65,7 +65,8 @@ Vélemények:
 
 `VÉ` csökkentés megálljon egy hard-limit X értéknél (`X=20`)?
 
-- 🟣Freevo: Lehet! Tetszik a hard limit amiatt, hogy nem egy származtatott érték, nem kell matekozni és fejben tartani, hogy mennyi a limit (úgy értem, pl. nem úgy számoljuk a hard limitet, hogy teszem azt, a karakter Edzettség értékéből kalkulálunk vmi értéket). Sztem ezt Márkkal beszéld meg, hogy neki mi volt a tapasztalata a panthal-masszával, esetleg túl gyorsan ütöttük-e le a VÉ-jét az ő érzése szerint. De lehet, hogy le tudnánk szimulálni három-négy harc jelenetet, egyikünk egy bestiát, a többiek meg kalandozókat visznek, és megnézzük, mennyire működik a harc, ha van egy ilyen hard limit. 
+- 🟣Freevo: Lehet! Tetszik a hard limit amiatt, hogy nem egy származtatott érték, nem kell matekozni és fejben tartani, hogy mennyi a limit (úgy értem, pl. nem úgy számoljuk a hard limitet, hogy teszem azt, a karakter Edzettség értékéből kalkulálunk vmi értéket). Sztem ezt Márkkal beszéld meg, hogy neki mi volt a tapasztalata a panthal-masszával, esetleg túl gyorsan ütöttük-e le a VÉ-jét az ő érzése szerint. De lehet, hogy le tudnánk szimulálni három-négy harc jelenetet, egyikünk egy bestiát, a többiek meg kalandozókat visznek, és megnézzük, mennyire működik a harc, ha van egy ilyen hard limit.
+- 🟢Bálint: arra gondoltam, hogy lenne `-10 VÉ` egy ideig, aztán meg csak `-20 VÉ`. Ez így sokat egyszerűsítene.
 
 <br />
 
