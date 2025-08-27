@@ -1,15 +1,5 @@
 # Agóra
 
-## ADR: FP dokumentálása - 🟣 Freevo 📍
-
-- [ADR: FP](ADR.FP) (ide kell beírni)
-- [Éles doksi anyag itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) (inputnak)
-
-_Freevo: beírtam annyit hogy a döntés miért született meg, dokumentálja alaposabban?_
-
-<br />
-
----
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
