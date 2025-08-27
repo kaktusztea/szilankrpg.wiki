@@ -83,10 +83,12 @@ Vélemények:
 <br />
 
 ---
-## SP to ÉP táblázat ötlet
+## SP to ÉP táblázat egyszerűsítés
 
-- megszűnne az átváltás és `1 SP = 1 ÉP`.
-- **minden fegyver** sebzésre `-5`-tel csökkenne. Ha `1` alatti, akkor az `0 ÉP` vagy `1 ÉP`. Tőr pl. `k20-4`, `25%`, hogy max `1 ÉP` a seb.
+- megszűnne az átváltás és `1 SP = 1 ÉP` lenne.
+- **minden fegyver** sebzésére egységes csökkentés: `-5`
+- Ha a `k20+X SP` dobott értéke `1` alatti, akkor az `0 ÉP` vagy `1 ÉP`... 
+- Tőr pl. `k20-4`, `25%`, hogy max `1 ÉP` a seb. De Erőbónusz persze ezt enyhíti.
 - Páncél SFÉ adaptálás? Csökkentelni azokat is?
 
 <br />
@@ -96,7 +98,7 @@ Vélemények:
 
 - [Közelharci hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
 - [Kardvívó Hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md#kard%C3%ADv%C3%B3-h%C3%A1r%C3%ADt%C3%B3fegyverek)
-- [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/fortelyok.harci/haritofegyver_hasznalat.md) fortély kapcsolódik (Mf felvehető)
+- [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/fortelyok.harci/haritofegyver_hasznalat.md) fortély kapcsolódik ([Mf](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/mesterfegyver.md) felvehető)
 
 <br />
 
@@ -124,4 +126,4 @@ Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
 Átnézni és hangolni az alábbi értékeket.
 
 - ### [SFÉ, Páncél struktúrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAr%C3%A1k)
-- ### [Összes fegyver harcértéke](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
+- ### [Fegyverek harcértéke](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
