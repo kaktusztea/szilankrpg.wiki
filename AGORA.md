@@ -105,6 +105,8 @@ Csak egyes fajok vehessék fel, ember ne?
 
 **[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)**
 
+Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
+
 <br />
 
 ---
