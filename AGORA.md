@@ -20,6 +20,8 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 - [Képzettségpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#sikerkudarc-m%C3%A9rt%C3%A9ke) `+/-6` (**már bevezetve**)
 - [Tulajdonságpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_02_tulajdonsagproba.md) `+/-2` lenne a különbség
 
+🟢Bálint: én megtartanám ezt a képzettségpróbákra. A Tulajdonságpróba maradjon “megvan”, “nincs meg”. 
+
 <br />
 
 ---
