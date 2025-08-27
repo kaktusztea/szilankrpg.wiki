@@ -83,6 +83,15 @@ Vélemények:
 <br />
 
 ---
+## SP to ÉP táblázat ötlet
+
+- megszűnne az átváltás és `1 SP = 1 ÉP`.
+- **minden fegyver** sebzésre `-5`-tel csökkenne. Ha `1` alatti, akkor az `0 ÉP` vagy `1 ÉP`. Tőr pl. `k20-4`, `25%`, hogy max `1 ÉP` a seb.
+- Páncél SFÉ adaptálás? Csökkentelni azokat is?
+
+<br />
+
+---
 ## Hárítófegyverek: VÉ értékek felülvizsgálata
 
 - [Közelharci hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
