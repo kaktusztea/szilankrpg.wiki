@@ -77,20 +77,20 @@ Vélemények:
 <br />
 
 ---
-## Hárítófegyverek: VÉ értékek felülvizsgálata
-
-- [Közelharci hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
-- [Kardvívó Hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md#kard%C3%ADv%C3%B3-h%C3%A1r%C3%ADt%C3%B3fegyverek)
-- [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/fortelyok.harci/haritofegyver_hasznalat.md) fortély kapcsolódik ([Mf](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/mesterfegyver.md) felvehető)
-
-<br />
-
----
 ## Fejlett-látás, Fejlett-hallás, Fejlett-szaglás fortélyok
 
 Csak egyes fajok vehessék fel, ember ne?
 
 - 🟣Freevo: Sztem jó a mostani "Faj-háttér" követelmény, esetleg annyival kiegészíteném, hogy mi lenne, ha csinálnánk egy "kevert faj" hátteret, ami a játékos által kusztomizálható. Szóval magyarul nem dolgozzuk ki külön az összes lehetséges fajkombinációt, pl. dzsenn-ember, amund-elf, mittudomén, hanem azt mondjuk, hogy van egy "kevert faj háttér", amihez lehet választani 1 db olyan fortélyt, aminek alapból faji követelménye van. Ebbe a logikába bekavar ugye a félelf és a kyr-vérű, de mondhatjuk azt, hogy a szabályok értelmében ezek önálló fajnak számítanak, viszont egy félelf és egy sima ember keveréke már (ugyan genetikailag teljesen embernek számít, de) felvehet mondjuk egy "Fejlett látás"-t, és slussz-passz semmi mást. 
+
+<br />
+
+---
+## Hárítófegyverek: VÉ értékek felülvizsgálata
+
+- [Közelharci hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
+- [Kardvívó Hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md#kard%C3%ADv%C3%B3-h%C3%A1r%C3%ADt%C3%B3fegyverek)
+- [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/fortelyok.harci/haritofegyver_hasznalat.md) fortély kapcsolódik ([Mf](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/mesterfegyver.md) felvehető)
 
 <br />
 
