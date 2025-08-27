@@ -8,9 +8,9 @@ KÉ **előtt**, vagy **után** kell megmondani, hogy milyen taktikát használun
 Ha változtatunk, akkor a Kezdeményező taktika kivétellé válik, mert azt... "🔆 Kedvezményezés **előtt** kell bejelentened - ebben kivétel."
 
 A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivéve ezt a hármat, ahol ez jelölve is van ⇄ szimbólummal:
-- Fárasztás
-- Visszafogott taktika
-- Érintő taktika
+- [Fárasztó taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#f%C3%A1raszt%C3%B3-taktika-) ⇄
+- [Visszafogott taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#visszafogott-taktika-) ⇄
+- [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-) ⇄
 
 <br />
 
