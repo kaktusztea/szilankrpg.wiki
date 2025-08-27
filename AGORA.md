@@ -106,6 +106,8 @@ Vélemények:
 
 Csak egyes fajok vehessék fel, ember ne?
 
+- 🟣Freevo: Sztem jó a mostani "Faj-háttér" követelmény, esetleg annyival kiegészíteném, hogy mi lenne, ha csinálnánk egy "kevert faj" hátteret, ami a játékos által kusztomizálható. Szóval magyarul nem dolgozzuk ki külön az összes lehetséges fajkombinációt, pl. dzsenn-ember, amund-elf, mittudomén, hanem azt mondjuk, hogy van egy "kevert faj háttér", amihez lehet választani 1 db olyan fortélyt, aminek alapból faji követelménye van. Ebbe a logikába bekavar ugye a félelf és a kyr-vérű, de mondhatjuk azt, hogy a szabályok értelmében ezek önálló fajnak számítanak, viszont egy félelf és egy sima ember keveréke már (ugyan genetikailag teljesen embernek számít, de) felvehet mondjuk egy "Fejlett látás"-t, és slussz-passz semmi mást. 
+
 <br />
 
 ---
