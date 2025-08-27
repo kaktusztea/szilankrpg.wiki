@@ -113,7 +113,7 @@ Csak egyes fajok vehessék fel, ember ne?
 ---
 ## Faj képességek modellezése
 
-**[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese.md)**
+**[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)**
 
 <br />
 
