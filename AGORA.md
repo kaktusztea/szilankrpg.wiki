@@ -88,6 +88,8 @@ Vélemények:
 
 `VÉ` csökkentés megálljon egy hard-limit X értéknél (`X=20`)?
 
+- 🟣Freevo: Lehet! Tetszik a hard limit amiatt, hogy nem egy származtatott érték, nem kell matekozni és fejben tartani, hogy mennyi a limit (úgy értem, pl. nem úgy számoljuk a hard limitet, hogy teszem azt, a karakter Edzettség értékéből kalkulálunk vmi értéket). Sztem ezt Márkkal beszéld meg, hogy neki mi volt a tapasztalata a panthal-masszával, esetleg túl gyorsan ütöttük-e le a VÉ-jét az ő érzése szerint. De lehet, hogy le tudnánk szimulálni három-négy harc jelenetet, egyikünk egy bestiát, a többiek meg kalandozókat visznek, és megnézzük, mennyire működik a harc, ha van egy ilyen hard limit. 
+
 <br />
 
 ---
