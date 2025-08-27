@@ -3,6 +3,13 @@
 <br />
 
 ---
+## Státuszok
+
+Ahol hosszú felsorolás van, ott esetleg egy átfogóbb, szöveges leírást. Pl. semmilyen misztikus, fizikai tevékenység.
+
+<br />
+
+---
 ## [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)
 
 
