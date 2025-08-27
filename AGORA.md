@@ -68,6 +68,7 @@ Vélemények:
 ---
 ## SP to ÉP táblázat egyszerűsítés
 
+- [calc ods doksi](https://github.com/kaktusztea/szilankrpg/raw/master/work/SP_EP_tablazat_modok.ods?raw=true)
 - megszűnne az átváltás és `1 SP = 1 ÉP` lenne.
 - **minden fegyver** sebzésére egységes csökkentés: `-5`
 - Ha a `k20+X SP` dobott értéke `1` alatti, akkor az `0 ÉP` vagy `1 ÉP`... 
