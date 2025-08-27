@@ -143,7 +143,6 @@
 - **Fortélyok táp-kategóriái**
   - [Rendszer](ADR.fortelyok.tap.kategoriai)
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
-- [FP (Fáradtság Pont)](ADR.FP)
 - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [Játékstílus](ADR.jatekstilus)
 
@@ -165,6 +164,7 @@
 - [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
+- [FP (Fáradtság Pont)](ADR.FP)
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
 - [Harci helyzetek](ADR.harci.helyzetek)
