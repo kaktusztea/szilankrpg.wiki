@@ -74,7 +74,7 @@ Vélemények:
 <br />
 
 ---
-## Sebzés okozta `ÉP` és `VÉ` csökkentés
+## Sebzés okozta `ÉP` és `VÉ` csökkentés ([táblázat](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md#sp-%C3%A1tv%C3%A1lt%C3%A1sa-%C3%A9p-sebz%C3%A9sre-%C3%A9s-v%C3%A9-cs%C3%B6kkent%C3%A9sre))
 
 `VÉ` csökkentés megálljon egy hard-limit X értéknél (`X=20`)?
 
