@@ -1,9 +1,17 @@
-## Tervezésnapló: FP (Fáradság Pont)
-**2025-{xx-yy}**
+## Tervezésnapló: FP (Fáradtság Pont)
+**2025-02-14**
 
 Nem ~Fájdalomtűrés Pont~!
 
-{Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
+Korábban a rendszer a KT nevű értéket használta, amely a **K**ábula**T** ÉP rövidítése volt. A nehéz megjegyezhetőség miatt átkereszteltük FP-re, azaz **F**áradtság **P**ontra.
+
+Link: https://github.com/kaktusztea/km100/commit/8ff44680904589c470055391071241ac5cdbea6d
+
+Résztvevők:
+
+- Bálint
+- Márk
+- Freevo
 
 ---
 ## Megoldási modellek
@@ -14,36 +22,6 @@ Nem ~Fájdalomtűrés Pont~!
   - Rossz, mert {negatív következmények felsorolása}
 - ❌{második modell}
 - ❌{harmadik modell}
-
-<br />
-
----
-## ⚜️`MODELL-A`: {első modell címe}
-
-{példa, leírás}
-
-### 🌀Előny-hátrány
-
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
-
-<br />
-
----
-## ⚜️`MODELL-B`: {második modell címe}
-
-{példa, leírás}
-
-### 🌀Előny-hátrány
-
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
 
 <br />
 
