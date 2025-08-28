@@ -37,35 +37,40 @@ A jelenlegi megoldás.
 - **k20** eset:  `6 KP`
 - (k100 eset: `2 KP`)
 
-### `2.` támadás `TÉ` levonás
+### 2. támadás `TÉ` levonás
 
 - **k20** eset:  `TÉ:-4`
 - - (k100 eset: `TÉ:-20`)
 
+### 3. SP - VÉ csökkentése
 
-### 3. Mesterfegyver fok bónuszai
+- **k20** eset:   `VÉ-10, VÉ-20`
+- (k100 eset: `VÉ-3, VÉ-6`
+
+
+### 4. Mesterfegyver fok bónuszai
 
 - **k20** eset: `KÉ/TÉ/VÉ: +1 / fok`
 - (k100 eset: `+1; +3; +3`)
 
-### 4. Fegyverek harcértékei
+### 5. Fegyverek harcértékei
 
 - **k20** eset: `KÉ:1, TÉ: 1, VÉ: 1`
 → itt is picit felértékelődnek a random dobáshoz képest
 - (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
 
-### 5. Harcmodor szintek bónuszai
+### 6. Harcmodor szintek bónuszai
 
 - **k20** eset: `KÉ: 1/2 szint; TÉ:+1; VÉ:+1; CÉ:+1`
 → itt is 3-as osztás
 - (k100 eset: `KÉ:+1; TÉ:+3; VÉ:+3; CÉ:+3`)
 
-### 6. Manőver Végrehajtás TÉ dobás
+### 7. Manőver Végrehajtás TÉ dobás
 
 - **k20** eset: `TÉ:+4`
 - (k100 eset: `TÉ:+20`)
 
-### 7. Pajzshasználat TÉ bünti
+### 8. Pajzshasználat TÉ bünti
 
  **k20** eset:
  
@@ -76,13 +81,12 @@ A jelenlegi megoldás.
 | Közepes pajzs |   `-6`    |   `-3`    |     0     |    `0`    |
 | Nagy pajzs    |   `-9`    |   `-6`    |   `-3`    |    `0`    |
 
-### 8. Vértviselet 3.fok `VÉ` bónusz
+### 9. Vértviselet 3.fok `VÉ` bónusz
 
 - **k20** eset: `VÉ bónusz: +1`
 - (k100 eset: VÉ bónusz: +5)
 
-
-### 9. Lovasharc fortély Alapeset büntetései
+### 10. Lovasharc fortély Alapeset büntetései
 
 **k20** eset
 
@@ -93,8 +97,7 @@ A jelenlegi megoldás.
 |    2    |    0.5     |    6    |   0    |  0  |  0  |
 |    3    |     1      |    9    |   0    |  0  |  0  |
 
-
-### 10. Másfélkezes fegyverek 1 kézzel forgatva
+### 11. Másfélkezes fegyverek 1 kézzel forgatva
 
 **k20** eset
 
@@ -106,7 +109,7 @@ A jelenlegi megoldás.
 |   Átütés   |    0     |
 | Erőbónusz  |    -1    |
 
-### 11. Egészség kategóriák alap TÉ-levonásai
+### 12. Egészség kategóriák alap TÉ-levonásai
 
 **k20** eset
 
@@ -117,13 +120,13 @@ A jelenlegi megoldás.
 (k100: 0; -10; -20; -30)
 
 
-### 12. Íves fegyver bónusz
+### 13. Íves fegyver bónusz
 
 **k20** eset: `+1 SP`
 
 (k100 eset: +2)
 
-### 13. Belharc fortély
+### 14. Belharc fortély
 
 **k20** eset
 
@@ -141,9 +144,27 @@ A jelenlegi megoldás.
 |   2    |  4  |  4  |
 |   4    |  8  |  8  |
 
+### 15. Gyors kezdeményezés fortély
+
+**k20** eset: `+1 KÉ / fok`
+
+(k100 eset: `+3 KÉ / fok`)
+
+
+### 16. Harci akrobatika
+
+**k20** eset:
+- `1.fok`: szintek 1/6 (⭕?) beszámít plusz `TÉ/VÉ` értékbe
+- `2.fok`: szintek 1/3 (⭕?) beszámít plusz `TÉ/VÉ` értékbe
+
+(k100 eset)
+- `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
+- `2.fok`: szint 1:1 plusz `TÉ/VÉ`
+
+
 ---
 
-### 15. Távharc
+### 17. Távharc
 
 TODO
 
@@ -151,21 +172,21 @@ TODO
 ---
 ## Harci taktikák
 
-| **Taktika név**                                                       | **Hatás**                                                                                                                                                                                                                                                                                                                                                          |
-|:--------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Támadó taktika](#t%C3%A1mad%C3%B3-taktika)                           | `TÉ:+1 = VÉ:-2`; max `TÉ:+3`                                                                                                                                                                                                                                                                                                                                       |
-| [Védő taktika](#v%C3%A9d%C5%91-taktika)                               | `VÉ:+1 = TÉ:-2`; max `VÉ:+4`                                                                                                                                                                                                                                                                                                                                       |
-| [Teljes Védekezés taktika](#teljes-v%C3%A9dekez%C3%A9s-taktika)       | `VÉ:+6`, ellenfeled csak `kiskockával` csökkenthet rajtad `VÉ`-t. Folyamatos hátrálás, nincs támadás, nem kombinálható más taktikával.                                                                                                                                                                                                                             |
-| [Kezdeményező taktika](#kezdem%C3%A9nyez%C5%91-taktika)               | `KÉ:+1 → VÉ:-2`, max `KÉ:+2`                                                                                                                                                                                                                                                                                                                                       |
-| [Sűrű taktika](#s%C5%B1r%C5%B1-taktika)                               | `-1` támadásért cserébe `1 db` olyan támadásod, ami `TÉ:-20` levonással menne, alap `TÉ`-vel történik.                                                                                                                                                                                                                                                             |
-| [Kiváró taktika](#kiv%C3%A1r%C3%B3-taktika)                           | Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`                                                                                                                                                                                                                                                                                                              |
-| [Fárasztó taktika](#f%C3%A1raszt%C3%B3-taktika-) ⇄                    | • `+2 VÉ` csökkentés <br />• Sebzés helyett: [Nagykockás VÉ csökkentés](081_hatasok.md#-v%C3%A9-cs%C3%B6kkent%C3%A9s---nagykocka) + további `+10 VÉ` csökkentés<br />• `00` dobásnál: további `+5 VÉ` csökkentés<br />• [Fegyverméret - pengehátrány](065_01_harci_helyzetek.md#fegyverm%C3%A9ret---pengeh%C3%A1tr%C3%A1ny) harci helyzetből **NEM** alkalmazható. |
-| [Visszafogott taktika](#visszafogott-taktika-) ⇄                      | Kisebb értékű kockával dobhatsz sebzéskor. Lásd a taktika részletes leírását!                                                                                                                                                                                                                                                                                      |
-| [Plusz támadás taktika](#plusz-t%C3%A1mad%C3%A1s-taktika)             | `+1 támadás`<br />Cserébe **minden** támadásodnál a körben kiskockás VÉ csökkenést szenvedsz el. A kör elején kell eldönteni, kör közben már nem módosítható.                                                                                                                                                                                                      |
-| [Roham taktika](#roham-taktika)                                       | • `TÉ:+20`, `VÉ:-40` (első oda-visszacsapáskor)<br/>• `VÉ` csökkentés:(Nagykocka + 1) első oda-visszacsapásnál , Sebzéshez: `+5 SP` (oda-vissza)                                                                                                                                                                                                                   |
-| [Öngyilkos roham taktika](#%C3%B6ngyilkos-roham-taktika)              | • `TÉ:+25`,`VÉ:-50` (első oda-visszacsapáskor)<br/>• `VÉ` csökkentés: (Nagykocka + 1) első oda-visszacsapásnál, Sebzéshez: `+7 SP` (oda-vissza)<br/>• `TÉ` büntetések (sérülésből) nem érvényesek<br/>• Max `1x` használható egy küzdelemben                                                                                                                       |
-| [Támadás erőből taktika](#t%C3%A1mad%C3%A1s-er%C5%91b%C5%91l-taktika) | Erre a [Támadás erőből](fortelyok.harci/tamadas_erobol.md) fortélyt használhatod (lásd a leírását).                                                                                                                                                                                                                                                                |
-| [Érintő taktika](#%C3%A9rint%C5%91-taktika-) ⇄                        | `TÉ:+10`                                                                                                                                                                                                                                                                                                                                                           |
+| **Taktika név**                                                       | **Hatás**                                                                                                                                                                                                                                                                                                                                                         |
+| :-------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Támadó taktika](#t%C3%A1mad%C3%B3-taktika)                           | `TÉ:+1 = VÉ:-2`; max `TÉ:+3`                                                                                                                                                                                                                                                                                                                                      |
+| [Védő taktika](#v%C3%A9d%C5%91-taktika)                               | `VÉ:+1 = TÉ:-2`; max `VÉ:+4`                                                                                                                                                                                                                                                                                                                                      |
+| [Teljes Védekezés taktika](#teljes-v%C3%A9dekez%C3%A9s-taktika)       | `VÉ:+6`, ellenfeled csak `kiskockával` csökkenthet rajtad `VÉ`-t. Folyamatos hátrálás, nincs támadás, nem kombinálható más taktikával.                                                                                                                                                                                                                            |
+| [Kezdeményező taktika](#kezdem%C3%A9nyez%C5%91-taktika)               | `KÉ:+1 → VÉ:-2`, max `KÉ:+2`                                                                                                                                                                                                                                                                                                                                      |
+| [Sűrű taktika](#s%C5%B1r%C5%B1-taktika)                               | `-1` támadásért cserébe `1 db` olyan támadásod, ami `TÉ:-4` levonással menne, alap `TÉ`-vel történik.                                                                                                                                                                                                                                                             |
+| [Kiváró taktika](#kiv%C3%A1r%C3%B3-taktika)                           | Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`                                                                                                                                                                                                                                                                                                             |
+| [Fárasztó taktika](#f%C3%A1raszt%C3%B3-taktika-) ⇄                    | • `+1 VÉ` csökkentés <br />• Sebzés helyett: [Nagykockás VÉ csökkentés](081_hatasok.md#-v%C3%A9-cs%C3%B6kkent%C3%A9s---nagykocka) + további `+3 VÉ` csökkentés<br />• `00` dobásnál: további `+2 VÉ` csökkentés<br />• [Fegyverméret - pengehátrány](065_01_harci_helyzetek.md#fegyverm%C3%A9ret---pengeh%C3%A1tr%C3%A1ny) harci helyzetből **NEM** alkalmazható. |
+| [Visszafogott taktika](#visszafogott-taktika-) ⇄                      | Kisebb értékű kockával dobhatsz sebzéskor. Lásd a taktika részletes leírását!                                                                                                                                                                                                                                                                                     |
+| [Plusz támadás taktika](#plusz-t%C3%A1mad%C3%A1s-taktika)             | `+1 támadás`<br />Cserébe **minden** támadásodnál a körben kiskockás VÉ csökkenést szenvedsz el. A kör elején kell eldönteni, kör közben már nem módosítható.                                                                                                                                                                                                     |
+| [Roham taktika](#roham-taktika)                                       | • `TÉ:+20`, `VÉ:-40` (első oda-visszacsapáskor)<br/>• `VÉ` csökkentés:(Nagykocka + 1) első oda-visszacsapásnál , Sebzéshez: `+5 SP` (oda-vissza)                                                                                                                                                                                                                  |
+| [Öngyilkos roham taktika](#%C3%B6ngyilkos-roham-taktika)              | • `TÉ:+25`,`VÉ:-50` (első oda-visszacsapáskor)<br/>• `VÉ` csökkentés: (Nagykocka + 1) első oda-visszacsapásnál, Sebzéshez: `+7 SP` (oda-vissza)<br/>• `TÉ` büntetések (sérülésből) nem érvényesek<br/>• Max `1x` használható egy küzdelemben                                                                                                                      |
+| [Támadás erőből taktika](#t%C3%A1mad%C3%A1s-er%C5%91b%C5%91l-taktika) | Erre a [Támadás erőből](fortelyok.harci/tamadas_erobol.md) fortélyt használhatod (lásd a leírását).                                                                                                                                                                                                                                                               |
+| [Érintő taktika](#%C3%A9rint%C5%91-taktika-) ⇄                        | `TÉ:+10`                                                                                                                                                                                                                                                                                                                                                          |
 
 
 
