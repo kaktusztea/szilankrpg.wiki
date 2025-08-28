@@ -3,6 +3,25 @@
 <br />
 
 ---
+## `k20 vs k100`
+
+Ha `k20` támadó dobásra migrálunk:
+
+- `VÉ` csökkentés: ezt is le kéne osztani 3-mal
+  - Ideiglenes megoldás:
+    - kiskocka: `k6`
+    - nagykocka: `2k6` (jobb számít)
+- `KÉ alap: 3; TÉ alap: 7; VÉ alap: 40` ;      (k100: `KÉ:10, TÉ:20, VÉ: 120`)
+- `S` kategóriák `TÉ` levonás enyhítése: az enyhítést is osztani!!
+   - Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin
+- `HM` felvétel limit kidolgoz
+- `HM` elosztás arány limitek
+- `3 MGT ==  -1 KÉ, 1 TÉ`  (k100: `1 MGT == -1KÉ, TÉ`) 
+- Harcos elme fortély: bónuszának változnia kell
+- Páros harc fortély bónuszait igazítani
+- Támadás erőből fortély
+
+---
 ## Státuszok
 
 Ahol hosszú felsorolás van, ott esetleg egy átfogóbb, szöveges leírást. Pl. semmilyen misztikus, fizikai tevékenység.

@@ -2,8 +2,15 @@
 
 ## Csinálható
 
+- BUG: miért a pajzshasználat 3.fokánál van a VÉ bónusz a Data fülön? Ez nem a vértviselet 3.fok bónusza...?
+- BUG: Data fül: Belharc fortély hint szöveg: Lovaglásos maradt rajta
+- BUG: Mf hint: még mindig 15 KP van beírva a 6 KP helyett.
+- TYPO: S kategóriák TÉ levonása: "Há**rt**ány-1"
+- Pajzshasználat `3.fok` `VÉ` bónusza számítson bele
+- Vértviselet `3.fok` `VÉ` bónusza számítson bele
+- A `0` szinten levő fix képzettségek neve is szürke legyen
 - Íves bónusz helye jobb vagy bal oldalon
-  - V/S és S/V van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
+  - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
   - a bónusz helye most a második helyen van fixen
 - Hárítófegyverek beszámítása
 
