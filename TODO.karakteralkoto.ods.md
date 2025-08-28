@@ -6,6 +6,8 @@
 - BUG: Data fül: Belharc fortély hint szöveg: Lovaglásos maradt rajta
 - BUG: Mf hint: még mindig 15 KP van beírva a 6 KP helyett.
 - TYPO: S kategóriák TÉ levonása: "Há**rt**ány-1"
+- Távharc VÉ táblázat: fegyver CÉ is legyen itt
+- 4 slan képzettség - távolítsuk el őket
 - Pajzshasználat `3.fok` `VÉ` bónusza számítson bele
 - Vértviselet `3.fok` `VÉ` bónusza számítson bele
 - A `0` szinten levő fix képzettségek neve is szürke legyen

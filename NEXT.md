@@ -7,19 +7,59 @@
 
 Ha `k20` támadó dobásra migrálunk:
 
-- `VÉ` csökkentés: ezt is le kéne osztani 3-mal
-  - Ideiglenes megoldás:
-    - kiskocka: `k6`
-    - nagykocka: `2k6` (jobb számít)
+- Távfegyver Osztókat 1-el csökkenteni, CÉ: harmadol
 - `KÉ alap: 3; TÉ alap: 7; VÉ alap: 40` ;      (k100: `KÉ:10, TÉ:20, VÉ: 120`)
 - `S` kategóriák `TÉ` levonás enyhítése: az enyhítést is osztani!!
-   - Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin
+   - Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin (Önuralom nem kell)
 - `HM` felvétel limit kidolgoz
-- `HM` elosztás arány limitek
+- `HM` elosztás arány limitek (ne per szint )
 - `3 MGT ==  -1 KÉ, 1 TÉ`  (k100: `1 MGT == -1KÉ, TÉ`) 
 - Harcos elme fortély: bónuszának változnia kell
 - Páros harc fortély bónuszait igazítani
 - Támadás erőből fortély
+
+k20 Karakteralkotó
+- pajzs VÉ értékeket leosztani 3-mal
+
+<br />
+
+---
+## Kétkezes harcban a fegyverek KÉ szumma
+
+Dávid: Kétkezes harcban a fegyverek **KÉ** értéke ne adódjon össze
+
+<br />
+
+---
+## Páncélkesztyű
+
+
+Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
+
+<br />
+
+---
+## Globálisan legyen a HM TÉ/VÉ különbség ne szintenként?
+
+szint/2 legyen a max engedélyezett különbség.
+
+<br />
+
+---
+## Harci Akrobatika nem éri meg
+
+Dávid: Harci Akrobatika most nem éri meg. Legyen vagy ne legyen?
+
+Jobban megéri a kimaxolt HM-et felvenni.
+
+<br />
+
+---
+## Tájtípus is kiterjesztheti a Lexikumot
+
+Doksiba ÉS Karakteralkotóba is
+
+<br />
 
 ---
 ## Státuszok
