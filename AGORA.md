@@ -12,8 +12,8 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 - [Visszafogott taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#visszafogott-taktika-) ⇄
 - [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-) ⇄
 
-🟢Bálint: nincs egyértelmű véleményem. Mindazonáltal ez egy nagyon fontos részlet, hiszen ha tudod, hogy ki támad előtted, akkor lehet h más taktikához nyúlsz.
-🟣Freevo: nekem sincs határozott véleményem, de lehet, hogy néhány további játékalkalom után kialakulna. Perpill nem tudom megmondani, mekkora frusztrációt okozna az, ha a KÉ dobás után kiderülne, hogy rossz taktikát választottam. Eddig főleg olyan harcaink voltak, ahol egy ellenfél ellen harcoltunk egyszerre, amiben ennek nem volt jelentősége, de ha sok ellenfél ellen harcolunk, akik maguk is különböző taktikákat használnak, és nem mobként működnek, akkor lehet jelentősége. Szóval ezt sztem ki kéne tesztelni néhány nagyobb kombatban.
+- 🟢Bálint: nincs egyértelmű véleményem. Mindazonáltal ez egy nagyon fontos részlet, hiszen ha tudod, hogy ki támad előtted, akkor lehet h más taktikához nyúlsz.
+- 🟣Freevo: nekem sincs határozott véleményem, de lehet, hogy néhány további játékalkalom után kialakulna. Perpill nem tudom megmondani, mekkora frusztrációt okozna az, ha a KÉ dobás után kiderülne, hogy rossz taktikát választottam. Eddig főleg olyan harcaink voltak, ahol egy ellenfél ellen harcoltunk egyszerre, amiben ennek nem volt jelentősége, de ha sok ellenfél ellen harcolunk, akik maguk is különböző taktikákat használnak, és nem mobként működnek, akkor lehet jelentősége. Szóval ezt sztem ki kéne tesztelni néhány nagyobb kombatban.
 
 <br />
 
@@ -23,8 +23,8 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 - [Képzettségpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#sikerkudarc-m%C3%A9rt%C3%A9ke) `+/-6` (**már bevezetve**)
 - [Tulajdonságpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_02_tulajdonsagproba.md) `+/-2` lenne a különbség
 
-🟢Bálint: én megtartanám ezt kizárólag a képzettségpróbákra. A Tulajdonságpróba maradjon a “megvan” / “nincs meg”. 
-🟣Freevo: erről sincs határozott véleményem, de inkább egyetértek veled, Bálint. Amúgy nem akarjuk jobban definiálni, mit értünk kiemelten nagy hiba és kiemelten jól sikerült próba alatt? Úgy értem, hogy kell-e, tudjuk-e játékmechanikailag konkretizálni a hatást, vagy csak annyit mondunk, hogy "majd a KM kitalál valamit"?
+- 🟢Bálint: én megtartanám ezt kizárólag a képzettségpróbákra. A Tulajdonságpróba maradjon a “megvan” / “nincs meg”. 
+- 🟣Freevo: erről sincs határozott véleményem, de inkább egyetértek veled, Bálint. Amúgy nem akarjuk jobban definiálni, mit értünk kiemelten nagy hiba és kiemelten jól sikerült próba alatt? Úgy értem, hogy kell-e, tudjuk-e játékmechanikailag konkretizálni a hatást, vagy csak annyit mondunk, hogy "majd a KM kitalál valamit"?
 
 
 <br />
