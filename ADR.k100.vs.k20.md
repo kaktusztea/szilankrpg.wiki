@@ -150,6 +150,7 @@ k100 eset: `HM / 10 ↑`
 |    2    |    0.5     |    6    |   0    |  0  |  0  |
 |    3    |     1      |    9    |   0    |  0  |  0  |
 
+
 ### 13. Másfélkezes fegyverek 1 kézzel forgatva
 
 **k20** eset
@@ -160,7 +161,10 @@ k100 eset: `HM / 10 ↑`
 | TÉ levonás |   `-2`   |
 | VÉ levonás |   `-2`   |
 |   Átütés   |   `0`    |
-| Erőbónusz  |   `-1`   |
+| Erőbónusz  |   `-3`   |
+
+Átütés, Erőbónusz marad!! Az Sebzésdobás, ami nem módosult.
+
 
 ### 14. Egészség kategóriák alap TÉ-levonásai
 
@@ -197,7 +201,7 @@ k100 eset: `HM / 10 ↑`
 (k100 eset: `+3 KÉ / fok`)
 
 
-### 17. Harci akrobatika
+### 17. Harci akrobatika fortély
 
 **k20** eset:
 - `1.fok`: szintek 1/6 (⭕?) beszámít plusz `TÉ/VÉ` értékbe  (ideiglenesen most ennyi jár `k20` esetén)
@@ -207,9 +211,18 @@ k100 eset: `HM / 10 ↑`
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
 - `2.fok`: szint 1:1 plusz `TÉ/VÉ`
 
+### 18. Támadás erőből fortély
+
+```
+-1TÉ == +1 SP
+
+fortély fokok:
+1.fok: max 3
+2.fok: max 6 pakolható át
+```
 
 ---
-### 18. Távharc (Célzó dobás: `k20`)
+### 20. Távharc (Célzó dobás: `k20`)
 
 - `CÉ alap: -10`   (`30` volt)
 - Fegyver osztó `1`-el odébbmegy:
