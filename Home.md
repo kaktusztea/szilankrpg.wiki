@@ -223,6 +223,7 @@
 - [TODO: Távharc](TODO.tavharc)
 - [TODO: Fegyverek, pajzsok](TODO.fegyverek.pajzsok)
 - [TODO: Vértek, Páncélok](TODO.vertek.pancelok)
+- [temp.fegyver.tablazat.k20](temp.fegyver.tablazat.k20.md)
 
 Ideiglenesen itt tartjuk ezeket, míg bele nem kezdünk a témájukba:
 - [Mágia](TODO.magia)

@@ -32,6 +32,10 @@ A jelenlegi megoldás.
 
 `k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, szóval felértékelődnek tudások.
 
+### 0. `VÉ` alap
+
+`120 → 40`
+
 ### 1. `HM/CM`
 
 - **k20** eset:  `6 KP`
