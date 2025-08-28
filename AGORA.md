@@ -1,6 +1,21 @@
 # Agóra
 
 ---
+## k100 vs k20 Támadó dobás
+
+[ADR: Támadódobás k100 vs k20](ADR.k100.vs.k20.md)
+
+<br />
+
+
+---
+## KÉ érték
+
+Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással és a "Gyors kezdeményezés" fortéllyal is jobban lehet skálázni.
+
+<br />
+
+---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
 KÉ **előtt**, vagy **után** kell megmondani, hogy milyen taktikát használunk? Jelenleg KÉ előtt.

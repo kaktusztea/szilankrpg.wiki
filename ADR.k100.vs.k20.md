@@ -2,7 +2,7 @@
 
 **2025-08-28**
 
-{Két-három mondatban bemutatni a problémát. Kérdések formájában is lehet.}
+Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 
 ---
 ## Megoldási modellek
@@ -22,7 +22,7 @@ A jelenlegi megoldás.
 
 ### 🌀Előny-hátrány
 
-- Jó, mertnagyobb felbontást ad 
+- Jó, mert nagyobb felbontást ad 
 - Rossz, mert túl nagy a randomitás talán
 
 <br />
@@ -30,11 +30,15 @@ A jelenlegi megoldás.
 ---
 ## ⚜️`MODELL-B`: `k20` támadó dobás
 
-`k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, szóval felértékelődnek tudások.
+`k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, szóval felértékelődnek biztos tudások kb. 20%-kal.
 
-### 0. `VÉ` alap
+### 0. `KÉ,TÉ,VÉ` alap
 
-`120 → 40`
+```
+KÉ: 10 → 3
+TÉ: 20 → 7
+VÉ: 120 → 40
+```
 
 ### 1. `HM/CM`
 
