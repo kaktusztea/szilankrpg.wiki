@@ -13,6 +13,7 @@
 - `HM` felvétel limit kidolgoz
 - `HM` elosztás arány limitek (ne per szint )
 - `3 MGT ==  -1 KÉ, 1 TÉ`  (k100: `1 MGT == -1KÉ, TÉ`) 
+- Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?)
 - Távfegyver Osztókat 1-el csökkenteni, Fegyver CÉ harmadolás
 - Harcos elme fortély: bónuszának változnia kell
 - Páros harc fortély bónuszait igazítani
