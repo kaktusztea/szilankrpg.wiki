@@ -7,7 +7,6 @@
 
 Új branch: k20: ebben `k20` támadó dobásra migrálunk
 
-- 
 - `KÉ alap: 3; TÉ alap: 7; VÉ alap: 40` ;      (k100: `KÉ:10, TÉ:20, VÉ: 120`)
 - `S` kategóriák `TÉ` levonás enyhítése: az enyhítést is osztani!!
    - Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin (Önuralom nem kell)
