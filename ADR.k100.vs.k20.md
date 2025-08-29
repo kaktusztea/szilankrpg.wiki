@@ -23,59 +23,63 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 <br />
 
 ---
-## ⚜️`MODELL-20`: `k20` támadó dobás
+## ⚜️`MODELL-20`: `k20` támadó dobás 
 
 `k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, inkább `3`, vagy `4`-gyel osztunk - szóval felértékelődnek biztos tudások kb. 20%-kal.
 
-### ⚜️ VÉ csökkentés (nem talált eset)
+### ⚜️ VÉ csökkentés (nem talált eset) ✅
 
-**k100 eset - A** (`k20`)
+**k100 eset - A** (`k20`) ✅
 - pengehátrány: `+1`
 - pengeelőny, vagy azonos: `+2`
 - 2 pengés pengeelőny: `+3`
 - `k20` dobás tizes értéke (`0;1;2`) hozzáadósik
 
-**k100 eset - B** (`k20`):
+**k100 eset - B** (`k20`) ❌
 - kiskocka: `k6`
 - nagykocka: `2k6` (jobb számít)
 
-**k100 eset - C** (ez mégnincs leosztva semmivel!)
+**k100 eset - C** (ez mégnincs leosztva semmivel!) ❌
 - kiskocka: `k6`
 - nagykocka: `k10`
 - `2 penge előny: 2x k10`  és a nagyobb számít
 
 
-### 1. `KÉ,TÉ,VÉ` alap
+### 1. `KÉ,TÉ,VÉ` alap ✅
 
 ```
 KÉ: 10 → 3
 TÉ: 20 → 7
-VÉ: 120 → 40
+VÉ: 120 → 24  (40??)
 ```
 
 ### 2. `HM/CM`
 
-- **k20** eset:  `6 KP` (k100 eset: `2 KP`)
-- HM TÉ/VÉ különbség
+- **k20** eset:  `6 KP` (k100 eset: `2 KP`) ✅
+- HM TÉ/VÉ különbség ⭕TODO
     - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? szint/2 legyen a max engedélyezett különbség.
     - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
-- Max felvehető `HM/Szint == SUM(Harci fortély fokok) + SUM(5db Harcmodor szint)`  (3-as osztás megszűnt)
-- Max felvehető CM/Szint: 1 vagy 2?  (most 4)
+- Max felvehető `HM/Szint == SUM(Harci fortély fokok) + SUM(5db Harcmodor szint)`  (3-as osztás megszűnt) ⭕TODO
+- Max felvehető CM/Szint: 1 vagy 2?  (most 4) ⭕TODO
 
-### 3. Manőver Alap
+### 3. Manőver Alap ✅
 
 **k20** eset: `HM / 3 ↑`
 
 k100 eset: `HM / 10 ↑`
 
-### 4. támadás `TÉ` levonás
+### 4. támadás `TÉ` levonás ✅
 
 - **k20** eset:  `TÉ:-4`
 - (k100 eset: `TÉ:-20`)
 
-### 5. SP - VÉ csökkentése
+### 4b. Többszörös találat ✅
 
-**k20** eset:   `VÉ-10, VÉ-20`
+`+20` helyett `+4`-enként?
+
+### 5. SP - VÉ csökkentése ✅
+
+**k20** eset:   `VÉ-3, VÉ-6`
 
 | 🟢 **SP** | **ÉP Sebzés** | **VÉ csökkentés** | **ÉP diff** |
 | :-------: | :-----------: | :---------------: | :---------: |
@@ -91,50 +95,51 @@ k100 eset: `HM / 10 ↑`
 |  `41-45`  |    `29 ÉP`    |      `-6 VÉ`      |    `+5`     |
 |  `46-50`  |    `35 ÉP`    |      `-6 VÉ`      |    `+6`     |
 
-(k100 eset: `VÉ-3, VÉ-6`)
+(k20 durvábban sebző eset: `VÉ-4, VÉ-6`)
 
-| **SP**  | **ÉP Sebzés** | **VÉ csökkentés** | **ÉP diff** |
-| :-----: | :-----------: | :---------------: | :---------: |
-|   `0`   |    `0 ÉP`     |      `-4 VÉ`      |             |
-|  `1-5`  |    `1 ÉP`     |      `-4 VÉ`      |    `+1`     |
-| `6-10`  |    `3 ÉP`     |      `-4 VÉ`      |    `+2`     |
-| `11-15` |    `6 ÉP`     |      `-6 VÉ`      |    `+3`     |
-| `16-20` |    `10 ÉP`    |      `-6 VÉ`      |    `+4`     |
-| `21-25` |    `15 ÉP`    |      `-6 VÉ`      |    `+5`     |
-| `26-30` |    `21 ÉP`    |      `-6 VÉ`      |    `+6`     |
-| `31-35` |    `28 ÉP`    |      `-6 VÉ`      |    `+7`     |
-| `36-40` |    `36 ÉP`    |      `-6 VÉ`      |    `+8`     |
-| `41-45` |    `45 ÉP`    |      `-6 VÉ`      |    `+9`     |
-| `46-50` |    `55 ÉP`    |      `-6 VÉ`      |    `+10`    |
+| ❌ **SP** | **ÉP Sebzés** | **VÉ csökkentés** | **ÉP diff** |
+| :------: | :-----------: | :---------------: | :---------: |
+|   `0`    |    `0 ÉP`     |      `-4 VÉ`      |             |
+|  `1-5`   |    `1 ÉP`     |      `-4 VÉ`      |    `+1`     |
+|  `6-10`  |    `3 ÉP`     |      `-4 VÉ`      |    `+2`     |
+| `11-15`  |    `6 ÉP`     |      `-6 VÉ`      |    `+3`     |
+| `16-20`  |    `10 ÉP`    |      `-6 VÉ`      |    `+4`     |
+| `21-25`  |    `15 ÉP`    |      `-6 VÉ`      |    `+5`     |
+| `26-30`  |    `21 ÉP`    |      `-6 VÉ`      |    `+6`     |
+| `31-35`  |    `28 ÉP`    |      `-6 VÉ`      |    `+7`     |
+| `36-40`  |    `36 ÉP`    |      `-6 VÉ`      |    `+8`     |
+| `41-45`  |    `45 ÉP`    |      `-6 VÉ`      |    `+9`     |
+| `46-50`  |    `55 ÉP`    |      `-6 VÉ`      |    `+10`    |
 
-### 5.b. `S` kategóriák `TÉ` levonás enyhítése
+### 5.b. `S` kategóriák `TÉ` levonás enyhítése ✅
 
+`3; 6; 9`
 - Az enyhítést is osztani!!
 - Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin (Önuralom már nem kell)
 
-### 6. Mesterfegyver fok bónuszai
+### 6. Mesterfegyver fok bónuszai ✅
 
 - **k20** eset: `KÉ/TÉ/VÉ: +1 / fok`
 - (k100 eset: `+1; +3; +3`)
 
-### 7. Fegyverek harcértékei
+### 7. Fegyverek harcértékei ⭕
 
 - **k20** eset: fél pengénként `KÉ:1, TÉ: 1, VÉ: 1`
   - harcérték konverziónál felfelé kerekítsünk ↑  (perp)
 - (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
 
-### 8 Harcmodor szintek bónuszai
+### 8 Harcmodor szintek bónuszai ✅
 
 - **k20** eset: `KÉ: 1/2 szint; TÉ:+1; VÉ:+1; CÉ:+1`
 → itt is 3-as osztás
 - (k100 eset: `KÉ:+1; TÉ:+3; VÉ:+3; CÉ:+3`)
 
-### 9. Manőver Végrehajtás TÉ dobás
+### 9. Manőver Végrehajtás TÉ dobás ✅
 
 - **k20** eset: `TÉ:+4`
 - (k100 eset: `TÉ:+20`)
 
-### 10. Pajzshasználat TÉ bünti
+### 10. Pajzshasználat TÉ bünti ✅
 
  **k20** eset:
  
@@ -146,15 +151,17 @@ k100 eset: `HM / 10 ↑`
 | Nagy pajzs    |   `-9`    |   `-6`    |   `-3`    |    `0`    |
 
 `VÉ bónusz `3.fokon`: +1`
+- ⭕ vagy 2 legyen? Túl szigorú az `1`?
+- ⭕TODO: Karakterlakotó⭕
 
-### 11. Vértviselet 3.fok `VÉ` bónusz
+### 11. Vértviselet 3.fok `VÉ` bónusz ✅
 
 ⭕TODO: Karakterlakotó⭕
 
-- **k20** eset: `VÉ bónusz: +2`
+- **k20** eset: `VÉ bónusz: +1; +3`
 - (k100 eset: VÉ bónusz: +5)
 
-### 12. Lovasharc fortély Alapeset büntetései / Bónuszok
+### 12. Lovasharc fortély Alapeset büntetései / Bónuszok ⭕
 
 **k20** eset
 
@@ -168,7 +175,7 @@ k100 eset: `HM / 10 ↑`
 |    3    |     1      |    9    |   0    |  0  |  0  |
 
 
-### 13. Másfélkezes fegyverek 1 kézzel forgatva
+### 13. Másfélkezes fegyverek 1 kézzel forgatva ✅
 
 **k20** eset
 
@@ -180,10 +187,17 @@ k100 eset: `HM / 10 ↑`
 |   Átütés   |   `0`    |
 | Erőbónusz  |   `-3`   |
 
-Átütés, Erőbónusz marad!! Az Sebzésdobás, ami nem módosult.
+⭕TODO: átmozgassuk?
+- innen: 068_03_kardvivo_fegyverek
+- ide: 068_01_fegyverek_altalanos_szabalyai
 
 
-### 14. Egészség kategóriák alap TÉ-levonásai
+
+### 13b. Fegyverek minősége (Ideája) ⭕
+
+068_01_fegyverek_altalanos_szabalyai
+
+### 14. Egészség kategóriák alap TÉ-levonásai ✅
 
 **k20** eset
 
@@ -193,7 +207,7 @@ k100 eset: `HM / 10 ↑`
 
 (k100: `0; -10; -20; -30`)
 
-### 15. Belharc fortély
+### 15. Belharc fortély ✅
 
 **k20** eset
 
@@ -211,14 +225,14 @@ k100 eset: `HM / 10 ↑`
 |   2    |  4  |  4  |
 |   4    |  8  |  8  |
 
-### 16. Gyors kezdeményezés fortély
+### 16. Gyors kezdeményezés fortély ✅
 
-**k20** eset: `+1 KÉ / fok`
+**k20** eset: `+1 KÉ / fok` ⭕k20: KÉ átalakítás után lehet, hogy megszűnik
 
 (k100 eset: `+3 KÉ / fok`)
 
 
-### 17. Harci akrobatika fortély
+### 17. Harci akrobatika fortély ⭕
 
 **k20** eset:
 - `1.fok`: szintek 1/6 (⭕?) beszámít plusz `TÉ/VÉ` értékbe  (ideiglenesen most ennyi jár `k20` esetén)
@@ -228,10 +242,10 @@ k100 eset: `HM / 10 ↑`
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
 - `2.fok`: szint 1:1 plusz `TÉ/VÉ`
 
-### 18. Támadás erőből fortély
+### 18. Támadás erőből fortély ✅
 
 ```
--1TÉ == +1 SP
+-1 TÉ == +1 SP
 
 fortély fokok:
 1.fok: max 3
@@ -239,7 +253,7 @@ fortély fokok:
 ```
 
 ---
-### 20. Távharc (Célzó dobás: `k20`)
+### 19. Távharc (Célzó dobás: `k20`) ⭕
 
 Összehasonlító teszt
 
@@ -250,7 +264,6 @@ fortély fokok:
   - nyíl: `2`
   - nyílpuska: `3`
 - Szorzó: mozdulatlan ember méret: `1x`
-
 
 | **Szorzó mozgás**                      | k20   |
 | -------------------------------------- | ----- |
@@ -302,8 +315,7 @@ fortély fokok:
 ⭕TODO
 
 ---
----
-## Harci taktikák
+### 20. Harci taktikák ✅
 
 | **Taktika név**                                                       | **Hatás**                                                                                                                                                                                                                                                                                                                                                         |
 | :-------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -320,15 +332,6 @@ fortély fokok:
 | [Öngyilkos roham taktika](#%C3%B6ngyilkos-roham-taktika)              | • `TÉ:+5`,`VÉ:-10` (első oda-visszacsapáskor)<br/>• `VÉ` csökkentés: (Nagykocka + 1) első oda-visszacsapásnál, Sebzéshez: `+7 SP` (oda-vissza)<br/>• `TÉ` büntetések (sérülésből) nem érvényesek<br/>• Max `1x` használható egy küzdelemben                                                                                                                       |
 | [Támadás erőből taktika](#t%C3%A1mad%C3%A1s-er%C5%91b%C5%91l-taktika) | Erre a [Támadás erőből](fortelyok.harci/tamadas_erobol.md) fortélyt használhatod (lásd a leírását).                                                                                                                                                                                                                                                               |
 | [Érintő taktika](#%C3%A9rint%C5%91-taktika-) ⇄                        | `TÉ:+2`                                                                                                                                                                                                                                                                                                                                                           |
-
----
-### 🌀Előny-hátrány
-
-- Jó, mert {érv-1}
-- Jó, mert {érv-2}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
 
 <br />
 

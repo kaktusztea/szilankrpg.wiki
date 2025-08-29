@@ -31,6 +31,7 @@ k20 Karakteralkotó
 
 - 1 db KÉ értéke lesz mindenkinek
 - megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értéke ne adódjon össze - ezt is megoldja)
+- Bálint: Harcmodor KÉ értékek legyenek esetleg?
 
 Megoldani
 - Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással és a "Gyors kezdeményezés" fortéllyal is jobban lehet skálázni.
