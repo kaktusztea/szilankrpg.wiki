@@ -16,19 +16,6 @@ Márk: legyen ugyanaz.
 
 <br />
 
----
-## KÉ számítása, Kezdeményező dobás
-
-- Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással és a "Gyors kezdeményezés" fortéllyal is jobban lehet skálázni.
-- Esetleg költhessünk rá HM-t. Megszűnne a Gyors Kezdeményezés.
-- Márk: 1 db KÉ értéke legyen mindenkinek, ne legyen fegyver KÉ se. Megvizsgálni, mit tenne
-
-
-Esetleg többet is lehessen egymás után támadni?
-- `-5` vagy `-10`-zel??
-- Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
-
-<br />
 
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
