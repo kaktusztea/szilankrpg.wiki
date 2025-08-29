@@ -7,28 +7,23 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 ---
 ## Megoldási modellek
 
-- ✅{első modell}
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
-- ❌{második modell}
+- ✅ `k20` modell
+  - Ezt választottuk
+    - mert kevesebb számolás
+    - némileg hangsúlyosabb lesz a biztos tudás
+- Jó, mert
+    - visszaskálázhatóak a harcértékek és bónuszok szerencsére
+  - Rossz, mert: egyes fortélyoknál problémás a visszaskálázás - szükebb skálázás tartomány (de megoldható)
+- ❌`k100` modell
+    - Jó, mert nagyobb a skálázás tartomány
+    - Rossz, mert
+        - túl nagy randomitás
+        - több számolás
 
 <br />
 
 ---
-## ⚜️`MODELL-A`: `k100` támadó dobás
-
-A jelenlegi megoldás.
-
-### 🌀Előny-hátrány
-
-- Jó, mert nagyobb felbontást ad 
-- Rossz, mert túl nagy a randomitás talán
-
-<br />
-
----
-## ⚜️`MODELL-B`: `k20` támadó dobás
+## ⚜️`MODELL-20`: `k20` támadó dobás
 
 `k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, inkább `3`, vagy `4`-gyel osztunk - szóval felértékelődnek biztos tudások kb. 20%-kal.
 
@@ -61,8 +56,10 @@ VÉ: 120 → 40
 ### 2. `HM/CM`
 
 - **k20** eset:  `6 KP` (k100 eset: `2 KP`)
-- Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
-- Max felvehető `HM/Szint == SUM(Harci fortély fokok) + SUM(5db Harcmodor szint)`
+- HM TÉ/VÉ különbség
+    - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? szint/2 legyen a max engedélyezett különbség.
+    - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
+- Max felvehető `HM/Szint == SUM(Harci fortély fokok) + SUM(5db Harcmodor szint)`  (3-as osztás megszűnt)
 - Max felvehető CM/Szint: 1 vagy 2?  (most 4)
 
 ### 3. Manőver Alap
@@ -109,6 +106,11 @@ k100 eset: `HM / 10 ↑`
 | `36-40` |    `36 ÉP`    |      `-6 VÉ`      |    `+8`     |
 | `41-45` |    `45 ÉP`    |      `-6 VÉ`      |    `+9`     |
 | `46-50` |    `55 ÉP`    |      `-6 VÉ`      |    `+10`    |
+
+### 5.b. `S` kategóriák `TÉ` levonás enyhítése
+
+- Az enyhítést is osztani!!
+- Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin (Önuralom már nem kell)
 
 ### 6. Mesterfegyver fok bónuszai
 
@@ -327,6 +329,19 @@ fortély fokok:
 - Semleges, mert {érv-1}
 - Rossz, mert {érv-1}
 - Rossz, mert {érv-2}
+
+<br />
+
+
+---
+## ⚜️`MODELL-100`: `k100` támadó dobás
+
+A jelenlegi megoldás.
+
+### 🌀Előny-hátrány
+
+- Jó, mert nagyobb felbontást ad 
+- Rossz, mert túl nagy a randomitás talán
 
 <br />
 
