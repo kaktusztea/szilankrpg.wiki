@@ -71,18 +71,11 @@ Csekkolni a ⭕k20 jelölőket.
   - harcérték konverziónál felfelé kerekítsünk ↑  (perp)
 - (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
 
-### Lovasharc fortély Alapeset büntetései / Bónuszok ⭕
 
-**k20** eset
+### Lovasharc fortély Alapeset büntetései / Bónuszok ✅
 
-⭕TODO⭕ A Szorzóval a bónuszok nagyon kicsik lesznek ⭕
+Kész.
 
-| **Fok** | **Szorzó** | **Köv** | **KÉ** | TÉ  | VÉ  |
-|:-------:|:----------:|:-------:|:------:|:---:|:---:|
-|    0    |     0      |    0    |   -2   | -3  | -3  |
-|    1    |    0.25    |    3    |   0    |  0  |  0  |
-|    2    |    0.5     |    6    |   0    |  0  |  0  |
-|    3    |     1      |    9    |   0    |  0  |  0  |
 
 ### Másfélkezes fegyverek 1 kézzel forgatva ✅
 
@@ -134,6 +127,8 @@ Csekkolni a ⭕k20 jelölőket.
   - nyíl: `2`
   - nyílpuska: `3`
 - Szorzó: mozdulatlan ember méret: `1x`
+
+⭕k20 konverzió megtörtént, felülvizsgálni a lenti értékeket
 
 | **Szorzó mozgás**                      | k20   |
 | -------------------------------------- | ----- |
