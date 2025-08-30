@@ -7,14 +7,9 @@
 
 Új branch: k20: ebben `k20` támadó dobásra migrálunk
 
-- `HM` felvétel limit kidolgoz
-- `HM` elosztás arány limitek (ne per szint )
-- `3 MGT ==  -1 KÉ, 1 TÉ`  (k100: `1 MGT == -1KÉ, TÉ`) 
-- Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?). A mostani csak egy gyors konverzió volt (ráadásul lefelé kerekítve)
-- Távfegyver Osztókat 1-el csökkenteni, Fegyver CÉ harmadolás
+`3 MGT ==  -1 TÉ`
 
 <br />
-
 
 ---
 ## KÉ számítása, Kezdeményező dobás

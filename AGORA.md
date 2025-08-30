@@ -68,24 +68,6 @@ Ez maradjon?
 <br />
 
 ---
-## MGT hatása fizikai Tulajdonság- és Képzettségpróba dobásokra
-
-Effektív MGT büntetés hatása:
-- `0-10`: nincs bünti
-- `11-20`: `Hátrány-1` próbákra
-- `21-30`: `Hátrány-2` próbákra
-- `31-40` : nem dobhat (`Hátrány-3`)
-- `41-50` : dobás levonódik (`Hátrány-4`)
-- `51+` : nagyobb dobás levonódik (`Hátrány-5`)
-
-Vélemények:
-- 🟡Márk: Legyen ez. 
-- 🟢Bálint: Biztos? Nagyon kilóg a többiből, minden más Státusznál `Hátrány-2`-nél megállunk. Nem mennék a Hátrány skálázásnál tovább, túl bonyolult. Az én ötletem volt, de annyira nem szeretem 🙂 Vagy ugyanúgy álljunk meg `Hátrány-2`-nél, vagy valami más, egyszerű büntető mechanika kéne a páncél MGT-hez. A létező max érték amúgy `MGT: 52`. [Lásd a példát](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_07_pancel_peldak.md#p%C3%A9lda-2-legvacakabb-teljes-lemezv%C3%A9rt).
-- 🟣Freevo: Igazából a 31-40-es szinttől kezdve már akkora a bünti, hogy a gyakorlatban sztem soha senkinél sem fog előkerülni ez a szabály. Papíron sztem is kreatív ez a Hátrány-3-4-5 megoldás, de teljesen kizárt, hogy a gyakorlatba valaha is át legyen ültetve. Ha ekkora a bünti, akkor biztos, hogy inkább úgy fognak optimalizálni a játékosok, hogy ilyen hátrányuk ne adódjon. Szóval én is támogatom, hogy megálljunk Hátrány-2-nél. Esetleg azt mondhatjuk, hogy 31+-nál a karakter nem dobhat, és kész, de ezt nem kell elnevezni Hátrány-3-nak, lehet egy önmagában álló kemény szabály is. 
-
-<br />
-
----
 ## SP to ÉP táblázat egyszerűsítés
 
 - [calc ods doksi](https://github.com/kaktusztea/szilankrpg/raw/master/work/SP_EP_tablazat_modok.ods?raw=true) ahol játszom az értekekkel

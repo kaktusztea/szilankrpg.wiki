@@ -2,9 +2,6 @@
 
 ## Csinálható
 
-- Távharc VÉ táblázat: fegyver CÉ is legyen itt
-- Pajzshasználat `3.fok` `VÉ` bónusza számítson bele
-- Vértviselet `3.fokánál` lemez mellvért esetén (!) `VÉ` bónusza (`+3`) számítson bele
 - A `0` szinten levő fix képzettségek neve is szürke legyen
 - Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
@@ -18,12 +15,11 @@
   - Tudni kéne a CÉ meghatározást, Osztót.
   - Belekalkulálni: Mágikus lövedék gyorsítása
   - Belekalkulálni: Mágikus lövész
-- **Vértviselet MGT értékek (3) automatizálása** - Várakozás erre: [MGT Agóra](AGORA#mgt-%C3%A9s-a-fizikai-tulajdons%C3%A1g--%C3%A9s-k%C3%A9pzetts%C3%A9g-pr%C3%B3badob%C3%A1sok)
-  - "Vért Viselve" mező alapján harcértékek módosítása
-  - MGT Erő követelmény ellenőrzése
-  - A KÉ/TÉ levonást is számolja MGT alapján
+- Vértviselet fortély: Erő követelmény ellenőrzése
+- **MGT**
+  - "MGT full" érték automatikus számítása
+  - "Akt MGT" alapján (`3 MGT == -1 TÉ`) ("Vért Viselve" boolean mező check)
 - Új fegyver: Sárkány ököl (Slan puszta keze) - Várakozás erre: Slan Agóra
-- Slan bónusz sor Harci Akrobatika bónusz alá - Várakozás erre: Slan Agóra
 - Mágikus összhang
 
 <br />

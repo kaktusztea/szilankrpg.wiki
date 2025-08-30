@@ -28,6 +28,26 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 `k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, inkább `3`, vagy `4`-gyel osztunk - szóval felértékelődnek biztos tudások kb. 20%-kal.
 
 
+### Fegyverek harcértékei ⭕
+
+- **k20** eset: fél pengénként `KÉ:1, TÉ: 1, VÉ: 1`
+  - Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?). A mostani csak egy gyors konverzió volt (ráadásul lefelé kerekítve)
+  - Harcérték konverziónál felfelé kerekítsünk ↑ 
+- (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
+
+
+### Példaharcok ⭕
+
+Csekkolni a ⭕k20 jelölőket.
+
+
+
+### Példamanőver adaptálása ⭕
+
+[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_01_pelda_manover_lefegyverzes.md)
+
+
+
 ### Harci akrobatika fortély ⭕
 
 **k20** eset:
@@ -38,15 +58,6 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
 - `2.fok`: szint 1:1 plusz `TÉ/VÉ`
 
-
-### Példaharcok ⭕
-
-Csekkolni a ⭕k20 jelölőket.
-
-
-### Példamanőver adaptálása ⭕
-
-[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_01_pelda_manover_lefegyverzes.md)
 
 
 ### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
@@ -59,11 +70,76 @@ Csekkolni a ⭕k20 jelölőket.
 - `4.fok`: mint most
 
 
-### Fegyverek harcértékei ⭕
+### Távharc (Célzó dobás: `k20`) ⭕
 
-- **k20** eset: fél pengénként `KÉ:1, TÉ: 1, VÉ: 1`
-  - harcérték konverziónál felfelé kerekítsünk ↑  (perp)
-- (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
+Összehasonlító teszt
+
+- `CÉ alap: -10`   (`30` volt)
+- Fegyver CÉ harmadolás
+- Fegyver osztó `1`-el odébbmegy:
+  - kő: `0.5`
+  - dobótőr: `1`
+  - nyíl: `2`
+  - nyílpuska: `3`
+- Szorzó: mozdulatlan ember méret: `1x`
+
+⭕k20 konverzió megtörtént, felülvizsgálni a lenti értékeket
+
+| **Szorzó mozgás**                      | k20   |
+| -------------------------------------- | ----- |
+| Álló cél                               | 1     |
+| Harcoló csoport bárki jó találatnak    | 0     |
+| Lassú, egyenletes mozgás               | 2     |
+| Gyors, egyenletes mozgás               | 3     |
+| Sikertelenül szándékosan kitérő cél    | 3     |
+| Kiszámíthatatlan mozgás                | 5     |
+| Harcoló célpont                        | 7     |
+|                                        |       |
+| **Szorzó lövész mozgás**               |       |
+| Mozdulatlan/álló lövész                | **0** |
+| A lövész lassan egyenletesen sétál     | 1     |
+| A lövész lassan fut                    | 2     |
+| A lövész rohan                         | 3     |
+|                                        |       |
+| **Szorzó méret**                       |       |
+| Célpont fedezék mögött                 | 1     |
+| Pénzérme                               | 3     |
+| Alma                                   | 3     |
+| Fej, Dinnye, Macska                    | 2     |
+| Harcoló csoport                        | 2     |
+| Hiúz                                   | 1     |
+| Sas                                    | 1     |
+| Törpe                                  | 1     |
+| Átlagos ember/elf                      | **0** |
+| Ogre                                   | -1    |
+| Ló oldalról / 2 ember                  | -1    |
+| Lovas                                  | -2    |
+| Bölény                                 | -2    |
+| Óriás                                  | -3    |
+|                                        |       |
+| **Szorzó Észlelhetőség**               |       |
+| Jól kivehető kontúr                    | **0** |
+| Homályos kontúr                        | 1     |
+| Éppen kivehető kontúr – zajos          | 2     |
+| Éppen kivehető kontúr – csendes        | 3     |
+| Háttérrel egybeolvadó kontúr – zajos   | 3     |
+| Háttérrel egybeolvadó kontúr – csendes | 99    |
+|                                        |       |
+| **Szorzó Szél**                        |       |
+| Szélcsend                              | **0** |
+| Enyhe szél                             | 1     |
+| Erős szél                              | 2     |
+| Viharos szél                           | 3     |
+| Orkán erejű szél                       | 99    |
+
+
+### `HM/CM`
+
+- **k20** eset:  `6 KP` (k100 eset: `2 KP`) ✅
+- HM TÉ/VÉ különbség ⭕TODO
+    - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? szint/2 legyen a max engedélyezett különbség.
+    - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
+- Max felvehető CM/Szint: 1 vagy 2?  (k100: 4). Egyelőre `2`-t írtam be. ⭕TODO
 
 
 
@@ -136,79 +212,12 @@ Kész.
 | Közepes pajzs |   `-6`    |   `-3`    |     0     |    `0`    |
 | Nagy pajzs    |   `-9`    |   `-6`    |   `-3`    |    `0`    |
 
-`VÉ bónusz `3.fokon`: +1`
-- ⭕ vagy 2 legyen? Túl szigorú az `1`?
-- ⭕TODO: Karakterlakotó⭕
+`VÉ bónusz `3.fokon`: +2`
 
 ### Vértviselet 3.fok `VÉ` bónusz ✅
 
-⭕TODO: Karakterlakotó⭕
-
 - **k20** eset: `VÉ bónusz: +1; +3`
 - (k100 eset: VÉ bónusz: +5)
-
-### Távharc (Célzó dobás: `k20`) ⭕
-
-Összehasonlító teszt
-
-- `CÉ alap: -10`   (`30` volt)
-- Fegyver osztó `1`-el odébbmegy:
-  - kő: `0.5`
-  - dobótőr: `1`
-  - nyíl: `2`
-  - nyílpuska: `3`
-- Szorzó: mozdulatlan ember méret: `1x`
-
-⭕k20 konverzió megtörtént, felülvizsgálni a lenti értékeket
-
-| **Szorzó mozgás**                      | k20   |
-| -------------------------------------- | ----- |
-| Álló cél                               | 1     |
-| Harcoló csoport bárki jó találatnak    | 0     |
-| Lassú, egyenletes mozgás               | 2     |
-| Gyors, egyenletes mozgás               | 3     |
-| Sikertelenül szándékosan kitérő cél    | 3     |
-| Kiszámíthatatlan mozgás                | 5     |
-| Harcoló célpont                        | 7     |
-|                                        |       |
-| **Szorzó lövész mozgás**               |       |
-| Mozdulatlan/álló lövész                | **0** |
-| A lövész lassan egyenletesen sétál     | 1     |
-| A lövész lassan fut                    | 2     |
-| A lövész rohan                         | 3     |
-|                                        |       |
-| **Szorzó méret**                       |       |
-| Célpont fedezék mögött                 | 1     |
-| Pénzérme                               | 3     |
-| Alma                                   | 3     |
-| Fej, Dinnye, Macska                    | 2     |
-| Harcoló csoport                        | 2     |
-| Hiúz                                   | 1     |
-| Sas                                    | 1     |
-| Törpe                                  | 1     |
-| Átlagos ember/elf                      | **0** |
-| Ogre                                   | -1    |
-| Ló oldalról / 2 ember                  | -1    |
-| Lovas                                  | -2    |
-| Bölény                                 | -2    |
-| Óriás                                  | -3    |
-|                                        |       |
-| **Szorzó Észlelhetőség**               |       |
-| Jól kivehető kontúr                    | **0** |
-| Homályos kontúr                        | 1     |
-| Éppen kivehető kontúr – zajos          | 2     |
-| Éppen kivehető kontúr – csendes        | 3     |
-| Háttérrel egybeolvadó kontúr – zajos   | 3     |
-| Háttérrel egybeolvadó kontúr – csendes | 99    |
-|                                        |       |
-| **Szorzó Szél**                        |       |
-| Szélcsend                              | **0** |
-| Enyhe szél                             | 1     |
-| Erős szél                              | 2     |
-| Viharos szél                           | 3     |
-| Orkán erejű szél                       | 99    |
-
-⭕TODO
 
 
 ### `KÉ,TÉ,VÉ` alap ✅
@@ -219,14 +228,6 @@ TÉ: 20 → 7
 VÉ: 120 → 24  (40??)
 ```
 
-### `HM/CM`
-
-- **k20** eset:  `6 KP` (k100 eset: `2 KP`) ✅
-- HM TÉ/VÉ különbség ⭕TODO
-    - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? szint/2 legyen a max engedélyezett különbség.
-    - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
-- Max felvehető `HM/Szint == SUM(Harci fortély fokok) + SUM(5db Harcmodor szint)`  (3-as osztás megszűnt) ⭕TODO
-- Max felvehető CM/Szint: 1 vagy 2?  (most 4) ⭕TODO
 
 ### Manőver Alap ✅
 
@@ -360,8 +361,3 @@ A jelenlegi megoldás.
 
 - Jó, mert nagyobb felbontást ad 
 - Rossz, mert túl nagy a randomitás talán
-
-<br />
-
----
-## Megjegyzések
