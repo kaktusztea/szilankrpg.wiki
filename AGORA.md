@@ -10,12 +10,31 @@
 
 <br />
 
+
+---
+## KÉ számítása, Kezdeményező dobás
+
+- `1` db `KÉ` értéke lesz mindenkinek
+- megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értéke ne adódjon össze - ezt is megoldja)
+- 🟢 Bálint: Harcmodor KÉ értékek legyenek esetleg?
+
+Megoldani
+- Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással és a "Gyors kezdeményezés" fortéllyal is jobban lehet skálázni.
+- Esetleg költhessünk rá HM-t. Megszűnne a Gyors Kezdeményezés.
+
+Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad:
+- `-5` vagy `-10`-zel is magasabb a KÉ értékem, mint az ellenfélé
+- Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
+
+<br />
+
+
 ---
 ## SP dobás
 
 Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
 
-Márk: legyen ugyanaz.
+🟡Márk: legyen ugyanaz.
 
 <br />
 

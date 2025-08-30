@@ -3,28 +3,9 @@
 <br />
 
 ---
-## `k20 vs k100` konverzió TODO
+## [`k20 vs k100` konverzió TODO](ADR.k100.vs.k20)
 
-Új branch: k20: ebben `k20` támadó dobásra migrálunk
-
-`3 MGT ==  -1 TÉ`
-
-<br />
-
----
-## KÉ számítása, Kezdeményező dobás
-
-- 1 db KÉ értéke lesz mindenkinek
-- megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értéke ne adódjon össze - ezt is megoldja)
-- Bálint: Harcmodor KÉ értékek legyenek esetleg?
-
-Megoldani
-- Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással és a "Gyors kezdeményezés" fortéllyal is jobban lehet skálázni.
-- Esetleg költhessünk rá HM-t. Megszűnne a Gyors Kezdeményezés.
-
-Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad:
-- `-5` vagy `-10`-zel is magasabb a KÉ értékem, mint az ellenfélé
-- Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
+Új branch: k20
 
 <br />
 
@@ -37,9 +18,9 @@ Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
 <br />
 
 ---
-## HM TÉ/VÉ különbség
+## [HM TÉ/VÉ különbség](https://github.com/kaktusztea/szilankrpg/wiki/ADR.k100.vs.k20#hmcm)
 
-szint/2 legyen a max engedélyezett különbség. Lásd #2 HM/CM.
+szint/2 legyen a max engedélyezett különbség.
 
 <br />
 
