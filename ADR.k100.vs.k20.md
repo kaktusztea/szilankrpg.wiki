@@ -27,28 +27,6 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 
 `k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, inkább `3`, vagy `4`-gyel osztunk - szóval felértékelődnek biztos tudások kb. 20%-kal.
 
-### ⚜️ VÉ csökkentés (nem talált eset) ✅
-
-**k100 eset - A** (`k20`) ✅
-- pengehátrány: `+1`
-- pengeelőny, vagy azonos: `+2`
-- 2 pengés pengeelőny: `+3`
-- `k20` dobás tizes értéke (`0;1;2`) hozzáadósik
-
-**k100 eset - B** (`k20`) ❌
-- kiskocka: `k6`
-- nagykocka: `2k6` (jobb számít)
-
-**k100 eset - C** (ez mégnincs leosztva semmivel!) ❌
-- kiskocka: `k6`
-- nagykocka: `k10`
-- `2 penge előny: 2x k10`  és a nagyobb számít
-
-
-### Fegyverek minősége (Ideája) ⭕
-
-068_01_fegyverek_altalanos_szabalyai
-
 
 ### Harci akrobatika fortély ⭕
 
@@ -60,9 +38,25 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
 - `2.fok`: szint 1:1 plusz `TÉ/VÉ`
 
+
 ### Példaharcok ⭕
 
 Csekkolni a ⭕k20 jelölőket.
+
+
+### Példamanőver adaptálása ⭕
+
+[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_01_pelda_manover_lefegyverzes.md)
+
+
+### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
+
+Újradolgozni `k20`-hoz. Javaslat:
+
+- `1.fok`: páratlan ellenfél TÉ esetén: `1 VÉ csökk` mérséklése
+- `2.fok`: `1 VÉ csökk` mérséklése
+- `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
+- `4.fok`: mint most
 
 
 ### Fegyverek harcértékei ⭕
@@ -70,6 +64,48 @@ Csekkolni a ⭕k20 jelölőket.
 - **k20** eset: fél pengénként `KÉ:1, TÉ: 1, VÉ: 1`
   - harcérték konverziónál felfelé kerekítsünk ↑  (perp)
 - (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
+
+
+
+### Fegyverek minősége (Ideája) ✅
+
+[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/068_01_fegyverek_altalanos_szabalyai.md#fegyverek-min%C5%91s%C3%A9ge-ide%C3%A1ja)
+
+
+### Fájdalomtűrés mérsékli az `S` kategóriák TÉ büntetését ✅
+
+[Sebesülés fejezet](https://github.com/kaktusztea/szilankrpg/blob/k20/md/061_03_sebesules.md)
+
+[Fájdalomtűrés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.altalanos/fajdalomtures.md) képzettség: 4. szintjétőpl kezdve `1:1` csökkenti a `TÉ` büntetéseket
+
+
+
+### VÉ csökkentés (nem talált eset) ✅
+
+**k100 eset - A** (`k20`) ✅
+- pengehátrány: `+1`
+- pengeelőny, vagy azonos: `+2`
+- 2 pengés pengeelőny: `+3`
+- `k20` dobás tizes értéke (`0;1;2`) hozzáadósik
+
+
+**k100 eset - B** (`k20`) ❌
+- kiskocka: `k6`
+- nagykocka: `2k6` (jobb számít)
+
+**k100 eset - C** (ez mégnincs leosztva semmivel!) ❌
+- kiskocka: `k6`
+- nagykocka: `k10`
+- `2 penge előny: 2x k10`  és a nagyobb számít
+- 
+### [Páros harc](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/paros_harc.md) fortély ✅
+
+Átdolgozni.
+
+
+### Pajzs fegyverek harcértékei ✅
+
+[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/068_09_pajzs_fegyverek.md)
 
 
 ### Lovasharc fortély Alapeset büntetései / Bónuszok ✅
@@ -88,11 +124,6 @@ Kész.
 | VÉ levonás |   `-2`   |
 |   Átütés   |   `0`    |
 | Erőbónusz  |   `-3`   |
-
-⭕TODO: átmozgassuk?
-- innen: 068_03_kardvivo_fegyverek
-- ide: 068_01_fegyverek_altalanos_szabalyai
-
 
 ### Pajzshasználat TÉ bünti ✅
 

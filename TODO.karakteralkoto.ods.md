@@ -4,7 +4,7 @@
 
 - Távharc VÉ táblázat: fegyver CÉ is legyen itt
 - Pajzshasználat `3.fok` `VÉ` bónusza számítson bele
-- Vértviselet `3.fok` `VÉ` bónusza számítson bele
+- Vértviselet `3.fokánál` lemez mellvért esetén (!) `VÉ` bónusza (`+3`) számítson bele
 - A `0` szinten levő fix képzettségek neve is szürke legyen
 - Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.

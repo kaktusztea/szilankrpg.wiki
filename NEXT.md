@@ -3,25 +3,15 @@
 <br />
 
 ---
-## `k20 vs k100`
+## `k20 vs k100` konverzió TODO
 
 Új branch: k20: ebben `k20` támadó dobásra migrálunk
 
-TODO
-- `KÉ alap: 3; TÉ alap: 7; VÉ alap: 40` ;      (k100: `KÉ:10, TÉ:20, VÉ: 120`)
-- `S` kategóriák `TÉ` levonás enyhítése: az enyhítést is osztani!!
-   - Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin (Önuralom nem kell)
 - `HM` felvétel limit kidolgoz
 - `HM` elosztás arány limitek (ne per szint )
 - `3 MGT ==  -1 KÉ, 1 TÉ`  (k100: `1 MGT == -1KÉ, TÉ`) 
-- Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?)
+- Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?). A mostani csak egy gyors konverzió volt (ráadásul lefelé kerekítve)
 - Távfegyver Osztókat 1-el csökkenteni, Fegyver CÉ harmadolás
-- Harcos elme fortély: bónuszának változnia kell
-- Páros harc fortély bónuszait igazítani
-- Támadás erőből fortély adaptálása
-
-k20 Karakteralkotó
-- pajzs VÉ értékeket leosztani 3-mal
 
 <br />
 
