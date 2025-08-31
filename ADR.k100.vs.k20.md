@@ -180,7 +180,9 @@ Adaptálni
 ---
 ### Gyors kezdeményezés fortély ✅
 
-**k20** eset: `+1 KÉ / fok` ⭕k20: KÉ átalakítás után lehet, hogy megszűnik
+⭕k20: KÉ átalakítás után lehet, hogy megszűnik
+
+**k20** eset: `+1 KÉ / fok` ✅
 
 (k100 eset: `+3 KÉ / fok`)
 
@@ -223,11 +225,11 @@ Adaptálni
 - `k20` dobás tizes értéke (`0;1;2`) hozzáadósik
 
 
-**k100 eset - B** (`k20`) ❌
+**k100 eset - B** (`k20`)   (nem ez lett)
 - kiskocka: `k6`
 - nagykocka: `2k6` (jobb számít)
 
-**k100 eset - C** (ez mégnincs leosztva semmivel!) ❌
+**k100 eset - C** (ez mégnincs leosztva semmivel!)    (nem ez lett)
 - kiskocka: `k6`
 - nagykocka: `k10`
 - `2 penge előny: 2x k10`  és a nagyobb számít
