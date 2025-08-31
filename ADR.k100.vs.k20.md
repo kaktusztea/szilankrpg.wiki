@@ -25,29 +25,36 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 ---
 ## ⚜️`MODELL-20`: `k20` támadó dobás 
 
-`k100 → k20`: ez ugye `5`-tel való osztás, de nem mindenhol tudunk ennyivel osztani, inkább `3`, vagy `4`-gyel osztunk - szóval felértékelődnek biztos tudások kb. 20%-kal.
+`k100 → k20`: ez ugye `5`-tel való osztás lenne, de hangsúlyosabbá tesszük a biztos tudást és azok értékeit `3`-mal, vagy `4`-gyel osztjuk.
 
+Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 
-### Fegyverek harcértékei ⭕
+<br />
 
-- **k20** eset: fél pengénként `KÉ:1, TÉ: 1, VÉ: 1`
-  - Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?). A mostani csak egy gyors konverzió volt (ráadásul lefelé kerekítve)
-  - Harcérték konverziónál felfelé kerekítsünk ↑ 
-- (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
-
-
+---
 ### Példaharcok ⭕
 
-Csekkolni a ⭕k20 jelölőket.
+- [Példaharc](https://github.com/kaktusztea/szilankrpg/blob/k20/md/064_03_peldaharc.md)
+- [Távharc példák](https://github.com/kaktusztea/szilankrpg/blob/k20/md/075_tavharc_peldak.md)
 
+<br />
 
+---
+### Példamanőverek adaptálása ⭕
 
-### Példamanőver adaptálása ⭕
+- [Lábsöprés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_02_pelda_manover_lapsopres.md)
+- [Lefegyverzés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_01_pelda_manover_lefegyverzes.md)
 
-[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_01_pelda_manover_lefegyverzes.md)
+<br />
 
+---
+### [Harci alakzat taktikái](https://github.com/kaktusztea/szilankrpg/blob/k20/md/065_03_harc_alakzatban.md#alakzat-taktik%C3%A1i-man%C5%91verek)
 
+Adaptálni
 
+<br />
+
+---
 ### Harci akrobatika fortély ⭕
 
 **k20** eset:
@@ -58,8 +65,9 @@ Csekkolni a ⭕k20 jelölőket.
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
 - `2.fok`: szint 1:1 plusz `TÉ/VÉ`
 
+<br />
 
-
+---
 ### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
 
 Újradolgozni `k20`-hoz. Javaslat:
@@ -69,7 +77,16 @@ Csekkolni a ⭕k20 jelölőket.
 - `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
 - `4.fok`: mint most
 
+<br />
 
+---
+### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ⭕
+
+Adaptálni
+
+<br />
+
+---
 ### Távharc (Célzó dobás: `k20`) ⭕
 
 Összehasonlító teszt
@@ -132,8 +149,10 @@ Csekkolni a ⭕k20 jelölőket.
 | Viharos szél                           | 3     |
 | Orkán erejű szél                       | 99    |
 
+<br />
 
-### `HM/CM`
+---
+### `HM/CM` ⭕
 
 - HM TÉ/VÉ különbség ⭕TODO
     - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
@@ -141,12 +160,50 @@ Csekkolni a ⭕k20 jelölőket.
 - Max felvehető `CM/Szint`: 1 vagy 2?  (k100: 4). Egyelőre `2`-t írtam be. ⭕TODO
 - **k20** eset:  `6 KP` (k100 eset: `2 KP`) ✅
 
+<br />
 
+---
+### [Elemi mágia CÉ](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.arkanumok/elemi_magia.md) ⭕
+
+Konverzió
+
+<br />
+
+---
+### Segédlet PDF ⭕
+
+Átírni minden táblázatot a k20 értékekre.
+
+<br /><br />
+
+---
+****
+### Gyors kezdeményezés fortély ✅
+
+**k20** eset: `+1 KÉ / fok` ⭕k20: KÉ átalakítás után lehet, hogy megszűnik
+
+(k100 eset: `+3 KÉ / fok`)
+
+<br />
+
+---
+### Fegyverek harcértékei ✅
+
+- **k20** eset: egy pengénként `KÉ:2, TÉ: 3, VÉ: 3`
+  - Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?). A mostani csak egy gyors konverzió volt (ráadásul lefelé kerekítve)
+  - Harcérték konverziónál felfelé kerekítsünk ↑ 
+- (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
+
+<br />
+
+---
 ### Fegyverek minősége (Ideája) ✅
 
 [Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/068_01_fegyverek_altalanos_szabalyai.md#fegyverek-min%C5%91s%C3%A9ge-ide%C3%A1ja)
 
+<br />
 
+---
 ### Fájdalomtűrés mérsékli az `S` kategóriák TÉ büntetését ✅
 
 [Sebesülés fejezet](https://github.com/kaktusztea/szilankrpg/blob/k20/md/061_03_sebesules.md)
@@ -154,7 +211,9 @@ Csekkolni a ⭕k20 jelölőket.
 [Fájdalomtűrés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.altalanos/fajdalomtures.md) képzettség: 4. szintjétőpl kezdve `1:1` csökkenti a `TÉ` büntetéseket
 
 
+<br />
 
+---
 ### VÉ csökkentés (nem talált eset) ✅
 
 **k100 eset - A** (`k20`) ✅
@@ -172,22 +231,31 @@ Csekkolni a ⭕k20 jelölőket.
 - kiskocka: `k6`
 - nagykocka: `k10`
 - `2 penge előny: 2x k10`  és a nagyobb számít
-- 
+
+<br />
+
+---
 ### [Páros harc](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/paros_harc.md) fortély ✅
 
 Átdolgozni.
 
+<br />
 
+---
 ### Pajzs fegyverek harcértékei ✅
 
 [Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/068_09_pajzs_fegyverek.md)
 
+<br />
 
+---
 ### Lovasharc fortély Alapeset büntetései / Bónuszok ✅
 
 Kész.
 
+<br />
 
+---
 ### Másfélkezes fegyverek 1 kézzel forgatva ✅
 
 **k20** eset
@@ -200,6 +268,9 @@ Kész.
 |   Átütés   |   `0`    |
 | Erőbónusz  |   `-3`   |
 
+<br />
+
+---
 ### Pajzshasználat TÉ bünti ✅
 
  **k20** eset:
@@ -213,12 +284,17 @@ Kész.
 
 `VÉ bónusz `3.fokon`: +2`
 
+<br />
+
+---
 ### Vértviselet 3.fok `VÉ` bónusz ✅
 
 - **k20** eset: `VÉ bónusz: +1; +3`
 - (k100 eset: VÉ bónusz: +5)
 
+<br />
 
+---
 ### `KÉ,TÉ,VÉ` alap ✅
 
 ```
@@ -227,22 +303,33 @@ TÉ: 20 → 7
 VÉ: 120 → 24  (40??)
 ```
 
+<br />
 
+---
 ### Manőver Alap ✅
 
 **k20** eset: `HM / 3 ↑`
 
 k100 eset: `HM / 10 ↑`
 
+<br />
+
+---
 ### Támadás `TÉ` levonás ✅
 
 - **k20** eset:  `TÉ:-4`
 - (k100 eset: `TÉ:-20`)
 
+<br />
+
+---
 ### Többszörös találat ✅
 
 `+20` helyett `+4`-enként?
 
+<br />
+
+---
 ### SP - VÉ csökkentése ✅
 
 **k20** eset:   `VÉ-3, VÉ-6`
@@ -261,28 +348,43 @@ k100 eset: `HM / 10 ↑`
 |  `41-45`  |    `29 ÉP`    |      `-6 VÉ`      |    `+5`     |
 |  `46-50`  |    `35 ÉP`    |      `-6 VÉ`      |    `+6`     |
 
+<br />
+
+---
 ### `S` kategóriák `TÉ` levonás enyhítése ✅
 
 `3; 6; 9`
 - Az enyhítést is osztani!!
 - Fájdalomtűrés minden `3. szintje`:  `1`-et csökkent a büntin (Önuralom már nem kell)
 
+<br />
+
+---
 ### Mesterfegyver fok bónuszai ✅
 
 - **k20** eset: `KÉ/TÉ/VÉ: +1 / fok`
 - (k100 eset: `+1; +3; +3`)
 
+<br />
+
+---
 ### Harcmodor szintek bónuszai ✅
 
 - **k20** eset: `KÉ: 1/2 szint; TÉ:+1; VÉ:+1; CÉ:+1`
 → itt is 3-as osztás
 - (k100 eset: `KÉ:+1; TÉ:+3; VÉ:+3; CÉ:+3`)
 
+<br />
+
+---
 ### Manőver Végrehajtás TÉ dobás ✅
 
 - **k20** eset: `TÉ:+4`
 - (k100 eset: `TÉ:+20`)
 
+<br />
+
+---
 ### Egészség kategóriák alap TÉ-levonásai ✅
 
 **k20** eset
@@ -293,6 +395,9 @@ k100 eset: `HM / 10 ↑`
 
 (k100: `0; -10; -20; -30`)
 
+<br />
+
+---
 ### Belharc fortély ✅
 
 **k20** eset
@@ -311,13 +416,9 @@ k100 eset: `HM / 10 ↑`
 |   2    |  4  |  4  |
 |   4    |  8  |  8  |
 
-### Gyors kezdeményezés fortély ✅
+<br />
 
-**k20** eset: `+1 KÉ / fok` ⭕k20: KÉ átalakítás után lehet, hogy megszűnik
-
-(k100 eset: `+3 KÉ / fok`)
-
-
+---
 ### Támadás erőből fortély ✅
 
 ```
@@ -328,6 +429,7 @@ fortély fokok:
 2.fok: max 6 pakolható át
 ```
 
+<br />
 
 ---
 ### Harci taktikák ✅
@@ -349,7 +451,6 @@ fortély fokok:
 | [Érintő taktika](#%C3%A9rint%C5%91-taktika-) ⇄                        | `TÉ:+2`                                                                                                                                                                                                                                                                                                                                                           |
 
 <br />
-
 
 ---
 ## ⚜️`MODELL-100`: `k100` támadó dobás
