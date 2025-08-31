@@ -48,13 +48,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 <br />
 
 ---
-### [Harci alakzat taktikái](https://github.com/kaktusztea/szilankrpg/blob/k20/md/065_03_harc_alakzatban.md#alakzat-taktik%C3%A1i-man%C5%91verek)
-
-Adaptálni
-
-<br />
-
----
 ### Harci akrobatika fortély ⭕
 
 **k20** eset:
@@ -178,6 +171,13 @@ Konverzió
 
 ---
 ****
+### [Harci alakzat taktikái](https://github.com/kaktusztea/szilankrpg/blob/k20/md/065_03_harc_alakzatban.md#alakzat-taktik%C3%A1i-man%C5%91verek) ✅
+
+Adaptálni
+
+<br />
+
+---
 ### Gyors kezdeményezés fortély ✅
 
 **k20** eset: `+1 KÉ / fok` ⭕k20: KÉ átalakítás után lehet, hogy megszűnik
