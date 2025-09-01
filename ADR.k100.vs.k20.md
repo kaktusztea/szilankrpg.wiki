@@ -201,8 +201,26 @@ Adaptálni
 
 [Sebesülés fejezet](https://github.com/kaktusztea/szilankrpg/blob/k20/md/061_03_sebesules.md)
 
-[Fájdalomtűrés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.altalanos/fajdalomtures.md) képzettség: 4. szintjétől kezdve `1:1` csökkenti a `TÉ` büntetéseket
+[Fájdalomtűrés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.altalanos/fajdalomtures.md) képzettség: `4.szintjétől` kezdve csökkenti a `TÉ` büntetéseket, minden `2. szinten`,  `1`-gyel.
 
+| szint | `S2` | `S3` | `S4` |
+|:-----:|:----:|:----:|:----:|
+|   0   |  -3  |  -6  |  -9  |
+|   1   |  -3  |  -6  |  -9  |
+|   2   |  -3  |  -6  |  -9  |
+|   3   |  -3  |  -6  |  -9  |
+|   4   |  -2  |  -5  |  -8  |
+|   5   |  -2  |  -5  |  -8  |
+|   6   |  -1  |  -4  |  -7  |
+|   7   |  -1  |  -4  |  -7  |
+|   8   |  0   |  -3  |  -6  |
+|   9   |  0   |  -3  |  -6  |
+|  10   |  0   |  -2  |  -5  |
+|  11   |  0   |  -2  |  -5  |
+|  12   |  0   |  -1  |  -4  |
+|  13   |  0   |  -1  |  -4  |
+|  14   |  0   |  0   |  -3  |
+|  15   |  0   |  0   |  -2  |
 
 <br />
 
