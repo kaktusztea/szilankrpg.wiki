@@ -32,10 +32,9 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 <br />
 
 ---
-### Példaharcok ⭕
+### Távharc példák ⭕
 
-- [Példaharc](https://github.com/kaktusztea/szilankrpg/blob/k20/md/064_03_peldaharc.md)
-- [Távharc példák](https://github.com/kaktusztea/szilankrpg/blob/k20/md/075_tavharc_peldak.md)
+[adaptálni](https://github.com/kaktusztea/szilankrpg/blob/k20/md/075_tavharc_peldak.md)
 
 <br />
 
