@@ -32,17 +32,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 <br />
 
 ---
-### `HM/CM` ⭕
-
-- HM TÉ/VÉ különbség ⭕TODO: Próbáljuk ki Dávid verzióját (Karakteralkotót hozzáigazítani) (lefele kerekítve)
-    - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
-    - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
-- Max felvehető `CM/Szint`: 1 vagy 2?  (k100: 4). Egyelőre `2`-t írtam be. ⭕TODO
-- **k20** eset:  `6 KP` (k100 eset: `2 KP`) ✅
-
-<br />
-
----
 ### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ⭕
 
 Adaptálni
@@ -161,7 +150,20 @@ Konverzió
 <br /><br />
 
 ---
-****
+---
+### `HM/CM`  ✅ 
+
+HM TÉ/VÉ különbség
+- ✅ A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
+- ((B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt) ))
+
+**k20**:  `6 KP` ✅      ((k100: `2 KP`))
+
+Max felvehető `CM/Szint`: `2`
+
+<br />
+
+---
 ### [Harci alakzat taktikái](https://github.com/kaktusztea/szilankrpg/blob/k20/md/065_03_harc_alakzatban.md#alakzat-taktik%C3%A1i-man%C5%91verek) ✅
 
 Adaptálni
