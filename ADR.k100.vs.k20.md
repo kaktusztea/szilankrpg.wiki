@@ -31,12 +31,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 
 <br />
 
----
-### Távharc példák ⭕
-
-[adaptálni](https://github.com/kaktusztea/szilankrpg/blob/k20/md/075_tavharc_peldak.md)
-
-<br />
 
 ---
 ### Példamanőverek adaptálása ⭕
@@ -46,28 +40,15 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 
 <br />
 
----
-### Harci akrobatika fortély ⭕
-
-**k20** eset:
-- `1.fok`: szintek 1/6 (⭕?) beszámít plusz `TÉ/VÉ` értékbe  (ideiglenesen most ennyi jár `k20` esetén)
-- `2.fok`: szintek 1/3 (⭕?) beszámít plusz `TÉ/VÉ` értékbe
-
-(k100 eset)
-- `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
-- `2.fok`: szint 1:1 plusz `TÉ/VÉ`
-
-<br />
 
 ---
-### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
+### `HM/CM` ⭕
 
-Újradolgozni `k20`-hoz. Javaslat:
-
-- `1.fok`: páratlan ellenfél TÉ esetén: `1 VÉ csökk` mérséklése
-- `2.fok`: `1 VÉ csökk` mérséklése
-- `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
-- `4.fok`: mint most
+- HM TÉ/VÉ különbség ⭕TODO
+    - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
+    - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
+- Max felvehető `CM/Szint`: 1 vagy 2?  (k100: 4). Egyelőre `2`-t írtam be. ⭕TODO
+- **k20** eset:  `6 KP` (k100 eset: `2 KP`) ✅
 
 <br />
 
@@ -144,17 +125,6 @@ Adaptálni
 <br />
 
 ---
-### `HM/CM` ⭕
-
-- HM TÉ/VÉ különbség ⭕TODO
-    - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
-    - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
-- Max felvehető `CM/Szint`: 1 vagy 2?  (k100: 4). Egyelőre `2`-t írtam be. ⭕TODO
-- **k20** eset:  `6 KP` (k100 eset: `2 KP`) ✅
-
-<br />
-
----
 ### [Elemi mágia CÉ](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.arkanumok/elemi_magia.md) ⭕
 
 Konverzió
@@ -162,9 +132,41 @@ Konverzió
 <br />
 
 ---
+### Távharc példák ⭕
+
+[adaptálni](https://github.com/kaktusztea/szilankrpg/blob/k20/md/075_tavharc_peldak.md)
+
+<br />
+
+---
 ### Segédlet PDF ⭕
 
 Átírni minden táblázatot a k20 értékekre.
+
+<br />
+
+---
+### Harci akrobatika fortély ⭕
+
+**k20** eset:
+- `1.fok`: szintek 1/6 (⭕?) beszámít plusz `TÉ/VÉ` értékbe  (ideiglenesen most ennyi jár `k20` esetén)
+- `2.fok`: szintek 1/3 (⭕?) beszámít plusz `TÉ/VÉ` értékbe
+
+(k100 eset)
+- `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
+- `2.fok`: szint 1:1 plusz `TÉ/VÉ`
+
+<br />
+
+---
+### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
+
+Újradolgozni `k20`-hoz. Javaslat:
+
+- `1.fok`: páratlan ellenfél TÉ esetén: `1 VÉ csökk` mérséklése
+- `2.fok`: `1 VÉ csökk` mérséklése
+- `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
+- `4.fok`: mint most
 
 <br /><br />
 
