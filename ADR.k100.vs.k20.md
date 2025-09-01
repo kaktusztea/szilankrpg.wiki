@@ -31,16 +31,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 
 <br />
 
-
----
-### Példamanőverek adaptálása ⭕
-
-- [Lábsöprés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_02_pelda_manover_lapsopres.md)
-- [Lefegyverzés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/066_08_01_pelda_manover_lefegyverzes.md)
-
-<br />
-
-
 ---
 ### `HM/CM` ⭕
 
