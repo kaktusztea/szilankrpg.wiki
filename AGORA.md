@@ -26,8 +26,14 @@ Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad:
 - `-5` vagy `-10`-zel is magasabb a KÉ értékem, mint az ellenfélé
 - Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
 
-<br />
+Gyorsítás ötlet:
+- Kezdemenyezést 1x kelljen csak kidobni mindenkinek a harc kezdetén.
+- Ez fixen megadja minden kör kezdeményezését.
+- Ha újra akarod dobni, megteheted a következő körök kezdetén
+  - de valami büntit kapsz 1 körre.
+  - pl. nem csökkent `VÉ`-t az első támadása
 
+<br />
 
 ---
 ## SP dobás
@@ -37,7 +43,6 @@ Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
 🟡Márk: legyen ugyanaz.
 
 <br />
-
 
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
@@ -83,6 +88,13 @@ Ez maradjon?
 ## VÉ és ÉP regenerálódás szörnyeknél harc közben
 
 [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
+
+<br />
+
+---
+## Teszt harc saját parti karakterek ellen
+
+Egyszerre az összes.
 
 <br />
 
