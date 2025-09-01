@@ -34,7 +34,7 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 ---
 ### `HM/CM` ⭕
 
-- HM TÉ/VÉ különbség ⭕TODO
+- HM TÉ/VÉ különbség ⭕TODO: Próbáljuk ki Dávid verzióját (Karakteralkotót hozzáigazítani) (lefele kerekítve)
     - A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
     - B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt)
 - Max felvehető `CM/Szint`: 1 vagy 2?  (k100: 4). Egyelőre `2`-t írtam be. ⭕TODO
