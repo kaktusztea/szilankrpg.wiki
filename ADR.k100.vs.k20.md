@@ -32,13 +32,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 <br />
 
 ---
-### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ⭕
-
-Adaptálni
-
-<br />
-
----
 ### Távharc (Célzó dobás: `k20`) ⭕
 
 Összehasonlító teszt
@@ -100,13 +93,6 @@ Adaptálni
 | Erős szél                              | 2     |
 | Viharos szél                           | 3     |
 | Orkán erejű szél                       | 99    |
-
-<br />
-
----
-### [Elemi mágia CÉ](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.arkanumok/elemi_magia.md) ⭕
-
-Konverzió
 
 <br />
 
@@ -181,6 +167,14 @@ Adaptálni
 
 <br />
 
+
+---
+### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ✅ 
+
+Adaptálni
+
+<br />
+
 ---
 ### Fegyverek harcértékei ✅
 
@@ -195,6 +189,15 @@ Adaptálni
 ### Fegyverek minősége (Ideája) ✅
 
 [Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/068_01_fegyverek_altalanos_szabalyai.md#fegyverek-min%C5%91s%C3%A9ge-ide%C3%A1ja)
+
+<br />
+
+
+
+---
+### [Elemi mágia TÉ/VÉ](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.arkanumok/elemi_magia.md) értékek ✅
+
+Konverzió
 
 <br />
 
