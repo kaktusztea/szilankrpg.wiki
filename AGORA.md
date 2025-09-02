@@ -5,29 +5,55 @@
 
 [ADR: Támadódobás k100 vs k20](ADR.k100.vs.k20)
 
+### Harci akrobatika fortély ⭕
+
+**k20** modellre:
+- `1.fok`: szintek `1/6` (⭕?) beszámít plusz `TÉ/VÉ` értékbe
+- `2.fok`: szintek `1/3` (⭕?) beszámít plusz `TÉ/VÉ` értékbe
+
+ 🟢 Bálint: de ez az `6`-tal és `3`-mal osztás tök béna.
+
+(k100 modell)
+- `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
+- `2.fok`: szint `1:1` plusz `TÉ/VÉ`
+
 <br />
 
 ---
-## KÉ számítása, Kezdeményező dobás
+### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
+
+Átdolgozni `k20` modellre.
+
+🟢 Bálint javaslat (lehet, hogy túl bonyolult)
+- `1.fok`: páratlan ellenfél TÉ esetén: `1 VÉ csökk` mérséklése
+- `2.fok`: `1 VÉ csökk` mérséklése
+- `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
+- `4.fok`: mint most
+
+<br />
+
+---
+## KÉ számítása, Kezdeményező dobás a k20 rendszerben
 
 - `1` db `KÉ` értéke lesz mindenkinek
-- megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értéke ne adódjon össze - ezt is megoldja)
+- megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értékek ne adódjanak össze - ezt is megoldja)
 - 🟢 Bálint: Külön Harcmodor KÉ értékek legyenek esetleg?
 
 Kérdések
-- Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással
+- Mivel dobjunk? Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással
 - Költhessünk rá HM-et?
   - 🟢 Bálint: Ha igen, akkor ugyanannyiba kerüljön, mint a `TÉ/VÉ/CÉ`-re költhető (`6`), NE legyen más költségű `KÉ-HM`.
-- Megszűnne a Gyors Kezdeményezés fortély
+- Megszűnne a Gyors Kezdeményezés fortély (**k20** modell: `+1 KÉ / fok`)
 
-Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad:
-- `-5` vagy `-10`-zel is magasabb a KÉ értékem, mint az ellenfélé
+Több támadás korábban:
+- Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad
+- Példa: `-3` vagy `-6`-zel is magasabb a KÉ értékem, mint az ellenfélé
 - Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
 
-Gyorsítás ötlet: `1` Kezdeményezés némi extrával
-- Kezdemenyezést 1x kelljen csak kidobni mindenkinek a harc kezdetén.
-- Ez fixen megadja minden kör kezdeményezését.
-- DE: Ha újra akarod dobni a `KÉ`-t, megteheted a következő körök kezdetén
+Gyorsítás ötlet: `1 db` Kezdeményezés némi extrával
+- Kezdemenyezést `1x` kelljen csak kidobni mindenkinek a harc kezdetén
+- Ez fixen megadja minden kör kezdeményezését
+- DE: Ha újra akarod dobni a `KÉ`-t, megteheted a következő körök bármelyikének kezdetén
   - cserébe e valami büntit kapsz 1 körre.
   - pl. nem csökkent `VÉ`-t az első támadásod a körben
 
