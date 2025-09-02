@@ -10,15 +10,6 @@
 <br />
 
 ---
-## Távharc CÉ táblázatok átalakítása
-
-"[Módosítók](https://github.com/kaktusztea/szilankrpg/blob/k20/md/071_tavharc_ce.md#m%C3%B3dos%C3%ADt%C3%B3k)" táblázat átalakítása.
-
-Bekezdéses formában unicode "plusz" karakter használata?
-
-<br />
-
----
 ## Páncélkesztyű
 
 Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
