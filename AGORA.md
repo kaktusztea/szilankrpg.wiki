@@ -5,6 +5,8 @@
 
 [ADR: Támadódobás k100 vs k20](ADR.k100.vs.k20)
 
+<br />
+
 ### Harci akrobatika fortély ⭕
 
 **k20** modellre:
