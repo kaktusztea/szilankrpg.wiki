@@ -12,22 +12,35 @@
 
 - `1` db `KÉ` értéke lesz mindenkinek
 - megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értéke ne adódjon össze - ezt is megoldja)
-- 🟢 Bálint: Harcmodor KÉ értékek legyenek esetleg?
+- 🟢 Bálint: Külön Harcmodor KÉ értékek legyenek esetleg?
 
-Megoldani
-- Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással és a "Gyors kezdeményezés" fortéllyal is jobban lehet skálázni.
-- Esetleg költhessünk rá HM-t. Megszűnne a Gyors Kezdeményezés.
+Kérdések
+- Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással
+- Költhessünk rá HM-et?
+  - 🟢 Bálint: Ha igen, akkor ugyanannyiba kerüljön, mint a `TÉ/VÉ/CÉ`-re költhető (`6`), NE legyen más költségű `KÉ-HM`.
+- Megszűnne a Gyors Kezdeményezés fortély
 
 Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad:
 - `-5` vagy `-10`-zel is magasabb a KÉ értékem, mint az ellenfélé
 - Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
 
-Gyorsítás ötlet:
+Gyorsítás ötlet: `1` Kezdeményezés némi extrával
 - Kezdemenyezést 1x kelljen csak kidobni mindenkinek a harc kezdetén.
 - Ez fixen megadja minden kör kezdeményezését.
-- Ha újra akarod dobni, megteheted a következő körök kezdetén
-  - de valami büntit kapsz 1 körre.
-  - pl. nem csökkent `VÉ`-t az első támadása
+- DE: Ha újra akarod dobni a `KÉ`-t, megteheted a következő körök kezdetén
+  - cserébe e valami büntit kapsz 1 körre.
+  - pl. nem csökkent `VÉ`-t az első támadásod a körben
+
+<br />
+
+---
+## [Kiváró taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#kiv%C3%A1r%C3%B3-taktika)
+
+Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`
+
+ `1`, vagy `2` legyen?    (k100 alatt `+5 TÉ` volt)
+
+Óvatosan, mert ha valaki direkt nem költ `KÉ`-re és mindig megjátssza ezt, az lehet, hogy problémás.
 
 <br />
 
@@ -40,16 +53,6 @@ Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
 
 <br />
 
----
-## [Kiváró taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#kiv%C3%A1r%C3%B3-taktika)
-
-Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`
-
- `1`, vagy `2` legyen?
- 
- (k100 alatt `+5 TÉ` volt)
-
-<br />
 
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) - KÉ előtt vagy után bejelenteni?

@@ -38,13 +38,13 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 - Összehasonlító teszt ⭕
 - Értékek konverziója ✅
   - `CÉ alap: -10`   (`30` volt)
-  - Fegyver CÉ harmadolás
-  - Fegyver osztó `1`-el  feljebb megy:
+  - Fegyver CÉ harmadolás ✅ 
+  - Fegyver osztó `1`-el  feljebb megy ✅ 
     - kő: `2`
     - dobótőr: `3`
     - nyíl: `4`
     - nyílpuska: `5`
-  - Szorzó: mozdulatlan ember méret: `1x`
+  - Szorzók adaptálása ✅ 
 
 <br />
 
