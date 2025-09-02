@@ -31,11 +31,19 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 
 <br />
 
----
-### Távharc (Célzó dobás: `k20`) ⭕
 
-- Szürkületben (+1x) Szorzó bevitele Karakteralkotóba ⭕
+---
+### Segédlet PDF ⭕
+
+Átírni minden táblázatot a `k20` értékekre.
+
+<br />
+
+---
+### Távharc (Célzó dobás: `k20`) ✅
+
 - Összehasonlító teszt ⭕
+- Szürkületben (+1x) Szorzó bevitele Karakteralkotóba ✅
 - Értékek konverziója ✅
   - `CÉ alap: -10`   (`30` volt)
   - Fegyver CÉ harmadolás ✅ 
@@ -45,13 +53,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
     - nyíl: `4`
     - nyílpuska: `5`
   - Szorzók adaptálása ✅ 
-
-<br />
-
----
-### Segédlet PDF ⭕
-
-Átírni minden táblázatot a `k20` értékekre.
 
 <br />
 
