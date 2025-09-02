@@ -3,7 +3,7 @@
 ---
 ## k100 vs k20 Támadó dobás konverzió
 
-[ADR: Támadódobás k100 vs k20](ADR.k100.vs.k20.md)
+[ADR: Támadódobás k100 vs k20](ADR.k100.vs.k20)
 
 <br />
 
