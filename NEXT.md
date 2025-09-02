@@ -17,13 +17,6 @@ Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
 <br />
 
 ---
-## [HM TÉ/VÉ különbség](https://github.com/kaktusztea/szilankrpg/wiki/ADR.k100.vs.k20#hmcm)
-
-szint/2 legyen a max engedélyezett különbség.
-
-<br />
-
----
 ## Harci Akrobatika nem éri meg jelenleg
 
 Dávid: Harci Akrobatika most nem éri meg. Legyen vagy ne legyen?
