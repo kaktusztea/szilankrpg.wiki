@@ -34,33 +34,17 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 ---
 ### Távharc (Célzó dobás: `k20`) ⭕
 
-- Távharcos fegyverek ⭕
-  - CÉ érték frissítése a doksi fegyvertáblázatban
-  - Osztó értéke frissítése a doksi fegyvertáblázatban
-- VÉ, Szorzó, Osztó oldalak szétválasztása:
-  - `1.` Osztó
-  - `2.` Szorzó
-  - `3.` VÉ számítása
-- Fegyver CÉ értékek szinkronizálása Karakteralkotóval ⭕
-- Távharc Szorzó értékek szinkronizálása Karakteralkotóval ⭕
-
+- Szürkületben (+1x) Szorzó bevitele Karakteralkotóba ⭕
 - Összehasonlító teszt ⭕
 - Értékek konverziója ✅
   - `CÉ alap: -10`   (`30` volt)
   - Fegyver CÉ harmadolás
-  - Fegyver osztó `1`-el odébbmegy:
-    - kő: `0.5`
-    - dobótőr: `1`
-    - nyíl: `2`
-    - nyílpuska: `3`
+  - Fegyver osztó `1`-el  feljebb megy:
+    - kő: `2`
+    - dobótőr: `3`
+    - nyíl: `4`
+    - nyílpuska: `5`
   - Szorzó: mozdulatlan ember méret: `1x`
-
-<br />
-
----
-### Távharc példák ⭕
-
-[adaptálni](https://github.com/kaktusztea/szilankrpg/blob/k20/md/075_tavharc_peldak.md)
 
 <br />
 
