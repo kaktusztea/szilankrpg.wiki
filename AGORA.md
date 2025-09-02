@@ -1,15 +1,11 @@
 # Agóra
 
 ---
-## k100 vs k20 Támadó dobás
+## k100 vs k20 Támadó dobás konverzió
 
 [ADR: Támadódobás k100 vs k20](ADR.k100.vs.k20.md)
 
-- Kiváró taktika: Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`\
-  ⭕  (1, vagy 2 legyen)
-
 <br />
-
 
 ---
 ## KÉ számítása, Kezdeményező dobás
@@ -45,7 +41,18 @@ Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
 <br />
 
 ---
-## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
+## [Kiváró taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#kiv%C3%A1r%C3%B3-taktika)
+
+Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`
+
+ `1`, vagy `2` legyen?
+ 
+ (k100 alatt `+5 TÉ` volt)
+
+<br />
+
+---
+## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) - KÉ előtt vagy után bejelenteni?
 
 KÉ **előtt**, vagy **után** kell megmondani, hogy milyen taktikát használunk? Jelenleg KÉ előtt.
 
@@ -71,7 +78,6 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 🟢Bálint: én megtartanám ezt kizárólag a képzettségpróbákra. A Tulajdonságpróba maradjon a “megvan” / “nincs meg”. 
 
 🟣Freevo: erről sincs határozott véleményem, de inkább egyetértek veled, Bálint. Amúgy nem akarjuk jobban definiálni, mit értünk kiemelten nagy hiba és kiemelten jól sikerült próba alatt? Úgy értem, hogy kell-e, tudjuk-e játékmechanikailag konkretizálni a hatást, vagy csak annyit mondunk, hogy "majd a KM kitalál valamit"?
-
 
 <br />
 

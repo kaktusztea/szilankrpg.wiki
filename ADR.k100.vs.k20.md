@@ -34,65 +34,18 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 ---
 ### Távharc (Célzó dobás: `k20`) ⭕
 
-Összehasonlító teszt
-
-- `CÉ alap: -10`   (`30` volt)
-- Fegyver CÉ harmadolás
-- Fegyver osztó `1`-el odébbmegy:
-  - kő: `0.5`
-  - dobótőr: `1`
-  - nyíl: `2`
-  - nyílpuska: `3`
-- Szorzó: mozdulatlan ember méret: `1x`
-
-⭕k20 konverzió megtörtént, felülvizsgálni a lenti értékeket
-
-| **Szorzó mozgás**                      | k20   |
-| -------------------------------------- | ----- |
-| Álló cél                               | 1     |
-| Harcoló csoport bárki jó találatnak    | 0     |
-| Lassú, egyenletes mozgás               | 2     |
-| Gyors, egyenletes mozgás               | 3     |
-| Sikertelenül szándékosan kitérő cél    | 3     |
-| Kiszámíthatatlan mozgás                | 5     |
-| Harcoló célpont                        | 7     |
-|                                        |       |
-| **Szorzó lövész mozgás**               |       |
-| Mozdulatlan/álló lövész                | **0** |
-| A lövész lassan egyenletesen sétál     | 1     |
-| A lövész lassan fut                    | 2     |
-| A lövész rohan                         | 3     |
-|                                        |       |
-| **Szorzó méret**                       |       |
-| Célpont fedezék mögött                 | 1     |
-| Pénzérme                               | 3     |
-| Alma                                   | 3     |
-| Fej, Dinnye, Macska                    | 2     |
-| Harcoló csoport                        | 2     |
-| Hiúz                                   | 1     |
-| Sas                                    | 1     |
-| Törpe                                  | 1     |
-| Átlagos ember/elf                      | **0** |
-| Ogre                                   | -1    |
-| Ló oldalról / 2 ember                  | -1    |
-| Lovas                                  | -2    |
-| Bölény                                 | -2    |
-| Óriás                                  | -3    |
-|                                        |       |
-| **Szorzó Észlelhetőség**               |       |
-| Jól kivehető kontúr                    | **0** |
-| Homályos kontúr                        | 1     |
-| Éppen kivehető kontúr – zajos          | 2     |
-| Éppen kivehető kontúr – csendes        | 3     |
-| Háttérrel egybeolvadó kontúr – zajos   | 3     |
-| Háttérrel egybeolvadó kontúr – csendes | 99    |
-|                                        |       |
-| **Szorzó Szél**                        |       |
-| Szélcsend                              | **0** |
-| Enyhe szél                             | 1     |
-| Erős szél                              | 2     |
-| Viharos szél                           | 3     |
-| Orkán erejű szél                       | 99    |
+- [Távharc példák](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_peldak.md) konverzió ⭕
+- [Távharc sötétben](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_peldak.md) konverzió ⭕
+- Összehasonlító teszt ⭕
+- Értékek konverziója ✅
+  - `CÉ alap: -10`   (`30` volt)
+  - Fegyver CÉ harmadolás
+  - Fegyver osztó `1`-el odébbmegy:
+    - kő: `0.5`
+    - dobótőr: `1`
+    - nyíl: `2`
+    - nyílpuska: `3`
+  - Szorzó: mozdulatlan ember méret: `1x`
 
 <br />
 
@@ -106,7 +59,7 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 ---
 ### Segédlet PDF ⭕
 
-Átírni minden táblázatot a k20 értékekre.
+Átírni minden táblázatot a `k20` értékekre.
 
 <br />
 
@@ -114,12 +67,12 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 ### Harci akrobatika fortély ⭕
 
 **k20** eset:
-- `1.fok`: szintek 1/6 (⭕?) beszámít plusz `TÉ/VÉ` értékbe  (ideiglenesen most ennyi jár `k20` esetén)
-- `2.fok`: szintek 1/3 (⭕?) beszámít plusz `TÉ/VÉ` értékbe
+- `1.fok`: szintek `1/6` (⭕?) beszámít plusz `TÉ/VÉ` értékbe  (ideiglenesen most ennyi jár `k20` esetén)
+- `2.fok`: szintek `1/3` (⭕?) beszámít plusz `TÉ/VÉ` értékbe
 
 (k100 eset)
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
-- `2.fok`: szint 1:1 plusz `TÉ/VÉ`
+- `2.fok`: szint `1:1` plusz `TÉ/VÉ`
 
 <br />
 
@@ -133,29 +86,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 - `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
 - `4.fok`: mint most
 
-<br /><br />
-
----
----
-### `HM/CM`  ✅ 
-
-HM TÉ/VÉ különbség
-- ✅ A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
-- ((B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt) ))
-
-**k20**:  `6 KP` ✅      ((k100: `2 KP`))
-
-Max felvehető `CM/Szint`: `2`
-
-<br />
-
----
-### [Harci alakzat taktikái](https://github.com/kaktusztea/szilankrpg/blob/k20/md/065_03_harc_alakzatban.md#alakzat-taktik%C3%A1i-man%C5%91verek) ✅
-
-Adaptálni
-
-<br />
-
 ---
 ### Gyors kezdeményezés fortély ✅
 
@@ -165,8 +95,28 @@ Adaptálni
 
 (k100 eset: `+3 KÉ / fok`)
 
+<br /><br />
+
+---
+---
+### `HM/CM`  ✅
+
+HM TÉ/VÉ különbség
+- ✅ A.) Dávid: Globálisan legyen a HM TÉ/VÉ különbség ne szintenként? `szint/2` legyen a max engedélyezett különbség.
+- ((B.) Szintenként legfeljebb `1`-el több pontot tehetsz TÉ/VÉ-dre, mint VÉ/TÉ-dre (eddig 3 volt) ))
+
+**k20**:  `6 KP` ✅      ((k100: `2 KP`))
+
+Max felvehető `CM/Szint`: `2` ✅
+
 <br />
 
+---
+### [Harci alakzat taktikái](https://github.com/kaktusztea/szilankrpg/blob/k20/md/065_03_harc_alakzatban.md#alakzat-taktik%C3%A1i-man%C5%91verek) ✅
+
+Adaptálni
+
+<br />
 
 ---
 ### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ✅ 
