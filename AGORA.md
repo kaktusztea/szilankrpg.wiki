@@ -205,6 +205,22 @@ Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
 
 Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
 
+```
+Puszta kéz
+ KÉ: -3
+ TÉ: -3
+ VÉ: -3
+ SP: -5 SP (csak FP okozása!)
+```
+
+```
+Vasököl / Páncélkesztyű
+ KÉ: -2
+ TÉ: -1
+ VÉ: -2
+ SP: +0 SP
+```
+
 <br />
 
 ---
