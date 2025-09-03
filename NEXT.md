@@ -19,13 +19,6 @@
 <br />
 
 ---
-## Státuszok
-
-Ahol hosszú Hatás felsorolás van, ott esetleg inkább egy átfogóbb, szöveges leírást helyette. Pl. "semmilyen misztikus, fizikai tevékenység".
-
-<br />
-
----
 ## `k20` távharc
 
 Összehasonlító teszt a korábbi `k100` modell találati esélyeivel.
