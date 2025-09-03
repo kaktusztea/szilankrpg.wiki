@@ -32,53 +32,23 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 <br />
 
 ---
-### Távharc (Célzó dobás: `k20`) ✅
-
-- Összehasonlító teszt ⭕
-- Szürkületben (+1x) Szorzó bevitele Karakteralkotóba ✅
-- Értékek konverziója ✅
-  - `CÉ alap: -10`   (`30` volt)
-  - Fegyver CÉ harmadolás ✅ 
-  - Fegyver osztó `1`-el  feljebb megy ✅ 
-    - kő: `2`
-    - dobótőr: `3`
-    - nyíl: `4`
-    - nyílpuska: `5`
-  - Szorzók adaptálása ✅ 
-
-<br />
-
----
 ### Harci akrobatika fortély ⭕
 
-**k20** eset:
-- `1.fok`: szintek `1/6` (⭕?) beszámít plusz `TÉ/VÉ` értékbe  (ideiglenesen most ennyi jár `k20` esetén)
-- `2.fok`: szintek `1/3` (⭕?) beszámít plusz `TÉ/VÉ` értékbe
-
-(k100 eset)
-- `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
-- `2.fok`: szint `1:1` plusz `TÉ/VÉ`
+Lásd [AGÓRA](AGORA)
 
 <br />
 
 ---
 ### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
 
-Újradolgozni `k20`-hoz. Javaslat:
+Lásd [AGÓRA](AGORA)
 
-- `1.fok`: páratlan ellenfél TÉ esetén: `1 VÉ csökk` mérséklése
-- `2.fok`: `1 VÉ csökk` mérséklése
-- `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
-- `4.fok`: mint most
+<br />
 
 ---
 ### Gyors kezdeményezés fortély ✅
 
-⭕k20: KÉ átalakítás után lehet, hogy megszűnik
-
-**k20** eset: `+1 KÉ / fok` ✅
-
-(k100 eset: `+3 KÉ / fok`)
+Lásd [AGÓRA](AGORA)
 
 <br /><br />
 
@@ -100,6 +70,22 @@ HM TÉ/VÉ különbség
 **k20**:  `6 KP` ✅      ((k100: `2 KP`))
 
 Max felvehető `CM/Szint`: `2` ✅
+
+<br />
+
+---
+### Távharc (Célzó dobás: `k20`) ✅
+
+- Szürkületben (+1x) Szorzó bevitele Karakteralkotóba ✅
+- Értékek konverziója ✅
+  - `CÉ alap: -10`   (`30` volt)
+  - Fegyver CÉ harmadolás ✅
+  - Fegyver osztó `1`-el  feljebb megy ✅
+    - kő: `2`
+    - dobótőr: `3`
+    - nyíl: `4`
+    - nyílpuska: `5`
+  - Szorzók adaptálása ✅
 
 <br />
 

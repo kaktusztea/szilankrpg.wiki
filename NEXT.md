@@ -3,18 +3,17 @@
 <br />
 
 ---
-## [`k20 vs k100` konverzió TODO](ADR.k100.vs.k20)
+## Tájtípus is kiterjesztheti a Lexikumot
 
-Új branch: k20
+Doksiba ÉS Karakteralkotóba is
 
 <br />
 
 ---
-## CÉ módosítók
+## [CÉ módosítók](https://github.com/kaktusztea/szilankrpg/blob/k20/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k)
 
-- Konvertálni őket Előny/Hátrány modellre statikus CÉ helyett?
+- Konvertálni őket `Előny/Hátrány` modellre statikus `CÉ` helyett?
 - Ahol "helyzet", "státusz" jellegűek, ott lehet
-- https://github.com/kaktusztea/szilankrpg/blob/k20/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k
 
 <br />
 
@@ -26,18 +25,9 @@ Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
 <br />
 
 ---
-## Harci Akrobatika nem éri meg jelenleg
+## `k20` távharc
 
-Dávid: Harci Akrobatika most nem éri meg. Legyen vagy ne legyen?
-
-Jobban megéri a kimaxolt HM-et felvenni.
-
-<br />
-
----
-## Tájtípus is kiterjesztheti a Lexikumot
-
-Doksiba ÉS Karakteralkotóba is
+Összehasonlító teszt a korábbi `k100` modell találati esélyeivel.
 
 <br />
 
@@ -51,6 +41,3 @@ Doksiba ÉS Karakteralkotóba is
 ## Státuszok
 
 Ahol hosszú felsorolás van, ott esetleg egy átfogóbb, szöveges leírást. Pl. semmilyen misztikus, fizikai tevékenység.
-
-<br />
-

@@ -7,10 +7,15 @@
 
 <br />
 
-### Harci akrobatika fortély ⭕
+### Harci akrobatika fortély (`k20`) ⭕
+
+⚫Dávid:
+- Harci Akrobatika most nem éri meg.
+- Jobban megéri a kimaxolt HM-et felvenni.
+- Legyen vagy ne legyen?
 
 **k20 MODELL-A**
-- célszámokhoz rendelt rögzített plusz TÉ/VÉ (táblázat)
+- célszámokhoz rendelt rögzített plusz `TÉ/VÉ` (táblázat)
 - biztos tudás ér csak, így próba se kell
 - fortély fokait hogy differenciáljuk?
 
@@ -19,14 +24,14 @@
 - `2.fok`: szintek `1/3` (⭕?) beszámít plusz `TÉ/VÉ` értékbe
 - 🟢 Bálint: ez az `6`-tal és `3`-mal osztás tök béna.
 
-(k100 modell)
+(`k100` modell)
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
 - `2.fok`: szint `1:1` plusz `TÉ/VÉ`
 
 <br />
 
 ---
-### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
+### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély (`k20`) ⭕
 
 Átdolgozni `k20` modellre.
 
@@ -39,35 +44,32 @@
 <br />
 
 ---
-## "k20 tízes része"
-
-Erre kitalálni valami rövidebb, tömörebb kifejezést írásban.
-
-- "k20T" ?
-- "kisk20" ?
-
-
-<br />
-
----
 ## KÉ számítása, Kezdeményező dobás a k20 rendszerben
 
+**Kapcsolódó fejezetek**
+- [Kezdeményező Érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#kezdem%C3%A9nyez%C5%91-%C3%A9rt%C3%A9k-k%C3%A9)
+- [Fegyveres Kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_01_kezdemenyezes.md)
+- [Varázslás Kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_01_kezdemenyezes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
+
+**Irányelv**
 - `1` db `KÉ` értéke lesz mindenkinek
 - megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értékek ne adódjanak össze - ezt is megoldja)
 - 🟢 Bálint: Külön Harcmodor KÉ értékek legyenek esetleg?
 
-Kérdések
+**Kérdések**
 - Mivel dobjunk? Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással
 - Költhessünk rá HM-et?
   - 🟢 Bálint: Ha igen, akkor ugyanannyiba kerüljön, mint a `TÉ/VÉ/CÉ`-re költhető (`6`), NE legyen más költségű `KÉ-HM`.
 - Megszűnne a Gyors Kezdeményezés fortély (**k20** modell: `+1 KÉ / fok`)
+  - `k20`  konverzió után: `+1 KÉ / fok` - most épp
+  - (k100 eset: `+3 KÉ / fok`)
 
-Több támadás korábban:
+**Több támadást lehessen leadni akár egymás után is**
 - Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad
 - Példa: `-3` vagy `-6`-zel is magasabb a KÉ értékem, mint az ellenfélé
 - Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
 
-Gyorsítás ötlet: `1 db` Kezdeményezés némi extrával
+**Gyorsítás ötlet: `1 db` Kezdeményezés némi extrával**
 - Kezdemenyezést `1x` kelljen csak kidobni mindenkinek a harc kezdetén
 - Ez fixen megadja minden kör kezdeményezését
 - DE: Ha újra akarod dobni a `KÉ`-t, megteheted a következő körök bármelyikének kezdetén
