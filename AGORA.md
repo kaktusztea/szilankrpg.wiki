@@ -60,7 +60,7 @@
 - Mivel dobjunk? Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással
 - Költhessünk rá HM-et?
   - 🟢 Bálint: Ha igen, akkor ugyanannyiba kerüljön, mint a `TÉ/VÉ/CÉ`-re költhető (`6`), NE legyen más költségű `KÉ-HM`.
-- Megszűnne a Gyors Kezdeményezés fortély (**k20** modell: `+1 KÉ / fok`)
+- **[Gyors Kezdeményezés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md)** megszűnne (**k20** modell: `+1 KÉ / fok`)
   - `k20`  konverzió után: `+1 KÉ / fok` - most épp
   - (k100 eset: `+3 KÉ / fok`)
 
