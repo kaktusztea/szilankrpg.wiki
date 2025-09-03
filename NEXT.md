@@ -10,6 +10,12 @@
 <br />
 
 ---
+## Újragenerálni az ábrát
+
+https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md
+
+
+---
 ## Táblázatokat bekezdéssé (perplexity)
 
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md
