@@ -98,6 +98,13 @@ Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
 
 <br />
 
+---
+## [CÉ módosítók](https://github.com/kaktusztea/szilankrpg/blob/k20/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k)
+
+- Konvertálni őket `Előny/Hátrány` modellre statikus `CÉ` helyett?
+- Ahol "helyzet", "státusz" jellegűek, ott lehet. Viszont ezzel óvatosan, mert hard limitet von ÉS itt nincs Támadó/Védő taktika, amivel el lehet tolni pluszba a `CÉ`-t.
+
+<br />
 
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) - KÉ előtt vagy után bejelenteni?
