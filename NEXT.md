@@ -12,16 +12,19 @@
 ---
 ## ⭕k20 
 
-
 ```
 cd md
 git grep "⭕k20"
 ```
 
+<br />
+
 ---
 ## Újragenerálni az ábrát
 
 https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md
+
+<br />
 
 ---
 ## Táblázatokat bekezdéssé (perplexity)
