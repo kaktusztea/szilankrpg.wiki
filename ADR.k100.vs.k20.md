@@ -43,13 +43,6 @@ Lásd [AGÓRA](AGORA)
 
 Lásd [AGÓRA](AGORA)
 
-<br />
-
----
-### Gyors kezdeményezés fortély ✅
-
-Lásd [AGÓRA](AGORA)
-
 <br /><br />
 
 ---
@@ -70,6 +63,13 @@ HM TÉ/VÉ különbség
 **k20**:  `6 KP` ✅      ((k100: `2 KP`))
 
 Max felvehető `CM/Szint`: `2` ✅
+
+<br />
+
+---
+### Gyors kezdeményezés fortély ✅
+
+Lásd [AGÓRA](AGORA)
 
 <br />
 
