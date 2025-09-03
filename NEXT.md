@@ -3,6 +3,20 @@
 <br />
 
 ---
+MGT hatása Tulajdonságpróbákra
+
+"fizikai képzettségpróbákra" rész valahol hiányzik
+
+<br />
+
+---
+## Táblázatokat bekezdéssé (perplexity)
+
+https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md
+
+<br />
+
+---
 ## `k20` távharc
 
 Összehasonlító teszt a korábbi `k100` modell találati esélyeivel.
