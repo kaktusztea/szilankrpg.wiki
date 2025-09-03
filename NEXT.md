@@ -10,6 +10,15 @@
 <br />
 
 ---
+## CÉ módosítók
+
+- Konvertálni őket Előny/Hátrány modellre statikus CÉ helyett?
+- Ahol "helyzet", "státusz" jellegűek, ott lehet
+- https://github.com/kaktusztea/szilankrpg/blob/k20/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k
+
+<br />
+
+---
 ## Páncélkesztyű
 
 Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
@@ -31,6 +40,12 @@ Jobban megéri a kimaxolt HM-et felvenni.
 Doksiba ÉS Karakteralkotóba is
 
 <br />
+
+---
+## Új Szituációk: hajítások
+
+- Hajítás alkalmatlan fegyverrel   (Harci helyzet)
+- Hajítás nem dobásra készített tárgyakkal (Harci helyzet)
 
 ---
 ## Státuszok

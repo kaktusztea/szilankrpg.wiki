@@ -9,11 +9,15 @@
 
 ### Harci akrobatika fortély ⭕
 
-**k20** modellre:
+**k20 MODELL-A**
+- célszámokhoz rendelt rögzített plusz TÉ/VÉ (táblázat)
+- biztos tudás ér csak, így próba se kell
+- fortély fokait hogy differenciáljuk?
+
+**k20 MODELL-B**
 - `1.fok`: szintek `1/6` (⭕?) beszámít plusz `TÉ/VÉ` értékbe
 - `2.fok`: szintek `1/3` (⭕?) beszámít plusz `TÉ/VÉ` értékbe
-
- 🟢 Bálint: de ez az `6`-tal és `3`-mal osztás tök béna.
+- 🟢 Bálint: ez az `6`-tal és `3`-mal osztás tök béna.
 
 (k100 modell)
 - `1.fok`: szintek fele beszámít plusz `TÉ/VÉ` értékbe
@@ -31,6 +35,17 @@
 - `2.fok`: `1 VÉ csökk` mérséklése
 - `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
 - `4.fok`: mint most
+
+<br />
+
+---
+## "k20 tízes része"
+
+Erre kitalálni valami rövidebb, tömörebb kifejezést írásban.
+
+- "k20T" ?
+- "kisk20" ?
+
 
 <br />
 
