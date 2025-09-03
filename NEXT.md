@@ -15,6 +15,7 @@
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/069_04_vedett_terulet_panceldobas.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md
 
 <br />
 
