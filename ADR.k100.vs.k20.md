@@ -9,6 +9,7 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 
 - ✅ `k20` modell
   - Ezt választottuk
+    - [Merged pull request](https://github.com/kaktusztea/szilankrpg/pull/4)
     - mert kevesebb számolás
     - némileg hangsúlyosabb lesz a biztos tudás
 - Jó, mert
