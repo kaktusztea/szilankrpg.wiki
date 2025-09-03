@@ -31,14 +31,6 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 
 <br />
 
-
----
-### Segédlet PDF ⭕
-
-Átírni minden táblázatot a `k20` értékekre.
-
-<br />
-
 ---
 ### Távharc (Célzó dobás: `k20`) ✅
 
@@ -91,6 +83,13 @@ Szóval a biztos tudások kb. 20%-kal felértékelődnek.
 <br /><br />
 
 ---
+---
+### Segédlet PDF ✅
+
+Átírni minden táblázatot a `k20` értékekre.
+
+<br />
+
 ---
 ### `HM/CM`  ✅
 
