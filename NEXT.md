@@ -11,9 +11,10 @@
 <br />
 
 ---
-## Páncélkesztyű
+## Új Szituációk: hajítások
 
-Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
+- Hajítás alkalmatlan fegyverrel   (Harci helyzet)
+- Hajítás nem dobásra készített tárgyakkal (Harci helyzet)
 
 <br />
 
@@ -25,12 +26,6 @@ Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
 <br />
 
 ---
-## Új Szituációk: hajítások
-
-- Hajítás alkalmatlan fegyverrel   (Harci helyzet)
-- Hajítás nem dobásra készített tárgyakkal (Harci helyzet)
-
----
 ## Státuszok
 
-Ahol hosszú felsorolás van, ott esetleg egy átfogóbb, szöveges leírást. Pl. semmilyen misztikus, fizikai tevékenység.
+Ahol hosszú Hatás felsorolás van, ott esetleg inkább egy átfogóbb, szöveges leírást helyette. Pl. "semmilyen misztikus, fizikai tevékenység".

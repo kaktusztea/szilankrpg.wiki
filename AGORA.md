@@ -194,6 +194,13 @@ Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
 <br />
 
 ---
+## Páncélkesztyű
+
+Dávid: Páncélkesztyű legyen. Jobb harcértékekkel, mint a puszta kéz.
+
+<br />
+
+---
 ## Harcrendszer review
 
 Átnézni és hangolni az alábbi értékeket.
