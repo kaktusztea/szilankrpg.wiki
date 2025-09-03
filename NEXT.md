@@ -17,6 +17,7 @@
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/014_01_tulajdonsagok.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/030_05_kepzettsegszintek_kp_igenye.md
 
 <br />
 
