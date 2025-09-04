@@ -79,17 +79,6 @@
 <br />
 
 ---
-## [Kiváró taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#kiv%C3%A1r%C3%B3-taktika)
-
-Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`
-
- `1`, vagy `2` legyen?    (k100 alatt `+5 TÉ` volt)
-
-Óvatosan, mert ha valaki direkt nem költ `KÉ`-re és mindig megjátssza ezt, az lehet, hogy problémás.
-
-<br />
-
----
 ## SP dobás
 
 Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
