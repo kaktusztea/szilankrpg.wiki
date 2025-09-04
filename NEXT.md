@@ -10,16 +10,6 @@
 <br />
 
 ---
-## ⭕k20 
-
-```
-cd md
-git grep "⭕k20"
-```
-
-<br />
-
----
 ## Újragenerálni az ábrát
 
 https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md
@@ -47,6 +37,16 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 
 Tradíció képzettségek konverziója új képzettség template-ekre. Ezzel kezdve:
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/051_01_magasmagia.md
+
+<br />
+
+---
+## ⭕k20 ha a Kezdeményezés már egységes
+
+```
+cd md
+git grep "⭕k20"
+```
 
 <br />
 
