@@ -30,6 +30,9 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 ## Táblázatokat bekezdéssé (perplexity)
 
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/030_05_kepzettsegszintek_kp_igenye.md
+  - script: code/codeblock_to_json__kp_igeny.py
+  - tag: md_codeblock_kepzettsegkp_start
+  - tag: md_codeblock_kepzettsegkp_end
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md
 
 
