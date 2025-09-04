@@ -3,7 +3,9 @@
 <br />
 
 ---
-## Újragenerálni az ábrát
+## Újragenerálni az ábrát Mac alatt
+
+Úgy szebb a screenshot
 
 https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md
 
