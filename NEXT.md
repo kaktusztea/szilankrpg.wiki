@@ -27,6 +27,8 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
 
+<br />
+
 ---
 ## Tradíció képzettségek konverziója új képzettség template-ekre
 
