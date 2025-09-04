@@ -29,6 +29,7 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 ---
 ## Táblázatokat bekezdéssé (perplexity)
 
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_fegyverek_altalanos_szabalyai.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/030_05_kepzettsegszintek_kp_igenye.md
   - Régi táblázat pattern
     - data/patterns/kepzettseg_kp_pattern.json
