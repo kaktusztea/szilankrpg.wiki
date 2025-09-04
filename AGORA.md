@@ -125,6 +125,7 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 
 <br />
 
+
 ---
 ## Élőholtak VÉ regenerációja
 
@@ -138,6 +139,15 @@ Ez maradjon?
 ## VÉ és ÉP regenerálódás szörnyeknél harc közben
 
 [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
+
+<br />
+
+---
+## Faj képességek modellezése
+
+**[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)**
+
+Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
 
 <br />
 
@@ -177,15 +187,6 @@ Csak egyes fajok vehessék fel, ember ne?
 - [Közelharci hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md#k%C3%B6zelharci-h%C3%A1r%C3%ADt%C3%B3fegyverek)
 - [Kardvívó Hárítófegyverek VÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md#kard%C3%ADv%C3%B3-h%C3%A1r%C3%ADt%C3%B3fegyverek)
 - [Hárítófegyver-használat](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/fortelyok.harci/haritofegyver_hasznalat.md) fortély kapcsolódik ([Mf](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/mesterfegyver.md) felvehető)
-
-<br />
-
----
-## Faj képességek modellezése
-
-**[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)**
-
-Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
 
 <br />
 
