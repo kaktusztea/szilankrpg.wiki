@@ -3,13 +3,6 @@
 <br />
 
 ---
-## MGT hatása Tulajdonságpróbákra
-
-"fizikai képzettségpróbákra" rész valahol hiányzik
-
-<br />
-
----
 ## Újragenerálni az ábrát
 
 https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md
