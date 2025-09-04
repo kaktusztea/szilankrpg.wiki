@@ -10,9 +10,8 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 <br />
 
 ---
-## Táblázatokat bekezdéssé (perplexity)
+## code block automatic process to json
 
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_fegyverek_altalanos_szabalyai.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/030_05_kepzettsegszintek_kp_igenye.md
   - Régi táblázat pattern
     - data/patterns/kepzettseg_kp_pattern.json
@@ -28,8 +27,10 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
 
-Tradíció képzettségek konverziója új képzettség template-ekre. Ezzel kezdve:
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/051_01_magasmagia.md
+---
+## Tradíció képzettségek konverziója új képzettség template-ekre
+
+Ezzel kezdve: https://github.com/kaktusztea/szilankrpg/blob/master/md/051_01_magasmagia.md
 
 <br />
 
