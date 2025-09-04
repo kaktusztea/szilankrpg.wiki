@@ -11,6 +11,13 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 
 <br />
 
+
+## tables to code block
+
+https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md
+
+<br />
+
 ---
 ## code block automatic process to json
 
