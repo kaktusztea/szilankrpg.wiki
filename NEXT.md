@@ -31,7 +31,6 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/030_05_kepzettsegszintek_kp_igenye.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/069_04_vedett_terulet_panceldobas.md
 
 
