@@ -65,6 +65,8 @@ NJK paraméter: `VÉ` regeneráció érték
 ---
 ## KÉ számítása, Kezdeményező dobás a k20 rendszerben
 
+ADR doksit csinálni belőle ✅
+
 **Kapcsolódó fejezetek**
 - [Kezdeményező Érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#kezdem%C3%A9nyez%C5%91-%C3%A9rt%C3%A9k-k%C3%A9)
 - [Fegyveres Kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_01_kezdemenyezes.md)
@@ -74,7 +76,7 @@ NJK paraméter: `VÉ` regeneráció érték
 - `1` db `KÉ` értéke lesz mindenkinek ✅
 - megszűntetni a fegyver KÉ-t ✅\
  (Dávid: Kétkezes harcban a fegyverek **KÉ** értékek ne adódjanak össze - ezt is megoldja)
-- 🟢 Bálint: Külön Harcmodor KÉ értékek legyenek esetleg?
+- 🟢 Bálint: Külön Harcmodor KÉ értékek legyenek esetleg? ❌
 
 **Kérdések**
 - Mivel dobjunk? `k20` ✅
@@ -96,46 +98,40 @@ NJK paraméter: `VÉ` regeneráció érték
   - pl. nem csökkent `VÉ`-t az első támadásod a körben
 
 **Gyorsítás ötlet 2** ✅ Legyen ez
-- `1 db` dobás a partinak kör elején, mindenki azt adja hozzá
-- `1 db` dobás az ellenfeleknek kör elején, mindenki azt adja hozzá
+- `1 db k20` dobás a partinak kör elején, mindenki azt adja hozzá
+- `1 db k20` dobás az ellenfeleknek kör elején, mindenki azt adja hozzá
 
 
-🟡 Márk:
+Akciók
+- annyi van, mint ahány támadásod ✅
+- Egy körben max 1 Akciót csinálhatsz, ami nem varázslás, vagy harc - és ez isi 1db Támadást emészt fel ✅
 
-Max 1 Akciót csinálhatsz, ami nem varázslás, vagy harc - ami 1 Támadást emészt fel ✅
-
-
-Harckeret növelés fortély
-- szűnjön meg? Ne
-Gyors varázsló fortély
-- ez is szűnjön meg? Ne
+Fortélyok
+- Harckeret növelés fortély: Maradjon ✅
+- Gyors varázsló fortély: Maradjon ✅
 
 
-Gyors Kezedemény (3. fok)
+Gyors Kezdeményezés (3 fok) fortély
 
 ```
 Bónuszok
 - 4, 8, 12  (tesztelni)
   vagy
 - 5, 10, 15  
-
 ```
 
 
-Varázskeret
-Harckeret
-- ha keverjük kör közben, akkor a kisebb számít. MIN(harci támadás db, varázslás db). Ha ez nincs leírva, beírni.
-
-
-🟡 Márk: Formula Sebesség legyen fix
-- megvan fixen, hogy hányszor varázsolhatok egy körben
+Varázskeret & Harckeret
+- ha keverjük kör közben (ütők ÉS varázslok ugyanabban a körben)
+- a kisebb számít: `MIN(harci támadás db, varázslás db)`
+- Ha ez nincs leírva, beírni.
+- 🟡 Márk: Formula Sebesség legyen fix, így megvan fixen, hogy hányszor varázsolhatok egy körben
 
 <br />
 
-
 ❌ Nem lesz ez ❌
 
-DnD
+### DnD actions
 - attack
 - dash: extra mozgás. sprint
 - disangage: kibontakozás  -manőver
@@ -152,13 +148,9 @@ DnD
 - study: valakit tanulmányozni. Pl. milyen varázslat zajlik. Milyen lény támad épp.
 - utilize: egy tárgy használata, Fegyverrántás.
 
-❌ Nem lesz ez ❌
-
 ```
 ❌ KÉ adná az Akciók számát
-```
 
-```
 ❌ 1 Akcióért Taktikát válthatok harc közben
 ```
 
@@ -191,10 +183,7 @@ NEM kivételes, kiemelkedően rossz dobás. Sima dobás. Beírni mindenhova.
 ---
 ## SP dobás
 
-Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
-
-🟡 Márk: legyen ugyanaz ❌
-
+Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön? ❌
 
 ```
 SP dobás
@@ -217,6 +206,8 @@ SP dobás
 - Ahol "helyzet", "státusz" jellegűek, ott lehet. Viszont ezzel óvatosan, mert hard limitet von ÉS itt nincs Támadó/Védő taktika, amivel el lehet tolni pluszba a `CÉ`-t.
 
 Maradjanak a statikus értékek ✅
+
+Karakteralkotóban lehessen betikkelni őket ✅
 
 <br />
 
@@ -244,6 +235,8 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 ## Erőpróba legyen?
 
 🟡 Márk: legyen ✅
+
+<br />
 
 ---
 ## Tulajdonságpróbánál is számítson a kiemelt siker/kudarc?
@@ -302,13 +295,6 @@ Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
 <br />
 
 ---
-## Teszt harc saját parti karakterek ellen
-
-Egyszerre az összes.
-
-<br />
-
----
 ## Fejlett-látás, Fejlett-hallás, Fejlett-szaglás fortélyok
 
 Csak egyes fajok vehessék fel, ember ne? Lásd [ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)** ✅
@@ -316,6 +302,13 @@ Csak egyes fajok vehessék fel, ember ne? Lásd [ADR: Faj képességek modellez�
 Kevert fajúaknál lehet, de van fonákja ✅
 
 - 🟣Freevo: Sztem jó a mostani "Faj-háttér" követelmény, nem változtatnék rajta semmit. Esetleg annyival kiegészíteném, hogy mi lenne, ha csinálnánk egy "kevert faj" hátteret, ami a játékos által kusztomizálható. Szóval magyarul nem dolgozzuk ki külön az összes lehetséges fajkombinációt, pl. dzsenn-ember, amund-elf, mittudomén, hanem azt mondjuk, hogy van egy "kevert faj háttér", amihez lehet választani 1 db olyan fortélyt, aminek alapból faji követelménye van. Ebbe a logikába bekavar ugye a félelf és a kyr-vérű, de mondhatjuk azt, hogy a szabályok értelmében ezek önálló fajnak számítanak, viszont egy félelf és egy sima ember keveréke már (ugyan genetikailag teljesen embernek számít, de) felvehet egyetlenegy fejlett érzékszervet, mondjuk egy "Fejlett látás"-t VAGY egy "Fejlett hallás"-t, de slussz-passz semmi mást. Ezt azért vezetném be, mert alapvetően az a Szilánk szemlélete, hogy mi odaadjuk a játékosnak az összes alkatrészt, és szerelje össze magának a karakterét azokból. Szóval én megteremteném a lehetőségét ennek a fajta faj-kusztomizációnak is, pont ugyanazért, amiért a kasztokat se nevezzük kasztoknak. Szóval lényeg hogy a klasszikus M.Ó.K.U.S. kasztbeli megkötéseit is kidobtuk, akkor hasonlóképp kidobhatjuk a faji megkötéseket is, de azért észszerű keretek között. 
+
+<br />
+
+---
+## Teszt harc saját parti karakterek ellen
+
+Egyszerre az összes.
 
 <br />
 
