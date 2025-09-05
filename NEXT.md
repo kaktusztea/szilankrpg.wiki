@@ -11,10 +11,10 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 
 <br />
 
-
 ## tables to code block
 
-https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak
 
 <br />
 
