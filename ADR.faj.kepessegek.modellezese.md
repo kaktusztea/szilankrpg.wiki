@@ -7,28 +7,76 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 
 Hogyan modellezzük a fajok egyedi képességeit, egyedi jellemzőit?
 
-Jellemzően ez a `3` típus van:
-- Egyes Tulajdonság határok eltérése a standard `[-5;+5]` tartománytól
-- Egyes spéci Érzék-fortélyok felvehetősége (Infralátás, Ultralátás, Barlangi tájékozódás)
-- Misztikus képességek
-
-A jelenlegi `MODELL-A` Faj-Háttérbe tette az első 2 kategóriát lefedő lehetőségeket.
-
+A jelenlegi `MODELL-B` Faj-Háttérbe tette az első 2 kategóriát lefedő lehetőségeket.
 A harmadik (misztikus képességek) túl táp volt ehhez, ezért tettük be [Szellemi tradíciók](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) alá.
 
 <br />
 
 ---
-## ⚜️`MODELL-A`:  Faj Hátterek + spéci Faj Szellemi-tradíciók (aktuális modell)
+## ⚜️`MODELL-A`: Faj-képzettségek
 
-A karakter faját a választott [Faj háttere](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/021_faj_hatterek.md) adja. Ez lehetőséget ad spéci fortélyok felvételére, mint az Infralátás, Barlangi tájékozódás, Fejlett szaglás, stb. Illetve egyes Tulajdonság határok eltérhetnek a standard `[-5;+5]` tartománytól
+### Faji template képzettség
 
-E mellett vannak spéci, táposabb, mágikus hatásokat tudó fajok, mint a dzsenn, vagy amund
-- nekik is van Faj hátterük ([amund](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/hatterek.faji/amund.md), [dzsenn](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/hatterek.faji/dzsenn.md))
-- plusz a spécijeiket [Szellemi tradíció képzettségekkel](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) modellezzük.
+- Sima képzettség lenne minden fajhoz: "Faj képzettségek". Például: "Faj: Ember" képzettség.
+- A fajokkal kapcsolatos [Szellemi Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) ebbe a template-be olvas be (amund, dzsenn).
+- Faj Hátterek megmaradnak
 
-Az ok, amiért ezt bevezettük: ahol valamilyen mágikus hatást tud a faj kifejteni a spécijeivel, ott csinálunk neki külön Szellemi tradíciót.
+Ez a Faj-képzettség minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/107_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
 
+Három ismeret-kategória van minden fajnál
+- `1.` Egyes Tulajdonság határok eltérése a standard `[-5;+5]` tartománytól
+- `2.` Egyes spéci Érzék-fortélyok felvehetősége (Infralátás, Ultralátás, Barlangi tájékozódás)
+- `3.` Faji  Arkánum (pl. Amund Asztrál). Lehet különféle fajoknak ugyanaz az Arkánumuk, de más képességekkel.
+  - ez adja a misztikus képességeket. Például nem kell hozzá varázstradíció hogy psziből (is) használhatja a Mentálmágiát a dzsenn.
+  - lehetnek követelményei: pl. pszí dzsennél
+  -  gyakorlatilag egy gyengébb mágiaiskola. Minden fajhoz 1 Arkánum van kötve
+    - Pl. Amund: gyengébb Amund-Asztrál mágiaiskola
+    - Pl. Dzsenn: gyengébb Dzsenn-Mentál mágiaiskola
+- `4`. Faji fortély
+  - Khál: "Természetes fegyver"
+  - Ember: 2 ÉP / óra gyógyulás
+- 🟣Freevo: legyenek tiltások is, limitek, nehézségek
+  - pl. elf nekromanciát nehezebben tanulja
+  - ember mindent ugyanúgy tud
+  - kulturális korlátok: x arkánumot nem tanítanak
+
+
+Elf
+- Könnyűléptű
+
+Ember
+- TODO: egy újfajta érzék fortélyokat kitalálni
+- adaptív faj, mindent meg tud tanulni
+- Nagyon alkalmazkodó faj, gyorsabban gyógyulnak, mint a többiek. A bónusz mértéke a "Faj: Ember" képzettségtől függ?
+- gyorsabb gyógyulás
+
+Törpe
+- Természetes anyagok mágiája
+
+Gnómok
+- Természetes anyagok mágiája: mozgatás varázsjelek (Jelmágia módszerrel)
+
+Ork
+- Természetes fegyver
+
+Dzsenn
+- Mentálmágia, mint speciális pszionikus képesség. Ez NEM a Magasmágia Mentálmágiája, vagy a Vulgármágia Mentálmágiája, hanem egy egyedi "dzsenn" Mentálmágia Arkánum.
+- Egyedi, "dzsennes" formulák vannak alatta, mint minden tradíció esetén. Legyen gyengébb (talán), vagy szűkebb scope.
+- Lélek szférát használnak a dzsenn papok (?ez hogy jön ide?)
+
+
+"Kevert fajú": új Faj Háttér (félelf, dzsad)
+- érzék fortélyokat felvehet - OK
+- tulajdonság limit - OK
+- ők NEM tudnak faj Arkánumot tanulni! Így le tudjuk tápolni őket kicsit.
+- a legtöbb lény Yn3ven ilyen
+
+
+Kalandozók (Szilánkkal) választhatnak, hogy biológiailag félelf, de felveszi az Elf képzettséget.
+
+<br />
+
+---
 ### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
@@ -38,34 +86,15 @@ Az ok, amiért ezt bevezettük: ahol valamilyen mágikus hatást tud a faj kifej
 <br />
 
 ---
-## ⚜️`MODELL-B`: Faj-képzettségek
+## ⚜️`MODELL-B`:  Faj Hátterek + spéci Faj Szellemi-tradíciók (aktuális modell)
 
-- Szűnjenek meg a fajokkal kapcsolatos [Szellemi Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md)
-- Szűnjenek meg a Faj Hátterek
+A karakter faját a választott [Faj háttere](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/021_faj_hatterek.md) adja. Ez lehetőséget ad spéci fortélyok felvételére, mint az Infralátás, Barlangi tájékozódás, Fejlett szaglás, stb. Illetve egyes Tulajdonság határok eltérhetnek a standard `[-5;+5]` tartománytól
 
-Sima képzettség lenne minden fajhoz: "Faj képzettségek". Például: "Faj: Ember" képzettség.
+E mellett vannak spéci, táposabb, mágikus hatásokat tudó fajok, mint a dzsenn, vagy amund
+- nekik is van Faj hátterük ([amund](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/hatterek.faji/amund.md), [dzsenn](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/hatterek.faji/dzsenn.md))
+- plusz a spécijeiket [Szellemi tradíció képzettségekkel](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) modellezzük.
 
-Ez a Faj-képzettség minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/107_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
-
-A spéci képességeket IS fortélyként (faj fortély??) egyenként lehetne felvenni (nem muszáj, csak "unlock"-ol a képzettség).
-
-Hogy milyen szinten használja ezeket, azt a Faj képzettség szintje adja meg. Lehet faj-képzettség követelménye is a faj-fortélyoknak.
-
-Például nem kell hozzá varázstradíció hogy psziből (is) használhatja a Mentálmágiát a dzsenn.
-
-<br />
-
-### "Faj: Dzsenn" képzettség
-
-- Mentálmágia, mint speciális pszionikus képesség. Ez NEM a Magasmágia Mentálmágiája, vagy a Vulgármágia Mentálmágiája, hanem egy egyedi "dzsenn" Mentálmágia Arkánum.
-- Egyedi, "dzsennes" formulák vannak alatta, mint minden tradíció esetén. Legyen gyengébb (talán), vagy szűkebb scope.
-- Lélek szférát használnak a dzsenn papok (?ez hogy jön ide?)
-
-<br />
-
-## Faj: Ember képzettség
-
-Az ember nagyon alkalmazkodó faj, gyorsabban gyógyulnak, mint a többiek. A bónusz mértéke a "Faj: Ember" képzettségtől függ?
+Az ok, amiért ezt bevezettük: ahol valamilyen mágikus hatást tud a faj kifejteni a spécijeivel, ott csinálunk neki külön Szellemi tradíciót.
 
 ### 🌀Előny-hátrány
 

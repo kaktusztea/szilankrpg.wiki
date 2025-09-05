@@ -12,8 +12,8 @@ Ami sok időt visz el a játék során:
 - 1 sor magas, sok oszlopos táblázat:
 
 ```
-15 16 17 18 19 20 21 22 23 24 25\
-□  □  □
+15 16 17 18 19 20 21 22 23 24 25
+ □  □  □
 ```
 
 - Beírkálni a JK nevek kezdőbetűit
@@ -71,7 +71,7 @@ Ua. minden, mint a JK view.
 
 `1.` NJK-béla (`45`)    (pallos)         `[ ]` - be lehet jelölni, hogy megvolt a támadás
 `2.` JK Miki  (`43`)   (Hosszúkard)      `[ ]`
-3. JK Freevo (`37`) (varázslás)          `[ ]`
+`3.` JK Freevo (`37`) (varázslás)          `[ ]`
 
 `"History"` gomb (előző körök kezdeményezéseit meg lehet nézni)
 
