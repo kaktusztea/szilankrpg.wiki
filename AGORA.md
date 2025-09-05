@@ -71,38 +71,38 @@ NJK paraméter: `VÉ` regeneráció érték
 - [Varázslás Kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_01_kezdemenyezes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
 
 **Irányelv**
-- `1` db `KÉ` értéke lesz mindenkinek
-- megszűntetni a fegyver KÉ-t (Dávid: Kétkezes harcban a fegyverek **KÉ** értékek ne adódjanak össze - ezt is megoldja)
+- `1` db `KÉ` értéke lesz mindenkinek ✅
+- megszűntetni a fegyver KÉ-t ✅\
+ (Dávid: Kétkezes harcban a fegyverek **KÉ** értékek ne adódjanak össze - ezt is megoldja)
 - 🟢 Bálint: Külön Harcmodor KÉ értékek legyenek esetleg?
 
 **Kérdések**
-- Mivel dobjunk? Felemelhetjük a `TÉ` felbontás szintjére és akkor az is mehet `k20` dobással
-- Költhessünk rá HM-et?
+- Mivel dobjunk? `k20` ✅
+- Költhessünk rá HM-et? ❌
   - 🟢 Bálint: Ha igen, akkor ugyanannyiba kerüljön, mint a `TÉ/VÉ/CÉ`-re költhető (`6`), NE legyen más költségű `KÉ-HM`.
-- **[Gyors Kezdeményezés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md)** megszűnne (**k20** modell: `+1 KÉ / fok`)
   - `k20`  konverzió után: `+1 KÉ / fok` - most épp
   - (k100 eset: `+3 KÉ / fok`)
 
-**Több támadást lehessen leadni akár egymás után is**
+**Több támadást lehessen leadni akár egymás után is** ❌
 - Esetleg többet is lehessen egymás után támadni, mielőtt a másik támad
 - Példa: `-3` vagy `-6`-zel is magasabb a KÉ értékem, mint az ellenfélé
 - Ha úgy is a tied a magasabb, akkor te támadhatsz akkor is
 
-**Gyorsítás ötlet: `1 db` Kezdeményezés némi extrával**
+**Gyorsítás ötlet: `1 db` Kezdeményezés némi extrával** ❌
 - Kezdemenyezést `1x` kelljen csak kidobni mindenkinek a harc kezdetén
 - Ez fixen megadja minden kör kezdeményezését
 - DE: Ha újra akarod dobni a `KÉ`-t, megteheted a következő körök bármelyikének kezdetén
   - cserébe e valami büntit kapsz `1` körre.
   - pl. nem csökkent `VÉ`-t az első támadásod a körben
 
-**Gyorsítás ötlet-2** ✅ Legyen ez
+**Gyorsítás ötlet 2** ✅ Legyen ez
 - `1 db` dobás a partinak kör elején, mindenki azt adja hozzá
 - `1 db` dobás az ellenfeleknek kör elején, mindenki azt adja hozzá
 
 
 🟡 Márk:
 
-Max 1 Akciót csinálhatsz, ami nem varázslás, vagy harc - ami 1 Támadást emészt fel.  ✅
+Max 1 Akciót csinálhatsz, ami nem varázslás, vagy harc - ami 1 Támadást emészt fel ✅
 
 
 Harckeret növelés fortély
