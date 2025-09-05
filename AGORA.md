@@ -106,28 +106,28 @@ Max 1 Akciót csinálhatsz, ami nem varázslás, vagy harc - ami 1 Támadást em
 
 
 Harckeret növelés fortély
-- szűnjön meg?
+- szűnjön meg? Ne
 Gyors varázsló fortély
-- ez is szűnjön meg?
+- ez is szűnjön meg? Ne
 
 
 Gyors Kezedemény (3. fok)
 
 ```
 Bónuszok
-- 4, 8, 12
+- 4, 8, 12  (tesztelni)
   vagy
-- 5, 10, 15  (tesztelni)
+- 5, 10, 15  
 
 ```
 
 
 Varázskeret
 Harckeret
-- ha keverjük kör közben, akkor a kisebb számít. MIN(Harckeret, Varázskeret db). Ha ez nincs leírva, beírni.
+- ha keverjük kör közben, akkor a kisebb számít. MIN(harci támadás db, varázslás db). Ha ez nincs leírva, beírni.
 
 
-🟡 Márk:  Formula Sebesség legyen fix
+🟡 Márk: Formula Sebesség legyen fix
 - megvan fixen, hogy hányszor varázsolhatok egy körben
 
 <br />
@@ -152,20 +152,18 @@ DnD
 - study: valakit tanulmányozni. Pl. milyen varázslat zajlik. Milyen lény támad épp.
 - utilize: egy tárgy használata, Fegyverrántás.
 
-
-
 ❌ Nem lesz ez ❌
 
 ```
-KÉ adná az Akciók számát
+❌ KÉ adná az Akciók számát
 ```
 
 ```
-⭕Kipróbálni
-1 Akcióért Taktikát válthatok harc közben
+❌ 1 Akcióért Taktikát válthatok harc közben
 ```
 
 ```
+❌
 KÉ dobás: 52
 - 5 Akciót ad
 - Közben mondjuk csak 3 Támadásod van
@@ -181,7 +179,7 @@ KÉ dobás: 52
 ---
 ## `1`-es dobás
 
-NEM kivételes, kiemelkedően rossz dobás. Sima dobás
+NEM kivételes, kiemelkedően rossz dobás. Sima dobás. Beírni mindenhova.
 - Tulajdonságpróba
 - Képzettségpróba
 - Kezdeményezés
@@ -195,20 +193,19 @@ NEM kivételes, kiemelkedően rossz dobás. Sima dobás
 
 Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön?
 
-🟡 Márk: legyen ugyanaz.
+🟡 Márk: legyen ugyanaz ❌
 
-Próbáljuk ki.
 
 ```
+SP dobás
+
     1: nem számít kiemelkedően rossznak, sima dobás
 16-19: Előny+1 Sebzésdobás ✅
    20: Előny+2 Sebzésdobás ✅
 
-a.) Túlütés: 4, 8, 12: +3, +6, +9 SP   (mostani rendszer)         ✅
-
-b.) Túlütés: 5, 10:    +4, +8 SP       (2 fokozatú)               ❌
-c.) Túlütés 5-tel: Előny+1 Sebzésdobás (nincs többszörös túlütés) ❌
-
+- ✅ Túlütés: 4, 8, 12: +3, +6, +9 SP   (mostani rendszer)
+- ❌ Túlütés: 5, 10:    +4, +8 SP       (2 fokozatú)
+- ❌ Túlütés 5-tel: Előny+1 Sebzésdobás (nincs többszörös túlütés)
 ```
 
 <br />
@@ -226,7 +223,7 @@ Maradjanak a statikus értékek ✅
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) - KÉ előtt vagy után bejelenteni?
 
-**KÉ előtt ✅**
+**KÉ előtt** ✅
 
 KÉ **előtt**, vagy **után** kell megmondani, hogy milyen taktikát használunk? Jelenleg KÉ előtt.
 
@@ -246,7 +243,7 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 ---
 ## Erőpróba legyen?
 
-🟡 Márk szerint legyen ✅
+🟡 Márk: legyen ✅
 
 ---
 ## Tulajdonságpróbánál is számítson a kiemelt siker/kudarc?
@@ -254,7 +251,7 @@ A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivé
 - [Képzettségpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#sikerkudarc-m%C3%A9rt%C3%A9ke) `+/-6` (**már bevezetve**) ✅
 - [Tulajdonságpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_02_tulajdonsagproba.md) `+/-3` lenne a különbség ✅
 
-✅Valamilyen narratív előnyt adnak, a játékkos találja ki, hogy mit. KM bólinthat
+✅ Valamilyen narratív előnyt adnak, a játékos találja ki, hogy mit. KM bólinthat\
 ✅ Egy rövid időkereten belül lehet csak felhasználni. Egy társam is felhasználhatja ezt az előnyt. Például a társam használja fel az általam hamisított iratot a Befolyásolás próbájánál a kalandon belül.
 
 🟢 Bálint: én megtartanám ezt kizárólag a képzettségpróbákra. A Tulajdonságpróba maradjon a “megvan” / “nincs meg”. 
@@ -270,7 +267,7 @@ Jelenleg az élőholtak Védő Értéke visszaáll minden kör elején.
 
 Ez maradjon?
 
-Igen, de az ÉP-ből kapott VÉ csökk megmarad ✅
+Igen, de az ÉP-ből kapott VÉ csökkenés megmarad ✅
 
 <br />
 
@@ -280,16 +277,15 @@ Igen, de az ÉP-ből kapott VÉ csökk megmarad ✅
 [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
 
 Igen ✅
-- "harcos elme 1,2,3"
+- "Harcos elme 1,2,3.fok" ekvivalens
 vagy
 - Mint az élőholtak:
   - minden kör elején visszaáll a full VÉ ("Teljes VÉ regeneráció" spec. szörny fortély), ÉP-VE nem.
 - ha az ÉP-t is regenerál (pl. vámpír), akkor az ÉP-VÉ-t is vissza regenerálja
   - vagy nekromancia varázslat aura: az élőholtak regenerálódnak
 
-papi varázslat ✅
-- van narratív követelmánye
-- JK VÉ regeneráció
+Papi varázslat: JK VÉ regeneráció ✅
+- van narratív követelménye
 - utána cserébe FP fáradság
 
 <br />
@@ -298,6 +294,8 @@ papi varázslat ✅
 ## Faj képességek modellezése
 
 **[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)**
+
+Lásd ott.
 
 Jelenleg ez az utolsó, nagy horderejű potenciális módosítás a rendszerben.
 
@@ -313,7 +311,9 @@ Egyszerre az összes.
 ---
 ## Fejlett-látás, Fejlett-hallás, Fejlett-szaglás fortélyok
 
-Csak egyes fajok vehessék fel, ember ne?
+Csak egyes fajok vehessék fel, ember ne? Lásd [ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)** ✅
+
+Kevert fajúaknál lehet, de van fonákja ✅
 
 - 🟣Freevo: Sztem jó a mostani "Faj-háttér" követelmény, nem változtatnék rajta semmit. Esetleg annyival kiegészíteném, hogy mi lenne, ha csinálnánk egy "kevert faj" hátteret, ami a játékos által kusztomizálható. Szóval magyarul nem dolgozzuk ki külön az összes lehetséges fajkombinációt, pl. dzsenn-ember, amund-elf, mittudomén, hanem azt mondjuk, hogy van egy "kevert faj háttér", amihez lehet választani 1 db olyan fortélyt, aminek alapból faji követelménye van. Ebbe a logikába bekavar ugye a félelf és a kyr-vérű, de mondhatjuk azt, hogy a szabályok értelmében ezek önálló fajnak számítanak, viszont egy félelf és egy sima ember keveréke már (ugyan genetikailag teljesen embernek számít, de) felvehet egyetlenegy fejlett érzékszervet, mondjuk egy "Fejlett látás"-t VAGY egy "Fejlett hallás"-t, de slussz-passz semmi mást. Ezt azért vezetném be, mert alapvetően az a Szilánk szemlélete, hogy mi odaadjuk a játékosnak az összes alkatrészt, és szerelje össze magának a karakterét azokból. Szóval én megteremteném a lehetőségét ennek a fajta faj-kusztomizációnak is, pont ugyanazért, amiért a kasztokat se nevezzük kasztoknak. Szóval lényeg hogy a klasszikus M.Ó.K.U.S. kasztbeli megkötéseit is kidobtuk, akkor hasonlóképp kidobhatjuk a faji megkötéseket is, de azért észszerű keretek között. 
 
