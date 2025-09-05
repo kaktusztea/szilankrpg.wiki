@@ -1,18 +1,5 @@
 # Agóra
 
-
-### `1` dobás, `20` dobás
-
-```
-Ha sebzés van
-
- 1: -3 SP
-20: +3 SP, k20T: 2
-```
-
-<br />
-
----
 ### Harci akrobatika fortély (`k20`) ⭕
 
 ⚫ Dávid:
@@ -120,7 +107,6 @@ Bónuszok
 - 5, 10, 15  
 ```
 
-
 Varázskeret & Harckeret
 - ha keverjük kör közben (ütők ÉS varázslok ugyanabban a körben)
 - a kisebb számít: `MIN(harci támadás db, varázslás db)`
@@ -183,7 +169,7 @@ NEM kivételes, kiemelkedően rossz dobás. Sima dobás. Beírni mindenhova.
 ---
 ## SP dobás
 
-Ugyanaz a `k20` legyen, mint a TÉ dobás, vagy külön? ❌
+Ugyanaz a `k20` legyen, mint a TÉ dobás?  ❌ Nem, külön marad.
 
 ```
 SP dobás
