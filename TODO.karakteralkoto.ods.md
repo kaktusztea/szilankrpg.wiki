@@ -3,6 +3,10 @@
 ## Csinálható
 
 - A `0` szinten levő fix képzettségek neve is szürke legyen
+- Vértviselet fortély: Erő követelmény ellenőrzése
+- **Akt MGT** hatása (`E76`)
+  - "MGT full" érték automatikus számítása
+  - "Akt MGT" alapján (`3 MGT → -1 TÉ`) ("Vért Viselve" boolean mező check)
 - Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
   - a bónusz helye most a második helyen van fixen
@@ -15,10 +19,6 @@
   - Tudni kéne a CÉ meghatározást, Osztót.
   - Belekalkulálni: Mágikus lövedék gyorsítása
   - Belekalkulálni: Mágikus lövész
-- Vértviselet fortély: Erő követelmény ellenőrzése
-- **MGT**
-  - "MGT full" érték automatikus számítása
-  - "Akt MGT" alapján (`3 MGT == -1 TÉ`) ("Vért Viselve" boolean mező check)
 - Új fegyver: Sárkány ököl (Slan puszta keze) - Várakozás erre: Slan Agóra
 - Mágikus összhang
 
