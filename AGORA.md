@@ -9,7 +9,7 @@
 
 **k20 MODELL-A**
 - célszámokhoz rendelt rögzített plusz `TÉ/VÉ` (táblázat)
-- biztos tudás ér csak, így próba se kell
+- biztos tudás ér csak itt is
 - fortély fokait hogy differenciáljuk?
 
 **k20 MODELL-B**
