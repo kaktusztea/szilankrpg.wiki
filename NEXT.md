@@ -41,6 +41,12 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 <br />
 
 ---
+## Karakteralkotó
+
+[csinálható elemek](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
+
+<br />
+---
 ## ⭕k20 ha a Kezdeményezés már egységes
 
 ```
