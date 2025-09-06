@@ -89,6 +89,35 @@ Kevert fajúaknál lehet, de van fonákja ✅
 
 <br />
 
+### Fajok összegyűjtése
+
+🟡Márk: A Bestiáriumban vannak olyan fajok, amelyek az új faji template segítségével játszható fajjá alakíthatóak, ezáltal bővítve a játékosok opcióit. Próbálok párat kigyűjteni, \*-gal jelölve a reálisabban JK-vá emelhető fajokat:
+- Anatyda\*
+- Buzzgoblin
+- Dvorgaz
+- Erdőpille
+- Feenhar\*
+- Gépszolga
+- Gliád
+- Gyíklény\*
+- Hómanó
+- Homoki elf
+- Ilflind
+- Illouquid
+- Kineta\*
+- Kobold
+- Mutáns ork\*
+- Ogár
+- Sáskaharcos
+- Tűzkobold
+- Zagnol\*
+
+Továbbá vissza lehet emelni a Wier fajt a játékba, a tápjaik jól lekezelhetőek az új template segítségével. Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik. Az udvari ork szerintem maradjon külön faj, önálló faji tradícióval. Az arkánum akár megegyezhet az orkokéval, csak "más varázslatok vannak benne". Bár én még arkánumból is másikat adnék nekik szívem szerint.
+
+Tudom extrém, de a Gépszolgához illene a Teremtés titkos arkánuma. És ezen logikát követve lehet a gnómokhoz is.
+
+<br />
+
 ---
 ## ⚜️`MODELL-B`:  Faj Hátterek + spéci Faj Szellemi-tradíciók (aktuális modell)
 
