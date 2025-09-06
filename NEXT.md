@@ -54,6 +54,16 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 
 <br />
 
+
+---
+## Fajok
+
+- Faj template-ek létrehozása
+- Faj Tradíciók beolvasztása
+- TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese.md)
+
+<br />
+
 ---
 ## code block automatic process to json
 
