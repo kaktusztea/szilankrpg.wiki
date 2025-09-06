@@ -21,15 +21,6 @@ Karakteralkotó adaptáció
 <br />
 
 ---
-## Példák - KÉ hozzáigazítás
-
-[065_01_harci_helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
-- Fegyverrántás váratlanul
-- "KÉ alap: 20"
-
-<br />
-
----
 ## Sebzés
 
 [064_02_06_sebzes](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md)
