@@ -3,76 +3,6 @@
 <br />
 
 ---
-## `1`-es dobás
-
-NEM kivételes, kiemelkedően rossz dobás. Sima dobás. Beírni mindenhova.
-- Tulajdonságpróba
-- Képzettségpróba
-- Kezdeményezés
-- Támadás
-- Sebzés
-
-`20`: csak a Támadó dobásnál kiemelkedő
-
----
-## SP dobás
-
-Ugyanaz a `k20` legyen, mint a TÉ dobás?  ❌ Nem, külön marad.
-
-```
-SP dobás
-
-    1: nem számít kiemelkedően rossznak, sima dobás
-16-19: Előny+1 Sebzésdobás ✅
-   20: Előny+2 Sebzésdobás ✅
-
-- ✅ Túlütés: 4, 8, 12: +3, +6, +9 SP   (mostani rendszer)
-- ❌ Túlütés: 5, 10:    +4, +8 SP       (2 fokozatú)
-- ❌ Túlütés 5-tel: Előny+1 Sebzésdobás (nincs többszörös túlütés)
-```
-
-<br />
-
----
-## [KÉ számítása](ADR.ke.szamitasa)
-
-Lásd az ADR doksit.
-
-<br />
-
----
-## [CÉ módosítók](https://github.com/kaktusztea/szilankrpg/blob/k20/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k)
-
-- Konvertálni őket `Előny/Hátrány` modellre statikus `CÉ` helyett? ❌
-- Ahol "helyzet", "státusz" jellegűek, ott lehet. Viszont ezzel óvatosan, mert hard limitet von ÉS itt nincs Támadó/Védő taktika, amivel el lehet tolni pluszba a `CÉ`-t.
-
-Maradjanak a statikus értékek ✅
-
-Karakteralkotóban lehessen betikkelni őket ✅
-
-<br />
-
----
-## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) - KÉ előtt vagy után bejelenteni?
-
-**KÉ előtt** ✅
-
-KÉ **előtt**, vagy **után** kell megmondani, hogy milyen taktikát használunk? Jelenleg KÉ előtt.
-
-Ha változtatunk, akkor a Kezdeményező taktika kivétellé válik, mert azt... "🔆 Kezdezményezés **előtt** kell bejelentened - ebben kivétel."
-
-A taktikák kör végéig tartanak, nem lehet menet közben módosítani - kivéve ezt a hármat, ahol ez jelölve is van ⇄ szimbólummal:
-- [Fárasztó taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#f%C3%A1raszt%C3%B3-taktika-) ⇄
-- [Visszafogott taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#visszafogott-taktika-) ⇄
-- [Érintő taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#%C3%A9rint%C5%91-taktika-) ⇄
-
-🟢 Bálint: nincs egyértelmű véleményem. Mindazonáltal ez egy nagyon fontos részlet, hiszen ha tudod, hogy ki támad előtted, akkor lehet h más taktikához nyúlsz.
-
-🟣 Freevo: nekem sincs határozott véleményem, de lehet, hogy néhány további játékalkalom után kialakulna. Perpill nem tudom megmondani, mekkora frusztrációt okozna az, ha a KÉ dobás után kiderülne, hogy rossz taktikát választottam. Eddig főleg olyan harcaink voltak, ahol egy ellenfél ellen harcoltunk egyszerre, amiben ennek nem volt jelentősége, de ha sok ellenfél ellen harcolunk, akik maguk is különböző taktikákat használnak, és nem mobként működnek, akkor lehet jelentősége. Szóval ezt sztem ki kéne tesztelni néhány nagyobb kombatban.
-
-<br />
-
----
 ## VÉ és ÉP regenerálódás szörnyeknél harc közben
 
 [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
@@ -108,17 +38,6 @@ Papi varázslat: JK VÉ regeneráció ✅
 🟢 Bálint: én megtartanám ezt kizárólag a képzettségpróbákra. A Tulajdonságpróba maradjon a “megvan” / “nincs meg”. 
 
 🟣 Freevo: erről sincs határozott véleményem, de inkább egyetértek veled, Bálint. Amúgy nem akarjuk jobban definiálni, mit értünk kiemelten nagy hiba és kiemelten jól sikerült próba alatt? Úgy értem, hogy kell-e, tudjuk-e játékmechanikailag konkretizálni a hatást, vagy csak annyit mondunk, hogy "majd a KM kitalál valamit"?
-
-<br />
-
----
-## Élőholtak VÉ regenerációja
-
-Jelenleg az élőholtak Védő Értéke visszaáll minden kör elején.
-
-Ez maradjon?
-
-Igen, de az ÉP-ből kapott VÉ csökkenés megmarad ✅
 
 <br />
 
