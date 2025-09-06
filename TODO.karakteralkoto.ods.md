@@ -2,10 +2,6 @@
 
 ## Csinálható
 
-- `KÉ` egységesítése
-  - fegyver választóból, Teljes harcérték táblázatból KÉ oszlop eltűntetése
-  - fegyver táblázatokból KÉ oszlop eltűntetése
-  - `KÉ` érték kiemelt helyre
 - `CÉ` Módosítók: Karakteralkotóba tegyük be ezeket is választható menübe
 - A `0` szinten levő fix képzettségek neve is szürke legyen
 - Vértviselet fortély: Erő követelmény ellenőrzése

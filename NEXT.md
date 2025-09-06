@@ -3,6 +3,17 @@
 <br />
 
 ---
+## Lovas harc, Léglovas harc fortélyok
+
+Alapeset:
+- régi: "A bónuszok nem adódnak hozzá, de ha `3.szint` alatti a **Lovaglás** képzettség, akkor elszenvedi a harcmodor szokásos harcérték büntetéseit"
+- új: Mi legyen?
+
+Karakteralkotó adaptáció
+
+<br />
+
+---
 ## VÉ és ÉP regenerálódás szörnyeknél harc közben
 
 [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
