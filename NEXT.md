@@ -3,6 +3,15 @@
 <br />
 
 ---
+## Sebzés
+
+[064_02_06_sebzes](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md) - Példák sebzésre
+- `k20` támadás `16-19`: `Előny+1` Sebzésdobásra
+- `k20` támadás `20`: `Előny+2` Sebzésdobásra
+
+<br />
+
+---
 ## Lovas harc, Léglovas harc fortélyok
 
 Alapeset:
@@ -14,6 +23,19 @@ Karakteralkotó adaptáció
 <br />
 
 ---
+## ⭕k20 ha a Kezdeményezés már egységes
+
+```
+cd md
+git grep "⭕k20"
+
+md/065_03_harc_alakzatban.md:+1 VÉ csökkentés   (**⭕k20**)
+md/kepzettsegek.primer.arkanumok/elemi_magia.md:##### ⚡Példavarázslatok **⭕k20**
+```
+
+<br />
+
+---
 ## Karakteralkotó ods
 
 [csinálható elemek kidolgozása](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
@@ -21,21 +43,29 @@ Karakteralkotó adaptáció
 <br />
 
 ---
-## Sebzés
-
-[064_02_06_sebzes](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md)
-- Példák sebzésre
-- (k20 támadás 16-19, 20: Előny+1,2 Sebzésdobásra)
-
-<br />
-
-
----
 ## Fajok
 
 - Faj template-ek létrehozása
 - Faj Tradíciók beolvasztása
 - TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese.md)
+
+<br />
+
+---
+## `k20` távharc
+
+Összehasonlító teszt a korábbi `k100` modell találati esélyeivel.
+
+Már van 2 teszt karakter. Az új karakteralkotóval frissíteni.
+
+Osztó értékekkel játszani.
+
+<br />
+
+---
+## Teszt harc saját parti karakterek ellen
+
+Egyszerre az összes.
 
 <br />
 
@@ -58,30 +88,6 @@ Karakteralkotó adaptáció
     - Ezt is a codeblock_to_json__kp_igeny.py scriptre konvertálni
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
-
-<br />
-
----
-## ⭕k20 ha a Kezdeményezés már egységes
-
-```
-cd md
-git grep "⭕k20"
-```
-
-<br />
-
----
-## `k20` távharc
-
-Összehasonlító teszt a korábbi `k100` modell találati esélyeivel.
-
-<br />
-
----
-## Teszt harc saját parti karakterek ellen
-
-Egyszerre az összes.
 
 <br />
 
