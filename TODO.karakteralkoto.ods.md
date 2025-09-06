@@ -2,6 +2,7 @@
 
 ## Csinálható
 
+- `CÉ` Módosítók: Karakteralkotóba tegyük be ezeket is választható menübe
 - A `0` szinten levő fix képzettségek neve is szürke legyen
 - Vértviselet fortély: Erő követelmény ellenőrzése
 - **Akt MGT** hatása (`E76`)

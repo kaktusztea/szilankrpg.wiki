@@ -20,33 +20,37 @@ Papi varázslat: JK VÉ regeneráció ✅
 <br />
 
 ---
-## Erőpróba legyen?
-
-🟡 Márk: legyen ✅
-
-<br />
-
----
-## Tulajdonságpróbánál is számítson a kiemelt siker/kudarc?
-
-- [Képzettségpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#sikerkudarc-m%C3%A9rt%C3%A9ke) `+/-6` (**már bevezetve**) ✅
-- [Tulajdonságpróbánál](https://github.com/kaktusztea/szilankrpg/blob/master/md/014_02_tulajdonsagproba.md) `+/-3` lenne a különbség ✅
-
-✅ Valamilyen narratív előnyt adnak, a játékos találja ki, hogy mit. KM bólinthat\
-✅ Egy rövid időkereten belül lehet csak felhasználni. Egy társam is felhasználhatja ezt az előnyt. Például a társam használja fel az általam hamisított iratot a Befolyásolás próbájánál a kalandon belül.
-
-🟢 Bálint: én megtartanám ezt kizárólag a képzettségpróbákra. A Tulajdonságpróba maradjon a “megvan” / “nincs meg”. 
-
-🟣 Freevo: erről sincs határozott véleményem, de inkább egyetértek veled, Bálint. Amúgy nem akarjuk jobban definiálni, mit értünk kiemelten nagy hiba és kiemelten jól sikerült próba alatt? Úgy értem, hogy kell-e, tudjuk-e játékmechanikailag konkretizálni a hatást, vagy csak annyit mondunk, hogy "majd a KM kitalál valamit"?
-
-<br />
-
----
 ## Újragenerálni az ábrát Mac alatt
 
 Úgy szebb a screenshot
 
 https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md
+
+<br />
+
+
+---
+## Karakteralkotó ods
+
+[csinálható elemek kidolgozása](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
+
+<br />
+
+---
+## Példák - KÉ hozzáigazítás
+
+[065_01_harci_helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md)
+- Fegyverrántás váratlanul
+- "KÉ alap: 20"
+
+<br />
+
+---
+## Sebzés
+
+[064_02_06_sebzes](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md)
+- Példák sebzésre
+- (k20 támadás 16-19, 20: Előny+1,2 Sebzésdobásra)
 
 <br />
 
@@ -73,9 +77,12 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
 <br />
 
 ---
-## Karakteralkotó ods
+## Mágikus fegyverek
 
-[csinálható elemek kidolgozása](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
+- Átütést adnak leginkább - ez az élőholtak ellen is jó, mert `SFÉ` értékük van
+  - ezt ad elsőnek leginkább
+  - utána, később jöhetnek a `TÉ/VÉ/SP` értékek erősebb mágiánál
+- [064_02_05_fegyver_sebzes_jellege](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_05_fegyver_sebzes_jellege.md)
 
 <br />
 
