@@ -2,57 +2,6 @@
 
 <br />
 
-### Harci akrobatika fortély (`k20`) 
-
-⭕ Karakteralkotót hozzáigazítani
-
-⚫ Dávid:
-- Harci Akrobatika most nem éri meg.
-- Jobban megéri a kimaxolt HM-et felvenni.
-- Legyen vagy ne legyen?
-
-**k20 MODELL-A**
-- célszámokhoz rendelt rögzített plusz `TÉ/VÉ` (táblázat)
-- biztos tudás ér csak itt is
-- fortély fokait hogy differenciáljuk?
-
-🟡 Márk: Akrobatika képzettség követelmény lesz. Hely kell.\
-✅ Legyen ez.
-
-- `1.fok`
-  - Követelmény: Akrobatika `3.szint`
-  - `TÉ:+1, VÉ:+1`
-- `1.fok`
-  - Követelmény: Akrobatika `6.szint`
-  - `TÉ:+2, VÉ:+`
-- `1.fok`
-  - Követelmény: Akrobatika `9.szint`
-  - `TÉ:+3, VÉ:+3`
-
-<br />
-
----
-### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély (`k20`) 
-
-Átdolgozni `k20` modellre.
-
-🟢 Bálint javaslat (lehet, hogy túl bonyolult)
-- `1.fok`: páratlan ellenfél TÉ esetén: `1 VÉ csökk` mérséklése
-- `2.fok`: `1 VÉ csökk` mérséklése
-- `3.fok`: páratlan ellenfél TÉ esetén: `2 VÉ csökk` mérséklése, egyébként `1`
-- `4.fok`: mint most
-
-🟡 Márk\
-✅ Legyen ez.
-
-- `1.fok`: következő kör elején `1 VÉ` regeneráció (⭕vagy `2`?)
-- `2.fok`: következő kör elején `2 VÉ` regeneráció (⭕vagy `4`?)
-- `3.fok`: következő kör elején `3 VÉ` regeneráció (⭕vagy `6`?)
-
-NJK paraméter: `VÉ` regeneráció érték
-
-<br />
-
 ---
 ## `1`-es dobás
 

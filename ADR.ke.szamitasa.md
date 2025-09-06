@@ -22,22 +22,6 @@
 ---
 ### `KÉ` számítása
 
-```
-0 (Konstans)
-Tapaszatalati Szint
-
-+ Konstans: 0
-    Minden karakternek
-+ Gyorsaság
-    A karakter Gyorsaság Tulajdonsága
-+ Intelligencia
-    A karakter Intelligencia Tulajdonsága
-+ Szint
-    A karakter Tapasztalati szintje
-+ Gyors Kezdeményezés fortély KÉ bónusza
-+ Szituációkból adódó módosítók
-+ Mágia hatására kapott módosító
-```
 
 ### Mivel dobjunk?
 
@@ -160,3 +144,15 @@ Csak érdekességképpen.
 - utilize: egy tárgy használata, Fegyverrántás.
 
 ---
+### Speciális szituáció: Harc ÉS Varázslás egy körben ❌
+
+Ezt még akkor használtuk, mikor még külön volt a harc és varázslás KÉ.
+
+Ha olyan speciális helyzet áll elő, hogy harcolni ÉS varázsolni is szeretnél körön belül váltva, akkor:
+- KÉ dobás előtt válassz: melyik `KÉ` értékedet használod: "**Harci KÉ**", vagy "**Varázslás KÉ**".
+- Ha a magasabb értékűt választod, akkor mindenképpen az annak megfelelő típusú támadást kell először kell használnod (harc, varázslás).
+- Ha mire sorra kerülsz mégis váltanál a másik támadási formára (mágia→harci; harci→mágia), akkor automatikusan átváltasz az alacsonyabb KÉ-típus értékére - ezzel vállalva, hogy rögtön hátrébb is eshetsz a sorrendben
+- Viszont ha az alacsonyabb KÉ-típus értéket választod, akkor **bármelyik** támadási formát (mágia/harci) válaszhatod mikor rád kerül a sor
+- Többet is támadhatsz AKKOR ha a választott KÉ-típusban már többet tudsz támadni
+- Támadás/kör: a választott KÉ-típus által adott. Ha támadás típust váltasz, de azzal a típussal nem lenne meg az újabb támadás, akkor természetesen nem is kapod meg.
+
