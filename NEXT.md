@@ -14,16 +14,6 @@ Karakteralkotó adaptáció
 <br />
 
 ---
-## Újragenerálni az ábrát Mac alatt
-
-Úgy szebb a screenshot
-
-https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md
-
-<br />
-
-
----
 ## Karakteralkotó ods
 
 [csinálható elemek kidolgozása](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
