@@ -104,6 +104,13 @@ git grep "⭕k20"
 <br />
 
 ---
+## Teszt harc saját parti karakterek ellen
+
+Egyszerre az összes.
+
+<br />
+
+---
 ## SP to ÉP táblázat egyszerűsítés
 
 - [calc ods doksi](https://github.com/kaktusztea/szilankrpg/raw/master/work/SP_EP_tablazat_modok.ods?raw=true) ahol játszom az értekekkel
