@@ -14,23 +14,6 @@ Karakteralkotó adaptáció
 <br />
 
 ---
-## VÉ és ÉP regenerálódás szörnyeknél harc közben
-
-[Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) fortéllyal azonos hatás egyes szörnyeknél?
-
-- `I.` "Harcos elme 1,2,3.fok" ekvivalens ✅
-- `II.` Mint az élőholtak:
-  - minden kör elején visszaáll a full VÉ ("Teljes VÉ regeneráció" spec. szörny fortély), `ÉP`-ből kapott `VÉ` csökkentés nem
-- `III.` `ÉP`-t is regenerál (pl. vámpír), akkor az `ÉP`-ből kapott `VÉ` csökkentést is visszaregenerálja
-- `IV.`  vagy nekromancia varázslat aura: az élőholtak regenerálódnak
-
-Papi varázslat: JK VÉ regeneráció ✅
-- van narratív követelménye
-- utána cserébe FP fáradság
-
-<br />
-
----
 ## Újragenerálni az ábrát Mac alatt
 
 Úgy szebb a screenshot
@@ -94,16 +77,6 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepz
     - Ezt is a codeblock_to_json__kp_igeny.py scriptre konvertálni
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
-
-<br />
-
----
-## Mágikus fegyverek
-
-- Átütést adnak leginkább - ez az élőholtak ellen is jó, mert `SFÉ` értékük van
-  - ezt ad elsőnek leginkább
-  - utána, később jöhetnek a `TÉ/VÉ/SP` értékek erősebb mágiánál
-- [064_02_05_fegyver_sebzes_jellege](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_05_fegyver_sebzes_jellege.md)
 
 <br />
 
