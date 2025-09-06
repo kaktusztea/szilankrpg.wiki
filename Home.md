@@ -172,6 +172,7 @@
 - [Harckeret számítása](ADR.harckeret)
 - [Hatások, Státuszok](ADR.hatasok.statuszok)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
+- [KÉ számítása](ADR.ke.szamitasa.md)
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) (Konklúzió?)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)

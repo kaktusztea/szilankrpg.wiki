@@ -15,7 +15,7 @@ A harmadik (misztikus képességek) túl táp volt ehhez, ezért tettük be [Sze
 ---
 ## ⚜️`MODELL-A`: Faj-képzettségek
 
-### Faji template képzettség
+### Faji képzettség template
 
 - Sima képzettség lenne minden fajhoz: "Faj képzettségek". Például: "Faj: Ember" képzettség.
 - A fajokkal kapcsolatos [Szellemi Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) ebbe a template-be olvas be (amund, dzsenn).
@@ -40,6 +40,8 @@ Három ismeret-kategória van minden fajnál
   - ember mindent ugyanúgy tud
   - kulturális korlátok: x arkánumot nem tanítanak
 
+
+### Fajok spécijei
 
 Elf
 - Könnyűléptű
@@ -71,17 +73,19 @@ Dzsenn
 - ők NEM tudnak faj Arkánumot tanulni! Így le tudjuk tápolni őket kicsit.
 - a legtöbb lény Yn3ven ilyen
 
-
-Kalandozók (Szilánkkal) választhatnak, hogy biológiailag félelf, de felveszi az Elf képzettséget.
+Kalandozók (Szilánkkal)
+- választhatnak, hogy biológiailag félelf, de felveszi az Elf képzettséget.
 
 <br />
 
 ---
-### 🌀Előny-hátrány
+## Fejlett-látás, Fejlett-hallás, Fejlett-szaglás fortélyok
 
-- Jó, mert {érv-1}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
+Csak egyes fajok vehessék fel, ember ne?
+
+Kevert fajúaknál lehet, de van fonákja ✅
+
+🟣**Freevo**: Sztem jó a mostani "Faj-háttér" követelmény, nem változtatnék rajta semmit. Esetleg annyival kiegészíteném, hogy mi lenne, ha csinálnánk egy "kevert faj" hátteret, ami a játékos által kusztomizálható. Szóval magyarul nem dolgozzuk ki külön az összes lehetséges fajkombinációt, pl. dzsenn-ember, amund-elf, mittudomén, hanem azt mondjuk, hogy van egy "kevert faj háttér", amihez lehet választani 1 db olyan fortélyt, aminek alapból faji követelménye van. Ebbe a logikába bekavar ugye a félelf és a kyr-vérű, de mondhatjuk azt, hogy a szabályok értelmében ezek önálló fajnak számítanak, viszont egy félelf és egy sima ember keveréke már (ugyan genetikailag teljesen embernek számít, de) felvehet egyetlenegy fejlett érzékszervet, mondjuk egy "Fejlett látás"-t VAGY egy "Fejlett hallás"-t, de slussz-passz semmi mást. Ezt azért vezetném be, mert alapvetően az a Szilánk szemlélete, hogy mi odaadjuk a játékosnak az összes alkatrészt, és szerelje össze magának a karakterét azokból. Szóval én megteremteném a lehetőségét ennek a fajta faj-kusztomizációnak is, pont ugyanazért, amiért a kasztokat se nevezzük kasztoknak. Szóval lényeg hogy a klasszikus M.Ó.K.U.S. kasztbeli megkötéseit is kidobtuk, akkor hasonlóképp kidobhatjuk a faji megkötéseket is, de azért észszerű keretek között. 
 
 <br />
 
@@ -95,16 +99,3 @@ E mellett vannak spéci, táposabb, mágikus hatásokat tudó fajok, mint a dzse
 - plusz a spécijeiket [Szellemi tradíció képzettségekkel](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) modellezzük.
 
 Az ok, amiért ezt bevezettük: ahol valamilyen mágikus hatást tud a faj kifejteni a spécijeivel, ott csinálunk neki külön Szellemi tradíciót.
-
-### 🌀Előny-hátrány
-
-- Jó, mert {érv-1}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-
-<br />
-
----
-## Megjegyzések
-
-{megjegyzéseket ide}
