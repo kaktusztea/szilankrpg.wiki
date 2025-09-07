@@ -9,6 +9,14 @@ Oka:
 - `16+` dobás `Előny+1` bónuszt ad Sebzésdobásra
 - `20` dobás `Előny+2` bónuszt ad Sebzésdobásra
 
+```
+Támadó dobás k20 kockája
+
+    1: Sima 1-es dobás
+16-19: Előny+1 Sebzésdobásra 
+   20: Előny+2 Sebzésdobásra
+```
+
 <br />
 
 ---
