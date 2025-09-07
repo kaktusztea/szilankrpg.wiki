@@ -47,10 +47,6 @@ https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se
   ($Harcértékek.$I$59=$Data.$S$32)
   ($Harcértékek.$I$59=$Data.$S$32)  AND ($Alapértékek.C18<$Data.S33)
 ```
----
-### DEBUG
-
-- Harckeret hangoló külső adatcella (fejlesztéshez)
 
 ---
 ### Interaktív
