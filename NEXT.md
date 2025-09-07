@@ -12,24 +12,12 @@
 <br />
 
 ---
-## Lovas harc, Léglovas harc fortélyok
-
-Alapeset:
-- régi: "A bónuszok nem adódnak hozzá, de ha `3.szint` alatti a **Lovaglás** képzettség, akkor elszenvedi a harcmodor szokásos harcérték büntetéseit"
-- új: Mi legyen?
-
-Karakteralkotó adaptáció
-
-<br />
-
----
 ## ⭕k20 ha a Kezdeményezés már egységes
 
 ```
 cd md
 git grep "⭕k20"
 
-md/065_03_harc_alakzatban.md:+1 VÉ csökkentés   (**⭕k20**)
 md/kepzettsegek.primer.arkanumok/elemi_magia.md:##### ⚡Példavarázslatok **⭕k20**
 ```
 
