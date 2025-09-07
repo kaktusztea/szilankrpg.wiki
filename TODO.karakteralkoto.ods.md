@@ -2,12 +2,11 @@
 
 ## Csinálható
 
-- Sebesüles `TÉ` büntiket beleszámolni a harcértékekebe
-- `CÉ` Módosítók: Karakteralkotóba tegyük be ezeket is választható menübe
 - Vértviselet fortély: Erő követelmény ellenőrzése
 - **Akt MGT** hatása (`E76`)
   - "MGT full" érték automatikus számítása
   - "Akt MGT" alapján (`3 MGT → -1 TÉ`) ("Vért Viselve" boolean mező check)
+- `CÉ` Módosítók: Karakteralkotóba tegyük be ezeket is választható menübe
 - Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
   - a bónusz helye most a második helyen van fixen

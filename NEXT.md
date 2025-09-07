@@ -24,13 +24,6 @@ md/kepzettsegek.primer.arkanumok/elemi_magia.md:##### ⚡Példavarázslatok **�
 <br />
 
 ---
-## Karakteralkotó ods
-
-[csinálható elemek kidolgozása](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
-
-<br />
-
----
 ## Fajok
 
 - Faj template-ek létrehozása
@@ -51,9 +44,9 @@ Osztó értékekkel játszani.
 <br />
 
 ---
-## Teszt harc saját parti karakterek ellen
+## Karakteralkotó ods
 
-Egyszerre az összes.
+[csinálható elemek kidolgozása](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
 
 <br />
 
@@ -76,6 +69,13 @@ Egyszerre az összes.
     - Ezt is a codeblock_to_json__kp_igeny.py scriptre konvertálni
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
+
+<br />
+
+---
+## Teszt harc saját parti karakterek ellen
+
+Egyszerre az összes.
 
 <br />
 
