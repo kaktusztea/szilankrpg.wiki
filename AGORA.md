@@ -1,7 +1,7 @@
 # Agóra
 
 ---
-## `Előny+1,2` növeli a sebzés esélyét is
+## Harci helyzetek `Előny+1,2` bónusza növeli a nagyobb sebzés esélyét is
 
 Oka:
 - Harci helyzetek Támadó dobásra sokszor `Előny+1,2` bónuszt adnak
