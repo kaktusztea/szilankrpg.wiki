@@ -1,25 +1,6 @@
 # Agóra
 
 ---
-## Harci helyzetek `Előny+1,2` bónusza növeli a nagyobb sebzés esélyét is
-
-Oka:
-- Harci helyzetek Támadó dobásra sokszor `Előny+1,2` bónuszt adnak
-- Ezzel Támadó dobásnál nő az esély, hogy `16+` dobás jöjjön ki `k20`-on
-- `16+` dobás `Előny+1` bónuszt ad Sebzésdobásra
-- `20` dobás `Előny+2` bónuszt ad Sebzésdobásra
-
-```
-Támadó dobás k20 kockája
-
-    1: Sima 1-es dobás
-16-19: Előny+1 Sebzésdobásra 
-   20: Előny+2 Sebzésdobásra
-```
-
-<br />
-
----
 ## Faj képességek modellezése
 
 **[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)**
