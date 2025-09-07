@@ -2,6 +2,7 @@
 
 ## Csinálható
 
+- Sebesüles `TÉ` büntiket beleszámolni a harcértékekebe
 - `CÉ` Módosítók: Karakteralkotóba tegyük be ezeket is választható menübe
 - Vértviselet fortély: Erő követelmény ellenőrzése
 - **Akt MGT** hatása (`E76`)
@@ -27,6 +28,7 @@
 ---
 ### Good to Have
 
+- Előny/Hátrány legördülőből: condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
 - [import pandas](https://pandas.pydata.org/docs/reference/api/pandas.read_json.html)
 - TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
@@ -47,12 +49,3 @@ https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se
   ($Harcértékek.$I$59=$Data.$S$32)
   ($Harcértékek.$I$59=$Data.$S$32)  AND ($Alapértékek.C18<$Data.S33)
 ```
-
----
-### Interaktív
-- szakítunk a statikus, "nyomtatható" modellel
-- Legyen interaktív, lehessen ki/bekapcsolni status-okat
-- Sebesüles TÉ büntiket beleszámolni a harcértékekebe
-- Előny/Hátrány legördülőből
-  - condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
-- kockadobás mechanizmust beépíteni
