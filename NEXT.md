@@ -6,7 +6,10 @@
 ## Elemi mágia `k20` adaptáció
 
 ```
-md/kepzettsegek.primer.arkanumok/elemi_magia.md:##### ⚡Példavarázslatok **⭕k20**
+md/kepzettsegek.primer.arkanumok/elemi_magia.md
+
+Példavarázslatok TÉ/VÉ értékeinek k20-asítása
+tag: ⭕k20
 ```
 
 <br />

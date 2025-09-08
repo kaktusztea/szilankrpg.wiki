@@ -2,6 +2,10 @@
 
 ## Csinálható
 
+- Távharc fegyverek közé
+  - Mágikus lövedék I.
+  - Mágikus lövedék II.
+  - Mágikus lövedék III.
 - Vértviselet fortély: Erő követelmény ellenőrzése
 - **Akt MGT** hatása (`E76`)
   - "MGT full" érték automatikus számítása
