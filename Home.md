@@ -145,6 +145,7 @@
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
 - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [Játékstílus](ADR.jatekstilus)
+- [SP to ÉP mapping megszűntetése](ADR_sp_to_ep_mapping_megszuntetese.md)
 - [Támadódobás: k100 vs k20](ADR.k100.vs.k20)
 
 ### Misztikus nyitott ADR
