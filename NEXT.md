@@ -7,7 +7,7 @@
 
 - Faj template-ek létrehozása
 - Faj Tradíciók (Szellemi) részei beolvasztása
-- TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese.md)
+- TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese)
 
 <br />
 
