@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Fajok
-
-- Faj template-ek létrehozása
-- Faj Tradíciók (Szellemi) részei beolvasztása
-- TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese)
-
-<br />
-
----
 ## `k20` távharc
 
 Összehasonlító teszt a korábbi `k100` modell találati esélyeivel.
@@ -19,6 +10,15 @@
 Már van 2 teszt karakter. Az új karakteralkotóval frissíteni.
 
 Osztó értékekkel játszani.
+
+<br />
+
+---
+## Fajok
+
+- Faj template-ek létrehozása
+- Faj Tradíciók (Szellemi) részei beolvasztása
+- TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese)
 
 <br />
 
