@@ -12,12 +12,9 @@
 <br />
 
 ---
-## ⭕k20 ha a Kezdeményezés már egységes
+## Elemi mágia `k20` adaptáció
 
 ```
-cd md
-git grep "⭕k20"
-
 md/kepzettsegek.primer.arkanumok/elemi_magia.md:##### ⚡Példavarázslatok **⭕k20**
 ```
 
