@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Sebzés
-
-[064_02_06_sebzes](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_06_sebzes.md) - Példák sebzésre
-- `k20` támadás `16-19`: `Előny+1` Sebzésdobásra
-- `k20` támadás `20`: `Előny+2` Sebzésdobásra
-
-<br />
-
----
 ## Elemi mágia `k20` adaptáció
 
 ```
