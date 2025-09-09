@@ -28,6 +28,17 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 
 <br />
 
+
+---
+## `k20` távharc
+
+Összehasonlító teszt a korábbi `k100` modell találati esélyeivel ([ods files](https://github.com/kaktusztea/szilankrpg.testing/tree/master/k100_vs_k20_ce_teszt))
+
+Jók -e az Osztó és Szorzó értékek?
+
+<br />
+
+
 ---
 ## Harci helyzet: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s-v%C3%A1ratlanul)
 

@@ -3,15 +3,34 @@
 <br />
 
 ---
-## `k20` távharc
+## Mágikus célzás, mágikus lövedék
 
-Összehasonlító teszt a korábbi `k100` modell találati esélyeivel.
+Erre most a [Mágikus célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md) harcmodor használandó
 
-Már van 2 teszt karakter. Az új karakteralkotóval frissíteni.
+→ [STUDY.magikus.celzas](STUDY.magikus.celzas.md)
 
-Osztó értékekkel játszani.
+**Kérdés-1**: a CHM-mel növelt `CÉ` értéke simán ehhez is hozzáadható legyen?
 
-<br />
+**Kérdés-2**: Mesterfegyver fortélyt fel lehessen venni a "Mágikus lövedék" fegyverre?
+
+```
+Mágikus lövedék I (fortély nélkül)
+ CÉ:+1
+ Osztó: 1
+
+Mágikus lövedék II
+ CÉ:+2
+ Osztó: 2
+
+Mágikus lövedék III
+ CÉ:+4
+ Osztó: 3
+
+Mágikus lövedék IV
+ CÉ:+6
+ Osztó: 4
+```
+
 
 ---
 ## Fajok
@@ -26,6 +45,21 @@ Osztó értékekkel játszani.
 ## Karakteralkotó ods
 
 [csinálható elemek kidolgozása](TODO.karakteralkoto.ods#csin%C3%A1lhat%C3%B3)
+
+<br />
+
+---
+## tag feldolgozás probléma
+
+Csak az első tag-párat dolgozza fel egy file-ban.
+
+```
+<!-- tag: md_table_tavfegyver_start -->
+
+<!-- tag: md_table_tavfegyver_end -->
+```
+
+[Példa](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lofegyverek.md)
 
 <br />
 
@@ -48,14 +82,3 @@ Osztó értékekkel játszani.
     - Ezt is a codeblock_to_json__kp_igeny.py scriptre konvertálni
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
     - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
-
-<br />
-
----
-## Teszt harc saját parti karakterek ellen
-
-Egyszerre az összes.
-
-<br />
-
----

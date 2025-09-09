@@ -2,17 +2,19 @@
 
 A varázslók hogyan célozzanak ha lőni akarnak pl. tüzet, villámot, stb?
 
-[073_tavharc_taktikak](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_taktikak.md)
-- "Lásd: [Elemi mágia - Formulák - Őselem idézése](kepzettsegek.primer.arkanumok/elemi_magia.md#őselem-idézése)"
-- ⭕TODO⭕ lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba ⭕
+- [Távharc taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md)
+- "Lásd: [Elemi mágia - Formulák - Őselem idézése](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md#őselem-idézése)"
+
 
 ## Harcmodor
 
 [Mágikus lövészet](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_loveszet.md)
 
 ## Mágikus lövedék
+
 Lásd: Elemi mágia - Formulák - Őselem idézése
-(lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba)
+
+⭕TODO⭕ lehet h ki kéne szedni általános "Mágikus lövedék" szekcióba ⭕
 
 ## [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
 
