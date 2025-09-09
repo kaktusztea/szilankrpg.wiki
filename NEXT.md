@@ -5,7 +5,7 @@
 ---
 ## Mágikus célzás, mágikus lövedék
 
-Erre most a [Mágikus célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md) harcmodor használandó
+→ [Mágikus célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md) harcmodor használandó
 
 → [STUDY.magikus.celzas](STUDY.magikus.celzas.md)
 
@@ -31,6 +31,7 @@ Mágikus lövedék IV
  Osztó: 4
 ```
 
+<br />
 
 ---
 ## Fajok
