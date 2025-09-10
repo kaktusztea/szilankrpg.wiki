@@ -14,13 +14,6 @@ Itt listázzuk, mit kéne tesztelni játékban.
 <br />
 
 ---
-## `TÉ:-20` további támadásokra
-
-A körön belüli `2.` támadástól kezdve `TÉ:-20` módosítóval megy minden támadás.
-
-<br />
-
----
 ## Átlagemberek, városőrök harcértékei
 
 Létrehozni néhányat.
