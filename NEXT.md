@@ -5,13 +5,7 @@
 ---
 ## Mágikus célzás, mágikus lövedék
 
-→ [Mágikus célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md) harcmodor használandó
-
 → [STUDY.magikus.celzas](STUDY.magikus.celzas.md)
-
-**Kérdés-1**: a CHM-mel növelt `CÉ` értéke simán ehhez is hozzáadható legyen?
-
-**Kérdés-2**: Mesterfegyver fortélyt fel lehessen venni a "Mágikus lövedék" fegyverre?
 
 ```
 Mágikus lövedék I (fortély nélkül)
