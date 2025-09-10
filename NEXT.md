@@ -5,25 +5,7 @@
 ---
 ## Mágikus célzás, mágikus lövedék
 
-→ [STUDY.magikus.celzas](STUDY.magikus.celzas.md)
-
-```
-Mágikus lövedék I (fortély nélkül)
- CÉ:+1
- Osztó: 1
-
-Mágikus lövedék II
- CÉ:+2
- Osztó: 2
-
-Mágikus lövedék III
- CÉ:+4
- Osztó: 3
-
-Mágikus lövedék IV
- CÉ:+6
- Osztó: 4
-```
+[STUDY.magikus.celzas](STUDY.magikus.celzas.md)
 
 <br />
 
