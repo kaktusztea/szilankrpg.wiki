@@ -4,7 +4,7 @@
 
 ## Általánosságok
 
-Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésablakkal (tól ig) rendelkeznek, tehát különböző méretű sebzést tudnak alapból és max hordozni.
+Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésablakkal (-tól, -ig) rendelkeznek, tehát különböző méretű sebzést tudnak alapból és max hordozni.
 
 ---
 ## Formák
