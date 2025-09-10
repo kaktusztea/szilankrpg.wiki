@@ -144,12 +144,12 @@
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
 - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [Játékstílus](ADR.jatekstilus)
-- [Mágikus célzás](ADR.magikus.celzas.md)
 - [SP to ÉP mapping megszűntetése](ADR_sp_to_ep_mapping_megszuntetese.md)
 - [Támadódobás: k100 vs k20](ADR.k100.vs.k20)
 
 ### Misztikus nyitott ADR
 
+- [Mágikus célzás](ADR.magikus.celzas.md)
 - [Demonológia](ADR.demonologia)
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
