@@ -1,24 +1,10 @@
 # Mágia célzása
 
-→ [Távolsági harc mágikus lövedékek esetén](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_magikus_lovedekek_eseten.md)
+[Távolsági harc mágikus lövedékek esetén](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_magikus_lovedekek_eseten.md)
 
-→ [Mágikus célzás harcmodor](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md)
-
-→ [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
-
-
----
-## Nyitott kérdések
-
-Mágikus lövedék I, II, III, IV
-
-Átnevezni "Mágia 4 fegyver kategóriára".
-
-Mágiatáv I
-Mágiatáv II
-Mágiatáv III
-Mágiatáv IV
-
+- [Mágikus célzás harcmodor](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md)
+- [Mágiatáv növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magiatav_noveles.md)
+- [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
 
 ---
 ## 🟡Márk gondolatai
