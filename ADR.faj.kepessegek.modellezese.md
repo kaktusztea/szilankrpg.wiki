@@ -68,6 +68,9 @@ Dzsenn
 - Egyedi, "dzsennes" formulák vannak alatta, mint minden tradíció esetén. Legyen gyengébb (talán), vagy szűkebb scope.
 - Lélek szférát használnak a dzsenn papok (?ez hogy jön ide?)
 
+Vérfarkasok, vértigrisek, stb.
+- Valamelyik fajnak lehetne az arkánuma az alakváltás (természetes anyagok mágiája)
+- Erre a legalkalmasabb az Anatyda lenne, mert ők alapból ember kinézetű alakváltók, az egész kontinensen jelen vannak, de azért nincsenek túl sokan
 
 "Kevert fajú": új Faj Háttér (félelf, dzsad)
 - érzék fortélyokat felvehet - OK
