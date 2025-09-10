@@ -45,6 +45,7 @@ Három ismeret-kategória van minden fajnál
 
 Elf
 - Könnyűléptű
+- Bár elsőre a természet adná magát, de az elfeknek az idővel is sajátos kapcsolata van. A faji arkánumuk lehetne az időmágia.
 
 Ember
 - TODO: egy újfajta érzék fortélyokat kitalálni
