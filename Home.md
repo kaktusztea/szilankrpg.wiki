@@ -14,7 +14,7 @@
 - `1.` Maradék **TODO** elemek feldolgozása
   - [NEXT](NEXT)
   - [AGÓRA](AGORA)
-- `2.` [Mágikus célzás](STUDY.magikus.celzas)
+- `2.` [Mágikus célzás](ADR.magikus.celzas.md)
 - `3.` [Képzettségek](TODO.kepzettsegek)
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével. Nem kötelező minden szint biztos tudást és próbát kitölteni. Amit nem töltenénk ki, azt hagyjuk is ki.
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
@@ -32,7 +32,7 @@
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
-  - [Mágia célzás](STUDY.magikus.celzas)
+  - [Mágia célzás](ADR.magikus.celzas.md)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
 
@@ -66,7 +66,6 @@
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
-- [Mágia Meta-kategóriák](STUDY.magia.meta.kategoriak)
 - [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
@@ -77,8 +76,8 @@
 ## Mágia mechanika
 
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
-- [Mágikus célzás](STUDY.magikus.celzas)
 - [Mágia sebzése](STUDY.magia.sebzese)
+- [Mágia Meta-kategóriák](STUDY.magia.meta.kategoriak)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 - [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
 - [TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas)
@@ -145,6 +144,7 @@
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
 - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [Játékstílus](ADR.jatekstilus)
+- [Mágikus célzás](ADR.magikus.celzas.md)
 - [SP to ÉP mapping megszűntetése](ADR_sp_to_ep_mapping_megszuntetese.md)
 - [Támadódobás: k100 vs k20](ADR.k100.vs.k20)
 

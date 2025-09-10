@@ -5,7 +5,7 @@
 ---
 ## Mágikus célzás, mágikus lövedék
 
-[STUDY.magikus.celzas](STUDY.magikus.celzas)
+[ADR.magikus.celzas](ADR.magikus.celzas.md)
 
 <br />
 

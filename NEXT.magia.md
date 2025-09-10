@@ -55,7 +55,7 @@ Filenév számozásuk szakadozott.
 <br />
 
 ---
-## [Mágikus célzás](STUDY.magikus.celzas)
+## [Mágikus célzás](ADR.magikus.celzas.md)
 
 Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 

@@ -14,7 +14,7 @@
 
 ### Várakozik külső függőségre
 
-- [Mágikus célzás](STUDY.magikus.celzas)
+- [Mágikus célzás](ADR.magikus.celzas.md)
   - Távharc fegyverek közé: Mágikus lövedék I, II, III ?? Vagy Villám? - mint fegyverek
   - Tudni kéne a CÉ meghatározást, Osztót.
   - Belekalkulálni: Mágikus lövedék gyorsítása
