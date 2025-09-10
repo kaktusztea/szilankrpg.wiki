@@ -1,5 +1,8 @@
 # Mágia célzása
 
+
+→ [Távolsági harc mágikus lövedékek esetén](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_magikus_lovedekek_eseten.md)
+
 ## Általánosságok
 
 Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésablakkal (tól ig) rendelkeznek, tehát különböző méretű sebzést tudnak alapból és max hordozni.
