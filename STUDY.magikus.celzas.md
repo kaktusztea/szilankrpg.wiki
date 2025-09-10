@@ -1,6 +1,5 @@
 # Mágia célzása
 
-
 → [Távolsági harc mágikus lövedékek esetén](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_magikus_lovedekek_eseten.md)
 
 ## Általánosságok
@@ -21,7 +20,9 @@ Kevésbé pontos, de nagyobb területen tud nagyobb hatást kifejteni
 - alap sebzés: +5
 - max sebzés: +20 
 
+<br />
 
+---
 ### Fegyver: Mágikus lövedék
 
 A varázslótól indul, vagy egy szellemkézzel elért pontból.
@@ -31,7 +32,9 @@ A varázslótól indul, vagy egy szellemkézzel elért pontból.
 - Lehet kinyúlva máshonnan, más szögből indítani -- de ez nehezít
 - Ellen Észleléspróba harc közben: Könnyű nehézség
 
+<br />
 
+---
 ## Fegyver: Mágia adott pontban
 
 Egy távoli pontban létrehozott elemi mágia
@@ -49,6 +52,8 @@ Egy távoli pontban létrehozott elemi mágia
 `Osztó`: alapból `1`
 - Nehézség növeléssel lehet növelni 4-ig (vagy fortéllyal, lásd lenn)
 - Fém páncélokra villám: mágikus lövedéknél az Osztó érték növekszik (+1/+2??) , mert a fém odavonzza a villámot.
+
+<br />
 
 ---
 ## 🟡Márk gondolatai
