@@ -8,6 +8,11 @@ Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésabla
 
 ---
 ## Formák
+
+Az egyes formáknak (pl. Nyíl, Gömb) más-más CÉ-je van és más sebzésablakkal (tól ig) rendelkeznek, tehát különböző méretű sebzést tudnak alapból és max hordozni.
+
+⭕???
+
 ### Nyíl
 Pontosabb, de kisebb energiát tud átadni.
 - CÉ:15
@@ -52,6 +57,12 @@ Egy távoli pontban létrehozott elemi mágia
 `Osztó`: alapból `1`
 - Nehézség növeléssel lehet növelni 4-ig (vagy fortéllyal, lásd lenn)
 - Fém páncélokra villám: mágikus lövedéknél az Osztó érték növekszik (+1/+2??) , mert a fém odavonzza a villámot.
+
+**Távharc Szorzó módosítók**
+
+- más szögből indított lövedék (már ha lehet ilyet): `+1x`
+- a varázstudótól távolabbi pontból indított lövedék: `+1x / 3 méter távolság`
+  - pl. `10` méter távolságra a varázstudótól induljon a tűznyíl: `+3x`
 
 <br />
 
