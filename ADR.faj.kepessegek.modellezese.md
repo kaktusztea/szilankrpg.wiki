@@ -58,10 +58,11 @@ Törpe
 - Természetes anyagok mágiája
 
 Gnómok
-- Természetes anyagok mágiája: mozgatás varázsjelek (Jelmágia módszerrel)
+- Természetes anyagok mágiája: mozgatás varázsjelek (Jelmágia módszerrel), vagy Teremtés arkánuma (ősibb nép, mint az elfek)
 
 Ork
 - Természetes fegyver
+- Nekromancia arkánuma, hogy kicselezzék Orwella átkát
 
 Dzsenn
 - Mentálmágia, mint speciális pszionikus képesség. Ez NEM a Magasmágia Mentálmágiája, vagy a Vulgármágia Mentálmágiája, hanem egy egyedi "dzsenn" Mentálmágia Arkánum.
