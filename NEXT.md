@@ -3,11 +3,24 @@
 <br />
 
 ---
-## Mágikus célzás, mágikus lövedék
+## Csatamágia célzás
 
 [ADR.magikus.celzas](ADR.magikus.celzas.md)
 
-### Probléma-1
+### Mi legyen a Mágiatáv fegyver(ek) Sebessége?
+
+Mi legyen?
+
+### Melyik távharc fortéloyk legyenek használhatóak?
+
+- Képzett célzás: NEM
+- Gyors lövés: ??
+- Közeli lövés: ??
+- Lövés reflexből
+- Mozgó cél mestere
+- Távoli lövés
+
+### Probléma Szorzókkal
 
 [Távolbahatás módja: Lövedék](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_csatamagia_eseten.md#ind%C3%ADt%C3%A1s-pontja)
 
