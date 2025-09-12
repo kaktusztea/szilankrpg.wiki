@@ -90,5 +90,4 @@ Magyarázni, hogy lehet egyszerűen modern világokra adaptálni a rendszert.
 
 Kellenek "gyári", kész karakterek - hasonlóak a kaszt alapú példákhoz - hogy egy kezdő is bele tudjon ugrani.
 
-- Link rá az [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/003_attekintes.md) oldalon.
-- [Átlagemberek harcértékei](TODO.harcrendszer.md#átlagemberek-szintje-értékei)
+Link rá az [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/003_attekintes.md) oldalon.

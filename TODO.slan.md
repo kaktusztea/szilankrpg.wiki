@@ -1,1 +1,0 @@
-🔆Amíg nincs rendesen kidolgozva ([STUDY oldalán](STUDY.slan)), addig ide ne írjunk semmit.

@@ -23,6 +23,12 @@ A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb m
 
 Továbbírni a Nehézségeket a doksiban
 
+Mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrobatika próbát dobatnék. Négy fegyver sebesség van, ez pont jó.
+- Nem alkalmas tárgyak: nem kell hozzá fortély, dobhat képzettség próbát (ha nincs neki, akkor a szokásos levonással)
+- Dobófegyverek: ha nincs minumum Harci akrobatika 1, akkor nem dobhat.
+- Íjak: minimum 2-es fortély szükséges
+- Nyílpuskák: kell a 3-as fortély hozzá
+
 <br />
 
 ---
@@ -52,6 +58,7 @@ Valami jobb kifejezést találni a "Zúzás" harcmodorra.
 
 code block formába
 
+<br />
 
 ---
 ## Csatamágia célzás

@@ -2,9 +2,9 @@
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
-→ [TODO: Képzettségek](TODO.kepzettsegek)
+→ [Karakteralkotó ods]([Karakteralkotó ods](TODO.karakteralkoto.ods) )
 
-→ [LATER](LATER) • [MONITOR](MONITOR) • [OUT OF SYNC](OUT-OF-SYNC) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
+→ [LATER](LATER) • [MONITOR](MONITOR) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
 → [Feature teszt lista](feature.teszt)
 
@@ -36,13 +36,6 @@
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
 
----
-## Karakteralkotás TODOs
-
- - [Karakteralkotó ods](TODO.karakteralkoto.ods) 
- - [Karakteralkotás manual](TODO.karakteralkotas.manual)
-
-<br />
 
 ---
 ---
@@ -217,18 +210,6 @@
 - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
 - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
-- [TODO: Fortélyok](TODO.fortelyok) 
-- [TODO: Harcrendszer](TODO.harcrendszer)
-- [TODO: Hátterek](TODO.hatterek)
-- [TODO: Manőverek](TODO.manoverek)
-- [TODO: Méregrendszer](TODO.meregrendszer)
-- [TODO: Távharc](TODO.tavharc)
-- [TODO: Fegyverek, pajzsok](TODO.fegyverek.pajzsok)
-- [TODO: Vértek, Páncélok](TODO.vertek.pancelok)
 - [temp.fegyver.tablazat.k20](temp.fegyver.tablazat.k20)
 
-Ideiglenesen itt tartjuk ezeket, míg bele nem kezdünk a témájukba:
-- [Mágia](TODO.magia)
-- [Pszí](TODO.pszi)
-- [Slan](TODO.slan)
-- [Tradíciók](TODO.tradiciok)
+
