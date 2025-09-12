@@ -23,7 +23,6 @@ A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb m
 
 Továbbírni a Nehézségeket a doksiban
 
-
 <br />
 
 ---
@@ -33,7 +32,7 @@ MGT hatása harcértékre: lehet, hogy a Vértviselet csökkentése kisebb kéne
 
 Max tám/körre hatása...?
 
-Valahogy el kéne érni, hogy Scorpion ne vegyen fel pikkelyvértet
+Valahogy el kéne érni, hogy Scorpion ne vegyen fel pikkelyvértet.
 
 Max Támad/kör limitált: `MGT/10`...?
 
@@ -43,6 +42,8 @@ Max Támad/kör limitált: `MGT/10`...?
 ## Csatabárd
 
 Vágó sebzést okoz, nem Zúzót.
+
+Valami jobb kifejezést találni a "Zúzás" harcmodorra.
 
 <br />
 
