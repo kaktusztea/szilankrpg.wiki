@@ -48,7 +48,7 @@ Valami jobb kifejezést találni a "Zúzás" harcmodorra.
 
 MGT hatása harcértékre.
 
-Max tám/körre legyen hatása: **Harckeretet csökkentsen az MGT!!!**
+Max tám/körre legyen hatása: **Harckeretet csökkentsen az MGT!!!** Ezt nem mérsékli a Vértviselet.
 
 <br />
 
