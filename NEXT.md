@@ -3,11 +3,14 @@
 <br />
 
 ---
-## Mennyi a max kétkezes harccal?
+## Mennyi a max kétkezes harccal? `6`
 
-Attila 4 támadása hogy jött össze?
-
-Az ő karakterével tesztelni.
+- `21.TSz`
+- Gyorsaság: `+5`
+- Közelharc: `15.szint`
+- Harckeret növelés: `3.fok`
+- Harckeret: `30`
+- `6 = 1+5 támadás/kör` tőrrel (Sebesség: `6`)
 
 <br />
 
@@ -32,19 +35,6 @@ Mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrob
 <br />
 
 ---
-## Vértek
-
-MGT hatása harcértékre: lehet, hogy a Vértviselet csökkentése kisebb kéne legyen.
-
-Max tám/körre hatása...?
-
-Valahogy el kéne érni, hogy Scorpion ne vegyen fel pikkelyvértet.
-
-Max Támad/kör limitált: `MGT/10`...?
-
-<br />
-
----
 ## Csatabárd
 
 Vágó sebzést okoz, nem Zúzót.
@@ -53,10 +43,12 @@ Valami jobb kifejezést találni a "Zúzás" harcmodorra.
 
 <br />
 
-----
-## Képzettség template v3
+---
+## Vértek
 
-code block formába
+MGT hatása harcértékre.
+
+Max tám/körre legyen hatása: **Harckeretet csökkentsen az MGT!!!**
 
 <br />
 
@@ -69,7 +61,7 @@ code block formába
 
 Mi legyen?
 
-### Melyik távharc fortéloyk legyenek használhatóak?
+### Melyik távharc fortélyok legyenek használhatóak?
 
 - Képzett célzás: NEM
 - Gyors lövés: ??
@@ -101,14 +93,6 @@ Ezzel nem lehet trükközni, hogy
 <br />
 
 ---
-## Távharc VÉ
-
-- rövid, tömör jegyzet code blockban
-- screenshot
-
-<br />
-
----
 ## Szabad Fortélyok db
 
 #### MODELL-A
@@ -122,7 +106,6 @@ A "kiterjesztős képzettségek" szint összegéből jöjjön inkább valami ké
 Minden kiterjesztős képzettséghez kapsz `1 db` fortélyt ingyen.
 
 <br />
-
 
 ---
 ## Fajok

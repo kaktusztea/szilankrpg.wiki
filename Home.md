@@ -118,8 +118,7 @@
 
 - [Raw pszí](RAW.pszi)
 - [Pszí STUDY](STUDY.pszi)
-- [Pszí diszciplínák ömlesztve](STUDY.pszi.diszciplinak)
-  - [Telepátia diszciplína](STUDY.pszi.diszciplina.telepatia)
+- [Pszí diszciplínák ömlesztve](STUDY.pszi.diszciplinak) • [Telepátia diszciplína](STUDY.pszi.diszciplina.telepatia)
 
 <br/>
 
@@ -177,8 +176,7 @@
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
 - [Szilánk](ADR.szilank)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
-- [Több támadás, Harckeret modell](ADR.tobb.tamadas.harckeret.modell)
-  - egyelőre lezárva, ha van új modell, újranyitni
+- [Több támadás, Harckeret modell](ADR.tobb.tamadas.harckeret.modell) (egyelőre lezárva, ha van új modell, újranyitni)
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
 <br />
