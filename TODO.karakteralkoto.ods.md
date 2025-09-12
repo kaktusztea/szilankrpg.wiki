@@ -2,7 +2,11 @@
 
 ## Csinálható
 
-- Vértviselet fortély: Erő követelmény ellenőrzése
+- Vértviselet fortély
+  - Erő követelmény ellenőrzése
+  - Pancel lefedettseg % választó menü csak ezekkel az értékekkel:
+  -  `0, 50, 60, 70, 80, 90, 100`
+  - `50`: csak torzó
 - **Akt MGT** hatása (`E76`)
   - "MGT full" érték automatikus számítása
   - "Akt MGT" alapján (`3 MGT → -1 TÉ`) ("Vért Viselve" boolean mező check)

@@ -4,6 +4,12 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
+---
+## Varázslatok dinamikus keret csökkentése
+
+🟡Márk: Baromi hosszadalmas. Legyen simán `1-1` támadást felemésztő...
+
+<br />
 
 ---
 ## Fortély: 1:1 konkrét varázslathoz

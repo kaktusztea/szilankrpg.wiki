@@ -3,6 +3,56 @@
 <br />
 
 ---
+## Mennyi a max kétkezes harccal?
+
+Attila 4 támadása hogy jött össze?
+
+Az ő karakterével tesztelni.
+
+<br />
+
+---
+## Manőverek alkalmazása
+
+A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb megtalálása..?
+
+<br />
+
+---
+## Szándékos kitérés lövés elől
+
+Továbbírni a Nehézségeket a doksiban
+
+
+<br />
+
+---
+## Vértek
+
+MGT hatása harcértékre: lehet, hogy a Vértviselet csökkentése kisebb kéne legyen.
+
+Max tám/körre hatása...?
+
+Valahogy el kéne érni, hogy Scorpion ne vegyen fel pikkelyvértet
+
+Max Támad/kör limitált: `MGT/10`...?
+
+<br />
+
+---
+## Csatabárd
+
+Vágó sebzést okoz, nem Zúzót.
+
+<br />
+
+----
+## Képzettség template v3
+
+code block formába
+
+
+---
 ## Csatamágia célzás
 
 [ADR.magikus.celzas](ADR.magikus.celzas.md)
@@ -41,6 +91,30 @@ Ezzel nem lehet trükközni, hogy
 - Ez Szorzó macerál, nem Osztót.
 
 <br />
+
+---
+## Távharc VÉ
+
+- rövid, tömör jegyzet code blockban
+- screenshot
+
+<br />
+
+---
+## Szabad Fortélyok db
+
+#### MODELL-A
+
+Most `1/TSz`. Ez nem jó.
+
+#### MODELL-B
+
+A "kiterjesztős képzettségek" szint összegéből jöjjön inkább valami képlettel.
+
+Minden kiterjesztős képzettséghez kapsz `1 db` fortélyt ingyen.
+
+<br />
+
 
 ---
 ## Fajok
