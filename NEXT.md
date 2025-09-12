@@ -21,7 +21,7 @@ A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb m
 ---
 ## Szándékos kitérés lövés elől
 
-Továbbírni a Nehézségeket a doksiban
+Nehézségeket a doksiban: Átírni képzettségpróbára, plusz több nehézséget felsorolni még több távra
 
 Mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrobatika próbát dobatnék. Négy fegyver sebesség van, ez pont jó.
 - Nem alkalmas tárgyak: nem kell hozzá fortély, dobhat képzettség próbát (ha nincs neki, akkor a szokásos levonással)
