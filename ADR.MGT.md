@@ -172,3 +172,21 @@ Rossz méretű vért
 +3: közepesen más méret
 +6: nagyon más méret
 ```
+
+### MGT Erő követelménye
+
+```
+Full MGT   Erő követelmény
+3-7            +1
+8-10           +2
+11-13          +3
+14-17          +4
+```
+
+### Hozzáigazítani
+
+- 069_01_pancelok_jellemzoi
+- 082_statuszok
+  - Páncél akadályoztatása (1 MGT, ♾️ MGT)
+- 069_05_vertviselet_fortely_bonuszai
+- 069_07_pancel_peldak
