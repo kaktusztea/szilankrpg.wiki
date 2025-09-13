@@ -15,18 +15,6 @@ Hozzáigazítani:
 <br />
 
 ---
-## Mennyi a max kétkezes harccal? `6`
-
-- `21.TSz`
-- Gyorsaság: `+5`
-- Közelharc: `15.szint`
-- Harckeret növelés: `3.fok`
-- Harckeret: `30`
-- `6 = 1+5 támadás/kör` tőrrel (Sebesség: `6`)
-
-<br />
-
----
 ## Manőverek alkalmazása
 
 A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb megtalálása..?
