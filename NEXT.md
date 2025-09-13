@@ -19,6 +19,8 @@ Hozzáigazítani:
 
 A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb megtalálása..?
 
+Összefoglaló táblázat csak lépésekkel és Nehézségekkel.
+
 <br />
 
 ---
