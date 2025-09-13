@@ -2,7 +2,7 @@
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
-→ [Karakteralkotó ods]([Karakteralkotó ods](TODO.karakteralkoto.ods) )
+→ [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 → [LATER](LATER) • [MONITOR](MONITOR) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
