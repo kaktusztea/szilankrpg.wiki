@@ -50,7 +50,12 @@ MGT hatása harcértékre.
 
 Max tám/körre legyen hatása: **Harckeretet csökkentsen az MGT!!!** Ezt nem mérsékli a Vértviselet.
 
-<br />
+Csak Nehézvértviselet fortély legyen (lemez). Az adjon csak `TÉ` büntetést.
+
+Harci akrobatikát csak vért nélkül lehessen? Ezzel kellően egyedi jellemző lesz.
+
+## MGT
+
 
 ---
 ## Csatamágia célzás

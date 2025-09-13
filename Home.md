@@ -130,12 +130,13 @@
 
 ### Standard nyitott ADR
 
-- [ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
+- [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - **Fortélyok táp-kategóriái**
   - [Rendszer](ADR.fortelyok.tap.kategoriai)
   - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
-- [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [Játékstílus](ADR.jatekstilus)
+- [MGT modellek](ADR.MGT.md)
+- [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [SP to ÉP mapping megszűntetése](ADR_sp_to_ep_mapping_megszuntetese)
 - [Támadódobás: k100 vs k20](ADR.k100.vs.k20)
 
