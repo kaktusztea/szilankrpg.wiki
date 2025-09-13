@@ -46,18 +46,9 @@ Valami jobb kifejezést találni a "Zúzás" harcmodorra.
 <br />
 
 ---
-## Vértek
+## Harci akrobatika
 
-MGT hatása harcértékre.
-
-Max tám/körre legyen hatása: **Harckeretet csökkentsen az MGT!!!** Ezt nem mérsékli a Vértviselet.
-
-Csak Nehézvértviselet fortély legyen (lemez). Az adjon csak `TÉ` büntetést.
-
-Harci akrobatikát csak vért nélkül lehessen? Ezzel kellően egyedi jellemző lesz.
-
-## MGT
-
+Csak vért nélkül lehessen? Ezzel kellően egyedi jellemző lesz.
 
 ---
 ## Csatamágia célzás
