@@ -10,6 +10,8 @@ Hozzáigazítani:
 - 064_03_peldaharc
 - 069_05_vertviselet_fortely_bonuszai
 - 069_07_pancel_peldak
+- 069_06_pancel_ara: kidolgozottság Ár szorzó eltűnt
+  "A **Kidolgozottság** szorzót a Vértek kidolgozottsága táblázat tartalmazza. Érthető módon ha jobb a kidolgozottság, drágább a páncél."
 
 <br />
 
