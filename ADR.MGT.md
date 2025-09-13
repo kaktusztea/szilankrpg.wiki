@@ -121,15 +121,15 @@ Lemezvértek
 ```
 MGT: nem merev, nem fém
 
-Torzó 
+Torzó
  1: Posztó
  2: Fegyverkabát
  4: Bőr
 
 Plusz tag (max 5 db) ↑
-  Átlagos    : 0.5  
-  Pocsék     : 1.5
-  Mestermunka: 0
+ 0.5: Átlagos
+ 1.5: Pocsék
+ 0: Mestermunka
 ```
 
 ```
@@ -140,9 +140,9 @@ Torzó
  7: Lánc/Sodrony
 
 Plusz tag (max 5 db) ↑
-  1: Átlagos
-  2: Pocsék
-  0.25: Mestermunka
+ 1: Átlagos
+ 2: Pocsék
+ 0.25: Mestermunka
 ```
 
 ```
