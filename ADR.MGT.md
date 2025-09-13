@@ -185,8 +185,8 @@ Full MGT   Erő követelmény
 
 ### Hozzáigazítani
 
-- 069_01_pancelok_jellemzoi
-- 082_statuszok
-  - Páncél akadályoztatása (1 MGT, ♾️ MGT)
+- 064_03_peldaharc
 - 069_05_vertviselet_fortely_bonuszai
 - 069_07_pancel_peldak
+- _____DONE - 082_statuszok
+- __DONE 069_01_pancelok_jellemzoi
