@@ -10,8 +10,7 @@ Hozzáigazítani:
 - 064_03_peldaharc
 - 069_05_vertviselet_fortely_bonuszai
 - 069_07_pancel_peldak
-- 069_06_pancel_ara: kidolgozottság Ár szorzó eltűnt
-  "A **Kidolgozottság** szorzót a Vértek kidolgozottsága táblázat tartalmazza. Érthető módon ha jobb a kidolgozottság, drágább a páncél."
+- 069_06_pancel_ara: a kidolgozottság Ár egy sima, [rövidebb táblázat lett](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md#%C3%A1r-szorz%C3%B3). Ki lehet még így számolni az árat?
 
 <br />
 
