@@ -119,50 +119,51 @@ Lemezvértek
 
 
 ```
-MGT: nem merev, nem fém
+MGT: Könnyűvért, nem fém
 
-Torzó
- 1: Posztó
- 2: Fegyverkabát
- 4: Bőr
+Torzó MGT
+ 2: Posztó
+ 3: Fegyverkabát
+ 5: Bőr
 
-Plusz tag (max 5 db) ↑
++ tag MGT (max 5 db) ↑
+ 1: Pocsék
  0.5: Átlagos
- 1.5: Pocsék
  0: Mestermunka
 ```
 
+
 ```
-MGT: nem merev, fém
+MGT: Könnyűvért, fém
 
-Torzó
- 5: Brigantin
- 7: Lánc/Sodrony
+Torzó MGT
+ 6: Brigantin
+ 8: Lánc/Sodrony
 
-Plusz tag (max 5 db) ↑
- 1: Átlagos
++ tag MGT (max 5 db) ↑
  2: Pocsék
+ 1: Átlagos
  0.25: Mestermunka
 ```
 
 ```
-MGT: merev, fém
+MGT Nehézfém
 
-Torzó
+Torzó MGT
  8: Pikkely
- 9: Lemez
+10: Lemez
 
-Plusz tag (max 5 db) ↑
- +1: Átlagos
- +2: Pocsék 
- +0.5: Mestermunka
++ tag MGT (max 5 db) ↑
+ +3: Pocsék
+ +2: Átlagos
+ +1: Mestermunka
 
 Fémalapanyag
  +0: Acél
  +2: Bronz
  -2: Abbitacél
--3: Mithrill
--5: Lunír      
+-4: Mithrill
+-6: Lunír      
 ```
 
 ```
@@ -177,16 +178,8 @@ Rossz méretű vért
 
 ```
 Full MGT   Erő követelmény
-3-7            +1
-8-10           +2
-11-13          +3
-14-17          +4
+3-7            +0
+8-10           +1
+11-13          +2
+14-17          +3
 ```
-
-### Hozzáigazítani
-
-- 064_03_peldaharc
-- 069_05_vertviselet_fortely_bonuszai
-- 069_07_pancel_peldak
-- _____DONE - 082_statuszok
-- __DONE 069_01_pancelok_jellemzoi

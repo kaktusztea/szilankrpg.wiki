@@ -3,6 +3,17 @@
 <br />
 
 ---
+## [Új MGT](ADR.MGT#%EF%B8%8F-modell-b-mgt-harckeretet-cs%C3%B6kkent)
+
+Hozzáigazítani:
+
+- 064_03_peldaharc
+- 069_05_vertviselet_fortely_bonuszai
+- 069_07_pancel_peldak
+
+<br />
+
+---
 ## Mennyi a max kétkezes harccal? `6`
 
 - `21.TSz`
