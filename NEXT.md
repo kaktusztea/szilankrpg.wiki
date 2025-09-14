@@ -35,6 +35,10 @@ Mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrob
 - Íjak: minimum 2-es fortély szükséges
 - Nyílpuskák: kell a 3-as fortély hozzá
 
+### Harci akrobatika
+
+Csak vért nélkül lehessen? Ezzel kellően egyedi jellemző lenne.
+
 <br />
 
 ---
@@ -43,13 +47,6 @@ Mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrob
 Vágó sebzést okoz, nem Zúzót.
 
 Valami jobb kifejezést találni a "Zúzás" harcmodorra.
-
-<br />
-
----
-## Harci akrobatika
-
-Csak vért nélkül lehessen? Ezzel kellően egyedi jellemző lesz.
 
 <br />
 
