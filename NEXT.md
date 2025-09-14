@@ -10,6 +10,40 @@
 <br />
 
 ---
+## Doksi
+
+Harckeret büntiből lejön az Erő Tulajdonság. NEM! Az MGT-ből jön le! Nehogy duplán számoljuk!
+
+<br />
+
+---
+## Akinek nincs Akrobatikája és rálőnek
+
+Átmehet kiszámíthatatlanul mozgó állapotba?
+
+<br />
+
+---
+## KÉ sync
+
+063_05_tamadasok_szama_varazslaskor
+
+<br />
+
+---
+## 1 db Harckeret legyen
+
+(Gyorsaság-on kívül Intelligencia is számítson be?)
+- így nem lenne Varázskeret
+- Formulák Sebessége. Komplexitás és Erősség valamilyen matematikai kutyulékából jöjjön ki. Ami Erős és/vagy Komplex, annak legyen magasabb a Sebessége.
+ - Formula-1: 6
+ - Formula-2: 7
+ - Formula-3: 8
+ - Formula-4: 9
+
+<br />
+
+---
 ## Manőverek alkalmazása
 
 A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb megtalálása..?
