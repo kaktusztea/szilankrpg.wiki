@@ -2,7 +2,6 @@
 
 ## Csinálható
 
-- Nehézvértviselet fortély:  Erő követelmény ellenőrzése
 - `CÉ` Módosítók: Karakteralkotóba tegyük be ezeket is választható menübe
 - Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
