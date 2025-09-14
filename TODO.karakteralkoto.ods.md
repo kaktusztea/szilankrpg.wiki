@@ -11,11 +11,6 @@
 
 ### Várakozik külső függőségre
 
-- [Mágikus célzás](ADR.magikus.celzas.md)
-  - Távharc fegyverek közé: Mágikus lövedék I, II, III ?? Vagy Villám? - mint fegyverek
-  - Tudni kéne a CÉ meghatározást, Osztót.
-  - Belekalkulálni: Mágikus lövedék gyorsítása
-  - Belekalkulálni: Mágikus lövész
 - Új fegyver: Sárkány ököl (Slan puszta keze) - Várakozás erre: Slan Agóra
 - Mágikus összhang
 
