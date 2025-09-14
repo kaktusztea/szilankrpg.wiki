@@ -9,6 +9,9 @@
   - a bónusz helye most a második helyen van fixen
 - Hárítófegyverek beszámítása
 
+<br />
+
+---
 ### Várakozik külső függőségre
 
 - Új fegyver: Sárkány ököl (Slan puszta keze) - Várakozás erre: Slan Agóra
