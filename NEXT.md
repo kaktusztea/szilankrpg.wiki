@@ -50,6 +50,8 @@ Valami jobb kifejezést találni a "Zúzás" harcmodorra.
 
 Csak vért nélkül lehessen? Ezzel kellően egyedi jellemző lesz.
 
+<br />
+
 ---
 ## Csatamágia célzás
 
