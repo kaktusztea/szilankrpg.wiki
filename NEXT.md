@@ -3,13 +3,6 @@
 <br />
 
 ---
-## [Új MGT](ADR.MGT#%EF%B8%8F-modell-b-mgt-harckeretet-cs%C3%B6kkent)
-
-Árak: 069_07_pancel_peldak
-
-<br />
-
----
 ## Akinek nincs Akrobatikája és rálőnek
 
 Átmehet kiszámíthatatlanul mozgó állapotba?
