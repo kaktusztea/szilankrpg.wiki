@@ -1,5 +1,35 @@
 # Agóra
 
+<br />
+
+🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+
+---
+## Harci akrobatika
+
+Csak vért nélkül lehessen használni? Ezzel kellően egyedi jellemző lenne.
+
+<br />
+
+---
+## Akinek nincs Akrobatikája és rálőnek
+
+Ha nyeri a Kezdeményezést, akkor átmehet kiszámíthatatlanul mozgó állapotba?
+
+Ez azért fontos, mert különben agyaggalamb lövészet lesz.
+
+<br />
+
+---
+## Zúzás harcmodor
+
+Valami jobb kifejezést találni, mert vannak vágó- és szúrófegyverek
+
+- 🟢Bálint: Pusztítás - én visszatérnék erre
+- 🟡Márk: Kaszabolás, Csapás
+
+<br />
+
 ---
 ## Faj képességek modellezése
 

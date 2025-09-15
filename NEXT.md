@@ -3,29 +3,34 @@
 <br />
 
 ---
-## Akinek nincs Akrobatikája és rálőnek
+## Szabad Fortélyok db
 
-Átmehet kiszámíthatatlanul mozgó állapotba?
+#### MODELL-A
+
+Most `1/TSz`. Ez nem jó.
+
+#### MODELL-B
+
+A "kiterjesztős képzettségek" szint összegéből jöjjön inkább valami képlettel.
+
+Minden kiterjesztős képzettséghez kapsz `1 db` Szabad fortélyt ingyen, a többi venni kell.
 
 <br />
 
 ---
-## KÉ sync
+## Szándékos kitérés lövés elől
 
-063_05_tamadasok_szama_varazslaskor
+Akrobatika képzettségpróba legyen.
 
-<br />
+Nehézségeket képzettségpróba célszámokra átírni, plusz több nehézséget felsorolni még több távra.
 
----
-## 1 db Harckeret legyen
+**Követelmények még nyitottak:**
 
-(Gyorsaság-on kívül Intelligencia is számítson be?)
-- így nem lenne Varázskeret
-- Formulák Sebessége. Komplexitás és Erősség valamilyen matematikai kutyulékából jöjjön ki. Ami Erős és/vagy Komplex, annak legyen magasabb a Sebessége.
- - Formula-1: 6
- - Formula-2: 7
- - Formula-3: 8
- - Formula-4: 9
+🟡Márk: mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrobatika próbát dobatnék. Négy fegyver sebesség van, ez pont jó.
+- Nem alkalmas tárgyak: nem kell hozzá fortély, dobhat képzettség próbát (ha nincs neki, akkor a szokásos levonással)
+- Dobófegyverek: ha nincs minumum Harci akrobatika 1, akkor nem dobhat. 🟢Bálint: szerintem itt még dobhasson
+- Íjak: minimum 2-es fortély szükséges.🟢Bálint: 1.fok szükséges
+- Nyílpuskák: kell a 3-as fortély hozzá🟢Bálint: 2.fok szükséges
 
 <br />
 
@@ -34,33 +39,7 @@
 
 A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb megtalálása..?
 
-Összefoglaló táblázat csak lépésekkel és Nehézségekkel.
-
-<br />
-
----
-## Szándékos kitérés lövés elől
-
-Nehézségeket a doksiban: Átírni képzettségpróbára, plusz több nehézséget felsorolni még több távra
-
-Mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrobatika próbát dobatnék. Négy fegyver sebesség van, ez pont jó.
-- Nem alkalmas tárgyak: nem kell hozzá fortély, dobhat képzettség próbát (ha nincs neki, akkor a szokásos levonással)
-- Dobófegyverek: ha nincs minumum Harci akrobatika 1, akkor nem dobhat.
-- Íjak: minimum 2-es fortély szükséges
-- Nyílpuskák: kell a 3-as fortély hozzá
-
-### Harci akrobatika
-
-Csak vért nélkül lehessen? Ezzel kellően egyedi jellemző lenne.
-
-<br />
-
----
-## Csatabárd
-
-Vágó sebzést okoz, nem Zúzót.
-
-Valami jobb kifejezést találni a "Zúzás" harcmodorra.
+Összefoglaló táblázat csak lépésekkel (`MEV`) és Nehézségekkel.
 
 <br />
 
@@ -101,21 +80,6 @@ Szorzó nehezítés
 Ezzel nem lehet trükközni, hogy
 - 15 méterre pont előre teszem az indítás pontját és alacsonyabb Célpont VÉ lesz, mintha simán lőnék?
 - Ez Szorzó macerál, nem Osztót.
-
-<br />
-
----
-## Szabad Fortélyok db
-
-#### MODELL-A
-
-Most `1/TSz`. Ez nem jó.
-
-#### MODELL-B
-
-A "kiterjesztős képzettségek" szint összegéből jöjjön inkább valami képlettel.
-
-Minden kiterjesztős képzettséghez kapsz `1 db` fortélyt ingyen.
 
 <br />
 

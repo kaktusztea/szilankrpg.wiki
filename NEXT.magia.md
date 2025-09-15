@@ -9,6 +9,16 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 🟡Márk: Baromi hosszadalmas. Legyen simán `1-1` támadást felemésztő...
 
+### 1 db Harckeret legyen?
+
+(Gyorsaság-on kívül Intelligencia is számítson be?)
+- így nem lenne Varázskeret
+- Formulák Sebessége. Komplexitás és Erősség valamilyen matematikai kutyulékából jöjjön ki. Ami Erős és/vagy Komplex, annak legyen magasabb a Sebessége.
+ - Formula-1: 6
+ - Formula-2: 7
+ - Formula-3: 8
+ - Formula-4: 9
+
 <br />
 
 ---
