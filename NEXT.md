@@ -10,13 +10,6 @@
 <br />
 
 ---
-## Doksi
-
-Harckeret büntiből lejön az Erő Tulajdonság. NEM! Az MGT-ből jön le! Nehogy duplán számoljuk!
-
-<br />
-
----
 ## Akinek nincs Akrobatikája és rálőnek
 
 Átmehet kiszámíthatatlanul mozgó állapotba?
