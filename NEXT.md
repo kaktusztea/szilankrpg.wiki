@@ -54,9 +54,11 @@ Mi legyen?
 
 ### Melyik távharc fortélyok legyenek használhatóak?
 
-- Képzett célzás: NEM
-- Gyors lövés: ??
-- Közeli lövés: ??
+Szerintem egyik sem. Ezek az íjászok, lövlszek sajátjai. Ne tegyük őket feleslegessé a mágiatudók által.
+
+- Képzett célzás
+- Gyors lövés
+- Közeli lövés:
 - Lövés reflexből
 - Mozgó cél mestere
 - Távoli lövés
@@ -79,7 +81,7 @@ Szorzó nehezítés
 
 Ezzel nem lehet trükközni, hogy
 - 15 méterre pont előre teszem az indítás pontját és alacsonyabb Célpont VÉ lesz, mintha simán lőnék?
-- Ez Szorzó macerál, nem Osztót.
+- Ez Szorzót macerál, nem Osztót.
 
 <br />
 
