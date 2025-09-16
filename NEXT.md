@@ -3,47 +3,6 @@
 <br />
 
 ---
-## Szabad Fortélyok db
-
-#### MODELL-A
-
-Most `1/TSz`. Ez nem jó.
-
-#### MODELL-B
-
-A "kiterjesztős képzettségek" szint összegéből jöjjön inkább valami képlettel.
-
-Minden kiterjesztős képzettséghez kapsz `1 db` Szabad fortélyt ingyen, a többi venni kell.
-
-<br />
-
----
-## Szándékos kitérés lövés elől
-
-Akrobatika képzettségpróba legyen.
-
-Nehézségeket képzettségpróba célszámokra átírni, plusz több nehézséget felsorolni még több távra.
-
-**Követelmények még nyitottak:**
-
-🟡Márk: mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrobatika próbát dobatnék. Négy fegyver sebesség van, ez pont jó.
-- Nem alkalmas tárgyak: nem kell hozzá fortély, dobhat képzettség próbát (ha nincs neki, akkor a szokásos levonással)
-- Dobófegyverek: ha nincs minumum Harci akrobatika 1, akkor nem dobhat. 🟢Bálint: szerintem itt még dobhasson
-- Íjak: minimum 2-es fortély szükséges.🟢Bálint: 1.fok szükséges
-- Nyílpuskák: kell a 3-as fortély hozzá🟢Bálint: 2.fok szükséges
-
-<br />
-
----
-## Manőverek alkalmazása
-
-A célszám számítása nem volt túl gördülékeny. Manőver Alap könnyebb megtalálása..?
-
-Összefoglaló táblázat csak lépésekkel (`MEV`) és Nehézségekkel.
-
-<br />
-
----
 ## Csatamágia célzás
 
 [ADR.magikus.celzas](ADR.magikus.celzas.md)

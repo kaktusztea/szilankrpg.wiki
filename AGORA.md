@@ -12,11 +12,49 @@ Csak vért nélkül lehessen használni? Ezzel kellően egyedi jellemző lenne.
 <br />
 
 ---
+## Szándékos kitérés lövés elől
+
+- Akrobatika képzettségpróba legyen ✅
+- Nehézségeket képzettségpróba célszámokra átírni, plusz több nehézséget felsorolni még több távra ✅
+- Kitérés lövés elől fortély megszűnne...? 🟢Bálint: én megtartanám
+
+**Követelmények még nyitottak:**
+
+🟡Márk: mivel hely is kell hozzá, így ezt a Harci akrobatikába raknám át, és Akrobatika próbát dobatnék. Négy fegyver sebesség van, ez pont jó.
+- Nem alkalmas tárgyak: nem kell hozzá fortély, dobhat képzettség próbát (ha nincs neki, akkor a szokásos levonással)
+- Dobófegyverek: ha nincs minumum Harci akrobatika 1, akkor nem dobhat.
+- Íjak: minimum 2-es fortély szükséges.
+- Nyílpuskák: kell a 3-as fortély hozzá.
+
+ 🟢Bálint: Szerintem **NE** kelljen hozzá **Harci akrobatika**
+ 
+<br />
+
+---
 ## Akinek nincs Akrobatikája és rálőnek
 
 Ha nyeri a Kezdeményezést, akkor átmehet kiszámíthatatlanul mozgó állapotba?
 
 Ez azért fontos, mert különben agyaggalamb lövészet lesz.
+
+<br />
+
+---
+## Szabad Fortélyok db
+
+Hány Szabad Fortély járjon? Jelenleg túl sok van, ha a karakter nem vesz kiterjesztő képzettségeket.
+
+#### MODELL-A (jelenlegi)
+
+Most `1/TSz`. Ez nem jó.
+
+#### MODELL-B
+
+A "kiterjesztős képzettségek" szint összegéből jöjjön inkább valami képlettel.
+
+🟢Bálint:
+- `A.` Minden minimum `3.szinten` felvett kiterjesztős képzettséghez kapsz `1 db` Szabad fortélyt ingyen, a többi venni kell.
+- `B.` Minden minimum felvett kiterjesztős képzettség minden `3.szintje` után kapsz `1` Szabad fortélyt. 
 
 <br />
 
