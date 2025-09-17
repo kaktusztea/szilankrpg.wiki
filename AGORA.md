@@ -53,7 +53,7 @@ Hány [Szabad Fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/
 1 db / TSz
 ```
 
-🟢Bálint:Ez nem jó.
+🟢Bálint: ez nem jó
 
 #### MODELL-B
 
