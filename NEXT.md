@@ -3,30 +3,12 @@
 <br />
 
 ---
-## Csatamágia célzás
+## Csatamágia célzás: Probléma Szorzókkal
 
-[ADR.magikus.celzas](ADR.magikus.celzas.md)
+→ [ADR.magikus.celzas](ADR.magikus.celzas.md)\
+→ [Távolbahatás módja: Lövedék](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_csatamagia_eseten.md#ind%C3%ADt%C3%A1s-pontja)
 
-### Mi legyen a Mágiatáv fegyver(ek) Sebessége?
-
-Mi legyen?
-
-### Melyik távharc fortélyok legyenek használhatóak?
-
-Szerintem egyik sem. Ezek az íjászok, lövlszek sajátjai. Ne tegyük őket feleslegessé a mágiatudók által.
-
-- Képzett célzás
-- Gyors lövés
-- Közeli lövés:
-- Lövés reflexből
-- Mozgó cél mestere
-- Távoli lövés
-
-### Probléma Szorzókkal
-
-[Távolbahatás módja: Lövedék](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_csatamagia_eseten.md#ind%C3%ADt%C3%A1s-pontja)
-
-→ `2.` Aurával kinyúlva máshonnan, vagy más szögből indítani
+Aurával kinyúlva máshonnan, vagy más szögből indítani:
 
 ```
 Szorzó nehezítés
@@ -38,7 +20,7 @@ Szorzó nehezítés
     indított lövedék
 ```
 
-Ezzel nem lehet trükközni, hogy
+Ezzel nem lehet trükközni esetleg így? Tesztelni.
 - 15 méterre pont előre teszem az indítás pontját és alacsonyabb Célpont VÉ lesz, mintha simán lőnék?
 - Ez Szorzót macerál, nem Osztót.
 
