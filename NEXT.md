@@ -3,6 +3,15 @@
 <br />
 
 ---
+## Távharc
+
+[Mozgás szorzókat](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3-c%C3%A9lpont) mérsékelni, hogy finomabb legyen a felbontás.
+
+Probléma: a `0`, vagy mínuszos **Szorzó** probléma gyakoribb lesz nagy méretű lényeknél.
+
+<br />
+
+---
 ## Csatamágia célzás: Probléma Szorzókkal
 
 → [ADR.magikus.celzas](ADR.magikus.celzas.md)\
