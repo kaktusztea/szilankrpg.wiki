@@ -68,7 +68,7 @@ A "kiterjesztős képzettségek" szint összegéből jöjjön inkább valami ké
 ---
 ## Zúzás harcmodor
 
-Valami jobb kifejezést találni, mert vannak vágó- és szúrófegyverek
+Valami jobb kifejezést találni, mert vannak vágó- és szúrófegyverek is a Zúzás harcmodor alatt jelenleg (pl. csatabárd, csákány).
 
 - 🟢Bálint: Pusztítás - én visszatérnék erre
 - 🟡Márk: Kaszabolás, Csapás
@@ -95,6 +95,7 @@ Szerintem egyik sem. Ezek az íjászok, lövlszek sajátjai. Ne tegyük őket fe
 - Mozgó cél mestere
 - Távoli lövés
 
+<br />
 
 ---
 ## Faj képességek modellezése
