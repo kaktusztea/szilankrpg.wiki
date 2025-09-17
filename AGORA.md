@@ -33,10 +33,8 @@ Akrobatika képzettségpróba lett ✅
 - 🟡Márk: szűnjön meg
 - 🟢Bálint: én megtartanám
 
-<br />
 
----
-## Akinek nincs Akrobatikája és rálőnek
+### Akinek nincs Akrobatikája és rálőnek
 
 Ha nyeri a Kezdeményezést, akkor átmehet [kiszámíthatatlanul mozgó](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3-c%C3%A9lpont) állapotba?
 
