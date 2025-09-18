@@ -4,7 +4,7 @@
 
 ## Távharc
 
-[Mozgás szorzókat](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3-c%C3%A9lpont) mérsékelni, hogy finomabb legyen a felbontás.
+[Mozgás szorzókat](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3-c%C3%A9lpont) mérsékelni `1`-gyel, hogy finomabb legyen a felbontás.
 
 Ezt kompenzálandó: `CÉ` alapot csökkenteni `-10`-ről monduk `-15`, vagy `-20`-ra.
 
