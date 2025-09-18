@@ -39,8 +39,8 @@ Ezzel nem lehet trükközni esetleg így? Tesztelni.
 ---
 ## Fajok
 
-- Faj template-ek létrehozása
-- Faj Tradíciók (Szellemi) részei beolvasztása
+- Faj template-ek: a Faj Hátterek jók keretnek
+- Faj Tradíciók (Szellemi) részeiből “Faj misztérium” képzettségeket csinálni
 - TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese)
 
 <br />
