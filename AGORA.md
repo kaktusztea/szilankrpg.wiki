@@ -86,7 +86,7 @@ Mi legyen?
 
 ### Melyik távharc fortélyok legyenek használhatóak?
 
-Szerintem egyik sem. Ezek az íjászok, lövlszek sajátjai. Ne tegyük őket feleslegessé a mágiatudók által.
+Szerintem egyik sem. Ezek az íjászok, lövészek sajátjai. Ne tegyük őket feleslegessé a mágiatudók által.
 
 - Képzett célzás
 - Gyors lövés
