@@ -8,7 +8,7 @@
 ## Harci akrobatika limitálása
 
 🟢Bálint
-- vért nélkül lehessen csak használni. Ezzel kellően egyedi jellemző lenne.
+- vért nélkül, vagy max posztóvértben lehessen csak használni. Ezzel kellően egyedi jellemző lenne.
 - csak plusz `TÉ/VÉ` értéket adjon, szándékos kitérésre ne legyen követelmény. Lásd lenn.
 
 <br />
