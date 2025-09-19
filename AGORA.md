@@ -89,6 +89,16 @@ Szerintem egyik sem. Ezek az íjászok, lövészek sajátjai. Ne tegyük őket f
 <br />
 
 ---
+## Fortélyok táp-kategóriái
+
+Mindenki értékelje őket, majd utána fortély fokokat hangoljuk.
+
+### [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+
+
+<br />
+
+---
 ## Harcrendszer review
 
 Átnézni és hangolni az alábbi értékeket.
