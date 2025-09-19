@@ -2,7 +2,7 @@
 
 ## Csinálható
 
-- `CÉ` Módosítók: Karakteralkotóba tegyük be ezeket is választható menübe
+- [CÉ Módosítók](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k): Karakteralkotóba tegyük be ezeket is választható menübe
 - Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
   - a bónusz helye most a második helyen van fixen
