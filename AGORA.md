@@ -20,25 +20,9 @@ Akrobatika képzettségpróba lett ✅
 
 ### Követelmények
 
-🟡Márk: mivel hely is kell hozzá, így ezt a [Harci akrobatika fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) alá raknám át, és [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md) képzettségpróbát dobatnék. Négy fegyver sebesség van, ez pont jó.
-- Nem alkalmas tárgyak: nem kell hozzá fortély, dobhat képzettség próbát (ha nincs neki, akkor a szokásos levonással)
-- Dobófegyverek: ha nincs minumum Harci akrobatika 1, akkor nem dobhat.
-- Íjak: minimum 2-es fortély szükséges.
-- Nyílpuskák: kell a 3-as fortély hozzá.
+Nem kell hozzá **Harci akrobatika**.
 
- 🟢Bálint: Szerintem **NE** kelljen hozzá **Harci akrobatika**
-
-### [Kitérés lövés elől fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kiteres_loves_elol.md)
-
-- 🟡Márk: szűnjön meg
-- 🟢Bálint: én megtartanám
-
-
-### Akinek nincs Akrobatikája és rálőnek
-
-Ha nyeri a Kezdeményezést, akkor átmehet [kiszámíthatatlanul mozgó](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3-c%C3%A9lpont) állapotba?
-
-Ez azért fontos, mert különben agyaggalamb lövészet lesz, ha nincs [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md) képzettsége (és esetleg Harci akrobatika fortélya).
+### [Kitérés lövés elől fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kiteres_loves_elol.md) megmarad
 
 <br />
 
