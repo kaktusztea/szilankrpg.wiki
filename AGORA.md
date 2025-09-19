@@ -93,8 +93,9 @@ Szerintem egyik sem. Ezek az íjászok, lövészek sajátjai. Ne tegyük őket f
 
 Mindenki értékelje őket, majd utána fortély fokokat hangoljuk.
 
-### [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 
+Mindenkinek van saját táblázata külön-külön füleken.
 
 <br />
 
