@@ -3,30 +3,6 @@
 <br />
 
 ---
-## Csatamágia célzás: Probléma Szorzókkal
-
-→ [ADR.magikus.celzas](ADR.magikus.celzas.md)\
-→ [Távolbahatás módja: Lövedék](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_csatamagia_eseten.md#ind%C3%ADt%C3%A1s-pontja)
-
-Aurával kinyúlva máshonnan, vagy más szögből indítani:
-
-```
-Szorzó nehezítés
-
-...
-
-+1x / 5 méter távolság ↓
-  → varázstudótól távolabbi pontból
-    indított lövedék
-```
-
-Ezzel nem lehet trükközni esetleg így? Tesztelni.
-- 15 méterre pont előre teszem az indítás pontját és alacsonyabb Célpont VÉ lesz, mintha simán lőnék?
-- Ez Szorzót macerál, nem Osztót.
-
-<br />
-
----
 ## Fajok
 
 - Faj template-ek: a Faj Hátterek jók keretnek
