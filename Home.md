@@ -14,28 +14,25 @@
 - `1.` Maradék **TODO** elemek feldolgozása
   - [NEXT](NEXT)
   - [AGÓRA](AGORA)
-- `2.` [Mágikus célzás](ADR.magikus.celzas)
-- `3.` [Képzettségek](TODO.kepzettsegek)
+- `2.` [Képzettségek](TODO.kepzettsegek)
   - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével. Nem kötelező minden szint biztos tudást és próbát kitölteni. Amit nem töltenénk ki, azt hagyjuk is ki.
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
-- `4.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `5.` [Méregrendszer](TODO.meregrendszer)
-- `6.` Fortélyok táp-kategóriáinak meghatározása, fortély fokok hangolása: [ADR](ADR.fortelyok.tap.kategoriai), [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-- `7.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
-- `8.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
-- `9.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `10.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `11.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
-- `12.` Szöveggondozás: átolvasni a kész fejezeteket
-- `13.` [Feature tesztek](feature.teszt)
-- `14.` Mágiarendszerbe belekezdeni
+- `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
+- `4.` [Méregrendszer](TODO.meregrendszer)
+- `5.` [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+- `6.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
+- `7.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
+- `8.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
+- `9.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `10.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
+- `11.` Szöveggondozás: átolvasni a kész fejezeteket
+- `12.` [Feature tesztek](feature.teszt)
+- `13.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
-  - [Mágia célzás befejezése](ADR.magikus.celzas)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
-
 
 ---
 ---
@@ -142,7 +139,6 @@
 
 ### Misztikus nyitott ADR
 
-- [Mágikus célzás](ADR.magikus.celzas)
 - [Demonológia](ADR.demonologia)
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
@@ -188,6 +184,7 @@
 - [Aura](ADR.aura)
 - [Pap: Domvik Pap](ADR.domvik.pap)
 - [Mágia modellek](ADR.magia.modellek)
+- [Mágikus célzás](ADR.magikus.celzas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Pszí integrálása](ADR.pszi)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
