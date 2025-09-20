@@ -14,11 +14,9 @@
 ---
 ## Fortélyok táp-kategóriái
 
-Mindenki értékelje őket, majd utána fortély fokokat hangoljuk.
+Mindenki értékelje őket a saját fülön, majd utána fortély fokokat hangoljuk.
 
 ### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
-
-Mindenkinek van saját táblázata külön-külön füleken.
 
 <br />
 
