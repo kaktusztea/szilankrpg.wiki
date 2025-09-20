@@ -18,11 +18,8 @@
 ---
 ## code block automatic process to json
 
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md
-  - Régi táblázat pattern
-    - data/patterns/harcmodor_kepzettseg_bonuszok_pattern.json
-    - ezt törölni, vagy átnevezni és átírni a tartalmát, hogy passzoljon az újhoz
-  - Új script és tag:
-    - Ezt is a codeblock_to_json__kp_igeny.py scriptre konvertálni
-    - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
-    - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
+https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md
+- Új script és tag:
+  - Ezt is a codeblock_to_json__kp_igeny.py scriptre konvertálni
+  - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_start
+  - tag: md_codeblock_harcmodor_kepzettseg_bonuszok_end
