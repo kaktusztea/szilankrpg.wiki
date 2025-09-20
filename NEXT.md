@@ -16,21 +16,6 @@
 <br />
 
 ---
-## tag feldolgozás probléma
-
-Csak az első tag-párat dolgozza fel egy file-ban.
-
-```
-<!-- tag: md_table_tavfegyver_start -->
-
-<!-- tag: md_table_tavfegyver_end -->
-```
-
-[Példa](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lofegyverek.md)
-
-<br />
-
----
 ## code block automatic process to json
 
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/030_05_kepzettsegszintek_kp_igenye.md
