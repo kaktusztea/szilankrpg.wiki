@@ -18,14 +18,6 @@
 ---
 ## code block automatic process to json
 
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/030_05_kepzettsegszintek_kp_igenye.md
-  - Régi táblázat pattern
-    - data/patterns/kepzettseg_kp_pattern.json
-    - ezt törölni, vagy átnevezni és átírni a tartalmát, hogy passzoljon az újhoz
-  - Új script és tag:
-    - script: code/codeblock_to_json__kp_igeny.py
-    - tag: md_codeblock_kepzettsegkp_start
-    - tag: md_codeblock_kepzettsegkp_end
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md
   - Régi táblázat pattern
     - data/patterns/harcmodor_kepzettseg_bonuszok_pattern.json
