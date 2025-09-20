@@ -15,12 +15,13 @@
   - [NEXT](NEXT)
   - [AGÓRA](AGORA)
 - `2.` [Képzettségek](TODO.kepzettsegek)
-  - kidolgozni mind egyenként - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) segítségével. Nem kötelező minden szint biztos tudást és próbát kitölteni. Amit nem töltenénk ki, azt hagyjuk is ki.
+  - [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md)
+  - Kidolgozni mind egyenként. Nem kötelező minden biztos tudás és próba kitöltése.
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 - `3.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - `4.` [Méregrendszer](TODO.meregrendszer)
 - `5.` [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
-- `6.` Slan Tradíció/Misztérium kidolgozása: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
+- `6.` [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan) (Slan Tradíció/Misztérium kidolgozása)
 - `7.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
 - `8.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `9.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
