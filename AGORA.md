@@ -7,7 +7,7 @@
 ---
 ## Faj képességek modellezése
 
-**[ADR: Faj képességek modellezése](ADR.faj.kepessegek.modellezese)**
+### → [ADR doksi](ADR.faj.kepessegek.modellezese)
 
 <br />
 
