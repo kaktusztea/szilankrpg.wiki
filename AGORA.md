@@ -23,6 +23,6 @@ Mindenkinek van saját táblázata külön-külön füleken.
 <br />
 
 ---
-## [Fegyverek harcértékei](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_00_fegyverek.md)
+## Fegyverek harcértékei
 
 ### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/1tsXju51HiA2q8JDDS3pYee2edXrUJsUTs10xJuhtaiY)
