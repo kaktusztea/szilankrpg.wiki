@@ -53,7 +53,7 @@ Három ismeret-kategória van minden fajnál
 - Lélek szférát használnak a dzsenn papok (?ez hogy jön ide?)
 
 
-
+---
 ### Elf
 
 - Időmágia
