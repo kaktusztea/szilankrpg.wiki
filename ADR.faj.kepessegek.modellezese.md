@@ -10,7 +10,7 @@ Hogyan modellezzük a fajok egyedi képességeit, egyedi jellemzőit?
 <br />
 
 ---
-## ⚜️`MODELL-A`: Faj-képzettségek
+## ⚜️`MODELL-A`: Faj Hátterek, mint keret, benne Faj-misztérium képzettségekkel
 
 ### Faji képzettség template
 
