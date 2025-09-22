@@ -7,9 +7,6 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 
 Hogyan modellezzük a fajok egyedi képességeit, egyedi jellemzőit?
 
-A jelenlegi `MODELL-B` Faj-Háttérbe tette az első 2 kategóriát lefedő lehetőségeket.
-A harmadik (misztikus képességek) túl táp volt ehhez, ezért tettük be [Szellemi tradíciók](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) alá.
-
 <br />
 
 ---
@@ -17,16 +14,15 @@ A harmadik (misztikus képességek) túl táp volt ehhez, ezért tettük be [Sze
 
 ### Faji képzettség template
 
-- Sima képzettség lenne minden fajhoz: "Faj képzettségek". Például: "Faj: Ember" képzettség.
-- A fajokkal kapcsolatos [Szellemi Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/053_00_szellemi_tradiciok.md) ebbe a template-be olvas be (amund, dzsenn).
-- Faj Hátterek megmaradnak
+- Faj Hátterek lesznek a keret, ami összefogja a Tulajdonság limiteket, Érzék-fortély limiteket, Faj misztérium képzettség hivatkozást, korlátok, ajánlásokat.
+- Faj misztérium képzettség
 
-Ez a Faj-képzettség minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/107_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
+Ez a "Faj misztérium képzettség" minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/107_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
 
 Három ismeret-kategória van minden fajnál
 - `1.` Egyes Tulajdonság határok eltérése a standard `[-5;+5]` tartománytól
 - `2.` Egyes spéci Érzék-fortélyok felvehetősége (Infralátás, Ultralátás, Barlangi tájékozódás)
-- `3.` Faji  Arkánum (pl. Amund Asztrál). Lehet különféle fajoknak ugyanaz az Arkánumuk, de más képességekkel.
+- `3.` Faj misztérium képzettség, ami egy mágikus arkánumhoz kapcsolódik (pl. Amund Asztrál). Lehet különféle fajoknak ugyanaz az Arkánumuk, de más képességekkel.
   - ez adja a misztikus képességeket. Például nem kell hozzá varázstradíció hogy psziből (is) használhatja a Mentálmágiát a dzsenn.
   - lehetnek követelményei: pl. pszí dzsennél
   -  gyakorlatilag egy gyengébb mágiaiskola. Minden fajhoz 1 Arkánum van kötve
@@ -41,14 +37,14 @@ Három ismeret-kategória van minden fajnál
   - kulturális korlátok: x arkánumot nem tanítanak
 
 
-### Fajok spécijei
+### Fajok spécijei (faj-misztérium képzettség egyes szintjei alá)
 
 Elf
 - Időmágia
 - Bár elsőre a természet adná magát, de az elfeknek az idővel is sajátos kapcsolata van. A faji arkánumuk lehetne az időmágia.
  - Könnyűléptű
 
-
+---
 Ember
 - TODO: egy újfajta érzék fortélyokat kitalálni
 - adaptív faj, mindent meg tud tanulni
@@ -56,31 +52,31 @@ Ember
 - gyorsabb gyógyulás
 - jobb ellenálló képesség betegségekkel szemben (ez a való világban is kialakult Európában, mert itt volt a legtöbb nagy népsűrűségű és rettenetesen szutykos város)
 
-
+---
 Törpe
 - Természetes anyagok mágiája
 
-
+---
 Gnómok
 - Természetes anyagok mágiája: mozgatás varázsjelek (Jelmágia módszerrel), vagy Teremtés arkánuma (ősibb nép, mint az elfek)
 
-
+---
 Ork
 - Természetes fegyver
 - Nekromancia arkánuma, hogy kicselezzék Orwella átkát
 
-
+---
 Dzsenn
 - Mentálmágia, mint speciális pszionikus képesség. Ez NEM a Magasmágia Mentálmágiája, vagy a Vulgármágia Mentálmágiája, hanem egy egyedi "dzsenn" Mentálmágia Arkánum.
 - Egyedi, "dzsennes" formulák vannak alatta, mint minden tradíció esetén. Legyen gyengébb (talán), vagy szűkebb scope.
 - Lélek szférát használnak a dzsenn papok (?ez hogy jön ide?)
 
-
+---
 Anatyda
 - Alakváltás (természetes anyagok mágiája); Vérfarkasok, Vértigrisek, stb.
 - Erre a legalkalmasabb az Anatyda lenne, mert ők alapból ember kinézetű alakváltók, az egész kontinensen jelen vannak, de azért nincsenek túl sokan
 
-
+---
 "Kevert fajú": új Faj Háttér (félelf, dzsad)
 - érzék fortélyokat felvehet - OK
 - tulajdonság limit - OK
@@ -132,6 +128,7 @@ Tudom extrém, de a Gépszolgához illene a Teremtés titkos arkánuma. És ezen
 
 <br />
 
+---
 ---
 ## ⚜️`MODELL-B`:  Faj Hátterek + spéci Faj Szellemi-tradíciók (aktuális modell)
 
