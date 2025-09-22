@@ -1,7 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Fajok
+## Fajok, faj misztériumok
 
-- Faj template-ek: a Faj Hátterek jók keretnek
-- Faj Tradíciók (Szellemi) részeiből “Faj misztérium” képzettségeket csinálni
-- TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese)
+TODO: [ADR: Faj képességek](ADR.faj.kepessegek.modellezese)
