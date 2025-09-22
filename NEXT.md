@@ -1,7 +1,5 @@
 # Következő lépések a fejlesztésben
 
-## Fajok, faj misztériumok ([ADR](ADR.faj.kepessegek.modellezese))
+## [Fajok, faj misztériumok](ADR.faj.kepessegek.modellezese)
 
-Karakteralkotóba
-- új Faj misztérium képzettségek
-- bekötés faj választóba
+Faj misztérium anyagokat betenni a faj képzettségek alá.
