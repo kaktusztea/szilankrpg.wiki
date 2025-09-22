@@ -9,6 +9,10 @@
 
 ### → [ADR doksi](ADR.faj.kepessegek.modellezese)
 
+### → [Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek)
+
+### → [Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F)
+
 <br />
 
 ---
