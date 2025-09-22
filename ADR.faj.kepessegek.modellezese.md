@@ -39,15 +39,31 @@ Három ismeret-kategória van minden fajnál
 <br />
 
 ---
-### Fajok spécijei (faj-misztérium képzettség egyes szintjei alá)
+## Fajok spécijei (faj-misztérium képzettség egyes szintjei alá)
 
-Elf
+---
+### Anatyda
+- Alakváltás (természetes anyagok mágiája); Vérfarkasok, Vértigrisek, stb.
+- Erre a legalkalmasabb az Anatyda lenne, mert ők alapból ember kinézetű alakváltók, az egész kontinensen jelen vannak, de azért nincsenek túl sokan
+
+---
+### Dzsenn
+
+- Mentálmágia, mint speciális pszionikus képesség. Ez NEM a Magasmágia Mentálmágiája, vagy a Vulgármágia Mentálmágiája, hanem egy egyedi "dzsenn" Mentálmágia Arkánum.
+- Egyedi, "dzsennes" formulák vannak alatta, mint minden tradíció esetén. Legyen gyengébb (talán), vagy szűkebb scope.
+- Lélek szférát használnak a dzsenn papok (?ez hogy jön ide?)
+
+
+
+### Elf
+
 - Időmágia
 - Bár elsőre a természet adná magát, de az elfeknek az idővel is sajátos kapcsolata van. A faji arkánumuk lehetne az időmágia.
  - Könnyűléptű
 
 ---
-Ember
+### Ember
+
 - TODO: egy újfajta érzék fortélyokat kitalálni
 - adaptív faj, mindent meg tud tanulni
 - Nagyon alkalmazkodó faj, gyorsabban gyógyulnak, mint a többiek. A bónusz mértéke a "Faj: Ember" képzettségtől függ?
@@ -55,31 +71,24 @@ Ember
 - jobb ellenálló képesség betegségekkel szemben (ez a való világban is kialakult Európában, mert itt volt a legtöbb nagy népsűrűségű és rettenetesen szutykos város)
 
 ---
-Törpe
-- Természetes anyagok mágiája
+### Gnómok
 
----
-Gnómok
 - Természetes anyagok mágiája: mozgatás varázsjelek (Jelmágia módszerrel), vagy Teremtés arkánuma (ősibb nép, mint az elfek)
 
 ---
-Ork
+### Ork
+
 - Természetes fegyver
 - Nekromancia arkánuma, hogy kicselezzék Orwella átkát
 
 ---
-Dzsenn
-- Mentálmágia, mint speciális pszionikus képesség. Ez NEM a Magasmágia Mentálmágiája, vagy a Vulgármágia Mentálmágiája, hanem egy egyedi "dzsenn" Mentálmágia Arkánum.
-- Egyedi, "dzsennes" formulák vannak alatta, mint minden tradíció esetén. Legyen gyengébb (talán), vagy szűkebb scope.
-- Lélek szférát használnak a dzsenn papok (?ez hogy jön ide?)
+### Törpe
+
+- Természetes anyagok mágiája
 
 ---
-Anatyda
-- Alakváltás (természetes anyagok mágiája); Vérfarkasok, Vértigrisek, stb.
-- Erre a legalkalmasabb az Anatyda lenne, mert ők alapból ember kinézetű alakváltók, az egész kontinensen jelen vannak, de azért nincsenek túl sokan
-
 ---
-"Kevert fajú": új Faj Háttér (félelf, dzsad)
+### "Kevert fajú": új Faj Háttér (félelf, dzsad)
 - érzék fortélyokat felvehet - OK
 - tulajdonság limit - OK
 - ők NEM tudnak faj Arkánumot tanulni! Így le tudjuk tápolni őket kicsit.
