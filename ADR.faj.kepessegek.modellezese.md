@@ -36,7 +36,9 @@ Három ismeret-kategória van minden fajnál
   - ember mindent ugyanúgy tud
   - kulturális korlátok: x arkánumot nem tanítanak
 
+<br />
 
+---
 ### Fajok spécijei (faj-misztérium képzettség egyes szintjei alá)
 
 Elf
