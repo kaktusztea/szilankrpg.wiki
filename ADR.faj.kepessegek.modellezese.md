@@ -41,7 +41,6 @@ Három ismeret-kategória van minden fajnál
 ---
 ## Fajok spécijei (faj-misztérium képzettség egyes szintjei alá)
 
----
 ### Anatyda
 - Alakváltás (természetes anyagok mágiája); Vérfarkasok, Vértigrisek, stb.
 - Erre a legalkalmasabb az Anatyda lenne, mert ők alapból ember kinézetű alakváltók, az egész kontinensen jelen vannak, de azért nincsenek túl sokan
