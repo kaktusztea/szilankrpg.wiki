@@ -11,13 +11,7 @@
 ---
 ## [Képzettségek kidolgozása](TODO.kepzettsegek)
 
-- [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)
-  - [work material](TODO.kepzettsegek#alakzatharc)
-  - X tagú alakzatban tud már harcolni
-- Magas szinten
-  - hallja társai gondolatait
-  - érzi kb merre vannak
-  - érzi ha megsebesülnek
+- [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md) - [work material](TODO.kepzettsegek#alakzatharc)
 - [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md)
 
 <br />
