@@ -69,6 +69,12 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 ---
 ## [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)
 
+Biztos tudás extrák
+- X tagú alakzatban tud már harcolni
+- Magas szinten
+  - hallja társai gondolatait
+  - érzi kb merre vannak
+  - érzi ha megsebesülnek
 
 Átírni.
 
