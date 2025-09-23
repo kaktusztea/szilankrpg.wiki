@@ -3,7 +3,7 @@
 ---
 ## Távharc 
 - Távharc fegyverek Osztó értékeinek növelése 1-gyel h ne legyen olyan vékony a bizonytalan találati sáv.
-- Hangolni CÉ Alappal
+- Hangolni CÉ Alappal (tovább csökkenteni)
 - Hangolni fegyver CÉ értékekkel
 
 <br />
