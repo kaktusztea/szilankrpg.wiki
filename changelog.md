@@ -15,6 +15,12 @@
   - `3.fok`: `15`-öt enyhít a `TÉ` büntetésen, nem `12`-t, mint korábban
   - Merevvértek `MGT`-vel azonos `TÉ` büntetése van, tehát a pluszos `Erő` Tulajdonság azt is csökkenti
 - Harci akrobatika `TÉ/VÉ` bónusz: csak hajlékonyvértekben, maximum `MGT:10` értékű vértben
+- Hajító/Lőfegyverek értékeinek hangolása, hogy a `k100 - k20` átállás után leszűkült bizonytalan találati sávot szélesítsük
+  - `CÉ` értékek hangolása: **Mesterfegyver** fortély bónuszaival arányosítva; az értékek alacsonyabbak lettek
+  - `CÉ Alap: -20` (`-10` helyett)
+  - Mozgás Szorzó értékek mind `1` ponttal csökkentek
+  - Távolsági harc fegyverek Osztó értéke nőtt 1 ponttal
+  - Távolsági fegyverek közé bekerült az „Alkalmatlan tárgy”
 - [Szándékkos kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l) egyértelműsítése
 - [Faj Hátterek újraformázva](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md)  - [Kevert fajú](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.faji/kevert_faju.md) háttér létrehozva
 - Faj misztérium képzettségek 
@@ -32,6 +38,9 @@
   - Harci akrobatika csak hajlékonyvértben ÉS maximum MGT:10 vért értéknél használható
   - Zúzás harcmodor átnevezve: Aprítás
   - Faj Hátterek és Faj misztérium képzettségek összekapcsolva, áthelyezve az Alapértékek oldalra
-  - Hajító/Lőfegyver `CÉ` értékek hangolása (`Mf` fortély bónuszaival arányosítva)
-  - `CÉ Alap: -15` (`-10` helyett)
-  * Mozgás Szorzó értékek mind `1` ponttal csökkentek
+  - Hajító/Lőfegyverek értékeinek hangolása, hogy a `k100 - k20` átállás után leszűkült bizonytalan találati sávot szélesítsük
+    - `CÉ` értékek hangolása: **Mesterfegyver** fortély bónuszaival arányosítva; az értékek alacsonyabbak lettek
+    - `CÉ Alap: -20` (`-10` helyett)
+    - Mozgás Szorzó értékek mind `1` ponttal csökkentek
+    - Távolsági harc fegyverek Osztó értéke nőtt 1 ponttal
+    - Távolsági fegyverek közé bekerült az „Alkalmatlan tárgy”
