@@ -203,8 +203,8 @@
 ---
 ## AQ elemzések
 
-- [Távharc elemzés](aq_tavharc_elemzes.md)
-- [Távharc szituációk példa](aq_tavharc_szituaciok_pelda.md)
+- [Távharc elemzés](aq_tavharc_elemzes)
+- [Távharc szituációk példa](aq_tavharc_szituaciok_pelda)
 
 ---
 ## Archív
