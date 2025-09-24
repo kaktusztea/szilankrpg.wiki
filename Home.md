@@ -201,6 +201,12 @@
 - [Changelog template](changelog)
 
 ---
+## AQ elemzések
+
+- [Távharc elemzés](aq_tavharc_elemzes.md)
+- [Távharc szituációk példa](aq_tavharc_szituaciok_pelda.md)
+
+---
 ## Archív
 
 [/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
