@@ -3,7 +3,7 @@
 ---
 ## [Képzettségek kidolgozása](TODO.kepzettsegek)
 
-- [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md)
+- [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
 <br />
 
