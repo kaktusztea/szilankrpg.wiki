@@ -77,12 +77,6 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 → [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
 
 ---
-## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
-
-- A képzettség felülvizsgálata, átnézni
-- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de pl. alabárddal már ne, az nagyon nehéz. Valami egyszerű általános szabályt hozni.
-
----
 ### [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
 
 - Biztos tudás (TODO)
