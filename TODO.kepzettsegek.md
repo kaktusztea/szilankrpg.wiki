@@ -80,10 +80,10 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 ## [Akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
 
 - A képzettség felülvizsgálata, átnézni
-- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de csak könnyű páncélban (max 10?? MGT).De pl. alabárddal már ne? Azt nagyon nehéz. Valami egyszerű általános szabályt hozni.
+- Harci akrobatika mehessen szálfegyverrel is? Szerintem igen, de pl. alabárddal már ne, az nagyon nehéz. Valami egyszerű általános szabályt hozni.
 
 ---
-###  [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
+### [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md) képzettség felülvizsgálata
 
 - Biztos tudás (TODO)
 - Látás és Hallás észlelést külön vegyük? 2 próba 2 célszámmal??
