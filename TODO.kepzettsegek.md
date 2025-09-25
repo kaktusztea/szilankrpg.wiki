@@ -7,21 +7,21 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 ---
 ## Primer képzettségek (19)
 
-| 🔆 Harci, Általános (13)                                                                                                      |                             %                             |                                                   Státusz                                                    |                 Agóra work                  |
-| :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------: | :-----------------------------------------: |
-| [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)                  | ![](https://progress-bar.xyz/90/?&width=80&color=babaca)  |                                   `12,15.szint` biztos tudás hiányzik még                                    |                👀Review kell                |
-| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)               | ![](https://progress-bar.xyz/80/?&width=80&color=babaca)  | Biztos tudás szintek hiányoznak még.<br>A lényeget a külön fejezet írja le.<br>Lehet, hogy elég kevés extra. |      🚧Közösen:<br>Biztos tudás részek      |
-| [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md)              | ![](https://progress-bar.xyz/85/?&width=80&color=babaca)  |                                        Biztos tudás részek hiányoznak                                        |                👀Review kell                |
-| [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/emberismeret.md)              | ![](https://progress-bar.xyz/98/?&width=80&color=babaca)  |                           Mágia kapcsolat (Asztrálszem)<br>részek hiányoznak csak                            |                👀Review kell                |
-| [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)                      | ![](https://progress-bar.xyz/85/?&width=80&color=babaca)  |                                        Biztos tudás részek hiányoznak                                        |      🚧Közösen:<br>Biztos tudás részek      |
-| [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/fajdalomtures.md)            | ![](https://progress-bar.xyz/80/?&width=80&color=babaca)  |                                        Biztos tudás részek hiányoznak                                        |      🚧Közösen:<br>Biztos tudás részek      |
-| [Hadászat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md)                      | ![](https://progress-bar.xyz/40/?&width=80&color=babaca)  |                             Biztos tudás részek hiányoznak<br>Próbák hiányoznak                              | 🚧Közösen:<br>Biztos tudás részek<br>Próbák |
-| [Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) 🔁                     | ![](https://progress-bar.xyz/100/?&width=80&color=babaca) |                                                      ✅                                                       |                👀Review kell                |
-| [Lopakodás/Rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)  | ![](https://progress-bar.xyz/85/?&width=80&color=babaca)  |                                        Biztos tudás részek hiányoznak                                        |      🚧Közösen:<br>Biztos tudás részek      |
-| [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/meregkeveres.md)              | ![](https://progress-bar.xyz/65/?&width=80&color=babaca)  |             Biztos tudás követelmények hiányoznak 🚧<br>Megjegyzések részt konszolidálni kell 🚧             |                                             |
-| [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/nyomozas.md)                      | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |                          Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                           |                                             |
-| [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md)                      | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |                           Biztos tudás részek hiányosak 🚧<br>Próbák hiányoznak 🚧                           |                                             |
-| [Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md) 🔁 | ![](https://progress-bar.xyz/100/?&width=80&color=babaca) |                                                      ✅                                                       |                👀Review kell                |
+| 🔆 Harci, Általános (13)                                                                                                      |                             %                             |                                       Státusz                                        |                 Agóra work                  |
+| :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------: | :----------------------------------------------------------------------------------: | :-----------------------------------------: |
+| [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)                  | ![](https://progress-bar.xyz/90/?&width=80&color=babaca)  |                       `12,15.szint` biztos tudás hiányzik még                        |                👀Review kell                |
+| [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)               | ![](https://progress-bar.xyz/99/?&width=99&color=babaca)  |                                        Kész.                                         |                👀Review kell                |
+| [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md)              | ![](https://progress-bar.xyz/85/?&width=80&color=babaca)  |                            Biztos tudás részek hiányoznak                            |                👀Review kell                |
+| [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/emberismeret.md)              | ![](https://progress-bar.xyz/98/?&width=80&color=babaca)  |               Mágia kapcsolat (Asztrálszem)<br>részek hiányoznak csak                |                👀Review kell                |
+| [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)                      | ![](https://progress-bar.xyz/85/?&width=80&color=babaca)  |                            Biztos tudás részek hiányoznak                            |      🚧Közösen:<br>Biztos tudás részek      |
+| [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/fajdalomtures.md)            | ![](https://progress-bar.xyz/80/?&width=80&color=babaca)  |                            Biztos tudás részek hiányoznak                            |      🚧Közösen:<br>Biztos tudás részek      |
+| [Hadászat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md)                      | ![](https://progress-bar.xyz/40/?&width=80&color=babaca)  |                 Biztos tudás részek hiányoznak<br>Próbák hiányoznak                  | 🚧Közösen:<br>Biztos tudás részek<br>Próbák |
+| [Harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) 🔁                     | ![](https://progress-bar.xyz/100/?&width=80&color=babaca) |                                          ✅                                           |                👀Review kell                |
+| [Lopakodás/Rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)  | ![](https://progress-bar.xyz/85/?&width=80&color=babaca)  |                            Biztos tudás részek hiányoznak                            |      🚧Közösen:<br>Biztos tudás részek      |
+| [Méregkeverés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/meregkeveres.md)              | ![](https://progress-bar.xyz/65/?&width=80&color=babaca)  | Biztos tudás követelmények hiányoznak 🚧<br>Megjegyzések részt konszolidálni kell 🚧 |                                             |
+| [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/nyomozas.md)                      | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |              Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧               |                                             |
+| [Orvoslás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md)                      | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |               Biztos tudás részek hiányosak 🚧<br>Próbák hiányoznak 🚧               |                                             |
+| [Távolsági harcmodor](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/tavolsagi_harcmodor.md) 🔁 | ![](https://progress-bar.xyz/100/?&width=80&color=babaca) |                                          ✅                                           |                👀Review kell                |
 
 <br />
 
@@ -64,57 +64,6 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 | [Vajákosság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/vajakossag.md)             | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |                                  Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                                   |               |
 | [Városi jártasság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/varosi_jartassag.md) | ![](https://progress-bar.xyz/25/?&width=80&color=babaca)  |             Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧<br>Módosító körülmények kidolgozandóak 🚧              |               |
 | [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/zarnyitas.md)               | ![](https://progress-bar.xyz/10/?&width=80&color=babaca)  |       Leírás hiányzik 🚧<br>Kiterjesztések hiányoznak 🚧<br>Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧        |               |
-
----
----
-## [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)
-
-Biztos tudás extrák
-- X tagú alakzatban tud már harcolni
-- Magas szinten
-  - hallja társai gondolatait
-  - érzi kb merre vannak
-  - érzi ha megsebesülnek
-
-Átírni.
-
-### Biztos tudás, követelmények 📖
-
-#### Novívius (3) 📖
-
-🔒 Követelmény: Ügyesség: `+0`
-
-🌟 Hatás: Az alakzatban harcolva nem kapsz hátrányt a mozgásodra, és képes vagy betartani az alakzat alapvető szabályait. Egyszerűbb alakzatokat (pl. sor, oszlop) stabilan tartasz, és könnyedén igazodsz a vezető utasításaihoz.
-
----
-#### Kismester (6) 📖
-
-🔒 Követelmény: Ügyesség: `+1`
-
-🌟 Hatás: Bonyolultabb alakzatokat is magabiztosan tartasz, gyorsabban tudsz pozíciót váltani, és az alakzat manővereiben rutinos vagy. Kisebb zavar esetén (pl. támadás, akadály) sem esel ki az alakzatból, segíteni tudsz az alakzat összetartásában.
-
----
-#### Mester (9) 📖
-
-🔒 Követelmény: Ügyesség: `+2`
-
-🌟 Hatás: Az alakzatban mozgásod és támadásod bónuszt élvez: minden körben egyszer átcsoportosíthatod magad vagy egy társad, hogy az alakzat előnyösebb helyzetbe kerüljön (pl. támadáshoz vagy védekezéshez). Az alakzat egységét fenntartod akkor is, ha a vezető átmenetileg kiesik.
-
----
-#### Nagymester (12) 📖
-
-🔒 Követelmény: Ügyesség: `+2`
-
-🌟 Hatás: Az általad alkotott alakzat szinte törhetetlen: minden tag +1-et kap védekezésre, amíg az alakzat egysége fennáll. Gyorsan tudsz reagálni váratlan helyzetekre, és képes vagy az alakzatot szűkebb vagy tágabb térben is megtartani.
-
----
-#### Élő legenda (15) 📖
-
-🔒 Követelmény: Ügyesség: `+3`
-
-🌟 Hatás: Közismerten mestere vagy az alakzatharcnak. Az általad vezetett vagy támogatott alakzat minden tagja +1-et kap támadásra és védekezésre, valamint immunisak a moráltörő hatásokra, amíg az alakzat egysége fennmarad. Egyedül is képes vagy "alakzatként" harcolni, mintha többen lennétek.
-
-<br />
 
 ---
 ## [Ősi nyelv ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
