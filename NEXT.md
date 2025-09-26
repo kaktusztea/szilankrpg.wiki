@@ -1,6 +1,5 @@
 # Következő lépések a fejlesztésben
 
----
 ## [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md) és Tájtípus Szabad Fortélyok
 
 - [Dzsungel](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/tajtipus_dzsungel.md)
