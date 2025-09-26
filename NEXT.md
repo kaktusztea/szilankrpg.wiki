@@ -1,6 +1,6 @@
 # Következő lépések a fejlesztésben
 
-## Szabad Fortélyok ábra
+## Szabad Fortélyok kiterjesztései ábra
 
 Frissíteni.
 
