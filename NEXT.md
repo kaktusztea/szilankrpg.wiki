@@ -10,6 +10,8 @@
 ---
 ## [Képzettségek kidolgozása](TODO.kepzettsegek)
 
+Végigmenni rajtuk.
+
 <br />
 
 ---
