@@ -23,6 +23,22 @@ Sziutációval szinkronba hozni.
 <br />
 
 ---
+## Bájitalok
+
+Varázstárgyak közé??
+
+Például 
+- "Erő növelő főzet"
+- "Látópor", amely csíp ugyan, de infralátást ad rövid ideig
+- ⭕Szerelmi bájital (megrendelő haj, köröm, stb.). A célponttal meg kell itatni.
+- ⭕Erőnövelő kenőcs. Követelmény:
+    - medveháj
+    - telihold
+    - rengeteg más növény
+
+<br />
+
+---
 ## Szituáció: Hamisítás vs Felismerése
 
 Erre szituációt. Értékbecslés alatt már ott van.
