@@ -14,6 +14,13 @@ A TODO elemek kidolgozása.
 <br />
 
 ---
+## Szituáció: Hamisítás vs Felismerése
+
+Erre szituációt.
+
+<br />
+
+---
 ## [Képzettségek kidolgozása](TODO.kepzettsegek)
 
 Végigmenni rajtuk.
