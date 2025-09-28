@@ -2,6 +2,13 @@
 
 [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
 
+🟢Bálint:
+- Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
+- [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+
+
+🟡Márk:
+
 Primer képzettség.
 
 18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
@@ -73,9 +80,9 @@ Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkr
 
 ### Követelmény
 
-Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Tradíció megléte. Például:
-- [Amund tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_01_amund_tradicio.md)
-- [Dzsenn tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)
+Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Faj misztérium megléte. Például:
+- [Faj misztérium: Amund](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_amund.md)
+- [Faj misztérium: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md)
 
 ⭕ ha ez egy fortély, akkor tegyük az "Erős kiterjesztés" szekcióba.⭕
 ⭕ ((ha nincs, törölni))

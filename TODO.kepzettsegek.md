@@ -1,6 +1,6 @@
 # Képzettségek kidolgozása (42)
 
-Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra a meglevő képzettségeket.
+Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra a meglevő képzettségeket, kidolgoznni a biztos tudás szinteket és próbákat.
 
 <br />
 
@@ -64,22 +64,3 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 | [Vajákosság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/vajakossag.md)             | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |                                  Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                                   |               |
 | [Városi jártasság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/varosi_jartassag.md) | ![](https://progress-bar.xyz/25/?&width=80&color=babaca)  |             Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧<br>Módosító körülmények kidolgozandóak 🚧              |               |
 | [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/zarnyitas.md)               | ![](https://progress-bar.xyz/10/?&width=80&color=babaca)  |       Leírás hiányzik 🚧<br>Kiterjesztések hiányoznak 🚧<br>Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧        |               |
-
----
-## Hamítás
-
-Ellenpróba. Értékbcselés.
-
----
-## [Ősi nyelv ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
-
-Márk játszótere itt: [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
-
-Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
-
-A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
-
-→ [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
-
-
----

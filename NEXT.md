@@ -18,6 +18,8 @@ A TODO elemek kidolgozása.
 
 Erre szituációt. Értékbecslés alatt már ott van.
 
+Ellenpróba Értékbcselés képzettséggel!
+
 <br />
 
 ---
@@ -26,6 +28,13 @@ Erre szituációt. Értékbecslés alatt már ott van.
 Nem egységes, hogy plusz, vagy mínusz. Végigmenni az összesen, egyértelműsíteni.
 
 Mit módosít? A dobást, vagy a Nehézséget?
+
+<br />
+
+---
+## Ősi nyelv ismerete
+
+Minden összetenni a [STUDY](STUDY.osi.nyelv.ismerete) oldal alá. Máshonnan törölni.
 
 <br />
 
