@@ -51,10 +51,10 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 | [Idomítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/idomitas.md)                 | ![](https://progress-bar.xyz/99/?&width=80&color=babaca)  |                                                              ✅                                                               | 👀Review kell |
 | [Képzőművészet](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/kepzomuveszet.md)       | ![](https://progress-bar.xyz/99/?&width=80&color=babaca)  |                                                              ✅                                                               | 👀Review kell |
 | [Kvantikum](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/kvantikum.md)               | ![](https://progress-bar.xyz/30/?&width=80&color=babaca)  |                                  Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                                   |               |
-| [Léglovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/leglovaglas.md)           | ![](https://progress-bar.xyz/100/?&width=80&color=babaca) |                                                              ✅                                                               | 👀Review kell |
+| [Léglovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/leglovaglas.md)           | ![](https://progress-bar.xyz/90/?&width=80&color=babaca)  |                                                    Részletesebb példák 🚧                                                    | 👀Review kell |
 | [Lexikum](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/lexikum.md)                   | ![](https://progress-bar.xyz/40/?&width=80&color=babaca)  |                                  Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                                   |               |
 | [Lopás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/lopas.md)                       | ![](https://progress-bar.xyz/15/?&width=80&color=babaca)  |                   Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧<br>Szituációk kidolgozandók 🚧                   |               |
-| [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/lovaglas.md)                 | ![](https://progress-bar.xyz/100/?&width=80&color=babaca) |                                                              ✅                                                               | 👀Review kell |
+| [Lovaglás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/lovaglas.md)                 | ![](https://progress-bar.xyz/90/?&width=80&color=babaca)  |                                                    Részletesebb példák 🚧                                                    | 👀Review kell |
 | [Mászás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/maszas.md)                     | ![](https://progress-bar.xyz/100/?&width=80&color=babaca) |                      Szituációk, szekciók átnézése,<br>hogy át kell -e mozgatni, struktúrálni valamit.                       |               |
 | [Művészetismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/muveszetismeret.md)   | ![](https://progress-bar.xyz/40/?&width=80&color=babaca)  |                                  Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                                   |               |
 | [Nyelvtanulás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/nyelvtanulas.md)         | ![](https://progress-bar.xyz/40/?&width=80&color=babaca)  |                                  Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧                                   |               |
@@ -83,102 +83,3 @@ A "Faj - Dzsenn" Tradíció automatice ad varázslás Tradíciót...?? Miért?
 
 
 ---
-## 🔵 Orvoslás – Biztos tudás 📖
-
-Novícius (3) 📖
-
-🔒 Követelmény: Érzékenység `+1`  
-
-🌟 **Hatás: „Első kötés”**
-
-- Mindig képes vagy egy közepes (≤ 6 ÉP) seb vérzését **elállítani** – sosem bénázod el annyira, hogy az illető elvérezzen a kezed alatt.
-- Tudod az alap fertőtlenítési, kötözési és alap sebészeti lépéseket, ezeket soha nem felejted el.
-
----
-Kismester (6) 📖
-
-🔒 Követelmény: Emlékezet `+1`  
-
-🌟 **Hatás: „Sebápolás mesterfoka”**
-
-- A pácienseid **kétszer gyorsabban gyógyulnak**, még akkor is, ha nincs nálad különleges szer vagy eszköz.
-- Tudod, mikor kell pihentetni, mikor kell mozgatni – mindig optimálisan bánsz a beteggel, akár évtizedek gyakorlata nélkül is.
-
----
-Mester (9) 📖
-
-🔒 Követelmény: Intelligencia `+1`, Élettan fortély
-
-🌟 **Hatás: „Érintésed gyógyít”**
-
-- A pácienseid **háromszor gyorsabban gyógyulnak** normális esethez képest.
-- Képes vagy puszta kézrátétellel gyógyítást kezdeményezni – a **gyógyító energia átadása** ilyenkor már a fizikai kencék és főzetek felett áll.
-- A komponensigény a felére csökken, mert tested és elméd saját energiát ad a gyógyításhoz.
-
----
-Nagymester (12) 📖
-
-🔒 Követelmény: Intelligencia `+2`, Önuralom `+1`
-
-🌟 **Hatás: „Tiszta energia”**
-
-- A pácienseid **négyszer gyorsabban gyógyulnak** normális esethez képest.
-- Már nincs szükséged fizikai komponensekre – tisztán kézrátétellel is elvégezheted a teljes gyógyítást.
-- Betegségeket és mérgeket is képes vagy „kiszívni” vagy semlegesíteni a félmágikus energiáddal, anélkül hogy károsodás érne téged.
-
----
-Élő legenda (15) 📖
-
-🔒 Követelmény: Intelligencia `+3`, Önuralom `+2`
-
-🌟 **Hatás: „Csodaorvos”**
-
-- A pácienseid **ötször gyorsabban gyógyulnak**, és a legsúlyosabb sebek is regenerálódnak a kezed alatt.
-- Képes vagy csonkolt végtagot visszaforrasztani, ha kéznél van a testrész.
-- A haláltól visszahozni ugyan nem tudsz senkit – de a klinikai halál és az összeomlás határáról még felemelheted a beteget.
-
----
-
-## 🎲 Orvoslás – Próbatábla
-
-Könnyű (6) 🎲
-
-- Egy sebből származó vérzés elállítása.
-- Lázcsillapító borogatás helyes alkalmazása.
-- Megállapítani, hogy a seb fertőződött‑e.
-
----
-Átlagos (9) 🎲
-
-- Fertőtleníteni és megfelelően bekötözni egy komolyabb sebet, hogy ne súlyosbodjon.
-- Felismerni egy egyszerű betegség tüneteit (pl. láz, kiütés okát).
-- Kivonni egy tüskét vagy nyilat anélkül, hogy súlyosan rontanád a sebet.
-
----
-Nehéz (12) 🎲
-
-- Súlyos vérveszteséget szenvedett sérült stabilizálása.
-- Mérgezés kivizsgálása, méregtípus kiszűrése a tünetekből.
-- Egy törött csont rögzítése úgy, hogy megfelelően forrjon össze.
-
----
-Nagyon nehéz (15) 🎲
-
-- Életveszélyes belső sérülések stabilizálása kézrátétellel.
-- Egy teljes „S” sérülési kategóriát begyógyítani (`ÉP` → `FP`).
-- Súlyos fertőzés vagy járvány első tüneteiből felismerni az okot és megakadályozni a továbbterjedést.
-
----
-Rendkívül nehéz (18) 🎲
-
-- Két „S” kategóriájú seb begyógyítása kézrátétellel (`ÉP` → `FP`).
-- Komplett szervi károsodás (pl. részleges tüdő‑összeomlás) részleges helyreállítása.
-- Egy ritka vagy különleges méreg hatásának visszafordítása egyedül tapasztalati gyógyítással.
-
----
-Emberfeletti (21) 🎲
-
-- Három „S” kategóriájú seb begyógyítása kézrátétellel (`ÉP` → `FP`).
-- Levágott végtag visszaforrasztása, ha jelen van a testrész.
-- Súlyosan szétroncsolódott test funkcionális helyreállítása.
-- Aki fél lábbal már a túlvilágon van, azt is visszahozhatod – _ha a lélek még itt időzik_.
