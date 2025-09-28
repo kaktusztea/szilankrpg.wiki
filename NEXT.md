@@ -16,7 +16,16 @@ A TODO elemek kidolgozása.
 ---
 ## Szituáció: Hamisítás vs Felismerése
 
-Erre szituációt.
+Erre szituációt. Értékbecslés alatt már ott van.
+
+<br />
+
+---
+## Módosító körülmények
+
+Nem egységes, hogy plusz, vagy mínusz. Végigmenni az összesen, egyértelműsíteni.
+
+Mit módosít? A dobást, vagy a Nehézséget?
 
 <br />
 
