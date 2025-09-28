@@ -25,17 +25,6 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 
 <br />
 
-| 🔆 **Misztikus** (6)                                                                                                            |                            %                             |                                               Státusz                                               | Agóra work |
-| :------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------: | :-------------------------------------------------------------------------------------------------: | :--------: |
-| [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md)            | ![](https://progress-bar.xyz/1/?&width=80&color=babaca)  |                                ⭕Majd a mágia fejezet kidolgozásakor                                 |            |
-| [Mágikus célzás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md)                | ![](https://progress-bar.xyz/95/?&width=80&color=babaca) |                                     `15.szint` spécije hiányzik                                     |            |
-| [Ősi nyelv ismerete](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md) 🔁 | ![](https://progress-bar.xyz/15/?&width=80&color=babaca) | Kezdeti állapot - Márk által kidolgozva.<br>Frissíteni a meglevő szöveget az aktuális jellemzőkhöz. |            |
-| [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md)            | ![](https://progress-bar.xyz/5/?&width=80&color=babaca)  |                                                  ⭕                                                  |            |
-| [Pszí használat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md)            | ![](https://progress-bar.xyz/1/?&width=80&color=babaca)  |                                 Majd a mágia fejezet kidolgozásakor                                 |   Később   |
-| [Tradíció](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/tradicio.md)                        |                            ⭕                             |                                                  ⭕                                                  |            |
-
-<br />
-
 ---
 ## Szekunder képzettségek (23)
 
@@ -64,3 +53,18 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 | [Vajákosság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/vajakossag.md)             | ![](https://progress-bar.xyz/99/?&width=80&color=babaca)  |                                            ✅                                             | 👀Review kell |
 | [Városi jártasság](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/varosi_jartassag.md) | ![](https://progress-bar.xyz/99/?&width=80&color=babaca)  |                                            ✅                                             | 👀Review kell |
 | [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/zarnyitas.md)               | ![](https://progress-bar.xyz/99/?&width=80&color=babaca)  |                                            ✅                                             | 👀Review kell |
+
+<br />
+
+---
+## Misztikus (primer) képzettségek
+
+| 🔆 **Misztikus** (6)                                                                                                            |                            %                             |                                               Státusz                                               | Agóra work |
+| :------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------: | :-------------------------------------------------------------------------------------------------: | :--------: |
+| [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md)            | ![](https://progress-bar.xyz/1/?&width=80&color=babaca)  |                                ⭕Majd a mágia fejezet kidolgozásakor                                 |            |
+| [Mágikus célzás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md)                | ![](https://progress-bar.xyz/95/?&width=80&color=babaca) |                                     `15.szint` spécije hiányzik                                     |            |
+| [Ősi nyelv ismerete](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md) 🔁 | ![](https://progress-bar.xyz/15/?&width=80&color=babaca) | Kezdeti állapot - Márk által kidolgozva.<br>Frissíteni a meglevő szöveget az aktuális jellemzőkhöz. |            |
+| [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md)            | ![](https://progress-bar.xyz/5/?&width=80&color=babaca)  |                                                  ⭕                                                  |            |
+| [Pszí használat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md)            | ![](https://progress-bar.xyz/1/?&width=80&color=babaca)  |                                 Majd a mágia fejezet kidolgozásakor                                 |   Később   |
+| [Tradíció](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/tradicio.md)                        |                            ⭕                             |                                                  ⭕                                                  |            |
+
