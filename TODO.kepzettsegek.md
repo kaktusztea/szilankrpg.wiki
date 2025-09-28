@@ -66,6 +66,11 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 | [Zárnyitás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.szekunder/zarnyitas.md)               | ![](https://progress-bar.xyz/10/?&width=80&color=babaca)  |       Leírás hiányzik 🚧<br>Kiterjesztések hiányoznak 🚧<br>Biztos tudás részek hiányoznak 🚧<br>Próbák hiányoznak 🚧        |               |
 
 ---
+## Hamítás
+
+Ellenpróba. Értékbcselés.
+
+---
 ## [Ősi nyelv ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
 
 Márk játszótere itt: [STUDY: Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete)
