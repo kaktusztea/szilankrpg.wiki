@@ -14,6 +14,15 @@ A TODO elemek kidolgozása.
 <br />
 
 ---
+## Természetjárás
+
+Nyomkövetés egyértelműsítése. Mikor ellenpróba és milyen képzettséggel. Mikor sima próba.
+
+Sziutációval szinkronba hozni.
+
+<br />
+
+---
 ## Szituáció: Hamisítás vs Felismerése
 
 Erre szituációt. Értékbecslés alatt már ott van.
