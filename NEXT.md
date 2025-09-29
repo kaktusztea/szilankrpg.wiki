@@ -51,13 +51,6 @@ Minden összetenni a [STUDY](STUDY.osi.nyelv.ismerete) oldal alá. Máshonnan t�
 <br />
 
 ---
-## [Képzettségek kidolgozása](TODO.kepzettsegek)
-
-Végigmenni rajtuk.
-
-<br />
-
----
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
