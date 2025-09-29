@@ -5,9 +5,9 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 <br />
 
 ---
-## Primer képzettségek (19)
+## Primer Harci és Általános képzettségek (13)
 
-| 🔆 Harci, Általános (13)                                                                                                      |                             %                             |                         Státusz                          |               Agóra work               |
+|                                                                                                                               |                             %                             |                         Státusz                          |               Agóra work               |
 | :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------: | :------------------------------------------------------: | :------------------------------------: |
 | [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)                  | ![](https://progress-bar.xyz/99/?&width=80&color=babaca)  |                            ✅                             |             👀Review kell              |
 | [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)               | ![](https://progress-bar.xyz/99/?&width=80&color=babaca)  |                            ✅                             |             👀Review kell              |
@@ -57,9 +57,9 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 <br />
 
 ---
-## Misztikus (primer) képzettségek
+## Misztikus (primer) képzettségek (6)
 
-| 🔆 **Misztikus** (6)                                                                                                            |                            %                             |                                               Státusz                                               | Agóra work |
+|                                                                                                                                 |                            %                             |                                               Státusz                                               | Agóra work |
 | :------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------: | :-------------------------------------------------------------------------------------------------: | :--------: |
 | [Aurafejlesztés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/aurafejlesztes.md)            | ![](https://progress-bar.xyz/1/?&width=80&color=babaca)  |                                ⭕Majd a mágia fejezet kidolgozásakor                                 |            |
 | [Mágikus célzás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.harci/magikus_celzas.md)                | ![](https://progress-bar.xyz/95/?&width=80&color=babaca) |                                     `15.szint` spécije hiányzik                                     |            |
