@@ -3,9 +3,11 @@
 ---
 ## Természetjárás
 
-Nyomkövetés egyértelműsítése. Mikor ellenpróba és milyen képzettséggel. Mikor sima próba.
+Nyomkövetés egyértelműsítése. Alapból sima próba, de ha valaki próbálja elrejteni a nyomait, akkor bejöhet Ellenpróba.
 
-Sziutációval szinkronba hozni.
+Ha Ellenpróba, milyen képzettséggel?
+
+Szituációval ([Nyomok észrevétele, Nyomkövetés - természetben](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_termeszet.md)) szinkronba hozni.
 
 <br />
 
@@ -16,9 +18,9 @@ Varázstárgyak közé??
 
 Például 
 - "Erő növelő főzet"
-- "Látópor", amely csíp ugyan, de infralátást ad rövid ideig
-- ⭕Szerelmi bájital (megrendelő haj, köröm, stb.). A célponttal meg kell itatni.
-- ⭕Erőnövelő kenőcs. Követelmény:
+- "Látópor": csíp ugyan, de rövid ideig infralátást ad 
+- "Szerelmi bájital": megrendelő haja, körme, stb. kell hozzá. A célponttal meg kell itatni.
+- "Erőnövelő kenőcs". Összetevők:
     - medveháj
     - telihold
     - rengeteg más növény
@@ -28,18 +30,18 @@ Például
 ---
 ## Szituáció: Hamisítás vs Felismerése
 
-Erre szituációt. Értékbecslés alatt már ott van.
+Erre szituációt létrehozni. A tartalom az Értékbecslés alatt már ott van, onnan átmozgatni (?)
 
 Ellenpróba Értékbcselés képzettséggel!
 
 <br />
 
 ---
-## Módosító körülmények
+## Módosító körülmények képzettségeknél
 
-Nem egységes, hogy plusz, vagy mínusz. Végigmenni az összesen, egyértelműsíteni.
+Nem egységes, hogy a plusz, vagy a mínusz mit jelent. Végigmenni az összes képzettségen, egyértelműsíteni.
 
-Mit módosít? A dobást, vagy a Nehézséget?
+Mit módosítson? A dobást, vagy a Nehézséget?
 
 <br />
 
