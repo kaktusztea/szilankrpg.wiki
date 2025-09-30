@@ -1,17 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Természetjárás
-
-Nyomkövetés egyértelműsítése. Alapból sima próba, de ha valaki próbálja elrejteni a nyomait, akkor bejöhet Ellenpróba.
-
-Ha Ellenpróba, milyen képzettséggel?
-
-Szituációval ([Nyomok észrevétele, Nyomkövetés - természetben](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_termeszet.md)) szinkronba hozni.
-
-<br />
-
----
 ## Bájitalok
 
 Varázstárgyak közé??
