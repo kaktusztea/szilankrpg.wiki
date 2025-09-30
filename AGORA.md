@@ -16,6 +16,13 @@
 <br />
 
 ---
+## [Képzettségeken közösen végigmenni](https://github.com/kaktusztea/szilankrpg/wiki/TODO.kepzettsegek)
+
+Review.
+
+<br />
+
+---
 ## Fortélyok táp-kategóriái
 
 Mindenki értékelje őket a saját fülön, majd utána fortély fokokat hangoljuk.
