@@ -48,7 +48,7 @@ Mit módosítson? A dobást, vagy a Nehézséget?
 ---
 ## Ősi nyelv ismerete
 
-Minden összetenni a [STUDY](STUDY.osi.nyelv.ismerete) oldal alá. Máshonnan törölni.
+Mindent összetenni a [STUDY](STUDY.osi.nyelv.ismerete) oldal alá. Máshonnan törölni.
 
 <br />
 
