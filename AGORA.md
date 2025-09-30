@@ -16,7 +16,7 @@
 <br />
 
 ---
-## [Képzettségeken közösen végigmenni](https://github.com/kaktusztea/szilankrpg/wiki/TODO.kepzettsegek)
+## Képzettségeken közösen végigellenőrizni
 
 ### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/10rapPeAipXocgF8v4BrnXh5_Jz7FZh421sq9Am2w5Lw/edit?usp=sharing)
 
