@@ -67,4 +67,4 @@ Konvertálni az új [template](https://github.com/kaktusztea/szilankrpg/blob/mas
 | [Összpontosítás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md)            | ![](https://progress-bar.xyz/5/?&width=80&color=babaca)  |                                                  ⭕                                                  |            |
 | [Pszí használat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md)            | ![](https://progress-bar.xyz/1/?&width=80&color=babaca)  |                                 Majd a mágia fejezet kidolgozásakor                                 |   Később   |
 | [Tradíció](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.misztikus/tradicio.md)                        |                            ⭕                             |                                                  ⭕                                                  |            |
-
+   

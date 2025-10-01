@@ -1,17 +1,21 @@
 ## Ősi nyelv ismerete (by Márk)
 
-[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
+[Ősi nyelv ismerete képzettség - éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
 
 🟢Bálint:
 - Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
 - [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
-
+- Lingua Domini: Mágia Szférához tartozó ősi nyelv
 
 🟡Márk:
 
 Primer képzettség.
 
 18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
+
+Minden mágikus Arkánum egy ősi nyelvnek felel meg.
+- Lásd: [Mágikus Szférák és arkánumaik listája](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md)
+- Annyi ősi nyelv van, ahány mágiaiskola.
 
 Hogy elkezdhesd tanulni, ahhoz kell az alap nyelvet ismerni "Udvari fokon" (2).
 
@@ -36,7 +40,7 @@ Mágiát használni velük  9. szinttől lehet csak:
 Nem kell Auraérintés, mindenkire hat, aki hallja. Ha halk, akkor gyengül az **Átütés**.\
 Ha érti az olvasó az irott nyelvet, akkor írásban is kifejti a hatását MINDIG.
 
-**Bónusz-Hátterek**:
+**Szintek Bónuszai**:
 - `9. szint`: innen használhatod csak.
 - `12. szint`: innen befogott fül nem segit.
 - `15. szint`: Írásban is kifejti a hatását. Az írást készitő személy akkori aktuális Aurája lesz az **Átütés** ereje.
@@ -62,7 +66,7 @@ Hogyan használják az Odot? Az aquiroknál a magasabb szintű használók konkr
 ---
 ## 🔴 Ősi nyelv ismerete  (ősi nyelvenként)
 
-
+Bevezető.
 
 ### ⭕ Próba / Próba speciális
 
