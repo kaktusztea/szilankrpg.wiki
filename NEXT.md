@@ -35,13 +35,6 @@ Mit módosítson? A dobást, vagy a Nehézséget?
 <br />
 
 ---
-## Ősi nyelv ismerete
-
-Mindent összetenni a [STUDY](STUDY.osi.nyelv.ismerete) oldal alá. Máshonnan törölni.
-
-<br />
-
----
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
