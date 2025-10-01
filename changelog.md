@@ -1,46 +1,45 @@
-**v25.39** - "[xyz](xyz)"
+**v25.40** - "[A bambulás szükséges]([xyz](https://www.youtube.com/watch?v=ysCUErT4Pqk))"
 
-![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.38..25.39)
+![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.39..25.40)
 
-- Zúzás harcmodor átnevezve: Aprítás
-- Zúzó fegyverek átnvezve: Aprító fegyverek
-- [Gyors lövés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_loves.md)  egyértelműsítés: csak íjjal
-- Új fortély: [Gyors hajítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_hajitas.md)
-- Új fortély: [Közeli mágikus lövés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/kozeli_magikus_loves.md)
-- Új fortély: [Mozgó cél mestere mágiához](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/mozgo_cel_mestere_magiahoz.md)
-- Könnyűvértek helyett Hajlékonyvértek; Nehézvértek helyett Merevvértek
-- [Merevvértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/merevvertviselet.md)
-  - "Nehézvértviselet" volt korábban. Átnevezve.
-  - megszűnt a képzetlen fegyverhasználat büntetése `0.fokon` - elég lesz a masszív `TÉ` levonás, mint büntetés (azonos `MGT` értékével).
-  - `3.fok`: `15`-öt enyhít a `TÉ` büntetésen, nem `12`-t, mint korábban
-  - Merevvértek `MGT`-vel azonos `TÉ` büntetése van, tehát a pluszos `Erő` Tulajdonság azt is csökkenti
-- Harci akrobatika `TÉ/VÉ` bónusz: csak hajlékonyvértekben, maximum `MGT:10` értékű vértben
-- Hajító/Lőfegyverek értékeinek hangolása, hogy a `k100 - k20` átállás után leszűkült bizonytalan találati sávot szélesítsük
-  - `CÉ` értékek hangolása: **Mesterfegyver** fortély bónuszaival arányosítva; az értékek alacsonyabbak lettek
-  - `CÉ Alap: -20` (`-10` helyett)
-  - Mozgás Szorzó értékek mind `1` ponttal csökkentek
-  - Távolsági harc fegyverek Osztó értéke nőtt 1 ponttal
-  - Távolsági fegyverek közé bekerült az „Alkalmatlan tárgy”
-- [Szándékkos kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l) egyértelműsítése
-- [Faj Hátterek újraformázva](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md)  - [Kevert fajú](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.faji/kevert_faju.md) háttér létrehozva
-- Faj misztérium képzettségek 
-  - [skeletonok létrehozva](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F)
-  - Draft anyagok beemelve a faj misztérium képzettségek alá
-  - Amund és Dzsenn Szellemi Tradíciók megszűntek, beolvadtak a "Faj misztérium: (adott faj)" képzettségek alá
-- code változások
-  - [MdToJsonConverter.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/lib/MdToJsonConverter.py) és [generate.markdown.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/generate.markdown.py) frissítve: nem áll meg az első section beolvasása után
-  - [process_kp_igeny.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/process_kp_igeny.py) + [GitHub Action](https://github.com/kaktusztea/szilankrpg/actions/workflows/update_kp_igeny.yaml)
-  - [process_fegyverek.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/process_fegyverek.py) + [GitHub Action](https://github.com/kaktusztea/szilankrpg/actions/workflows/update_kp_igeny.yaml)
-  - [process_harcmodor_kepzettseg_bonuszok.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/process_harcmodor_kepzettseg_bonuszok.py) + [GitHub Action](https://github.com/kaktusztea/szilankrpg/actions/workflows/update_harcmodor_kepzettseg_bonuszok.yaml)
-- [Karakteralkotó v9.0.2](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#karakteralkot%C3%B3)
-  - Könnyűvértek helyett Hajlékonyvértek; Nehézvértek helyett Merevvértek
-  - Nehézvértviselet fortély átnevezve: Merevvértviselet
-  - Harci akrobatika csak hajlékonyvértben ÉS maximum MGT:10 vért értéknél használható
-  - Zúzás harcmodor átnevezve: Aprítás
-  - Faj Hátterek és Faj misztérium képzettségek összekapcsolva, áthelyezve az Alapértékek oldalra
-  - Hajító/Lőfegyverek értékeinek hangolása, hogy a `k100 - k20` átállás után leszűkült bizonytalan találati sávot szélesítsük
-    - `CÉ` értékek hangolása: **Mesterfegyver** fortély bónuszaival arányosítva; az értékek alacsonyabbak lettek
-    - `CÉ Alap: -20` (`-10` helyett)
-    - Mozgás Szorzó értékek mind `1` ponttal csökkentek
-    - Távolsági harc fegyverek Osztó értéke nőtt 1 ponttal
-    - Távolsági fegyverek közé bekerült az „Alkalmatlan tárgy”
+- Távolsági harcrendszer hangolása:
+  - `CÉ` Alap újra `-15` (`-20`-ról)
+  - [Mozgás Szorzó értékek](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3-c%C3%A9lpont) nem exponenciálisan nőnek, már hanem lineárisan
+- [Harci akrobatika és szálfegyverek viszonya](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md#%C3%A1ltal%C3%A1nos-k%C3%B6vetelm%C3%A9nyek)
+- Ábra frissítése: [Fortélyok kiterjesztéslistája](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md)
+- Nyomok követése szituáció bővítve: [Leplezett nyomok követése a természetben](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_termeszet.md#leplezett-nyomok-k%C3%B6vet%C3%A9se-a-term%C3%A9szetben-)
+- Képzettségek: biztos tudás és próbatáblázat kidolgozva
+  - Alakzatharc
+  - Álcázás/Álruha
+  - Alkímia
+  - Akrobatika
+  - Befolyásolás
+  - Csapdaállítás
+  - Előadóművészet
+  - Értékbecslés
+  - Észlelés
+  - Fájdalomtűrés
+  - Hadászat
+  - Hajózás
+  - Idomítás
+  - Képzőművészet
+  - Kvantikum
+  - Lexikum
+  - Léglovaglás
+  - Lopakodás/Rejtőzés
+  - Lopás
+  - Lovaglás
+  - Méregkeverés
+  - Művészetismeret
+  - Nyelvtanulás
+  - Nyomozás
+  - Szakma
+  - Szerencsejáték
+  - Természetjárás
+  - Vajákosság
+  - Városi jártasság
+  - Zárnyitás
+- Képzettségek frissítve
+  - Etikett
+  - Mászás
+
