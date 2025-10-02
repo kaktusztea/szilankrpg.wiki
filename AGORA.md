@@ -16,12 +16,17 @@
 <br />
 
 ---
-## KReview
+## [KReview](TODO.kepzettsegek)
 
-Képzettségeket közösen végigellenőrizni
+Képzettségeket közösen végigellenőrizni. Első adag:
+
+- [Akrobatika](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/akrobatika.md)
+- [Alakzatharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/alakzatharc.md)
+- [Befolyásolás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/befolyasolas.md)
+- [Emberismeret](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/emberismeret.md)
+- [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 
 ### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/10rapPeAipXocgF8v4BrnXh5_Jz7FZh421sq9Am2w5Lw/edit?usp=sharing)
-
 
 <br />
 
