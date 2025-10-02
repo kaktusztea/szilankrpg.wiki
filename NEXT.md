@@ -1,11 +1,18 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Szituáció: Hamisítás vs Felismerése
+## Új Szituáció: Hamisítás vs Felismerése
 
 Erre szituációt létrehozni. A tartalom az Értékbecslés alatt már ott van, onnan átmozgatni (?)
 
 Ellenpróba Értékbcselés képzettséggel!
+
+<br />
+
+---
+## Új Szituáció: Mérgezés
+
+Méreggenerátor a Karakteralkotóba
 
 <br />
 
