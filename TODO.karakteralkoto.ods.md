@@ -7,6 +7,7 @@
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
   - a bónusz helye most a második helyen van fixen
 - Hárítófegyverek beszámítása
+- Méreggenerátor
 
 <br />
 
