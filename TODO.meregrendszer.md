@@ -24,7 +24,7 @@ https://kalandozok.hu/meregkevero/
 
 Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
 
-A célszám == a méreg szintjével és ennyi?
+A célszám == a méreg komplexitásával és ennyi?
 
 ----
 ### Hosszabb elkészítés bónuszai
