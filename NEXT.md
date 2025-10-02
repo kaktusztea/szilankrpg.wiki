@@ -12,7 +12,7 @@ Ellenpróba Értékbcselés képzettséggel!
 ---
 ## Új Szituáció: Mérgezés
 
-Méreggenerátor a Karakteralkotóba
+1-2 példa
 
 <br />
 
