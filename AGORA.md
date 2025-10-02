@@ -4,6 +4,95 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
+
+---
+## Módosító körülmények képzettségeknél
+
+Nem egységes, hogy a plusz, vagy a mínusz mit jelent. Végigmenni az összes képzettségen, egyértelműsíteni.
+
+Mit módosítson? A dobást, vagy a Nehézséget?
+
+### `1. Opció`: A módosító a dobásra megy
+
+Például `+2` bónusz a dobásra, `–3` levonás a dobásból.
+
+➡️ Ezt csinálja a legtöbb D&D‑rokon vagy hasonló d20‑rendszer:  
+- van egy fix célszám (DC),  
+- és a játékos dobására adunk hozzá a körülményekből (pl. előnyös szituáció = +2 a dobásra, sötétben = –3 a dobásból).
+
+✅ Előnye
+- a célszám mindenkinél ugyanaz → könnyen kommunikálható.  
+- a játékosnak „könnyű” azt érezni, hogy ő kap bónuszt a dobására, az eredménye javul.  
+- a KM ritkábban változtatja a célszámokat, ami gyorsítja a játékot.
+
+❌ Hátrány
+- ha sok bónusz van, túlságosan stack-elődhet.  
+- néha a KM érzi furán, hogy a körülmények a dobásra írják rá magukat, miközben ő a „helyzet nehézségét” érzékelné másképp.
+
+
+### `2. Opció`: A módosító a Célszámra megy
+
+Például ugyan az a dobáskészség, de a cél Nehézség változik: könnyebb vagy nehezebb lesz elérni.
+
+➡️ Sok narratív rendszer és pl. Fate, Burning Wheel, Shadowrun típusú játék így működik:  
+- a dobás a játékos részéről általános (pl. d6‑ok vagy d10‑ek száma),  
+- és a KM állítja a nehézséget, ami a helyzetet tükrözi: könnyebb/könnyebb cél → kisebb célszám, rosszabb → nagyobb célszám.
+
+✅ Előnye
+- logikusnak érződik: a világ körülményei a „célt” nehezítik/könnyítik, nem a karakter ügyessége változik.  
+- letisztult: a dobások mindig ugyanúgy számolódnak → csak a nehézséget állítja a KM.  
+- könnyebb a skálát egyenesen értelmezni:  
+  - Átlagos = 9  
+  - de jó fényviszony = 6,  
+  - sötét + kapkodás = 15.
+
+❌Hátrány
+- a játékos kevésbé érzi „kapom a +2 bónuszt”, mert csak a KM mond egy másik célszámot.  
+- több felelősség a KM‑en: neki kell folyamatosan variálni a célszámokat.
+
+
+### Mi az elterjedtebb?
+
+- Klasszikus d20/DnD örökségben: dobásra mennek a módosítók.  
+- Narratív vagy „skill‑based” indie rendszerekben: célszám a változó, a dobás egyenletesebb marad.
+
+### Ajánlás
+
+Mivel a Szilánk rendszere úgy néz ki, hogy:  
+- van célszám skála (6–21 között),  
+- gyakran jelölünk helyszín- és körülmény‑függő módosítókat (pl. sietős nyitás: `–3`).
+
+**A Célszám módosítása javasolt.**
+
+Így minden dobás formailag ugyanaz a játékosnál (képzettség + 2k10), és a KM adja meg, hogy:  
+- könnyű: `6`  
+- de sötét: `+3 → 9`  
+- ráadásul kapkodás: `+3 → 12`
+
+Ez sokkal tisztábban kommunikálja: „Ez most átlagos helyzet, de a körülmények miatt nehezebb”.  
+
+✅ Összefoglalva:  
+- Ha gyors játékélmény, játékos-központúság → dobásra menjen a módosító.  
+- Ha logikus világépítés és KM‑kontroll → célszám változzon a körülményekkel.
+
+<br />
+
+---
+## Bájitalok
+
+Varázstárgyak közé??
+
+Például 
+- "Erő növelő főzet"
+- "Látópor": csíp ugyan, de rövid ideig infralátást ad 
+- "Szerelmi bájital": megrendelő haja, körme, stb. kell hozzá. A célponttal meg kell itatni.
+- "Erőnövelő kenőcs". Összetevők:
+    - medveháj
+    - telihold
+    - rengeteg más növény
+
+<br />
+
 ---
 ## Faj képességek modellezése
 
