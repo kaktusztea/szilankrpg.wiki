@@ -17,6 +17,13 @@ Ellenpróba Értékbcselés képzettséggel!
 <br />
 
 ---
+## Méregrendszer
+
+[Itt](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md#3a-el%C3%A1ll%C3%A1s) kifejteni, hogy Biztos tudás kell hozzá.
+
+<br />
+
+---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
