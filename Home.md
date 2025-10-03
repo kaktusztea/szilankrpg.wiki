@@ -11,8 +11,8 @@
 ---
 ## Hosszútávú terv
 
-- `1.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `2.` [Méregrendszer](TODO.meregrendszer)
+- `1.` [Méregrendszer](TODO.meregrendszer)
+- `2.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - `3.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 - `4.` [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 - `5.` [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan) (Slan Tradíció/Misztérium kidolgozása)
