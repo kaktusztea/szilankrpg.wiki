@@ -10,9 +10,11 @@ Ellenpróba Értékbcselés képzettséggel!
 <br />
 
 ---
-## Új Szituáció: Mérgezés
+## Méregrendszer
 
-1-2 példa
+- [Méregrendszer TODO](https://github.com/kaktusztea/szilankrpg/wiki/TODO.meregrendszer) alatti hiányos részeket kidolgozni
+- [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
+- Plusz új Szituáció: Mérgezés 1-2 példával
 
 <br />
 
