@@ -1,15 +1,6 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Új Szituáció: Hamisítás vs Felismerése
-
-Erre szituációt létrehozni. A tartalom az Értékbecslés alatt már ott van, onnan átmozgatni (?)
-
-Ellenpróba Értékbcselés képzettséggel!
-
-<br />
-
----
 ## Méregrendszer
 
 - [Méregrendszer TODO](https://github.com/kaktusztea/szilankrpg/wiki/TODO.meregrendszer) alatti hiányos részeket kidolgozni
