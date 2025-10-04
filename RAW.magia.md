@@ -363,6 +363,7 @@ Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bárm
 
 Vegyes ötletek.
 
+- Új személyiséget hozol létre maganak: lehasítasz magadból személyiség-részeket
 - Itt is alkalmazhatjuk a Codex asztrálmágia körét.
 - „Akaratátvitel” mozaik
   - asztrálmágia legyen, ne mentál?
