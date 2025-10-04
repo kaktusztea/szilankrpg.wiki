@@ -4,15 +4,6 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
-
----
-## Módosító körülmények képzettségeknél
-
-Szabályalapú extrák/levonások, ami a karakterlapon le van írva: játékos kapja
-
-Módosító körülmény: Külső körülmény: célszámot módosítja (KM)
-
-
 ---
 ## Bájitalok
 

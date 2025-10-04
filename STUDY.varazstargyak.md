@@ -1,3 +1,7 @@
+
+Lásd: [Varázstárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md) fejezet
+
+---
 ### [Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
 
 Mágikus tárgyaknak legyen Aurája
@@ -11,14 +15,15 @@ Mágikus tárgyaknak legyen Aurája
 - Egyszer használatos varázstárgyakra (bájitalok, tekercsek): itt nem kell ilyen, működnek simán.
 
 
-### Hány varázstárgyat tud készíteni egy mágiatudó
+## Hány varázstárgyat tud készíteni egy mágiatudó
+
 - megköti a Rúnamágia képzettség pontjait vagy Aura pontjait a tárgyakban (nem csökkenti a képzettségeket). Szimpatikus viszony is van köztük. Mi lesz ha az alkotó meghal? Akkor is megmarad a mágia. Esetleg darabra annyi tárgyat tud létrehozni, amennyi a Rúnamágia képzettsége. Ha elpusztul egy, akkor azt a lekötött pontot visszanyeri. A lekötés nem csökkenti a Rúnamágia képzettségét, csak egy statisztika.
 
 VAGY
 
 - unlimited (nem akarnám)
 
-#### Varázstárgyak elkészítése
+## Varázstárgyak elkészítése
 
 1. sok idő
 2. Felrúnázni egy kardot +4-re csak olyan minőségű kardot lehet, aminek az ideája is +4-es.
@@ -29,7 +34,7 @@ VAGY
 <br />
 
 ---
-#### Rúnamágia varázslás nehézségek: fegyver és páncél
+## Rúnamágia varázslás nehézségek: fegyver és páncél
 
 - Fegyver Átütés és Páncél SFÉ: ezekre ugyanaz a képlet
   - `+SFÉ    = célszám - 10` (lehet más is ez a mínusz)
@@ -40,6 +45,12 @@ Továbbá kell ezekre is:
 - Fegyver harcértékek
 - Fegyver Manőverre ad bónuszt
 - Fegyver alternatív, vagy kiegészítő sebzéstípusokat is be tud vinni. Pl sikeres támadás (és sebzés) esetén okoz még pluszban égési sebet vagy fagysebet.
+
+## Mágikusság jellege szerinti felosztás
+
+Felosztása, jelleg szerint. Több szintje legyen, skálázzuk.
+- isteni ereklye
+- xy
 
 <br />
 
