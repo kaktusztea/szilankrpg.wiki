@@ -5,29 +5,9 @@
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
 ---
-## Bájitalok
+## [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 
-Külön fejezet. A Vajákossággal van kapcsolatban.
-
-Például 
-- "Erő növelő főzet"
-- "Látópor": csíp ugyan, de rövid ideig infralátást ad 
-- "Szerelmi bájital": megrendelő haja, körme, stb. kell hozzá. A célponttal meg kell itatni.
-- "Erőnövelő kenőcs". Összetevők:
-    - medveháj
-    - telihold
-    - rengeteg más növény
-
-<br />
-
----
-## Faj képességek modellezése
-
-### → [ADR doksi](ADR.faj.kepessegek.modellezese)
-
-### → [Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek)
-
-### → [Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F)
+`15.szint` ÉS Veszélyérzet: ez új érzékeket nyit.
 
 <br />
 
@@ -43,6 +23,17 @@ Képzettségeket közösen végigellenőrizni. Második adag:
 - [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/nyomozas.md)
 
 ### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/10rapPeAipXocgF8v4BrnXh5_Jz7FZh421sq9Am2w5Lw/edit?usp=sharing)
+
+<br />
+
+---
+## Faj képességek modellezése
+
+### → [ADR doksi](ADR.faj.kepessegek.modellezese)
+
+### → [Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek)
+
+### → [Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F)
 
 <br />
 
