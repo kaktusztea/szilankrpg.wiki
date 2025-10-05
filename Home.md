@@ -106,6 +106,13 @@
 
 <br/>
 
+## [STUDY.Bájitalok](STUDY.bajitalok.md)
+
+- Vajákosság által létrehozottak
+- Mágia által létrehozottak
+
+<br/>
+
 ---
 ## Pszí
 

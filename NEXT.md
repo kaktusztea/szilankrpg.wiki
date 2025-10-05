@@ -1,25 +1,6 @@
 # Következő lépések a fejlesztésben
 
 --------
-## Bájitalok
-
-Külön fejezet. A Vajákossággal van kapcsolatban.
-
-Például 
-- "Erő növelő főzet"
-- "Látópor": csíp ugyan, de rövid ideig infralátást ad 
-- "Szerelmi bájital": megrendelő haja, körme, stb. kell hozzá. A célponttal meg kell itatni.
-- "Erőnövelő kenőcs". Összetevők:
-    - medveháj
-    - telihold
-    - rengeteg más növény
-
-Vajákosság bájitalok mellé
-- varázs kaják is lehetnek (Lembas kenyér)
-
-<br />
-
---------
 ## Vajákosság
 
 - Ő a gyógyszerész, mint a valódi világban.
