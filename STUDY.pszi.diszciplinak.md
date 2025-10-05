@@ -109,14 +109,14 @@
 
 ---
 
-|**Shadowrun diszciplínák**|   |   |   |   |   |   |   |
+| **Shadowrun diszciplínák**                         |   |   |   |   |   |   |   |
 |---|---|---|---|---|---|---|---|
-||Megjegyezés|Godoni|Dzsenn eredetű|Birodalmi|Kyr|Slan|Elf|
-|Irányérzék (SR)||||||||
-|Öngyógyulás (SR)<br/>(testkontroll)||||||||
-|Hőmérséklet tolerancia (SR)||||||||
-|Idegütés<br/>(SR)<br/>_Többet sebez, de csak KT-t_||||||||
-|Távoli csapás<br/>(SR)||||||||
+|                                                    |Megjegyezés|Godoni|Dzsenn eredetű|Birodalmi|Kyr|Slan|Elf|
+| Irányérzék (SR)                                    ||||||||
+| Öngyógyulás (SR)<br/>(testkontroll)                ||||||||
+| Hőmérséklet tolerancia (SR)                        ||||||||
+| Idegütés<br/>(SR)<br/>_Többet sebez, de csak FP-t_ ||||||||
+| Távoli csapás<br/>(SR)                             ||||||||
 
 
 ---

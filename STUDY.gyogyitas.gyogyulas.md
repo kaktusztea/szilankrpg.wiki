@@ -169,7 +169,7 @@ Arkánumok
 - [Domvik 4.arca: a Gyógyító](https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.papi.varazslatok/domvik/4_arc_a_gyogyito.md) Domvik pap varázslat
 - [Gyógyító tűz](https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.papi.varazslatok/gyogyito_tuz.md) Sogron pap varázslat (különtenni)
 - Regeneráció (harc közben 1 ÉP gyógyul)
-- Isteni Életerő átadása (KT átalakítása ÉP-vé rögtön)
+- Isteni Életerő átadása (FP átalakítása ÉP-vé rögtön)
 - Betegségek gyógyítása / Méregsemlegesítés
 - Fiatalítás
 - Lelki szenvedés enyhítése
@@ -177,7 +177,7 @@ Arkánumok
 #### Sebgyógyítás Kérdések
 
 - A pap ha saját magát gyógyítja, olyankor mi van?
-- A (nem gyógyításból kapott) KT-k elmúljanak a Papi gyógyítás hatására, vagy ne?
+- A (nem gyógyításból kapott) FP-k elmúljanak a Papi gyógyítás hatására, vagy ne?
 - A papi gyógyító a holttestek sebeit is képes legyen begyógyítani..?
 
 #### Betegségek gyógyítása / Méregsemlegesítés

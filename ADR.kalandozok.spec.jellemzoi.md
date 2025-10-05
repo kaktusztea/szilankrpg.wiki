@@ -13,7 +13,7 @@ Narratív pontok, amelyet csak a Játékos Karakterek kapnak.
 
 A többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg).
 
-Az `1 ÉP/nap`, `1 KT/óra` gyógyulás csak a kalandozókra érvényes.
+Az `1 ÉP/nap`, `1 FP/óra` gyógyulás csak a kalandozókra érvényes.
 
 
 ---

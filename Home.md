@@ -62,6 +62,7 @@
 ## Mágia mechanika
 
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
+- [Mágikus fáradás](ADR.magikus.faradas.md)
 - [Mágia sebzése](STUDY.magia.sebzese)
 - [Mágia Meta-kategóriák](STUDY.magia.meta.kategoriak)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)

@@ -66,11 +66,11 @@ Valamilyen próbadobás kelljen ide is persze.
 | **Próba nehézsége** | **Hatás/Bónusz**                                    |
 |:-------------------:|:--------------------------------------------------- |
 |       6.szint       | xy                                                  |
-|       9.szint       | Kábulat ÉP (KT) csere 1 mágiaiskola szintért<br />  |
+|       9.szint       | Kábulat ÉP (FP) csere 1 mágiaiskola szintért<br />  |
 |      12.szint       | xy                                                  |
-|      15.szint       | Kábulat ÉP (KT) csere 2 mágiaiskola szintért<br />  |
+|      15.szint       | Kábulat ÉP (FP) csere 2 mágiaiskola szintért<br />  |
 |      18.szint       | xy                                                  |
-|      21.szint       | Kábulat ÉP (KT) csere 3 mágiaiskola szintért<br />  |
+|      21.szint       | Kábulat ÉP (FP) csere 3 mágiaiskola szintért<br />  |
 
 
 ---

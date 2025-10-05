@@ -27,7 +27,7 @@ Hatalom italából is sok fajta van.
   - van, amihez kifejezetten kell
 
 - Hatalom itala II.
-  - 4 KT-t okoz
+  - 4 FP-t okoz
 
 - Kímélő hatalom itala (III.)
   - feles

@@ -126,18 +126,6 @@ Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
 
 Metamágia, vagy Időmágia legyen?
 
----
-## Mágikus fáradás
-
-### MODELL-A
-
-Írogatjuk minden varázslásnál h mekkora erősséget lőttem el. Összeadjuk egy jelenet alatt. Ha elér egy thresholdot, valami fáradás hatás.
-
-### MODELL-B
-
-A mágikus fáradás megjelenhetne KT (Kábulat Pont) „begyűjtésével”.\
-Varázslatra jellemző testi tünetek (pl. tűzvihartól nagy fáradás, test kiszáradás, stb) (ez nem biztos, hogy kell...)
-
 
 ---
 ## Összhangok
