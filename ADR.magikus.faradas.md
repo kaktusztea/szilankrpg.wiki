@@ -58,6 +58,7 @@ Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyama
 - Rossz, mert {érv-1}
 - Rossz, mert {érv-2}
 
+<br />
 
 ---
 ## ⚜️`MODELL-D`: `FP` begyűjtése
