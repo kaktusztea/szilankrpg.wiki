@@ -6,12 +6,15 @@ Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyama
 ---
 ## Megoldási modellek
 
-- ✅{első modell}
+- `MODELL-A`: Márk, Védő Értékhez hasonló, csökkenő érték
+- `MODELL-B`: Bálint, képzettség Nehézség, ami nő
+- `MODELL-C`: Mágia Erősség kumulatív érték vs threshold
+- `MODELL-D`: `FP` begyűjtése
+
+Választás után: ✅ ❌
   - Ezt választottuk, mert {érvek felsorolása}
   - Jó, mert {pozitív következmények felsorolása}
   - Rossz, mert {negatív következmények felsorolása}
-- ❌{második modell}
-- ❌{harmadik modell}
 
 <br />
 
