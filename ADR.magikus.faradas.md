@@ -53,10 +53,8 @@ Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyama
 ### 🌀Előny-hátrány
 
 - Jó, mert {érv-1}
-- Jó, mert {érv-2}
 - Semleges, mert {érv-1}
 - Rossz, mert {érv-1}
-- Rossz, mert {érv-2}
 
 <br />
 
