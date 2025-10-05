@@ -62,7 +62,7 @@
 ## Mágia mechanika
 
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
-- [Mágikus fáradás](ADR.magikus.faradas.md)
+- [Mágikus fáradás](ADR.magikus.faradas)
 - [Mágia sebzése](STUDY.magia.sebzese)
 - [Mágia Meta-kategóriák](STUDY.magia.meta.kategoriak)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
@@ -107,7 +107,7 @@
 
 <br/>
 
-## [STUDY.Bájitalok](STUDY.bajitalok.md)
+## [STUDY.Bájitalok](STUDY.bajitalok)
 
 - Vajákosság által létrehozottak
 - Mágia által létrehozottak
