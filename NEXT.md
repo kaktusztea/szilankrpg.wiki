@@ -3,7 +3,9 @@
 ---
 ## Méregrendszer
 
-- [Méregrendszer TODO](TODO.meregrendszer) alatti hiányos részeket kidolgozni
+- [Méregrendszer TODO](TODO.meregrendszer)
+  - Külső anyagok feldolgozása, elolvasás. Ihlet.
+  - hiányos részeket kidolgozni
 - [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
   - [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md): Hatás súlyossága kérdéses részeinek kidolgozása
   - [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/153_meregerzekeles.md): Méregkeverés próba alap célszám
