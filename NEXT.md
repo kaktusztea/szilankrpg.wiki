@@ -1,16 +1,25 @@
 # Következő lépések a fejlesztésben
 
 ---
-## Méregrendszer
+## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
-- [Méregrendszer TODO](TODO.meregrendszer)
-  - Külső anyagok feldolgozása, elolvasás. Ihlet.
-  - hiányos részeket kidolgozni
-- [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
-  - [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md): Hatás súlyossága kérdéses részeinek kidolgozása
-  - [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/153_meregerzekeles.md): Méregkeverés próba alap célszám
-- [Meregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/meregkeveres.md): Megjegyzések bekezdés alatti részek konszolidálása
-- Plusz új Szituáció: Mérgezés 1-2 példával
+Honnan válassz képzettségeket, fortélyt, stb.
+
+Vagy elég a "karakteralkotás" fejezet?
+
+<br />
+
+---
+## "Nyesegetés"
+
+Ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
+
+<br />
+
+---
+## Szöveggondozás
+
+Átolvasni a kész fejezeteket.
 
 <br />
 

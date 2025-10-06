@@ -1,20 +1,59 @@
 # Méregrendszer
 
-→ [Méregrendszer főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
 
-### MAGUS Kalandozók Méregkeverés Kalkulátor
+### Éles anyagok és hiányosságaik
 
-- [Github repo](https://github.com/nekdolan/meregkeveres)
-- [Online Kalkulátor](https://kalandozok.hu/meregkevero/)
+- [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
+  - [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md): Hatás súlyossága kérdéses részeinek kidolgozása
+  - [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/153_meregerzekeles.md): Méregkeverés próba alap célszám
+- [Meregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/meregkeveres.md): Megjegyzések bekezdés alatti részek konszolidálása
 
-### Magyar Gergely méregkeverés írásai
 
-- [Kétfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/m%C3%A9regkever%C3%A9s-k%C3%A9tfok%C3%BA-r720/)
-- [Ötfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/az-ynevi-m%C3%A9regkever%C3%A9s-r714/)
+---
+## Külső RPG anyagok feldolgozása a témában
 
-### Példamérgek
+A lenti anyagok feldolgozása, elolvasása. Ihletet meríteni.
 
-- [pdf](<https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf>)
+- MAGUS Kalandozók Méregkeverés Kalkulátor
+  - [Github repo](https://github.com/nekdolan/meregkeveres)
+  - [Online Kalkulátor](https://kalandozok.hu/meregkevero/)
+- Magyar Gergely méregkeverés írásai
+  - [Kétfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/m%C3%A9regkever%C3%A9s-k%C3%A9tfok%C3%BA-r720/)
+  - [Ötfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/az-ynevi-m%C3%A9regkever%C3%A9s-r714/)
+- [Példamérgek pdf](<https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf>)
+
+<br />
+
+---
+
+### Vajákosság, Alkímia képzettség
+
+Az alábbiak legyenek követelmények? Hogy vonjuk be őket esetleg a méreg keverésébe?
+
+Méreganyagok kivonása
+- növényből/állatból: [Vajákosság](../kepzettsegek.szekunder/vajakossag.md) képzettség szükséges.
+- ásványokból: [Alkímia](../kepzettsegek.szekunder/alkimia.md) képzettség szükséges.
+
+Emiatt: 
+
+```
+Méreg alapanyagok követelménye:
+
+(Alkimia + Vajákosság) >= (méreg komplexitása / 2)
+```
+
+Például: méreg komplexitása: `16`
+- Tehát követelmény: `8` `(alkimia + vajákosság)` szint összege legalább ennyi legyen.
+- ez megvalósulhat így például: Alkimia: `3`, Vajákosság: `5`
+- Ha csak szervetlen alkotóelemet akar a méregkeverő, akkor csak az **Alkímia** tudja az alapanyag követelményt teljesiteni
+- Ha csak állati/növényi alkotóelemet akar a méregkeverő, akkor csak a **Vajákosság** tudja az alapanyag követelményt teljesiteni
+
+<br />
+
+---
+## Orvoslás képzettségek, Élettan fortély
+
+Ezek segítsenek / követelményt támasszanak méreg kikeverésénél?
 
 <br />
 
@@ -23,7 +62,16 @@
 
 Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
 
-A célszám == a méreg komplexitásával és ennyi?
+A `célszám == a méreg komplexitása`  és ennyi?
+
+<br />
+
+---
+### Elkészítés ideje
+
+Hogy legyen kalkulálva?
+
+<br />
 
 ----
 ### Hosszabb elkészítés bónuszai
@@ -37,7 +85,16 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 ---
 ### Több példaméreg készítése
 
-Meríteni a fenti külső oldalról is.
+Inspirálódni a fenti külső oldalakról is.
+
+
+<br />
+
+
+---
+## Plusz új Szituációk
+
+Létrehozni új mérgezés szituációkat a meglevők mellé.
 
 <br />
 
@@ -51,7 +108,7 @@ Meríteni a fenti külső oldalról is.
   - Mérgezés gyógyításához
   - Mérgezés felismeréséhez
 
-### "Alvás": melyik "Hatás" kategóriába tartozzon?
+#### "Alvás": melyik "Hatás" kategóriába tartozzon?
 
 Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint pl. bódulatot...?
 
@@ -68,5 +125,3 @@ Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 ### [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 Jók az értékek a táblázatban?
-
-<br />
