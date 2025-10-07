@@ -1,6 +1,5 @@
 # Következő lépések a fejlesztésben
 
----
 ## [Statisztiák](MONITOR#statisztik%C3%A1k)
 
 Frissíteni őket.
