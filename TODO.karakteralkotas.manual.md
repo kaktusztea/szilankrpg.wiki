@@ -1,8 +1,7 @@
 # Karakteralkotás manuál TODO
 
-<br />
 
-# WORK 🚧
+Honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
 
 ---
 ## [Nyitó oldalra](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)

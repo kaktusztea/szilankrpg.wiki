@@ -11,17 +11,19 @@
 ---
 ## Hosszútávú terv
 
-- `1.` [Méregrendszer](TODO.meregrendszer)
-- `2.` [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- `3.` [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual): honnan válassz képzettségeket, fortélyt, stb. Vagy elég a "karakteralkotás" fejezet?
-- `4.` [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
-- `5.` [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan) (Slan Tradíció/Misztérium kidolgozása)
-- `6.` [Fejvadász Tradíció](STUDY.fejvadasz.tradicio) kidolgozása
-- `7.` "Nyesegetés": ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
-- `8.` Szöveggondozás: átolvasni a kész fejezeteket
-- `9.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `10.` [Feature tesztek](feature.teszt)
-- `11.` Mágiarendszerbe belekezdeni
+- `1.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `2.` Bálint: "Nyesegetés": túlbonyolított részek összegyűjtése
+- `3.` Bálint: Szöveggondozás: átolvasni a kész fejezeteket
+- `4.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
+- `5.` **AGÓRA**: [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+- `6.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
+- `7.` **AGÓRA**: [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
+- `8.` **AGÓRA**: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan) (Slan Tradíció/Misztérium kitalálása/kidolgozása)
+- `9.` **AGÓRA**: [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio) kidolgozása
+- `11.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `12.` Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `13.` [Feature tesztek](feature.teszt) (játék teszt)
+- `14.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
