@@ -15,6 +15,17 @@ Melósabb a karakteralkotás, de a karakteralkotó tizedére csökkenti az időt
 <br />
 
 ---
+## AQ ajánlás: Hiányosságok új játékosok számára
+
+- Túl sok információ egyszerre: a főoldal zsúfolt, nehéz követni a lépéseket
+- Hiányzó "gyors kezdés" útmutató: nincs egyszerű, lépésről-lépésre karakteralkotási példa
+- Komplex rendszer magyarázat nélkül: miért pont ezek a számok, mi a logika mögötte?
+- Nincs karakteralkotási példa: egy teljes karakter végigvitele segítene
+- Túl technikai: kevés narratív segítség a karakter elképzeléséhez
+
+<br />
+
+---
 ## Karakteralkotás menete
 
 A karakterközpontú játékosok számára ajánlott.
