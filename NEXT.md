@@ -1,6 +1,13 @@
 # Következő lépések a fejlesztésben
 
 ---
+## [Statisztiák](MONITOR#statisztik%C3%A1k)
+
+Frissíteni őket.
+
+<br />
+
+---
 ## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
 Honnan válassz képzettségeket, fortélyt, stb.
