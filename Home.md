@@ -20,10 +20,10 @@
 - `7.` **AGÓRA**: [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
 - `8.` **AGÓRA**: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan) (Slan Tradíció/Misztérium kitalálása/kidolgozása)
 - `9.` **AGÓRA**: [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio) kidolgozása
-- `11.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
-- `12.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `13.` **GAME**: [Feature tesztek](feature.teszt)
-- `14.` Mágiarendszerbe belekezdeni
+- `10.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `11.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `12.` **GAME**: [Feature tesztek](feature.teszt)
+- `13.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
