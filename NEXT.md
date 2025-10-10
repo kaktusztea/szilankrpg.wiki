@@ -5,7 +5,7 @@
 ---
 ## Fortély táp lista aktualizálása
 
-- [md](ADR.fortelyok.tap.kategoriai.tablazat)
+- [md](ADR.fortelyok.tap.kategoriai.tablazat) - DONE
 - [online spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 
 Méregálló fortély új pl.
