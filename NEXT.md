@@ -1,5 +1,7 @@
 # Következő lépések a fejlesztésben
 
+<br />
+
 ---
 ## Fortély táp lista aktualizálása
 
@@ -7,13 +9,6 @@
 - [online spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 
 Méregálló fortély új pl.
-
-<br />
-
----
-## [Statisztiák](MONITOR#statisztik%C3%A1k)
-
-Frissíteni őket.
 
 <br />
 

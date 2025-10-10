@@ -85,9 +85,10 @@ Megfelelőek, vagy hangoljunk rajtuk még?
 
 Primer képzettség: 54
 - Harci: 11
-- Misztikus: 7
+- Misztikus: 5
 - Kiemelt: 7
 - Világi: 8
+- Faj: 12
 - Szféra: 7
 - Arkánum: 14
 
@@ -95,18 +96,18 @@ Szekunder képzettség: 23
 
 ### Fortélyok (164)
 
-- Általános: 49
-- Harci: 45
-- Szabad: 37
+- Általános: 52
+- Harci: 44
+- Szabad: 57
 - Kiemelt: 3
-- Misztikus: 14
+- Misztikus: 16
 - Varázslási módszerek: 16
 
 ### Hátterek (80)
 
 - Faj: 12
 - Leíró: 56
-- Karma: 12
+- Karma: 18
 
 <br />
 
