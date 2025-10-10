@@ -1,5 +1,16 @@
 # Következő lépések a fejlesztésben
 
+---
+## Fortély táp lista aktualizálása
+
+- md
+- online spreadsheet
+
+Méregálló fortély új pl.
+
+<br />
+
+---
 ## [Statisztiák](MONITOR#statisztik%C3%A1k)
 
 Frissíteni őket.
