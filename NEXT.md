@@ -9,16 +9,14 @@ Frissíteni őket.
 ---
 ## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
-Honnan válassz képzettségeket, fortélyt, stb.
-
-Vagy elég a "karakteralkotás" fejezet?
+Kibővíteni a hiányzó részekkel.
 
 <br />
 
 ---
 ## "Nyesegetés"
 
-Ez egy általános átnézése lesz a kész Alaprendszernek: a túlbonyolított részek összegyűjtése és a gördülékenység, a sebesség fontossága miatti egyszerűsítések végzését takarja.
+Az alaprendszer éltalános átnézése. A túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 
