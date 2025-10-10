@@ -14,10 +14,7 @@
 <br />
 
 ---
-## Karakteralkotás step-by-step leírás
+## [Karakteralkotás step-by-step leírás](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_11_peldakarakter_megalkotasa.md)
+Egy konkrét példakarakter megalkotását leírni lépésről lépésre.
 
-Egy konkrét példakarakter megalkotását leírni.
-
-- Ilyen még nincs, megcsinálni markdown-ban?
-- Képzettséges képet is beletehetjük.
-- Csinálni KM számára JK stat lapot
+Screenshotok a Karakteralkotóból.
