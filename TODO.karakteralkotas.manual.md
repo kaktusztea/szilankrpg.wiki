@@ -1,23 +1,6 @@
 # Karakteralkotás manuál TODO
 
 ---
-## Ajánlás karakteralkotás menetére
-
-A karakterközpontú játékosok számára ajánlott.
-
-Mindegyik lépés után odaadni az eredményt a KM számára külön!
-
-Ezzel a sorrenddel és módszerrel kieszközölhetjük, hogy a játékosok ne üres gyilkológépeket alkossanak.
-
-- `1.` Karakter előtörténete
-- `2.` Karakter jelleme, személyisége, 
-- `3.` Szabad Fortélyok meghatározása
-- `4.` Szekunder KP elköltése
-- `5.` Sima KP ráköltése (lehet szekunderre is költeni!!)
-
-<br />
-
----
 ## Quick Onboarding leírás
 
 - Kellenek "gyári", kész karakterek - hasonlóak a kaszt alapú példákhoz - hogy egy kezdő is bele tudjon ugrani.
