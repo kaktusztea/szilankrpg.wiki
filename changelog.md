@@ -1,45 +1,69 @@
-**v25.40** - "[A bambulás szükséges]([xyz](https://www.youtube.com/watch?v=ysCUErT4Pqk))"
+**v25.41** - "[Dorval](https://www.youtube.com/watch?v=0zGqzI9UJtU)"
 
-![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.39..25.40)
+![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.40..25.41)
 
-- Távolsági harcrendszer hangolása:
-  - `CÉ` Alap újra `-15` (`-20`-ról)
-  - [Mozgás Szorzó értékek](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md#szorz%C3%B3---mozg%C3%A1s-m%C3%B3dos%C3%ADt%C3%B3-c%C3%A9lpont) nem exponenciálisan nőnek, már hanem lineárisan
-- [Harci akrobatika és szálfegyverek viszonya](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md#%C3%A1ltal%C3%A1nos-k%C3%B6vetelm%C3%A9nyek)
-- Ábra frissítése: [Fortélyok kiterjesztéslistája](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md)
-- Nyomok követése szituáció bővítve: [Leplezett nyomok követése a természetben](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_termeszet.md#leplezett-nyomok-k%C3%B6vet%C3%A9se-a-term%C3%A9szetben-)
-- Képzettségek: biztos tudás és próbatáblázat kidolgozva
-  - Alakzatharc
-  - Álcázás/Álruha
-  - Alkímia
+- [A karakter jellemzői](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_00_karakter_jellemzoi.md): szétbontva aloldalakra
+- Karakteralkotás bevezető formzása, átfogalmazása
+- [Őrszem karakterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_02_orszem_karakterek.md) bevezetve. Ők is kapnak [Manőver Pontot](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_02_manover_pontok.md)
+- Agóra Képzettség review I.
   - Akrobatika
+  - Alakzatharc
   - Befolyásolás
   - Csapdaállítás
-  - Előadóművészet
-  - Értékbecslés
+  - Emberismeret (terápia rész bevezetése)
   - Észlelés
-  - Fájdalomtűrés
-  - Hadászat
-  - Hajózás
-  - Idomítás
-  - Képzőművészet
-  - Kvantikum
-  - Lexikum
-  - Léglovaglás
-  - Lopakodás/Rejtőzés
-  - Lopás
-  - Lovaglás
-  - Méregkeverés
-  - Művészetismeret
-  - Nyelvtanulás
-  - Nyomozás
-  - Szakma
-  - Szerencsejáték
-  - Természetjárás
   - Vajákosság
-  - Városi jártasság
-  - Zárnyitás
-- Képzettségek frissítve
-  - Etikett
-  - Mászás
+- Keresés fortély átnevezve: [Keresés/Rejtés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kereses_rejtes.md)
+- Nyomolvasás fortély átnevezve: [Nyomolvasás/eltűntetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/nyomolvasas_eltuntetes.md)
+- Szakma képzettség átalakítva [Kézművesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/kezmuvesseg.md) képzettséggé
+  - `1x` kell felvenni
+  - Kézműves szakma fortélyok kiterjesztik
+    - [Kézműves: Ács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_acs.md)
+    - [Kézműves: Asztalos](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_asztalos.md)
+    - [Kézműves: Cipész](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_cipesz.md)
+    - [Kézműves: Cukrász](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_cukrasz.md)
+    - [Kézműves: Cserző](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_cserzo.md)
+    - [Kézműves: Ékszerész](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_ekszeresz.md)
+    - [Kézműves: Kötélgyártó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_kotelgyarto.md)
+    - [Kézműves: Kőműves](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_komuves.md)
+    - [Kézműves: Kádár](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_kadar.md)
+    - [Kézműves: Kovács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_kovacs.md)
+    - [Kézműves: Lakatos](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_lakatos.md)
+    - [Kézműves: Molnár](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_molnar.md)
+    - [Kézműves: Pék](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_penzvero.md)
+    - [Kézműves: Pénzverő](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_penzvero.md)
+    - [Kézműves: Szabó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_szabo.md)
+    - [Kézműves: Szakács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_szakacs.md)
+    - [Kézműves: Szűcs](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_szucs.md)
+- [Bázis képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_09_bazis_kepzettsegek.md) közé: [Kézművesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/kezmuvesseg.md)
+- [Kézműves: Kovács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/kezmuves_kovacs.md) Szabad Fortély aktualizálva
+- [Kézműves: Páncélkovács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kezmuves_pancelkovacs.md), [Kézműves: Fegyverkovács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kezmuves_fegyverkovacs.md) általánbos fortélyok aktualizálva
+- Új Szabad Fortély: [Harci iskola](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/harci_iskola.md) 🔁
+- Kvantikum képzettség új kiterjesztései
+  - [Hivatalnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/hivatalnok.md) Szabad Fortély
+  - [Gazdalkodás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/gazdalkodas.md) Szabad Fortély
+- [Kézműves tárgyak ideái](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_10_kezmuves_targyak_ideai.md) frissítve
+- ~~Aprítás~~ harcmodor átnevezve: **Rombolás**
 
+- Új: [Méregálló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/meregallo.md) (`3`) fortély
+- Mérgek szintje átnevezve: "Mérgek komplexitása"
+- [Méregkeverés](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md): fogalmazások, biztos tudás hivatkozások, formázások
+- [Értékbecslés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/ertekbecsles.md) képzettséget kiterjesztik: [Festészet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/festeszet.md), [Szobrászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/szobraszat.md) fortélyok
+- Alabárd harcétékei frissítve
+- Képzettségek célszám módosítóinak egységesítése (`+/-`)
+  - bónuszok tudásból: `+` dobásra
+  - szituáció módosítói: `+` Célszám Nehézségre
+- "Egyenjogú sebzéstípus" megszűnt
+- [Képzettségek és Fortélyok kapcsolata](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md) példák frissítve
+- [Ügyesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_05_01_tulajdonsagok.md#-%C3%BCgyess%C3%A9g) Tulajdonság mibe számít bele (frissítve)
+- Tulajdonság pontok: nem minden `4.Tsz` alkalmával `+2`, hanem minden `2.Tsz` alkalmával `+1` pont
+- Új szituáció: [Nyomok, tárgyak elrejtése/észlelése](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_targyak_elrejtese.md)
+- Rengeteg formázás, apró javítás
+- [Karakteralkotó v9.1.0](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#karakteralkot%C3%B3)
+  - Aprítás harcmodor átnevezve: Rombolás
+  - Alabárd harcértékek frissítve
+  - Új fegyver: Vívóbot
+  - Kézműves Szabad fortélyok
+  - Harci iskola Szabad fortélyok
+  - Fortélyok kiterjesztéseinek frissítése
+  - Tulajdonság pontok: nem minden `4.Tsz` alkalmával `+2`, hanem minden `2.Tsz` alkalmával `+1` pont
