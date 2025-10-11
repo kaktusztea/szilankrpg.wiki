@@ -186,6 +186,7 @@ Szabályok
 | [Kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kiteres_loves_elol.md)                        |  `1`   |         |         |         |  `1f`   |         |
 | [Körkörös harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/korkoros_harc.md)                                  |  `1`   |         |         |  `1f`   |         |         |
 | [Mesterfegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/mesterfegyver.md)                                  |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Merevvértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/merevvertviselet.md)                            |  `3`⭕  |         |         |         |         |         |
 | [Pajzshasználat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)                                |  `2`   |         |         |  `1f`   |  `2f`   |         |
 | [Páros harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/paros_harc.md)                                        |  `3`   |         |  `1f`   |  `2f`   |  `3f`   |         |
 | [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md)                                |  `2`   |         |         |  `1f`   |  `2f`   |         |
