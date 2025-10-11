@@ -3,14 +3,6 @@
 <br />
 
 ---
-## Fortély táp lista aktualizálása
-
-- [md](ADR.fortelyok.tap.kategoriai.tablazat) - DONE
-- [online spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
-
-<br />
-
----
 ## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
 Kibővíteni a hiányzó részekkel.
