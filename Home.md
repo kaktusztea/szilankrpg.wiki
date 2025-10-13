@@ -11,9 +11,9 @@
 ---
 ## Hosszútávú terv
 
-- `1.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `1.` Bálint: Szöveggondozás: átolvasni a kész fejezeteket
 - `2.` Bálint: "[Nyesegetés](NEXT#nyeseget%C3%A9s)": túlbonyolított részek összegyűjtése
-- `3.` Bálint: Szöveggondozás: átolvasni a kész fejezeteket
+- `3.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 - `4.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
 - `5.` **AGÓRA**: [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 - `6.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
