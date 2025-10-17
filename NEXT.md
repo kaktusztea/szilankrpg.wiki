@@ -31,9 +31,9 @@ Ez most akkor csoportos képzettségpróba ???
 <br />
 
 ---
-## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+## Szöveggondozás
 
-Kibővíteni a hiányzó részekkel.
+Átolvasni a kész fejezeteket.
 
 <br />
 
@@ -45,9 +45,9 @@ Az alaprendszer éltalános átnézése. A túlbonyolított részek összegyűjt
 <br />
 
 ---
-## Szöveggondozás
+## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
-Átolvasni a kész fejezeteket.
+Kibővíteni a hiányzó részekkel.
 
 <br />
 
