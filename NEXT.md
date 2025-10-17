@@ -3,6 +3,15 @@
 <br />
 
 ---
+## Nyelvtanulás képzettség
+
+`18, 21` Nehézségek: "... Soha nem hallott nyelven ..."
+
+Ezt alaposan átgondolni, mert ez gyakorlatilag értelmetlenné teszi az egyes Nyelvismeret fortélyok felvételét.
+
+<br />
+
+---
 ## Képzettség kiterjesztés edge-case
 
 [Képzettségek és fortélyok kapcsolata](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md)
