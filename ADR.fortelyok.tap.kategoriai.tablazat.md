@@ -1,22 +1,28 @@
 # Fortélyok táp kategóriái - értékelő táblázat
 
-[Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+- [ADR: fortélyok táp katagóriái szabályok](ADR.fortelyok.tap.kategoriai.md)
+- [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
 
+---
 ### TODO
 
-Úgy fel/letápolni az egyes fortélyok fokainak bónuszait, hogy végül mindegyik a megfelelő táp-kategóriába kerüljön.
+ A táblázatba a **jelenlegi** szubjektív becslésünket írjuk be, hogy az adott fok érzésre mennyire erős most. Ez után úgy fel/letápolni az egyes fortélyok fokainak bónuszait, hogy végül mindegyik a megfelelő táp-kategóriába kerüljön.
 
-- `Táp 0`: Szabad Fortélyok,
-- `Táp 1-4`: normál fortélyok `1-4. fokai`
+```
+Táp 0: Szabad Fortélyok
+Táp 1-4: normál fortélyok 1-4. fokai
+```
 
 <br />
 
 ---
-### Szabályok
+### Skála
 
-- Skála: `0 - 4`
-- `0`: leggyengébb
-- `4`: legtáposabb
+
+```
+0: leggyengébb
+4: legtáposabb
+```
 
 <br />
 
@@ -151,68 +157,68 @@
 
 ---
 
-| Általános harci fortélyok                                                                                                                  | Maxfok | `Táp 0` | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` |
-| ------------------------------------------------------------------------------------------------------------------------------------------ | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| [Alakzat: támadó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_tamado.md)                               |  `2`   |    ⭕    |         |         |         |         |
-| [Alakzat: védekező](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_vedekezo.md)                           |  `2`   |         |         |         |         |         |
-| [Alkalmatlan fegyver hajítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alkalmatlan_fegyver_hajitasa.md) 🔁 |  `2`⭕  |         |         |         |         |         |
-| [Alkalmatlan tárgyak hajítasa](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alkalmatlan_targyak_hajitasa.md)    |  `2`⭕  |         |         |         |         |         |
-| [Belharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/belharc.md)                                              |  `2`   |         |         |         |  `1f`   |  `2f`   |
-| [Daráló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/daralo.md)                                                |  `3`   |         |         |         |         |         |
-| [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md)                          |  `2`   |         |         |         |  `1f`   |  `2f`   |
-| [Elsöprő roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elsopro_roham.md)                                  |  `1`   |         |         |  `1f`   |         |         |
-| [Fárasztás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/farasztas.md)                                          |  `1`   |         |         |  `1f`   |         |         |
-| [Fegyverrántás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/fegyverrantas.md)                                  |  `2`   |         |  `1f`   |  `2f`   |         |         |
-| [Gladiátor bestiái](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gladiator.bestiai.md)                          |  `1`   |         |         |  `1f`   |         |         |
-| [Gladiátor közönsége](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gladiator.kozonsege.md)                      |  `1`   |         |         |  `1f`   |         |         |
-| [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md)                      |  `3`⭕  |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Harc helyhez kötve](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harc_helyhez_kotve.md)                        |  `1`   |         |  `1f`   |         |         |         |
-| [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md)                            |  `3`⭕  |         |         |  `1f`   |  `2f`   |         |
-| [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md)                                |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)                                          |  `2`   |         |         |  `1f`   |  `2f`   |         |
-| [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md)                          |  `3`   |         |         |         |         |         |
-| [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md)                                      |  `4`   |         |  `1f`   |  `2f`   |  `3f`   |  `4f`   |
-| [Hárítófegyver használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)              |  `1`   |         |         |  `1f`   |         |         |
-| [Kaszabolás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kaszabolas.md)                                        |  `2`   |         |         |  `1f`   |  `2f`   |         |
-| [Kétkezes harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezes_harc.md)                                  |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md)                                      |  `1`   |         |         |  `1f`   |         |         |
-| [Kínokozás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kinokozas.md)                                          |  `1`   |         |         |  `1f`   |         |         |
-| [Kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kiteres_loves_elol.md)                        |  `1`   |         |         |         |  `1f`   |         |
-| [Körkörös harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/korkoros_harc.md)                                  |  `1`   |         |         |  `1f`   |         |         |
-| [Mesterfegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/mesterfegyver.md)                                  |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Merevvértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/merevvertviselet.md)                            |  `3`⭕  |         |         |         |         |         |
-| [Pajzshasználat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)                                |  `2`   |         |         |  `1f`   |  `2f`   |         |
-| [Páros harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/paros_harc.md)                                        |  `3`   |         |  `1f`   |  `2f`   |  `3f`   |         |
-| [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md)                                |  `2`   |         |         |  `1f`   |  `2f`   |         |
-| [Természetes fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes.fegyver.md)                      |  `1`   |         |         |  `1f`   |         |         |
-| [Testőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/testor.md)                                                |  `2`   |         |  `1f`   |         |  `2f`   |         |
-| [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md)                                              |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md)                                      |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Vezető: Alakzatparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_alakzatparancsnok.md)           |  `2`   |    ⭕    |         |         |         |         |
-| [Vezető: Fejvadász strategis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_fejvadasz_strategis.md)       |  `2`   |    ⭕    |         |         |         |         |
-| [Vezető: Íjászparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_ijaszparancsnok.md)               |  `2`   |    ⭕    |         |         |         |         |
-| [Vezető: Lovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_lovaskapitany.md)                   |  `2`   |    ⭕    |         |         |         |         |
-| [Vezető: Léglovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_leglovaskapitany.md)             |  `2`   |    ⭕    |         |         |         |         |
-| [Vezető: Testőrparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_testorparancsnok.md)            .|  `2`   |    ⭕    |         |         |         |         |
+| Általános harci fortélyok                                                                                                                   | Maxfok | `Táp 0` | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` |
+| ------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| [Alakzat: támadó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_tamado.md)                                |  `2`   |    ⭕    |         |         |         |         |
+| [Alakzat: védekező](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alakzat_vedekezo.md)                            |  `2`   |         |         |         |         |         |
+| [Alkalmatlan fegyver hajítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alkalmatlan_fegyver_hajitasa.md) 🔁  |  `2`⭕  |         |         |         |         |         |
+| [Alkalmatlan tárgyak hajítasa](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/alkalmatlan_targyak_hajitasa.md)     |  `2`⭕  |         |         |         |         |         |
+| [Belharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/belharc.md)                                               |  `2`   |         |         |         |  `1f`   |  `2f`   |
+| [Daráló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/daralo.md)                                                 |  `3`   |         |         |         |         |         |
+| [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md)                           |  `2`   |         |         |         |  `1f`   |  `2f`   |
+| [Elsöprő roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elsopro_roham.md)                                   |  `1`   |         |         |  `1f`   |         |         |
+| [Fárasztás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/farasztas.md)                                           |  `1`   |         |         |  `1f`   |         |         |
+| [Fegyverrántás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/fegyverrantas.md)                                   |  `2`   |         |  `1f`   |  `2f`   |         |         |
+| [Gladiátor bestiái](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gladiator.bestiai.md)                           |  `1`   |         |         |  `1f`   |         |         |
+| [Gladiátor közönsége](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gladiator.kozonsege.md)                       |  `1`   |         |         |  `1f`   |         |         |
+| [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md)                       |  `3`⭕  |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Harc helyhez kötve](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harc_helyhez_kotve.md)                         |  `1`   |         |  `1f`   |         |         |         |
+| [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md)                             |  `3`⭕  |         |         |  `1f`   |  `2f`   |         |
+| [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md)                                 |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md)                                           |  `2`   |         |         |  `1f`   |  `2f`   |         |
+| [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md)                           |  `3`   |         |         |         |         |         |
+| [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md)                                       |  `4`   |         |  `1f`   |  `2f`   |  `3f`   |  `4f`   |
+| [Hárítófegyver használat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/haritofegyver_hasznalat.md)               |  `1`   |         |         |  `1f`   |         |         |
+| [Kaszabolás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kaszabolas.md)                                         |  `2`   |         |         |  `1f`   |  `2f`   |         |
+| [Kétkezes harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezes_harc.md)                                   |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md)                                       |  `1`   |         |         |  `1f`   |         |         |
+| [Kínokozás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kinokozas.md)                                           |  `1`   |         |         |  `1f`   |         |         |
+| [Kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kiteres_loves_elol.md)                         |  `1`   |         |         |         |  `1f`   |         |
+| [Körkörös harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/korkoros_harc.md)                                   |  `1`   |         |         |  `1f`   |         |         |
+| [Mesterfegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/mesterfegyver.md)                                   |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Merevvértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/merevvertviselet.md)                             |  `3`⭕  |         |         |         |         |         |
+| [Pajzshasználat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/pajzshasznalat.md)                                 |  `2`   |         |         |  `1f`   |  `2f`   |         |
+| [Páros harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/paros_harc.md)                                         |  `3`   |         |  `1f`   |  `2f`   |  `3f`   |         |
+| [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md)                                 |  `2`   |         |         |  `1f`   |  `2f`   |         |
+| [Természetes fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes.fegyver.md)                       |  `1`   |         |         |  `1f`   |         |         |
+| [Testőr](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/testor.md)                                                 |  `2`   |         |  `1f`   |         |  `2f`   |         |
+| [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md)                                               |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Vértviselet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vertviselet.md)                                       |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Vezető: Alakzatparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_alakzatparancsnok.md)            |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Fejvadász strategis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_fejvadasz_strategis.md)        |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Íjászparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_ijaszparancsnok.md)                |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Lovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_lovaskapitany.md)                    |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Léglovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_leglovaskapitany.md)              |  `2`   |    ⭕    |         |         |         |         |
+| [Vezető: Testőrparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_testorparancsnok.md)            . |  `2`   |    ⭕    |         |         |         |         |
 
-| Slan harci fortélyok                                                                                                                     | Maxfok | `Táp 0` | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` |
-| ---------------------------------------------------------------------------------------------------------------------------------------- |:------:|:-------:|:-------:|:-------:|:-------:|:-------:|
-| [Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)                                     |  `2`   |   ⭕    |         |         |         |         |
-| [Sárkány ököl](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/sarkany_okol.md)                                 . |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| Slan harci fortélyok                                                                                                                        | Maxfok | `Táp 0` | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` |
+| ------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| [Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)                                        |  `2`   |    ⭕    |         |         |         |         |
+| [Sárkány ököl](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/sarkany_okol.md)                                    . |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
 
-| Lovas harci fortélyok                                                                                                                        | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
-| -------------------------------------------------------------------------------------------------------------------------------------------- |:------:|:-------:|:-------:|:-------:|:-------:|:-------:|
-| [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)                                    |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Lovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/lovas_harc.md)                                          |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
-| [Lovas íjászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md)                                . |  `2`   |         |         |  `1f`   |  `2f`   |         |
+| Lovas harci fortélyok                                                                                                                           | Maxfok | `Táp 0` | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` |
+| ----------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)                                       |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Lovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/lovas_harc.md)                                             |  `3`   |         |         |  `1f`   |  `2f`   |  `3f`   |
+| [Lovas íjászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/lovas_ijaszat.md)                                   . |  `2`   |         |         |  `1f`   |  `2f`   |         |
 
-| Távolsági harci fortélyok                                                                                                                    | Maxfok | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` | `Táp 5` |
-| -------------------------------------------------------------------------------------------------------------------------------------------- |:------:|:-------:|:-------:|:-------:|:-------:|:-------:|
-| [Gyors hajítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_hajitas.md)                                  | `1`⭕  |         |         |         |         |         |
+| Távolsági harci fortélyok                                                                                                                    | Maxfok | `Táp 0` | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` |
+| -------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| [Gyors hajítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_hajitas.md)                                  |  `1`⭕  |         |         |         |         |         |
 | [Gyors lövés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_loves.md)                                      |  `1`   |         |         |         |  `1f`   |         |
 | [Gyors újratöltés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_ujratoltes.md)                            |  `1`   |         |         |  `1f`   |         |         |
 | [Képzett célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kepzett_celzas.md)                                |  `1`   |         |         |         |  `1f`   |         |
-| [Közeli lövés fegyverrel](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kozeli_loves_fegyverrel.md)              | `1`⭕  |         |         |         |         |         |
+| [Közeli lövés fegyverrel](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kozeli_loves_fegyverrel.md)              |  `1`⭕  |         |         |         |         |         |
 | [Lövés futás közben](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/loves_futas_kozben.md)                        |  `1`   |         |         |  `1f`   |         |         |
 | [Lövés reflexből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/loves_reflexbol.md)                              |  `1`   |         |         |  `1f`   |         |         |
 | [Mozgó cél mestere](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/mozgo_cel_mestere.md)                          |  `1`   |         |         |         |  `1f`   |         |
