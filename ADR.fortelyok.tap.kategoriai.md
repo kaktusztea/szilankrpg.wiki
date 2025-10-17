@@ -62,13 +62,13 @@ Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a
 
 ⭕A KP értékek változtak amióta ez a táblázat elkészült. "Sűrűbb" lett a KP ⭕
 
-| Táp-kategória | 1. verzió (teszt) | 2. verzió (teszt) |
-| ------------- | ----------------- | ----------------- |
-| 1.kategória   | 0 KP⭕            | 0 KP⭕            |
-| 2.kategória   | 40 KP             | 50 KP             |
-| 3.kategória   | 80 KP             | 100 KP            |
-| 4.kategória   | 120 KP            | 150 KP            |
-| 5.kategória   | 160 KP            | 200 KP            |
+| Táp-kategória  | 1. verzió (teszt) | 2. verzió (teszt) |
+| -------------- | ----------------- | ----------------- |
+| `0.` kategória | 0 KP⭕             | 0 KP⭕             |
+| `1.` kategória | 40 KP             | 50 KP             |
+| `2.` kategória | 80 KP             | 100 KP            |
+| `3.` kategória | 120 KP            | 150 KP            |
+| `4.` kategória | 160 KP            | 200 KP            |
 
 
 ---
@@ -99,7 +99,7 @@ Fárasztás
 
 Tegyük fel, hogy az első oszlopot használjuk (**1. verzió**).
 
-Megsaccoljuk, hogy a **Fárasztás** fortély mennyire tápos és azt mondjuk, hogy pl. ezt a `3. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
+Megsaccoljuk, hogy a **Fárasztás** fortély mennyire tápos és azt mondjuk, hogy pl. ezt a `2. táp-kategóriába` tesszük, így a követelményekre `80KP`-t kell költeni.
 
 Jelenleg:
 
@@ -111,10 +111,10 @@ Jelenleg:
 ### Legyen inkább csak `4` fokú a táposság-skála? Adaptálni a táblázatot?
 
 - "Harcos elme" az egyetlen `4 fokú`! Bár az lehet, hogy pont maradhatna ahogy van. Kilóg a 4-es skáláról, de nem baj.
-- `1.` táposság szint a Szabad Fortélyok jellemzője legyen
-- `2.` táposság szint a normál fortélyok `1.foka`
-- `3.` táposság szint a normál fortélyok `2.foka`
-- `4.` táposság szint a normál fortélyok `3.foka`
+- `0.` táposság szint a Szabad Fortélyok jellemzője legyen
+- `1.` táposság szint a normál fortélyok `1.foka`
+- `2.` táposság szint a normál fortélyok `2.foka`
+- `3.` táposság szint a normál fortélyok `3.foka`
 - Képzettségekkel is össze kéne tudni vetni a fortély fokokat?
 
 ### Hangolás
