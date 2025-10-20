@@ -11,7 +11,7 @@
 - [Nyomok, nyomkövetés természetben](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_termeszet.md)
 
 ### Szituáció linkeknél is beírni az elrejést
-- [Nyomolvasás/Eltűntetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/nyomolvasas_eltuntetes.md
+- [Nyomolvasás/Eltűntetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/nyomolvasas_eltuntetes.md)
 
 <br />
 
