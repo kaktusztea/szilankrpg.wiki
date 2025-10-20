@@ -3,6 +3,13 @@
 <br />
 
 ---
+## Vadember fortély
+
+Alapesetet leírni. Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt.
+
+<br />
+
+---
 ## [Szájról olvasás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szajrol_olvasas.md)
 
 Magát a próbát kitenni Szituációba.
