@@ -3,7 +3,7 @@
 <br />
 
 ---
-## [Szájról olvasáa fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szajrol_olvasas.md)
+## [Szájról olvasás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szajrol_olvasas.md)
 
 Magát a próbát kitenni Szituációba.
 
