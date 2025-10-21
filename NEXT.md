@@ -3,6 +3,13 @@
 <br />
 
 ---
+## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
+
+"Kör elején kell eldönteni" - nincs erre már egységes mondás? Mármint hogy kör elején kell eldönteni `KÉ` előtt?
+
+<br />
+
+---
 ## [Vezető: Céhmester](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_cehmester.md)
 
 "A [Kézművesség](../kepzettsegek.szekunder/kezmuvesseg.md) képzettséget [csoportos fizikai képzettségpróba](../030_07_01_csoportos_kepzettsegproba.md#️-1-csoportos-fizikai-képzettségpróba) szerint használják egy céh tagjai, mikor együtt készítenek valamilyen terméket. A fentiek szerint kiszámolt csoportos **Kézművesség - (adott szakma)** értéket egy jó céhmester képes koordinálásával megemelni."
