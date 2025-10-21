@@ -5,7 +5,10 @@
 ---
 ## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
-"Kör elején kell eldönteni" - nincs erre már egységes mondás? Mármint hogy kör elején kell eldönteni `KÉ` előtt?
+Mennyire legye szigorú az extra VÉ csökkenés bünti?
+
+- A:  `(1 + k20T)` VÉ csökkenés minden támadásod után (aktuális)
+- B: `+1` VÉ csökkenés minden támadásod után
 
 <br />
 
