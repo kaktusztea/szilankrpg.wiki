@@ -93,14 +93,9 @@ Ez most akkor csoportos képzettségpróba ???
 <br />
 
 ---
-## Szöveggondozás
+## Szöveggondozás és "Nyesegetés"
 
-Átolvasni a kész fejezeteket.
-
-<br />
-
----
-## "Nyesegetés"
+Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 
 Az alaprendszer éltalános átnézése. A túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
