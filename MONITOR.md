@@ -28,17 +28,6 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 
 <br />
 
-
----
-## `k20` távharc
-
-Összehasonlító teszt a korábbi `k100` modell találati esélyeivel ([ods files](https://github.com/kaktusztea/szilankrpg.testing/tree/master/k100_vs_k20_ce_teszt))
-
-Jók -e az Osztó és Szorzó értékek?
-
-<br />
-
-
 ---
 ## Harci helyzet: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_harci_helyzetek.md#fegyverr%C3%A1nt%C3%A1s-v%C3%A1ratlanul)
 
@@ -56,16 +45,14 @@ A `+3 VÉ / fő` extra bónusz jó érték?
 <br />
 
 ---
-## VÉ csökkentés 
+## Körökörös harc - Akrobatika próba Nehézsége
 
-A [modellek közül](ADR.ve.csokkentes) melyik működik jól?
+Jó ez a képlet?
 
-<br />
-
----
-## ÉP sebzés VÉ csökkentése
-
-A tapasztalatok szerint durva, harcot eldöntő VÉ csökkenést okoz. Figyelni. Esetleg mérsékelni? Legyen egy felső hard limit? (20)?
+```
+Nehézség
+10 + (plusz támadók száma x 2)
+```
 
 <br />
 
