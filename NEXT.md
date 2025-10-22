@@ -13,6 +13,19 @@ Mennyire legye szigorú az extra VÉ csökkenés bünti?
 <br />
 
 ---
+## [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
+
+```
+1.fok: TÉ:+3, VÉ:+3
+2.fok: TÉ:+6, VÉ:+6
+3.fok: TÉ:+9, VÉ:+9
+```
+
+Jó ez így? Nyilván a `k20`-ra áttérés után nem lehetett osztani a bónuszokat.
+
+<br />
+
+---
 ## [Vezető: Céhmester](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_cehmester.md)
 
 "A [Kézművesség](../kepzettsegek.szekunder/kezmuvesseg.md) képzettséget [csoportos fizikai képzettségpróba](../030_07_01_csoportos_kepzettsegproba.md#️-1-csoportos-fizikai-képzettségpróba) szerint használják egy céh tagjai, mikor együtt készítenek valamilyen terméket. A fentiek szerint kiszámolt csoportos **Kézművesség - (adott szakma)** értéket egy jó céhmester képes koordinálásával megemelni."
