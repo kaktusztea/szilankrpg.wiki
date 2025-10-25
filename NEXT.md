@@ -5,7 +5,7 @@
 ---
 ## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
-Mennyire legye szigorú az extra VÉ csökkenés bünti?
+Mennyire legyen szigorú az extra VÉ csökkenés bünti?
 
 - A:  `(1 + k20T)` VÉ csökkenés minden támadásod után (aktuális)
 - B: `+1` VÉ csökkenés minden támadásod után
