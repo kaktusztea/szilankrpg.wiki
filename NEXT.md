@@ -3,29 +3,6 @@
 <br />
 
 ---
-## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
-
-Mennyire legyen szigorú az extra VÉ csökkenés bünti?
-
-- A:  `(1 + k20T)` VÉ csökkenés minden támadásod után (aktuális)
-- B: `+1` VÉ csökkenés minden támadásod után
-
-<br />
-
----
-## [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
-
-```
-1.fok: TÉ:+3, VÉ:+3
-2.fok: TÉ:+6, VÉ:+6
-3.fok: TÉ:+9, VÉ:+9
-```
-
-Jó ez így? Nyilván a `k20`-ra áttérés után nem lehetett osztani a bónuszokat.
-
-<br />
-
----
 ## [Vezető: Céhmester](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_cehmester.md)
 
 "A [Kézművesség](../kepzettsegek.szekunder/kezmuvesseg.md) képzettséget [csoportos fizikai képzettségpróba](../030_07_01_csoportos_kepzettsegproba.md#️-1-csoportos-fizikai-képzettségpróba) szerint használják egy céh tagjai, mikor együtt készítenek valamilyen terméket. A fentiek szerint kiszámolt csoportos **Kézművesség - (adott szakma)** értéket egy jó céhmester képes koordinálásával megemelni."
