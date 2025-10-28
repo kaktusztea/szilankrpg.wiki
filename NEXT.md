@@ -43,6 +43,15 @@ Ezt alaposan átgondolni, mert ez gyakorlatilag értelmetlenné teszi az egyes N
 <br />
 
 ---
+## `-CÉ` konstans
+
+`-15` és `0` közti sáv nem a tuti esélytelen találat?
+
+Ha igen, baj ez?
+
+<br />
+
+---
 ## Szöveggondozás és "Nyesegetés"
 
 Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
