@@ -34,6 +34,13 @@ Magát a próbát kitenni Szituációba.
 <br />
 
 ---
+## Előnyös/hátrányos helyzetű harcos
+
+Megtartsuk ezt a fogalmat, vagy elegek a penge státuszok?
+
+<br />
+
+---
 ## Nyelvtanulás képzettség
 
 `18, 21` Nehézségek: "... Soha nem hallott nyelven ..."
