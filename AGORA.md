@@ -62,6 +62,8 @@ Szellemi vagy fizikai csoportos próba legyen?
 - fizikai: itt a legbénább határoz meg, így nem éri meg együtt dolgozni
   - bár többet tudnak termelni...
 
+VAGY: ez NE legyen csoportosan végezhető képzettség.
+
 <br />
 
 ---
