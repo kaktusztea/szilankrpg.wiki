@@ -72,7 +72,7 @@ VAGY: ez NE legyen csoportosan végezhető képzettség.
 ---
 ## [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 
-`15.szint` ÉS Veszélyérzet: ez új érzékeket nyit.
+`15.szint` ÉS Veszélyérzet: ez új érzékeket nyit. Ez a képzettség review alá.
 
 <br />
 
