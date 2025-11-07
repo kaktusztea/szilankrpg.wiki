@@ -11,7 +11,7 @@ Mennyire legyen szigorú az extra VÉ csökkenés bünti?
 
 - A:  `(1 + k20T)` VÉ csökkenés minden támadásod után (aktuális)
 - B: `+1` VÉ csökkenés minden támadásod után
-- C: `+4` VÉ csökkentés a plusz támadás leadásánalk pillanatában. Tehát csak `1x`.
+- C: `+4` VÉ csökkentés a plusz támadás leadásánalk pillanatában. Tehát csak `1x`
 
 <br />
 
