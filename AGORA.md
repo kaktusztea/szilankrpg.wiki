@@ -4,28 +4,6 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
----
-## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika)
-
-Mennyire legyen szigorú az extra VÉ csökkenés bünti?
-
-- A:  `(1 + k20T)` VÉ csökkenés minden támadásod után (aktuális)
-- B: `+1` VÉ csökkenés minden támadásod után
-- C: `+4` VÉ csökkentés a plusz támadás leadásánalk pillanatában. Tehát csak `1x`
-
-<br />
-
----
-## Írástudó fortély
-
-Jelenleg ingyen adják a mágikus és papi Tradíciók.
-
-Ne legyen ingyen, legyen követelmény. Máshol se adunk "ingyen" fortélyt, képzettséget.
-
-Alapból mindenki tud. Aki nem, az a rokkantsághoz hasonlóan kap `6 KP`-t.
-
-
-<br />
 
 ---
 ## Képzettség kiterjesztés edge-case
