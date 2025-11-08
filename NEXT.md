@@ -3,6 +3,17 @@
 <br />
 
 ---
+## Írástudó fortély
+
+Jelenleg ingyen adják a mágikus és papi Tradíciók.
+
+Ne legyen ingyen, legyen követelmény. Máshol se adunk "ingyen" fortélyt, képzettséget.
+
+Alapból mindenki tud. Aki nem, az a rokkantsághoz hasonlóan kap `6 KP`-t.
+
+<br />
+
+---
 ## Vadember fortély
 
 Alapesetet leírni. Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt.
