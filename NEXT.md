@@ -5,7 +5,7 @@
 ---
 ## "Vezető: Céhmester" általános fortély
 - Szűnjön meg
-- legyen Szabad Fortély: "Céhmester"
+- legyen Szabad Fortély: "Céhmester" vagy "Kézműves mester" vagy "Kézműves vezető" ??
   - Követelmény: Kézművesség: 9.szint
   - ezzel tudsz **delegálni** akár full képzetleneknek is. Időt lehet spórolni a segédek használatával.
 - A dobás a tied, tehát a mester képzettség szintje lesz.
