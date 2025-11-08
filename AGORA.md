@@ -33,6 +33,14 @@ Ez most akkor csoportos képzettségpróba ???
 
 <br />
 
+---
+## [Harci Taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) kombinálása
+
+Minden taktikánál meg van adva, hogy milyen más taktikával kombinálható.
+
+Márk szerint NE lehessen kombinálni őket. Ezt megbeszélni, végigmenni a taktikákon.
+
+<br />
 
 ---
 ## [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
