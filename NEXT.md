@@ -14,6 +14,13 @@ Alapból mindenki tud. Aki nem, az a rokkantsághoz hasonlóan kap `6 KP`-t.
 <br />
 
 ---
+## Átírni érthetőre
+
+[Agóránál ezt](https://github.com/kaktusztea/szilankrpg/wiki/AGORA#k%C3%A9pzetts%C3%A9g-kiterjeszt%C3%A9s-edge-case)
+
+<br />
+
+---
 ## Vadember fortély
 
 Alapesetet leírni. Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt.
