@@ -33,19 +33,6 @@ Ez most akkor csoportos képzettségpróba ???
 
 <br />
 
----
-## [Vezető: Céhmester](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_cehmester.md)
-
-"A [Kézművesség](../kepzettsegek.szekunder/kezmuvesseg.md) képzettséget [csoportos fizikai képzettségpróba](../030_07_01_csoportos_kepzettsegproba.md#️-1-csoportos-fizikai-képzettségpróba) szerint használják egy céh tagjai, mikor együtt készítenek valamilyen terméket. A fentiek szerint kiszámolt csoportos **Kézművesség - (adott szakma)** értéket egy jó céhmester képes koordinálásával megemelni."
-
-Szellemi vagy fizikai csoportos próba legyen?
-- szellemi:, akkor 1 jó szaki, aki ért hozzá és mindenki úgy fog alkotni?? Ez nem realisztikus.
-- fizikai: itt a legbénább határoz meg, így nem éri meg együtt dolgozni
-  - bár többet tudnak termelni...
-
-VAGY: ez NE legyen csoportosan végezhető képzettség.
-
-<br />
 
 ---
 ## [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
