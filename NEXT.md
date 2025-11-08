@@ -3,18 +3,6 @@
 <br />
 
 ---
-## "Vezető: Céhmester" általános fortély
-- Szűnjön meg
-- legyen Szabad Fortély: "Céhmester" vagy "Kézműves mester" vagy "Kézműves vezető" ??
-  - Követelmény: Kézművesség: 9.szint
-  - ezzel tudsz **delegálni** akár full képzetleneknek is. Időt lehet spórolni a segédek használatával.
-- A dobás a tied, tehát a mester képzettség szintje lesz.
-- Minden Kézművességre vonatkozik, 1x kell csak felvenni!
-- Akkor alkalmazhatod, Ha sikerül összeszedned embereket.
-
-<br />
-
----
 ## Vadember fortély
 
 Alapesetet leírni. Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt.
