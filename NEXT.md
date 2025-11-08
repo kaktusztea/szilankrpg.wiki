@@ -34,6 +34,23 @@ Magát a próbát kitenni Szituációba.
 <br />
 
 ---
+## Nyílzápor a JK partira
+
+Pl. városőrök tömegesen lőnek.
+
+Százalék dobást dob minden célpont, hogy eltalálják -e.
+
+Százalék érték kiszámolása: kitalálni a képletet.
+- Paraméterek:
+  - Távolság
+  - lövészek (nyílvesszők) száma
+- több találat bekapása is lehetséges
+- Pajzs nagyon sokat segít
+- Az eltaláltaknak, annak külön-külön dob sebzést a KM.
+
+<br />
+
+---
 ## Előnyös/hátrányos helyzetű harcos
 
 Megtartsuk ezt a fogalmat, vagy elegek a penge státuszok?
