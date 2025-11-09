@@ -3,13 +3,9 @@
 <br />
 
 ---
-## Írástudó fortély, analfabéta, rokkantság
+## Analfabéta, Rokkant, Süket, Vak
 
-Jelenleg ingyen adják a mágikus és papi Tradíciók.
-
-Ez legyen: alapból mindenki tud írni/olvasni. Aki nem, az a rokkantsághoz hasonlóan kap `6 KP`-t, plusz megkapja az "Analfabéta" Háttér fortélyt.
-
-A rokkantságnál is kapjanak Háttér fortélyt.
+Mind legyen Háttér fortély
 
 <br />
 
