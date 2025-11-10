@@ -13,7 +13,7 @@
 
 X karakter képzettségpróbát dobna, de
 - hiányzik a helyzethez passzoló kiterjesztő fortélya
-- Z besegíthet, ha neki van ilyen fortélya
+- Z besegíthet, ha neki van ilyen fortélya, kvázi "kipótolja"
 
 ### Tápolós kiskapu
 
