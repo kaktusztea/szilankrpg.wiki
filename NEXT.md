@@ -10,7 +10,7 @@
 <br />
 
 ---
-## Vadember fortély
+## [Vadember](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vadember.md) fortély
 
 Alapesetet leírni. Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt.
 
