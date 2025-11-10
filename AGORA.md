@@ -30,6 +30,15 @@ X karakter képzettségpróbát dobna, de
 <br />
 
 ---
+## [Nyelvtanulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/nyelvtanulas.md) képzettség
+
+`18, 21` Nehézségek: "... Soha nem hallott nyelven ..."
+
+Ezt alaposan átgondolni, esetleg kihagyni, mert ez gyakorlatilag értelmetlenné teszi az egyes Nyelvismeret fortélyok felvételét.
+
+<br />
+
+---
 ## [Harci Taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) kombinálása
 
 Minden taktikánál meg van adva, hogy milyen más taktikával kombinálható.

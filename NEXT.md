@@ -34,35 +34,9 @@ Magát a próbát kitenni Szituációba.
 <br />
 
 ---
-## Nyílzápor a JK partira
-
-Pl. városőrök tömegesen lőnek.
-
-Százalék dobást dob minden célpont, hogy eltalálják -e.
-
-Százalék érték kiszámolása: kitalálni a képletet.
-- Paraméterek:
-  - Távolság
-  - lövészek (nyílvesszők) száma
-- több találat bekapása is lehetséges
-- Pajzs nagyon sokat segít
-- Az eltaláltaknak, annak külön-külön dob sebzést a KM.
-
-<br />
-
----
 ## Előnyös/hátrányos helyzetű harcos
 
 Megtartsuk ezt a fogalmat, vagy elegek a penge státuszok?
-
-<br />
-
----
-## Nyelvtanulás képzettség
-
-`18, 21` Nehézségek: "... Soha nem hallott nyelven ..."
-
-Ezt alaposan átgondolni, mert ez gyakorlatilag értelmetlenné teszi az egyes Nyelvismeret fortélyok felvételét.
 
 <br />
 
@@ -72,6 +46,24 @@ Ezt alaposan átgondolni, mert ez gyakorlatilag értelmetlenné teszi az egyes N
 `-15` és `0` közti sáv nem a tuti esélytelen találat?
 
 Ha igen, baj ez?
+
+<br />
+
+---
+## Nyílzápor a JK partira
+
+Pl. városőrök tömegesen lővik a partit nagy távról - területlövés.
+
+Ilyenkor százalékdobást tesz minden célpont, hogy eltalálják -e.
+
+Százalék érték kiszámolása: kitalálni a képletet.
+- Paraméterek:
+  - Távolság
+  - lövészek (nyílvesszők) száma
+  - lövészek kvalitása
+- több találat bekapása is lehetséges
+- Pajzs nagyon sokat segít
+- Az eltaláltaknak külön-külön dob sebzést a KM.
 
 <br />
 
@@ -95,3 +87,5 @@ Kibővíteni a hiányzó részekkel.
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
+
+---
