@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Analfabéta, Rokkant, Süket, Vak
-
-Mind legyen Háttér fortély
-
-<br />
-
----
 ## Átírni érthetőre
 
 [Agóránál ezt](https://github.com/kaktusztea/szilankrpg/wiki/AGORA#k%C3%A9pzetts%C3%A9g-kiterjeszt%C3%A9s-edge-case)
