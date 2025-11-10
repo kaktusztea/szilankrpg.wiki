@@ -4,32 +4,28 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
-
 ---
 ## Képzettség kiterjesztés edge-case
 
-[Képzettségek és fortélyok kapcsolata](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md#-speci%C3%A1lis-m%C3%A1s-karakter-p%C3%B3tolja-a-hi%C3%A1nyz%C3%B3-kiterjeszt%C5%91-fort%C3%A9lyt)
+[Képzettségek és fortélyok kapcsolata -- Speciális: Más karakter pótolja a hiányzó kiterjesztő fortélyt](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md#-speci%C3%A1lis-m%C3%A1s-karakter-p%C3%B3tolja-a-hi%C3%A1nyz%C3%B3-kiterjeszt%C5%91-fort%C3%A9lyt)
 
-"🔆Speciális: Más karakter pótolja a hiányzó kiterjesztő fortélyt
-Ilyen, több karakteres képzettségpróbánál a kapcsolódó képzettség és Tulajdonság minimuma számít, azaz annak a résztvevőnek a képzettség-szintje és kapcsolódó Tulajdonsága, akié az alacsonyabb."
+### Alaphelyzet
 
-#### TODO-1
+X karakter képzettségpróbát dobna, de
+- hiányzik a helyzethez passzoló kiterjesztő fortélya
+- Z besegíthet, ha neki van ilyen fortélya
 
-Ez most akkor csoportos képzettségpróba ???
-- szellemi: max
-- fizikai: min
+### Tápolós kiskapu
 
-####  Módosított szöveg (félkész)
+- mi van, ha Z felveszi a képzettséget a **minimális** `1.szinten` és mellé a kiegészítő fortélyt.
+- Z ekkor is "beadhatja a közösbe" a fortélyát úgy, hogy közben X-nek `10.szintű` a képzettsége?
 
-"Ilyen, több karakteres képzettségpróbánál a kapcsolódó **Képzettség** és **Tulajdonság** a [Csoportos kézettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_07_01_csoportos_kepzettsegproba.md) szabályai szerint lesznek meghatározva." ???
+### Megoldási javaslat
 
-#### TODO-2
-- De itt a kiterjesztés a lényeg, azzal mi van? 1-es képzettség mellett van Mechanika fortély, akkor az is be tud segíteni???
-- Vagy maradjon a kisebb számít?? De ezt akkor be kell írni a Csoportos próbához is.
-
-#### Még ezt kell aktualizálni a fenti oldalon
-
-"⚡Példa besegítésre, hiányzó fortély pótlásával". 
+- X dobja nyilván a képzettségpróbát
+- Z akkor adhatja be a közösbe a fortélyát, ha
+  - képzettsége minimum `3.szintű`
+  - képzettsége maximum `3` ponttal alacsonyabb, mint X képzettség szintje
 
 <br />
 
