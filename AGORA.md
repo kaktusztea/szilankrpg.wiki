@@ -21,7 +21,7 @@ Ez most akkor csoportos képzettségpróba ???
 
 ####  Módosított szöveg (félkész)
 
-"Ilyen, több karakteres képzettségpróbánál a kapcsolódó **Képzettség** és **Tulajdonság** a [Csoportos kézettségpróba](030_07_01_csoportos_kepzettsegproba.md) szabályai szerint lesznek meghatározva." ???
+"Ilyen, több karakteres képzettségpróbánál a kapcsolódó **Képzettség** és **Tulajdonság** a [Csoportos kézettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_07_01_csoportos_kepzettsegproba.md) szabályai szerint lesznek meghatározva." ???
 
 #### TODO-2
 - De itt a kiterjesztés a lényeg, azzal mi van? 1-es képzettség mellett van Mechanika fortély, akkor az is be tud segíteni???
