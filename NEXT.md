@@ -3,9 +3,11 @@
 <br />
 
 ---
-## [Vadember](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vadember.md) fortély
+## Pihenés, alvás, kimerültség
 
-Alapesetet leírni. Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt.
+Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt. Alapesetet leírni.
+
+[Vadember](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vadember.md) fortély alá linkelni az alapesetet.
 
 <br />
 
