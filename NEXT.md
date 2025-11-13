@@ -12,17 +12,6 @@ Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt. Alapesetet leír
 <br />
 
 ---
-## [Szájról olvasás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szajrol_olvasas.md)
-
-Magát a próbát kitenni Szituációba.
-
-**Érzékenység Tulajdonságpróba**
-- Alap Nehézség: Rendkívül Nehéz (`7`) (átlagos táv, jó látási viszonyok)
-- A fortély ezen könnyít Átlagos Nehézségre (`4`)
-
-<br />
-
----
 ## Nyomkövetés
 
 ### Elrejtést is beírni
