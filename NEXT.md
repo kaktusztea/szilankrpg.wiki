@@ -25,13 +25,6 @@ Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt. Alapesetet leír
 <br />
 
 ---
-## Előnyös/hátrányos helyzetű harcos
-
-Megtartsuk ezt a fogalmat, vagy elegek a penge státuszok?
-
-<br />
-
----
 ## `-CÉ` konstans
 
 `-15` és `0` közti sáv nem a tuti esélytelen találat?
