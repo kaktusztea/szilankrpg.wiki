@@ -7,20 +7,9 @@
 
 Next: **064_03_peldaharc.md**
 
-Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-
-Az alaprendszer általános átnézése. A túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
-
-<br />
-
----
-## `-CÉ` konstans
-
-`-15` és `0` közti sáv nem a tuti esélytelen találat?
-
-Ha igen, baj ez?
-
-Képzetlenül még `-9`, azaz összesen `CÉ:-24` ha a fegyver `CÉ` is `0`.
+- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
+- Alaprendszer általános átnézése.
+- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 
@@ -39,6 +28,17 @@ Százalék érték kiszámolása: kitalálni a képletet.
 - több találat bekapása is lehetséges
 - Pajzs nagyon sokat segít
 - Az eltaláltaknak külön-külön dob sebzést a KM.
+
+<br />
+
+---
+## `-CÉ` konstans
+
+`-15` és `0` közti sáv nem a tuti esélytelen találat?
+
+Ha igen, baj ez?
+
+Képzetlenül még `-9`, azaz összesen `CÉ:-24` ha a fegyver `CÉ` is `0`.
 
 <br />
 

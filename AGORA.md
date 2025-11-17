@@ -4,7 +4,6 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
-
 ---
 ## Pihenés, alvás, kimerültség
 
@@ -22,7 +21,7 @@ Kérdések:
 ---
 ## Képzettség kiterjesztés edge-case
 
-[Képzettségek és fortélyok kapcsolata -- Speciális: Más karakter pótolja a hiányzó kiterjesztő fortélyt](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md#-speci%C3%A1lis-m%C3%A1s-karakter-p%C3%B3tolja-a-hi%C3%A1nyz%C3%B3-kiterjeszt%C5%91-fort%C3%A9lyt)
+[Speciális: Más karakter pótolja a hiányzó kiterjesztő fortélyt](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md#-speci%C3%A1lis-m%C3%A1s-karakter-p%C3%B3tolja-a-hi%C3%A1nyz%C3%B3-kiterjeszt%C5%91-fort%C3%A9lyt)
 
 ### Alaphelyzet
 
