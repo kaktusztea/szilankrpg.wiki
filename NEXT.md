@@ -5,27 +5,11 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: **064_03_peldaharc**
+Next: **064_03_peldaharc.md**
 
 Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 
-Az alaprendszer éltalános átnézése. A túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
-
-<br />
-
----
-## [Sebesülés](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_03_sebesules.md) oldalt szétszedni
-
-Fájdalomtűrés szekciót külön.
-
-<br />
-
----
-## Pihenés, alvás, kimerültség
-
-Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt. Alapesetet leírni.
-
-[Vadember](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vadember.md) fortély alá linkelni az alapesetet.
+Az alaprendszer általános átnézése. A túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 
@@ -43,18 +27,13 @@ Státuszok és Hatásuk. Hosszútávon `FP` kialvadtság miatt. Alapesetet leír
 <br />
 
 ---
-## 068_01_fegyverek_altalanos_szabalyai
-
-Szétbontani alfejezetekre
-
-<br />
-
----
 ## `-CÉ` konstans
 
 `-15` és `0` közti sáv nem a tuti esélytelen találat?
 
 Ha igen, baj ez?
+
+Képzetlenül még `-9`, azaz összesen `CÉ:-24` ha a fegyver `CÉ` is `0`.
 
 <br />
 

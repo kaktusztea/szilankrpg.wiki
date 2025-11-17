@@ -4,6 +4,21 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
+
+---
+## Pihenés, alvás, kimerültség
+
+Vannak már rá [Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-1-f%C3%A1radts%C3%A1g) (Fizikai 1,2,3).
+
+Kérdések:
+- Jók ezek az értékek? "x" napja nem aludtál.
+- Legyen hosszútávon `FP` hatás kialvatlanság miatt? Kéne.
+- Mi legyen az Alapesetet?
+
+[Vadember](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vadember.md) fortély alá linkelni az alapesetet.
+
+<br />
+
 ---
 ## Képzettség kiterjesztés edge-case
 

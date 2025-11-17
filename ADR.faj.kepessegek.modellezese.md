@@ -88,3 +88,8 @@ Kevert fajúaknál lehet, de van fonákja ✅
 Vissza lehet emelni a **Wier** fajt a játékba, a tápjaik jól lekezelhetőek az új template segítségével. Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik. Az udvari ork szerintem maradjon külön faj, önálló faji tradícióval. Az arkánum akár megegyezhet az orkokéval, csak "más varázslatok vannak benne". Bár én még arkánumból is másikat adnék nekik szívem szerint.
 
 Tudom extrém, de a Gépszolgához illene a Teremtés titkos arkánuma. És ezen logikát követve lehet a gnómokhoz is.
+
+---
+## Függőségek, TODO
+
+[KF: Különleges fegyver szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_05_kulonleges_fegyver_szabaly.md) hivatkozik faj Tradíciókra.
