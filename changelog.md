@@ -1,15 +1,62 @@
-**v25.46** - "[Anger Never Dies](https://www.youtube.com/watch?v=LCFLsOTjt0E)"
+**v25.47** - "[Bedrock](https://www.youtube.com/watch?v=ui9baT7ZVHg)"
 
-![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.45..25.46)
+![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.46..25.47)
 
 - Szöveggondozás: [Harcrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/060_00_harcrendszer.md) (`50%`)
-- [Plusz Támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika): fixen `VÉ:-4` büntetés az extra támadás leadásakor
-- ~~"Vezető: Céhmester" fortély megszűnt~~
-- Új fortély: [Műhelymester](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/muhelymester.md)
-- ~~Írástudó fortély megszűnt~~
-- Új Kiemelt fortélyok
-  - [Analfabéta](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/analfabeta.md)
-  - [Süketség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/suketseg.md)
-  - [Tartós sérültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/tartos_serultseg.md)
-  - [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/vaksag.md)
-- [linkspector workflow frissítve](https://github.com/kaktusztea/szilankrpg/commit/666ff5e5c3fb97e4fddae9411501d6cb73b30358)
+- Sebesülés oldal szétbontva
+  - [Sebesülés](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_03_sebesules.md)
+  - [Fájdalomtűrés sebesüléskor](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_04_fajdalomtures_sebesuleskor.md)
+  - [Példa sebesülésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_05_pelda_sebesulesre.md)
+- [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) szétbontva aloldalakra
+    - [Fegyverméretek, általános fegyver-harcértékek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_01_fegyvermeretek_altalanos_harcertekek.md)
+    - [Fegyverméret elnevezések](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_02_fegyvermeret_elnevezesek.md)
+    - [Jellemző pengehosszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_03_jellemzo_pengehosszok.md)
+    - [Sebzéstípusok](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_04_sebzestipusok.md)
+    - [KF: Különleges fegyver szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_05_kulonleges_fegyver_szabaly.md)
+    - [MK: Másfélkezes fegyverek egy kézzel forgatva](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_06_masfelkezes_fegyverek_egy_kezzel.md)
+    - [Íves fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_07_ives_fegyver.md)
+    - [Puszta kéz](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_08_puszta_kez.md)
+    - [Érintő támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_09_erinto_tamadas.md)
+    - [Erőbónusz limit](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_10_erobonusz_limit.md)
+    - [Átütés](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_11_atutes.md)
+    - [Fegyver mozgásgátló hatása](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_12_fegyver_mozgasgatlo_hatasa.md)
+    - [Fegyverek minősége (Ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_13_fegyverek_minosege.md)
+- Harci helyzetek szétbontása aloldalakra
+  - [Belharci szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_01_belharci_szituacio.md)
+  - [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_fegyverrantas_varatlanul.md)
+  - [Harci pozíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md)
+      - Meglepetés
+      - Készületlenség
+      - Beszorított helyzet
+      - Észrevétlen támadás
+      - Félhátulról támadás
+      - Hátulról támadás
+      - Közrefogás
+      - Levegőből támadás
+      - Magasabbról
+      - Védekező takarásban
+  - [Fegyverrel kapcsolatos helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_04_fegyver_harci_helyzetek.md)
+    - Hajítás alkalmatlan fegyverrel
+    - Hajítás nem dobásra készített tárgyakkal
+    - Képzetlen fegyverhasználat
+    - Pusztakezes harc
+    - Rosszabbik kézben tartott fegyver
+    - Sebzéstípusok
+  - [Fizikai helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_05_fizikai_helyzetek.md)
+    - Csúszós talaj
+    - Elvesztett egyensúly
+    - Földön fekve
+    - Helyhez kötve
+  - [Személyhez kötött](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_06_szemelyhez_kotott.md)
+    - Láthatatlanul
+    - Tűz ruhán
+    - Sötétben
+    - Vér elvakít
+  - [Lények](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md)
+    - Nagy méretű lény (`1-2`)
+    - Vadállatok ellen
+- [Fizikai Státuszok példái](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-fizikai-1-f%C3%A1radts%C3%A1g); [Vadember fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vadember.md) kapcsolat
+- Új szituáció: [Beszéd szájról olvasása](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/beszed_szajrol_olvasasa.md)
+- [Szájról olvasás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/szajrol_olvasas.md) frissítve
+- Megszűnt: "előnyös", "hátrányos" harci helyzet fogalma
+- [linkspector workflow frissítve](https://github.com/kaktusztea/szilankrpg/commit/6c594d8ab2d8163bd266ca7fc97d3ad2726d52ca)
