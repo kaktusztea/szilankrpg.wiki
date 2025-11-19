@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: **065_01_harci_helyzetek.md**
+Next: **065_01_01_belharci_szituacio.md**
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
