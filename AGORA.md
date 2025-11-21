@@ -59,6 +59,14 @@ Minden taktikánál meg van adva, hogy milyen más taktikával kombinálható.
 
 Márk szerint NE lehessen kombinálni őket. Ezt megbeszélni, végigmenni a taktikákon.
 
+Kapcsolódik és függ a fenti döntéstől is!
+- Meglepetés jelenleg ezt adja:
+  -  Megnyert kezdeményezés
+  - Előny+1 TÉ dobásra
+  - VÉ csökkentés: 3 + k20T
+
+Adjon még `TÉ:+3` bónuszt is?
+
 <br />
 
 ---
