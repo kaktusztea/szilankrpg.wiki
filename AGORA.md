@@ -69,7 +69,7 @@ Márk szerint NE lehessen kombinálni őket. Ezt megbeszélni, végigmenni a tak
 <br />
 
 ---
-## [KReview](TODO.kepzettsegek)
+## [Képzettség review](TODO.kepzettsegek)
 
 Képzettségeket közösen végigellenőrizni. Második adag:
 
