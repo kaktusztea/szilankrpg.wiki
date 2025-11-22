@@ -25,13 +25,7 @@ Meglepetés jelenleg ezt adja:
 ---
 ## [Képzettség review](TODO.kepzettsegek)
 
-Képzettségeket közösen végigellenőrizni. Második adag:
-
-- [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
-- [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/fajdalomtures.md)
-- [Hadászat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md)
-- [Lopakodás/Rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
-- [Nyomozás](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/nyomozas.md)
+Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 
 ### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/10rapPeAipXocgF8v4BrnXh5_Jz7FZh421sq9Am2w5Lw/edit?usp=sharing)
 
