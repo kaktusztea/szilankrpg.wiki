@@ -27,6 +27,7 @@ Meglepetés jelenleg ezt adja:
 
 Képzettségeket közösen végigellenőrizni. Második adag:
 
+- [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 - [Fájdalomtűrés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/fajdalomtures.md)
 - [Hadászat](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md)
 - [Lopakodás/Rejtőzés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/lopakodas_rejtozes.md)
