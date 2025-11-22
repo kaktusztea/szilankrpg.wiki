@@ -5,24 +5,6 @@
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
 ---
-## [Harci Taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md) kombinálása
-
-Minden taktikánál meg van adva, hogy milyen más taktikával kombinálható.
-
-Márk szerint NE lehessen kombinálni őket. Ezt megbeszélni, végigmenni a taktikákon.
-
-#### ⚜️ Kapcsolódik és függ a fenti döntéstől is!
-
-Meglepetés jelenleg ezt adja:
--  Megnyert kezdeményezés
-- Előny+1 TÉ dobásra
-- VÉ csökkentés: 3 + k20T
-
-❓ Adjon még `TÉ:+3` bónuszt is?
-
-<br />
-
----
 ## [Képzettség review](TODO.kepzettsegek)
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
