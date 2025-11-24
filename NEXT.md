@@ -2,29 +2,11 @@
 
 <br />
 
+---
 ## Hackathon
 
-Google Sheet beírásait rögzíteni a fortélyokon.
+[Google Sheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?gid=870197629#gid=870197629) beírásait rögzíteni a fortélyokon.
 
-<br />
-
----
-## Álcázás/álruha képzettség
-
-Csak a küllemet és alap mozgást fed.
-
-"Az első megszólalásig." Onnan Színjátszás képzettség.
-
-"szerep" szót kicserélni archetípus"-ra, vagy "álca"-ra (szövegtől függ)!
-
-Ne legyen archetípus limit, hanem felszerelés (smink, jelmezek helyet foglalnak).
-
-1 archetípus felszerelése == közepes vagy nagy felszerelés tárgy
-
-Kapcsolódó Szabad Fortélyok
-- Kaméleon fortély megszűnik
-- Százarcú megmarad, jó
- 
 <br />
 
 ---------
@@ -35,7 +17,6 @@ NEM tartozik bele a kellékek használata, készítése.
 <br />
 
 ----------
-
 ## Kvantikum képzettség kiterjesztései
 
 - Hivatalnok: Erős, LEXIKUM ALÁ!!!
