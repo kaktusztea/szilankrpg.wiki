@@ -8,6 +8,25 @@ Google Sheet beírásait rögzíteni a fortélyokon.
 
 <br />
 
+---
+## Álcázás/álruha képzettség
+
+Csak a küllemet és alap mozgást fed.
+
+"Az első megszólalásig." Onnan Színjátszás képzettség.
+
+"szerep" szót kicserélni archetípus"-ra, vagy "álca"-ra (szövegtől függ)!
+
+Ne legyen archetípus limit, hanem felszerelés (smink, jelmezek helyet foglalnak).
+
+1 archetípus felszerelése == közepes vagy nagy felszerelés tárgy
+
+Kapcsolódó Szabad Fortélyok
+- Kaméleon fortély megszűnik
+- Százarcú megmarad, jó
+ 
+<br />
+
 ---------
 ## Előadóművészet képzettség
 
