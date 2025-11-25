@@ -3,19 +3,9 @@
 <br />
 
 ---
-## Hackathon
+## Építészet fortély
 
-[Google Sheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?gid=870197629#gid=870197629) beírásait rögzíteni a fortélyokon.
-
-<br />
-
------
-## Idomítás képzettség és Szabad Fortélyok
-
-- megszűnik és szétválik két Szabad Fortéllyá:
-  - Háziállatok idomítása (1)
-  - Vadállat idomítása - xy faj (1) 🔁
-- kiterjesztik: Befolyásolás képzettség (ERŐS)
+Pótolni: Követelmények, fokok beírása
 
 <br />
 
@@ -79,13 +69,6 @@ után mintha harcmodor képezettség lenne       - ez már nem aktuális
 <br />
 
 ---
-## Belövés szabály
-
-Eltörölni.
-
-<br />
-
----
 ## "KIÉRDEMELT" kifejezés
 
 azok a Szabad Fortélyok, miket a KM adott ingyen.
@@ -93,9 +76,9 @@ azok a Szabad Fortélyok, miket a KM adott ingyen.
 <br />
 
 ---
-## Áttenni a képzettség leírásába
+## Áttenni a Lovaglás, Léglovaglás képzettség leírásába
 
-[Ezt](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/lenylovas.md#alapeset).
+A [Lénylovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/lenylovas.md#alapeset) fortély "'Alapeset" részét.
 
 <br />
 
@@ -118,6 +101,57 @@ Pl. Tőr
   - Lopakodás/rejtőzés
   - Természetjárás
   - Vajákosság
+
+<br />
+
+---
+## Új szituáció
+
+Idomítós, állat kontrolláló szituáció:
+
+Befolyásolás
+- + Háziállatok idomítása
+- + Vadállat idomítása
+
+Próbák 🎲
+
+Könnyű (6) 🎲 
+
+- Alap parancs betanítása („Ülj!”, „Fekszik!”, „Állj!”).
+- Vad vagy félénk állat bizalmának első megnyerése.
+- Kisállat (kutya, macska, lócsikó) kézből etetése, odahívása.
+
+Átlagos (9) 🎲 
+
+- Tárgyak hozatása, átvitele, visszahívás nagyobb távolságból.
+- Lovak, öszvérek vagy igásállatok betörése szelídített szintre.
+- Állat hozzászoktatása alapfelszerelésekhez (hám, szájkosár, nyeregtáska).
+
+Nehéz (12) 🎲 
+
+- Őrző, védő vagy harci parancs betanítása.
+- Vadon élő, agresszívabb állat bizalmának kiépítése (pl. farkas, medve).
+- Vadászat közbeni együttműködés: prédára terelés, jelzés.
+
+Nagyon nehéz (15) 🎲 
+
+- Állat irányítása veszélyhelyzetben (pl. roham közben nem fut el, hanem kitart).
+- Több állat koordinált idomítása egyszerre.
+- Exotikus, intelligensebb állatokhoz való alkalmazkodás. Pl. 0csány.
+
+Rendkívül nehéz (18) 🎲 
+
+- Telepatikus kapcsolat létrehozása (egyszerű parancs, érzés átadása).
+- Harcban állatoddal egységes taktikai együttműködés (pl. oldalról támad, védi a sebezhető pontod).
+- Egy vad, természetfeletti lény (pl. démontestbe zárt állat) szelídítése – csak átmenetileg.
+
+Emberfeletti (21) 🎲 
+
+- Teljes érzelmi és értelmi egybeolvadás a társállattal.
+- Saját érzékeid kiterjesztése az övével: repülés, éjjellátás, szaglás is.
+- Olyan kötelék létrehozása, amely egyszerre mágikus és lelki.
+
+
 
 <br />
 
@@ -165,6 +199,15 @@ Százalék érték kiszámolása: kitalálni a képletet.
 Ha igen, baj ez?
 
 Képzetlenül még `-9`, azaz összesen `CÉ:-24` ha a fegyver `CÉ` is `0`.
+
+<br />
+
+---
+## KF (Különleges fegyver)
+
+Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon.
+
+`A3`, `D6`, stb.
 
 <br />
 

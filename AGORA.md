@@ -5,6 +5,24 @@
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
 ---
+## Kocsihajtás fortély
+
+Szabad Fortély lesz: Lovaglás kiterjesztése (1,2)
+
+Probléma: a Szabad Fortélyok csak 1 fokúak!!!
+
+<br />
+
+---
+## Térképészet
+
+Erre jutottunk: Lexikummal lehet olvasni.
+
+Kérdés: Azt is kiterjeszti, vagy elég az alap??
+
+<br />
+
+---
 ## [Képzettség review](TODO.kepzettsegek)
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
