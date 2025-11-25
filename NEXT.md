@@ -35,8 +35,9 @@
 Összes meglevőre ÉS a template átalakítást is.
 
 - "Biztos tudás, követelmények": átnevezni: "Szintek, követelmények"
-- 9,12,15: "Mesterfortélyok" a Hatás alá. Vegyesen "hatás" / "mesterfortély"
--  kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető
+- Csak a kiemelt szintek maradnak a képzettségeknél a szint és követelmény leírásánál. Alatta (1-8 szint) megszűntetünk minden leírást és követelményt.
+- 9,12,15: "Mesterfortélyok" a Hatás "helyett".
+- Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető
 
 <br />
 
