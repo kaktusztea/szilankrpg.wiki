@@ -12,11 +12,6 @@
 ---
 ## Szabad Fortélyok
 
-- Építészet: Erős (tervezés, statikai állapot felismerés is)
-- Jogismeret: Erős, LEXIKUM ALÁ!!!
-- Mechanika: Erős
-- Asztrológia: VISSZATÉRÜNK RÁ MIKOR A MÁGIARENDSZEREN DOLGOZUNK. ON HOLD.
-- Műhelymester: Hivatkozás ideákra (link): a mester tudásának megfelelő ideájú tárgyakat tudnak gyártani.
 - Bűvészet: új szabad fortély. Kiterjeszti:
   - Befolyásolás
   - Előadóművészet
