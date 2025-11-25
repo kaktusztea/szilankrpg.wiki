@@ -9,13 +9,13 @@
 
 <br />
 
----
-## Szabad Fortélyok
+-----
+## Idomítás képzettség és Szabad Fortélyok
 
-- Bűvészet: új szabad fortély. Kiterjeszti:
-  - Befolyásolás
-  - Előadóművészet
-  - Lopás
+- megszűnik és szétválik két Szabad Fortéllyá:
+  - Háziállatok idomítása (1)
+  - Vadállat idomítása - xy faj (1) 🔁
+- kiterjesztik: Befolyásolás képzettség (ERŐS)
 
 <br />
 
@@ -26,16 +26,6 @@
 
 <br />
 
------
-## Idomítás képzettség
-
-- megszűnik és szétválik két Szabad Fortéllyá:
-  - Háziállatok idomítása (1)
-  - Vadállat idomítása - xy faj (1) 🔁
-- kiterjesztik: Befolyásolás képzettség (ERŐS)
-
-<br />
-
 ---
 ## Képzettségek átalakítása
 
@@ -43,15 +33,9 @@
 
 - "Biztos tudás, követelmények": átnevezni: "Szintek, követelmények"
 - Csak a kiemelt szintek maradnak a képzettségeknél a szint és követelmény leírásánál. Alatta (1-8 szint) megszűntetünk minden leírást és követelményt.
-- 9,12,15: "Mesterfortélyok" a Hatás "helyett".
-- Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető
-
-<br />
-
----
-## Megszűnik fortélyoknál
-
-"Speciális: Más karakter pótolja a hiányzó kiterjesztő fortélyt"
+- 9,12,15: "Mesterbónuszok" a Hatás "helyett".
+- Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető.
+- Mesterbónusz-nak új ikon.
 
 <br />
 
@@ -70,20 +54,9 @@ Csekkolni.
 <br />
 
 ---
-## Mesterfortélyok VAGY Mesterbónuszok
-
-Jobb a "Mesterbónuszok", mert úgy nem kell fortélyként kezelni.
-
- - Új alfejezet a Fortélyok főfejezet alá: legyen üres csak megemlíti, hogy minden képzettség adott leírásánál találhatóak 9. szinttől felfelé.
-- Mesterbónusz-nak új ikon.
-- "Mesterfortély" probléma: Túlságosan hasonlít a Mesterfegyver névre. Azt megváltoztatni "Fegyvermester"-re..?
-
-<br />
-
----
 ## A "státusz" szót beírni
 
-... az adott státuszok hoz a linkeknél.
+... az adott státuszokhoz amikor linkelünk rájuk.
 
 <br />
 
