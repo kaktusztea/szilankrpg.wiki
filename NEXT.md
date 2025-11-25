@@ -9,24 +9,6 @@
 
 <br />
 
----------
-## Előadóművészet képzettség
-
-NEM tartozik bele a kellékek használata, készítése.
-
-<br />
-
-----------
-## Kvantikum képzettség kiterjesztései
-
-- Hivatalnok: Erős, LEXIKUM ALÁ!!!
-- Pénzügyek: Erős
-- Gazdálkodás: Normál
-- Rejtjelfejtő: Normál
-- Térképészet: Normál
-
-<br />
-
 ---
 ## Szabad Fortélyok
 
