@@ -19,6 +19,13 @@
 
 <br />
 
+---
+## Fortélyok kiterjesztéslistája
+
+Újragenerálni a screenshotokat.
+
+<br />
+
 -----
 ## Idomítás képzettség
 
