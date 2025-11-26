@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Építészet fortély
-
-Pótolni: Követelmények, fokok beírása
-
-<br />
-
----
 ## Fortélyok kiterjesztéslistája
 
 Újragenerálni a screenshotokat.
@@ -76,13 +69,6 @@ Túl sok Hatás, lassít.
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
 
 Példa: https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/lenylovas.md#alapeset
-
-<br />
-
----
-## "KIÉRDEMELT" kifejezés
-
-azok a Szabad Fortélyok, miket a KM adott ingyen.
 
 <br />
 
@@ -154,13 +140,6 @@ Emberfeletti (21) 🎲
 <br />
 
 ---
-## Példakarakter megalkotása
-
-[A fejezet oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_12_peldakarakter_megalkotasa.md) üres. Megcsinálni.
-
-<br />
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: **065_01_01_belharci_szituacio.md**
@@ -220,5 +199,12 @@ Kibővíteni a hiányzó részekkel.
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
+
+<br />
+
+---
+## Példakarakter megalkotása
+
+[A fejezet oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_12_peldakarakter_megalkotasa.md) üres. Megcsinálni.
 
 ---
