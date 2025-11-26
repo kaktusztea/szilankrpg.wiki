@@ -17,6 +17,40 @@ Pótolni: Követelmények, fokok beírása
 <br />
 
 ---
+## Sötétben - Harci helyzet  ÉS  a Sötét Státusz kapcsolata?
+
+Csekkolni.
+
+<br />
+
+---
+## 067_01_lovas_harc_szabalyok
+
+harcmodor bónuszok rész elavult:
+"Lovaglás/Léglovaglás képzettség"
+után mintha harcmodor képezettség lenne       - ez már nem aktuális
+
+<br />
+
+---
+## A "státusz" szót beírni
+
+... az adott státuszokhoz amikor linkelünk rájuk.
+
+<br />
+
+---
+## Dedup Tájtípus szövegek
+
+  - Alkímia
+  - Lexikum
+  - Lopakodás/rejtőzés
+  - Természetjárás
+  - Vajákosság
+
+<br />
+
+---
 ## Képzettségek átalakítása
 
 Összes meglevőre ÉS a template átalakítást is.
@@ -37,34 +71,11 @@ Túl sok Hatás, lassít.
 <br />
 
 ---
-## Sötétben - Harci helyzet  ÉS  a Sötét Státusz kapcsolata?
-
-Csekkolni.
-
-<br />
-
----
-## A "státusz" szót beírni
-
-... az adott státuszokhoz amikor linkelünk rájuk.
-
-<br />
-
----
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
 
 Példa: https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/lenylovas.md#alapeset
-
-<br />
-
----
-## 067_01_lovas_harc_szabalyok
-
-harcmodor bónuszok rész elavult:
-"Lovaglás/Léglovaglás képzettség"
-után mintha harcmodor képezettség lenne       - ez már nem aktuális
 
 <br />
 
@@ -90,17 +101,6 @@ vs.   Valós fegyverek értékei eltérnek
 Pl. Tőr
 - Ált: te/ve: +1/+1. (javítani!) - vagy a Kés legyen ez?
 - Táblázatban: +2/+2
-
-<br />
-
----
-## Dedup Tájtípus szövegek
-
-  - Alkímia
-  - Lexikum
-  - Lopakodás/rejtőzés
-  - Természetjárás
-  - Vajákosság
 
 <br />
 
@@ -150,8 +150,6 @@ Emberfeletti (21) 🎲
 - Teljes érzelmi és értelmi egybeolvadás a társállattal.
 - Saját érzékeid kiterjesztése az övével: repülés, éjjellátás, szaglás is.
 - Olyan kötelék létrehozása, amely egyszerre mágikus és lelki.
-
-
 
 <br />
 
