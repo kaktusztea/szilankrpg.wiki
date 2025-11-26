@@ -1,0 +1,9 @@
+files:
+  - README.md
+dirs:
+  - .
+
+replacementPatterns:
+  - pattern: "(?<![\\w.-])(?<url>(?:\\.\\./|[^\\s)]+?/)*[^\\s)]+?)\\.md(?![\\w.-])"
+    replacement: "${url}"
+

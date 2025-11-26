@@ -9,6 +9,10 @@ harcmodor bónuszok rész elavult:
 "Lovaglás/Léglovaglás képzettség"
 után mintha harcmodor képezettség lenne       - ez már nem aktuális
 
+#### Idomítatlan hátas
+
+Lovaglás/Léglovaglás képzettség + [Vadállat idomítása: (adott hátas)](fortelyok.szabad/vadallat_idomitasa.md) Normál kiterjesztéssel.
+
 <br />
 
 ---
