@@ -2,6 +2,5 @@ dirs:
   - .
 
 replacementPatterns:
-  - pattern: '\]\(([^:)()]+?)(?<!\.md)\)'
+  - pattern: '\]\(([^:)]+?)(?<!\.md)\)'
     replacement: ']($1.md)'
-
