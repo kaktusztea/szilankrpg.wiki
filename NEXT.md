@@ -3,20 +3,6 @@
 <br />
 
 ---
-## Fortélyok kiterjesztéslistája
-
-Újragenerálni a screenshotokat.
-
-<br />
-
----
-## Sötétben - Harci helyzet  ÉS  a Sötét Státusz kapcsolata?
-
-Csekkolni.
-
-<br />
-
----
 ## 067_01_lovas_harc_szabalyok
 
 harcmodor bónuszok rész elavult:
@@ -53,6 +39,13 @@ után mintha harcmodor képezettség lenne       - ez már nem aktuális
 - 9,12,15: "Mesterbónuszok" a Hatás "helyett".
 - Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető.
 - Mesterbónusz-nak új ikon.
+
+<br />
+
+---
+## Sötétben - Harci helyzet  ÉS  a Sötét Státusz kapcsolata?
+
+Csekkolni.
 
 <br />
 
