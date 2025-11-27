@@ -15,6 +15,10 @@ Ami paraméter lehet:
 
 <br />
 
+❗ A lentiek egy része már elavult. Pl Parancsnok fortély szétvált
+
+<br />
+
 ---
 ## Alakzat egyedi jellemzői
 
@@ -100,7 +104,7 @@ Csámpa
 ⚡Alakzatszint: `6 - 1 → 5.szint`
 - legalacsonyabb képzettség: `6`
 - `2` társ van `3` szint "távon" belül, tehát `-2` lenne a büntetés
-- viszont **Borz** `1.fokú` [Parancsnok](fortelyok.harci/parancsnok.md) fortélya ebből `1`-et hatástalanít, marad `-1`
+- viszont **Borz** `1.fokú` "Parancsnok" fortélya ebből `1`-et hatástalanít, marad `-1`
 
 ⚡Támadószint: `5`
 - Alakzatszint (`5`)

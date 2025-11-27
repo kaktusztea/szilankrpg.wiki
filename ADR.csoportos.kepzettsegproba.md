@@ -129,10 +129,10 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 __
 - [Taktika: Fejvadász strategis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_fejvadasz_strategis.md)
   - Lopakodás/rejtőzés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Lopakodós/Észlelős fejezetbe)
-- [Taktika: Lovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/vezeto_lovaskapitany.md)
+- [Taktika: Lovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_lovaskapitany.md)
   - Bónusz lovasrohamra
   - Lovaglás csoportos képzettségpróbróbáknál csökkenti a büntiket
-- [Taktika: Testőrsparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/vezeto_testorparancsnok.md)
+- [Taktika: Testőrsparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_testorparancsnok.md)
   - Észlelés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Észleléses fejezetbe)
 
 <br />
