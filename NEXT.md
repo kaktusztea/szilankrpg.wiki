@@ -44,11 +44,11 @@ Backlinks 082-re.
 ---
 ## Dedup Tájtípus szövegek
 
-  - Alkímia
-  - Lexikum
-  - Lopakodás/rejtőzés
-  - Természetjárás
-  - Vajákosság
+- Alkímia
+- Lexikum
+- Lopakodás/rejtőzés
+- Természetjárás
+- Vajákosság
 
 <br />
 
@@ -112,8 +112,8 @@ Pl. Tőr
 Idomítós, állat kontrolláló szituáció:
 
 Befolyásolás
-- + Háziállatok idomítása
-- + Vadállat idomítása
+- `+` Háziállatok idomítása
+- `+` Vadállat idomítása
 
 Próbák 🎲
 
