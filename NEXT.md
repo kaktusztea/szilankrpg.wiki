@@ -12,7 +12,7 @@ Ezekre is lehessen összetett próbát dobni természetesen. Egyértelműsítő 
 ---
 ## Szálfegyverek
 
-Külön lándzsa fegyverként a különböző heggyekkel.
+Külön lándzsa/pika fegyverként a különböző heggyekkel.
 
 Hegy táblázat megszűnik.
 Karakteralkotóba átvezetni.
