@@ -1,7 +1,7 @@
 ## Tervezésnapló: Csoportos képzettségpróba
 **2025-02-01**
 
-✅ Választott: MODELL-A  ([éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/037_01_csoportos_kepzettsegproba.md))
+✅ Választott: MODELL-A  ([éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_07_01_csoportos_kepzettsegproba.md))
 
 Ezekre kerestük a kérdéseket:
 - Hogyan dobjunk, ha egy karakter besegít egy másiknak?
@@ -127,12 +127,12 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 - Átnézni a fizikai képzettségeket, hogy milyen hasonló csoportos bünti csökkentő fortélyt lehet rájuk alkalmazni
 
 __
-- [Taktika: Fejvadászok vezetése](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_fejvadaszok_vezetese.md)
+- [Taktika: Fejvadász strategis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vezeto_fejvadasz_strategis.md)
   - Lopakodás/rejtőzés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Lopakodós/Észlelős fejezetbe)
-- [Taktika: Nehézlovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_nehezlovas.md)
+- [Taktika: Lovaskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/vezeto_lovaskapitany.md)
   - Bónusz lovasrohamra
   - Lovaglás csoportos képzettségpróbróbáknál csökkenti a büntiket
-- [Taktika: Testőrség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/taktika_testorseg.md)
+- [Taktika: Testőrsparancsnok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/vezeto_testorparancsnok.md)
   - Észlelés csoportos képzettségpróbróbáknál csökkenti a büntiket (beírni minden Észleléses fejezetbe)
 
 <br />
@@ -178,8 +178,6 @@ Minden társ `-1` büntetést ad a dobáshoz, amennyiben megfelel a lenti követ
 ⚡ Példa: legképzetlenebb személy `Képzettség-szint + Tulajdonság` értéke: `4`\
 Ilyenkor a `5, 6` és `7` értékkel bíró emberek beszámítanak fejenként `-1` büntetés pontnak. Legfeljebb `-3` büntetés pont érthető így el összesen, tehát a csoport `4-3 = 1` értékre dob `k10` kockával legrosszabb esetben.
 
-⭕TODO: [Koordinátor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/koordinator.md) fortély könnyítsen valahogy??
-
 <br />
 
 ---
@@ -214,10 +212,6 @@ Minden segítő `+1` bónuszt ad a dobáshoz, amennyiben megfelel a követelmén
 Ilyenkor a `8, 7` és `6` értékkel bíró emberek beszámítanak fejenként `+1` pontnak. Legfeljebb `+3` bónusz érthető így el összesen, tehát a csoport `9+3 = 12` értékre dob `k10` kockával optimális esetben.
 
 A fent említett `+3` limit növelhető a **Koordinátor** fortéllyal.
-
-#### 🔆 Koordinátor fortély
-
-A fenti limit határt a [Koordonátor](fortelyok.altalanos/koordinator.md) fortély segítségével emelhetjük.
 
 <br />
 

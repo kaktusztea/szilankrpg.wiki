@@ -9,7 +9,7 @@ Jó lenne megújítani, kalandosabbá, kiszámíthatatlanná, hangulatosabbá te
   - Ezt választottuk, mert nem akartunk a Mana Ponttal szenvedni
   - Jó, mert nem 1, max 2 varázslat ellövése, aztán a varázslónak annyi.
   - Mágia ellenállás átütésére nem kell minden Manát ellőni.
-  - Rossz, mert a "sorozatlövés" kiküszöbölése és a [mágikus fáradás](ADR.magikus.faradas.md)még nem megoldott.
+  - Rossz, mert a "sorozatlövés" kiküszöbölése és a [mágikus fáradás](ADR.magikus.faradas) még nem megoldott.
 - ❌MODELL-B
   - Ismert modell, megszokott környezet előnyei és hátrányai
 
@@ -25,7 +25,7 @@ A mágia tradíciók sima Primer képzettségek. A Szférák/Arkánumok is Prime
   - Komplexitása
   - Erőssége
 
-Mágikus akarat vs. Mágiaellenállás: [Átütés vs Aura](https://github.com/kaktusztea/szilankrpg/blob/master/md/094_aura_atutes_magiaellenallas.md)
+Mágikus akarat vs. Mágiaellenállás: [Átütés vs Aura](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_aura_magia_akarata_magiaellenallas.md)
 
 <br />
 

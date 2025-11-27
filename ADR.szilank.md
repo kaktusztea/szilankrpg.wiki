@@ -17,8 +17,7 @@ A fejezet kidolgozása 🟣 Freevo érdeme. Csak átfogalmazások, szerkesztés 
 
 ---
 ---
-
-### → [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/017_03_szilank.md)
+### → [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_06_szilank.md)
 
 ---
 ---

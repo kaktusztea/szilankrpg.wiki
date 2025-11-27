@@ -13,7 +13,7 @@ A fentieket a KM összegzi és osztályzatot ad rá: `[-5; +5]` intervallumban, 
 #### Ősi kultúrák ismerete
 
 - Kultúránként kell tanulni (összhang persze lehet, ha indokolt - pl. Dawa és Ryek esetén).
-- Magas szinten (`9. fok felett`) általában nem nélkülözheti sem az adott [Ősi nyelv ismeretét](osi_nyelv_ismerete.md), sem a saját kutatást. ⭕TODO⭕
+- Magas szinten (`9. fok felett`) általában nem nélkülözheti sem az adott [Ősi nyelv ismeretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md), sem a saját kutatást. ⭕TODO⭕
 - Néhány kivételtől eltekintve nem ártatlan dolog ilyet tanulni: kevés helyen, titkos tudásként oktatják.
 - Az ősi kutúrák ismerete - épp mert olyan keveset tudunk róluk - nem csak a történelem ismeretet foglalják magukban, hanem az egész kultúráét (már amennyi tudható erről), azaz nincs külön ősi kultúrák vallásismeret, építészettörténet, stb.
 - Ősi kultúrák: Cranta, Kyria, Dawa, Ryek, Démonikus Óbirodalom, Godon, Aquír (⭕észak és dél külön?⭕), Elf, Törpe, Amund, Dzsenn, ⭕Ork (?)⭕
@@ -24,10 +24,10 @@ A fentieket a KM összegzi és osztályzatot ad rá: `[-5; +5]` intervallumban, 
 
 Beszélt nyelvek, Harci/Klán nyelvek, Speciális nyelvek, például ide tartozik a Kendőnyelv ismerete is.
 
-- `3.szinttől`: ha van már [Írástudó](../fortelyok.altalanos/irastudo.md) fortélyod, akkor tudsz írni/olvasni is az adott nyelven.
+- `3.szinttől`: ha van már Írástudó fortélyod, akkor tudsz írni/olvasni is az adott nyelven.
 - `6. szint`: Anyanyelvi szint
 - `9. szint`: Udvari társalgási szint, szónoki nyelvhasználat szintje. Több dialektust ismer.
-- `12. szint`: tolmácsok, szinkrontolmácsok, műfordítók. Az [Műveltség](muveltseg.md) képzettség szintjétől függően minőségben az adott nyelvre képes verseket, balladákat is lefordítani.
+- `12. szint`: tolmácsok, szinkrontolmácsok, műfordítók. Az "Műveltség" képzettség szintjétől függően minőségben az adott nyelvre képes verseket, balladákat is lefordítani.
 
 ##### Speciális
 

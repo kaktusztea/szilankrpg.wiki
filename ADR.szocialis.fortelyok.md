@@ -36,4 +36,4 @@ A fentiekből kitűnik, hogy aki nem képes eljátszani egy ilyen helyzetet, az 
 
 Az alábbi Fortélyokat a játékos csak a KM engedélyével veheti fel, ÉS csak abban az esetben, amennyiben az a karakter előtörténetével és jellemrajzával egyezik.
 
-Szót érdemelnek még a politikai cselszövések, mint szociális vonatkozású tevékenységek. Ezek komplex szituációk, melyeket nem vonhatunk be a szabályrendszer alá, mégis egyes területein (pl. információk megszerzése) döntenünk kell. Az ilyen helyzetek kezeléséhez lásd a [Ismerem ezt a nevet? Mit tudhatok róla?](szituaciok/ismerem_mit_tudhatok_rola.md) szituáció oldalát!
+Szót érdemelnek még a politikai cselszövések, mint szociális vonatkozású tevékenységek. Ezek komplex szituációk, melyeket nem vonhatunk be a szabályrendszer alá, mégis egyes területein (pl. információk megszerzése) döntenünk kell. Az ilyen helyzetek kezeléséhez lásd a [Ismerem ezt a nevet? Mit tudhatok róla?](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/ismerem_mit_tudhatok_rola.md) szituáció oldalát!

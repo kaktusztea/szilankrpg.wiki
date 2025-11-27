@@ -167,22 +167,22 @@ Igazi potenciálját a kiterjesztését megvalósító **Tudományos Fortélyokk
 **Domináns Tulajdonságok**: Emlékezet, Intelligencia
 
 ##### Erős Követelmény
-- [Írástudó](../fortelyok.altalanos/irastudo.md) fortély
+- Írástudó fortély
 
 ##### Normál követelmény
-- [Kultúrkör](../hatterek.kiemelt/kulturkor.md) - Az adott, kapcsolódó **Kultúrkör** ismerete sokszor (nem mindig) szükséges, hiánya esetén jár a standard levonás.
+- Kultúrkör - Az adott, kapcsolódó **Kultúrkör** ismerete sokszor (nem mindig) szükséges, hiánya esetén jár a standard levonás.
 
 ##### Erős kiterjesztés
-- [Élettan](../fortelyok.altalanos/elettan.md): ⭕
-- [Történelemismeret](../fortelyok.altalanos/tortenelemismeret.md): ⭕
-- [Belső síkok lényeinek ismerete](../fortelyok.misztikus/belso_sikok_lenyeinek_ismerete.md) 🔁 ⭕
-- [Külső síkok lényeinek ismerete](../fortelyok.misztikus/kulso_sikok_lenyeinek_ismerete.md) 🔁 ⭕
+- Élettan
+- Történelemismeret
+- Belső síkok lényeinek ismerete
+- Külső síkok lényeinek ismerete
 
 ##### Normál kiterjesztés
-- [Heraldika](../hatterek.szabad/heraldika.md) ⭕
-- [Jogismeret](../hatterek.szabad/jogismeret.md) ⭕
-- [Stratégia](../hatterek.szabad/strategia.md): "Kevesen tudják, hogy a legutóbbi Zászlóháború döntő csatájában a párás idő okozta a t0roni S0gron papok összhangjainak elvesztését, amely Antoh szolgáinak irányába billentette a mérleget."
-- [Helyismeret](../hatterek.kiemelt/helyismeret.md): csak ha konkrétan helyi témával kapcsolatos ismeretről van szó, akkor szükséges. Ne legyünk túl szigorúak.
+- Heraldika
+- Jogismeret
+- Stratégia: "Kevesen tudják, hogy a legutóbbi Zászlóháború döntő csatájában a párás idő okozta a t0roni S0gron papok összhangjainak elvesztését, amely Antoh szolgáinak irányába billentette a mérleget."
+- Helyismeret: csak ha konkrétan helyi témával kapcsolatos ismeretről van szó, akkor szükséges. Ne legyünk túl szigorúak.
 
 <br />
 

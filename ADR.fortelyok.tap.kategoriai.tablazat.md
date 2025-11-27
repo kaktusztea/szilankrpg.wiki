@@ -27,8 +27,7 @@ Táp 1-4: normál fortélyok 1-4. fokai
 <br />
 
 | Érzék fortélyok                                                                                                                         | Maxfok | `Táp 0` | `Táp 1` | `Táp 2` | `Táp 3` | `Táp 4` |
-| :-------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| [Barlangi tájékozódás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/barlangi_tajekozodas.md)               |  `1`   |         |  `1f`   |         |         |         |
+|:--------------------------------------------------------------------------------------------------------------------------------------- |:------:|:-------:|:-------:|:-------:|:-------:|:-------:|
 | [Fejlett hallás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/fejlett_hallas.md)                           |  `1`   |         |         |  `1f`   |         |         |
 | [Fejlett látás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/fejlett_latas.md)                             |  `1`   |         |         |  `1f`   |         |         |
 | [Fejlett szaglás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/fejlett_szaglas.md)                         |  `1`   |         |         |  `1f`   |         |         |

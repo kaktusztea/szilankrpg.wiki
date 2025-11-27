@@ -32,8 +32,8 @@ Játékos központú, DE a játékosnak a karakter értékeinek megfelelően kel
 - A rendszer célja, hogy **szabadságot** adjon és eszközöket arra, hogy a szabadságot a játékos egységes keretek között gyakorolhassa.
 - Csapda megtalálás, hatástalanítás
   - itt is vegyes az én módszerem.
-  - először [passzív Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_erzekeles_eszleles.md#passz%C3%ADv-%C3%A9szlel%C3%A9s) ha nem szól
-  - ha szól, akkor [aktív Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_erzekeles_eszleles.md#akt%C3%ADv-%C3%A9szlel%C3%A9s) (+Keresés)
+  - először [passzív Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/erzekeles_eszleles_aktiv_passziv.md#passz%C3%ADv-%C3%A9szlel%C3%A9s) ha nem szól
+  - ha szól, akkor [aktív Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/erzekeles_eszleles_aktiv_passziv.md#akt%C3%ADv-%C3%A9szlel%C3%A9s) (+Keresés)
   - hogy utána mit csinál, az tök szabad: akár mászhat is a falon, vagy a plafonon, ugorhat, vizet locsol (mint az Old példában) VAGY hatástalanítja. NEM muszáj hatástalanítani, ez nem egy videójáték.
 - A Harcrendszer sem mondható el, hogy "40% tudás, 60% szerencse", mert nem 1 támadásra kell nézni, hanem mint folyamat.
   - több támadás egy körben: magasabb szinten több van - így a VÉ csökkentés erősebb

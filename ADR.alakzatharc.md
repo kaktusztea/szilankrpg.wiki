@@ -20,17 +20,16 @@ Ami paraméter lehet:
 
 ⚜️ **Támadófok**
 - `MIN(`Támadó-alakzat` fortély)`
-- Legalacsonyabb [Támadó-alakzat](fortelyok.harci/alakzat_tamado.md) fortély foka (csapattagok között)
+- Legalacsonyabb Támadó-alakzat fortély foka (csapattagok között)
 - Bónusz `+2 / fok`
 
 ⚜️ **Védekezőfok**
 - `MIN(Védekező-alakzat fortély)`
-- Legalacsonyabb [Védekező-alakzat](fortelyok.harci/alakzat_vedekezo.md) fortély foka (csapattagok között)
+- Legalacsonyabb Védekező-alakzat fortély foka (csapattagok között)
 - Bónusz `+2 / fok`
 
 ⚜️ **Alakzatszint**
-- [Csoportos fizikai próbatétel](037_kepzettsegproba_kooperacio.md#%EF%B8%8F-1-csoportos-fizikai-pr%C3%B3bat%C3%A9tel) szerint a csapat [Alakzatharc](kepzettsegek.primer.harci/alakzatharc.md) képzettség átlag szintje
-- [Parancsnok](fortelyok.harci/parancsnok.md) fortély enyhít a csoportos büntetéseken
+- Csoportos fizikai próbatétel szerint a csapat Alakzatharc képzettség átlag szintje
 
 ### ⚜️Támadószint
 
@@ -51,15 +50,15 @@ Alakzatszint + Védekezőfok bónusz
 ### TÉ SUMMA
 
 - Alakzat tagjainak fegyveres `TÉ` átlaga
-- `TÉ bónusz`: **Támadószint** mint egy extra [harcmodorból adódó érték](062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
+- `TÉ bónusz`: **Támadószint** mint egy extra harcmodorból adódó érték
 
 ### VÉ SUMMA
 
 - Alakzat tagjainak fegyveres `VÉ` átlaga 
-- `VÉ bónusz`:  **Védekezőszint** mint egy extra [harcmodorból adódó érték](062_02_harcmodor_kepzettsegek_es_bonuszaik.md)
+- `VÉ bónusz`:  **Védekezőszint** mint egy extra harcmodorból adódó érték
 - Személyek száma utáni `VÉ` bónusz (`+3 VÉ / fő;  max +30 VÉ`) ⭕TODO⭕: Legyen?
 
-🔆 **Megjegyzés**: [Lovaglás bónuszai](067_01_lovas_harc_szabalyok.md#lovasl%C3%A9glovas-harc%C3%A9rt%C3%A9kek-kisz%C3%A1m%C3%ADt%C3%A1sa) is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
+🔆 **Megjegyzés**: Lovaglás bónuszai is beszámítanak az alapértékekbe, ha hátasokon harcol az alakzat
 
 <br />
 
@@ -116,7 +115,7 @@ Csámpa
 ---
 ### 🔆**Alakzat TÉ értéke**
 - Alakzat tagjainak fegyveres `TÉ` átlaga 
-- `TÉ bónusz: +6`  - **Támadószint** (`5`) mint egy extra [harcmodorból adódó érték](062_02_harcmodor_kepzettsegek_es_bonuszaik.md) után ennyi bónusz jár
+- `TÉ bónusz: +6`  - **Támadószint** (`5`) mint egy extra harcmodorból adódó érték után ennyi bónusz jár
 
 ### 🔆**Alakzat VÉ értéke**
 - Alakzat tagjainak fegyveres `VÉ` átlaga 
@@ -133,7 +132,7 @@ Csámpa
  Max 30 (3 x 10)
 ```
 
-A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván felmerül, hogy egy képzett harcosoknál ez többet kéne adjon, **viszont** ezt az [Alakzatharc](kepzettsegek.primer.harci/alakzatharc.md) képzettség-szintből [adódó bónuszokkal](062_02_harcmodor_kepzettsegek_es_bonuszaik.md) szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
+A személyek száma is növeli az alakzat harcértékét. Egyszerűbb, ha ez fix érték, bár nyilván felmerül, hogy egy képzett harcosoknál ez többet kéne adjon, **viszont** ezt az **Alakzatharc** képzettség-szintből [adódó bónuszokkal](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_02_harcmodor_kepzettsegek_es_bonuszaik.md) szimuláljuk. Belátható, hogy egy szuper harcos nem ad hozzá túl sokat az alakzathoz, ha képzetlen az alakzatharcban.
 
 Miért csak `VÉ` bónuszt ad?\
 Mert a támadás bónuszok az **Alakzatharc képzettség-szintből** jönnek.\
@@ -157,7 +156,7 @@ Mindig az alakzat nyeri a kezdeményzést a személyekkel szemben.
 
 Egy alakzat nem úgy fárad, mint egy egyedül harcoló lény, sokkal nehezebb "kifulladásra" játszani.
 
-Tipp: ezen hatás ellen használható esetlegesen a [Plusz támadás taktika](065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika).
+Tipp: ezen hatás ellen használható esetlegesen a **Plusz támadás taktika**.
 
 <br />
 

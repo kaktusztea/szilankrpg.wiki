@@ -25,7 +25,7 @@ Jellemzők:
 <br />
 
 ---
-## ⚜️ [Harci helyzetek](ADR.harci.helyzetek.md) (ezek is státuszok)
+## ⚜️ [Harci helyzetek](ADR.harci.helyzetek) (ezek is státuszok)
 
 Minden Harci helyzet egy speciális Státusz, de "térbeli relációkat" szimulál, ezért nem hívjuk Státusznak.
 A Státusz ezzel szemben egy ideiglenes, vagy tartós hatás, a "kigyógyulós" fajta.

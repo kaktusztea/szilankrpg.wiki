@@ -6,7 +6,7 @@ Hogyan modellezzük, hogy ha extra sebzést akar a karakter bevinni úgy, hogy �
 ---
 ## Megoldási modellek
 
-- ✅MODELL-A: [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) ad bónuszt [Területre/Pontra Támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_altalanos_manoverek.md#ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s) manőver használata során
+- ✅MODELL-A: [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) ad bónuszt [Területre/Pontra Támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s) manőver használata során
   - Ezt választottuk, mert 
   - Megjegyzés: már van [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md) fortély, amit lehet használni  `TÉ → SP` átváltásra
 - ❌MODELL-B: Harci taktika legyen: Sebző Taktika, `+1 SP → -3 TÉ`
@@ -18,7 +18,7 @@ Hogyan modellezzük, hogy ha extra sebzést akar a karakter bevinni úgy, hogy �
 
 ### ⚜️`MODELL-A`: Harci anatómia ad bónuszt
 
-Ha van [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély, az ad bónuszt sikeres [Területre/Pontra Támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_altalanos_manoverek.md#ter%C3%BCletrepontra-t%C3%A1mad%C3%A1s) Manőver, vagy [Orvtámadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_harci_taktikak.md#orvt%C3%A1mad%C3%A1s) esetén `SP:+2` (csak vértmentes ponton).
+Ha van [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély, az ad bónuszt sikeres [Területre/Pontra Támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s) Manőver, vagy [Orvtámadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#orvt%C3%A1mad%C3%A1s) esetén `SP:+2` (csak vértmentes ponton).
 
 `SP:+2 / fok`
 
