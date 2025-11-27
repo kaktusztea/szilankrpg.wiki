@@ -3,13 +3,6 @@
 <br />
 
 ---
-## elugrani_lovaskocsi_elol
-
-Ez Akrobatika próba inkább, mint a Kitérés lövés elől.
-
-<br />
-
----
 ## A "státusz" szót beírni
 
 ... az adott státuszokhoz amikor linkelünk rájuk.
