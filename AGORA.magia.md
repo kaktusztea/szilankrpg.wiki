@@ -4,7 +4,7 @@
 
 Leírni nagy vonalakban, hogy milyen mégikus világképet társítunk az egyes mágikus tradíciókhoz.
 
-[Bővebben itt](STUDY.magia.tradiciok.jellemzoi.md)
+[Bővebben itt](STUDY.magia.tradiciok.jellemzoi)
 
 <br />
 
@@ -22,7 +22,7 @@ Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növ
 ---
 ## [ADR: Harckeret](ADR.harckeret)
 
-[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_08_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
+[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_06_harc_es_varazskeret_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
 
 <br />
 
@@ -44,7 +44,7 @@ Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafej
 
 
 ---
-## [Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/096_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/050_tradiciok.md)
+## [Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/050_tradiciok.md)
 
 Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 
@@ -83,7 +83,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 <br />
 
 ---
-## ⚜️ [Varázskeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_07_tamadasok_szama_varazslaskor.md)
+## ⚜️ [Varázskeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_05_tamadasok_szama_varazslaskor.md)
 
 ### 🔆 1. megbeszélés
 

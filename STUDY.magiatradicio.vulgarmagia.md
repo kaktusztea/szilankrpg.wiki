@@ -7,8 +7,7 @@ Legyenek jó-boszorkányok, javasasszonyok is.
 ---
 ## Varázslatok
 
-[Életerő átadás](RAW.varazslatok#3-%C3%A9leter%C5%91-%C3%A1tad%C3%A1s)
-
+xyz
 
 ---
 ## Hatalom itala

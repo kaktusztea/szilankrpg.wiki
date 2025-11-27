@@ -3,8 +3,8 @@
 [Ősi nyelv ismerete képzettség - éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
 
 🟢Bálint:
-- Eléggé összefolyik most a "Tradíció - ősi faj" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_dzsenn_tradicio.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
-- [Elemi sík nyelve fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/elemi_sik_nyelve.md) vs Ősi nyelv ismerete??
+- Eléggé összefolyik most a "Dzsenn misztérium" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
+- Ősi nyelv ismerete?? vagy csináljunk (újra) Elemi sík nyelve fortélyt?
 - Lingua Domini: Mágia Szférához tartozó ősi nyelv
 
 🟡Márk:

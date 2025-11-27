@@ -12,7 +12,7 @@ Varázsolni oda lehet, amit Aurával érint, vagy szükség esetén lefed a mág
 
 1. értelmes lény, mágikus tárgy, vagy szellemmel megszállt tárgy: rájuk közvetlen Auraérintéssel lehet hatni, amennyiben a célpontnak van Aurája. A "rész-egész" elve miatt csak az egész lényre, egyes testrészeire külön nem lehet varázsolni. A lény által viselt ruhákat,felszerelést védi a személyes Aura. Ha a lény fizikai átlakítása a cél ÉS a lény nagyobb egy embernél, akkor a varázslat **Erősségét** kell emelni a [Célpont méret táblázatban](#c%C3%A9lpont-m%C3%A9rete-embernagys%C3%A1g) megadott értékkel.
 
-2. emberméretnél kisebb, nem-mágikus alkotott tárgy: elég Aurával érinteni. Az alkotott tárgyakat védi saját Ideájuk. Egy nagyobb tárgyra, annak Ideája és a [rész-egész](#r%C3%A9sz-eg%C3%A9sz) elve miatt nem lehet részleteiben varázsolni.
+2. emberméretnél kisebb, nem-mágikus alkotott tárgy: elég Aurával érinteni. Az alkotott tárgyakat védi saját Ideájuk. Egy nagyobb tárgyra, annak Ideája és a [rész-egész](#r%C3%A9sz-eg%C3%A9sz-fogalma) elve miatt nem lehet részleteiben varázsolni.
 
 3. emberméretnél nagyobb, nem-mágikus alkotott tárgy: körbe kell vennie a varázsló Aurájával (zónában kiterjesztett Aura). Az alkotott tárgyakat védi saját Ideájuk. A varázslat **Erősségét** kell emelni a [Célpont méret táblázatban](#c%C3%A9lpont-m%C3%A9rete-embernagys%C3%A1g) megadott értékkel.
 

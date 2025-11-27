@@ -7,7 +7,7 @@
 
 🚧work🚧
 
-→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/018_04_magiaellenallas.md)
+→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/152_meregellenallas.md)
 
 Beírni, ha kész.
 

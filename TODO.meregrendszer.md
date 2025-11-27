@@ -16,7 +16,6 @@ A lenti anyagok feldolgozása, elolvasása. Ihletet meríteni.
 
 - MAGUS Kalandozók Méregkeverés Kalkulátor
   - [Github repo](https://github.com/nekdolan/meregkeveres)
-  - [Online Kalkulátor](https://kalandozok.hu/meregkevero/)
 - Magyar Gergely méregkeverés írásai
   - [Kétfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/m%C3%A9regkever%C3%A9s-k%C3%A9tfok%C3%BA-r720/)
   - [Ötfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/az-ynevi-m%C3%A9regkever%C3%A9s-r714/)
@@ -31,8 +30,8 @@ A lenti anyagok feldolgozása, elolvasása. Ihletet meríteni.
 Az alábbiak legyenek követelmények? Hogy vonjuk be őket esetleg a méreg keverésébe?
 
 Méreganyagok kivonása
-- növényből/állatból: [Vajákosság](../kepzettsegek.szekunder/vajakossag.md) képzettség szükséges.
-- ásványokból: [Alkímia](../kepzettsegek.szekunder/alkimia.md) képzettség szükséges.
+- növényből/állatból: [Vajákosság](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/vajakossag.md) képzettség szükséges.
+- ásványokból: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md) képzettség szükséges.
 
 Emiatt: 
 

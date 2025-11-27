@@ -12,7 +12,7 @@
 ## Hosszútávú terv
 
 - `1.` Bálint: Szöveggondozás: átolvasni a kész fejezeteket
-- `2.` Bálint: "[Nyesegetés](NEXT#nyeseget%C3%A9s)": túlbonyolított részek összegyűjtése
+- `2.` Bálint: "[Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s)": túlbonyolított részek összegyűjtése
 - `3.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 - `4.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
 - `5.` **AGÓRA**: [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
@@ -218,7 +218,7 @@
 [/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
 - [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
 - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
-- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/Study_Sebzes_es_VE_csokk_lepesszama.odt?raw=true)
+- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt?raw=true)
 - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
 
 

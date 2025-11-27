@@ -15,7 +15,7 @@ Be kéne sorolni őket.
 - Szabadmágia
 - Ráolvasás
 - Átkok
-- [Idézések](https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.saman/idezesek.md)
+- [Idézések](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/idezes_belso_sikok.md)
 - Maszkmágia
 - Természeti mágia
 - Bábúmágia

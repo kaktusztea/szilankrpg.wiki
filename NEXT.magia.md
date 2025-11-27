@@ -57,7 +57,7 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 <br />
 
 ---
-## [ADR: mágikus módszerek](ADR.magikus.modszerek)
+## [ADR: varázslás módszerek](ADR.varazslas.modszerek)
 
 Kidolgozni őket, kapcsolatukat az arkánumokkal
 
@@ -71,7 +71,7 @@ Filenév számozásuk szakadozott.
 <br />
 
 ---
-## [Mágikus célzás](ADR.magikus.celzas.md)
+## [Mágikus célzás](ADR.magikus.celzas)
 
 Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 
@@ -97,7 +97,7 @@ Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Móds
 ---
 ## Tradíciók egyedi jellemzői
 
-[link](STUDY.magia.tradiciok.jellemzoi.md)
+[link](STUDY.magia.tradiciok.jellemzoi)
 
 <br />
 
@@ -164,7 +164,7 @@ A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksi
 <br />
 
 ---
-## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.arkanumok/elemi_magia.md) adaptálása Varázskerethez
+## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md) adaptálása Varázskerethez
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
 
@@ -212,14 +212,14 @@ Első: Magasmágia - anyagmágia
 - Grimoire: Ideamágia, Természetes Anyagok mágiája
 - Ars Magícát is átolvasni hozzá
 - Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
-  - szétbontani, az új [szféra/iskola](STUDY.magia.szferak.iskolak) struktúrába illeszteni.
+  - szétbontani, az új [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md) struktúrába illeszteni.
 
 <br />
 
 ---
 ## Defensis meditáció (CX)
 
-- Az új mágia [szféra/iskola](STUDY.magia.szferak.iskolak) struktúrába?
+- Az új mágia [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md) struktúrába?
 - Lehet, hogy ezeket mágikus fortélyba tenném ki.
 
 Formulák

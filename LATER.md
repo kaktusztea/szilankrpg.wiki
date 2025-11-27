@@ -46,7 +46,7 @@ Belekezdeni.
 ---
 ## nem encode-olt anchor linkek (in-document)
 
-- python script: [ekezet_encode.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/ekezet_encode.py)
+- python script: [ekezet_encode.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/encode/ekezet_encode.py)
 - regexp még nem jó
 ```
 grep -RE '(\#[a-z].+á[a-z].+\))'         á/é/ö/ü/ó/ő/ú/ű

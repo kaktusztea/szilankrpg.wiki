@@ -23,7 +23,7 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 - misztikus elemekben a nagyon erős hangulati és szituáció-függés, kiszámíthatatlanság. A mágia NEM alternatív fizika. Ugyanaz a varázslat máshogy viselkedhet, vagy könnyebb/nehezebb a körülmények/együttállások/alkalmazó személyétől/hatalmától függően.
 - mágiában kisebb/nagyobb mellékhatások, különösen nagy hatalmú varázslatok esetében
 - papi mágiában igencsak számít az adott isten aktuális "befolyása" a világon, a papok hatalom tekintetében nem tekinthetőek egyenlőnek
-- egyes varázslatok fizikailag is kimerítőek lehetnek, [mágikus fáradás](ADR.magikus.faradas.md)
+- egyes varázslatok fizikailag is kimerítőek lehetnek, [mágikus fáradás](ADR.magikus.faradas)
 
 
 ---
@@ -56,7 +56,7 @@ Amit ki kell dolgozni minden képzettségnél:
 ---
 ## Fortélyok létrehozásához, leírásához
 
-- Nincs szükség +500db máshonnan átemelt fortélyra. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Leíró Háttér](https://github.com/kaktusztea/szilankrpg/blob/master/md/024_leiro_hatterek.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma Háttérként](https://github.com/kaktusztea/szilankrpg/blob/master/md/025_karma_hatterek.md). Tehát nem kell, hogy sok Fortély legyen.
+- Nincs szükség +500db máshonnan átemelt fortélyra. A legtöbb ilyen hülye „fortély” (pl. Jó iszákos (bírja az italt)) egyszerűen beírható az előtörténetbe - akár ingyenes [Leíró Háttér](https://github.com/kaktusztea/szilankrpg/blob/master/md/022_leiro_hatterek.md) felvéve -, esetleg a KM adhatja ugyancsak ingyenes [Karma Háttérként](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md). Tehát nem kell, hogy sok Fortély legyen.
 - Nem csak reformálás szempontjából kell végigmenni a fortélyokon, hanem az „Én felvenném -e”, illetve az „Egy NJK-nak a KM felvenné -e” típusú gondolatmenetet. Ami felesleges, vagy életképtelen, azt szüntessük meg.
 - Kellenének sablon követelmény kategóriák (pl. 6.szint v.melyik képzettségben, stb), hogy ne hasra ütés szerűek legyenek a követelmények. Egységes rendszert használni a fortélyok Követelményeinél.
 - A Fortélyok nem kerülnek sok KP-ba (15KP/fok), de soknak van követelménye.
