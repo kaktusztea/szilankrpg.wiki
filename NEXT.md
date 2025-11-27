@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Kiterjesztett képzettségre
-
-Ezekre is lehessen összetett próbát dobni természetesen. Egyértelműsítő beírás.
-
-<br />
-
----
 ## Szálfegyverek
 
 Külön lándzsa/pika fegyverként a különböző hegyekkel.

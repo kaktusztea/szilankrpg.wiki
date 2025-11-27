@@ -1,7 +1,7 @@
 ## Tervezésnapló: Csoportos képzettségpróba
 **2025-02-01**
 
-✅ Választott: MODELL-A  ([éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_07_01_csoportos_kepzettsegproba.md))
+✅ Választott: MODELL-A  ([éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_02_csoportos_kepzettsegproba.md))
 
 Ezekre kerestük a kérdéseket:
 - Hogyan dobjunk, ha egy karakter besegít egy másiknak?
