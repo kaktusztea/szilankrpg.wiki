@@ -37,6 +37,8 @@ Lovaglás/Léglovaglás képzettség + [Vadállat idomítása: (adott hátas)](h
 
 ... az adott státuszokhoz amikor linkelünk rájuk.
 
+Backlinks 082-re.
+
 <br />
 
 ---
