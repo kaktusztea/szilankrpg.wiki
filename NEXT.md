@@ -12,7 +12,10 @@ Ezekre is lehessen összetett próbát dobni természetesen. Egyértelműsítő 
 ---
 ## Szálfegyverek
 
-Külön fegyverként a szálfegyverek kölönböző heggyel.
+Külön lándzsa fegyverként a különböző heggyekkel.
+
+Hegy táblázat megszűnik.
+Karakteralkotóba átvezetni.
 
 <br />
 
