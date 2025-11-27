@@ -3,6 +3,20 @@
 <br />
 
 ---
+## Kiterjesztett képzettségre
+
+Ezekre is lehessen összetett próbát dobni természetesen. Egyértelműsítő beírás.
+
+<br />
+
+---
+## Szálfegyverek
+
+Külön fegyverként a szálfegyverek kölönböző heggyel.
+
+<br />
+
+---
 ## 067_01_lovas_harc_szabalyok
 
 harcmodor bónuszok rész elavult:
@@ -11,7 +25,7 @@ után mintha harcmodor képezettség lenne       - ez már nem aktuális
 
 #### Idomítatlan hátas
 
-Lovaglás/Léglovaglás képzettség + [Vadállat idomítása: (adott hátas)](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/vadallat_idomitasa.md) Normál kiterjesztéssel.
+Lovaglás/Léglovaglás képzettség + [Vadállat idomítása: (adott hátas)](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/vadallat_idomitasax.md) Normál kiterjesztéssel.
 
 <br />
 
