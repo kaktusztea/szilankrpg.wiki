@@ -2,5 +2,6 @@ dirs:
   - .
 
 replacementPatterns:
-  - pattern: '\]\(([^:)()]+?)(?<!\.md)\)'
-    replacement: ']($1.md)'
+  - pattern: '^([A-Za-z0-9._-]+)$'
+    replacement: '$1.md'
+
