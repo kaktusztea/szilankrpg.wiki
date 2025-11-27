@@ -3,25 +3,9 @@
 <br />
 
 ---
-## Szálfegyverek
+## elugrani_lovaskocsi_elol
 
-Külön lándzsa/pika fegyverként a különböző hegyekkel.
-
-Hegy táblázat megszűnik.
-Karakteralkotóba átvezetni.
-
-<br />
-
----
-## 067_01_lovas_harc_szabalyok
-
-harcmodor bónuszok rész elavult:
-"Lovaglás/Léglovaglás képzettség"
-után mintha harcmodor képezettség lenne       - ez már nem aktuális
-
-#### Idomítatlan hátas
-
-Lovaglás/Léglovaglás képzettség + [Vadállat idomítása: (adott hátas)](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/vadallat_idomitasa.md) Normál kiterjesztéssel.
+Ez Akrobatika próba inkább, mint a Kitérés lövés elől.
 
 <br />
 
