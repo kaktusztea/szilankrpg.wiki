@@ -14,19 +14,6 @@
 <br />
 
 ---
-## Képzettségek átalakítása
-
-Összes meglevőre ÉS a template átalakítást is.
-
-- "Biztos tudás, követelmények": átnevezni: "Szintek, követelmények"
-- Csak a kiemelt szintek maradnak a képzettségeknél a szint és követelmény leírásánál. Alatta (1-8 szint) megszűntetünk minden leírást és követelményt.
-- 9,12,15: "Mesterbónuszok" a Hatás "helyett".
-- Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető.
-- Mesterbónusz-nak új ikon.
-
-<br />
-
----
 ## Sötétben - Harci helyzet  ÉS  a Sötét Státusz kapcsolata?
 
 Csekkolni.
@@ -113,6 +100,19 @@ Emberfeletti (21) 🎲
 - Teljes érzelmi és értelmi egybeolvadás a társállattal.
 - Saját érzékeid kiterjesztése az övével: repülés, éjjellátás, szaglás is.
 - Olyan kötelék létrehozása, amely egyszerre mágikus és lelki.
+
+<br />
+
+---
+## Képzettségek átalakítása
+
+Összes meglevőre ÉS a template átalakítást is.
+
+- "Biztos tudás, követelmények": átnevezni: "Szintek, követelmények"
+- Csak a kiemelt szintek maradnak a képzettségeknél a szint és követelmény leírásánál. Alatta (1-8 szint) megszűntetünk minden leírást és követelményt.
+- 9,12,15: "Mesterbónuszok" a Hatás "helyett".
+- Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető.
+- Mesterbónusz-nak új ikon.
 
 <br />
 
