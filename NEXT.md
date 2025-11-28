@@ -3,15 +3,6 @@
 <br />
 
 ---
-## A "státusz" szót beírni
-
-... az adott státuszokhoz amikor linkelünk rájuk.
-
-Backlinks 082-re.
-
-<br />
-
----
 ## Dedup Tájtípus szövegek
 
 - Alkímia
