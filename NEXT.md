@@ -7,8 +7,6 @@
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
 
-Példa: https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/lenylovas.md#alapeset
-
 <br />
 
 ---
