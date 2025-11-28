@@ -12,13 +12,6 @@ Példa: https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad
 <br />
 
 ---
-## Áttenni a Lovaglás, Léglovaglás képzettség leírásába
-
-A [Lénylovas](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/lenylovas.md#alapeset) fortély "'Alapeset" részét.
-
-<br />
-
----
 ## Fegyverek általános harcértékei
 
 vs.   Valós fegyverek értékei eltérnek
