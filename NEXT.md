@@ -7,6 +7,10 @@
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
 
+```
+git grep -i "alapeset" md/fortelyok.*
+```
+
 <br />
 
 ---
