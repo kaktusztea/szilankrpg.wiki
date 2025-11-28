@@ -18,6 +18,8 @@
 
 Csekkolni.
 
+Csak harci státusz legyen. Sima Sötétben státusz felesleges.
+
 <br />
 
 ---
