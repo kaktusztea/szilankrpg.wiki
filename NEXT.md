@@ -3,17 +3,6 @@
 <br />
 
 ---
-## Dedup Tájtípus szövegek
-
-- Alkímia
-- Lexikum
-- Lopakodás/rejtőzés
-- Természetjárás
-- Vajákosság
-
-<br />
-
----
 ## Sötétben - Harci helyzet  ÉS  a Sötét Státusz kapcsolata?
 
 Csekkolni.
