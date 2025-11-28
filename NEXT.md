@@ -3,22 +3,6 @@
 <br />
 
 ---
-## Sötétben - Harci helyzet  ÉS  a Sötét Státusz kapcsolata?
-
-Csekkolni.
-
-Csak harci státusz legyen. Sima Sötétben státusz felesleges.
-
-<br />
-
----
-## Meglepetés harci helyzetet egyszerűsíteni?
-
-Túl sok Hatás, lassít.
-
-<br />
-
----
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
