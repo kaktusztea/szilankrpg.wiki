@@ -3,6 +3,13 @@
 <br />
 
 ---
+## [harci_helyzetek.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_00_harci_helyzetek.md)
+
+ne az aloldalakra legyen link hanem az egyes harci helyzetekre
+
+<br />
+
+---
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
