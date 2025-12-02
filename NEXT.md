@@ -18,9 +18,12 @@ git grep -i "alapeset" md/fortelyok.*
 
 vs.   Valós fegyverek értékei eltérnek
 
+```
 Pl. Tőr
-- Ált: te/ve: +1/+1. (javítani!) - vagy a Kés legyen ez?
+- TÉ/VÉ: +1/+1
+  - javítani VAGY a Kés legyen ez?
 - Táblázatban: +2/+2
+```
 
 <br />
 
