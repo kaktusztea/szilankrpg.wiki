@@ -94,6 +94,7 @@ Emberfeletti (21) 🎲
 
 Next: **065_01_01_belharci_szituacio.md**
 
+- Túlírt! "Ha a képzett harcosnak..."
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
 - Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
