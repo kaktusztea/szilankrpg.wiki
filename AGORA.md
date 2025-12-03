@@ -22,6 +22,31 @@ Kérdés: Azt is kiterjeszti, vagy elég az alap??
 
 <br />
 
+
+---
+## Nyílpuska újratöltés ideje; harc nyílpuskával
+
+`1.` Tisztázni a tám/kört
+
+Most van extra magas Sebesség értéke a lőfegyvereknek: lásd [Lövész lőfegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lofegyverek.md#l%C3%B6v%C3%A9sz-l%C5%91fegyverek)
+
+Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a 
+
+`2.` [Gyors újratöltés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_ujratoltes.md): itt ellentmondásos a bónusz leírása, mert azt írja, hogy
+- Alapeset: "Kézi- vagy Könnyű nyílpuskával körönként maximum egyszer lehet támadni."
+- `1.fok`
+  - Kézi- vagy Könnyű nyílpuskád **Sebesség** értéket kap, melynek nagysága `8`.
+  - Így lehetséges lesz nyílpuskával egy körben többször is támadni, de legfeljebb `3x`.
+
+`3.` Alábbi Harci szituáció tisztázása
+- lövök egyet a nyílpuskával
+- eldobom, kardot rántok és harcolok
+- ilyenkor ez hogy menjen? (támadások száma, támadási sorrend)
+
+Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen nyílpuskával.
+
+<br />
+
 ---
 ## [Képzettség review](TODO.kepzettsegek)
 
