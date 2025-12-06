@@ -15,17 +15,18 @@
 - `2.` Bálint: "[Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s)": túlbonyolított részek összegyűjtése
 - `3.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 - `4.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
-- `5.` **AGÓRA**: [Fortélyok táp-kategóriái - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+- `5.` **AGÓRA**: [Fortélyok Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) - Harci fortélyok vannak már csak hátra
 - `6.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
-- `7.` **AGÓRA**: [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
-- `8.` **AGÓRA**: [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan) (Slan Tradíció/Misztérium kitalálása/kidolgozása)
-- `9.` **AGÓRA**: [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio) kidolgozása
-- `10.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
-- `11.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `12.` **GAME**: [Feature tesztek](feature.teszt)
-- `13.` Mágiarendszerbe belekezdeni
+- `7.` **AGÓRA**
+  - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
+  - [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio)
+- `8.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `9.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `10.` **GAME**: [Feature tesztek](feature.teszt)
+- `11.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
+  - [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése

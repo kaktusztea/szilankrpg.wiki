@@ -48,6 +48,15 @@ Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehes
 <br />
 
 ---
+## Belharcos manőverek
+
+[Ellenpróba módosítói Belharcos Manőverek esetén](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_06_belharcos_manoverek.md#ellenpr%C3%B3ba-m%C3%B3dos%C3%ADt%C3%B3i-belharcos-man%C5%91verek-eset%C3%A9n): legyen bónusz a fortély fokai után?
+
+Ha igen, akkor emeljünk a Manőverek Nehézség célszámain?
+
+<br />
+
+---
 ## [Képzettség review](TODO.kepzettsegek)
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
@@ -59,11 +68,11 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ---
 ## Faj képességek modellezése
 
-### → [ADR doksi](ADR.faj.kepessegek.modellezese)
+### → [Faj képességek ADR dokumentum](ADR.faj.kepessegek.modellezese)
 
-### → [Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek)
+### → [Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
 
-### → [Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F)
+### → [Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F) főfejezet
 
 <br />
 
