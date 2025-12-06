@@ -11,7 +11,7 @@ Freevo meglátása: általános probléma: a képzettségek leírásába átmozg
 git grep -i "alapeset" md/fortelyok.*
 ```
 
-NEXT: Kétkezesség fortély
+NEXT: Kétkezesség fortély, Kétkezes harc
 
 <br />
 
