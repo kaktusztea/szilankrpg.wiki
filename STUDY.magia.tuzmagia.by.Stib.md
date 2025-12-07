@@ -1,7 +1,5 @@
 ## Tűzmágia by Stib
 
-http://www.akonyvesbolt.com/forum/index.php/topic,76.msg17416.html#msg17416 (halott link)
-
 - A Tűzvarázslók leírásánál szerepel valami utalás arra, hogy azok a Tűzvarázslók, akik "elfordulnak" Sogrontól, elvesztik a hatalmukat. Ezt a szerafisták, és a Sogron útját járó papok esetében helyénvalónak is érzem. De a többiek nem veszíthetik el a hatalmuk, mivel eleve nem Sogrontól kapják, mivel tapasztalati mágiát űznek!
 
 - az új asztrál skálázás szerint, minél magasabb valakinek ez az értéke, annál érzékenyebb, illetve minél alacsonyabb, annál érzéketlenebb. Ezzel szemben, a feketemágia leírásánál büntetésként asztrál érték csökkenés a büntetés, akár csak régen, ami könnyebb ingerlékenységgel jár, akárcsak régen. NODE! Ha valaki érzéketlenebbé válik a külvilág felé, az kevésbé lesz ingerlékeny, míg egy érzelmekkel túlfűtött egyén, aki nem képes uralkodni magán (alacsony akaraterő), annál inkább! szerintem.
