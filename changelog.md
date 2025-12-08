@@ -39,3 +39,19 @@
 - [Szituáció: Elugrani lovaskocsi elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/elugrani_lovaskocsi_elol.md) - frissítve (Akrobatika képzettségpróba)
 - Nem belovagolt hátas szabályai megszűntek
 - [linkspektor](https://github.com/kaktusztea/szilankrpg/blob/master/.github/workflows/linkspector.yml) javítások
+- [Karakteralkotó v9.2.0](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#karakteralkot%C3%B3)
+  - Idomítás képzettség megszűnt
+  - Új Szabad Fortélyok: Háziállatok idomítása, Vadállat idomítása
+  - Szabad fortélyok kiterjesztéseinek akualizálása
+  - Szabotőr, Kaméleon, Szerencsés, Hidegvér, Tiszta fej fortélyok megszűntek
+  - "Fejlett hallás/látás/szaglás" átnevezve: "Emberentúli hallás/látás/szaglás"
+  - Fejlett ízlelés, Fejlett tapintás Szabad Fortélyok megszűntek
+  - Csábítás, Hazudozás, Megfélemlítés átkerültek Átalános fortélyok alá
+  - Megszűnt: Közeli lövés fegyverrel, Közeli mágikus lövés 
+  - Képzett célzás harci fortély átnevezve: Kitartott célzás
+  - Távoli lövés harci fortély átnevezve: Mesterlövész
+  - Teaszertartás átnevezve: Szertartás
+  - Szakmák legördülő menűk megszűntek („Kézművesség: xyz” Szabad fortélyok lettek helyettük)
+  - Keskeny és széles hegyű lándzsák, pikák külön fegyverként
+  - Lénylovas fortély átnevezve: Hátas
+  - Új tájtípus szabad fortélyok: barlangi, jégmezők, mocsaras, puszta, tengeri
