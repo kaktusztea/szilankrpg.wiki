@@ -15,7 +15,7 @@
 
 Beírni külön bekezdésbe.
 
-Puszta kéz:\
+Puszta kéz
 - Sebzés: FP
 - Minden 5.FP → 1 ÉP
 
