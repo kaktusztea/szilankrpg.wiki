@@ -3,6 +3,15 @@
 <br />
 
 ---
+## Kétkezes harc
+
+Harckeret és T/K összevonás, dedup
+- 065_04_ketkezes_harc_szabalyai.md
+- ketkezes_harc.md
+
+<br />
+
+---
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
@@ -12,6 +21,19 @@ git grep -i "alapeset" md/fortelyok.*
 ```
 
 NEXT: Kétkezesség fortély, Kétkezes harc
+
+<br />
+
+---
+## Hatások átnevezése
+
+simán áttenni a `Hátrány-1,2` alá
+- Kezdeményezés - lassú → Kezdeményezés - `Hátrány-1`
+- Kezdeményezés - nagyon lassú  → Kezdeményezés - `Hátrány-2`
+- Érzék - zavart
+- Érzék - kioltott
+
+Máshol is, ahol csak `Hátrány-1,2` a hatás, hogy ne kelljen még map-elni fejben.
 
 <br />
 
