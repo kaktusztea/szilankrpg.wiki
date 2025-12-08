@@ -13,16 +13,16 @@
 
 - `1.` Bálint: Szöveggondozás: átolvasni a kész fejezeteket
 - `2.` Bálint: "[Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s)": túlbonyolított részek összegyűjtése
-- `3.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
-- `4.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
-- `5.` **AGÓRA**: [Fortélyok Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) - Harci fortélyok vannak már csak hátra
-- `6.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
-- `7.` **AGÓRA**
+- `3.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
+- `4.` **AGÓRA**: [Fortélyok Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) - Harci fortélyok vannak már csak hátra
+- `5.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
+- `6.` **AGÓRA**
   - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
   - [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio)
-- `8.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
-- `9.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `10.` **GAME**: [Feature tesztek](feature.teszt)
+- `7.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `8.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `9.` **GAME**: [Feature tesztek](feature.teszt)
+- `10.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 - `11.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
