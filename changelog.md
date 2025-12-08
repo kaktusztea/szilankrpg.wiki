@@ -7,9 +7,9 @@
 - [Hajítás nem dobásra készített tárgyakkal](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hajitas_nem_dobasra_keszitett_targyakkal.md) - frissítve
 - Egyértelműsítés: Hárítófegyver használat, Alkalmatlan fegyver hajítása, Alkalmatlan tárgyak hajítása
 - [Képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_00_kepzettsegrendszer.md)
-  - Képzettség kiterjesztésnél megszűnt: "~~Más karakter pótolja a hiányzó kiterjesztő fortélyt~~"
+  - ~~Megszűnt: Képzettség kiterjesztésnél: "Más karakter pótolja a hiányzó kiterjesztő fortélyt"~~
   - ~~Megszűnt: Idomítás képzettség~~ -  fortélyokká lett szeletelve
-  - Előadóművészet
+  - [Előadóművészet](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/eloadomuveszet.md)
     - emberek utánzása ide tartozik
     - sminkelés NEM tartozik alá
 - [Fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/040_fortelyok.md)
@@ -20,7 +20,7 @@
   - ~~Megszűnt: Szabotőr, Kaméleon, Szerencsés, Hidegvér, Tiszta fej fortélyok~~
   - ~~Megszűnt: Szakma Szabad Fortélyok~~ („Kézművesség: xyz” Szabad fortélyok lettek helyettük)
   - ~~Megszűnt: Közeli lövés fegyverrel, Közeli mágikus lövés fortélyok~~ 
-  - ~~Fejlett ízlelés, Fejlett tapintás Szabad Fortélyok~~ megszűntek
+  - ~~Megszűnt: Fejlett ízlelés, Fejlett tapintás Szabad Fortélyok~~
   - "Fejlett hallás/látás/szaglás" átnevezve: "Emberentúli [hallás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/emberentuli_hallas.md)/[látás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/emberentuli_latas.md)/[szaglás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/emberentuli_szaglas.md)"
   - [Csábítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csabitas.md), [Hazudozás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/hazudozas.md), [Megfélemlítés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/megfelemlites.md) átkerültek Általános fortélyok alá
   - Képzett célzás harci fortély átnevezve: [Kitartott célzás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/kitartott_celzas.md)
@@ -33,10 +33,10 @@
   - Új Szabad Fortély: [Bűvészet](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/buveszet.md)
   - Logisztika átnevezve: [Hadtáp](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/hadtap.md)
 - [Szilánk: "Újradobás 1x" lehetőség](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_06_szilank.md#-haszn%C3%A1lata-1x-%C3%BAjradob%C3%A1s-1-szil%C3%A1nk)
-- Távharc: ~~fegyverek belövése megszűnt~~
+- ~~Megszűnt: fegyverek belövése~~
+- ~~Megszűnt: Nem-belovagolt hátas szabályai~~
 - Fegyverek: Keskeny és széles hegyű lándzsák, pikák különszedve. Egyszerűsítés.
 - [Szituáció: Elugrani lovaskocsi elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/elugrani_lovaskocsi_elol.md) - frissítve (Akrobatika képzettségpróba)
-- ~~Megszűnt: Nem-belovagolt hátas szabályai~~
 - [linkspector](https://github.com/kaktusztea/szilankrpg/blob/master/.github/workflows/linkspector.yml) javítások
 - [Karakteralkotó v9.2.0](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#karakteralkot%C3%B3)
   - Idomítás képzettség megszűnt
