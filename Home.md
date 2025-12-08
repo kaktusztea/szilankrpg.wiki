@@ -16,7 +16,7 @@
 - `3.` **AGÓRA**: [Fortélyok Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) - Harci fortélyok vannak már csak hátra
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**
-  - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
+  - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)  - @Bálint: ezeket egyesíteni 1 doksiba
   - [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio)
 - `6.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
 - `7.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
@@ -30,13 +30,6 @@
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
   - Mágia kezdeményezés, Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
-
----
----
-## Gyógyítás, gyógyulás
-
-- [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
 
 <br />
 
@@ -72,6 +65,13 @@
 - [TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas)
 
 <br/>
+
+## Gyógyítás, gyógyulás
+
+- [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
+- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
+
+<br />
 
 ## Mágikus és misztikus fortélyok
 
