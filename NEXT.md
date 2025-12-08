@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Kétkezes harc
-
-Harckeret és T/K összevonás, dedup
-- 065_04_ketkezes_harc_szabalyai.md
-- ketkezes_harc.md
-
-<br />
-
----
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
@@ -62,37 +53,37 @@ Befolyásolás
 
 Próbák 🎲
 
-Könnyű (6) 🎲 
+Könnyű (6) 🎲
 
 - Alap parancs betanítása („Ülj!”, „Fekszik!”, „Állj!”).
 - Vad vagy félénk állat bizalmának első megnyerése.
 - Kisállat (kutya, macska, lócsikó) kézből etetése, odahívása.
 
-Átlagos (9) 🎲 
+Átlagos (9) 🎲
 
 - Tárgyak hozatása, átvitele, visszahívás nagyobb távolságból.
 - Lovak, öszvérek vagy igásállatok betörése szelídített szintre.
 - Állat hozzászoktatása alapfelszerelésekhez (hám, szájkosár, nyeregtáska).
 
-Nehéz (12) 🎲 
+Nehéz (12) 🎲
 
 - Őrző, védő vagy harci parancs betanítása.
 - Vadon élő, agresszívabb állat bizalmának kiépítése (pl. farkas, medve).
 - Vadászat közbeni együttműködés: prédára terelés, jelzés.
 
-Nagyon nehéz (15) 🎲 
+Nagyon nehéz (15) 🎲
 
 - Állat irányítása veszélyhelyzetben (pl. roham közben nem fut el, hanem kitart).
 - Több állat koordinált idomítása egyszerre.
 - Exotikus, intelligensebb állatokhoz való alkalmazkodás. Pl. 0csány.
 
-Rendkívül nehéz (18) 🎲 
+Rendkívül nehéz (18) 🎲
 
 - Telepatikus kapcsolat létrehozása (egyszerű parancs, érzés átadása).
 - Harcban állatoddal egységes taktikai együttműködés (pl. oldalról támad, védi a sebezhető pontod).
 - Egy vad, természetfeletti lény (pl. démontestbe zárt állat) szelídítése – csak átmenetileg.
 
-Emberfeletti (21) 🎲 
+Emberfeletti (21) 🎲
 
 - Teljes érzelmi és értelmi egybeolvadás a társállattal.
 - Saját érzékeid kiterjesztése az övével: repülés, éjjellátás, szaglás is.
