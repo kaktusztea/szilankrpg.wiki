@@ -11,19 +11,18 @@
 ---
 ## Hosszútávú terv
 
-- `1.` Bálint: Szöveggondozás: átolvasni a kész fejezeteket
-- `2.` Bálint: "[Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s)": túlbonyolított részek összegyűjtése
-- `3.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
-- `4.` **AGÓRA**: [Fortélyok Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) - Harci fortélyok vannak már csak hátra
-- `5.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
-- `6.` **AGÓRA**
+- `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
+- `2.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
+- `3.` **AGÓRA**: [Fortélyok Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing) - Harci fortélyok vannak már csak hátra
+- `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
+- `5.` **AGÓRA**
   - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
   - [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio)
-- `7.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
-- `8.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `9.` **GAME**: [Feature tesztek](feature.teszt)
-- `10.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
-- `11.` Mágiarendszerbe belekezdeni
+- `6.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `7.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `8.` **GAME**: [Feature tesztek](feature.teszt)
+- `9.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `10.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
