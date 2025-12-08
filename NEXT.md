@@ -35,6 +35,13 @@ NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/f
 <br />
 
 ---
+## Fortélyok formázása
+
+Divider helyett br a fokok között
+
+<br />
+
+---
 ## Hatások átnevezése
 
 simán áttenni a `Hátrány-1,2` alá
