@@ -109,11 +109,4 @@ Kibővíteni a hiányzó részekkel.
 
 Implementálni a csinálható részeket.
 
-<br />
-
----
-## Példakarakter megalkotása
-
-[A fejezet oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_12_peldakarakter_megalkotasa.md) üres. Megcsinálni.
-
 ---
