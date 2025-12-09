@@ -88,4 +88,4 @@ Már csak a Harci fortélyok vannak hátra.
 ---
 ## Fegyverek harcértékei
 
-### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/1tsXju51HiA2q8JDDS3pYee2edXrUJsUTs10xJuhtaiY)
+### → [Proton Sheets táblázat](https://drive.proton.me/urls/TZZ6S0HQ90#FZRMdEkpkxw4)
