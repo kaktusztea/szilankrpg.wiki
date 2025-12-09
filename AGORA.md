@@ -57,11 +57,9 @@ Ha igen, akkor emeljünk a Manőverek Nehézség célszámain?
 <br />
 
 ---
-## Fortély review, táp-kategóriák
+## Fortély review, táp-kategóriák ( [Proton Sheets táblázat](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k) )
 
 Már csak a Harci fortélyok vannak hátra.
-
-### → [Proton Sheets táblázat](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k)
 
 <br />
 
