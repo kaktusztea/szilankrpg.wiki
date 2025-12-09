@@ -16,11 +16,11 @@ Probléma: a Szabad Fortélyok csak 1 fokúak!!!
 <br />
 
 ---
-## Térképészet
+## Térkép olvasása
 
-Erre jutottunk: Lexikummal lehet olvasni.
+Erre jutottunk: [Lexikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/lexikum.md) képzettséggel lehet **olvasni** a térképet.
 
-Kérdés: Azt is kiterjeszti, vagy elég az alap??
+Kérdés: Kell -e hozzá a [Térképészet Szabad Fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/terkepeszet.md) (kiterjesztésként), vagy olvasásra elég simán a képzettség?
 
 <br />
 
@@ -40,11 +40,15 @@ Most van extra magas Sebesség értéke a lőfegyvereknek: lásd [Lövész lőfe
 
 Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a
 
+<br />
+
 `2.` [Gyors újratöltés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_ujratoltes.md): itt ellentmondásos a bónusz leírása, mert azt írja, hogy
 - Alapeset: "Kézi- vagy Könnyű nyílpuskával körönként maximum egyszer lehet támadni."
 - `1.fok`
   - Kézi- vagy Könnyű nyílpuskád **Sebesség** értéket kap, melynek nagysága `8`.
   - Így lehetséges lesz nyílpuskával egy körben többször is támadni, de legfeljebb `3x`.
+
+<br />
 
 `3.` Alábbi Harci szituáció tisztázása
 - lövök egyet a nyílpuskával
