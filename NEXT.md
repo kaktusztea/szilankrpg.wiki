@@ -16,19 +16,6 @@ NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/f
 <br />
 
 ---
-## Hatások átnevezése
-
-simán áttenni a `Hátrány-1,2` alá
-- Kezdeményezés - lassú → Kezdeményezés - `Hátrány-1`
-- Kezdeményezés - nagyon lassú  → Kezdeményezés - `Hátrány-2`
-- Érzék - zavart
-- Érzék - kioltott
-
-Máshol is, ahol csak `Hátrány-1,2` a hatás, hogy ne kelljen még map-elni fejben.
-
-<br />
-
----
 ## Fegyverek általános harcértékei
 
 vs.   Valós fegyverek értékei eltérnek
