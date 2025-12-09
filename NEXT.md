@@ -3,17 +3,6 @@
 <br />
 
 ---
-## Közelharcos fegyverek alá
-
-Beírni külön bekezdésbe.
-
-Puszta kéz
-- Sebzés: FP
-- Minden 5.FP → 1 ÉP
-
-<br />
-
----
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
