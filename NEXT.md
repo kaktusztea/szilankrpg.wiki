@@ -12,6 +12,8 @@ update (Szakma megszűnt)
 
 update (Lándzsavívó fegyverek átalakultak)
 
+<br />
+
 ---
 ## Közelharcos fegyverek alá
 
