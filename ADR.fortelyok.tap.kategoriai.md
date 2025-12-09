@@ -1,12 +1,31 @@
 ## Táp kategóriák
 
-#### → [Táp kategória táblázat](ADR.fortelyok.tap.kategoriai.tablazat)
-
 #### → [Fortélyok táp-kategóriái - Proton Sheets](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k)
 
 <br />
 
 Nagyon kellenének, hogy be tudjuk sorolni rendszer szerint az egyes ismereteket.
+
+### TODO
+
+ A táblázatba a **jelenlegi** szubjektív becslésünket írjuk be, hogy az adott fok érzésre mennyire erős most. Ez után úgy fel/letápolni az egyes fortélyok fokainak bónuszait, hogy végül mindegyik a megfelelő táp-kategóriába kerüljön.
+
+```
+Táp 0: Szabad Fortélyok
+Táp 1-4: normál fortélyok 1-4. fokai
+```
+
+<br />
+
+---
+### Skála
+
+
+```
+0: leggyengébb
+4: legtáposabb
+```
+
 
 ### Próbára tehető, jól skálázandó ismeretek
 

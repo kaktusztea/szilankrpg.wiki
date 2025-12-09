@@ -133,9 +133,6 @@
 ### Standard nyitott ADR
 
 - [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
-- **Fortélyok táp-kategóriái**
-  - [Rendszer](ADR.fortelyok.tap.kategoriai)
-  - [Táblázat](ADR.fortelyok.tap.kategoriai.tablazat) 🔆
 - [Játékstílus](ADR.jatekstilus)
 - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)
 - [SP to ÉP mapping megszűntetése](ADR_sp_to_ep_mapping_megszuntetese)
@@ -158,6 +155,7 @@
 - [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
+- [Fortélyok táp-kategóriái](ADR.fortelyok.tap.kategoriai)
 - [FP (Fáradtság Pont)](ADR.FP)
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
