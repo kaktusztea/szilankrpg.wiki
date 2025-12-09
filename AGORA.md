@@ -7,11 +7,13 @@
 ---
 ## [Kocsihajtás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kocsihajtas.md)
 
-Szabad Fortély lesz: Lovaglás kiterjesztése (1,2)
-
-Probléma: a Szabad Fortélyok csak 1 fokúak!!!
+Legutóbbi Agóra után
+- Szabad Fortély lesz: Lovaglás kiterjesztése (1,2)
+- Probléma: a Szabad Fortélyok csak 1 fokúak!!!
 
 🟢Bálint: én megtartanám a jelenlegi `2 fokú` általános fortély formájában.
+- `1.fok`: Lovasszekér, ökrösszekér, postakocsi elvezetése alap sebességen.
+- `2.fok`: Harci szekerek, nagy fogatok kezelése. Nagysebességű száguldás kocsival.
 
 <br />
 
