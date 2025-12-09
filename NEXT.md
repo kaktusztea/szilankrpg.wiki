@@ -16,13 +16,6 @@ NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/f
 <br />
 
 ---
-## Fortélyok formázása
-
-Divider helyett br a fokok között
-
-<br />
-
----
 ## Hatások átnevezése
 
 simán áttenni a `Hátrány-1,2` alá
@@ -50,55 +43,6 @@ Pl. Tőr
 <br />
 
 ---
-## Új szituáció
-
-Idomítós, állat kontrolláló szituáció:
-
-Befolyásolás
-- `+` Háziállatok idomítása
-- `+` Vadállat idomítása
-
-Próbák 🎲
-
-Könnyű (6) 🎲
-
-- Alap parancs betanítása („Ülj!”, „Fekszik!”, „Állj!”).
-- Vad vagy félénk állat bizalmának első megnyerése.
-- Kisállat (kutya, macska, lócsikó) kézből etetése, odahívása.
-
-Átlagos (9) 🎲
-
-- Tárgyak hozatása, átvitele, visszahívás nagyobb távolságból.
-- Lovak, öszvérek vagy igásállatok betörése szelídített szintre.
-- Állat hozzászoktatása alapfelszerelésekhez (hám, szájkosár, nyeregtáska).
-
-Nehéz (12) 🎲
-
-- Őrző, védő vagy harci parancs betanítása.
-- Vadon élő, agresszívabb állat bizalmának kiépítése (pl. farkas, medve).
-- Vadászat közbeni együttműködés: prédára terelés, jelzés.
-
-Nagyon nehéz (15) 🎲
-
-- Állat irányítása veszélyhelyzetben (pl. roham közben nem fut el, hanem kitart).
-- Több állat koordinált idomítása egyszerre.
-- Exotikus, intelligensebb állatokhoz való alkalmazkodás. Pl. 0csány.
-
-Rendkívül nehéz (18) 🎲
-
-- Telepatikus kapcsolat létrehozása (egyszerű parancs, érzés átadása).
-- Harcban állatoddal egységes taktikai együttműködés (pl. oldalról támad, védi a sebezhető pontod).
-- Egy vad, természetfeletti lény (pl. démontestbe zárt állat) szelídítése – csak átmenetileg.
-
-Emberfeletti (21) 🎲
-
-- Teljes érzelmi és értelmi egybeolvadás a társállattal.
-- Saját érzékeid kiterjesztése az övével: repülés, éjjellátás, szaglás is.
-- Olyan kötelék létrehozása, amely egyszerre mágikus és lelki.
-
-<br />
-
----
 ## Képzettségek átalakítása
 
 - új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra átalakítás
@@ -107,6 +51,13 @@ Emberfeletti (21) 🎲
 - 9,12,15: "Mesterbónuszok" a Hatás "helyett".
 - Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető.
 - Mesterbónusz-nak új ikon.
+
+<br />
+
+---
+## Fortélyok formázása
+
+Divider helyett br a fokok között
 
 <br />
 
