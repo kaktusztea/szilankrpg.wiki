@@ -2,12 +2,6 @@
 
 <br />
 
-## [Fegyverek Proton Sheet](https://drive.proton.me/urls/TZZ6S0HQ90#FZRMdEkpkxw4)
-
-update (Lándzsavívó fegyverek átalakultak)
-
-<br />
-
 ---
 ## Közelharcos fegyverek alá
 
