@@ -116,7 +116,6 @@
 
 <br/>
 
----
 ## Pszí
 
 - [Raw pszí](RAW.pszi)
