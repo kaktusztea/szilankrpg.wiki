@@ -2,15 +2,12 @@
 
 <br />
 
----
 ## [Képzettségek Proton Sheet](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc)
 
 update (Szakma megszűnt)
 
-
 <br />
 
----
 ## [Fegyverek Proton Sheet](https://drive.proton.me/urls/TZZ6S0HQ90#FZRMdEkpkxw4)
 
 update (Lándzsavívó fegyverek átalakultak)
