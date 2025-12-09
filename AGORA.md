@@ -22,6 +22,12 @@ Kérdés: Azt is kiterjeszti, vagy elég az alap??
 
 <br />
 
+---
+## [Sokkból kijövetel](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#kij%C3%B6vetel-sokkb%C3%B3l)
+
+Kicsit zavaros az `1,2,3`. Tisztázni.
+
+<br />
 
 ---
 ## Nyílpuska újratöltés ideje; harc nyílpuskával
@@ -43,7 +49,7 @@ Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a
 - eldobom, kardot rántok és harcolok
 - ilyenkor ez hogy menjen? (támadások száma, támadási sorrend)
 
-Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen nyílpuskával.
+Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen lőni nyílpuskával.
 
 <br />
 
@@ -85,3 +91,5 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ## Fegyverek harcértékei ( [Proton Sheets táblázat](https://drive.proton.me/urls/TZZ6S0HQ90#FZRMdEkpkxw4) )
 
 Átnézni őket.
+
+---
