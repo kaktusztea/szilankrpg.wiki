@@ -39,10 +39,6 @@ Kérdés:
 
 ---
 ---
-
-
-Eddig feldolgozott, osztályozott fortélyok: [Márk, Bálint értékelései](https://github.com/kaktusztea/szilankrpg/tree/master/work/fortelyok_tap_kategorizalas/)
-
 ## Alapelvek fortélyok kidolgozásához
 
 Ki kéne alakítani 5 elméleti Fortély kategóriát attól függően, hogy mekkora tápot adnak. Félreértés elkerülése végett: igaz, hogy most is fokokra vannak osztva, de van amelyik csak 1 fokú és mégis nagy tápot ad (pl. Szabotőr).
@@ -70,14 +66,12 @@ Ha egy fortélyt bekategorizáltunk, akkor a felvételének követelményeinek a
 | `3.` kategória | 120 KP            | 150 KP            |
 | `4.` kategória | 160 KP            | 200 KP            |
 
-
 ---
 ### Követelmények szerint megkülönböztetünk
 
 - Képzettségeket (KP igényük 1:1-ben számít be)
 - Fortélyok (⭕nehéz a táp-KP-sítésük..., esetleg annak a fortélynak a táp-kategória KP-igénye⭕)
 - Tulajdonságok: az alábbi táblázat szerint „számítanak be”:
-
 
 | Tulajdonság | KP érték (1.verzió) | KP érték (2.verzió) |
 | ----------- | ------------------- | ------------------- |
