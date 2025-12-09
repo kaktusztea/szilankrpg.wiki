@@ -61,7 +61,7 @@ Ha igen, akkor emeljünk a Manőverek Nehézség célszámain?
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 
-### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/10rapPeAipXocgF8v4BrnXh5_Jz7FZh421sq9Am2w5Lw/edit?usp=sharing)
+### → [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc)
 
 <br />
 
