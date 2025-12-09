@@ -1,13 +1,13 @@
-## Karakteralkotó ODS file TODO 
+## Karakteralkotó ODS file TODO
 
 ## Csinálható
 
 - [CÉ Módosítók](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k): Karakteralkotóba tegyük be ezeket is választható menübe
-- Íves bónusz helye jobb vagy bal oldalon
+- BUG: Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
   - a bónusz helye most a második helyen van fixen
 - Hárítófegyverek beszámítása
-- Méreggenerátor
+- Méreggenerátor külön fülre
 
 <br />
 
@@ -24,9 +24,9 @@
 
 - Előny/Hátrány legördülőből: condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
 - [import pandas](https://pandas.pydata.org/docs/reference/api/pandas.read_json.html)
-- TÉ levonások sebesülésből beleszámítsanak a harcértékekbe
+- TÉ levonások sebesülésből beleszámítsanak a harcértékekbe (ez nincs már meg...?)
   - Nem tudom megállapítani, hogy melyik S kategóriában van a karakter..
-- Duplikátumok ellenőrzése (képzettség, fortély) automatikusan
+- Duplikátumok ellenőrzése (képzettség, fortély) automatikusan ha kétszer is ugyanazt választottuk ki egy legördülőből
 https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
 - Sans betű kiirtása
 
@@ -43,3 +43,5 @@ https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se
   ($Harcértékek.$I$59=$Data.$S$32)
   ($Harcértékek.$I$59=$Data.$S$32)  AND ($Alapértékek.C18<$Data.S33)
 ```
+
+---
