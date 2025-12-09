@@ -77,13 +77,11 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 <br />
 
 ---
-## Fortélyok táp-kategóriái
-
-Mindenki értékelje őket a saját fülön, majd utána fortély fokokat hangoljuk.
+## Fortély review, táp-kategóriák
 
 Már csak a Harci fortélyok vannak hátra.
 
-### → [Google Excel tábla](https://docs.google.com/spreadsheets/d/1Yv-NnFcuTU4933wdzn2Wx2dTmmm0yPlqu-S6R89na84/edit?usp=sharing)
+### → [Proton Sheets táblázat](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k)
 
 <br />
 
