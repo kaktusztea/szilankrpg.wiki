@@ -57,6 +57,15 @@ Ha igen, akkor emeljünk a Manőverek Nehézség célszámain?
 <br />
 
 ---
+## Fortély review, táp-kategóriák
+
+Már csak a Harci fortélyok vannak hátra.
+
+### → [Proton Sheets táblázat](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k)
+
+<br />
+
+---
 ## Képzettség review (  [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) )
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
@@ -71,15 +80,6 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ### → [Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
 
 ### → [Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F) főfejezet
-
-<br />
-
----
-## Fortély review, táp-kategóriák
-
-Már csak a Harci fortélyok vannak hátra.
-
-### → [Proton Sheets táblázat](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k)
 
 <br />
 
