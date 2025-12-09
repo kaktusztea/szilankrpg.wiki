@@ -2,12 +2,6 @@
 
 <br />
 
-## [Képzettségek Proton Sheet](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc)
-
-update (Szakma megszűnt)
-
-<br />
-
 ## [Fegyverek Proton Sheet](https://drive.proton.me/urls/TZZ6S0HQ90#FZRMdEkpkxw4)
 
 update (Lándzsavívó fegyverek átalakultak)
@@ -124,8 +118,7 @@ Emberfeletti (21) 🎲
 ---
 ## Képzettségek átalakítása
 
-Összes meglevőre ÉS a template átalakítást is.
-
+- új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra átalakítás
 - "Biztos tudás, követelmények": átnevezni: "Szintek, követelmények"
 - Csak a kiemelt szintek maradnak a képzettségeknél a szint és követelmény leírásánál. Alatta (1-8 szint) megszűntetünk minden leírást és követelményt.
 - 9,12,15: "Mesterbónuszok" a Hatás "helyett".

@@ -30,7 +30,7 @@ Kérdés: Azt is kiterjeszti, vagy elég az alap??
 
 Most van extra magas Sebesség értéke a lőfegyvereknek: lásd [Lövész lőfegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lofegyverek.md#l%C3%B6v%C3%A9sz-l%C5%91fegyverek)
 
-Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a 
+Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a
 
 `2.` [Gyors újratöltés fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_ujratoltes.md): itt ellentmondásos a bónusz leírása, mert azt írja, hogy
 - Alapeset: "Kézi- vagy Könnyű nyílpuskával körönként maximum egyszer lehet támadni."
@@ -57,11 +57,9 @@ Ha igen, akkor emeljünk a Manőverek Nehézség célszámain?
 <br />
 
 ---
-## [Képzettség review](TODO.kepzettsegek)
+## Képzettség review (  [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) )
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
-
-### → [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc)
 
 <br />
 

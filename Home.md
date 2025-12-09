@@ -12,8 +12,8 @@
 ## Hosszútávú terv
 
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
-- `2.` **AGÓRA**: [Képzettség Proton Sheets](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc)  - [Képzettség review](TODO.kepzettsegek)
-- `3.` **AGÓRA**: [Fortélyok Proton Sheets](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k) - Harci fortélyok vannak már csak hátra
+- `2.` **AGÓRA**: [Képzettség review Proton Sheets](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) - NEXT: Észlelés
+- `3.` **AGÓRA**: [Fortélyok review Proton Sheets](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k) - Harci fortélyok vannak már csak hátra
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**
   - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)  - @Bálint: ezeket egyesíteni 1 doksiba
@@ -220,6 +220,3 @@
 - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
 - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt?raw=true)
 - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
-
-
-
