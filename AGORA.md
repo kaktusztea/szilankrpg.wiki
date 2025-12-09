@@ -97,5 +97,3 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ## Fegyverek harcértékei ( [Proton Sheets táblázat](https://drive.proton.me/urls/TZZ6S0HQ90#FZRMdEkpkxw4) )
 
 Átnézni őket.
-
----
