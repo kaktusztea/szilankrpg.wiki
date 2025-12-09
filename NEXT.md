@@ -2,19 +2,6 @@
 
 <br />
 
-## Képzettségek szabály-függőségei
-
-Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
-
-```
-git grep -i "alapeset" md/fortelyok.*
-```
-
-NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
-
-<br />
-
----
 ## Fegyverek általános harcértékei
 
 vs.   Valós fegyverek értékei eltérnek
@@ -25,6 +12,19 @@ Pl. Tőr
   - javítani VAGY a Kés legyen ez?
 - Táblázatban: +2/+2
 ```
+
+<br />
+
+---
+## Képzettségek szabály-függőségei
+
+Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
+
+```
+git grep -i "alapeset" md/fortelyok.*
+```
+
+NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
 
 <br />
 
