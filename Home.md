@@ -12,7 +12,7 @@
 ## Hosszútávú terv
 
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
-- `2.` **AGÓRA**: [Képzettség review](TODO.kepzettsegek) (összes képzettségre)
+- `2.` **AGÓRA**: [Képzettség Proton Sheets](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc)  - [Képzettség review](TODO.kepzettsegek)
 - `3.` **AGÓRA**: [Fortélyok Proton Sheets](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k) - Harci fortélyok vannak már csak hátra
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**
