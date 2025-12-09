@@ -11,6 +11,11 @@
 <br />
 
 ---
+## Fegyverek spreadsheet
+
+- update (Lándzsavívó fegyverek átalakultak)
+
+---
 ## Közelharcos fegyverek alá
 
 Beírni külön bekezdésbe.
