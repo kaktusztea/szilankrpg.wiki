@@ -15,6 +15,10 @@ Legutóbbi Agóra után
 - `1.fok`: Lovasszekér, ökrösszekér, postakocsi elvezetése alap sebességen.
 - `2.fok`: Harci szekerek, nagy fogatok kezelése. Nagysebességű száguldás kocsival.
 
+VAGY
+
+Legyen simán 1 fokú általános fortély. Minden sebesség, járgány benne van.
+
 <br />
 
 ---
