@@ -2,20 +2,6 @@
 
 <br />
 
-## Fegyverek általános harcértékei
-
-vs.   Valós fegyverek értékei eltérnek
-
-```
-Pl. Tőr
-- TÉ/VÉ: +1/+1
-  - javítani VAGY a Kés legyen ez?
-- Táblázatban: +2/+2
-```
-
-<br />
-
----
 ## Képzettségek átalakítása
 
 - új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra átalakítás
@@ -90,6 +76,8 @@ Képzetlenül még `-9`, azaz összesen `CÉ:-24` ha a fegyver `CÉ` is `0`.
 ---
 ## KF (Különleges fegyver)
 
+Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat.
+
 Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon.
 
 `A3`, `D6`, stb.
@@ -101,11 +89,11 @@ Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://g
 
 Implementálni a csinálható részeket.
 
+<br />
+
 ---
 ## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
 Kibővíteni a hiányzó részekkel.
-
-<br />
 
 ---
