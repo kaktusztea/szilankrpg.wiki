@@ -16,6 +16,18 @@ Pl. Tőr
 <br />
 
 ---
+## Képzettségek átalakítása
+
+- új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra átalakítás
+- "Biztos tudás, követelmények": átnevezni: "Szintek, követelmények"
+- Csak a kiemelt szintek maradnak a képzettségeknél a szint és követelmény leírásánál. Alatta (1-8 szint) megszűntetünk minden leírást és követelményt.
+- 9,12,15: "Mesterbónuszok" a Hatás "helyett".
+- Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető.
+- Mesterbónusz-nak új ikon.
+
+<br />
+
+---
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
@@ -25,18 +37,6 @@ git grep -i "alapeset" md/fortelyok.*
 ```
 
 NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
-
-<br />
-
----
-## Képzettségek átalakítása
-
-- új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra átalakítás
-- "Biztos tudás, követelmények": átnevezni: "Szintek, követelmények"
-- Csak a kiemelt szintek maradnak a képzettségeknél a szint és követelmény leírásánál. Alatta (1-8 szint) megszűntetünk minden leírást és követelményt.
-- 9,12,15: "Mesterbónuszok" a Hatás "helyett".
-- Kiirtani a rizsát, csak azt hagyni meg, ami Mesterfegyver alá, vagy Próbák alá áttehető.
-- Mesterbónusz-nak új ikon.
 
 <br />
 
