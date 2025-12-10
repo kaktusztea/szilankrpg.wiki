@@ -29,7 +29,7 @@ Kérdés: Kell -e hozzá a [Térképészet Szabad Fortély](https://github.com/k
 ---
 ## [Sokkból kijövetel](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#kij%C3%B6vetel-sokkb%C3%B3l)
 
-Kicsit zavaros az `1,2,3`. Tisztázni.
+Kicsit zavaros az `1,2,3`. Tisztázni. Ha lehet, egyszerűsíteni.
 
 <br />
 
