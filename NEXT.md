@@ -97,15 +97,15 @@ Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://g
 <br />
 
 ---
+## [Karakteralkotó ods](TODO.karakteralkoto.ods)
+
+Implementálni a csinálható részeket.
+
+---
 ## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
 Kibővíteni a hiányzó részekkel.
 
 <br />
-
----
-## [Karakteralkotó ods](TODO.karakteralkoto.ods)
-
-Implementálni a csinálható részeket.
 
 ---
