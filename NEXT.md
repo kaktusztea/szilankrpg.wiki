@@ -2,6 +2,14 @@
 
 <br />
 
+---
+## Fortélyok formázása
+
+Divider helyett br a fokok között
+
+<br />
+
+---
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
@@ -11,13 +19,6 @@ git grep -i "alapeset" md/fortelyok.*
 ```
 
 NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
-
-<br />
-
----
-## Fortélyok formázása
-
-Divider helyett br a fokok között
 
 <br />
 
