@@ -2,6 +2,15 @@
 
 <br />
 
+## Mesterbónusz: `9,12,15` szinten kapott képzettség extrák
+
+NEM ~~Mesterfortély~~ mert
+- nem válnak el a képzettségtől
+- ne bonyolítsunk egy N-edik fortély típus bevezetésével
+- Ütközik a Mesterfegyver fortéllyal - félreértésre adhat okot, könnyű lenne keverni őket.
+
+<br />
+
 ## Képzettségek átalakítása
 
 - új [template](https://github.com/kaktusztea/szilankrpg/blob/master/md/template/kepzettseg_template.md) formátumra átalakítás
