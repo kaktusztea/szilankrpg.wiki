@@ -62,17 +62,6 @@ Képzetlenül még `-9`, azaz összesen `CÉ:-24` ha a fegyver `CÉ` is `0`.
 <br />
 
 ---
-## KF (Különleges fegyver)
-
-Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat.
-
-Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon.
-
-`A3`, `D6`, stb.
-
-<br />
-
----
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
