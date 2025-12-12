@@ -1,8 +1,17 @@
 # Agóra
 
+🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+
 <br />
 
-🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+## Mesterbónusz: `9,12,15` szinten kapott képzettség extrák
+
+NEM ~~Mesterfortély~~ mert
+- nem válnak el a képzettségtől
+- ne bonyolítsunk egy N-edik fortély típus bevezetésével
+- ütközik a Mesterfegyver fortély névvel - túlságosan hasonlít, félreértésre adhat okot, könnyű lenne keverni őket.
+
+<br />
 
 ---
 ## [Kocsihajtás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kocsihajtas.md)
