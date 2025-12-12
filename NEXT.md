@@ -7,7 +7,7 @@
 NEM ~~Mesterfortély~~ mert
 - nem válnak el a képzettségtől
 - ne bonyolítsunk egy N-edik fortély típus bevezetésével
-- Ütközik a Mesterfegyver fortéllyal - félreértésre adhat okot, könnyű lenne keverni őket.
+- ütközik a Mesterfegyver fortély névvel - túlságosan hasonlít, félreértésre adhat okot, könnyű lenne keverni őket.
 
 <br />
 
