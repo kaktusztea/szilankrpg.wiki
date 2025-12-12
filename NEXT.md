@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Fortélyok formázása
-
-Divider helyett br a fokok között
-
-<br />
-
----
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
