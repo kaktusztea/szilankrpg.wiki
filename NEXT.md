@@ -4,7 +4,7 @@
 
 ## Képzettségek szabály-függőségei
 
-Freevo meglátása: általános probléma: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
+Freevo meglátása: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
 
 ```
 git grep -i "alapeset" md/fortelyok.*
