@@ -10,13 +10,6 @@ Most Státusz alatt. Harci helyzeteknél ne linkeljük be? Vagy áttenni.
 <br />
 
 ---
-## Fortélyok: 1.fok kidolgozása
-
-Élettan, Hamisítás, Hazudozás, Ősi kultúrkör fortély
-
-<br />
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_fegyverrantas_varatlanul.md)
