@@ -8,6 +8,8 @@
 - most csak biztos tudásos.
 - Átalakítani Próba + Mesterbónuszra
 
+<br />
+
 ---
 ## Fortélyok: 1.fok kidolgozása
 
