@@ -10,14 +10,6 @@ Most Státusz alatt. Harci helyzeteknél ne linkeljük be? Vagy áttenni.
 <br />
 
 ---
-## Alakzatharc képzettség átalakítás
-
-- most csak biztos tudásos.
-- Átalakítani Próba + Mesterbónuszra
-
-<br />
-
----
 ## Fortélyok: 1.fok kidolgozása
 
 Élettan, Hamisítás, Hazudozás, Ősi kultúrkör fortély
