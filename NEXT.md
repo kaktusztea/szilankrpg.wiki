@@ -13,24 +13,6 @@ Next: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blo
 <br />
 
 ---
-## Nyílzápor a JK partira
-
-Pl. városőrök tömegesen lővik a partit nagy távról - területlövés.
-
-Ilyenkor százalékdobást tesz minden célpont, hogy eltalálják -e.
-
-Százalék érték kiszámolása: kitalálni a képletet.
-- Paraméterek:
-  - Távolság
-  - lövészek (nyílvesszők) száma
-  - lövészek kvalitása
-- több találat bekapása is lehetséges
-- Pajzs nagyon sokat segít
-- Az eltaláltaknak külön-külön dob sebzést a KM.
-
-<br />
-
----
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
