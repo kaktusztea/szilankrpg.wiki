@@ -1,5 +1,5 @@
-**v25.50** - "[Lando wins](https://www.youtube.com/watch?v=Sd3VONx0mqM)"
+**v25.xx** - "[xyz](xyz)"
 
-![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.49..25.50)
+![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.47..25.49)
 
 - xyz
