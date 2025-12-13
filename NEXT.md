@@ -2,7 +2,6 @@
 
 <br />
 
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_fegyverrantas_varatlanul.md)
