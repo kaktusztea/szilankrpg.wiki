@@ -25,19 +25,6 @@ Most Státusz alatt. Harci helyzeteknél ne linkeljük be? Vagy áttenni.
 <br />
 
 ---
-## Képzettségek szabály-függőségei
-
-Freevo meglátása: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
-
-```
-git grep -i "alapeset" md/fortelyok.*
-```
-
-NEXT: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
-
-<br />
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_fegyverrantas_varatlanul.md)
