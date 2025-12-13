@@ -201,7 +201,7 @@
 - [Karakterlakotó](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#karakteralkot%C3%B3)
 - [NJK karakterlap odt](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#m%C3%A1sodlagos-karakterlapok)
 - [vlookup_kepletek](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/vlookup_kepletek.txt)
-- [Changelog template](changelog)
+- [Changelog](changelog)
 - [Kereszt-táblázat: Lexikum ↔ Művészetismeret ↔ Kvantikum](segedlet.kvantikum.lexikum.muvesztismeret)
 
 ---
