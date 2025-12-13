@@ -2,6 +2,20 @@
 
 <br />
 
+---
+## Alakzatharc képzettség átalakítás
+
+- most csak biztos tudásos.
+- Átalakítani Próba + Mesterbónuszra
+
+---
+## Fortélyok: 1.fok kidolgozása
+
+Élettan, Hamisítás, Hazudozás, Ősi kultúrkör fortély
+
+<br />
+
+---
 ## Képzettségek szabály-függőségei
 
 Freevo meglátása: a képzettségek leírásába átmozgatni a fortélyokban a képzettségre vonatkozó korlátozásokat, mert különben szét van szórva minden infó.
