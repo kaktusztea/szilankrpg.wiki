@@ -2,12 +2,6 @@
 
 <br />
 
-## Sötétben - félhomály, ...
-
-Most Státusz alatt. Harci helyzeteknél ne linkeljük be? Vagy áttenni.
-
-<br />
-
 ---
 ## Szöveggondozás és "Nyesegetés"
 
