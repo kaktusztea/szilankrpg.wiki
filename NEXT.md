@@ -44,17 +44,6 @@ Százalék érték kiszámolása: kitalálni a képletet.
 <br />
 
 ---
-## `-CÉ` konstans
-
-`-15` és `0` közti sáv nem a tuti esélytelen találat?
-
-Ha igen, baj ez?
-
-Képzetlenül még `-9`, azaz összesen `CÉ:-24` ha a fegyver `CÉ` is `0`.
-
-<br />
-
----
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
