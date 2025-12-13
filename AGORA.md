@@ -75,6 +75,13 @@ Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehes
 <br />
 
 ---
+## [Területlövés](https://github.com/kaktusztea/szilankrpg/blob/master/md/077_teruletloves.md) review
+
+Új képlet.
+
+<br />
+
+---
 ## Belharcos manőverek
 
 [Ellenpróba módosítói Belharcos Manőverek esetén](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_06_belharcos_manoverek.md#ellenpr%C3%B3ba-m%C3%B3dos%C3%ADt%C3%B3i-belharcos-man%C5%91verek-eset%C3%A9n): legyen bónusz a fortély fokai után?
