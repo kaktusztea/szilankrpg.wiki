@@ -4,7 +4,7 @@
 
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Harci pozíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md)
+Next: [Fegyver harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_04_fegyver_harci_helyzetek.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
