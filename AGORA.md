@@ -4,12 +4,12 @@
 
 <br />
 
-## Mesterbónusz: `9,12,15` szinten kapott képzettség extrák
+## Mesterbónusz lesz a `9,12,15` szinten kapott képzettség extrák neve
 
-NEM ~~Mesterfortély~~ mert
+NEM ~~Mesterfortély~~ lesz a név mert
 - nem válnak el a képzettségtől
 - ne bonyolítsunk egy N-edik fortély típus bevezetésével
-- ütközik a Mesterfegyver fortély névvel - túlságosan hasonlít, félreértésre adhat okot, könnyű lenne keverni őket.
+- túlságosan hasonlít a Mesterfegyver fortély nevére, így félreértésre adhat okot, könnyű lenne keverni őket.
 
 <br />
 
