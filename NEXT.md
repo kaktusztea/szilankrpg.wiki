@@ -4,7 +4,7 @@
 
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Fegyver harci helyzetek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_06_szemelyhez_kotott.md) - Teljesen csendes láthatatlan ellenfél
+Next: [Lények](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
