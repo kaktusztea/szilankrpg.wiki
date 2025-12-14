@@ -4,7 +4,7 @@
 
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Lények](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md)
+Next: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
