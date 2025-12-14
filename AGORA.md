@@ -70,7 +70,7 @@ Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a Sebesség ért
 - eldobom, kardot rántok és harcolok
 - ilyenkor ez hogy menjen? (támadások száma, támadási sorrend)
 
-Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen lőni nyílpuskával és csak az újratöltéssel lehet foglalkozni a kövésen kívül. Ekkor "Mozgás - lecövekelt" Hatás éri (erre kéne külön Státusz is, nem? A Hatásokat nem osztjuk, csak Státuszokat).
+Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen lőni nyílpuskával és csak az újratöltéssel lehet foglalkozni a lövésen kívül. Ekkor "Mozgás - lecövekelt" Hatás éri (erre kéne külön Státusz is, nem? A Hatásokat nem osztjuk, csak Státuszokat).
 
 <br />
 
