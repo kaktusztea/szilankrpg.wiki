@@ -53,7 +53,7 @@ Kicsit zavaros az `1,2,3`. Tisztázni. Ha lehet, egyszerűsíteni.
 
 Most van extra magas Sebesség értéke a lőfegyvereknek: lásd [Lövész lőfegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_08_lofegyverek.md#l%C3%B6v%C3%A9sz-l%C5%91fegyverek)
 
-Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a
+Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a Sebesség értéket, már többször is?
 
 <br />
 
@@ -70,7 +70,7 @@ Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a
 - eldobom, kardot rántok és harcolok
 - ilyenkor ez hogy menjen? (támadások száma, támadási sorrend)
 
-Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen lőni nyílpuskával.
+Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen lőni nyílpuskával és csak az újratöltéssel lehet foglalkozni a kövésen kívül. Ekkor "Mozgás - lecövekelt" Hatás éri (erre kéne külön Státusz is, nem? A Hatásokat nem osztjuk, csak Státuszokat).
 
 <br />
 
