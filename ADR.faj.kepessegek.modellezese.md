@@ -64,16 +64,17 @@ Kevert fajúaknál lehet, de van fonákja ✅
 
 🟡Márk: A Bestiáriumban vannak olyan fajok, amelyek az új faji template segítségével játszható fajjá alakíthatóak, ezáltal bővítve a játékosok opcióit. Próbálok párat kigyűjteni, megjelölve (🔆) a reálisabban JK-vá emelhető fajokat:
 
-- Anatyda 🔆
+
 - Feenhar 🔆
 - Gyíklény 🔆
 - Kineta 🔆
 - Mutáns ork 🔆
-- Wier 🔆
 - Zagnol 🔆
 - Buzzgoblin
 - Dvorgaz
-- Erdőpille
+- Erdőpille: Belső síkok lényeinek idézése
+  - Apró természetszellemek idézése
+  - Szélszellem
 - Gépszolga
 - Gliád
 - Hómanó
@@ -84,6 +85,43 @@ Kevert fajúaknál lehet, de van fonákja ✅
 - Ogár
 - Sáskaharcos
 - Tűzkobold
+
+
+___
+- Anatyda: Természetes anyagok mágiája
+    - csak saját testére hat
+    - alacsony szint: ruháját átalakítja. Álcázás/Álruha próba. A varrást ússza meg.
+    - magas szinten tud más fajjá
+- Amund: Asztrálmágia
+- Dzsenn: Mentálmágia
+- Khál: Külső síkok lényeinek idézése
+  - démonok ellen passzív ellenállás
+  - démonok érzékelése
+  - plusz sebzés démonok ellen
+- Elf: Időmágia
+- Északi ember: Életerő Manipulálása
+  - korgok
+  - gyorsabb gyógyulás magára
+  - betegségimmunitás
+- Déli ember (pyar, godoni)
+  - Elemi mágia
+- Kyr: Sors befolyásolás
+  - Kapsz `+1` Szilánk pontot: 5, 10, 15.szinten
+- Gnóm: Illúziók
+  - rejtőzködéshez
+- Goblin: Belső síkok lényeinek idézése
+  - kisállatok, növények befolyásolása
+  - denevér, pókok, patkányok, sakál, vaddisznó
+- Ork: Nekromancia
+- Törpe: Természetes anyagok mágiája
+  - kövek
+- Udvari ork: 
+- Wier: Életerő Manipulálása (vér formájában életerő elszívás)
+
+
+Természeti jelenségek ???
+  - sámánisztikus hatások
+
 
 Vissza lehet emelni a **Wier** fajt a játékba, a tápjaik jól lekezelhetőek az új template segítségével. Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik. Az udvari ork szerintem maradjon külön faj, önálló faji tradícióval. Az arkánum akár megegyezhet az orkokéval, csak "más varázslatok vannak benne". Bár én még arkánumból is másikat adnék nekik szívem szerint.
 
