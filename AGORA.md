@@ -4,17 +4,28 @@
 
 ## [Kocsihajtás fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kocsihajtas.md)
 
-Legutóbbi Agóra után
-- Szabad Fortély lesz: Lovaglás kiterjesztése (1,2)
-- Probléma: a Szabad Fortélyok csak 1 fokúak!!!
+Hackathon:
+- `1.fok`: `TÉ/VÉ: +4`, Lovasszekér, ökrösszekér, postakocsi elvezetése
+    - Lovaglás/Léglovaglás - `3.szint`
+- `2.fok`: `TÉ/VÉ: +8`, Harci szekerek, nagy fogatok kezelése
+    - Lovaglás/Léglovaglás - `6.szint`
+- `3.fok`: `TÉ/VÉ: +12`, Harci szekerek, nagy fogatok kezelése
+    - Lovaglás/Léglovaglás - `9.szint`
 
-🟢Bálint: én megtartanám a jelenlegi `2 fokú` általános fortély formájában.
-- `1.fok`: Lovasszekér, ökrösszekér, postakocsi elvezetése alap sebességen.
-- `2.fok`: Harci szekerek, nagy fogatok kezelése. Nagysebességű száguldás kocsival.
+<br />
 
-VAGY
+---
+## Fortélyok: ne legyenek Tulajdonság követelményei?
 
-Legyen simán 1 fokú általános fortély. Minden sebesség, járgány benne van.
+Hackathon:
+- Márk szerint NE legyenek
+- Bálint: meggyőzött
+- Freevo: OK
+
+---
+## Követelmény
+
+"🔒 **Követelmény**" helyett csak: "🔒"
 
 <br />
 
@@ -25,13 +36,7 @@ Erre jutottunk: [Lexikum](https://github.com/kaktusztea/szilankrpg/blob/master/m
 
 Kérdés: Kell -e hozzá a [Térképészet Szabad Fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.szabad/terkepeszet.md) (kiterjesztésként), vagy olvasásra elég simán a képzettség?
 
-<br />
-
----
-## [Sokkból kijövetel](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#kij%C3%B6vetel-sokkb%C3%B3l)
-
-- Kicsit zavaros az `1,2,3` pont. Tisztázni.
-- Baromira túlbonyolított az egész. Egyszerűsíteni.
+✅ IGEN. A bonyolultabb téréképeknél. Az egyszerűbbnél is kell, de annyira alacsony a célszám, hogy nem is kell dobni.
 
 <br />
 
@@ -61,6 +66,13 @@ Ha lőtt, utána a köv. körben újra lőhet `1`-et? Ha eléri a Sebesség ért
 
 Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehessen lőni nyílpuskával és csak az újratöltéssel lehet foglalkozni a lövésen kívül. Ekkor "Mozgás - lecövekelt" Hatás éri (erre kéne külön Státusz is, nem? A Hatásokat nem osztjuk, csak Státuszokat).
 
+✅ Minden 2. körben tudsz lőni. Ha van Gyors újratöltés, akkor
+- körönként 1x tud lőni már
+- nem kap Sebesség értéket
+- Követelmény: Lövészet: `8.szint`
+
+✅ Gyors újratöltést fortélyt átírni a fentiek szerint
+
 <br />
 
 ---
@@ -77,7 +89,23 @@ Bálint: szerintem az lenne a cél, hogy körönként mindenképp max `1x` lehes
 
 Ha igen, akkor emeljünk a Manőverek Nehézség célszámain?
 
+✅  Emeljünk a Nehézségeket: 2-vel
+
+Ha már `1` méret kategória van két karakter között, akkor a kisebb már nem tud Belhatcos manővereket alkalmazni  nagyobbon.
+
+#### ✅ Méretek
+
+- 065_01_07_lenyek.md
+- Jellemzően fajokat osztályozunk méret kategóriákba. Legyen "Kicsi" is.
+- "Kicsi": Gnóm, Goblin, Kineta
+- Normál méret: ember, khál,
+
 <br />
+
+---
+### ✅ Új játszható faj: Kineta
+
+Lásd M.
 
 ---
 ## Fortély review, táp-kategóriák ( [Proton Sheets táblázat](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k) )
@@ -90,6 +118,16 @@ Már csak a Harci fortélyok vannak hátra.
 ## Képzettség review (  [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) )
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
+
+Daráló
+- `1. fok`:
+    - `1db` támadásra `-3`, a többi marad `-4`
+    - Köv: Mf 2
+    - Kétkezes harcban csak akkor tudod használni, de csak ha mindkét fegyverre megvan az Mf-2
+- `2.fok"
+    - Köv: Mf 3
+    - minden plusz támadásra `-3`
+    - Kétkezes harcban csak akkor tudod használni, de csak ha mindkét fegyverre megvan az Mf-3. Ha nincs, akkor csak az alacsonyabb fok érvényesül
 
 <br />
 
