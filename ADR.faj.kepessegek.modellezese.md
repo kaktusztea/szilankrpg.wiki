@@ -60,34 +60,23 @@ Kevert fajúaknál lehet, de van fonákja ✅
 
 <br />
 
-### Fajok összegyűjtése
+### Fajok és arkánumaik
 
-🟡Márk: A Bestiáriumban vannak olyan fajok, amelyek az új faji template segítségével játszható fajjá alakíthatóak, ezáltal bővítve a játékosok opcióit. Próbálok párat kigyűjteni, megjelölve (🔆) a reálisabban JK-vá emelhető fajokat:
-
-
-- Feenhar 🔆
-- Gyíklény 🔆
-- Kineta 🔆
-- Mutáns ork 🔆
-- Zagnol 🔆
+- Elar: ⭕
+- Feenhar: Elemi mágia
+  - levegő (tudnak repülni)
+- Gyíklény (Snil): Térmágia
+- Kineta
+  - Pszi / Aura
 - Buzzgoblin
-- Dvorgaz
 - Erdőpille: Belső síkok lényeinek idézése
   - Apró természetszellemek idézése
   - Szélszellem
-- Gépszolga
-- Gliád
-- Hómanó
-- Homoki elf
-- Ilflind
-- Illouquid
-- Kobold
-- Ogár
-- Sáskaharcos
-- Tűzkobold
-
-
-___
+- Hómanó: Elemi mágia (víz)
+- Homoki elf: Elemi mágia (föld)
+- Tűzkobold: Elemi mágia (tűz)
+- Sáskaharcos: Természeti mágia
+- Kobold: Természeti mágia
 - Anatyda: Természetes anyagok mágiája
     - csak saját testére hat
     - alacsony szint: ruháját átalakítja. Álcázás/Álruha próba. A varrást ússza meg.
@@ -95,10 +84,11 @@ ___
 - Amund: Asztrálmágia
 - Dzsenn: Mentálmágia
 - Khál: Külső síkok lényeinek idézése
-  - démonok ellen passzív ellenállás
+  - démonok ellen passzív ellenállás. Nem rémíti meg őket egy démon.
   - démonok érzékelése
   - plusz sebzés démonok ellen
-- Elf: Időmágia
+- Elf: Természeti jelenségek
+- Kráni elf: Természeti jelenségek
 - Északi ember: Életerő Manipulálása
   - korgok
   - gyorsabb gyógyulás magára
@@ -106,7 +96,7 @@ ___
 - Déli ember (pyar, godoni)
   - Elemi mágia
 - Kyr: Sors befolyásolás
-  - Kapsz `+1` Szilánk pontot: 5, 10, 15.szinten
+  - Kapsz `+1` Szilánk pontot: `5,10,15.szinten`
 - Gnóm: Illúziók
   - rejtőzködéshez
 - Goblin: Belső síkok lényeinek idézése
@@ -114,18 +104,16 @@ ___
   - denevér, pókok, patkányok, sakál, vaddisznó
 - Ork: Nekromancia
 - Törpe: Természetes anyagok mágiája
-  - kövek
-- Udvari ork: 
+  - kövek, ércek
+- Udvari ork: Aura
+  - A rá irányuló varázslatokat elnyeli. Visszaalakulnak Manává, amikor az auráját éri és elnyeli.
+  - X Erősséget (Manát) magába szív a rá irányulő varázslatokból
+  - X Erősség alatt nem hat rá varázslat. Ez egyre magasabb lesz a szint felett.
+  - "Egyes At-Will varázslatok ellen véd" (vezérfonál számunkra)
+  - X méteren belül muxik: (X + képzettség szint)
 - Wier: Életerő Manipulálása (vér formájában életerő elszívás)
 
-
-Természeti jelenségek ???
-  - sámánisztikus hatások
-
-
-Vissza lehet emelni a **Wier** fajt a játékba, a tápjaik jól lekezelhetőek az új template segítségével. Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik. Az udvari ork szerintem maradjon külön faj, önálló faji tradícióval. Az arkánum akár megegyezhet az orkokéval, csak "más varázslatok vannak benne". Bár én még arkánumból is másikat adnék nekik szívem szerint.
-
-Tudom extrém, de a Gépszolgához illene a Teremtés titkos arkánuma. És ezen logikát követve lehet a gnómokhoz is.
+Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik. 
 
 ---
 ## Függőségek, TODO
