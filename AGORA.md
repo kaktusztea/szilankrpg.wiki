@@ -15,12 +15,14 @@ Hackathon:
 <br />
 
 ---
-## Fortélyok: ne legyenek Tulajdonság követelményei?
+## Fortélyoknak ne legyenek Tulajdonság követelményei
 
 Hackathon:
 - Márk szerint NE legyenek
 - Bálint: meggyőzött
 - Freevo: OK
+
+TODO: minden fortélynál törölni a Tulajdonság követelményeket.
 
 ---
 ## Követelmény
