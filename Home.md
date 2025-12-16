@@ -13,17 +13,16 @@
 
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
 - `2.` **AGÓRA**: [Képzettség review Proton Sheets](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) - NEXT: Észlelés
-- `3.` **AGÓRA**: [Fortélyok review Proton Sheets](https://drive.proton.me/urls/ZS995K1VSC#MJzSvg1wxz3k) - Harci fortélyok vannak már csak hátra
-- `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
-- `5.` **AGÓRA**
+- `3.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
+- `4.` **AGÓRA**
   - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)  - @Bálint: ezeket egyesíteni 1 doksiba
   - [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio)
   - KF (Különleges fegyver): Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
-- `6.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
-- `7.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `8.` **GAME**: [Feature tesztek](feature.teszt)
-- `9.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
-- `10.` Mágiarendszerbe belekezdeni
+- `5.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `6.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `7.` **GAME**: [Feature tesztek](feature.teszt)
+- `8.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `9.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
