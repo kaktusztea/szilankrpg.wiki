@@ -78,6 +78,8 @@ Hackathon:
 
 TODO: minden fortélynál törölni a Tulajdonság követelményeket.
 
+<br />
+
 ---
 ## Követelmény
 
@@ -97,9 +99,11 @@ Kérdés: Kell -e hozzá a [Térképészet Szabad Fortély](https://github.com/k
 <br />
 
 ---
+## Nyílpuska használata
 
-✅ Minden 2. körben tudsz lőni. a Mozgásodat is elhasználhatod.
-Ha van Gyors újratöltés, akkor
+Minden 2. körben tudsz lőni. a Mozgásodat is elhasználhatod. Nincs Sebesség értéke a nyílpuskáknak.
+
+Ha van [Gyors újratöltés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/gyors_ujratoltes.md), akkor
 - körönként 1x tud lőni már
 - nem kap Sebesség értéket
 - Követelmény: Lövészet: `8.szint`
@@ -117,6 +121,8 @@ Ha igen, akkor emeljünk a Manőverek Nehézség célszámain?
 ✅  Emeljük a Nehézségeket: 2-vel
 
 Ha már `1` méret kategória van két karakter között (normál-kicsi, nagy-normál), akkor a kisebb már nem tud Belhatcos manővereket alkalmazni  nagyobbon.
+
+<br />
 
 ---
 ## ✅ [Lény méretek](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md)
