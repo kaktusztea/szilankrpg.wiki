@@ -136,7 +136,7 @@ Ha már `1` méret kategória van két karakter között (normál-kicsi, nagy-no
 ---
 ## Faj misztériumok
 
-- [ADR doksi](ADR.faj.kepessegek.modellezese.md) feldolgozása
+- [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása
 - Karakteralkotón átvezetni!
 
 (( 9.szinttől - másra is alkalmazható ?? ))
