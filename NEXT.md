@@ -19,7 +19,8 @@ Kicsit több magyarázat.
 ---
 ## Faj misztériumok
 
-[ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása. Új faj-misztérum képzettségek, faj-arkánum képzettségek bevezetése.
+- Egy [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kiválasztani a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
+- [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása. Új faj-misztérum képzettségek, faj-arkánum képzettségek bevezetése.
 
 
 (( 9.szinttől - másra is alkalmazható ?? ))
