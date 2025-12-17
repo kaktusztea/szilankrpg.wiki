@@ -3,39 +3,37 @@
 
 Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
-<br />
-
 Hogyan modellezzük a fajok egyedi képességeit, egyedi jellemzőit?
 
 <br />
 
 ---
-## ⚜️`MODELL-A`: Faj Hátterek, mint keret, benne Faj-misztérium képzettségekkel
+# ⚜️`MODELL-A`: Faj Hátterek, mint keret, benne Faj-misztérium ás Faj-arkánum képzettségekkel
 
-### Faj template: Faj Hátterek
+## Faj template: Faj Hátterek
 
-A Faj Hátterek lesznek a keret, amelyek összefogják az alábbiakat:
+A **Faj Hátterek** lesznek a keret, amelyek összefogják az alábbiakat:
 
 - `1.` Egyes Tulajdonság határok eltérése a standard `[-5;+5]` tartománytól
 - `2.` Egyes spéci Érzék-fortélyok felvehetősége (Infralátás, Ultralátás, Barlangi tájékozódás)
-- `3.` Faj misztérium képzettség, ami egy mágikus arkánumhoz kapcsolódik (pl. Amund Asztrál). Lehet különféle fajoknak ugyanaz az Arkánumuk, de más képességekkel.
+- `3.` Faj misztérium képzettség
+- `4.` Faj-Arkánum, ami egy mágikus arkánumhoz kapcsolódik (pl. Amund Asztrál). Lehet különféle fajoknak ugyanaz az Arkánumuk, de más képességekkel.
   - ez adja a misztikus képességeket. Például nem kell hozzá varázstradíció hogy psziből (is) használhatja a Mentálmágiát a dzsenn.
   - lehetnek követelményei: pl. pszí dzsennél
   -  gyakorlatilag egy gyengébb mágiaiskola. Minden fajhoz 1 Arkánum van kötve
     - Pl. Amund: gyengébb Amund-Asztrál mágiaiskola
     - Pl. Dzsenn: gyengébb Dzsenn-Mentál mágiaiskola
-- `4`. Faj fortélyok
-  - Khál: "Természetes fegyver"
-  - Ember: 2 ÉP / óra gyógyulás
-- Ajánlások (fortélyok, képzettségek)
-- Tiltások, limitek, nehézségek
+  - Minden faj kap ehhez az arkánumához `1 db` [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek), amivel finomítjuk és behatároljuk, hogy mit és milyen formában tudja az adott faj gyakorolni különleges képességeit.
+- `5`. Faj fortélyok
+  - Khál: "Természetes fegyver" felvehető
+- `6.` Ajánlások (fortélyok, képzettségek)
+- `7.` Tiltások, limitek, nehézségek
   - pl. elf nekromanciát nehezebben tanulja
   - ember mindent ugyanúgy tud
   - kulturális korlátok: x arkánumot nem tanítanak
 
-### Faj misztérium képzettség (`3.`)
-
-Ez minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/107_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
+---
+## Faj misztérium képzettség (`3.`)
 
 A fajok spécijeit ezen faj-misztérium képzettség egyes szintjei alá toljuk be.
 
@@ -47,28 +45,26 @@ A fajok spécijeit ezen faj-misztérium képzettség egyes szintjei alá toljuk 
 - [Faj misztérium: Ork](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_ork.md)
 - [Faj misztérium: Törpe](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_torpe.md)
 
+---
+## Faj-arkánum képzettség (`4.`)
+
+Ez minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/107_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
+
+Minden faj kap ehhez az arkánumához `1 db` [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek), amivel finomítjuk és behatároljuk, hogy mit és milyen formában tudja az adott faj gyakorolni különleges képességeit.
+
 <br />
 
 ---
-## Fejlett-látás, Fejlett-hallás, Fejlett-szaglás fortélyok
+## Fajok és arkánumaik
 
-Csak egyes fajok vehessék fel, ember ne?
-
-Kevert fajúaknál lehet, de van fonákja ✅
-
-🟣**Freevo**: Sztem jó a mostani "Faj-háttér" követelmény, nem változtatnék rajta semmit. Esetleg annyival kiegészíteném, hogy mi lenne, ha csinálnánk egy "kevert faj" hátteret, ami a játékos által kusztomizálható. Szóval magyarul nem dolgozzuk ki külön az összes lehetséges fajkombinációt, pl. dzsenn-ember, amund-elf, mittudomén, hanem azt mondjuk, hogy van egy "kevert faj háttér", amihez lehet választani 1 db olyan fortélyt, aminek alapból faji követelménye van. Ebbe a logikába bekavar ugye a félelf és a kyr-vérű, de mondhatjuk azt, hogy a szabályok értelmében ezek önálló fajnak számítanak, viszont egy félelf és egy sima ember keveréke már (ugyan genetikailag teljesen embernek számít, de) felvehet egyetlenegy fejlett érzékszervet, mondjuk egy "Fejlett látás"-t VAGY egy "Fejlett hallás"-t, de slussz-passz semmi mást. Ezt azért vezetném be, mert alapvetően az a Szilánk szemlélete, hogy mi odaadjuk a játékosnak az összes alkatrészt, és szerelje össze magának a karakterét azokból. Szóval én megteremteném a lehetőségét ennek a fajta faj-kusztomizációnak is, pont ugyanazért, amiért a kasztokat se nevezzük kasztoknak. Szóval lényeg hogy a klasszikus M.Ó.K.U.S. kasztbeli megkötéseit is kidobtuk, akkor hasonlóképp kidobhatjuk a faji megkötéseket is, de azért észszerű keretek között. 
-
-<br />
-
-### Fajok és arkánumaik
-
-- Elar: ⭕
+- Elar: Aura
+  - auralátás, aura-hangolás, aurapajzs, érzelmi/térbeli lenyomatok olvasása, finom befolyásolása
 - Feenhar: Elemi mágia
   - levegő (tudnak repülni)
 - Gyíklény (Snil): Térmágia
 - Kineta
   - Pszi / Aura
-- Buzzgoblin
+- Buzzgoblin: Belső síkok lényeinek idézése (Vudu!)
 - Erdőpille: Belső síkok lényeinek idézése
   - Apró természetszellemek idézése
   - Szélszellem
@@ -113,7 +109,7 @@ Kevert fajúaknál lehet, de van fonákja ✅
   - X méteren belül muxik: (X + képzettség szint)
 - Wier: Életerő Manipulálása (vér formájában életerő elszívás)
 
-Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik. 
+Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik.
 
 ---
 ## Függőségek, TODO
