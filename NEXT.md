@@ -7,6 +7,14 @@
 
 Átformázni code block-ba a Hatásokat.
 
+harci_laz: Hatás részt code block-ba? Vagy túl bonyolult lenne?
+
+harcos_elme: 4.fok Hatás átfogalmazni
+
+kinokozas: Hatás code block?
+
+vakharc Hatásokat code-block-ba
+
 <br />
 
 ---
