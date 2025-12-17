@@ -19,29 +19,10 @@ Kicsit több magyarázat.
 ---
 ## Faj misztériumok
 
-- Egy [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kiválasztani a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
 - [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása. Új faj-misztérum képzettségek, faj-arkánum képzettségek bevezetése.
+- Egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kapsz a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
 
-
-(( 9.szinttől - másra is alkalmazható ?? ))
-
-1. Faj misztérium képzettség (== "Mágia Tradíció")
- - nem kapja meg a Metamágiát
- - de valami alap dolgot igen
-- esetleg ennek kulcs szintjei unlockolnak
-  - módszereket
-  - hatótávot/időtartamot (csak magára, másra is, stb)
-2. Faj Arkánum képzettség
- - ebben vannak a varázsképességek
- - gondolati szinten aktiválható. Nem kell hadonászni.
-
-
-Kyr sors bef. Szilánk
-Kaland elején 1 dobás, te döntöd el, hogy melyikre dobsz.
-Átlagos: +1 Szilánk jár
-Nehéz: +2 Szilánk jár
-N. Nehéz: ...
-Ha rontasz, nem jár plusz Szilánk.
+<br />
 
 ---
 ## Szöveggondozás és "Nyesegetés"

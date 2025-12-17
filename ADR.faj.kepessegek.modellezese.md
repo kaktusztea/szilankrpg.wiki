@@ -37,6 +37,15 @@ A **Faj Hátterek** lesznek a keret, amelyek összefogják az alábbiakat:
 
 A fajok spécijeit ezen faj-misztérium képzettség egyes szintjei alá toljuk be.
 
+Faj misztérium képzettség (== "Mágia Tradíció")
+- Egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kapsz a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
+- nem kapja meg a Metamágiát
+- de valami alap dolgot igen, hogy legyen értelme növelni.
+- esetleg ennek kulcs szintjei unlockolnak
+  - módszereket
+  - hatótávot/időtartamot (csak magára, másra is, stb)
+
+Fajok misztérium képzettségei
 - [Faj misztérium: Anatyda](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_anatyda.md)
 - [Faj misztérium: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md)
 - [Faj misztérium: Elf](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_elf.md)
@@ -45,8 +54,13 @@ A fajok spécijeit ezen faj-misztérium képzettség egyes szintjei alá toljuk 
 - [Faj misztérium: Ork](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_ork.md)
 - [Faj misztérium: Törpe](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_torpe.md)
 
+Kérdéses: más célpontra csak `9.szinttől` (?) alkalmazható?
+
 ---
 ## Faj-arkánum képzettség (`4.`)
+
+ - Ebben vannak a varázsképességek.
+ - Gondolati szinten aktiválható. Nem kell hadonászni.
 
 Ez minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/107_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
 
@@ -92,7 +106,12 @@ Minden faj kap ehhez az arkánumához `1 db` [varázslási módszert](https://gi
 - Déli ember (pyar, godoni)
   - Elemi mágia
 - Kyr: Sors befolyásolás
-  - Kapsz `+1` Szilánk pontot: `5,10,15.szinten`
+  - `MODELL-A`: Kapsz `+1` Szilánk pontot: `5,10,15.szinten`
+  - `MODELL-B`: Kaland elején `1 db` képzettségpróba dobás, te döntöd el, hogy milyen Nehézségre.
+    - Átlagos: +1 Szilánk jár
+    - Nehéz: +2 Szilánk jár
+    - N. Nehéz: ...
+    - Ha rontasz, nem jár plusz Szilánk.
 - Gnóm: Illúziók
   - rejtőzködéshez
 - Goblin: Belső síkok lényeinek idézése
