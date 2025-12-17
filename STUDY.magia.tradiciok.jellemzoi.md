@@ -15,6 +15,9 @@ Tradíciónként lesznek csoportosítva a varázslatok
 
 Mágia Tradíció 3.-6. Szintig erős komponens-függőség
 
+- Egyedi isten-varázslatok használatát a Mágia tradíció szintjéhez kötjük?
+- Mágia hatalmat is ehhez kötjük??
+
 ---
 ### Papi mágia
 
@@ -35,6 +38,7 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
 ---
 ### Magasmágia
 
+- Ars Magica szerű mágiarendszert használhatnánk. Flexibilis, nagy szabadság, nincs alternatív fizika
 - legtudományosabb
 - legkevésbé itt kellnek a komponensek. Nagyon magasszintűeknél lehet, de azok drágák.
 - Tudományos ismeretanyagot ad, a konkrét arkánumok ismeret képzettségként is funkcionálnak. Sok tudományos ismerete van a mágiáról. "Sokat olvastam a haragról." - Asztrálmágus
@@ -54,7 +58,7 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
   - Olyan erőkkel játszanak, amiket nem feltétlenül értenek
   - Vannak detektálós varázslataik (jobb, mint a pap), de alap megérzéseik nincsenek varázslás nélkül (rosszabb, mint a Magasmágia)
 
-- Előny: 
+- Előny:
   - viszont nem operál durva komponensekkel magasabb szintteken sem. Pl. akasztott ember zsírja drágakő helyett.
 
 ---

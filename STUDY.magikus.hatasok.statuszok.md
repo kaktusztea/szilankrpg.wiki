@@ -1,15 +1,26 @@
-# Mágikus Hatások, Státuszok TODO
-
-
----
----
-# MÁGIA✨
-
----
-## ✨Mágikus státuszok
+# ✨Mágikus Hatások, Státuszok
 
 Kifejteni őket.
 
+---
+## Időmágia harcban
+
+Új Státuszokkal kezeljük majd:
+
+### "Belassult idő: 1,2,3"
+
+pl. Belső idő (ha lesz) (csak szellemi gyorsulás): +1  - ez a max, mert a test maximumát lehet csak elérni.
+
+### "Felgyorsult idő: 1,2,3"
+
+Ugyanez csak másik irányban.
+
+### Hatások mindkettőnél
+
+- Hátrány-1,2 - Előny+1,2
+- esetleg némi fix plusz harcérték, de nem sok. Ezzel meg tudjuk előzni az overpowert.
+
+---
 ### Varázslás képesség elvesztése - HATÁS
 
 NE IDE - ez Hatás (valamilyen Státusz hatására)
