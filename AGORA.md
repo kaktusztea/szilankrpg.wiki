@@ -39,7 +39,11 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ### → [Diszciplínák](STUDY.pszi.diszciplinak.md)
 
 Probléma: `1 db` képzettség adja a Mágiaellenállást, Mágikus Akaratot és a diszciplínák alkalmazási szintjét is.
-Ez  így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe.
+Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe.
+
+Lehet, hogy kéne mégis külön:
+- Aurafejlesztés képzettség: Mágikus akart ÉS Mágiellenállás
+- Diszciplínák képzettség
 
 <br />
 
