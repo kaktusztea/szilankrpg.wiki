@@ -9,3 +9,8 @@ replacementPatterns:
   - pattern: '^([A-Za-z0-9._-]+)$'
     replacement: '$1.md'
 
+ignorePatterns:
+  - pattern: 'https://www\.libreoffice\.org/.*'
+  - pattern: 'https://groups\.oasis-open\.org/.*'
+  - pattern: 'https://progress-bar\.xyz/.*'
+  - pattern: 'https://lfg.hu/.*'
