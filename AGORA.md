@@ -44,7 +44,7 @@ Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon ta
 Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
 - Mágikus akarat: okozásnál ez adná az Aura erejét
 - Aurafejlesztés: Mágiellenállást ad
-  - Lehetnének kiterjesztő fortélyok, hogy pl. csak 1 adott arkánum ellen +2 ellenállást ad.
+  - Lehetnének kiterjesztő fortélyok, hogy pl. `1` konkrét arkánum ellen +2 ellenállást ad.
 - Diszciplínák képzettség
   - Kiterjesztő fortélyok pl. Telepátia, Telekinézis, stb.
 
