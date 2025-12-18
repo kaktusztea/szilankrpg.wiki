@@ -2,6 +2,8 @@
 
 Jó lenne megújítani, kalandosabbá, kiszámíthatatlanná, hangulatosabbá tenni a mágiát. Eltávolodni a pontköltéses modelltől.
 
+Lásd még: [ADR.tradiciok.modellezese](ADR.tradiciok.modellezese.md)
+
 ---
 ## Megoldási modellek
 
@@ -30,11 +32,10 @@ Mágikus akarat vs. Mágiaellenállás: [Átütés vs Aura](https://github.com/k
 <br />
 
 ---
-## ⚜️`MODELL-B`
+## ⚜️~~`MODELL-B`~~: Mana pont és tsai
 
 ### Mágia alapok
 
----
 - Mágia tradíciók: 50KP ; Követelményeik vannak.
 - 1 Mana pont = 3KP
 - Max „vehető” mana = ???? x 10)
@@ -54,11 +55,12 @@ Alapból a varázslás a manatestben tárolt manából történik, melyet az elm
 
 
 ### Összevont mágiaiskola modell
+
 Nem több, csak 1 Tűzmàgia iskola lesz, minden Tradíció azt használja, viszont nem minden tradíció ismer minden formulát belőle.
 
-Az egyes formuláknál oszlopok (tradíciók), ahova az van beírva, mennyi a "delta" az alapállapothoz képest. Pl. Fénycsóva (Fénymágia): Bárd +3 szint delta. 
-Több sor van 1 formulához: a különböző bonyolultságú fajtáihoz x. szinthez rendelve. 
-Ezt tologatják a delták. 
+Az egyes formuláknál oszlopok (tradíciók), ahova az van beírva, mennyi a "delta" az alapállapothoz képest. Pl. Fénycsóva (Fénymágia): Bárd +3 szint delta.
+Több sor van 1 formulához: a különböző bonyolultságú fajtáihoz x. szinthez rendelve.
+Ezt tologatják a delták.
 
 ### ⚡Példa
 
@@ -97,6 +99,7 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 
 
 ### Maximum és Felvonható manapont fogalma
+
 - Max mana: maximum manatestbe befogadható manapont mennyiség
 - Felvonható mana: egy varázslatba max ennyi manapontot képes egyszerre befektetni\
 (legyen mondjuk a manaigény (vagy max mana?) fele, vagy 2/3-a)\
@@ -105,6 +108,7 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 - Spéci pszí diszciplína: +x Ψp-ért +10% lehet az egyben felvonható mana
 
 ### Mana vissza/kinyerés, manaholt területek
+
 - A manatestbe a manakinyerési módszerekkel lehet visszagyűjteni a manát az Energiagyűjtés diszciplína segítségével.
   - Kérdés: tradíciónként legyenek eltérő manakinyerési módok, vagy ez legyen egységes?
 - Manaholt területen: a varázsló nem képes Manát begyűjteni a manatestbe semmilyen energiagyűjtési móddal, viszont varázsolni továbbra is tud. Esetleg kerülhetnének kicsit többe is a varázslatok, mert a holt terület a manasíkon – mint vákuum az űrben – plusz mennyiséget „szippant” a manatestből, mikor abból kiáramlik a formázandó mana. (+20% Mana Pont költség). A varázsló ilyenkor úgy érzi, mintha lassan szipolyoznák, ugyanaz a varázslat többet „lop” tőle, mint máskor. Esetleg percenként varázslás nélkül is elveszíthetne 1MP-ot (szivárgás), ha nem koncentrál rá folyamatosan (akkor megszűnik a szivárgás), de az hosszú távon kimerítő.
@@ -115,7 +119,7 @@ Vagy fordítva, ha úgy akarjuk: a fentiek nem feltételek, hanem biztos tudás 
 ### Külső mana használata (manahálóból)
 
 Legyen lehetőség a külső (nem manatestben tárolt) manából direktben is varázsolni. Ebben még nincs végleges megállapodás, hogy hogyan legyen. Kézenfekvő lenne a Metamágia alá betenni egy ilyen mozaikot, amit hozzá kell fűzni a varázslathoz), de az már így is baromi erős. Esetleg külön tanulandó, Metamágia alá felvehető mágikus fortély...  (mint a tápos pszí diszciplínáknál).
-Mindenesetre külön mozaik, amit hozzá kell fűzni a varázslathoz. 
+Mindenesetre külön mozaik, amit hozzá kell fűzni a varázslathoz.
 
 - Úgy kell belőni, hogy manaigénye (ha lesz egyáltalán) ne tegye értelmetlenné a használatát.
 - Manaholt területen hatástalan
@@ -123,4 +127,4 @@ Mindenesetre külön mozaik, amit hozzá kell fűzni a varázslathoz.
 - A mágiaiskolák képzettségpróbáinak célszáma ⭕X-el emelkedik.
 -  Meg kell határozni, hogy a varázslat manaigényének max mekkora részét lehessen külső forrásból fedezni
 
-<br />
+---

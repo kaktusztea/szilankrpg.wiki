@@ -53,6 +53,19 @@ Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
 <br />
 
 ---
+## Tradíciók
+
+Tradíció: csak 1 vehető fel (mágikus indok: a lélek csak egy ilyen forráshoz kapcsolódhat)
+- önkéntes szikra
+
+Faj misztériumhoz odaírni: mechanikában a tradíciónak felel meg.
+- faj szikra
+
+Vagy hívjuk Faj-Tradíciónak őket? Jó is meg összezavarós is egyszerre.
+
+<br />
+
+---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
 A leírásukban megadott kombinálási engedélyek/tiltások jók így?

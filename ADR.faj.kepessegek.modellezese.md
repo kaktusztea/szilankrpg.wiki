@@ -37,12 +37,12 @@ A **Faj Hátterek** lesznek a keret, amelyek összefogják az alábbiakat:
 
 A fajok spécijeit ezen faj-misztérium képzettség egyes szintjei alá toljuk be.
 
-Faj misztérium képzettség (== "Mágia Tradíció")
-- Egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kapsz a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
+Faj misztérium képzettség (olyan, mint a "Mágia Tradíció")
+- `1 db` konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) fel kell venned hozzá. Karakteralkotó faj-táblázatba is betenni.
 - nem kapja meg a Metamágiát
 - de valami alap dolgot igen, hogy legyen értelme növelni.
-- esetleg ennek kulcs szintjei unlockolnak
-  - módszereket
+- kulcs szintjei unlockolnak
+  - módszereket (Formázás, Áldás, stb.) - egy adott pool-ból, ami faj-specifikus
   - hatótávot/időtartamot (csak magára, másra is, stb)
 
 Fajok misztérium képzettségei
@@ -54,7 +54,15 @@ Fajok misztérium képzettségei
 - [Faj misztérium: Ork](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_ork.md)
 - [Faj misztérium: Törpe](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_torpe.md)
 
-Kérdéses: más célpontra csak `9.szinttől` (?) alkalmazható?
+### Megvitatandó ötletek
+
+- más célpontra csak `9.szinttől` (?) alkalmazható?
+
+### Karakteralkotó TODO
+
+- Választható varázslási módszerek
+
+<br />
 
 ---
 ## Faj-arkánum képzettség (`4.`)

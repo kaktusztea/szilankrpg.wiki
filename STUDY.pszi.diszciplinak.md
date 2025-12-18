@@ -2,9 +2,12 @@
 
 Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a többi meg része lesz alapból az Aurafejlesztés képzettségnek.
 
-## KELL, Aurafejlesztést kiterjesztő fortélyok
+## Aurafejlesztést kiterjesztő fortélyok lesznek
 
 - Auraérzékelés
+- Aurarejtés
+  - Míg leplezed, addig az Aurád valós értéke kicsit csökken.
+  - Nem tudsz varázsolni
 - Telekinézis
   - 3 fokú
   - Kicsi, közepes, nagy tárgyak mozgatása növekedő Nehézség próbánál.
@@ -14,23 +17,28 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 - Tetszhalál
 - Pszi ostrom (még nem tudjuk, használjuk -e)
 
----
-## KELL, Aurafejlesztés képzettség része
 
+---
+## Aurafejlesztés képzettség részei lesznek alapból
+
+- Aurakiterjesztés
+  - Szellemkéz
+  - Zóna (csak `7.`szinttől ??)
 - Ébredés: fix Nehézségre kell dobni. Elalváskor "le lehet tiltani" fogadó oldalon.
 - Testhő változtatás: Csak megfagyás és hőguta elkerülése. Semmi más. Változó Nehézség.
 
+
 ---
-## Nem pszí, hanem mágia lesz
+## Nem pszí, hanem mágia formulák lesznek
 
 - Abszolút látás
 - Asztrálszem: Asztrál varázslat
 - Mentálszem: Mentál varázslat (minél magasabb annál kifinomultabb)
 - Csettintés. Helyette Auraérintés és akkor lehet. Vagy ha van mentálfonalad
-- Tudati háló: Varázslat. Mentálmágia.
+- Tudati háló: Mentálmágia.
 - Zavarás: Ez Metamágia, vagy Mentálmágia
-- Pszeudó. Ez Aurafejlesztés, mint arkánum formula.
-- Szinesztézia: Természeti jelenségek arkánum.
+- Pszeudó. Ez Aurafejlesztés, - mint arkánum -  formula
+- Szinesztézia: Természeti jelenségek arkánum
 
 
 ---
@@ -62,7 +70,7 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 
 
 ---
-## Codex diszciplínái - review kell
+## ⚜️ Codex diszciplínái - review kell
 
 | Diszciplína neve                    | Megjegyezés      |
 | ----------------------------------- | ---------------- |
@@ -98,7 +106,7 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 
 
 ---
-## Saját diszciplína ötletek
+## 💡 Saját diszciplína ötletek
 
 ### Radar
 
@@ -150,7 +158,7 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 
 
 ---
-## NEM KELL
+## NEM KELL ❌
 
 Ezeket kiszórtuk. Archívált lista.
 

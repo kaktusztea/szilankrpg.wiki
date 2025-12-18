@@ -9,6 +9,20 @@ Leírni nagy vonalakban, hogy milyen mégikus világképet társítunk az egyes 
 <br />
 
 ---
+## Erősség és komplexitás
+
+[Éles félkész anyag itt.](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_magia_alapszabalyok.md#var%C3%A1zsl%C3%A1s-menete)
+
+Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a komplexitást pedig az arkánum.
+
+---
+## Aurafejlesztés mint mágikus arkánum használata
+
+A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csak a [diszciplínázás](STUDY.pszi.diszciplinak) megy vele.
+
+<br />
+
+---
 ## Mágikus tradíciók későbbi tanulása ötlet
 
 Agóra: többen az ésszerű kezelésére. Egy elegáns megoldást keresni.
@@ -88,7 +102,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 ### 🔆 1. megbeszélés
 
 Kör elején megkérdezni h "akar valaki" varázsolni?
-- ha igen, akkor 
+- ha igen, akkor
 - amíg sorra nem kerül, addig mások láthatják a varázslat mellékhatását
 - ha pl. utolsó a varázsló, addig el tudnak mozogni (5+gyorsaság) m távolságnyit
   - 🔺 ez jó

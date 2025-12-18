@@ -182,7 +182,7 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 <br />
 
 ---
-## STUDY oldal minden Szférának, Arkánumnak
+## STUDY oldal minden Szférának, Arkánumnak / Tradíció
 
 Megcsinálni.
 
@@ -196,7 +196,7 @@ Megcsinálni.
 <br />
 
 ---
-## Aurarejtés
+## [Aurarejtés](STUDY.pszi.diszciplinak)
 
 Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
 
@@ -206,6 +206,7 @@ Vagy Fortély legyen az Aurafejlesztés képzettséghez?
 
 ---
 ## TODO: Varázslatok
+
 Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
 
 Első: Magasmágia - anyagmágia
@@ -278,9 +279,11 @@ Dobálós: **rizikó**-varázslat, kockázatos, próbás
 
 - rúnák
 - mozdulatok
+- komponensek
 - varázsigék
 - beleélés
 - rítus
+- összpontosítás
 
 <br />
 
@@ -305,3 +308,5 @@ Ez sehol nincs leírva. Kitalálni.
 
 - Codex Grimoire elolvasása!!
 - [lfg.hu - Mozaikmágia projekt](https://lfg.hu/forum/topic/8245-mozaikmagia-projekt/)
+
+---

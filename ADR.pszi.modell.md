@@ -20,17 +20,19 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ## ⚜️`MODELL-A`: Nincs Pszí, Aurafejlesztés alkalmazásai vannak
 
 **Aurafejlesztés** képzettség kell hozzá
+
 - van diszciplina, ami benne van
-- van diszciplina, ami ezt kiterjesztő (Erős) fortéllyal használató csak
+- van diszciplina, ami ezt (Erős) kiterjesztő fortéllyal használató csak
 
-Alkalmazás: Aurafejlesztés képzettségpróba.
 
-Adrenalinos helyzetben: Összpontosítás képzettségpróbát kellhet dobni.
+Mechanika:
+- Alkalmazás módja: Aurafejlesztés képzettségpróba.
+- Adrenalinos helyzetben: Összpontosítás képzettségpróbát kellhet dobni.
 
 <br />
 
 ---
-## ⚜️`MODELL-B`: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
+## ⚜️~~`MODELL-B`~~: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
 
 ### Pszí használat (arkánum) képzettség
 
@@ -60,7 +62,7 @@ Lehetővé teszi a diszciplínák kiterjesztését, alkalmazását másra is. 3 
 <br />
 
 ---
-## ⚜️`MODELL-C`: Pszí használat képzettség + kötelező Pszí kiterjesztés fortély
+## ⚜️~~`MODELL-C`~~: Pszí használat képzettség + kötelező Pszí kiterjesztés fortély
 
 Pszí használat képzettség adja a pyarroni diszciplínákat.
 
@@ -73,7 +75,7 @@ Pszí kiterjesztés fortély (4 fokú) is kell hozzá - ez a technika - megadja,
 <br />
 
 ---
-## ⚜️`MODELL-D`: Pszi Tradíció képzettség + Pszí arkánum képzettség
+## ⚜️~~`MODELL-D`~~: Pszi Tradíció képzettség + Pszí arkánum képzettség
 
 Pszi használat fortély is legyen inkább **Tradíció képzettség** és 1 db arkánum van alatta: Pszí alkalmazás/arkánum (ebben vannak a diszciplínák). A pszí fortélynak megfelelő fokok itt: `3, 6, 9, 12.` képzettség-szint.
 
@@ -82,9 +84,4 @@ Pszi használat fortély is legyen inkább **Tradíció képzettség** és 1 db 
 - Jó, mert mágiához hasonlatos struktúra
 - Rossz, mert túlbonyolított, a Tradíció képzettség, nem tudjuk, mit ad.
 
-<br />
-
 ---
-## Megjegyzések
-
-Nincs egyelőre.

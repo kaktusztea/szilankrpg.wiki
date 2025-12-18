@@ -52,7 +52,7 @@ Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a
 Varázslás előtt „felhúzza” a manát, így gyorsabban varázsolhat (de csak azt, amit meghatározott..?)\
 Egyéb hátrány: „szivárgás”.  Minden tétlenül töltött kör végén a felvont mana 1/10-e (??) elszivárog.
 
-Ez nem veszélytelen művelet, pár másodpercig (körig?) tudja csak, utána a mana elszabadul. Kevésbé rossz esetben a mana elillan, a varázsló szempontjából elvész. Rosszabb esetben... 😈 
+Ez nem veszélytelen művelet, pár másodpercig (körig?) tudja csak, utána a mana elszabadul. Kevésbé rossz esetben a mana elillan, a varázsló szempontjából elvész. Rosszabb esetben... 😈
 
 Csak Mozaikmágus tudja, vagy más mágia-tradíciót tanult is?\
 Az ilyen fókuszt egy magas szintű Metamágus kívülről tudja manipulálni, esetleg fókuszként felhasználni.. Ez is érdekes szituációkhoz vezethet :)
@@ -152,7 +152,7 @@ A varázslatnak lesz egy „kamu” leplezési Erőssége. Ha azt eléri, akkor 
 Alternatív gondolatok:
 
 **Összpontosítás** próba.
-- "Kiterjesztett varázslás - [mágiatípus]" külön Fortély felvehető (3 fokú): 
+- "Kiterjesztett varázslás - [mágiatípus]" külön Fortély felvehető (3 fokú):
   - +2 pont fokonként a próbára a 2. fokig
   - 3.fok: azokra is tud hatni, akiket nem lát és elvétik a mentőt ⭕X ellen
 - A Komplexitás attól függ, hány plusz célra tud hatni
@@ -174,7 +174,7 @@ Például alacsony hatalmú isten papjai. További papok bevonásával kitolhat�
 ### Manakontroll
 
 - Manaterelés: Alacsonyabb szinten érzékelésre (mana áramlása), magasabb szinten a Mana áramoltatására, formázására, manipulálására lehet használni. FANTÁZIA!!
-- Manatagadás: Manaholt „buborékok” létrehozása például.  
+- Manatagadás: Manaholt „buborékok” létrehozása például.
 - Manasűrítés: Ideiglenes manafókuszok létesítése (hosszabb, ceremoniális mágia inkább)
 
 
@@ -234,3 +234,5 @@ Példa: Asztrálmágia - 7.szint → 70% pontosság.
 - KÉRDÉS: a mágikus energia táplálását is ehhez kötni, vagy azt manából kell fedezni és az érzelem csak a feltétel a hatáshoz?
 
 - esetleg: ki lehessen pótolni. Pl. nincs elég mana _____
+
+---

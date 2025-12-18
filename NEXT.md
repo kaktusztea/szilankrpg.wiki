@@ -2,6 +2,15 @@
 
 <br />
 
+## Irányérzék (1): új érzék fortély
+
+Tudja, merre van Észak.
+
+- Kiterjeszti Természetjárás képzettséget
+- Törpe, Gnóm, Goblin, Feenhar
+
+<br />
+
 ---
 ## Fortélyok
 
@@ -24,6 +33,19 @@ Kicsit több magyarázat.
 
 <br />
 
+---
+## Pszí
+
+[Codex diszciplínák](STUDY.pszi.diszciplinak#codex-diszcipl%C3%ADn%C3%A1i---review-kell) jelentéseit beírni a táblázatba.
+
+<br />
+
+---
+## Pszí képzettség és pszi_kiterjesztés fortély
+
+Kivezetésük az éles doksiból.
+
+<br />
 
 ---
 ## Mágiaellenelláshoz
@@ -40,6 +62,21 @@ Betenni a helyére
 - [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása. Új faj-misztérum képzettségek, faj-arkánum képzettségek bevezetése.
 - Egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kapsz a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
 - Új fajok bevezetése a doksiba. Háttér-faj oldal, Faj-Misztérium képzettség, Faj-Arkánum képzettség.
+
+<br />
+
+---
+## FAQ fejezet
+
+Megválaszolunk kérdéseket.
+
+### "A Hatodik érzék az vaaan?"
+
+Elmagyarázzuk, hogy ha igen, akkor milyen formában (mágia lett), vagy ha nem, akkor miért.
+
+### "Ne keresd" diszciplínák
+
+Kidobott pszí diszciplínák listája. ÉS indoklás, hogy miért.
 
 <br />
 
