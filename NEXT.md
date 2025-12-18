@@ -7,7 +7,6 @@
 
 Átformázni code block-ba a Hatásokat.
 
-- [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md): Hatás részt code block-ba? Vagy túl bonyolult lenne?
 - [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md): 4.fok Hatást átfogalmazni érthetőbbre
 - [Kínokozás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kinokozas.md): Hatás code block?
 - [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md) Hatásokat code-block-ba
