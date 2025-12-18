@@ -33,6 +33,17 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 <br />
 
 ---
+## Pszi
+
+### → [Pszí modell](ADR.pszi.modell.md)
+### → [Diszciplínák](STUDY.pszi.diszciplinak.md)
+
+Probléma: `1 db` képzettség adja a Mágiaellenállást, Mágikus Akaratot és a diszciplínák alkalmazási szintjét is.
+Ez  így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe.
+
+<br />
+
+---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
 A leírásukban megadott kombinálási engedélyek/tiltások jók így?

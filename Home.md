@@ -18,11 +18,12 @@
   - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)  - @Bálint: ezeket egyesíteni 1 doksiba
   - [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio)
   - KF (Különleges fegyver): Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
-- `5.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
-- `6.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `7.` **GAME**: [Feature tesztek](feature.teszt)
-- `8.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
-- `9.` Mágiarendszerbe belekezdeni
+- `5.` **AGÓRA**: Pszi
+- `6.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `7.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `8.` **GAME**: [Feature tesztek](feature.teszt)
+- `9.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `10.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
@@ -118,9 +119,8 @@
 
 ## Pszí
 
-- [Raw pszí](RAW.pszi)
-- [Pszí STUDY](STUDY.pszi)
-- [Pszí diszciplínák ömlesztve](STUDY.pszi.diszciplinak) • [Telepátia diszciplína](STUDY.pszi.diszciplina.telepatia)
+- [ADR.pszi.modell](ADR.pszi.modell.md)
+- [STUDY: Pszí diszciplínák](STUDY.pszi.diszciplinak)
 
 <br/>
 
@@ -189,7 +189,7 @@
 - [Mágia modellek](ADR.magia.modellek)
 - [Mágikus célzás](ADR.magikus.celzas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
-- [Pszí integrálása](ADR.pszi)
+- [Pszí integrálása](ADR.pszi.modell.md)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 ---
@@ -212,8 +212,9 @@
 ---
 ## Archív
 
-[/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
-- [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
-- [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
-- [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt?raw=true)
-- [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
+- [ADR.pszi.archive](ADR.pszi.archive.md)
+- [/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
+  - [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
+  - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
+  - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt?raw=true)
+  - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)

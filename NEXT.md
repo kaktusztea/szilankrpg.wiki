@@ -24,6 +24,15 @@ Kicsit több magyarázat.
 
 <br />
 
+
+---
+## Mágiaellenelláshoz
+
+Betenni a helyére
+- **védőszellem**: adhat pluszt
+- **isteni kegy**: adhat pluszt
+
+
 ---
 ## Faj misztériumok
 

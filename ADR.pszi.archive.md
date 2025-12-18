@@ -1,5 +1,73 @@
-# Nyers pszí ötletek, anyagok
+## ARCHIVE: Pszí diszciplína "csomagok"
 
+- Pyarroni pszí
+  - ez a "Közös" pszí
+  - **Pszí alkalmazás** képzettség adja
+  - általános, elterjedt, átlagember számára tanulható mentális út, diszciplínák
+
+**A többi (lent) a fenti iskola "kiterjesztése". Ez a lista "összefogja" a követelményeiket.**
+
+- Dzsenn pszí
+  - [Dzsenn misztérium](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md) képzettség része (adja ingyen)
+  - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.faji/dzsenn.md) Faj-Háttér
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Dzsenn Tradíció)`
+  - Spéci diszciplínákat lásd a Dzsenn tradíció leírásánál
+- Kyr/Varázslói pszí
+  - [Magasmágia tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_01_magasmagia.md) képzettség része (adja ingyen)
+  - Spéci diszciplínákat lásd a "Magasmágia tradíció" leírásánál (⭕️Asztrálszem, ⭕️Mentálszem, ⭕️Mágikus tekintet, stb. (⭕️ha lesz ilyen⭕️))
+  - Követelmény: Pszí használat képzettség
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Magasmágia Tradíció)`
+  - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí használat" képzettség) minimum 3.szinten, **akkor nem tud a karakter varázsolni!**
+- Slan pszí
+  - [Slan tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_slan_tradicio.md) képzettség része (adja ingyen)
+  - Spéci diszciplínákat lásd a "Slan tradíció" leírásánál
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Slan Tradíció)`
+  - Chi harc diszciplínái: ezek külön **képzettségek**: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️
+- Siopa pszí
+  - Siopa tradíció képzettség része (adja ingyen)
+  - Spéci, Siopa diszciplínákat ad ⭕️Siopa tradíció ??⭕️
+  - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Siopa(?)⭕️ Tradíció)`
+- Elf pszi
+  - itt is varázslói tradició kell hozzá
+- Godoni pszí tűzvarázslóknál
+  - ⭕️ezzel mi legyen?
+
+## ARCHIVE: Fajok pszí képességei
+
+- **pro**: egyes (nem túl tápos) faj-specifikus diszciplínákat ingyen megkapnak (elf, törpe)
+- **kontra**: egyes diszciplínákat nem tudnak használni
+- fajok között nincs pszí-képesség átjárás
+
+---
+## ARCHIVE: Pszí diszciplínák használata
+
+⭕️MODELL-A⭕️
+
+- Mint a varázslásnál
+- diszciplínák vannak használati szintjei (biztos tudás) vagy Nehézségei (ha lehet próbadobással használni) ⭕️VAGY: a Pszí csak biztos tudásból mehessen⭕
+- at-will és próbadobásos
+- ami próbadobás, az csökkenti a Pszí képzettség szintjét ideiglenesen
+
+
+---
+## ARCHIVE: Hatásmechanizmus
+
+A pszí nem mágia, a mentálsíkon és asztrálsíkon fejti ki hatását - direktben, nem pedig a Manasíkon. Manamentes területen is lehet használni.\
+⭕️⭕️ez ellen nem védene az Aura, mert az a Manasíkon hat!! Valamit kitalálni⭕️⭕️
+
+Szerintem ez ellen is védjen az Aura.
+
+---
+## ARCHIVE: Asztrális diszciplínák
+
+⭕️Ezek még természetesen változhatnak. Összevonhatunk, törölhetünk, átdolgozhatunk belőlük.⭕️
+- Asztrál szem
+- Megfélemlítés
+- Vágy kioltása
+- Asztrálfátyol
+- Asztrálköd
+
+---
 ## LFG fórum topik
 https://lfg.hu/forum/topic/2178-pszi/
 
@@ -57,7 +125,7 @@ A diszíciplínák használatának kifinomultsága attól függ, hogy az iskolá
 Pl. a karakter egy "Telekinézis” diszciplínát az iskola 3.szintjén használva nagyon lassú lebegtetésre tudja használni.
 Az iskola 12.szintjén viszont már olyan sebességgel képes azt használni, hogy az irányított tárgyat akár bele is tudja vágni valakibe/valamibe.
 
-A Ψp költség viszont megegyezik - ez esetben a tárgy súlyától függ. Tehát mindkét esetben mondjuk 
+A Ψp költség viszont megegyezik - ez esetben a tárgy súlyától függ. Tehát mindkét esetben mondjuk
 `1 Ψp/kg` (ez csak has érték).
 
 A leírt alkalmazási szintek csak biztos tudásból vehetőek igénybe, nincs lehetőség képzettségpróbára!
@@ -79,11 +147,6 @@ z.) Egyes pszi fokok követelménye legyen x pszi pont is?
 Szerintem ne.
 
 ---
-## Összpontosítás képzettség
-
-Azért említjük itt ezt a – látszólag nem ide tartozó – képzettséget, mert bizonyos esetekben kapcsolódik a pszí használattól. Ez a képzettség alapestben nem köthető sem a mágiához, sem a pszíhez. Olyankor van rá szükség, mikor **nem** megszokott körülmények között kell alkalmazni koncentrációt igénylő feladatot. Ez viszont lehet akár varázslás, vagy pszí használat is, de a kötélen egyensúlyozás is ide tartozik, ha közben üvöltöznek az illető fülébe, vagy lőnek rá.
-
----
 ## Pajzsok
 
  - "Pszí Pajzs" = régi "Dinamikus pajzs"
@@ -101,19 +164,6 @@ Azért említjük itt ezt a – látszólag nem ide tartozó – képzettséget,
 (UTK diszciplína).
 Kevés Pp → rövid ideig nagy ME (kell ez...?)
 
-
---- 
-## Diszciplína: Radar
-
-- Új diszciplína (csak varázslóknak?)
-- Eddig automatice megérezte az aurákat a zónában. Mostantól ez kerüljön pszí pontba.
-- Magas szinten már a helyét is be tudja egyre pontosabban
-
----
-## Diszciplína: Telepátia-boost
-
-- Telepátia hatótáv növelő (Pl Ascyra ezt használta a "hazatelefonálásra")
-- Megnöveli a lehetséges telepátia hatótávot
 
 ---
 ## Diszciplína: Pajzskerülés
@@ -137,7 +187,7 @@ Ne automatice sikeres, hanem valami próbával meg lehessen kerülni a pajzsot. 
 ---
 ## ME
 
-ME-t adhat még a **mágiatagadás** (szintenként 1-5 pont), a **védőszellem** (szintenként 2-3 pont) és az **isteni kegy** (vallásismerettől függő bónusz)
+ME-t adhat még a **mágiatagadás** (szintenként 1-5 pont), a
 
 ---
 ## Tudatnyitás
@@ -165,11 +215,11 @@ Egy lény asztrál- vagy mentáltestét megnézni miért kyr 5.fok? OK, hogy az 
 - A diszciplínákat 4.képzettség szinttől használhatóak, első három szinten csak elméleti a tudás
 - Nem minden diszciplína tanulható az egyes iskolákban.
 - Sőt, az egyes iskoláknak megvannak az erősségei, gyengeségei. Pl. a Godoni iskola az érzékelés jellegű iskolákban erősebb (könnyebben használja).
-- Iskolák: 
+- Iskolák:
   - Godoni eredetű (Pyarron, Shadon, Gorvik(?))
   - Dzsenn eredetű (dzsad?),
   - Birodalmi (Krán, Gorvik)
-  - Kyr gyökerű (Északi szövetség területe, Toron)  
+  - Kyr gyökerű (Északi szövetség területe, Toron)
     - ((Kyr gyökerű mit takar?? Lásd a  8.kérdést!))
   - Slan
     - pár alap diszciplína tartozik alá, és minden slan technika 15KP-ba kerül (fortélyként kell felvenni)
@@ -211,7 +261,7 @@ Beidézem Noro által leírtakat, szerintem ezt is vitassuk meg:
 
 Noro:\
 "Ettol függetlenül, szvsz a mentál a dzsenn iskola erossége, a godonié az érzékelés (Fogadalom c. regény, ahonnét valamelyest megtudható, milyen szoros kapcsolatban állhattak a godoniak a belso síkokkal & a manahálóval), a kyreké alapvetoen segédeszköz (a mágiához), esetleg a kommunikáció lehet erosségük, a kráni pszít pedig a démonikus óbirodalomból származtatnám (nem az aquiroktól, hiszen azok közül csak a legkorcsabbak használnak pszít), akárcsak a slant(!) - utóbbi a déli hegyek szerzeteseinél alakult ki, és ki tudja hogyan jutott északra (talán a szigetvilág közvetítésével). Ennek valóban a fizikai sík és az önkontroll
-az erossége. 
+az erossége.
 
 Gyengeségei: a dzsenneknek az asztrál, a godoninak talán a fizikai (az asztrált már azért sem kéne mindenhova beírni, mert unalmas:), a kyreknek egyáltalán a dolgok közvetlen befolyásolása, az elfeknek valszeg a fentiek közül az összes (náluk is van szvsz egy ilyen segédeszköz-feeling, de errol túl kevés az infó), kránnal kapcsolatban pedig elég nehéz lenne feltételezni, hogy van gyenge pontjuk egyáltalán :D
 
@@ -225,3 +275,4 @@ A siopával kapcsolatban kérdés, hogy mi az? Mentalista vagy UT-pszí harcos? 
 - Sárkány
 - Démonikus
 
+---
