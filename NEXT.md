@@ -32,6 +32,7 @@ Betenni a helyére
 - **védőszellem**: adhat pluszt
 - **isteni kegy**: adhat pluszt
 
+<br />
 
 ---
 ## Faj misztériumok
