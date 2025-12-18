@@ -2,6 +2,22 @@
 
 <br />
 
+## Faj misztériumok
+
+- [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása. Új faj-misztérum képzettségek, faj-arkánum képzettségek bevezetése.
+- Egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kapsz a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
+- Új fajok bevezetése a doksiba. Háttér-faj oldal, Faj-Misztérium képzettség, Faj-Arkánum képzettség.
+
+<br />
+
+---
+## Slan doksik egyesítése
+
+- [ADR: Slan](ADR.slan)
+- [STUDY: Slan](STUDY.slan)
+
+<br />
+
 ---
 ## Pszí
 
@@ -17,11 +33,13 @@ Kivezetésük az éles doksiból. Archiválás.
 <br />
 
 ---
-## Faj misztériumok
+## Szöveggondozás és "Nyesegetés"
 
-- [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása. Új faj-misztérum képzettségek, faj-arkánum képzettségek bevezetése.
-- Egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is kapsz a fajokhoz. Karakteralkotó faj-táblázatba is betenni.
-- Új fajok bevezetése a doksiba. Háttér-faj oldal, Faj-Misztérium képzettség, Faj-Arkánum képzettség.
+Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
+
+- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
+- Alaprendszer általános átnézése.
+- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 
@@ -37,17 +55,6 @@ Elmagyarázzuk, hogy ha igen, akkor milyen formában (mágia lett), vagy ha nem,
 ### "Ne keresd" diszciplínák
 
 Kidobott pszí diszciplínák listája. ÉS indoklás, hogy miért.
-
-<br />
-
----
-## Szöveggondozás és "Nyesegetés"
-
-Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
-
-- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-- Alaprendszer általános átnézése.
-- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 
