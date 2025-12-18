@@ -199,7 +199,7 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
   - Harc közben ne legyen alkalmazható
   - Késleltetett hatás csak magas szinten
 - "Ötpontos bénító fogás" és ennek a párja, az ötpontos bénaságmegszüntető fogás
-- fegyvertörés kézzel
+- Fegyvertörés kézzel
 - Testuralom
   - Testhőmérséklet növelés/csökkentés is ez alá tartozik
   - Magas szinten alkalmazható
