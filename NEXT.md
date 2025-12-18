@@ -2,27 +2,15 @@
 
 <br />
 
-## Irányérzék (1): új érzék fortély
-
-Tudja, merre van Észak.
-
-- Kiterjeszti Természetjárás képzettséget
-- Törpe, Gnóm, Goblin, Feenhar
-
-<br />
-
 ---
 ## Fortélyok
 
 Átformázni code block-ba a Hatásokat.
 
-harci_laz: Hatás részt code block-ba? Vagy túl bonyolult lenne?
-
-harcos_elme: 4.fok Hatás átfogalmazni
-
-kinokozas: Hatás code block?
-
-vakharc Hatásokat code-block-ba
+- [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md): Hatás részt code block-ba? Vagy túl bonyolult lenne?
+- [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_laz.md): 4.fok Hatást átfogalmazni érthetőbbre
+- [Kínokozás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/kinokozas.md): Hatás code block?
+- [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc.md) Hatásokat code-block-ba
 
 <br />
 
@@ -36,23 +24,14 @@ Kicsit több magyarázat.
 ---
 ## Pszí
 
-[Codex diszciplínák](STUDY.pszi.diszciplinak#codex-diszcipl%C3%ADn%C3%A1i---review-kell) jelentéseit beírni a táblázatba.
+[Codex diszciplínák](STUDY.pszi.diszciplinak#%EF%B8%8F-codex-diszcipl%C3%ADn%C3%A1i---review-kell) jelentéseit beírni a táblázatba.
 
 <br />
 
 ---
 ## Pszí képzettség és pszi_kiterjesztés fortély
 
-Kivezetésük az éles doksiból.
-
-<br />
-
----
-## Mágiaellenelláshoz
-
-Betenni a helyére
-- **védőszellem**: adhat pluszt
-- **isteni kegy**: adhat pluszt
+Kivezetésük az éles doksiból. Archiválás.
 
 <br />
 
@@ -66,7 +45,7 @@ Betenni a helyére
 <br />
 
 ---
-## FAQ fejezet
+## Új: FAQ fejezet
 
 Megválaszolunk kérdéseket.
 
