@@ -42,9 +42,11 @@ Probléma: `1 db` képzettség adja a Mágiaellenállást, Mágikus Akaratot és
 Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe ÉS megkapja max pszí alkalmazás szintet is.
 
 Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
-- Mágikus akarat: okozásnál ez adja z Aura erejét
-- Aurafejlesztés: Mágiellenállás
+- Mágikus akarat: okozásnál ez adná az Aura erejét
+- Aurafejlesztés: Mágiellenállást ad
+  - Lehetnének kiterjesztő fortélyok, hogy pl. csak 1 adott arkánum ellen +2 ellenállást ad.
 - Diszciplínák képzettség
+  - Kiterjesztő fortélyok pl. Telepátia, Telekinézis, stb.
 
 <br />
 
