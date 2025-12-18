@@ -119,7 +119,7 @@
 
 ## Pszí
 
-- [ADR.pszi.modell](ADR.pszi.modell.md)
+- [ADR.pszi.modell](ADR.pszi.modell)
 - [STUDY: Pszí diszciplínák](STUDY.pszi.diszciplinak)
 
 <br/>
@@ -189,7 +189,7 @@
 - [Mágia modellek](ADR.magia.modellek)
 - [Mágikus célzás](ADR.magikus.celzas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
-- [Pszí integrálása](ADR.pszi.modell.md)
+- [Pszí integrálása](ADR.pszi.modell)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 ---
@@ -212,7 +212,7 @@
 ---
 ## Archív
 
-- [ADR.pszi.archive](ADR.pszi.archive.md)
+- [ADR.pszi.archive](ADR.pszi.archive)
 - [/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
   - [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
   - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
