@@ -139,6 +139,7 @@
 
 ### Misztikus nyitott ADR
 
+- [Pszí integrálása](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
@@ -189,7 +190,6 @@
 - [Mágia modellek](ADR.magia.modellek)
 - [Mágikus célzás](ADR.magikus.celzas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
-- [Pszí integrálása](ADR.pszi.modell)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
 
 ---
