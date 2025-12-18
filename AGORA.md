@@ -4,7 +4,7 @@
 
 
 ---
-## Teljes védekezés taktika
+## [Teljes védekezés taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#teljes-v%C3%A9dekez%C3%A9s-taktika)
 
 Jelenleg: "Ellenfeled csak (1 + k20T) értékkel csökkenthet rajtad VÉ-t"
 
