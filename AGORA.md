@@ -39,10 +39,11 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ### → [Diszciplínák](STUDY.pszi.diszciplinak.md)
 
 Probléma: `1 db` képzettség adja a Mágiaellenállást, Mágikus Akaratot és a diszciplínák alkalmazási szintjét is.
-Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe.
+Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe ÉS megkapja max pszí alkalmazás szintet is.
 
-Lehet, hogy kéne mégis külön:
-- Aurafejlesztés képzettség: Mágikus akart ÉS Mágiellenállás
+Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
+- Mágikus akarat: okozásnál ez adja z Aura erejét
+- Aurafejlesztés: Mágiellenállás
 - Diszciplínák képzettség
 
 <br />
