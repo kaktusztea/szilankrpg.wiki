@@ -139,7 +139,7 @@
 
 ### Misztikus nyitott ADR
 
-- [Pszí integrálása](ADR.pszi.modell)
+- [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
