@@ -1,10 +1,57 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
+
+
+----
+##  Varázsláskor Erősség és Komplexitás
+
+Bálint:
+- Erősség: nem dobásos, hanem hard-limit van biztos tudással == Tradíció
+  - Maximum ekkora erősséget tud "leadni"
+- Komplexitás: Arkánum próba
+
+Pl. Egy óriást átalakítani lepkévé
+- magas Erősség  (E=12)
+- magas Komplexitás (K=18)
+
+1. Ha nincs meg a 12.szintű Tradíció, akkor nem sikerül
+2. Arkánum próba: Célszám: 18
+
+<br />
+
+---
+## Ötlet mágikus fáradásra egy jeleneten (harcon) belül
+
+A fenti mechanika alapján (max Erősség == Mágia Tradíció képzettség)
+
+Példa: Vulgármágia: `7.szint`. Ekkor ennyi darab ilyen erősségű varázslatot lőhetsz el.\
+Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a `6,7`-es "pool"-ok kárára is.
+
+```
+1 db - Erősség: 7
+2 db - Erősség: 6
+3 db - Erősség: 5
+4 db - Erősség: 4
+5 db - Erősség: 3
+6 db - Erősség: 2
+7 db - Erősség: 1
+```
+
+---
 ##  Auraiskola (aurafejlesztés név helyett)
 
 Nevezzük át a képzettséget.
 
 Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
+
+<br />
+
+
+---
+##  Varázsláskor Mágikus akaratra (Aura)
+
+ - Hátrány-1,2 ; Előny+1,2
+ - összhangtól függően, vagy más körülménytől
 
 <br />
 
@@ -29,31 +76,6 @@ Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
 ##  Arkánum specifikus mágiaellenállás - fortély
 
 Asztrál specialista: +2 Auraerő tisztán Asztrál formulát tartalmazó varázslatra
-
-<br />
-
----
-##  Varázsláskor Mágikus akaratra (Aura)
-
- - Hátrány-1,2 ; Előny+1,2
- - összhangtól függően, vagy más körülménytől
-
-<br />
-
-----
-##  Varázsláskor Erősség és Komplexitás
-
-Bálint:
-- Erősség: nem dobásos, hanem hard-limit van biztos tudással == Tradíció
-  - Maximum ekkora erősséget tud "leadni"
-- Komplexitás: Arkánum próba
-
-Pl. Egy óriást átalakítani lepkévé
-- magas Erősség  (E=12)
-- magas Komplexitás (K=18)
-
-1. Ha nincs meg a 12.szintű Tradíció, akkor nem sikerül
-2. Arkánum próba: Célszám: 18
 
 <br />
 
