@@ -12,32 +12,33 @@ Miben térjenek el?
 
 ---
 ## Magasmágia arkánumok
-- (([Metamágia](STUDY.magia.metamagia)))
+
 - [Elemi mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md)
-- Természetes anyagok mágiája
-  - Ideamágia
+- Természetes anyagok mágiája (Ideamágia is ide tartozik)
 - Asztrálmágia
 - Mentálmágia
-- Időmágia
-- Térmágia
 - Illúziók
   - Fénymágia
   - Csendmágia
-- Belső síkok lényeinek idézése
+- Termésueti jelenségek
+- Időmágia
+- Térmágia
+- Életerő manipulálása
+- Nekromancia
   - könnyebben tud idézni kísértetet, de nem tudja az életerejét manipulálni
-- Külső síkok lényeinek idézése 
-  - elementálok (tűzet nehezebben, mint egy tűzvarázsló)
   - kísértetek
-  - !!NE: természeti szellemeket: NE!!
+- Belső síkok lényeinek idézése
+  - természeti szellemek
+  - Elementálok (tűzet nehezebben, mint egy tűzvarázsló)
 - Külső síkok lényeinek idézése
   - Demonológia
   - Dzsinnek
   - Szeráfok, szerafisták?
-  - Isteni síkra távozott lelkek visszahívása (ez feketemágia)
-    - nagyon nehéz
+  - Isteni síkra távozott lelkek visszahívása (ez feketemágia és nagyon nehéz)
 - Sors Érzékelés
 - Sors Befolyásolás
-
+- Aura
+- [Metamágia](STUDY.magia.metamagia)
 
 ## Módszerek
 - Drágakőmágia
