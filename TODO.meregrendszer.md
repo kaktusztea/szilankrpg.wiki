@@ -19,7 +19,7 @@ A lenti anyagok feldolgozása, elolvasása. Ihletet meríteni.
 - Magyar Gergely méregkeverés írásai
   - [Kétfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/m%C3%A9regkever%C3%A9s-k%C3%A9tfok%C3%BA-r720/)
   - [Ötfokú méregkeverés pdf](http://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/m%C3%A9rgek/az-ynevi-m%C3%A9regkever%C3%A9s-r714/)
-- [Példamérgek pdf](<https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf>)
+- [Példamérgek pdf](https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf)
 
 <br />
 
@@ -33,7 +33,7 @@ Méreganyagok kivonása
 - növényből/állatból: [Vajákosság](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/vajakossag.md) képzettség szükséges.
 - ásványokból: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md) képzettség szükséges.
 
-Emiatt: 
+Emiatt:
 
 ```
 Méreg alapanyagok követelménye:
