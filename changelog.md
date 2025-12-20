@@ -1,4 +1,4 @@
-**v25.51** - "[Smash you enemy!](https://www.youtube.com/watch?v=t7HD2xG92-0)"
+**v25.51** - "[Crush you enemy!](https://www.youtube.com/watch?v=t7HD2xG92-0)"
 
 ![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/25.47..25.49)
 
