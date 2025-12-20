@@ -1,7 +1,5 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
-
-
 ----
 ##  Varázsláskor Erősség és Komplexitás
 
@@ -38,8 +36,10 @@ Példa: Vulgármágia: `7.szint`, ekkor egy ilyen keretet kapsz, amely megadja, 
 
 Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a magasabb (`6,7`) "pool"-ok kárára is.
 
+<br />
+
 ---
-##  Auraiskola (aurafejlesztés név helyett)
+## Auraiskola (aurafejlesztés név helyett)
 
 Nevezzük át a képzettséget.
 
@@ -47,12 +47,11 @@ Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
 
 <br />
 
-
 ---
 ##  Varázsláskor Mágikus akaratra (Aura)
 
- - Hátrány-1,2 ; Előny+1,2
- - összhangtól függően, vagy más körülménytől
+- Hátrány-1,2 ; Előny+1,2
+- összhangtól függően, vagy más körülménytől
 
 <br />
 
@@ -161,7 +160,6 @@ Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafej
 
 <br />
 
-
 ---
 ## [Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/050_tradiciok.md)
 
@@ -171,14 +169,12 @@ Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erő
 
 <br />
 
-
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
 → [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
 
 <br />
-
 
 ---
 ## ⚜️ Mágikus Tradíció szintekhez kötött kötelező, aztán elhagyható elemei
@@ -217,7 +213,6 @@ At-Will
 - az 1. a körben hiába lóg át, akkor is rögtön létrejön
 - a 2. varázslat nem mehet át a köv körbe, nem lehet 2-nak naggyal trükközni
 - ha átlóg akkor is resetelődik a Varázskeret
-
 
 ### 🔆 2. megbeszélésre
 - Mi lenne, ha max akkora varázslatot lehetne harcban ellőni, ami belefér a Varázskeretbe
