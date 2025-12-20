@@ -42,7 +42,7 @@
 - .linkspector.yml code és wiki: ignorePatterns bővítve
 - [Segédlet PDF](https://github.com/kaktusztea/szilankrpg/raw/master/segedlet/szilank_segedlet_ingame.pdf?raw=true) frissítve
 - Nyitóoldalon [Fejlesztés statisztikái progress bar](https://github.com/kaktusztea/szilankrpg?tab=readme-ov-file#fejleszt%C3%A9s-statisztik%C3%A1i) frissítve. Új: Méregrendszer, Szituációk
-- [Karakteralkotó v9.2.1](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#karakteralkot%C3%B3--seg%C3%A9dlet)
+- [Karakteralkotó v9.2.1](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md#karakteralkot%C3%B3--seg%C3%A9dlet)
   - Lovas íjászat fortély átnevezve: Lövés hátasról
   - Vezető: Vajákmester fortély megszűnt
   - Új Leíró Hátterek: Apród, Fejvadász, Gladiátor, Harcművész, Lovag, Varázsló
