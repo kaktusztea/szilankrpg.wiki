@@ -45,15 +45,6 @@ Faj misztérium képzettség (olyan, mint a "Mágia Tradíció")
   - módszereket (Formázás, Áldás, stb.) - egy adott pool-ból, ami faj-specifikus
   - hatótávot/időtartamot (csak magára, másra is, stb)
 
-Fajok misztérium képzettségei
-- [Faj misztérium: Anatyda](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_anatyda.md)
-- [Faj misztérium: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md)
-- [Faj misztérium: Elf](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_elf.md)
-- [Faj misztérium: Ember](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_ember.md)
-- [Faj misztérium: Gnóm](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_gnom.md)
-- [Faj misztérium: Ork](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_ork.md)
-- [Faj misztérium: Törpe](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_torpe.md)
-
 ### Megvitatandó ötletek
 
 - más célpontra csak `9.szinttől` (?) alkalmazható?
