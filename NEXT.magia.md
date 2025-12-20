@@ -84,7 +84,7 @@ Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalr
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/102_magia_alapszabalyok.md
 
 Mágia alrendszerekkel összefésülni:
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/995_alrendszerek.md
+- https://github.com/kaktusztea/szilankrpg/blob/master/md/994_alrendszerek.md
 
 Módszerek megnyitnak lehetőségeket összhangokra:
 - https://github.com/kaktusztea/szilankrpg/blob/master/md/105_varazslas_modszerek.md
