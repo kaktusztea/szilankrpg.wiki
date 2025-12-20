@@ -17,7 +17,7 @@ Esetleg legyen inkább hogy `-2 VÉ` csökk? Ez lehet, hogy veszélyes, a Harcos
 ---
 ## Képzettség review (  [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) )
 
-Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/km100/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
+Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 
 <br />
 
