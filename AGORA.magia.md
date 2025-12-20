@@ -1,5 +1,87 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
+##  Auraiskola (aurafejlesztés név helyett)
+
+Nevezzük át a képzettséget.
+
+Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
+
+<br />
+
+---
+##  Új mágia módszerek
+
+- Hívás
+- Űzés
+- Írányítás
+
+<br />
+
+---
+##  Aura kiterjesztés
+
+- Szellemkéz: -1 / 2 méter
+- Zóna: 2-5 / méter
+
+<br />
+
+---
+##  Arkánum specifikus mágiaellenállás - fortély
+
+Asztrál specialista: +2 Auraerő tisztán Asztrál formulát tartalmazó varázslatra
+
+<br />
+
+---
+##  Varázsláskor Mágikus akaratra (Aura)
+
+ - Hátrány-1,2 ; Előny+1,2
+ - összhangtól függően, vagy más körülménytől
+
+<br />
+
+----
+##  Varázsláskor Erősség és Komplexitás
+
+Bálint:
+- Erősség: nem dobásos, hanem hard-limit van biztos tudással == Tradíció
+  - Maximum ekkora erősséget tud "leadni"
+- Komplexitás: Arkánum próba
+
+Pl. Egy óriást átalakítani lepkévé
+- magas Erősség  (E=12)
+- magas Komplexitás (K=18)
+
+1. Ha nincs meg a 12.szintű Tradíció, akkor nem sikerül
+2. Arkánum próba: Célszám: 18
+
+<br />
+
+----
+##  Varázslat vs védekezés ellene egyedibbé tétele
+
+- Csábítás ellen védő amulett.
+- Hatása: Aura próbádra Előny+1 dobást kapsz, ha csábító mágia ellen kell védekezned.
+
+<br />
+
+---
+## Márk
+
+Ha a Kp költségeket, a Kp/hasznosság arányt és a mechanikák működését egy kereten belül tartjuk, akkor bármennyi mágiarendszert el tud viselni a rendszer. Ezért is javasoltam, hogy a faji misztérium legyen két képzettség, így rendszerileg megegyezik a normál mágiával.
+A pszí/aura ("mini-mágia") rendszert is össze kell hangolni (itt a hasznosságot venném le, hogy csak egy képzettség legyen, hisz csak "mini". Erre jók a fortélyok). Szükség van rá, a telepátia és a telekinézis hozzánőtt a magusos kalandozók világához.
+Ebbe a keretbe raknám majd be a Slant is. Lehet érdemes lenne a Slant mágiaként kezelni rendszerileg, kvázi egyfajta Mágia Tradícióként. Lehet, hogy lore szerint nem manát hanem aurát használ, de kp és rendszeralkotás szempontjából ez mindegy.
+Jó, hogy külön van a Misztérium és a Tradíció, mert ez többféle karaktert tesz lehetővé.
+
+A pszít el lehet vinni ilyen guru/jógi irányba, ha valaki nagyon rá akar menni. Nem tápos, de hasznos tud lenni bizonyos esetekben. És jól párosítható mind szakrális, mind mágikus, mind harcos, mind harcművész karakterekkel. És így legalább nem kell bizonyos kasztoknak kötelezően "szerzetesnek" lennie. Például Connor McGregor egy magas szintű Harcművész, de spirituálisan egy lumpenproli.
+
+Ötlet: az Aurafejlesztéshez felvehető Fortélyok, mint amilyen a telekinézis és a telepátia, legyenek a csakrákhoz rendelve. Szerintem ez a kettő számítson a "legtáposabb" "diszciplínának". A hindu rendszerben 6 vagy 7 csakra van, manapság a 7 a legelterjedtebb. De a Szilánkban legyen 9, ha már ez lett a legmágikusabb szám. Ezeket összeköthetjük a test különböző részeivel, és a 9 Szférával is. Így 9 Aura Fortély lenne, ebből a Telepátia és a Telekinézis számítana összességében a leghasznosabbnak.
+
+Olyan rendszer, ahol bizonyos fajta mágiák ellen lehet védelmet szerezni kp-ból, nem általánosságban mindennel szemben. Így felmerül a dilemma a játékosban, hogy megéri-e befektetni ebbe, vagy inkább költök harcra, és lesz ami lesz.
+
+<br />
+
+---
 ## ⚜️ Mágikus Tradíciók jellemzői
 
 Leírni nagy vonalakban, hogy milyen mégikus világképet társítunk az egyes mágikus tradíciókhoz.
