@@ -24,8 +24,7 @@ Pl. Egy óriást átalakítani lepkévé
 
 A fenti mechanika alapján (max Erősség == Mágia Tradíció képzettség)
 
-Példa: Vulgármágia: `7.szint`. Ekkor ennyi darab ilyen erősségű varázslatot lőhetsz el.\
-Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a `6,7`-es "pool"-ok kárára is.
+Példa: Vulgármágia: `7.szint`, ekkor egy ilyen keretet kapsz, amely megadja, hogy a jelenetben hány darab, mekkora erősségű varázslatot lőhetsz el.
 
 ```
 1 db - Erősség: 7
@@ -36,6 +35,8 @@ Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további
 6 db - Erősség: 2
 7 db - Erősség: 1
 ```
+
+Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a magasabb (`6,7`) "pool"-ok kárára is.
 
 ---
 ##  Auraiskola (aurafejlesztés név helyett)
