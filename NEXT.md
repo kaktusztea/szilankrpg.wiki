@@ -37,13 +37,6 @@
 <br />
 
 ---
-## Pszí képzettség és pszi_kiterjesztés fortély
-
-Kivezetésük az éles doksiból. Archiválás.
-
-<br />
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
@@ -51,6 +44,13 @@ Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
 - Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
+
+<br />
+
+---
+## Pszí képzettség és pszi_kiterjesztés fortély
+
+Kivezetésük az éles doksiból. Archiválás.
 
 <br />
 
