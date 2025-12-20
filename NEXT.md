@@ -19,6 +19,14 @@
 <br />
 
 ---
+## [README.md](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
+
+- Linkek [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/start.md#99-%C3%A1ttekint%C3%A9s) oldalra.
+- Átfogalmazás: kicsit rövidebbre.
+
+<br />
+
+---
 ## Pszí
 
 [Codex diszciplínák](STUDY.pszi.diszciplinak#%EF%B8%8F-codex-diszcipl%C3%ADn%C3%A1i---review-kell) jelentéseit beírni a táblázatba.
