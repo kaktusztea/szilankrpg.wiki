@@ -1,24 +1,7 @@
-→ [Éles anyag: Mágia alapszabályok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_magia_alapszabalyok.md)
+# Tervezésnapló: Mágia időtartam kitolása
+**2025-12-22**
 
-### Varázslások száma
-
-→ Az [Éles anyag: Támadások száma varázsláskor](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_05_tamadasok_szama_varazslaskor.md) nagy része megvan, itt a bizonytalan részek kitárgyalását végezzük.
-
-Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
-- "Sebesség-bünti": +X   VAGY
-- "Non-combat / ceremoniális": harcban nem is lehet
-- valami rendes nevet kitalálni a fenti kettőre (Sebesseg-teher?, Plusz Sebesség?)
-- ez statikusan hozzáadódna a formula-sebességhez
-
-<br />
-
----
-
-
----
-### Időtartam kitolás
-
-A mágia időtartamának kitolása a mágia Erősségét növeli.
+## ⚜️ MODELL-A: Időtartam kitolása a mágia Erősségét növeli
 
 🚧Előnye: így nem lehet például egy 15. szintűre Erősített tűzvihart sokáig kitartani.🚧
 
@@ -39,7 +22,6 @@ A mágia időtartamának kitolása a mágia Erősségét növeli.
 
 ⭕TODO: hangolni a táblázatot⭕
 
-
 #### ⚡Példa-2
 Ugyanez a varázslat, de +1 perccel időben kitolva.
 
@@ -52,3 +34,4 @@ Ugyanez a varázslat, de +1 perccel időben kitolva.
    → Erősség: 7  (próba: 4 + Tulajdonság + k10   vs.  célszám: 7)
 ```
 
+---

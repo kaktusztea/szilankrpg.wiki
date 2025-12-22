@@ -1,5 +1,8 @@
 # Varázslás kezdeményezése
 
+❗Elavult, mert egységes Kezdeményezés lett. Archiválva.
+
+
 ## [Harc menete - Kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_01_kezdemenyezes.md)
 
 Általános leírás.

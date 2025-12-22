@@ -2,7 +2,7 @@
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
-→ [Karakteralkotó ods](TODO.karakteralkoto.ods)
+→ [Karakteralkotó ods](TODO.karakteralkoto.ods) • [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok) •[TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas)
 
 → [LATER](LATER) • [MONITOR](MONITOR) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
@@ -56,15 +56,14 @@
 
 ## Mágia mechanika
 
-- [Varázslás Erőssége, varázslatok száma jelenetenként, kimerülés](ADR.varazslas.erossege.szama.kimerules)
-- [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
-- [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
+- [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.szama.kimerules)
+- [ADR: Varázslás komplexitás](ADR.varazslas.komplexitas.md)
+- [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor.md)
+- [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas.md)
 - [Mágikus fáradás](ADR.magikus.faradas)
 - [Mágia sebzése](STUDY.magia.sebzese)
-- [Mágia Meta-kategóriák](STUDY.magia.meta.kategoriak)
+- [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak.md)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
-- [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
-- [TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas)
 
 <br/>
 
@@ -142,7 +141,6 @@
 
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
-- [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
 
 <br />
@@ -179,6 +177,7 @@
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [Támadódobás: k100 vs k20](ADR.k100.vs.k20)
 - [Több támadás, Harckeret modell](ADR.tobb.tamadas.harckeret.modell) (egyelőre lezárva, ha van új modell, újranyitni)
+- [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
 <br />
@@ -192,6 +191,7 @@
 - [Mágikus célzás](ADR.magikus.celzas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
 - [Tradíciók modellezése](ADR.tradiciok.modellezese)
+- [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 
 ---
 ## Karakteralkotó eszközök, segédletek

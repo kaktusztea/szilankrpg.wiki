@@ -177,7 +177,7 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 ---
 ## Varázslások száma beír
 
-[Link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1sok-sz%C3%A1ma)
+[Link](ADR.magia.idotartam.kitolas.md#varázslások-száma)
 
 <br />
 

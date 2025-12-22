@@ -1,23 +1,71 @@
 # Tervezésnapló: Varázslás Erőssége, varázslatok száma jelenetenként, kimerülés
 **2025-12-22**
 
-## ⚜️ MODELL-A1
+## ⚜️ MODELL-A: Tradíció szint == Erősség
 
 
+```
+Max varázslat Erősség == Mágia Tradíció képzettség
+```
+
+Egy keretet kapsz, amely megadja, hogy a jelenetben hány darab, mekkora erősségű varázslatot lőhetsz el.
+
+```
+Max E:   1db
+Max E-1: 2db
+Max E-2: 3db
+Max E-3: 4db
+Ez alatt bármennyit.
+```
+
+Példa: Vulgármágia: `7.szint`
+
+```
+7 E: 1db
+6 E: 2db
+5 E: 3db
+4 E: 4db
+Ez alatt bármennyit.
+```
 
 
+Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a magasabb (`6,7`) "pool"-ok kárára is.
 
 ---
 ### 🔆Vállalás varázslásra
 
-Mint más próbáknál: ekkor magasabb erősségű varázslatot is megpróbálhatsz ellőni.
-Rontásnál elszabadul a mágia.
+Mint [Tulajdonság és Képzettségpróbáknál](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#v%C3%A1llal%C3%A1s-%C3%A9s-kritikus-hiba): ekkor magasabb erősségű varázslatot is megpróbálhatsz ellőni, de ez elég veszélyes: rontásnál elszabadul a mágia.
 
-⚜️ Összeszett próbát itt is előírhat a KM hosszabb mágiáknál (lásd összetett képzettségpróba)
-Pl: 1 db 7E, 2db 6E kell hozzá és tovàbb tart a varázslás
+#### 🔆Vállalás-A modell
+
+Vállaláskor mindig egy teljes "sort" ki kell húznod (bármelyiket).
+
+```
+Max:   1 db
+Max-1: 2 db  ← például ezt a sort
+Max-2: 3 db
+```
+
+Ha már "megkezdted" az egyiket, akkor kipótolhatod egy felsőbb sorból a hiányzó elemet.
+
+#### 🔆Vállalás-B modell
+
+Annyi sort kell kihúznod, amennyit vállalsz. Ez szigorúbb.
+
+
+---
+### 🔆Összeszett próba varázslás Erősségnél
+
+Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
+
+```
+1 db 7E
+2 db 6E
++ tovàbb tart a varázslás
+```
 
 ------
-### Korlátozások
+### Lekorlátozások (opcionális?)
 
 ⚜️ Varázslat Arkánumának szintje lekorlátozza a Max E-t ha alacsonyabb, mint a Tradíció.
 
@@ -36,9 +84,10 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 
 <br />
 
+<br />
+
 ---
-## ⚜️ MODELL-B
-### Varázslás utáni kimerülés - Rizikó varázslatnál
+## ⚜️ MODELL-B: Varázslás utáni kimerülés - Rizikó varázslatnál
 
 Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol (Rizikó), mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.
 

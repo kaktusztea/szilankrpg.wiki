@@ -1,5 +1,7 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
+
+
 ----
 ##  Varázsláskor Erősség és Komplexitás
 
@@ -14,27 +16,6 @@ Pl. Egy óriást átalakítani lepkévé
 
 1. Ha nincs meg a 12.szintű Tradíció, akkor nem sikerül
 2. Arkánum próba: Célszám: 18
-
-<br />
-
----
-## Ötlet mágikus fáradásra egy jeleneten (harcon) belül
-
-A fenti mechanika alapján (max Erősség == Mágia Tradíció képzettség)
-
-Példa: Vulgármágia: `7.szint`, ekkor egy ilyen keretet kapsz, amely megadja, hogy a jelenetben hány darab, mekkora erősségű varázslatot lőhetsz el.
-
-```
-1 db - Erősség: 7
-2 db - Erősség: 6
-3 db - Erősség: 5
-4 db - Erősség: 4
-5 db - Erősség: 3
-6 db - Erősség: 2
-7 db - Erősség: 1
-```
-
-Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a magasabb (`6,7`) "pool"-ok kárára is.
 
 <br />
 
@@ -67,8 +48,8 @@ Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
 ---
 ##  Aura kiterjesztés
 
-- Szellemkéz: -1 / 2 méter
-- Zóna: 2-5 / méter
+- Szellemkéz: -1 / méter
+- Zóna: 3 (?) / méter
 
 <br />
 
@@ -165,7 +146,7 @@ Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erő
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
-→ [link](STUDY.magia.alapszabalyok#var%C3%A1zsl%C3%A1s-ut%C3%A1ni-kimer%C3%BCl%C3%A9s---rizik%C3%B3-var%C3%A1zslatn%C3%A1l)
+→ [link](ADR.magia.idotartam.kitolas.md#varázslás-utáni-kimerülés---rizikó-varázslatnál)
 
 <br />
 
