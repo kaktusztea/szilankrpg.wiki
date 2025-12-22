@@ -130,14 +130,85 @@ Plusz mint a `MODELL-A` esetében a Slan Tradíció mint extra harcmodor működ
 
 Ezek nem technikák!
 
-#### ⭕[Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)
+#### [Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)
 
 Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc puszta kézzel” fejezetét! Így a Puszta kéz harcértékei: `KÉ:0`, `TÉ:0`, `VÉ:0` lesz.
 
+---
 #### [Sárkány ököl](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/sarkany_okol.md)
 
 Puszta kéz negatív harcértékeinek csökkenése.
+⭕TODO: Lehet, hogy ez külön lesz a [Slan](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.slan) alatt.
 
+⭕TODO: Belharci szituációban mi legyen? Ugye ott `-3`-ről `0`-ra emelkednek a Puszta Kéz értékei... Kapjon a Sárkány öklös `+3`-et simán?⭕
+
+Ez a Harcművészek speciális fortélya. A **Slan pszí** útja delejes erőt ad a harcművésznek pusztakezes küzdelmében.
+### Alapeset
+
+Puszta kézzel csak `FP` sérülés okozható. Lásd  [Pusztakezes harcértékek](../065_01_04_fegyver_harci_helyzetek.md#pusztakezes-harc).
+
+---
+### 1. fok
+
+🔒 **Követelmény**:
+- Közelharc - `3.szint`
+- Slan Tradíció - `3.szint
+
+🌟 **Hatás**:
+
+```
+Minden 3.FP → 1 ÉP seb
+
+Puszta kéz harcértékei:
+ KÉ,TÉ,VÉ: -3
+ SP: -2 + k20
+```
+
+---
+### 2. fok
+
+🔒 **Követelmény**:
+- Közelharc - `6.szint`
+- Slan Tradíció - `6.szint
+- Mesterfegyver fortély (Puszta kéz): `1.fok`
+
+🌟 **Hatás**:
+
+```
+Minden 2.FP → 1 ÉP seb
+
+Puszta kéz harcértékei:
+ KÉ,TÉ,VÉ: 0
+ SP: 0 + k20
+```
+
+---
+### 3. fok
+
+🔒 **Követelmény**:
+- Közelharc - `9.szint`
+- Slan Tradíció - `9.szint
+- Mesterfegyver fortély (Puszta kéz): `2.fok`
+
+🌟 **Hatás**:
+
+```
+Minden sebzés rendes ÉP seb
+
+Puszta kéz harcértékei:
+ KÉ,TÉ,VÉ: 3
+ SP: +2 + k20
+```
+
+---
+### Mesterfegyver bónusza
+
+ A fentiek a "fegyver" alapértékei. A 🟣[Mesterfegyver](../fortelyok.harci/mesterfegyver.md) bónusz még ehhez pluszban hozzájön.
+
+<br />
+
+---
+---
 #### `5` pontos szívrepesztő technika
 
 Egyedi, Harcművész-iskola specifikus technika.
