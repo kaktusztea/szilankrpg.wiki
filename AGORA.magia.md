@@ -99,7 +99,7 @@ Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia
 ---
 ## Aurafejlesztés mint mágikus arkánum használata
 
-A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csak a [diszciplínázás](STUDY.pszi.diszciplinak.md) megy vele.
+A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csak a [diszciplínázás](STUDY.pszi.diszciplinak) megy vele.
 
 <br />
 
@@ -142,7 +142,7 @@ Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erő
 ---
 ## Varázslás utáni kimerülés - Rizikó varázslatoknál
 
-→ [link](ADR.magia.idotartam.kitolas.md#varázslás-utáni-kimerülés---rizikó-varázslatnál)
+→ [link](ADR.magia.idotartam.kitolas#varázslás-utáni-kimerülés---rizikó-varázslatnál)
 
 <br />
 

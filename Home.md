@@ -61,10 +61,10 @@
 - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
 - **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
 - [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
-- [ADR: Formulák komplexitása](ADR.formulak.komplexitasa.md)
+- [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
-- [Mágikus kimerülés](ADR.magikus.kimerules.md)
+- [Mágikus kimerülés](ADR.magikus.kimerules)
 - [Mágia sebzése](STUDY.magia.sebzese)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
@@ -146,7 +146,7 @@
 - [Demonológia](ADR.demonologia)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
 - [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
-- [Varázslás komplexitás](ADR.formulak.komplexitasa.md)
+- [Varázslás komplexitás](ADR.formulak.komplexitasa)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
 - [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 

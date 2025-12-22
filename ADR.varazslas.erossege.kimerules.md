@@ -116,7 +116,7 @@ Amennyiben a játékos nem adja meg az Erősséget, akkor az egyes mozaikok auto
 VAGY
 - ⭕b. az adott Arkánumban való jártasság szintjével (max biztos tudás) egyeznek meg
 
-Itt is a mozaikhoz tartozó Arkánumok szintjéhez mérjük a próbát.  Ha biztos tudással megvan, nem kell dobni.  Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: [Erősség és Komplexitás próbák varázsláskor](#er%C5%91ss%C3%A9g-%C3%A9s-komplexit%C3%A1s-pr%C3%B3b%C3%A1k-var%C3%A1zsl%C3%A1skor)). A siker mértéke (mennyivel lett meg) nem számít.
+Itt is a mozaikhoz tartozó Arkánumok szintjéhez mérjük a próbát.  Ha biztos tudással megvan, nem kell dobni.  Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek. A siker mértéke (mennyivel lett meg) nem számít.
 #### ⚡Példa-1
 Ailtas, a varázslótanonc ismert Arkánumai (mágiaiskola-képzettségek):
 ```

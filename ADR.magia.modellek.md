@@ -2,7 +2,7 @@
 
 Jó lenne megújítani, kalandosabbá, kiszámíthatatlanná, hangulatosabbá tenni a mágiát. Eltávolodni a pontköltéses modelltől.
 
-Lásd még: [ADR.tradiciok.kepzettseg.vagy.50kp](ADR.tradiciok.kepzettseg.vagy.50kp.md)
+Lásd még: [ADR.tradiciok.kepzettseg.vagy.50kp](ADR.tradiciok.kepzettseg.vagy.50kp)
 
 ---
 ## Megoldási modellek
@@ -11,7 +11,7 @@ Lásd még: [ADR.tradiciok.kepzettseg.vagy.50kp](ADR.tradiciok.kepzettseg.vagy.5
   - Ezt választottuk, mert nem akartunk a Mana Ponttal szenvedni
   - Jó, mert nem 1, max 2 varázslat ellövése, aztán a varázslónak annyi.
   - Mágia ellenállás átütésére nem kell minden Manát ellőni.
-  - Rossz, mert a "sorozatlövés" kiküszöbölése és a [mágikus fáradás](ADR.magikus.kimerules.md) még nem megoldott.
+  - Rossz, mert a "sorozatlövés" kiküszöbölése és a [mágikus fáradás](ADR.magikus.kimerules) még nem megoldott.
 - ❌MODELL-B
   - Ismert modell, megszokott környezet előnyei és hátrányai
 

@@ -23,7 +23,7 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 - misztikus elemekben a nagyon erős hangulati és szituáció-függés, kiszámíthatatlanság. A mágia NEM alternatív fizika. Ugyanaz a varázslat máshogy viselkedhet, vagy könnyebb/nehezebb a körülmények/együttállások/alkalmazó személyétől/hatalmától függően.
 - mágiában kisebb/nagyobb mellékhatások, különösen nagy hatalmú varázslatok esetében
 - papi mágiában igencsak számít az adott isten aktuális "befolyása" a világon, a papok hatalom tekintetében nem tekinthetőek egyenlőnek
-- egyes varázslatok fizikailag is kimerítőek lehetnek, [mágikus fáradás](ADR.magikus.kimerules.md)
+- egyes varázslatok fizikailag is kimerítőek lehetnek, [mágikus fáradás](ADR.magikus.kimerules)
 
 
 ---
@@ -47,7 +47,7 @@ Amit ki kell dolgozni minden képzettségnél:
 - Képzettségek egyes szintjei által adott speciális bónuszok
   - Ezek lehetnek tanulandó fortélyok (`15 KP`) vagy [Szabad Fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/042_szabad_fortelyok.md)
   - Ne adjanak hatalmas tápot, legyen sokkal fontosabb a hangulatosos, misztikus, "élmény" vonal
-  - Példa: Lopózás/rejtőzés `12.szint` vagy `15.szint`(?): nem hagy nyomot a hóban (lásd mortelek). 
+  - Példa: Lopózás/rejtőzés `12.szint` vagy `15.szint`(?): nem hagy nyomot a hóban (lásd mortelek).
   - esetleg az adott szintekhez oda lehet írni, hogy az a szint melyik fortély (egyik) követelménye
   - Lehetnek esetleges mellékhatások is!! Pl. mászás 12-nél már módosulhat a kézforma egy kicsit.
 - Csak biztos tudásból használható az egész képzettség, vagy dobható rá próba? Ha csak biztos tudásból, akkor ne is legyen példa próba-táblázat az adott képzettség leírásánál.

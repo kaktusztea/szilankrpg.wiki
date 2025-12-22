@@ -177,7 +177,7 @@ Ezek nem bónuszokat adnak, hanem **megkötéseik vannak**. Pl. csak Slan fegyve
 ---
 ### Slan diszciplínák listája
 
-Lásd még: [ömlesztett diszciplína-lista](STUDY.pszi.diszciplinak.md)
+Lásd még: [ömlesztett diszciplína-lista](STUDY.pszi.diszciplinak)
 
 Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
 
@@ -189,7 +189,7 @@ Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
   - Elképesztő reflexek
 - Wuxia
   - "fejlesztett akrobatika" - ez a régi "Testsúlyváltoztatás"
-  - fák tetején végigfutni (testsúlyváltozatás + akrobatika) 
+  - fák tetején végigfutni (testsúlyváltozatás + akrobatika)
   - megáll a a kard pengéjén (magas szint). Lehet más Slan diszciplínákkal kombinálni.
   - Vizen fut, falon mászik, falon felfut
   - mozdíthatatlanság
