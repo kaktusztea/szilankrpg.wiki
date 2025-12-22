@@ -1,5 +1,11 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
+## Mágikus Tradíció szintjeinek legyenek követelményei
+
+- különben túl egyszerűen maxolható ki a mágia Erősség.
+- Sum Arkánum Szint?? Nem biztos, hogy jó.
+
+---
 ##  Varázsláskor Erősség és Komplexitás
 
 Bálint:
