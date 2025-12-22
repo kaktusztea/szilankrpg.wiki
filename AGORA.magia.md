@@ -48,6 +48,39 @@ Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
 <br />
 
 ---
+## Varázslatok dinamikus keret csökkentése
+
+#### → [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
+
+🟡 Márk: Baromi hosszadalmas. Legyen simán `1-1` támadást felemésztő...
+
+### 1 db Harckeret legyen?
+
+(Gyorsaság-on kívül Intelligencia is számítson be?)
+- így nem lenne Varázskeret
+- Formulák Sebessége. Komplexitás és Erősség valamilyen matematikai kutyulékából jöjjön ki. Ami Erős és/vagy Komplex, annak legyen magasabb a Sebessége.
+ - Formula-1: 6
+ - Formula-2: 7
+ - Formula-3: 8
+ - Formula-4: 9
+
+<br />
+
+---
+## Tradíciók egyedi jellemzői
+
+[link](STUDY.magia.tradiciok.jellemzoi)
+
+<br />
+
+---
+## Fortély: 1:1 konkrét varázslathoz
+
+Azt az konkrét varázslatot gyorsabban tudod létrehozni (`+KÉ`).
+
+<br />
+
+---
 ##  Arkánum specifikus mágiaellenállás - fortély
 
 Asztrál specialista: +2 Auraerő tisztán Asztrál formulát tartalmazó varázslatra
@@ -59,6 +92,15 @@ Asztrál specialista: +2 Auraerő tisztán Asztrál formulát tartalmazó varáz
 
 - Csábítás ellen védő amulett.
 - Hatása: Aura próbádra Előny+1 dobást kapsz, ha csábító mágia ellen kell védekezned.
+
+<br />
+
+---
+## [Aurarejtés](STUDY.pszi.diszciplinak)
+
+Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
+
+Vagy Fortély legyen az Aurafejlesztés képzettséghez?
 
 <br />
 

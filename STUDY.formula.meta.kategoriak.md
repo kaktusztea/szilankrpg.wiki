@@ -1,11 +1,13 @@
 ## Formula meta-kategóriák
 
-Ezeket "töltenénk fel" minden mágiaiskolában.
+Ezeket "töltenénk fel" minden Arkánumban.
 
-- detekciók
-- okozás
-- hangolás
-- védekezés: AME, MME, FME (Fizikai), Belső-külső síkok
-- megszüntetés
+- Detekciók
+- Okozás
+- Hangolás
+- Védekezés: AME, MME, FME (Fizikai), Belső-külső síkok
+- Megszüntetés
 
 Az általános dolgok (rejtés, fürkészés, rákapcsolódás, időtartam, stb.) a metamágia alatt maradnának.
+
+---

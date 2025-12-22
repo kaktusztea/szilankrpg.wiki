@@ -5,28 +5,18 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Varázslatok dinamikus keret csökkentése
+## [RAW mágia ötletek](RAW.magia)
 
-#### → [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
+Feldolgozni, szétszórni STUDY, ADR oldalak alá.
 
-🟡Márk: Baromi hosszadalmas. Legyen simán `1-1` támadást felemésztő...
-
-### 1 db Harckeret legyen?
-
-(Gyorsaság-on kívül Intelligencia is számítson be?)
-- így nem lenne Varázskeret
-- Formulák Sebessége. Komplexitás és Erősség valamilyen matematikai kutyulékából jöjjön ki. Ami Erős és/vagy Komplex, annak legyen magasabb a Sebessége.
- - Formula-1: 6
- - Formula-2: 7
- - Formula-3: 8
- - Formula-4: 9
-
-<br />
-
----
-## Fortély: 1:1 konkrét varázslathoz
-
-Azt az konkrét varázslatot gyorsabban tudod létrehozni (`+KÉ`).
+- Szférának, Arkánumok
+- Mágiaelmélet
+- Mágia alapszabályai
+- Aura
+- Mágia fortélyok
+- Mágia Tradíciók dolgai, Tradíciók varázslatai
+- Mágiaiskolák dolgai
+- Általános mágia ötletek
 
 <br />
 
@@ -59,16 +49,9 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 <br />
 
 ---
-## [ADR: varázslás módszerek](ADR.varazslas.modszerek)
+## [ADR: varázslás módszerek](STUDY.varazslas.modszerek.md)
 
 Kidolgozni őket, kapcsolatukat az arkánumokkal
-
-<br />
-
----
-## Mágiarendszer aloldalak
-
-Filenév számozásuk szakadozott.
 
 <br />
 
@@ -82,15 +65,7 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 ---
 ## Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolata
 
-
 Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolatáról.
-
-<br />
-
----
-## Tradíciók egyedi jellemzői
-
-[link](STUDY.magia.tradiciok.jellemzoi)
 
 <br />
 
@@ -143,20 +118,6 @@ A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksi
 <br />
 
 ---
-## RAW mágia oldalt szétszórni közéjük "RAW" bekezdésbe
-
-- Szférának, Arkánumok
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai, Tradíciók varázslatai
-- Mágiaiskolák dolgai
-- Általános mágia ötletek
-
-<br />
-
----
 ## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md) adaptálása Varázskerethez
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
@@ -178,15 +139,6 @@ Megcsinálni.
 ## Metamágia formuláinak kidolgozása
 
 [link](STUDY.magia.metamagia)
-
-<br />
-
----
-## [Aurarejtés](STUDY.pszi.diszciplinak)
-
-Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
-
-Vagy Fortély legyen az Aurafejlesztés képzettséghez?
 
 <br />
 

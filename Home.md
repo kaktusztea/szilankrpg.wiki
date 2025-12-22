@@ -47,7 +47,8 @@
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
-- [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
+- [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
+- [Varázslás módszerek](STUDY.varazslas.modszerek.md)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
@@ -64,10 +65,9 @@
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
-- [Mágikus kimerülés](ADR.magikus.kimerules)
-- [Mágia sebzése](STUDY.magia.sebzese)
-- [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
-- [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+- [ADR: Mágikus kimerülés](ADR.magikus.kimerules)
+- [ADR: Mágia sebzése](ADR.magia.sebzese.md)
+- [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
 ## Pszí
 
@@ -147,7 +147,7 @@
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
 - [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
 - [Varázslás komplexitás](ADR.formulak.komplexitasa)
-- [Varázslás Módszerek](ADR.varazslas.modszerek)
+- [Varázslás Módszerek](STUDY.varazslas.modszerek.md)
 - [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 
 <br />

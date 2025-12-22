@@ -38,7 +38,7 @@ A **Faj Hátterek** lesznek a keret, amelyek összefogják az alábbiakat:
 A fajok spécijeit ezen faj-misztérium képzettség egyes szintjei alá toljuk be.
 
 Faj misztérium képzettség (olyan, mint a "Mágia Tradíció")
-- `1 db` konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) fel kell venned hozzá. Karakteralkotó faj-táblázatba is betenni.
+- `1 db` konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) fel kell venned hozzá, ha használni akarod. Karakteralkotó faj-táblázatba is betenni.
 - nem kapja meg a Metamágiát
 - de valami alap dolgot igen, hogy legyen értelme növelni.
 - kulcs szintjei unlockolnak
