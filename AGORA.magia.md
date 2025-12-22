@@ -251,26 +251,9 @@ Ne legyen bonyolult és sok számolás.
 <br />
 
 ---
-## ⚜️ Mágia Komplexitás ÉS Erősség dobálás
+## ⚜️ `1` misztikus Tradíció vehető csak fel
 
-Ha biztos tudásból van, akkor nem is kell dobni.
-
-Meghagyjuk így h mindkettőre kell dobni, ha bármelyik szempontból Rizikó varázslat?
-
-Valami összevonós gyorsítás lehet h kéne. Összeadni őket...? De akkor elvész a szuper nehéz, kis energiaigényű varázslat bája.
-
-### MODELL-X
-
-- Erősség: `1` db szám
-- Komplexitás: összeadni a szinteket. Az összesített **túlcsorgásra** kell Vállalás dobást tenni `k10`-zel. Ha nincs meg: rontás. Számít, hogymennyivel nincs meg (lásd Márk táblázata)
-
-<br />
-
----
-## ⚜️ Tradíciók egymás mellett
-
-- Papi tradíció mellé fel lehet venni Mágiatradíciót, de az Arkánumokat külön újra fel kell venni.
-- Mágiatradícióból 1-et vehetsz fel (?)
+Papi tradíció, Mágia Tradíció: csak 1-félét, abból is csak `1`-et vehet fel a karakter.
 
 <br />
 
