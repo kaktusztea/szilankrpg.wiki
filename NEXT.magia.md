@@ -173,6 +173,7 @@ Formulák
 ## Mágikus jelenségek és az Aura
 
 ### Légiesség
+
 - Aurapróba
 - Könnyűtől nehézig: sétálni; futni;  felvenni egy tárgyat;  átmenni egy ajtón, sebezni;  lebegni;  suhanni;  átmenni falon;  repülni;  átcsúszni padlón, menyezeten
 - Harc légies ellenféllel: Aura-ellenpróba
@@ -189,17 +190,6 @@ Freevo:
 - "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
 - Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
 - "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
-
-<br />
-
----
-## Vegyes mágia ötletek  - RAW alá?
-
-### Erősség és Komplexitás próbák
-Ötlet: körönként újra kell dobni..?
-
-### Varázslási módszerek
-⭕ 3-4 (?) fajta módszer a Rítus-Belelélés-Összpontosítás helyett / mellett ⭕
 
 <br />
 
