@@ -33,10 +33,10 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 <br />
 
 ---
-## Pszi
+## Aura, diszíciplínák
 
 ### → [Pszí modell](ADR.pszi.modell)
-### → [Diszciplínák](STUDY.pszi.diszciplinak)
+### → [Diszciplínák](STUDY.pszi.diszciplinak.md)
 
 ### ⭕ Probléma 1
 

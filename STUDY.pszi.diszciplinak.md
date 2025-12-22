@@ -1,4 +1,4 @@
-# Diszciplínák
+# Pszí Diszciplínák
 
 Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a többi meg része lesz alapból az Aurafejlesztés képzettségnek.
 

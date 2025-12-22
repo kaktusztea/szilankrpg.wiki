@@ -1,30 +1,33 @@
-# Tervezésnapló: Varázslás Erőssége, varázslatok száma jelenetenként, kimerülés
+# Tervezésnapló: Varázslás Erőssége, kimerülés
 **2025-12-22**
 
 ## ⚜️ MODELL-A: Tradíció szint == Erősség
 
+### Max Erősség
 
 ```
 Max varázslat Erősség == Mágia Tradíció képzettség
 ```
 
-Egy keretet kapsz, amely megadja, hogy a jelenetben hány darab, mekkora erősségű varázslatot lőhetsz el.
+### Keret, Kimerülés
+
+Egy keretet kapsz, amely megadja, hogy a jelenetben (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el.
 
 ```
-Max E:   1db
-Max E-1: 2db
-Max E-2: 3db
-Max E-3: 4db
+Max E:   1 db
+Max E-1: 2 db
+Max E-2: 3 db
+Max E-3: 4 db
 Ez alatt bármennyit.
 ```
 
 Példa: Vulgármágia: `7.szint`
 
 ```
-7 E: 1db
-6 E: 2db
-5 E: 3db
-4 E: 4db
+7 E: 1 db
+6 E: 2 db
+5 E: 3 db
+4 E: 4 db
 Ez alatt bármennyit.
 ```
 

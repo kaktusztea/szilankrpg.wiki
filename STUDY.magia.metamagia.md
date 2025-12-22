@@ -1,4 +1,4 @@
-A Metamágia Arkánum (mágiaiskola) azonos a Mágia-tradíció (Átfogó) képzettség szintjével ([Mágia szerkezeti alapok - MODELL-A](ADR.tradiciok.modellezese#%EF%B8%8Fmodell-a-primer-k%C3%A9pzetts%C3%A9g-legyen)).
+A Metamágia Arkánum (mágiaiskola) azonos a Mágia-tradíció (Átfogó) képzettség szintjével ([Mágia szerkezeti alapok - MODELL-A](ADR.tradiciok.kepzettseg.vagy.50kp.md#️modell-a-primer-képzettség-legyen)).
 
 ## TODO
 

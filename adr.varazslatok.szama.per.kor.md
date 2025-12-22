@@ -1,9 +1,14 @@
 # Tervezésnapló: Varázslatok száma / kör
 **2025-12-22**
 
-→ Az [Éles anyag: Támadások száma varázsláskor](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_05_tamadasok_szama_varazslaskor.md) nagy része megvan, itt a bizonytalan részek kitárgyalását végezzük.
+## Éles anyag
 
-## ⚜️ Nyitott problémák
+[Támadások száma varázsláskor](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_05_tamadasok_szama_varazslaskor.md)
+
+Plusz ötletek alább.
+
+---
+## ⚜️ Kiegészítő ötlet: Sebesség-teher
 
 Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
 - "Sebesség-bünti": +X   VAGY

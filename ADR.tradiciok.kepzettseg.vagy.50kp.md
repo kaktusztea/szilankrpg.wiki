@@ -1,4 +1,4 @@
-## Tervezésnapló: Hogy kezeljük a Tradíciókat?
+## Tervezésnapló: Tradíciók: képzettségek vagy fix 50 KP?
 2024.02.
 
 Hogy modellezzük a Tradíciókat? Nem csak mágikus, de más jellegű tradíciókra is gondolunk. Mennyi KP-ba kerüljenek? Lehessen többet felvenni?
@@ -55,9 +55,4 @@ Ha igen, akkor amit később is fel lehet venni, ott megvizsgálni, hogy az 50KP
 - Jó, mert karakteralkotáskor rögtön egy nagy "csomag", egyfajta erős elkötelezettség.
 - Rossz, mert nem illeszkedik a képzettségrendszerbe.
 
-<br />
-
 ---
-## Megjegyzések
-
-.

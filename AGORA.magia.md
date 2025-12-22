@@ -1,8 +1,5 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
-
-
-----
 ##  Varázsláskor Erősség és Komplexitás
 
 Bálint:
@@ -33,15 +30,6 @@ Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
 
 - Hátrány-1,2 ; Előny+1,2
 - összhangtól függően, vagy más körülménytől
-
-<br />
-
----
-##  Új mágia módszerek
-
-- Hívás
-- Űzés
-- Írányítás
 
 <br />
 
@@ -103,7 +91,7 @@ Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia
 ---
 ## Aurafejlesztés mint mágikus arkánum használata
 
-A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csak a [diszciplínázás](STUDY.pszi.diszciplinak) megy vele.
+A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csak a [diszciplínázás](STUDY.pszi.diszciplinak.md) megy vele.
 
 <br />
 

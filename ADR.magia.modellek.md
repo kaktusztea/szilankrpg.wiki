@@ -2,7 +2,7 @@
 
 Jó lenne megújítani, kalandosabbá, kiszámíthatatlanná, hangulatosabbá tenni a mágiát. Eltávolodni a pontköltéses modelltől.
 
-Lásd még: [ADR.tradiciok.modellezese](ADR.tradiciok.modellezese)
+Lásd még: [ADR.tradiciok.kepzettseg.vagy.50kp](ADR.tradiciok.kepzettseg.vagy.50kp.md)
 
 ---
 ## Megoldási modellek

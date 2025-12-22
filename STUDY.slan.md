@@ -177,7 +177,7 @@ Ezek nem bónuszokat adnak, hanem **megkötéseik vannak**. Pl. csak Slan fegyve
 ---
 ### Slan diszciplínák listája
 
-Lásd még: [ömlesztett diszciplína-lista](STUDY.pszi.diszciplinak)
+Lásd még: [ömlesztett diszciplína-lista](STUDY.pszi.diszciplinak.md)
 
 Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
 

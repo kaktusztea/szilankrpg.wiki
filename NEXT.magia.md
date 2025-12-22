@@ -175,13 +175,6 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 <br />
 
 ---
-## Varázslások száma beír
-
-[Link](ADR.magia.idotartam.kitolas.md#varázslások-száma)
-
-<br />
-
----
 ## STUDY oldal minden Szférának, Arkánumnak / Tradíció
 
 Megcsinálni.
@@ -196,7 +189,7 @@ Megcsinálni.
 <br />
 
 ---
-## [Aurarejtés](STUDY.pszi.diszciplinak)
+## [Aurarejtés](STUDY.pszi.diszciplinak.md)
 
 Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
 

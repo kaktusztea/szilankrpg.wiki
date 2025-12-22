@@ -7,19 +7,20 @@ Minden tradíció alá 2 lista kell:
 - milyen módszereket tud használni
 
 Tradíciónként lesznek csoportosítva a varázslatok
+
 - Alatta Formulánként le lesz írva, hogy az adott formula melyik Arkánum alá tartozik.
 
 
 ---
-### Vegyes gondolatok
+### Tradíció Szintje mit határoz meg?
 
-Mágia Tradíció 3.-6. Szintig erős komponens-függőség
+Mágia Tradíció 3.-6. Szintig erős komponens-függőség.
 
-- Egyedi isten-varázslatok használatát a Mágia tradíció szintjéhez kötjük?
-- Mágia hatalmat is ehhez kötjük??
+- Egyedi isten-varázslatok használatát a Mágia tradíció szintjéhez kötjük
+- Mágia Erősséget is ehhez kötjük
 
 ---
-### Papi mágia
+### ⚜️ Papi mágia
 
 A papi varázslatok nem egy szférához tartoznak. Az istenek az ősmágiát használják mozaikokként, és azt küldik át.\
 Azaz például egy Nagy Áldás (vagy valami ilyesmi a neve), ami gyógyít is, meg harcértékeket is ad, az modjuk egy Lélek 8., Életerő 5. követelményű csoda.
@@ -36,7 +37,7 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
   - Ha lenne valaki, aki Od-dal is rendelkezik és 15.szinten beszéli a Lingua Dominit, ő képes lenne lelket teremteni.
 
 ---
-### Magasmágia
+### ⚜️ Magasmágia
 
 - Ars Magica szerű mágiarendszert használhatnánk. Flexibilis, nagy szabadság, nincs alternatív fizika
 - legtudományosabb
@@ -49,7 +50,7 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
 - neki van a legerősebb visszacsatolása a mágiáról
 
 ---
-### Vulgármágia
+### ⚜️ Vulgármágia
 
 - Hátrány:
   - sok a komponens, vannak mágiák, amik nélküle nem is mennek
@@ -62,7 +63,7 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
   - viszont nem operál durva komponensekkel magasabb szintteken sem. Pl. akasztott ember zsírja drágakő helyett.
 
 ---
-### Ordani Tűzmágia (Tűzvarázsló)
+### ⚜️ Ordani Tűzmágia (Tűzvarázsló)
 
 - tűzokozta sebei nyom nélkül képesek begyógyulni
 - elemi mágia tűz erősebben hat
@@ -75,22 +76,29 @@ Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön telje
 - Sogron náluk valójában egy tűz síkúr, csak nem tudják. Szerafisták.
 
 ---
-### Bárdmágia
+### ⚜️ Bárdmágia
+
 - xyz
 
 ---
-### Illuzionista
+### ⚜️ Illuzionista
+
 - xyz
 
 ---
-### Természeti mágia
+### ⚜️ Természeti mágia
+
 - xyz
 
 ---
-### Sámánmágia
+### ⚜️ Sámánmágia
+
 - állat alakban nem kell koncentrálnia az alak fenntartásához
 - állat alakban is tud varázsolni ??
 
 ---
-### Drágakőmágia
+### ⚜️ Drágakőmágia
+
 - xyz
+
+---

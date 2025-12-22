@@ -1,13 +1,13 @@
 ## Mágiaelmélet
 
-A mágikus hatások, varázslatok és varázstárgyak Manafókuszként jelennek meg az Erők síkján.  
-Mágikusnak az számít, ami fókuszálja a Manát - ez lehet személy, tárgy, terület is. A fókusz az Erők síkján jelenik meg és árnyékot vet a többi síkra.  
+A mágikus hatások, varázslatok és varázstárgyak Manafókuszként jelennek meg az Erők síkján.
+Mágikusnak az számít, ami fókuszálja a Manát - ez lehet személy, tárgy, terület is. A fókusz az Erők síkján jelenik meg és árnyékot vet a többi síkra.
 Amint a fókusz megjelenik, a mágia érzékelhetővé válik.
 
 ---
 ### Auraérintés, Mágia célpontja
 
-Az Aura az ember (vagy mágikus tárgy, hely) megjelenése az Erők síkján. Egy másik Aura érintését - akár egy fizikai érintést - szinte mindenki képes érzékelni.  
+Az Aura az ember (vagy mágikus tárgy, hely) megjelenése az Erők síkján. Egy másik Aura érintését - akár egy fizikai érintést - szinte mindenki képes érzékelni.
 Varázsolni oda lehet, amit Aurával érint, vagy szükség esetén lefed a mágiatudó. Varázsolni az alábbiakra lehet, meghatározott módon:
 
 1. értelmes lény, mágikus tárgy, vagy szellemmel megszállt tárgy: rájuk közvetlen Auraérintéssel lehet hatni, amennyiben a célpontnak van Aurája. A "rész-egész" elve miatt csak az egész lényre, egyes testrészeire külön nem lehet varázsolni. A lény által viselt ruhákat,felszerelést védi a személyes Aura. Ha a lény fizikai átlakítása a cél ÉS a lény nagyobb egy embernél, akkor a varázslat **Erősségét** kell emelni a [Célpont méret táblázatban](#c%C3%A9lpont-m%C3%A9rete-embernagys%C3%A1g) megadott értékkel.
@@ -64,7 +64,10 @@ A mágia mindig az Erők síkján fejti ki hatását, csak ha ott legyűrte a v�
 
 A varázsló vagy a mágiát létrehozó mágikus akarat aktuális Aurájának ereje. Ez feszül szembe a célpont Aurájával (ha van) és amennyiben meghaladja azt, a mágikus hatás létrejön a kívánt alsóbb síkokon is. Az Akarat értéke független a mágia Erősségétől, vagy Komplexitásától. Az aktuális Aura értéke dinamikusan változhat az Aura kiterjesztéstől, vagy egyéb azt gyengítő/erősítő tényezőktől.
 
-Ha nem mágia, hanem valamilyen magasszintű művészet, szakma által jön létre a mágia, akkor a
+
+### Művészi alkotás mágikus akarata
+
+Ha nem mágia, hanem valamilyen magasszintű művészet, szakma által jön létre a mágia, akkor:
 
 ```
 Mágia akarata == (Alkotó személy TSz  + 2x (Művészet/Szakma képzettség szintje))
@@ -99,6 +102,8 @@ Akinek nincs Aurája, arra nem is hat a mágia, viszont ez szinte mindig démoni
 
 Komplexitás szintjét növeli.
 
+Metamágia?
+
 ⭕TODO⭕
 
 ---
@@ -109,3 +114,5 @@ Komplexitás szintjét növeli.
 ---
 ### Teremtés és Pusztítás misztériuma
 ⭕TODO⭕
+
+---

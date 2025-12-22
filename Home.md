@@ -46,6 +46,7 @@
 ## Mágikus világkép
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
+- [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
@@ -56,14 +57,19 @@
 
 ## Mágia mechanika
 
-- [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.szama.kimerules)
-- [ADR: Varázslás komplexitás](ADR.varazslas.komplexitas.md)
-- [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor.md)
-- [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas.md)
+- [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules.md)
+- [ADR: Varázslás komplexitás](ADR.varazslas.komplexitas)
+- [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
+- [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
 - [Mágikus fáradás](ADR.magikus.faradas)
 - [Mágia sebzése](STUDY.magia.sebzese)
-- [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak.md)
+- [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+
+## Pszí
+
+- [ADR.pszi.modell](ADR.pszi.modell)
+- [STUDY: Pszí Diszciplínák](STUDY.pszi.diszciplinak)
 
 <br/>
 
@@ -117,18 +123,12 @@
 
 <br/>
 
-## Pszí
-
-- [ADR.pszi.modell](ADR.pszi.modell)
-- [STUDY: Pszí diszciplínák](STUDY.pszi.diszciplinak)
 
 <br/>
 
 ---
 ---
-## ADR doksik
-
-{ [ADR template](ADR) }
+## ADR doksik ( [template](ADR) )
 
 ### Standard nyitott ADR
 
@@ -141,7 +141,11 @@
 
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
+- [Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
+- [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules.md)
+- [Varázslás komplexitás](ADR.varazslas.komplexitas)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
+- [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 
 <br />
 
@@ -190,7 +194,7 @@
 - [Mágia modellek](ADR.magia.modellek)
 - [Mágikus célzás](ADR.magikus.celzas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
-- [Tradíciók modellezése](ADR.tradiciok.modellezese)
+- [Tradíciók: Képzettség vagy 50 KP](ADR.tradiciok.kepzettseg.vagy.50kp.md)
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 
 ---
