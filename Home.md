@@ -47,6 +47,8 @@
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
+- [ADR: Mágia tradíciók működése](ADR.magia.tradiciok.mukodese)
+- [ADR: Mágia arkánumok működése](ADR.magia.arkanumok.mukodese)
 - [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
@@ -57,8 +59,9 @@
 
 ## Mágia mechanika
 
-- [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules.md)
-- [ADR: Varázslás komplexitás](ADR.varazslas.komplexitas)
+- [ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)
+- [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
+- [ADR: Formulák komplexitása](ADR.formulak.komplexitasa.md)
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
 - [Mágikus fáradás](ADR.magikus.faradas)
@@ -142,8 +145,8 @@
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
-- [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules.md)
-- [Varázslás komplexitás](ADR.varazslas.komplexitas)
+- [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
+- [Varázslás komplexitás](ADR.formulak.komplexitasa.md)
 - [Varázslás Módszerek](ADR.varazslas.modszerek)
 - [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 
@@ -194,7 +197,7 @@
 - [Mágia modellek](ADR.magia.modellek)
 - [Mágikus célzás](ADR.magikus.celzas)
 - [Papi mágia: kihagyott varázslatok](ADR.papi.magia.kihagyott.varazslatok)
-- [Tradíciók: Képzettség vagy 50 KP](ADR.tradiciok.kepzettseg.vagy.50kp.md)
+- [Tradíciók: Képzettség vagy 50 KP](ADR.tradiciok.kepzettseg.vagy.50kp)
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 
 ---

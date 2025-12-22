@@ -1,4 +1,4 @@
-# Tervezésnapló: Varázslatok Komplexitása
+# Tervezésnapló: Formulák Komplexitása
 **2025-12-22**
 
 ## ⚜️ MODELL-A: Formula Komplexitás: `1-15` mindig

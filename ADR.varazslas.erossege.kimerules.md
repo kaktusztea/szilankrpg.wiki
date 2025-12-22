@@ -90,9 +90,61 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 <br />
 
 ---
-## ⚜️ MODELL-B: Varázslás utáni kimerülés - Rizikó varázslatnál
+## ⚜️ MODELL-B: Mágia Erőssége Erősség-próbával
+
+```
+Arkánum-1 + Tulajdonság + k10
+   vs.
+Formula-1 meghatározott Erőssége
+
+
+Arkánum-2 + Tulajdonság + k10
+   vs.
+Formula-2 meghatározott Erőssége
+...
+```
+
+A manafókuszba húzott mágikus energia nagyságát adja meg az Erősség értéke. A hatás nagyságát, a változtatás nagyságától függő, változtató/romboló, stb. erőt befolyásolja, valamint az **Időtartam** kitolást is ennek növelésével lehet elérni.
+
+Az Erősségnek nincs köze a formulák komplexitásához. Lehet egy gyenge (alacsony Erősség), de szofisztikált (magas komplexitású) varázslat is. Az egyes formuláknak **nincs alap Erősségük**, amit növelnie kéne a mágiatudónak. A varázslatban minden mozaiknak/formulának saját Erőssége van és a mágia létrehozója dönti el, hogy ezek mekkora szintűek legyenek. Az **Erősség** növelésének nem csak romboló varázslatoknál van értelme, pédául ha egy mentálvarázslatot jól felerősítek, nehezebb lesz azt destruálni és a természetes lebomlása is tovább tart.
+
+Az Erősséget a kiszámolt Erősségen felül önkényesen is tovább erősítheti a varázsló a változtató/romboló erőt nem növelve - pusztán a mágia későbbi nehezebb destruálása végett. Ezt hívjuk "**Megerősítés**nek".
+
+Amennyiben a játékos nem adja meg az Erősséget, akkor az egyes mozaikok automatikusan
+- ⭕a. 1-es Erősségüek lesznek
+VAGY
+- ⭕b. az adott Arkánumban való jártasság szintjével (max biztos tudás) egyeznek meg
+
+Itt is a mozaikhoz tartozó Arkánumok szintjéhez mérjük a próbát.  Ha biztos tudással megvan, nem kell dobni.  Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: [Erősség és Komplexitás próbák varázsláskor](#er%C5%91ss%C3%A9g-%C3%A9s-komplexit%C3%A1s-pr%C3%B3b%C3%A1k-var%C3%A1zsl%C3%A1skor)). A siker mértéke (mennyivel lett meg) nem számít.
+#### ⚡Példa-1
+Ailtas, a varázslótanonc ismert Arkánumai (mágiaiskola-képzettségek):
+```
+Elemi mágia: 5.szint
+Fénymágia:   4.szint
+```
+
+**A varázslat**: "Vízes tűzgolyó", azaz tűzgolyó idézése, ami fénymágiával vízgömbnek tűnik.
+Ailtas kicsit több naftát (`8.szint`) tol bele az Elemi mágiából, mint amit biztos kézzel meg tudna tenni - kockáztat.
+
+**Formulák:**
+```
+Elemi mágia - Őselem idézése (8. szint)
+  → Erősség: 8 (próba: 5 + Tulajdonság + k10   vs.  célszám: 8)
+
+Fénymágia   - Mozgó Illúzió (4. szint)
+  → Erősség: 4 (biztos tudásból megvan)
+```
+
+<br />
+
+<br />
+
+---
+## ⚜️ MODELL-C: Varázslás utáni kimerülés - Rizikó varázslatnál
 
 Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol (Rizikó), mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.
+
+A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslatoknak nagyobb a Varázslás-Sebessége, így ritkábban lehet ellőni ilyen varázslatokat. ezt magyarázhatjuk a Kimerüléssel is.
 
 #### 🚧Modell-1
 

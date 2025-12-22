@@ -4,9 +4,59 @@
 ## ⚜️ MODELL-A
 
 1. [Auraérintés, mágikus akaratok összemérése](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_aura_magia_akarata_magiaellenallas.md) (`Aura+k10  vs  Aura +k10`). Ha a támadóé az erősebb, tovább a lentiekkel. Csak ha a varázsló direkt a célpont(ok)ra varázsol.
-2. **Komplexitás-próba**: [ADR: Varázslás komplexitás](ADR.varazslas.komplexitas)
+2. **Komplexitás-próba**: [ADR: Varázslás komplexitás](ADR.formulak.komplexitasa.md)
 3. **Erősség** meghatározása.  [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules.md). Ezt lehet majd Fürkészni, Destruálni más mágiatudók által. Az **Időtartam** kitolás is ezt az értéket tolja fel.
 4. **Mágikus kimerülés**: [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules.md)
+
+---
+### Mágia komplexitása, Komplexitás-próba
+
+A varázslat bonyolultságát, szofisztikáltságát adja. A használt formuláknak mind külön van Komplexitása, ezek ugyanúgy az Arkánumok szintjeivel kerülnek összevetésre, mint az Erősség esetén. Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: [Erősség és Komplexitás próbák varázsláskor](#er%C5%91ss%C3%A9g-%C3%A9s-komplexit%C3%A1s-pr%C3%B3b%C3%A1k-var%C3%A1zsl%C3%A1skor)). A siker mértéke (mennyivel lett meg) nem számít.
+
+A formuláknak mind van meghatározott, alap Komplexitás szintjük, ezt módosíthatják (általában felfelé) annak nehezebb szintjeinek alkalmazása.
+
+#### ⚡Példa-1: "Vízes tűzgolyó"
+
+Ailtas, a varázslótanonc próbálkozik.
+
+```
+Arkánumok
+
+Elemi mágia: 5.szint
+Fénymágia:   4.szint
+```
+
+**Formula-1**
+
+```
+Elemi mágia - Őselem idézése
+
+Komplexitás: 12
+ 3.szint: Alap komplexitás
++0 szint: tűzgolyó forma
++9 szint: Gyorsan mozog
+
+Próba
+ (5 + Tul + k10)  vs  12
+```
+
+**Formula-2**
+
+```
+Fénymágia - Mozgó Illúzió
+
+Komplexitás: 14
+ 3: Alap komplexitás
++0: gyömb (alap alakzat)
++2: 2 embernyi méret
++9: gyors mozgatás
+
+Próba
+ (4 + Tul + k10)  vs  14
+
+Ez elég kockázatos.
+```
+
 
 ---
 ## Márk: Komplexitás próbák varázsláskor

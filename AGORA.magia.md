@@ -57,6 +57,14 @@ Asztrál specialista: +2 Auraerő tisztán Asztrál formulát tartalmazó varáz
 <br />
 
 ---
+### Kezdeményezés varázsláskor - Harcos vs Varázshasználó
+
+- Ha `Max Mozgás` hatókörön belül van a harcos, akkor sima Kezdeményezés dönt
+- Ha `Max Mozgás x 2` hatókörön belül van a harcos, akkor a szokásos Roham és max `1` db támadás
+  - VAGY: `Hátrány-1` KÉ dobásra
+- Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
+
+---
 ## Márk
 
 Ha a Kp költségeket, a Kp/hasznosság arányt és a mechanikák működését egy kereten belül tartjuk, akkor bármennyi mágiarendszert el tud viselni a rendszer. Ezért is javasoltam, hogy a faji misztérium legyen két képzettség, így rendszerileg megegyezik a normál mágiával.

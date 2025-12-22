@@ -1,14 +1,11 @@
-## Mágikus Komponensek, Összhangok
+# Mágikus Komponensek, Összhangok
 
-<br />
-
+Nagy része megvan az éles anyagban:
 ### → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_komponensek_osszhangok.md) főfejezet
-
-<br />
 
 ---
 
-### Kérdések
+## Kérdések
 
 - Biztos tudásnak is legyenek szintjei
   - anyagi komponenesek használatával már nem kell dobni

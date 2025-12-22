@@ -7,6 +7,8 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Varázslatok dinamikus keret csökkentése
 
+#### → [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
+
 🟡Márk: Baromi hosszadalmas. Legyen simán `1-1` támadást felemésztő...
 
 ### 1 db Harckeret legyen?
