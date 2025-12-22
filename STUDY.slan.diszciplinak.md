@@ -14,8 +14,7 @@ Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pr
 
 ### ⭕TODO
 
-Feldolgozni/beolvasztani a Codexes diszciplínákat is.
-
+Feldolgozni/beolvasztani a [Codexes diszciplínákat](STUDY.pszi.diszciplinak#%EF%B8%8F-codex-diszcipl%C3%ADn%C3%A1i) is.
 
 ---
 A M* diszciplínákat egybegyúrtuk
@@ -26,7 +25,7 @@ A M* diszciplínákat egybegyúrtuk
   - "fejlesztett akrobatika" - ez a régi "Testsúlyváltoztatás"
   - fák tetején végigfutni (testsúlyváltozatás + akrobatika)
   - megáll a a kard pengéjén (magas szint). Lehet más Slan diszciplínákkal kombinálni.
-  - Vizen fut, falon mászik, falon felfut
+  - vizen fut, falon mászik, falon felfut
   - mozdíthatatlanság
   - a levegőben repülve megtörni a saját lendületedet (ez már spéci extragizda manőver)
   - kardozás közben akrobatikus rugdosás?
@@ -38,6 +37,7 @@ A M* diszciplínákat egybegyúrtuk
 - Fegyvertörés kézzel
 - Testuralom
   - Testhőmérséklet növelés/csökkentés is ez alá tartozik
+  - Lélegzet visszatartása
   - Magas szinten alkalmazható
   - gyorsabban növeszti a szakállát, körmét
   - izzad, elpattant magában hajszálereket
@@ -58,6 +58,24 @@ A M* diszciplínákat egybegyúrtuk
 - Összpontosítás
 - Zárt elme: elmefürkészés becsapása
 - ??? (Plusz AME, MME, FME?)
+
+
+### ⭕TODO: Maradék MAGUS diszciplínákat átszűrni
+
+Ha nem kell, vagy külön ismeretbe tesszük, törölni innen.
+
+- Aranyharang
+- Belső idő
+- Energia-felszabadítás
+- Érzéketlenség
+- Felejtés
+- Kaméleon
+- Kiáltás
+- Kitartás: `+` Átütést kap a kéz (?)
+- Kitérés
+- Megfélemlítés
+- Összpontosítás
+- Vágy kioltása
 
 ---
 ## [Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)
@@ -133,7 +151,6 @@ Puszta kéz harcértékei:
 
 <br />
 
----
 ---
 ## `5` pontos szívrepesztő technika
 

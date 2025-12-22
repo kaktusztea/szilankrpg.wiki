@@ -42,35 +42,14 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 
 
 ---
-## Slan - review kell
+## [Slan diszciplínák](STUDY.slan.diszciplinak)
 
-- Aranyharang
-- Belső idő
-- Energia-felszabadítás
-- Érzéketlenség
-- Éteriség (Levitáció)
-- Felejtés
-- Halálos ujj
-- Harcos Elme
-- Jelentéktelenség
-- Kaméleon
-- Kiáltás
-- Kitartás
-  - `+` Átütést kap a kéz (?)
-- Kitérés
-- Lélegzet visszatartása
-- Megfélemlítés
-- Összpontosítás
-- Pusztító ököl
-- Testkontroll
-- Testuralom
-- Tetszhalál
-- Vágy kioltása
-- Wuxia
-
+Lásd ott.
 
 ---
-## ⚜️ Codex diszciplínái - review kell
+## ⚜️ Codex diszciplínái
+
+Review kell.
 
 | Diszciplína neve                    | Megjegyezés      |
 | ----------------------------------- | ---------------- |

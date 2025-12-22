@@ -10,15 +10,6 @@
 <br />
 
 ---
-## Slan doksik egyesítése, diszciplínák külön
-
-- [ADR: Slan](ADR.slan)
-- [STUDY: Slan](STUDY.slan)
-- [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak.md)
-
-<br />
-
----
 ## [AGORA.magia](AGORA.magia) és [NEXT.magia](NEXT.magia)
 
 Aktualizálni őket.

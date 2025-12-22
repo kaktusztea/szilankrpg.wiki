@@ -1,7 +1,6 @@
 # Tervezésnapló: Slan Chi-harc
 2025-12-22
 
-
 Az alábbi képzettségek összességét értjük Chi-harc alatt. Ezeket nem lehet magasabb szinten felvenni, mint a Slan Tradíció.
 
 Ez a `4`, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteket, elkülönülnek a Slan diszciplínától. Kétféle alkalmazásuk létezik: **Egyedi** és **Kombinált**.
