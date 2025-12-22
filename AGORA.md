@@ -33,6 +33,21 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 <br />
 
 ---
+## Slan
+
+  - [ADR: Slan világkép](ADR.slan.vilagkep.md)
+    - [ADR: Slan MODELL-A](adr.slan.modell.a.md)
+    - [ADR: Slan MODELL-B](adr.slan.modell.b.md)
+    - [ADR: Slan MODELL-C](adr.slan.modell.c.md)
+    - [ADR: Slan Tradíció](ADR.slan.tradicio.md)
+  - [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak.md)
+  - [ADR: Slan Chi harc](adr.slan.chi.harc.md)
+  - [STUDY: Slan taktikák](STUDY.slan.taktikak.md)
+  - [STUDY: Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
+
+Különleges fegyver: Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+
+---
 ## Pszí
 
 ### → [Pszí modell](ADR.pszi.modell)
