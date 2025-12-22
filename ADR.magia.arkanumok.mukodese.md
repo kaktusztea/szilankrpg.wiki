@@ -3,7 +3,7 @@
 
 ## ⚜️ MODELL-A
 
-Az Arkánumok (mágiaiskolák) Átfogó képzettségek.
+Az Arkánumok (mágiaiskolák) képzettségek.
 
 A mágiaiskolák első `2` szinten csak elméleti tudást adnak, az alájuk tartozó varázslatokat csak a képzettség `3.` szintjétől alkalmazhatja a mágiatudó!
 
