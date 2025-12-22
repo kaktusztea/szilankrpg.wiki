@@ -126,8 +126,5 @@ Chi `6-9` - szétosztani ezek között
   -`2.fok`: `-6`: testmagasságod x2 méter magasra fel tudsz futni a falon. Oldalirányban végig tudsz futni a falon (Akrobatika szint x2) méter
 -`3.fok`: `-9`, lehetőség: fűszálon áll, vízen futás, bármely magasságból lehet dobni esésre
 
-<br />
-
 ---
 
----
