@@ -138,13 +138,6 @@ Esetleg fel lehessen venni később is, de ugye szintenként csak 2-t lehet növ
 <br />
 
 ---
-## [ADR: Harckeret](ADR.harckeret)
-
-[Varázskeretben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_06_harc_es_varazskeret_tamadasok_szama_abra.md) is legyen `-3`? Eléggé eltér a képlet mondjuk, de a `-3 = nullpont` lehet, hogy ott is kéne.
-
-<br />
-
----
 ## Mágikus fortélyok ✨
 
 A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?

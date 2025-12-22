@@ -46,7 +46,6 @@
 ## Mágikus világkép
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
-- [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
 - [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
@@ -57,6 +56,8 @@
 
 ## Mágia mechanika
 
+- [Varázslás Erőssége, varázslatok száma jelenetenként, kimerülés](ADR.varazslas.erossege.szama.kimerules)
+- [Mágia Alapszabályok](STUDY.magia.alapszabalyok)
 - [Varázslás kezdeményezése](ADR.varazslas.kezdemenyezese)
 - [Mágikus fáradás](ADR.magikus.faradas)
 - [Mágia sebzése](STUDY.magia.sebzese)

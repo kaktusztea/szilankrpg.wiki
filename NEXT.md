@@ -26,6 +26,26 @@
 <br />
 
 ---
+## [038 ábra újragenerálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md)
+
+Vannak új fortélyok.
+
+<br />
+
+---
+## Lények mérete
+
+A fegyver pengeelőny-Hátrányt ne feledjük!
+
+Nem automatikus az nagy lény pengeelőnye - lehet, hogy puszta kézzel van, míg ellenfele pl. lándzsával támad.
+
+De nyilván egy számára sima hosszúkard több penge hosszú is lehet.
+
+A pengeelőnyön felül jár a méretből adódó VÉ csökkentés bónusz.
+
+<br />
+
+---
 ## Pszí
 
 [Codex diszciplínák](STUDY.pszi.diszciplinak#%EF%B8%8F-codex-diszcipl%C3%ADn%C3%A1i---review-kell) jelentéseit beírni a táblázatba.

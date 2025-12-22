@@ -13,38 +13,7 @@ Egyes formuláknak lehetne extra Sebesség költsége, ahova ez van írva:
 <br />
 
 ---
-### Varázslás utáni kimerülés - Rizikó varázslatnál
 
-Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol (Rizikó), mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.    
-
-#### 🚧Modell-1
-
-Itt nem csak a Rizikót írjuk le.
-
-- At will varázslatok: ezekre nincs kimerülés (mert biztos tudásból megy)
-- Rizikó: `Hátrány-1` X időre. Ha ezen belül varázsol, utána `Hátrány-2` és a cooldown számláló is újraindul
-
-Varázslás hossztól függő kimerülés:
-- Harci
-- Nyugalmi
-- Ceremoniális: minden tipusúra `Hátrány-1` vagy `Hátrány-2` Y ideig
-
-#### 🚧Modell-2
-
-Varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke ideiglenesen csökken. Ez által az Erősség és Komplexitás próba is nehezedik.🚧
-
-- 🚧modell-a: használt Arkánum szint: 1-5→ 0 csökkenés;&nbsp; 6-10→ 1 csökkenés;&nbsp; 11-15→ 2 csökkenés
-- 🚧modell-b: 1:1 csökken annyival, amelyik szinten használva volt (ez elég kemény)
-- 🚧modell-c: 1/3 annyival csökken, amelyik szinten használva volt (ez jobb, de számolgatós....)
-- 🚧modell-d: ha biztos tudásból megy, akkor 0 csökkenés, felette 1 (2, 3?) csökkenés
-
-#### 🚧Modell-3
-
-A túlcsúszás mértékével csökkenjen ideiglenesen a **Tradíció képzettég** szintje. Legyen pluszban ugyanennyi FP "sebzés" is?
-
-A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslatoknak nagyobb a Varázslás-Sebessége, így ritkábban lehet ellőni ilyen varázslatokat. ezt magyarázhatjuk a Kimerüléssel is.
-
-<br />
 
 ---
 ### Időtartam kitolás
