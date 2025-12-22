@@ -18,6 +18,13 @@
 <br />
 
 ---
+## [AGORA.magia](AGORA.magia) és [NEXT.magia](NEXT.magia)
+
+Aktualizálni őket.
+
+<br />
+
+---
 ## [README.md](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
 
 - Linkek [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md#99-%C3%A1ttekint%C3%A9s) oldalra
