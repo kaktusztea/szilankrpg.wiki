@@ -11,7 +11,7 @@
 ---
 ### Varázslat komplexitása, Komplexitás-próba
 
-A varázslat bonyolultságát, szofisztikáltságát adja. A használt formuláknak mind külön van Komplexitása, ezek ugyanúgy az Arkánumok szintjeivel kerülnek összevetésre, mint az Erősség esetén. Bármelyik próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: [Erősség és Komplexitás próbák varázsláskor](#er%C5%91ss%C3%A9g-%C3%A9s-komplexit%C3%A1s-pr%C3%B3b%C3%A1k-var%C3%A1zsl%C3%A1skor)). A siker mértéke (mennyivel lett meg) nem számít.
+A varázslat bonyolultságát, szofisztikáltságát adja. A használt formuláknak mind külön van Komplexitása, ezek az Arkánumok szintjeivel kerülnek összevetésre. A próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek (lásd: [Komplexitás próbák varázsláskor](ADR.varazslas.menete#m%C3%A1rk-komplexit%C3%A1s-pr%C3%B3b%C3%A1k-var%C3%A1zsl%C3%A1skor)). A siker mértéke (mennyivel lett meg) nem számít.
 
 A formuláknak mind van meghatározott, alap Komplexitás szintjük, ezt módosíthatják (általában felfelé) annak nehezebb szintjeinek alkalmazása.
 

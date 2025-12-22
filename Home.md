@@ -19,7 +19,7 @@
   - [ADR: Slan](ADR.slan) + [STUDY: Slan](STUDY.slan)  - @Bálint: ezeket egyesíteni 1 doksiba
   - [Fejvadász Tradíció (?)](STUDY.fejvadasz.tradicio)
   - KF (Különleges fegyver): Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
-- `6.` **AGÓRA**: [Pszi](AGORA#pszi)
+- `6.` **AGÓRA**: [Pszi](AGORA#pszí)
 - `7.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
