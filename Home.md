@@ -47,8 +47,6 @@
 
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
-- [ADR: Mágia tradíciók működése](ADR.magia.tradiciok.mukodese)
-- [ADR: Mágia arkánumok működése](ADR.magia.arkanumok.mukodese)
 - [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
@@ -59,12 +57,14 @@
 
 ## Mágia mechanika
 
-- [ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)
+- [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
+- [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
+- **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
 - [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa.md)
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
-- [Mágikus fáradás](ADR.magikus.faradas)
+- [Mágikus kimerülés](ADR.magikus.kimerules.md)
 - [Mágia sebzése](STUDY.magia.sebzese)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
 - [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
