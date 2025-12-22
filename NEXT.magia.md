@@ -80,17 +80,8 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 <br />
 
 ---
-## Mágia alapszabályok újraírása
+## Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolata
 
-Szerkeszteni, megfogalmazni, formázni. Most csak be lett hányva a Study oldalról. Leginkább az első pár bekezdés, a többi egész jó.
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/102_magia_alapszabalyok.md
-
-Mágia alrendszerekkel összefésülni:
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/994_alrendszerek.md
-
-Módszerek megnyitnak lehetőségeket összhangokra:
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/105_varazslas_modszerek.md
-- https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_komponensek_osszhangok.md
 
 Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolatáról.
 
@@ -191,7 +182,7 @@ Megcsinálni.
 <br />
 
 ---
-## [Aurarejtés](STUDY.pszi.diszciplinak.md)
+## [Aurarejtés](STUDY.pszi.diszciplinak)
 
 Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
 
