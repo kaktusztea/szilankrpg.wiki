@@ -114,7 +114,7 @@ Minden biztos tudásból megy
 
 #### 🔆KATEGÓRIA-1. Harci szitukra, helyzetekre specializált Slan fortélyok
 
-**Fortély-1.** 
+**Fortély-1.**
 "1 inches ütés" - belharcban tudja csak használni, de ott előnyt ad.
 
 ##### Aranyharang
@@ -129,7 +129,7 @@ Minden biztos tudásból megy
   - 1 körig nem támad
   - alap harcértékek
   - Chi nagyságú +SP
-  - lehet kombinálni 
+  - lehet kombinálni
 
 ##### Biztos kéz (3 fokú)
   - 1.fok: 1-es dobást újradobhatod sebzésdobásnál (köv: Chi: 6.szint)
@@ -195,7 +195,7 @@ Követelmény:
 - csak 1x támadhat a körben
 Hatás: sebzésdobás automatikus 20 a k20-on
 
-##### Hamedo taktika 
+##### Hamedo taktika
 Más taktikával együtt nem.
 
 Követelmény:
