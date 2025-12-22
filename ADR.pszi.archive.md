@@ -93,12 +93,6 @@ Az alkalmazás fokát a Fortély adja (1-4 (5?))
 Az iskola az 1 db képzettség legyen? Pyarroni, Birodalmi, stb?
 
 ---
-
-## Pszí iskolák legyenek Átfogóak!
-
-Hm?
-
----
 # Pszí pontok
 
 Legyenek, vagy Aurából menjen?
