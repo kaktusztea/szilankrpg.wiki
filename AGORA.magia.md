@@ -140,13 +140,6 @@ Az egyes halmazokra/formulákra táblázat: melyik mágia tradíció milyen Erő
 <br />
 
 ---
-## Varázslás utáni kimerülés - Rizikó varázslatoknál
-
-→ [link](ADR.magia.idotartam.kitolas#varázslás-utáni-kimerülés---rizikó-varázslatnál)
-
-<br />
-
----
 ## ⚜️ Mágikus Tradíció szintekhez kötött kötelező, aztán elhagyható elemei
 
 - komponensek
@@ -262,6 +255,7 @@ A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a má
 
 ---
 ## ⚜️ Feketemágia hatása Edzettségre
+
 - Max felső limit Edzettségre? Ez egyszerű
 - próbáljunk ne kivételszabályt csinálni
 
@@ -271,3 +265,5 @@ A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a má
 ## ⚜️ Vegyes kis kérdések
 
 Sogron tüze melyik szféra? Anyag vagy Jelenségek?
+
+---
