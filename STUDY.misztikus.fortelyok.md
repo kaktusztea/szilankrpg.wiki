@@ -2,7 +2,7 @@
 
 ### Varázslás módszerek
 
-Ezek is fortélyok → [ADR: Varázslás módszerek](ADR.varazslas.modszerek)
+Ezek is fortélyok → [ADR: Varázslás módszerek](STUDY.varazslas.modszerek)
 
 ---
 ## Általános mágia fortélyok

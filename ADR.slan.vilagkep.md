@@ -48,7 +48,7 @@ Két fő irány a jellemző
 - Harcművész/Kardművész - kardvívás és közelharc-ot is tanulnak általában, mást nem (??)
 
 `2.` Pszí irány: jógi/szerzetes irány
-- lásd [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak.md)
+- lásd [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - ezek mind a **Slan Tradíció** képzettség alá tartoznak
 - kell hozzá a **Pszi-használat** képzettség
 - `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél

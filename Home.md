@@ -45,7 +45,7 @@
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
-- [Varázslás módszerek](STUDY.varazslas.modszerek.md)
+- [Varázslás módszerek](STUDY.varazslas.modszerek)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
@@ -63,7 +63,7 @@
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
 - [ADR: Mágikus kimerülés](ADR.magikus.kimerules)
-- [ADR: Mágia sebzése](ADR.magia.sebzese.md)
+- [ADR: Mágia sebzése](ADR.magia.sebzese)
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
 ## Pszí
@@ -129,12 +129,12 @@
 
 ### Standard nyitott ADR
 
-- [ADR: Slan világkép](ADR.slan.vilagkep.md)
-  - [ADR: Slan MODELL-A](adr.slan.modell.a.md)
-  - [ADR: Slan MODELL-B](adr.slan.modell.b.md)
-  - [ADR: Slan MODELL-C](adr.slan.modell.c.md)
-  - [ADR: Slan Tradíció](ADR.slan.tradicio.md)
-  - [ADR: Slan Chi harc](adr.slan.chi.harc.md)
+- [ADR: Slan világkép](ADR.slan.vilagkep)
+  - [ADR: Slan MODELL-A](adr.slan.modell.a)
+  - [ADR: Slan MODELL-B](adr.slan.modell.b)
+  - [ADR: Slan MODELL-C](adr.slan.modell.c)
+  - [ADR: Slan Tradíció](ADR.slan.tradicio)
+  - [ADR: Slan Chi harc](adr.slan.chi.harc)
 - [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Játékstílus](ADR.jatekstilus)
 
@@ -148,7 +148,7 @@
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
 - [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
 - [Varázslás komplexitás](ADR.formulak.komplexitasa)
-- [Varázslás Módszerek](STUDY.varazslas.modszerek.md)
+- [Varázslás Módszerek](STUDY.varazslas.modszerek)
 - [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 
 <br />

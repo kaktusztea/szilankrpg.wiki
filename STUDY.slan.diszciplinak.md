@@ -7,8 +7,8 @@ Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pr
 ### Slan diszciplínák Erőssége
 
 ⭕A harc közben fenntartott diszciplinákná a két képzettség közül a kisebb szint számít
-- Slan Tradíció
-- Összpontosítás
+- Slan Tradíció képzettség
+- Összpontosítás képzettség
 
 <br />
 
@@ -86,14 +86,13 @@ Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc pu
 ## [Sárkány ököl](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/sarkany_okol.md)
 
 Puszta kéz negatív harcértékeinek csökkenése.
-⭕TODO: Lehet, hogy ez külön lesz a [Slan](https://github.com/kaktusztea/szilankrpg/wiki/STUDY.slan) alatt.
 
 ⭕TODO: Belharci szituációban mi legyen? Ugye ott `-3`-ről `0`-ra emelkednek a Puszta Kéz értékei... Kapjon a Sárkány öklös `+3`-et simán?⭕
 
 Ez a Harcművészek speciális fortélya. A **Slan pszí** útja delejes erőt ad a harcművésznek pusztakezes küzdelmében.
 ### Alapeset
 
-Puszta kézzel csak `FP` sérülés okozható. Lásd  [Pusztakezes harcértékek](../065_01_04_fegyver_harci_helyzetek.md#pusztakezes-harc).
+Puszta kézzel csak `FP` sérülés okozható. Lásd  Pusztakezes harcértékek].
 
 ### 1. fok
 
@@ -147,7 +146,7 @@ Puszta kéz harcértékei:
 
 ### Mesterfegyver bónusza
 
- A fentiek a "fegyver" alapértékei. A 🟣[Mesterfegyver](../fortelyok.harci/mesterfegyver.md) bónusz még ehhez pluszban hozzájön.
+ A fentiek a "fegyver" alapértékei. A 🟣Mesterfegyver bónusz még ehhez pluszban hozzájön.
 
 <br />
 

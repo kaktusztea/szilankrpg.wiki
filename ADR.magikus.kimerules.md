@@ -22,7 +22,7 @@ Választás után: ✅ ❌
 
 ## ⚜️`MODELL-A`: Erősség pool
 
-Lásd [ADR: Varázslás Erőssége, kimerülés - "MODELL-A"](https://github.com/kaktusztea/szilankrpg/wiki/ADR.varazslas.erossege.kimerules#%EF%B8%8F-modell-a-trad%C3%ADci%C3%B3-szint--er%C5%91ss%C3%A9g)
+Lásd [ADR: Varázslás Erőssége, kimerülés - "MODELL-A"](ADR.varazslas.erossege.kimerules#%EF%B8%8F-modell-a-trad%C3%ADci%C3%B3-szint--er%C5%91ss%C3%A9g)
 
 <br />
 
