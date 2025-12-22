@@ -11,7 +11,7 @@ Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyama
 - `MODELL-C`: Bálint, képzettség Nehézség, ami nő
 - `MODELL-D`: Mágia Erősség kumulatív érték vs threshold
 - `MODELL-E`: `FP` begyűjtése
-- `MODELL-F`: űKimerülés Rizikó varázslatnál
+- `MODELL-F`: Kimerülés Rizikó varázslatnál
 
 Választás után: ✅ ❌
   - Ezt választottuk, mert {érvek felsorolása}
