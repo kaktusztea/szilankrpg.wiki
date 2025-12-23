@@ -24,7 +24,7 @@ Hogyan dobjuk a Támadó dobást? `k20` vs `k100`
 <br />
 
 ---
-## ⚜️`MODELL-20`: `k20` támadó dobás 
+## ⚜️`MODELL-20`: `k20` támadó dobás
 
 `k100 → k20`: ez ugye `5`-tel való osztás lenne, de hangsúlyosabbá tesszük a biztos tudást és azok értékeit `3`-mal, vagy `4`-gyel osztjuk.
 
@@ -98,7 +98,7 @@ Adaptálni
 <br />
 
 ---
-### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ✅ 
+### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ✅
 
 Adaptálni
 
@@ -109,7 +109,7 @@ Adaptálni
 
 - **k20** eset: egy pengénként `KÉ:2, TÉ: 3, VÉ: 3`
   - Fegyverek harcértékeit rendesen újra meghatározni (3-mal osztás, felfelé kerekítés?). A mostani csak egy gyors konverzió volt (ráadásul lefelé kerekítve)
-  - Harcérték konverziónál felfelé kerekítsünk ↑ 
+  - Harcérték konverziónál felfelé kerekítsünk ↑
 - (k100 eset: fél pengénként `KÉ:2, TÉ: 4, VÉ: 4`)
 
 <br />
@@ -219,7 +219,7 @@ Kész.
 ### Pajzshasználat TÉ bünti ✅
 
  **k20** eset:
- 
+
 | **Pajzs**     | **0.fok** | **1.fok** | **2.fok** | **3.fok** |
 | ------------- |:---------:|:---------:|:---------:|:---------:|
 | nincs         |    `0`    |    `0`    |    `0`    |    `0`    |
@@ -404,5 +404,5 @@ A jelenlegi megoldás.
 
 ### 🌀Előny-hátrány
 
-- Jó, mert nagyobb felbontást ad 
+- Jó, mert nagyobb felbontást ad
 - Rossz, mert túl nagy a randomitás talán

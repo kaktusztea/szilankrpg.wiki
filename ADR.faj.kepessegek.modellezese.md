@@ -61,7 +61,7 @@ Faj misztérium képzettség (olyan, mint a "Mágia Tradíció")
  - Ebben vannak a varázsképességek.
  - Gondolati szinten aktiválható. Nem kell hadonászni.
 
-Ez minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/25.33/md/106_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
+Ez minden fajnál egy mágikus [Arkánum](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md)-jelleget jelent. Ez az **amundnál** nyilván az Asztrámágiát jelenti, de ez lehet szimbolikusabb is, nem jár feltétlenül varázsképességgel, csak valami fél-misztikus cuccal mondjuk ember esetén.
 
 Minden faj kap ehhez az arkánumához `1 db` [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek), amivel finomítjuk és behatároljuk, hogy mit és milyen formában tudja az adott faj gyakorolni különleges képességeit.
 
