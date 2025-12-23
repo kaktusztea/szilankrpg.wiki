@@ -56,6 +56,15 @@ A pengeelőnyön felül jár a méretből adódó VÉ csökkentés bónusz.
 
 [Codex diszciplínák](STUDY.pszi.diszciplinak#️-codex-diszciplínái) jelentéseit beírni a táblázatba.
 
+Rendezni a diszciplínákat.
+
+Bálint: a Pszít szűkítsük le 2 formulára:
+- Telepátia
+- Telekinézis
+
+Legyenek képzettségek és kész.
+Nem is kell függeniük Aurafejlesztéstől.
+
 <br />
 
 ---
