@@ -9,13 +9,14 @@ Vannak új fortélyok.
 
 <br />
 
+---
 ## [Slan és fejvadász integrációja](AGORA#slan)
 
 Kitisztázni a wiki oldalakat, főleg a modelleket.
 
 <br />
 
-—-
+---
 ## Faj misztériumok
 
 - [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása
