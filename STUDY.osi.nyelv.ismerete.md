@@ -14,7 +14,7 @@ Primer képzettség.
 18 nyelv van, mind külön kell felvenni. Mind mágikus nyelvek.
 
 Minden mágikus Arkánum egy ősi nyelvnek felel meg.
-- Lásd: [Mágikus Szférák és arkánumaik listája](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md)
+- Lásd: [Mágikus Szférák és arkánumaik listája](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md)
 - Annyi ősi nyelv van, ahány mágiaiskola.
 
 Hogy elkezdhesd tanulni, ahhoz kell az alap nyelvet ismerni "Udvari fokon" (2).
@@ -149,27 +149,27 @@ Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Faj misztérium megl
 ---
 ### Próbák 🎲
 
-#### Könnyű (6) 🎲 
+#### Könnyű (6) 🎲
 
 ⭕TODO⭕
 
-#### Átlagos (9) 🎲 
+#### Átlagos (9) 🎲
 
 ⭕TODO⭕
 
-#### Nehéz (12) 🎲 
+#### Nehéz (12) 🎲
 
 ⭕TODO⭕
 
-#### Nagyon nehéz (15) 🎲 
+#### Nagyon nehéz (15) 🎲
 
 ⭕TODO⭕
 
-#### Rendkívül nehéz (18) 🎲 
+#### Rendkívül nehéz (18) 🎲
 
 ⭕TODO⭕
 
-#### Emberfeletti (21) 🎲 
+#### Emberfeletti (21) 🎲
 
 ⭕TODO⭕
 

@@ -36,7 +36,7 @@ Mechanika:
 
 ### Pszí használat (arkánum) képzettség
 
-A [Belső Szféra](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md#bels%C5%91-szf%C3%A9ra) alá tartozó Pszí arkánum == azonos a [Pszí használat képzettséggel](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md).
+A [Belső Szféra](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md#bels%C5%91-szf%C3%A9ra) alá tartozó Pszí arkánum == azonos a [Pszí használat képzettséggel](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md).
 
 - Bázis tudás
 - "Pyarroni" diszciplínák

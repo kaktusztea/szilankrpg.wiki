@@ -34,7 +34,7 @@ Ez még hiányzik:
 
 Novícius (3) 📖
 
-🔒 Követelmény: Érzékenység `+1`  
+🔒 Követelmény: Érzékenység `+1`
 
 🌟 **Hatás: „Első kötés”**
 
@@ -44,7 +44,7 @@ Novícius (3) 📖
 ---
 Kismester (6) 📖
 
-🔒 Követelmény: Emlékezet `+1`  
+🔒 Követelmény: Emlékezet `+1`
 
 🌟 **Hatás: „Sebápolás mesterfoka”**
 
@@ -150,7 +150,7 @@ Arkánumok
 
 ---
 ---
-## Papi gyógyítás: [Életerő szféra](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md#%C3%A9leter%C5%91-szf%C3%A9ra-%C3%A9let-hal%C3%A1l)
+## Papi gyógyítás: [Életerő szféra](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md#%C3%A9leter%C5%91-szf%C3%A9ra-%C3%A9let-hal%C3%A1l)
 
 ### Általánosságok
 
@@ -186,10 +186,10 @@ Arkánumok
 - Betegségek: Másoljuk le a méregkeverést.
 
 #### Main
-3. szinttől: Innentől tud betegségeket/mérgeket (hatásokat) semlegesiteni.     
+3. szinttől: Innentől tud betegségeket/mérgeket (hatásokat) semlegesiteni.
 
 Próba
-1. fokú betegség/méreg: Célszám: 9    (2-es Tulajdonságra lőttük be) 
+1. fokú betegség/méreg: Célszám: 9    (2-es Tulajdonságra lőttük be)
 2. fokú betegség/méreg: Célszám: 12
 3. fokú betegség/méreg: Célszám: 15
 4. fokú betegség/méreg: Célszám: 18

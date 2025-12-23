@@ -49,7 +49,7 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 <br />
 
 ---
-## [ADR: varázslás módszerek](STUDY.varazslas.modszerek.md)
+## [ADR: varázslás módszerek](STUDY.varazslas.modszerek)
 
 Kidolgozni őket, kapcsolatukat az arkánumokkal
 
@@ -151,14 +151,14 @@ Első: Magasmágia - anyagmágia
 - Grimoire: Ideamágia, Természetes Anyagok mágiája
 - Ars Magícát is átolvasni hozzá
 - Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
-  - szétbontani, az új [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md) struktúrába illeszteni.
+  - szétbontani, az új [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md) struktúrába illeszteni.
 
 <br />
 
 ---
 ## Defensis meditáció (CX)
 
-- Az új mágia [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md) struktúrába?
+- Az új mágia [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md) struktúrába?
 - Lehet, hogy ezeket mágikus fortélyba tenném ki.
 
 Formulák

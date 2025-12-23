@@ -1,7 +1,7 @@
 # Mágikus Komponensek, Összhangok
 
 Nagy része megvan az éles anyagban:
-### → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_komponensek_osszhangok.md) főfejezet
+### → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
 
 ---
 

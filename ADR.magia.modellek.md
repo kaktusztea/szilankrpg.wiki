@@ -27,7 +27,7 @@ A mágia tradíciók sima Primer képzettségek. A Szférák/Arkánumok is Prime
   - Komplexitása
   - Erőssége
 
-Mágikus akarat vs. Mágiaellenállás: [Átütés vs Aura](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_aura_magia_akarata_magiaellenallas.md)
+Mágikus akarat vs. Mágiaellenállás: [Átütés vs Aura](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
 <br />
 

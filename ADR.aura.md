@@ -6,7 +6,7 @@
 
 ---
 
-### → [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_aura_magia_akarata_magiaellenallas.md)
+### → [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
 ---
 ## Megoldási modellek

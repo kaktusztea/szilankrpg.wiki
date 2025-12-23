@@ -1,6 +1,6 @@
 ## Aura
 
-→ [Aura, Mágia Akarata, Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_aura_magia_akarata_magiaellenallas.md)
+→ [Aura, Mágia Akarata, Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
 ## Aurafejlesztés képzettség - Biztos tudás
 

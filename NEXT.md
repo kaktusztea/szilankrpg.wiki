@@ -47,7 +47,7 @@ A pengeelőnyön felül jár a méretből adódó VÉ csökkentés bónusz.
 ---
 ## Pszí
 
-[Codex diszciplínák](STUDY.pszi.diszciplinak#️-codex-diszciplínái---review-kell) jelentéseit beírni a táblázatba.
+[Codex diszciplínák](STUDY.pszi.diszciplinak#️-codex-diszciplínái) jelentéseit beírni a táblázatba.
 
 <br />
 

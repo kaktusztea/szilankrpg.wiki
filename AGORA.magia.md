@@ -179,7 +179,7 @@ Varázslók is Tradícióra dobjanak AuraErő próbát, mint a Papok, ne Aurafej
 <br />
 
 ---
-## [Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/107_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/050_tradiciok.md)
+## [Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md) vs [Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/050_tradiciok.md)
 
 Arkánumokat felbontani halmazokra. VAGY: összevonni formulákat egybe.
 
