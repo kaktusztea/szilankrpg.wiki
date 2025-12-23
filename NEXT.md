@@ -2,12 +2,20 @@
 
 <br />
 
+---
+## [038 ábra újragenerálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md)
+
+Vannak új fortélyok.
+
+<br />
+
 ## [Slan és fejvadász integrációja](AGORA#slan)
 
 Kitisztázni a wiki oldalakat, főleg a modelleket.
 
 <br />
 
+—-
 ## Faj misztériumok
 
 - [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása
@@ -27,13 +35,6 @@ Aktualizálni őket.
 
 - Linkek [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md#99-%C3%A1ttekint%C3%A9s) oldalra
 - Átfogalmazás: kicsit rövidebbre
-
-<br />
-
----
-## [038 ábra újragenerálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md)
-
-Vannak új fortélyok.
 
 <br />
 
