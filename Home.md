@@ -23,7 +23,7 @@
   - [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
-  - Mágia kezdeményezés, Rizikó-dobás véglegesítése
+  - Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
 - `8.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
 - `9.` **GAME**: [Feature tesztek](feature.teszt)
