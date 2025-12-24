@@ -2,13 +2,6 @@
 
 <br />
 
-## [038 ábra újragenerálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_02_fortelyok_kepzettsegkiterjesztes_listaja.md)
-
-Vannak új fortélyok.
-
-<br />
-
----
 ## [Slan és fejvadász integrációja](AGORA#slan)
 
 Kitisztázni a wiki oldalakat, főleg a modelleket.
