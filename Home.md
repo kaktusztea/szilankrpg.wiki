@@ -2,8 +2,7 @@
 
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
-→ [Karakteralkotó ods](TODO.karakteralkoto.ods) • [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok) •[TODO: Karakteralkotás (mágia)](TODO.magia.karakteralkotas)
-
+→ [Karakteralkotó ods](TODO.karakteralkoto.ods) • [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
 → [LATER](LATER) • [MONITOR](MONITOR) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
 → [Feature teszt lista](feature.teszt)
@@ -62,14 +61,14 @@
 - [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
-- [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
+- [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa.md)
 - [ADR: Mágikus kimerülés](ADR.magikus.kimerules)
 - [ADR: Mágia sebzése](ADR.magia.sebzese)
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
 ## Pszí
 
-- [ADR.pszi.modell](ADR.pszi.modell)
+- [ADR: Pszí modell](ADR.pszi.modell)
 - [STUDY: Pszí Diszciplínák](STUDY.pszi.diszciplinak)
 
 <br/>
@@ -83,7 +82,6 @@
 
 ## Mágikus és misztikus fortélyok
 
-  - [Éles anyag skeleton](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md)
   - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 
 <br />
@@ -130,24 +128,22 @@
 
 ### Standard nyitott ADR
 
-- [ADR: Slan világkép](ADR.slan.vilagkep)
+- **[ADR: Slan világkép](ADR.slan.vilagkep)**
   - [ADR: Slan MODELL-A](adr.slan.modell.a)
   - [ADR: Slan MODELL-B](adr.slan.modell.b)
   - [ADR: Slan MODELL-C](adr.slan.modell.c)
-  - [ADR: Slan Chi harc](adr.slan.chi.harc)
+- [ADR: Slan Chi harc](adr.slan.chi.harc)
 - [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Játékstílus](ADR.jatekstilus)
-
-
 - [SP to ÉP mapping megszűntetése](ADR_sp_to_ep_mapping_megszuntetese)
 
 ### Misztikus nyitott ADR
 
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
-- [Mágia időtartam kitolása](ADR.magia.idotartam.kitolas)
+- [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa.md)
 - [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
-- [Varázslás komplexitás](ADR.formulak.komplexitasa)
+- [Varázslás komplexitása](ADR.formulak.komplexitasa)
 - [Varázslás Módszerek](STUDY.varazslas.modszerek)
 - [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 
@@ -227,3 +223,5 @@
   - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
   - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt?raw=true)
   - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
+
+---

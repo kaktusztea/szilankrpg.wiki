@@ -1,4 +1,4 @@
-## Karakteralkotó ODS file TODO
+# Karakteralkotó ODS file TODO
 
 ## Csinálható
 
@@ -12,10 +12,20 @@
 <br />
 
 ---
-### Várakozik külső függőségre
+## Várakozik külső függőségre
 
 - Új fegyver: Sárkány ököl (Slan puszta keze) - Várakozás erre: Slan Agóra
 - Mágikus összhang
+
+### Méregellenállás
+
+→ [Link](https://github.com/kaktusztea/szilankrpg/blob/master/md/152_meregellenallas.md)
+
+Beírni, ha kész.
+
+### Asztrális mágiaellenállás említése Tulajdonságokban
+
+Ha Aura lesz, akkor ezt frissíteni (Önuralom, Érzékenység)
 
 <br />
 
