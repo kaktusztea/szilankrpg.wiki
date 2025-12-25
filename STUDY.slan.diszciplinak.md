@@ -78,12 +78,12 @@ Ha nem kell, vagy külön ismeretbe tesszük, törölni innen.
 - Vágy kioltása
 
 ---
-## [Élő fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/elo_fegyver.md)
+## Élő fegyver
 
 Megszűnteti a puszta kéz további levonásait. Lásd A Harcrendszer „Harc puszta kézzel” fejezetét! Így a Puszta kéz harcértékei: `KÉ:0`, `TÉ:0`, `VÉ:0` lesz.
 
 ---
-## [Sárkány ököl](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.slan/sarkany_okol.md)
+## Sárkány ököl
 
 Puszta kéz negatív harcértékeinek csökkenése.
 
