@@ -2,12 +2,6 @@
 
 <br />
 
-## [Slan és fejvadász integrációja](AGORA#slan)
-
-Kitisztázni a wiki oldalakat, főleg a modelleket.
-
-<br />
-
 ---
 ## Faj misztériumok
 
