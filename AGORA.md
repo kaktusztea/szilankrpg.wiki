@@ -35,15 +35,15 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ---
 ## Slan
 
-  - [ADR: Slan világkép](ADR.slan.vilagkep)
-    - [ADR: Slan MODELL-A](adr.slan.modell.a)
-    - [ADR: Slan MODELL-B](adr.slan.modell.b)
-    - [ADR: Slan MODELL-C](adr.slan.modell.c)
-    - [ADR: Slan Tradíció](ADR.slan.tradicio)
-  - [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
-  - [ADR: Slan Chi harc](adr.slan.chi.harc)
-  - [STUDY: Slan taktikák](STUDY.slan.taktikak)
-  - [STUDY: Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
+- [ADR: Slan világkép](ADR.slan.vilagkep)
+  - [ADR: Slan MODELL-A](adr.slan.modell.a)
+  - [ADR: Slan MODELL-B](adr.slan.modell.b)
+  - [ADR: Slan MODELL-C](adr.slan.modell.c)
+- [ADR: Slan Tradíció](ADR.slan.tradicio)
+- [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
+- [ADR: Slan Chi harc](adr.slan.chi.harc)
+- [STUDY: Slan taktikák](STUDY.slan.taktikak)
+- [STUDY: Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 
 Különleges fegyver: Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
