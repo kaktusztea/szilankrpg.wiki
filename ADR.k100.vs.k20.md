@@ -98,13 +98,6 @@ Adaptálni
 <br />
 
 ---
-### [Sárkány Ököl](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.slan/sarkany_okol.md) fortély ✅
-
-Adaptálni
-
-<br />
-
----
 ### Fegyverek harcértékei ✅
 
 - **k20** eset: egy pengénként `KÉ:2, TÉ: 3, VÉ: 3`
