@@ -57,6 +57,8 @@ Primer képzettség, csak `1.szinten` vehető fel.
 - **Hatodik érzék-szerű hatása van**: mikor meglepetés szitu van a Slan alkalmazó ellen, ugyanúgy dob Észlelés ellenpróbát ÉS pluszban dobhat egy ugyanolyan ellenpróbát a Slan Tradícióval IS. Ha bármelyik sikerül, megvan a próba.
 - [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) - `4.fok` követelmény: `12.szint`
 
+<br />
+
 ### Két fő irány a jellemző
 
 `1.` Harcos
