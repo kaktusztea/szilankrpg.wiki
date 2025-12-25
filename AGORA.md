@@ -35,7 +35,7 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ---
 ## Slan
 
-- [ADR: Slan világkép](ADR.slan.vilagkep)
+- **[ADR: Slan világkép](ADR.slan.vilagkep)**
   - [ADR: Slan MODELL-A](adr.slan.modell.a)
   - [ADR: Slan MODELL-B](adr.slan.modell.b)
   - [ADR: Slan MODELL-C](adr.slan.modell.c)
