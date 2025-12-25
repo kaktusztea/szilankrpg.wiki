@@ -17,7 +17,8 @@
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan)
 - `6.` **AGÓRA**: [Pszi](AGORA#pszí)
-- `7.` Mágiarendszerbe belekezdeni
+- `7.` [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
+- `8.` Mágiarendszerbe belekezdeni
   - [NEXT magia](NEXT.magia)
   - [AGÓRA Mágia](AGORA.magia)
   - [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
@@ -25,9 +26,9 @@
   - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
   - Rizikó-dobás véglegesítése
   - Legalább 1 arkánum kidolgozása tesztelés céljából
-- `8.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `9.` **GAME**: [Feature tesztek](feature.teszt)
-- `10.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `9.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `10.` **GAME**: [Feature tesztek](feature.teszt)
+- `11.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
 <br />
 

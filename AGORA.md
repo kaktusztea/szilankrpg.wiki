@@ -32,6 +32,13 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 <br />
 
 ---
+##  [Méregrendszer](https://github.com/kaktusztea/szilankrpg/wiki/TODO.meregrendszer)
+
+Most `85 %` körül van, a kérdéses részeit befejezni.
+
+<br />
+
+---
 ## Slan
 
 - **[ADR: Slan világkép](ADR.slan.vilagkep)**
