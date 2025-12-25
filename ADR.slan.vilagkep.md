@@ -19,7 +19,7 @@ Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
   - Legyen mindkettő ([Szellemi Tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_00_szellemi_tradiciok.md))?
 - Fontos, hogy tudjon hasznos tagja lenni a csapatnak. Bár... NJK-nak is jó lehet.
 
-
+---
 ## Fő sztereotípiák (nem feltétlenül slan alapú mind)
 
 - Shaolin szerzetes (harcművész)
@@ -97,3 +97,5 @@ Itt `3` felé vált a chi harc:
 - Sárkány ébredése a mágikus sebzést (5.fok)
 
 ---
+
+

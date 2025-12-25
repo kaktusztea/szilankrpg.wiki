@@ -1,39 +1,42 @@
-# Tervezésnapló: Slan MODELL-C: Harcművész, Kardművész
+# Tervezésnapló: Slan MODELL-C: "Manőveres" Harcművész, Kardművész
 **2025-12-22**
 
-- harcmodor megkötés: csak Közelharc, csak Kardvívás (?)
-- ő a dinamikus harcos
+Ő a dinamikus harcos, a "Manőveres" karakter. A spécijei leginkább a Manőverek alkalmazását teszik könnyebbé.
+
+- harcmodor megkötés: csak Közelharc, csak Kardvívás
+  - ⭕ ez üti a Szilánk kötetlen karakteralkotási elvét
 - MGT felső limit
+  - ⭕ ez üti a Szilánk kötetlen karakteralkotási elvét
 
 ## Több Manőver Pont
 
-Mennyivel?
+⭕ Mennyivel?
 
 ## Végrehajtás bónusz
 
-- `A.)` Manőver Végrehajtásnál nem `TÉ:+20`, hanem `TÉ:+30`
-- `B.)` ne `TÉ:+30` hanem + a Slan tradició szintje (`4-15`), mert `3.szinten` és alatta nem jár.
+- `A.)` Manőver **Végrehajtás fázisnál** nem `TÉ:+4`, hanem `TÉ:+4+2=6`
+- `B.)` A `TÉ` bónusz ne fix `+2` legyen, hanem dinamikus: `Slan tradició szintje / 3  (+1-5)`.
 
 <br />
 
-## Spéci Manőverek: felvehető slan fortélyok
+## Spéci Manőverek: felvehető Slan fortélyok VAGY unlock Tradíció szintje által (melyik?)
 
-Lásd [Slan fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/046_slan_fortelyok.md) éles fejezet.
+Ezen Manőver fortélyok használata maga a Chi harc fogalma.
 
-Ezen fortélyok használata maga a Chi harc fogalma.
-
+- Sárkány ököl (??)
+- Lefegyverzés/Fegyvertörés: "Sárkány ököl"-ben benne van (?). Kézzel megfogja a pengét.
 - Hanzó vágása
 - Lándzsarúgás: az adott támadásra a pengehossz 3
-- Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak elengedi.
-- Lefegyverzés/Fegyvertörés: "Sárkány ököl"-ben benne van. Kézzel megfogja a pengét.
+- Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak ha elengedi.
 - Aikidos eldobálja az ellenfelet
 - SZUMÓ legyen benne valahogy (Márk)
 
+---
 ## Aranyharang: fortély vagy képzettség, vagy???
 
-- csak vért nélkül használható. A Vért ideáját te teremted meg.
-- van egy alap, alacsony SFÉ
-- utólag, ha bekapsz egy találatot, akkor mondhatod UTÓLAG, hogy erre költesz egy Chi pontot / Manőver Pontot (?)
+- csak vért nélkül használható. A Vért ideáját te teremted meg. Egy fizikai vért Ideája diszharmóniát okoz a diszciplína által teremtettel.
+- van egy alap, alacsony `SFÉ`
+- utólag, ha bekapsz egy találatot, akkor mondhatod UTÓLAG, hogy erre költesz egy ... Chi pontot / Manőver Pontot (?)
 
 ## Aranyharang II.
 
@@ -41,15 +44,10 @@ Harcművész Aura képessége: a mágikus fegyver mágikus-sebzését le lehet f
 
 <br />
 
-## Slan spéci fortélyok alkalmazása harcban
+---
+## Slan spéci (nem-manőver) fortélyok alkalmazása harcban
 
-- `A.` képzettség amire dobunk: Slan Tradíció?
-- `B.` Fix Nehézség, minden új próbálkozás egy encounter alatt egyre nehezebb.
-
-<br />
-
-## Manőver unlock
-
-CSAK harcművészek a Slan Tradíció által.
+- `A.` képzettség amire dobunk: Slan Tradíció? Mi a Nehézség?
+- `B.` Előre meghatározott, egyre növekvő Nehézség, ami minden új próbálkozás után egyre magasaqbb - egy encounter alatt.
 
 ---

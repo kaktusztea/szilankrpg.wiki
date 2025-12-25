@@ -22,12 +22,23 @@ Ez a `4`, szeparált alkalmazás fedi le a harcban alkalmazható Slan ismereteke
 Csak az egyik képzettség bónuszait használja a harcművész a fentiek közül. Ilyenkor
 
 ```
-képzettség szint = bónusz pont
+Adott képzettség szintje adja
+  1:1 a bónusz pontokat
 
-Aranyharang:   + szint SFÉ és FME (Fizikai mágiaellenállás)
-Belső Idő:     + szint KÉ és Harckeret
-Kiáltás:       + szint SP; ⭕Puszta kéz mágikus sebzése? Mikortól? on/off, vagy fokozatos?⭕ Vagy kössük ezt a Tradíció szinthez?⭕
-Harcmeditáció: + szint TÉ/VÉ, tehát nem harcmodornak megfelelő bónuszok, CSAK 1:1 a szint
+Aranyharang:
+  + szint SFÉ és FME (Fizikai mágiaellenállás)
+
+Belső Idő:
+  + szint KÉ és Harckeret
+
+Kiáltás:
+  + szint SP; ⭕Puszta kéz mágikus sebzése? 
+    Mikortól? on/off, vagy fokozatos?⭕
+    Vagy kössük ezt a Tradíció szinthez?⭕
+
+Harcmeditáció:
+  + szint TÉ/VÉ, tehát NEM Harcmodornak
+    megfelelő bónuszok, CSAK 1:1 a szint
 ```
 
 ### Chi-harc használat - MODE-2: Kombinált
@@ -37,10 +48,17 @@ Ekkor több (minumum `2`) technikát használ egyszerre a harcművész.
 ```
 képzettség szint = 1/3 bónusz pont
 
-Aranyharang: + (szint/3) SFÉ és FME (Fizikai mágiaellenállás)
-Belső Idő:   + (szint/3) KÉ és (szint/⭕2) Harckeret
-Kiáltás:     + (szint/3) SP
-Sárkány ébredése: + (szint/3) TÉ/VÉ
+Aranyharang:
+  + (szint/3) SFÉ és FME (Fizikai mágiaellenállás)
+
+Belső Idő:
+  + (szint/3) KÉ és (szint/⭕2) Harckeret
+
+Kiáltás:
+  + (szint/3) SP
+
+Harcmeditáció:
+  + (szint/3) TÉ/VÉ
 ```
 <br />
 
@@ -67,31 +85,22 @@ Harci alkalmazások:
 - v2
   - `7` Aranyharang
 - v3
-  - `5` Belső idő  (ez a max!)
+  - `5` Belső idő  (ez a max limit!)
   - `2` Kiáltás
 
 <br />
 
 ---
-## ⚜️ MODELL-C: Slan harcmodor == Slan Tradíció I.
+## ⚜️ MODELL-C: Slan Harcmodor == Slan Tradíció I.
 
-A Tradíció mint harcmodor működne.
+A Tradíció mint Harcmodor képzettség működne, de kisebb `TÉ/VÉ` bónuszokkal - viszont tud trükköket.
 
-Kisebb `TÉ/VÉ` bonuszok, viszont tud trükköket.
-
-<br />
-
----
-## ⚜️ MODELL-D: Slan harcmodor == Slan Tradíció II.
-
-A Tradíció mint harcmodor működne.
-
-Ugyanannyi bónusz, mint a sima harcmodoroknak, de a "fegyverek" spéci technikák, TÉ, VÉ értékkel, esetleg manővereket unlockol (mármint a tradició (harcmodor)).
+"Fegyverek": igazából ezek pusztakezes spéci technikák saját `TÉ, VÉ` értékekkel. Tiltott legyen a fegyveres harc...?
 
 <br />
 
 ---
-## ⚜️ MODELL-E: Kardvívás + Slan Tradíció, mint extra harcmodor
+## ⚜️ MODELL-D: Kardvívás + Slan Tradíció, mint extra harcmodor
 
 Van egy alap harcmodor annak bónuszaival (pl. Kardvívás).
 
