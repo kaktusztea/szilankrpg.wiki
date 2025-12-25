@@ -1,4 +1,4 @@
-# Tervezésnapló: Slan MODELL-B: Tradíció szintje ad minden - statikus - bónuszt
+# Tervezésnapló: Slan MODELL-B: Tradíció szintje ad minden (statikus) - bónuszt
 **2025-12-22**
 
 A Slan Tradíció képzettség adja - szintekre szétszórva - az egyes különleges Slan diszciplínákat.
