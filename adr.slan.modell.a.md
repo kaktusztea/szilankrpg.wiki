@@ -1,7 +1,7 @@
 # Tervezésnapló: Slan MODELL-A: Chi" pontból" akciózó
 **2025-12-22**
 
-## Harcművész Tradíció
+## Új név: Harcművész Tradíció (képzettség)
 
 "Slan tradíció" helyett, átnevezve: általánosabb.
 A "mennyire vagy harcművész?" kérdésre ad választ a képzettség szintje.

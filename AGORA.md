@@ -39,9 +39,8 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
   - [ADR: Slan MODELL-A](adr.slan.modell.a)
   - [ADR: Slan MODELL-B](adr.slan.modell.b)
   - [ADR: Slan MODELL-C](adr.slan.modell.c)
-- [ADR: Slan Tradíció](ADR.slan.tradicio)
-- [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - [ADR: Slan Chi harc](adr.slan.chi.harc)
+- [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - [STUDY: Slan taktikák](STUDY.slan.taktikak)
 - [STUDY: Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 

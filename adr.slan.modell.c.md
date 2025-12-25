@@ -1,12 +1,17 @@
-# Tervezésnapló: Slan MODELL-C: "Manőveres" Harcművész, Kardművész
+# Tervezésnapló: Slan MODELL-C: "Manőveres" Harcművész/Kardművész
 **2025-12-22**
 
-Ő a dinamikus harcos, a "Manőveres" karakter. A spécijei leginkább a Manőverek alkalmazását teszik könnyebbé.
+Ő a dinamikus harcos, a "Manőveres" karakter. A spécijei leginkább a Manőverek alkalmazását teszik könnyebbé. **NEM** válik szét a Harcművész és  Kardművész.
 
+A harci Manőverek mind slan fortélyok (Slan tradíció követelmény).\
+Ezek fokai is beszámítanak a HM számításba! Így már lehet, hogy nem lesz annyira lemaradva a Harcművész HM-ben.
+
+- harcművész fortély-manőverek követelménye: Slan Tradíció egy-egy szintje
 - harcmodor megkötés: csak Közelharc, csak Kardvívás
   - ⭕ ez üti a Szilánk kötetlen karakteralkotási elvét
 - MGT felső limit
   - ⭕ ez üti a Szilánk kötetlen karakteralkotási elvét
+- kardvívás és közelharcot is tanulnak. (mást nem (??))
 
 ## Több Manőver Pont
 

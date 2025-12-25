@@ -5,22 +5,25 @@
 
 Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
 
-- A M* féle Slant akarjuk megvalósítani?
-- Akarjuk -e a lore szerinti Slan wlőtörténet és szabály-kötöttségeket is vagy nem? (pl. 1 harcmodor használat csak)
+- A M\* féle Slant akarjuk megvalósítani?
+- Akarjuk -e a lore szerinti Slan előtörténet és szabály-kötöttségeket is vagy nem? (pl. 1 harcmodor használat csak)
+  - ⭕ ez üti a Szilánk szabad karakteralkotási elvét
 - Mi a Slan a M* világán? Mit értünk alatta?
 - Hány irányzata van?
-- Átnevezni "Belső Erő" képzettségre??
+- Átnevezni "Belső Erő" vagy "Harcművészet" képzettségre?
 - Harci hatása legyen? Ha igen, mi?
-- [Slan diszciplínák](STUDY.slan.diszciplinak)
+- **[Slan diszciplínák](STUDY.slan.diszciplinak)**
   - mire vonatkozzanak?
   - harcon kívüli dolgok legyenek?
   - harcon belüli dolgok legyenek?
-- Milyen kapcsolata legyen az esetleges Fejvadász Tradícióval?
-  - Legyen mindkettő ([Szellemi Tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_00_szellemi_tradiciok.md))?
+- Milyen kapcsolata legyen az esetleges **[Fejvadász Tradícióval](STUDY.fejvadasz.tradicio.md)**?
+- Legyen mindkettő ([Szellemi Tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_00_szellemi_tradiciok.md))?
 - Fontos, hogy tudjon hasznos tagja lenni a csapatnak. Bár... NJK-nak is jó lehet.
 
+<br />
+
 ---
-## Fő sztereotípiák (nem feltétlenül slan alapú mind)
+## Fő sztereotípiák (nem feltétlenül Slan alapú mind)
 
 - Shaolin szerzetes (harcművész)
 - Szamuráj (kardművész)
@@ -34,7 +37,7 @@ Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
 - "részeges" kungfu mester
 - taiqi mester
 - jógi
--
+
 <br />
 
 ---
@@ -42,18 +45,49 @@ Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
 
 Primer képzettség, csak `1.szinten` vehető fel.
 
-Két fő irány a jellemző
+### Követelmények
 
-`1.` Manőveres irány: harcosabb jellegű karakter
-- Harci manőverek: mind fortélyok (Slan tradíció követelmény). Ezek is beszámítanak a HM számításba! Így már lehet, hogy nem lesz annyira lemaradva a Harcművész HM-ben.
-  - harcművész fortély-manőverek követelménye: Slan Tradíció egy-egy szintje
-- Harcművész/Kardművész - kardvívás és közelharc-ot is tanulnak általában, mást nem (??)
+- előtörténet, iskola, mester
+- ember faj (a Xing nem játszható faj 🙂)
+- Választani kell ebből a kettőből a legelején felvéve: Ököl vs (Slan)Kard
+  - ⭕ ez üti a Szilánk kötetlen karakteralkotási szabályait!
+
+### Tradíció jellemzői
+
+- **Hatodik érzék-szerű hatása van**: mikor meglepetés szitu van a Slan alkalmazó ellen, ugyanúgy dob Észlelés ellenpróbát ÉS pluszban dobhat egy ugyanolyan ellenpróbát a Slan Tradícióval IS. Ha bármelyik sikerül, megvan a próba.
+- [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harcos_elme.md) - `4.fok` követelmény: `12.szint`
+
+### Két fő irány a jellemző
+
+`1.` Harcos
+
+- "Chi" pontból" akciózó: Lásd: [MODELL-A](adr.slan.modell.a.md)
+- Tradíció szintje ad minden (statikus) bónuszt. Lásd: [MODELL-B](adr.slan.modell.b.md)
+- Manőveres irány. Lásd [MODELL-C](adr.slan.modell.c.md)
 
 `2.` Pszí irány: jógi/szerzetes irány
+
 - lásd [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
-- ezek mind a **Slan Tradíció** képzettség alá tartoznak
-- kell hozzá a **Pszi-használat** képzettség
-- `MIN(Slan tradíció; Pszi-használat) szint` számít ezeknél
+- ezek mind a **Slan Tradíció** képzettség alá tartoznak VAGY fortélyokként terjesztik ki?
+- kell hozzá valami Pszí-jellegű képzettség (ha már kitaláltuk :)
+- `MIN(Slan tradíció; Pszi) szint` számít ezeknél
+
+<br />
+
+---
+## Chi harc
+
+- [ADR: Slan Chi harc](adr.slan.chi.harc)
+
+---
+## Diszciplínák
+
+- [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
+
+---
+## Slan harci taktikák
+
+- [STUDY: Slan taktikák](STUDY.slan.taktikak)
 
 <br />
 
@@ -68,6 +102,7 @@ Két fő irány a jellemző
 - Slan kardhoz már elismert harcművésznek kell lennie. Ennek oka: az `1.TSz` karakter nálunk nem kiemelkedő erősségű.
 - A Slan kard fétis szerű tárgy legyen. Ha nincs meg, ne tudjon (vagy csak korlátozottan) slan technikákat használni. (??)
 
+<br />
 
 ---
 ## Slan stílusok, harcművész iskolák
@@ -97,5 +132,3 @@ Itt `3` felé vált a chi harc:
 - Sárkány ébredése a mágikus sebzést (5.fok)
 
 ---
-
-

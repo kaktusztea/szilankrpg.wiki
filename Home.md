@@ -133,7 +133,6 @@
   - [ADR: Slan MODELL-A](adr.slan.modell.a)
   - [ADR: Slan MODELL-B](adr.slan.modell.b)
   - [ADR: Slan MODELL-C](adr.slan.modell.c)
-  - [ADR: Slan Tradíció](ADR.slan.tradicio)
   - [ADR: Slan Chi harc](adr.slan.chi.harc)
 - [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Játékstílus](ADR.jatekstilus)
