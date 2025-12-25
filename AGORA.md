@@ -2,7 +2,6 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
-
 ---
 ## [Teljes védekezés taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#teljes-v%C3%A9dekez%C3%A9s-taktika)
 
@@ -45,6 +44,8 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 - [STUDY: Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 
 Különleges fegyver: Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+
+<br />
 
 ---
 ## Pszí
