@@ -6,16 +6,16 @@
 ---
 ## [Teljes védekezés taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#teljes-v%C3%A9dekez%C3%A9s-taktika)
 
-Jelenleg: "Ellenfeled csak (1 + k20T) értékkel csökkenthet rajtad VÉ-t"
+Jelenleg: "Ellenfeled csak (`1 + k20T`) értékkel csökkenthet rajtad `VÉ`-t"
 
 És ha pl. egy nagyméretű lénynek alapból `5+K20T` csökkentése lenne...? Akkor ez drasztikus csökkenés.
 
-Esetleg legyen inkább hogy `-2 VÉ` csökk? Ez lehet, hogy veszélyes, a Harcos elménél sem ezt használjuk direkt.
+Esetleg legyen inkább hogy `-2 VÉ` a csökkenésre? Ez lehet, hogy veszélyes, a Harcos elménél sem ezt használjuk direkt.
 
 <br />
 
 ---
-## Képzettség review (  [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) )
+## Képzettség review ( [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) )
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 
