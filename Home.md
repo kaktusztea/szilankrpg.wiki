@@ -1,6 +1,6 @@
 # Szilánk RPG fejlesztő portál
 
-→ [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
+→ [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • **[AGÓRA](AGORA)** • [AGÓRA Mágia](AGORA.magia)
 
 → [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
