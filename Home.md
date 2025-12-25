@@ -3,6 +3,7 @@
 → [NEXT](NEXT) • [Mágia NEXT](NEXT.magia) • [AGÓRA](AGORA) • [AGÓRA Mágia](AGORA.magia)
 
 → [Karakteralkotó ods](TODO.karakteralkoto.ods) • [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
+
 → [LATER](LATER) • [MONITOR](MONITOR) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
 → [Feature teszt lista](feature.teszt)
