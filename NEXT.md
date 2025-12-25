@@ -3,24 +3,9 @@
 <br />
 
 ---
-## Faj misztériumok
-
-- [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása
-- Beírni: egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is felvehetsz a fajokhoz egyfaj-specifikus pool-ból
-
-<br />
-
----
-## [AGORA.magia](AGORA.magia) és [NEXT.magia](NEXT.magia)
-
-Aktualizálni őket.
-
-<br />
-
----
 ## [README.md](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
 
-- Linkek [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md#99-%C3%A1ttekint%C3%A9s) oldalra
+- Linkek [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md#99-%C3%A1ttekint%C3%A9s) oldalra, mert az most legalul van.
 - Átfogalmazás: kicsit rövidebbre
 
 <br />
@@ -35,6 +20,21 @@ Nem automatikus az nagy lény pengeelőnye - lehet, hogy puszta kézzel van, mí
 De nyilván egy számára sima hosszúkard több penge hosszú is lehet.
 
 A pengeelőnyön felül jár a méretből adódó VÉ csökkentés bónusz.
+
+<br />
+
+---
+## Faj misztériumok
+
+- [ADR doksi](ADR.faj.kepessegek.modellezese) feldolgozása
+- Beírni: egy konkrét [varázslási módszert](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) is felvehetsz a fajokhoz egyfaj-specifikus pool-ból
+
+<br />
+
+---
+## [AGORA.magia](AGORA.magia) és [NEXT.magia](NEXT.magia)
+
+Aktualizálni őket.
 
 <br />
 
