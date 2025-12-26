@@ -1,4 +1,4 @@
-## Tervezésnapló: Faj képességek modellezése
+# Tervezésnapló: Faj képességek modellezése
 **2025-08-23**
 
 Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
