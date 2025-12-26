@@ -63,9 +63,9 @@ Primer képzettség, csak `1.szinten` vehető fel.
 
 `1.` Harcos
 
-- "Chi" pontból" akciózó: Lásd: [MODELL-A](adr.slan.modell.a.md)
-- Tradíció szintje ad minden (statikus) bónuszt. Lásd: [MODELL-B](adr.slan.modell.b.md)
-- Manőveres irány. Lásd [MODELL-C](adr.slan.modell.c.md)
+- "Chi" pontból" akciózó: Lásd: [MODELL-A](adr.slan.modell.a)
+- Tradíció szintje ad minden (statikus) bónuszt. Lásd: [MODELL-B](adr.slan.modell.b)
+- Manőveres irány. Lásd [MODELL-C](adr.slan.modell.c)
 
 `2.` Pszí irány: jógi/szerzetes irány
 
