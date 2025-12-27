@@ -2,7 +2,7 @@
 
 <br />
 
-## Lények mérete
+## [Lények méret különbsége](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md#l%C3%A9nyek-m%C3%A9ret-k%C3%BCl%C3%B6nbs%C3%A9ge-06)
 
 A fegyver pengeelőny-Hátrányt ne feledjük!
 
