@@ -2,14 +2,6 @@
 
 <br />
 
-## [README.md](https://github.com/kaktusztea/szilankrpg/blob/master/README.md)
-
-- Linkek [Áttekintés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md#99-%C3%A1ttekint%C3%A9s) oldalra, mert az most legalul van.
-- Átfogalmazás: kicsit rövidebbre
-
-<br />
-
----
 ## Lények mérete
 
 A fegyver pengeelőny-Hátrányt ne feledjük!
