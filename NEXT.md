@@ -6,7 +6,7 @@
 
 A fegyver pengeelőny-Hátrányt ne feledjük!
 
-Nem automatikus az nagy lény pengeelőnye - lehet, hogy puszta kézzel van, míg ellenfele pl. lándzsával támad.
+Nem automatikus a nagy lény pengeelőnye - lehet, hogy puszta kézzel van, míg ellenfele pl. lándzsával támad.
 
 De nyilván egy számára sima hosszúkard több penge hosszú is lehet.
 
