@@ -57,7 +57,7 @@ Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/
 <br />
 
 ---
-## Pszí képzettség és pszi_kiterjesztés fortély
+## Pszí képzettség és "Pszi kiterjesztés" fortély
 
 Kivezetésük az éles doksiból. Archiválás.
 
