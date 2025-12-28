@@ -5,6 +5,17 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+## "Top-to-bottom" mágiafejlesztés terv
+
+- `1.` Lore: Mágikus világkép
+- `2.` Lore: Tradíciók jellemzőei
+- ...
+
+TODO: folytatni, linkekkel.
+
+<br />
+
+---
 ## [RAW mágia ötletek](RAW.magia)
 
 Feldolgozni, szétszórni STUDY, ADR oldalak alá.
