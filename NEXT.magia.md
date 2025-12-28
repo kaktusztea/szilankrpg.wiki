@@ -8,7 +8,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ## "Top-to-bottom" mágiafejlesztés terv
 
 - `1.` Lore: Mágikus világkép
-- `2.` Lore: Tradíciók jellemzőei
+- `2.` Lore: Tradíciók jellemzői
 - ...
 
 TODO: folytatni, linkekkel.
