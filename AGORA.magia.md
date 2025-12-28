@@ -5,6 +5,8 @@
 - különben túl egyszerűen maxolható ki a mágia Erősség.
 - Sum Arkánum Szint?? Nem biztos, hogy jó.
 
+<br />
+
 ---
 ##  Varázsláskor Erősség és Komplexitás
 
@@ -105,7 +107,7 @@ Vagy Fortély legyen az Aurafejlesztés képzettséghez?
 <br />
 
 ---
-### Kezdeményezés varázsláskor - Harcos vs Varázshasználó
+## Kezdeményezés varázsláskor - Harcos vs Varázshasználó
 
 - Ha `Max Mozgás` hatókörön belül van a harcos, akkor sima Kezdeményezés dönt
 - Ha `Max Mozgás x 2` hatókörön belül van a harcos, akkor a szokásos Roham és max `1` db támadás
