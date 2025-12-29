@@ -9,7 +9,7 @@
 → [Feature teszt lista](feature.teszt) • [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
 
 ---
-## Hosszútávú terv
+## Terv
 
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
 - `2.` **AGÓRA**: [Képzettség review Proton Sheets](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) - NEXT: Észlelés
