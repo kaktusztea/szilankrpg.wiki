@@ -18,8 +18,8 @@
 - `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan)
 - `6.` [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
 - `7.` Mágiarendszer kidolgozása
-  - [Mágikus világkép](home#mágikus-világkép) (végigmenni sorban a témákon)
-  - [Mágia mechanika](home#mágia-mechanika)  (végigmenni sorban a témákon)
+  - [Mágikus világkép](#m%C3%A1gikus-vil%C3%A1gk%C3%A9p) (végigmenni sorban a témákon)
+  - [Mágia mechanika](#m%C3%A1gia-mechanika)  (végigmenni sorban a témákon)
   - Pszí
     - [Pszí modell](ADR.pszi.modell)
     - [Diszciplínák](STUDY.pszi.diszciplinak)
