@@ -90,4 +90,13 @@ Ez elég kockázatos.
 `Arkánum + Tulajdonság + k10  =  Célszám - 1-2`\
 → a varázslat sikertelen, de nincs semmi mellékhatás
 
+<br />
+
+---
+## Vegyes ötletek - modell független
+###  Aura kiterjesztés
+
+- Szellemkéz: -1 / méter
+- Zóna: 3 (?) / méter
+
 ---

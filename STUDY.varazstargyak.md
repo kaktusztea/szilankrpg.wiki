@@ -90,3 +90,12 @@ Ilyeneket tudhatnak pl:
 ### [Szellem által megszállt tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
 
 ⭕TODO⭕
+
+
+----
+##  Varázslat vs védekezés ellene egyedibbé tétele
+
+- Csábítás ellen védő amulett.
+- Hatása: Aura próbádra Előny+1 dobást kapsz, ha csábító mágia ellen kell védekezned.
+
+---

@@ -8,3 +8,10 @@
 Részét képezi a mágiatörténet, mágialegendák, kultúra.
 
 ---
+## Mágikus Tradíció szintjeinek legyenek követelményei
+
+- különben túl egyszerűen maxolható ki a mágia Erősség.
+- Sum Arkánum Szint?? Nem biztos, hogy jó.
+
+---
+

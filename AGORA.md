@@ -55,41 +55,6 @@ Különleges fegyver: Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat
 <br />
 
 ---
-## Pszí
-
-### → [Pszí modell](ADR.pszi.modell)
-### → [Diszciplínák](STUDY.pszi.diszciplinak)
-
-### ⭕ Probléma 1
-
-`1 db` képzettség adja a Mágiaellenállást, Mágikus Akaratot és a diszciplínák alkalmazási szintjét is.
-Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe ÉS megkapja max pszí alkalmazás szintet is.
-
-Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
-- Mágikus akarat: varázsláskor (másra) ez adná az Aura erejét, ami ellen védekezni kell.
-- Aurafejlesztés: Mágiellenállást ad
-  - Lehetnének kiterjesztő fortélyok, hogy pl. `1` konkrét arkánum ellen +2 ellenállást ad.
-- Diszciplínák képzettség
-  - Szintjei unlockolnak egyes kiterjesztő fortélyokat
-  - Kiterjesztő fortélyok pl. Telepátia, Telekinézis, stb.
-  - A diszciplina Aura erejét is ennek a szintje adná, ami ellen védekezni kell.
-
-<br />
-
----
-## Tradíciók
-
-Tradíció: csak 1 vehető fel (mágikus indok: a lélek csak egy ilyen forráshoz kapcsolódhat)
-- önkéntes szikra
-
-Faj misztériumhoz odaírni: mechanikában a tradíciónak felel meg.
-- faj szikra
-
-Vagy hívjuk Faj-Tradíciónak őket? Jó is meg összezavarós is egyszerre.
-
-<br />
-
----
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
 A leírásukban megadott kombinálási engedélyek/tiltások jók így?

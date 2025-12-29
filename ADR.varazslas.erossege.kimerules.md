@@ -136,4 +136,16 @@ Fénymágia   - Mozgó Illúzió (4. szint)
   → Erősség: 4 (biztos tudásból megvan)
 ```
 
+<br />
+
+---
+## Vegyes ötletek - modell független
+
+###  Varázsláskor Mágikus akaratra (Aura)
+
+- Hátrány-1,2 ; Előny+1,2
+- összhangtól függően, vagy más körülménytől
+
+<br />
+
 ---

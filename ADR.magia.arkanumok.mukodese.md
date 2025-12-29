@@ -18,4 +18,13 @@ A mágiaiskolák egyes kiemelt szinjei (jellemzően magasabb szinteken) adjanak 
 
 Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudást nyújt.
 
+<br />
+
+---
+
+## ⚜️ Arkánum képzettségpróba
+
+- Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
+- Lehet, hogy az Erősség és Komplexitás közül a magasabbra kelljen csak próbát dobni?
+
 ---

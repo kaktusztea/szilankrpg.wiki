@@ -4,6 +4,8 @@
 
 Ezek is fortélyok → [ADR: Varázslás módszerek](STUDY.varazslas.modszerek)
 
+⭕ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
+
 ---
 ## Általános mágia fortélyok
 
@@ -23,5 +25,19 @@ Ezek is fortélyok → [ADR: Varázslás módszerek](STUDY.varazslas.modszerek)
   - többször felvehető
   - mozdulatok; beszéd; fizikai kellék
 - "Vakon" varázslás
+
+<br />
+
+---
+## Fortély: 1:1 konkrét varázslathoz / formulához
+
+Azt az konkrét varázslatot gyorsabban tudod létrehozni (`+KÉ`).
+
+<br />
+
+---
+##  Arkánum specifikus mágiaellenállás - fortély
+
+Asztrál specialista: `+2` Auraerő tisztán Asztrál formulát tartalmazó varázslatra
 
 ---

@@ -31,6 +31,41 @@ Mechanika:
 
 <br />
 
+## ⚜️ Mentálfonál kialakítása fortély
+
+A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie
+
+🟢 Bálint: több fokú legyen
+- `1. fok`: nagyon jól ismert másik fél kell, akivel már volt telepátia kapcsolat
+- `2. fok`: tucatszor látott személy, akivel már volt telepátia kapcsolat
+- `3. fok`: egyszer látott személy, akivel már volt telepátia kapcsolat
+
+<br />
+
+### ⭕ Probléma 1 (MODELL-A)
+
+`1 db` képzettség adja a Mágiaellenállást, Mágikus Akaratot és a diszciplínák alkalmazási szintjét is.
+Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon tartani. Annyira nem nagy kiadás max ME-ért cserébe ÉS megkapja max pszí alkalmazás szintet is.
+
+Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
+- Mágikus akarat: varázsláskor (másra) ez adná az Aura erejét, ami ellen védekezni kell.
+- Aurafejlesztés: Mágiellenállást ad
+  - Lehetnének kiterjesztő fortélyok, hogy pl. `1` konkrét arkánum ellen +2 ellenállást ad.
+- Diszciplínák képzettség
+  - Szintjei unlockolnak egyes kiterjesztő fortélyokat
+  - Kiterjesztő fortélyok pl. Telepátia, Telekinézis, stb.
+  - A diszciplina Aura erejét is ennek a szintje adná, ami ellen védekezni kell.
+
+<br />
+
+### Aurafejlesztés mint mágikus arkánum használata
+
+A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csak a [diszciplínázás](STUDY.pszi.diszciplinak) megy vele.
+
+<br />
+
+<br /> <br /> <br /> <br /> <br /> <br />
+
 ---
 ## ⚜️~~`MODELL-B`~~: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
 

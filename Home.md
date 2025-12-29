@@ -16,19 +16,21 @@
 - `3.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan)
-- `6.` **AGÓRA**: [Pszi](AGORA#pszí)
-- `7.` [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
-- `8.` Mágiarendszerbe belekezdeni
-  - [NEXT magia](NEXT.magia)
-  - [AGÓRA Mágia](AGORA.magia)
-  - [Gyógyítás, Gyógyulás](#gy%C3%B3gy%C3%ADt%C3%A1s-gy%C3%B3gyul%C3%A1s)  (`80 %`) kérdéses részeit befejezni
+- `6.` [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
+- `7.` Mágiarendszer kidolgozása
+  - [Mágikus világkép](home#mágikus-világkép) (végigmenni sorban a témákon)
+  - [Mágia mechanika](home#mágia-mechanika)  (végigmenni sorban a témákon)
+  - Pszí
+    - [Pszí modell](ADR.pszi.modell)
+    - [Diszciplínák](STUDY.pszi.diszciplinak)
+  - Legalább 1 arkánum (1 adott Tradícióhoz) kidolgozása tesztelés céljából
+  - Gyógyítás, Gyógyulás  (`80 %`)
+    - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
+    - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
-  - [Misztikus fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md) kidolgozása (hiányos: 🔺)
-  - Rizikó-dobás véglegesítése
-  - Legalább 1 arkánum kidolgozása tesztelés céljából
-- `9.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
-- `10.` **GAME**: [Feature tesztek](feature.teszt)
-- `11.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `8.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `9.` **GAME**: [Feature tesztek](feature.teszt)
+- `10.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
 <br />
 
@@ -58,6 +60,7 @@
 
 - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
 - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
+- [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 - **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
 - [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
@@ -78,12 +81,6 @@
 
 - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
 - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
-
-<br />
-
-## Mágikus és misztikus fortélyok
-
-  - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 
 <br />
 

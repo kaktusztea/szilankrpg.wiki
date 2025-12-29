@@ -2,6 +2,15 @@
 
 → [Aura, Mágia Akarata, Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
+## Auraiskola (aurafejlesztés név helyett)
+
+Nevezzük át a képzettséget.
+
+Több funkciója is van ugye: mágia arkánum is. Kell az univerzalis nev.
+
+<br />
+
+---
 ## Aurafejlesztés képzettség - Biztos tudás
 
 - 4: Szellemkéz kiterjesztés
@@ -15,6 +24,14 @@
 (Gyulladj meg (aurára ható, az véd is), rálövök (nem aurára ható))
 → Aurára ható: tovább tart varázsolni
 
+---
+## [Aurarejtés](STUDY.pszi.diszciplinak)
+
+Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
+
+Vagy Fortély legyen az Aurafejlesztés képzettséghez?
+
+<br />
 
 ---
 ## Tegumentum

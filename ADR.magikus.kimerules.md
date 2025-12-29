@@ -103,7 +103,7 @@ Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból v
 
 A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslatoknak nagyobb a Varázslás-Sebessége, így ritkábban lehet ellőni ilyen varázslatokat. ezt magyarázhatjuk a Kimerüléssel is.
 
-#### 🚧Rizikó modell-1
+#### 🚧 Rizikó modell-1
 
 Itt nem csak a Rizikót írjuk le.
 
@@ -115,7 +115,7 @@ Varázslás hossztól függő kimerülés:
 - Nyugalmi
 - Ceremoniális: minden tipusúra `Hátrány-1` vagy `Hátrány-2` Y ideig
 
-#### 🚧Rizikó modell-2
+#### 🚧 Rizikó modell-2
 
 Varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke ideiglenesen csökken. Ez által az Erősség és Komplexitás próba is nehezedik.🚧
 

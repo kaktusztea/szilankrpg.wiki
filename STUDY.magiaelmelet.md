@@ -115,4 +115,9 @@ Metamágia?
 ### Teremtés és Pusztítás misztériuma
 ⭕TODO⭕
 
+### Feketemágia hatása Edzettségre
+
+- Max felső limit Edzettségre? Ez egyszerű
+- próbáljunk ne kivételszabályt csinálni
+
 ---
