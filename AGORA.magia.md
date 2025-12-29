@@ -29,7 +29,7 @@ Pl. Egy óriást átalakítani lepkévé
 
 Nevezzük át a képzettséget.
 
-Több funkciója is van ugye: mágia arkánum iw. Kell az univerzalis nev.
+Több funkciója is van ugye: mágia arkánum is. Kell az univerzalis nev.
 
 <br />
 
