@@ -86,6 +86,8 @@ Mágiacsapdák
 - épületek mágikus védelmeire kéne egy "framework"
   - defensor aura mintájára arkánumonként?
 
+<br />
+
 ---
 ## Varázsló vs Harcos harci helyzet
 
@@ -98,12 +100,16 @@ Mágiacsapdák
 |:-------:|:---------:|:-----:|:------:|:----------:|
 | Tévedés |    1 m    | k4 m  |  k6 m  |    k8 m    |
 
+<br />
+
 ---
 ## Mágia lebomlása, "kopása"
 
 Idővel gyengül a hatása, erőssége. Kidolgozni.
 
 Alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erősségű mozaik számít)?
+
+<br />
 
 ---
 ## Összpontosítás képzettség
@@ -112,6 +118,7 @@ Alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erőssé
 
 "Pszí és mágia alkalmazása nehéz körülmények között, rázós helyzetekben. Olyan helyzetekben, amelyek a külvilág kizárását igénylik. Normál, nyugodt helyzetben nem kell használni! A diszciplínák alkalmazásainak szintje nem függ ezen képzettségtől."
 
+<br />
 
 ---
 ## Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát
@@ -120,12 +127,14 @@ Nehezebb varázsolni?
 
 Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
 
+<br />
 
 ---
 ## Időzítés mozaik
 
 Metamágia, vagy Időmágia legyen?
 
+<br />
 
 ---
 ## Összhangok
@@ -137,6 +146,8 @@ Hasonlóan a Codexhez legyenek itt is összhangok, meg ütközések, de egyszer�
 Meg kell határozni, hogy max mennyi bónuszt/büntetést adhatnak a körülmények.
 
 Szerintem `max +/-50%`
+
+<br />
 
 ---
 ## Varázslás mennyire látszik kívülről?
