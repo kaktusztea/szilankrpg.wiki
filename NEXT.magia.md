@@ -27,15 +27,6 @@ Pl. Egy óriást átalakítani lepkévé
 2. Arkánum próba: Célszám: 18
 
 
----
-## "Top-to-bottom" mágiafejlesztés terv
-
-- `1.` Lore: Mágikus világkép
-- `2.` Lore: Tradíciók jellemzői
-- ...
-
-TODO: folytatni, linkekkel.
-
 <br />
 
 ---
