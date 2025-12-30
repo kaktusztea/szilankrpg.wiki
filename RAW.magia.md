@@ -130,7 +130,7 @@ Metamágia, vagy Időmágia legyen?
 ---
 ## Összhangok
 
-Adhatnak boostot, kidolgozni őket a'la Codex.
+Adhatnak boost-ot, kidolgozni őket a'la Codex.
 
 Hasonlóan a Codexhez legyenek itt is összhangok, meg ütközések, de egyszerűbben. Nem kell az ott alkalmazott pentagramma (Grimoire hátlapján levő), kicsit freestyle-osabb legyen, a KM döntse el, mennyi „kedvezmény” jár egy varázslatra egy (vagy több) körülményt (és a JK alakítását is) figyelembe véve. A játékos persze „lobbizhat”, de ne ez (kuncsorgás) vigye el a játék felét.
 
@@ -175,7 +175,7 @@ Például Boszorkánymesteri mágiában: apró hatások az áldozaton
 
 (pl. Borzongás, Izzadás, Tüsszögés) Semmi más hatása nincs, de fosatásra és hangulatra jó.
 
-Hogy tudjon aprókat is varázzolni, ne csak kombájn mód legyen.
+Hogy tudjon aprókat is varázsolni, ne csak kombájn mód legyen.
 
 megcseréli a jobb-balkezességet
 
@@ -267,7 +267,7 @@ Kidolgozni őket és több misztikumot, bizonytalanságot bele.
 Pár alapkoncepció:
 - Más varázshasználó (vagy csak az azonos mágia tradíciót tanult?) beleadhassa manapontjait, HA ismeri az „átadó” formulát.
 - Esetleg együttállások (bár az olyan Codexes)
-- Varázsatok „megkötése”, tárgyba foglalása
+- Varázslatok „megkötése”, tárgyba foglalása
 - M*-os könyvekből ötleteket átemelni a játékba (varázslatok, hangulati elemek)
 
 <br />
@@ -341,7 +341,7 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
 ### Mágia sebzése
 
 Noro:\
-"Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagyméretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az Fp-t, vagy erősíteni kell az Fp/Ép átváltást (pld kitörésnél minden 4 Fp után 1 Ép teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
+"Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagy méretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az `FP`-t, vagy erősíteni kell az `FP/ÉP` átváltást (pld kitörésnél minden `4 FP` után `1 ÉP` teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
 Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bármi mást feltételezni"
 
 <br />
@@ -351,7 +351,7 @@ Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bárm
 
 Vegyes ötletek.
 
-- Új személyiséget hozol létre maganak: lehasítasz magadból személyiség-részeket
+- Új személyiséget hozol létre magadnak: lehasítasz magadból személyiség-részeket
 - Itt is alkalmazhatjuk a Codex asztrálmágia körét.
 - „Akaratátvitel” mozaik
   - asztrálmágia legyen, ne mentál?
@@ -370,7 +370,7 @@ Vegyes ötletek.
 
 Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző hatások felhívhatják ránk az ott élő lények figyelmét. Akkor képesek hatni ránk.
 
-- Rossz passzban van: könyebben ráakadnak az asztrállények
+- Rossz passzban van: könnyebben ráakadnak az asztrállények
 - Mentális fáradtság egész napos könyvelés: könyebben ráakadnak a mentállények
 - Asztrál idézés/átok: a varázsló felhívja a figyelmet az áldozatra az Asztrálsíkon és ráidéz egy asztrállényt.
   - Asztrállény megszáll, egy boldogságlény is megszállhat. Bárgyú boldogság hatása.
@@ -432,7 +432,7 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
 ## "Varázsló/boszorkány iskolák"
 
 Új törvénykönyvből lopott ötletek:
-- pl. különböző, konkrét! bosz.rendek, ordaniak különböző irányzatai   
+- pl. különböző, konkrét! boszorkányrendek, ordaniak különböző irányzatai   
   - Legyenek követelmények?
 - Példa: "Fátyol nővérei boszorkányszekta"
   - _1. nővér: szexuális kultúra-4.szint, tánc-5.szint, stb.
