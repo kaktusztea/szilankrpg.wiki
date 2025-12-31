@@ -2,9 +2,34 @@
 
 <br />
 
-## [AGORA.magia](AGORA.magia) és [NEXT.magia](NEXT.magia)
+## Összefésülni vagy jól szétválasztani ezeket:
 
-Aktualizálni őket.
+- [ADR.varazslas.erossege.kimerules](ADR.varazslas.erossege.kimerules)
+- [ADR.magikus.kimerules](ADR.magikus.kimerules)
+####  Varázsláskor Erősség és Komplexitás
+
+[Éles félkész anyag itt.](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_magia_alapszabalyok.md#var%C3%A1zsl%C3%A1s-menete)
+
+Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a komplexitást pedig az arkánum.
+
+Bálint:
+- Erősség: nem dobásos, hanem hard-limit van biztos tudással == Tradíció
+  - Maximum ekkora erősséget tud "leadni"
+- Komplexitás: Arkánum próba
+
+Pl. Egy óriást átalakítani lepkévé
+- magas Erősség  (E=12)
+- magas Komplexitás (K=18)
+
+1. Ha nincs meg a 12.szintű Tradíció, akkor nem sikerül
+2. Arkánum próba: Célszám: 18
+
+<br />
+
+---
+## [NEXT.magia](NEXT.magia)
+
+Aktualizálni.
 
 <br />
 
