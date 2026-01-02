@@ -146,6 +146,4 @@ Fénymágia   - Mozgó Illúzió (4. szint)
 - Hátrány-1,2 ; Előny+1,2
 - összhangtól függően, vagy más körülménytől
 
-<br />
-
 ---

@@ -1,4 +1,4 @@
-## Tervezésnapló: Mágikus kimerülés
+# Tervezésnapló: Mágikus kimerülés
 **2025-10-05**
 
 Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyamatosan max erővel a mágiatudó?
