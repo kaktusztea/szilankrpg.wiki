@@ -4,13 +4,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
+---
 ## Összefésülni vagy jól szétválasztani ezeket:
 
 - [ADR.varazslas.erossege.kimerules](ADR.varazslas.erossege.kimerules)
 - [ADR.magikus.kimerules](ADR.magikus.kimerules)
+- [AGORA.magia](AGORA.magia.md) - ezt kiüríteni
 ####  Varázsláskor Erősség és Komplexitás
-
-[Éles félkész anyag itt.](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_magia_alapszabalyok.md#var%C3%A1zsl%C3%A1s-menete)
 
 Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a komplexitást pedig az arkánum.
 
@@ -26,6 +26,35 @@ Pl. Egy óriást átalakítani lepkévé
 1. Ha nincs meg a 12.szintű Tradíció, akkor nem sikerül
 2. Arkánum próba: Célszám: 18
 
+<br />
+
+---
+## Aktualizálni
+
+Ezt a backlogot.
+
+<br />
+
+---
+## Pszí
+
+[Codex diszciplínák](STUDY.pszi.diszciplinak#️-codex-diszciplínái) jelentéseit beírni a táblázatba.
+
+Rendezni a diszciplínákat.
+
+Bálint: a Pszít szűkítsük le 2 formulára:
+- Telepátia
+- Telekinézis
+
+Legyenek képzettségek és kész.
+Nem is kell függeniük Aurafejlesztéstől.
+
+<br />
+
+---
+## Pszí képzettség és "Pszi kiterjesztés" fortély
+
+Kivezetésük az éles doksiból. Archiválás.
 
 <br />
 

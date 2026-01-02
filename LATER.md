@@ -1,6 +1,21 @@
 # Later
 
 ---
+## Új fejezet: FAQ
+
+Megválaszolunk kérdéseket.
+
+### "A Hatodik érzék az vaaan?"
+
+Elmagyarázzuk, hogy ha igen, akkor milyen formában (mágia lett), vagy ha nem, akkor miért.
+
+### "Ne keresd" diszciplínák
+
+Kidobott pszí diszciplínák listája. ÉS indoklás, hogy miért.
+
+<br />
+
+---
 ## Szilánk logó
 
 Kör, amiből 9 apró szilánk válik ki a kör kerületén
