@@ -124,7 +124,7 @@ Varázsláskor minden felhasznált Arkánum (mágiaiskola) képzettség értéke
 - 🚧alverzió-c: 1/3 annyival csökken, amelyik szinten használva volt (ez jobb, de számolgatós....)
 - 🚧alverzió-d: ha biztos tudásból megy, akkor 0 csökkenés, felette 1 (2, 3?) csökkenés
 
-#### 🚧Rizikó modell-3
+#### 🚧 Rizikó modell-3
 
 A túlcsúszás mértékével csökkenjen ideiglenesen a **Tradíció képzettég** szintje. Legyen pluszban ugyanennyi FP "sebzés" is?
 
