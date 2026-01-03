@@ -72,7 +72,7 @@ Primer képzettség, csak `1.szinten` vehető fel.
 - lásd [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - ezek mind a **Slan Tradíció** képzettség alá tartoznak VAGY fortélyokként terjesztik ki?
 - kell hozzá valami Pszí-jellegű képzettség (ha már kitaláltuk :)
-- `MIN(Slan tradíció; Pszi) szint` számít ezeknél
+- `MIN(Slan tradíció; Pszi) szint` számít ezeknél. Ez egy szabály-trükk! Gyakorlatilag egy dupla nehézségű képzettséget csinálunk titokban. 
 
 <br />
 
