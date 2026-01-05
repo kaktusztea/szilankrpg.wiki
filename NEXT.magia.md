@@ -7,6 +7,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Összefésülni vagy jól szétválasztani ezeket:
 
+- [ADR.varazslas.menete](ADR.varazslas.menete)
 - [ADR.varazslas.erossege.kimerules](ADR.varazslas.erossege.kimerules)
 - [ADR.magikus.kimerules](ADR.magikus.kimerules)
 ####  Varázsláskor Erősség és Komplexitás
