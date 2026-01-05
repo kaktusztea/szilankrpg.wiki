@@ -60,6 +60,7 @@
 
 - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
 - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
+- [ADR: Aura kiterjesztés](ADR.aura.kiterjesztes)
 - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 - **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
 - [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
