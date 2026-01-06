@@ -5,10 +5,15 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+##  Varázsláskor Mágikus akaratra (Aura)
+
+- Hátrány-1,2 ; Előny+1,2
+- összhangtól függően, vagy más körülménytől
+
+---
 ## Összefésülni vagy jól szétválasztani ezeket:
 
 - [ADR.varazslas.menete](ADR.varazslas.menete)
-- [ADR.varazslas.erossege.kimerules](ADR.varazslas.erossege.kimerules)
 - [ADR.magikus.kimerules](ADR.magikus.kimerules)
 ####  Varázsláskor Erősség és Komplexitás
 

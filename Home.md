@@ -63,11 +63,11 @@
 - [ADR: Aura kiterjesztés](ADR.aura.kiterjesztes)
 - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 - **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
-- [ADR: Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
+- [ADR: Mágikus kimerülés](ADR.magikus.kimerules)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-- [ADR: Mágikus kimerülés](ADR.magikus.kimerules)
+
 - [ADR: Mágia sebzése](ADR.magia.sebzese)
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
@@ -141,7 +141,7 @@
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-- [Varázslás Erőssége, kimerülés](ADR.varazslas.erossege.kimerules)
+- [Mágikus kimerülés](ADR.magikus.kimerules)
 - [Varázslás komplexitása](ADR.formulak.komplexitasa)
 - [Varázslás Módszerek](STUDY.varazslas.modszerek)
 - [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
