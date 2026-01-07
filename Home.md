@@ -68,7 +68,7 @@ Karakteralkotás
 - [ADR: Aura kiterjesztés](ADR.aura.kiterjesztes)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
 - [ADR: Mágia Erőssége és Kimerülés](ADR.magia.erossege.es.kimerules)
-- [ADR: Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
+- [ADR: Varázslatok száma / kör](ADR.varazslatok.szama.per.kor.md)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 - [ADR: Mágia sebzése](ADR.magia.sebzese)
 
@@ -132,13 +132,13 @@ Karakteralkotás
 ### Standard nyitott ADR
 
 - **[ADR: Slan világkép](ADR.slan.vilagkep)**
-  - [ADR: Slan MODELL-A](ADR.slan.modell.a)
-  - [ADR: Slan MODELL-B](ADR.slan.modell.b)
-  - [ADR: Slan MODELL-C](ADR.slan.modell.c)
-- [ADR: Slan Chi harc](ADR.slan.chi.harc)
+  - [ADR: Slan MODELL-A](ADR.slan.modell.a.md)
+  - [ADR: Slan MODELL-B](ADR.slan.modell.b.md)
+  - [ADR: Slan MODELL-C](ADR.slan.modell.c.md)
+- [ADR: Slan Chi harc](ADR.slan.chi.harc.md)
 - [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Játékstílus](ADR.jatekstilus)
-- [SP to ÉP mapping megszűntetése](ADR_sp_to_ep_mapping_megszuntetese)
+- [SP to ÉP mapping megszűntetése](ADR.sp_to_ep_mapping_megszuntetese.md)
 
 ### Misztikus nyitott ADR
 
@@ -148,7 +148,7 @@ Karakteralkotás
 - [Mágikus Erőssége és Kimerülés](ADR.magia.erossege.es.kimerules)
 - [Formulák komplexitása](ADR.formulak.komplexitasa)
 - [Varázslás Formák](STUDY.varazslas.formak)
-- [Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
+- [Varázslatok száma / kör](ADR.varazslatok.szama.per.kor.md)
 
 <br />
 
