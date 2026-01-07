@@ -38,6 +38,6 @@ Azt az konkrét varázslatot gyorsabban tudod létrehozni (`+KÉ`).
 ---
 ##  Arkánum specifikus mágiaellenállás - fortély
 
-Asztrál specialista: `+2` Auraerő tisztán Asztrál formulát tartalmazó varázslatra
+Asztrál specialista: `+2` Aura tisztán Asztrál formulát tartalmazó varázslatra
 
 ---

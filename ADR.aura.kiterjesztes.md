@@ -13,8 +13,8 @@
 ### ⚜️MODELL-B: kiterjesztéssel csökken
 
 - Nincs limit
-- Szellemkéz kiterjesztéssel: `1/m` AuraErő csökkenés
-- Gömbben kiterjesztett Aura: `3/m ` AuraErő csökkenés  (vagy `2`?)
+- Szellemkéz kiterjesztéssel: `1/m` Aura csökkenés
+- Gömbben kiterjesztett Aura: `3/m ` Aura csökkenés  (vagy `2`?)
 
 ---
 ## Sötétben kinyúlás Aurával, másik Aura keresgélése

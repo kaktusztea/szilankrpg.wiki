@@ -6,12 +6,12 @@
 
 Re: [Papi mágia világkép](https://github.com/kaktusztea/szilankrpg/blob/master/md/111_papi.magia.vilagkep.md)
 
-Akármelyik változat mellett is döntünk, a következő kérdéseket gondoljuk végig mindegyik variáció esetén: 
+Akármelyik változat mellett is döntünk, a következő kérdéseket gondoljuk végig mindegyik variáció esetén:
 
 - honnan jön a mana?
 - magasabb szinteken honnan kap/tanul új varázslatokat a pap?
 
-Erre rá lehet építeni egy csomó mindent, ami már a játékmechanikában is megjelenik. Pl. mi van ha kiürül a manaháló? Mi befolyásolja a varázslat erősségét? Milyen összefüggésben áll a pap istenhez fűződő viszonya a varázslat sikerének valószínűségével? 
+Erre rá lehet építeni egy csomó mindent, ami már a játékmechanikában is megjelenik. Pl. mi van ha kiürül a manaháló? Mi befolyásolja a varázslat erősségét? Milyen összefüggésben áll a pap istenhez fűződő viszonya a varázslat sikerének valószínűségével?
 
 Ezeket mindet picit máshogyan kell megmagyarázni attól függően, hogy mi a válasz arra a kérdésre, hogy "honnan jön a mana".
 
@@ -19,27 +19,27 @@ Ezeket mindet picit máshogyan kell megmagyarázni attól függően, hogy mi a v
 
 Ha egy magas szintű varázsló kiüríti a manahálót, egy pap akkor is tud tovább varázsolni, mert ő nem onnan kapja a manát.
 
-Ha egy ellenséges isten szentélyében járunk, vagy szentségtelen földön, akkor az anyagi sík és az istenünk szférája közötti csatorna be van árnyékolva, nem kapunk GPS-jelet, nem jön a mana. 
+Ha egy ellenséges isten szentélyében járunk, vagy szentségtelen földön, akkor az anyagi sík és az istenünk szférája közötti csatorna be van árnyékolva, nem kapunk GPS-jelet, nem jön a mana.
 
 Ha istenünk ellen valót teszünk, mondjuk a lovagi szent eskünket meghazudtolva cselekszünk, az istenünk kisebb eséllyel hajtja végre a varázslatot, amiért fohászkodtunk hozzá.
 
-Az istenünk, mivel (a Földi hitvilágokkal ellentétben) nem mindenható, korlátozott az ereje és a figyelme is, ami megmagyarázza, hogy miért nem válaszol minden fohászunkra azzal, hogy a lehető legerőteljesebb mágiát küldi le nekünk. Figyelme híján a varázslat hol így, hol úgy jön létre. Magyarul meg van magyarázva, miért kell kockával dobni. 
+Az istenünk, mivel (a Földi hitvilágokkal ellentétben) nem mindenható, korlátozott az ereje és a figyelme is, ami megmagyarázza, hogy miért nem válaszol minden fohászunkra azzal, hogy a lehető legerőteljesebb mágiát küldi le nekünk. Figyelme híján a varázslat hol így, hol úgy jön létre. Magyarul meg van magyarázva, miért kell kockával dobni.
 
 Magasabb szinten tulajdonképpen nem tanul új mágiákat a pap. Új fohászokat lehet, hogy megtanulhat, de mondhatjuk azt is, hogy eddig is ismerte a magasabb szintű fohászokat, csak az istenével nem volt eléggé bizalmi a viszonya ahhoz, hogy az isten ezeket a csodákat megteremtse a számára. Magyarul ha 4. szinten kapsz 4 új varázslatot, azt azzal magyarázzuk, hogy 4. szinten az isteneddel szorosabb lett a kapcsolatod, a kalandozásoddal neki tetsző dolgokat műveltél. Ezért mostantól újabb 4 fohászodra is kedvezően fog reagálni.
 
 **(B) verzió, beavatáskor a papba foglalja a mágiát az isten**
 
-Feltételezem, hogy ebben a verzióban a varázslathoz szükséges mana a manahálóból kerül elő. A varázslat ereje pedig a karakter hitének, szintjének a függvénye, nem pedig az isten jóindulatától függ. 
+Feltételezem, hogy ebben a verzióban a varázslathoz szükséges mana a manahálóból kerül elő. A varázslat ereje pedig a karakter hitének, szintjének a függvénye, nem pedig az isten jóindulatától függ.
 
-Na és akkor itt is ki kéne dolgozni, hogy magasabb szinten miért és hogyan unlockolódnak az új varázslatok. Arra is kell válasz, hogy a papi mágia létrejöttének erősségében mi okozza a fluktuációt, magyarán mondva miért kell kockával dobni varázsláskor. 
+Na és akkor itt is ki kéne dolgozni, hogy magasabb szinten miért és hogyan unlockolódnak az új varázslatok. Arra is kell válasz, hogy a papi mágia létrejöttének erősségében mi okozza a fluktuációt, magyarán mondva miért kell kockával dobni varázsláskor.
 
 **(C) verzió, avagy tulajdonképpen ugyanolyan mágiát használsz, mint a varázslók, csak az esetedben ezt nem a varázslói képzésed, hanem a papi hited "fűti"**
 
-Itt is meg kell válaszolni, hogy magasabb szinteken hogyan unlockolódnak a számodra újabb varázslatok. Mert azt értem, hogy magasabb szinten egyre inkább hiszel magadban is, megerősödsz a hitedben is, és "erősebben" tudsz varázslni, de az új varázslatokra mi a magyarázat? 
+Itt is meg kell válaszolni, hogy magasabb szinteken hogyan unlockolódnak a számodra újabb varázslatok. Mert azt értem, hogy magasabb szinten egyre inkább hiszel magadban is, megerősödsz a hitedben is, és "erősebben" tudsz varázslni, de az új varázslatokra mi a magyarázat?
 
 ---
 
-**Még egy megjegyzés: **Ezzel az egész manaháló kérdéssel kapcsolatban egy picit még megkockáztatnám, hogy hátrébb is léphetnénk, és beismerhetnénk, hogy az ynevi mágia nagyon direktben lenyúlja a D&D lore-ját, csak ott nem manaháló, hanem Weave van. Én azt mondom, hogy ha meg lehet tenni anélkül, hogy ellentmondásba keverednénk a magus könyvekkel, akkor gondolkodjunk el rajta, hogy valami kreatívat, sajátot találunk ki a manaháló helyett. 
+**Még egy megjegyzés: **Ezzel az egész manaháló kérdéssel kapcsolatban egy picit még megkockáztatnám, hogy hátrébb is léphetnénk, és beismerhetnénk, hogy az ynevi mágia nagyon direktben lenyúlja a D&D lore-ját, csak ott nem manaháló, hanem Weave van. Én azt mondom, hogy ha meg lehet tenni anélkül, hogy ellentmondásba keverednénk a magus könyvekkel, akkor gondolkodjunk el rajta, hogy valami kreatívat, sajátot találunk ki a manaháló helyett.
 
 
 ---
@@ -95,13 +95,13 @@ Lásd: [Papi mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/maste
 ## Általánosságok, TODO
 
 
-- AuraErő táblázat: ne 3, hanem 2-es bontás legyen
+- Aura táblázat: ne 3, hanem 2-es bontás legyen
 
 - Papi mágia tradíciók
   - 4.szint minimum: mint a többi mágia tradíciónál, varázsolni itt is csak a szféra 4. képzettség szintjétől lehet. Alatta a tudás csak lexikális (ráadásul felületes is :).
   - Be kell illeszteni az egyes pantheonokat a mágiarendszerbe.
   - Minél hasonlatosabbá válsz istenedhez, annál magasabb a Tradició szinted (Márk ötlete)
-  - Bónusz-Hátterek: 
+  - Bónusz-Hátterek:
     - `15.szint`: eléri az adott vallás megvilágosodását (??)
 - Harci combat varázslatok visszaszorítása (?). A pap ne csatai tényező legyen.
 - Minden istennél fel van sorolva, hogy mely szférákat ural, valamint ki van fejtve, hogy az egyes szférákat papja milyen egyedi módon tudja alkalmazni. Például Ranagol papja a „Lelki utak” szféra alatti nem anyagi síkokra való gondolati utazások közül csak a mentálsíkra tehet látogatást, míg Noir papja például az Antyss-ra.
@@ -141,7 +141,7 @@ Kisszféra követelmény a résztvevőktől: csak az számít be +1-ként, akine
 
 Az egyes varázslatoknál külön jelezzük amennyiben végrehajtható csoportos formában.
 
-  
+
 ---
 ### Papi fortélyok
 

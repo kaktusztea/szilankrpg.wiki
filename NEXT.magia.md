@@ -99,7 +99,7 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 
 - 094 oldal:
   - átfogalmazások befejezése
-  - Aurafejlesztés próba: más nevet neki? Ez legyen az Auraerő próba esetleg??
+  - Aurafejlesztés próba: más nevet neki? Ez legyen az Aura próba esetleg??
 - Karakteralkotó: Biztos Aura: feltételes formázás a táblázatban rá egy kerettel, vagy háttér színnel. Így nem kell külön cella rá
 - Aura kiterjesztése: lejön az Aura értékéből
 - Aura levonás: annyi levonas rontas esetén, amennyi a kockáztatás volt . a tavolsag a biztos auratol
