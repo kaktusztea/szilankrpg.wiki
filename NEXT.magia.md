@@ -14,7 +14,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ## Összefésülni vagy jól szétválasztani ezeket:
 
 - [ADR.varazslas.menete](ADR.varazslas.menete)
-- [ADR.magika.erossege.es.kimerules](ADR.magika.erossege.es.kimerules.md)
+- [ADR.magia.erossege.es.kimerules](ADR.magia.erossege.es.kimerules)
 ####  Varázsláskor Erősség és Komplexitás
 
 Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a komplexitást pedig az arkánum.
