@@ -63,23 +63,23 @@ Primer képzettség, csak `1.szinten` vehető fel.
 
 `1.` Harcos
 
-- "Chi" pontból" akciózó: Lásd: [MODELL-A](ADR.slan.modell.a.md)
-- Tradíció szintje ad minden (statikus) bónuszt. Lásd: [MODELL-B](ADR.slan.modell.b.md)
-- Manőveres irány. Lásd [MODELL-C](ADR.slan.modell.c.md)
+- "Chi" pontból" akciózó: Lásd: [MODELL-A](ADR.slan.modell.a)
+- Tradíció szintje ad minden (statikus) bónuszt. Lásd: [MODELL-B](ADR.slan.modell.b)
+- Manőveres irány. Lásd [MODELL-C](ADR.slan.modell.c)
 
 `2.` Pszí irány: jógi/szerzetes irány
 
 - lásd [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - ezek mind a **Slan Tradíció** képzettség alá tartoznak VAGY fortélyokként terjesztik ki?
 - kell hozzá valami Pszí-jellegű képzettség (ha már kitaláltuk :)
-- `MIN(Slan tradíció; Pszi) szint` számít ezeknél. Ez egy szabály-trükk! Gyakorlatilag egy dupla nehézségű képzettséget csinálunk titokban. 
+- `MIN(Slan tradíció; Pszi) szint` számít ezeknél. Ez egy szabály-trükk! Gyakorlatilag egy dupla nehézségű képzettséget csinálunk titokban.
 
 <br />
 
 ---
 ## Chi harc
 
-- [ADR: Slan Chi harc](ADR.slan.chi.harc.md)
+- [ADR: Slan Chi harc](ADR.slan.chi.harc)
 
 ---
 ## Diszciplínák
