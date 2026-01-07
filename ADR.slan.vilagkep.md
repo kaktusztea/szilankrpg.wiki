@@ -79,7 +79,7 @@ Primer képzettség, csak `1.szinten` vehető fel.
 ---
 ## Chi harc
 
-- [ADR: Slan Chi harc](ADR.slan.chi.harc.md)
+- [ADR: Slan Chi harc](ADR.slan.chi.harc)
 
 ---
 ## Diszciplínák
