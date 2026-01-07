@@ -14,7 +14,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ## Összefésülni vagy jól szétválasztani ezeket:
 
 - [ADR.varazslas.menete](ADR.varazslas.menete)
-- [ADR.magikus.kimerules](ADR.magikus.kimerules)
+- [ADR.magika.erossege.es.kimerules](ADR.magika.erossege.es.kimerules.md)
 ####  Varázsláskor Erősség és Komplexitás
 
 Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a komplexitást pedig az arkánum.
@@ -108,7 +108,7 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 <br />
 
 ---
-## [ADR: varázslás módszerek](STUDY.varazslas.modszerek)
+## [ADR: varázslás Formák](STUDY.varazslas.formak)
 
 Kidolgozni őket, kapcsolatukat az arkánumokkal
 
@@ -122,9 +122,9 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 <br />
 
 ---
-## Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolata
+## Tradíciók, Szférák/Arkánumok, Formák, Összhangok kapcsolata
 
-Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Módszerek, Összhangok kapcsolatáról.
+Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Formák, Összhangok kapcsolatáról.
 
 <br />
 

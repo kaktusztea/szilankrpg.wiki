@@ -40,7 +40,8 @@ Miben térjenek el?
 - Aura
 - [Metamágia](STUDY.magia.metamagia)
 
-## Módszerek
+## Formák
+
 - Drágakőmágia
 - Rúnamágia (?)
 - ⭕Idézés (szellemek) (Codexből)

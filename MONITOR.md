@@ -88,7 +88,7 @@ Szekunder képzettség: 23
 - Szabad: 57
 - Kiemelt: 3
 - Misztikus: 16
-- Varázslási módszerek: 16
+- Varázslás Formák: 16
 
 ### Hátterek (80)
 

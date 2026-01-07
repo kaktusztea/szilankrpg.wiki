@@ -1,13 +1,13 @@
-# Tervezésnapló: Varázslás módszerek
+# Tervezésnapló: Varázslás Formák
 **2025-12-22**
 
-- [Varázslás módszerek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_varazslas_modszerek.md)
-- [Varázslás módszerek fortélyai](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-m%C3%B3dszerek) (ha kész a lenti, oda átmozgatni)
+- [Varázslás Formák főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_varazslas_formak.md)
+- [Varázslás Formák fortélyai](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-formák) (ha kész a lenti, oda átmozgatni)
 
 ---
 ## ⚜️ MODELL-A
 
-## Módszerek aktuális listája
+## Formák aktuális listája
 
 - [Áldás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.modszerek/aldas.md) 🔺
 - [Átok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.modszerek/atok.md) 🔺
@@ -38,7 +38,7 @@
 ---
 ### Működés, kiterjesztés
 
-Parallel a gondolkodás: a Módszer-fortélyok kiterjesztik az Arkánum képzettségeket, ahogy a Szabad Fortélyok (is) egyes képzettségeket.
+Parallel a gondolkodás: a Forma-fortélyok kiterjesztik az Arkánum képzettségeket, ahogy a Szabad Fortélyok (is) egyes képzettségeket.
 
 Itt is lehet
 - Normál kiterjesztés
@@ -49,19 +49,19 @@ Itt is lehet
 ---
 ## Státusz
 
-Jelenleg mindegyik módszer-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.modszerek/fokuszok_emitterek.md)).
+Jelenleg mindegyik Forma-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.modszerek/fokuszok_emitterek.md)).
 
 <br />
 
 ---
 ### Kérdés: unlock
 
-A Varázslás módszerek "unlockolják" összhangok, komponensek használatát is?
+A Varázslás Formák "unlockolják" összhangok, komponensek használatát is?
 
 <br />
 
 ---
-## Definíció: kifejteni, hogy mik a módszerek
+## Definíció: kifejteni, hogy mik a Formák
 
 TODO
 

@@ -48,7 +48,7 @@
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
-- [Varázslás módszerek](STUDY.varazslas.modszerek)
+- [Varázslás Formák](STUDY.varazslas.formak)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
@@ -58,19 +58,23 @@
 
 ## Mágia mechanika
 
+Karakteralkotás
 - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
 - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
-- [ADR: Aura kiterjesztés](ADR.aura.kiterjesztes)
+
 - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
-- **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
-- [ADR: Mágikus kimerülés](ADR.magikus.kimerules)
+
+**[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
+- [ADR: Aura kiterjesztés](ADR.aura.kiterjesztes)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
+- [ADR: Mágia Erőssége és Kimerülés](ADR.magika.erossege.es.kimerules)
 - [ADR: Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-
 - [ADR: Mágia sebzése](ADR.magia.sebzese)
-- [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
+[STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+
+---
 ## Pszí
 
 - [ADR: Pszí modell](ADR.pszi.modell)
@@ -141,9 +145,9 @@
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-- [Mágikus kimerülés](ADR.magikus.kimerules)
-- [Varázslás komplexitása](ADR.formulak.komplexitasa)
-- [Varázslás Módszerek](STUDY.varazslas.modszerek)
+- [Mágikus Erőssége és Kimerülés](ADR.magika.erossege.es.kimerules)
+- [Formulák komplexitása](ADR.formulak.komplexitasa)
+- [Varázslás Formák](STUDY.varazslas.formak)
 - [Varázslatok száma / kör](adr.varazslatok.szama.per.kor)
 
 <br />
