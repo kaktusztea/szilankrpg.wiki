@@ -42,10 +42,10 @@ Most `85 %` körül van, a kérdéses részeit befejezni.
 ## Slan
 
 - **[ADR: Slan világkép](ADR.slan.vilagkep)**
-  - [ADR: Slan MODELL-A](ADR.slan.modell.a.md)
-  - [ADR: Slan MODELL-B](ADR.slan.modell.b.md)
-  - [ADR: Slan MODELL-C](ADR.slan.modell.c.md)
-- [ADR: Slan Chi harc](ADR.slan.chi.harc.md)
+  - [ADR: Slan MODELL-A](ADR.slan.modell.a)
+  - [ADR: Slan MODELL-B](ADR.slan.modell.b)
+  - [ADR: Slan MODELL-C](ADR.slan.modell.c)
+- [ADR: Slan Chi harc](ADR.slan.chi.harc)
 - [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - [STUDY: Slan taktikák](STUDY.slan.taktikak)
 - [STUDY: Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
