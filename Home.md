@@ -45,6 +45,7 @@
 
 ## Mágikus világkép
 
+- [Szilánk mágia hangulata](ADR.szilank.magia.hangulata.md)
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
@@ -58,10 +59,9 @@
 
 ## Mágia mechanika
 
-Karakteralkotás
+**Karakteralkotás**
 - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
 - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
-
 - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 
 **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
@@ -144,6 +144,7 @@ Karakteralkotás
 
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
+- [Szilánk mágia hangulata](ADR.szilank.magia.hangulata.md)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 - [Mágikus Erőssége és Kimerülés](ADR.magia.erossege.es.kimerules)
 - [Formulák komplexitása](ADR.formulak.komplexitasa)
