@@ -8,7 +8,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ##  Varázsláskor Mágikus akaratra (Aura)
 
 - Hátrány-1,2 ; Előny+1,2
-- összhangtól függően, vagy más körülménytől
+- összhangtól függően, vagy más körülménytől (pl. szerelmi bánatban ellenállni egy befolyásoló asztrálmágiának)
 
 ---
 ## Összefésülni vagy jól szétválasztani ezeket:
