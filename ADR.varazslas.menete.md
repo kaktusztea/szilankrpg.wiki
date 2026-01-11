@@ -54,7 +54,7 @@ A Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a 
 A változtatás "energiaigényét", nagyságát határozza meg.
 
 ```
-Max varázslat Erőssé
+Max varázslat Erősség
  = Mágia Tradíció képzettség
 ```
 
