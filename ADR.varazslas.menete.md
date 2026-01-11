@@ -8,8 +8,6 @@
     - Ezen Erősség ellen lehet majd Fürkészni, Destruálni más mágiatudók által.
     - Az **Időtartam** kitolás is ezt az értéket tolja fel.
 
-<br />
-<br />
 
 ---
 ## ⚜️ MODELL-A: Bálint fullos modellje
@@ -100,23 +98,22 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 + tovàbb tart a varázslás
 ```
 
-### Összhangok
+### Összhangok hatása Erősségre
 
-Pluszos: 
+```
+A.) [-3;+3] módosító
+B.) arányosító szorzó
+    [ x 0.5  ...  x2 ]
+```
+
+**Pluszos**
 - vulkán mellett tüzet varázsolni
 - frissen összetört szívű fiatal ficsúrt asztrálmágiával elbájolni.
 
-Mínuszos:
+**Mínuszos**
 - tóvidéken tüzet varázsolni
 - Elátkozott vidéken gyógyítani
 - Friss szerelmes érzelmét elorozni
-
-**Hatás**
-
-```
-A: [-3;+3]
-B: 1/2 E ... 2x E
-```
 
 <br />
 
