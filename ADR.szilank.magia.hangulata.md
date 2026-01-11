@@ -1,7 +1,7 @@
 ## Tervezésnapló: A Szilánk mágia hangulata
 **2024-12-14**
 
-Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+Komment jelölők: 🟡Márk 🟣Freevo 🟢Bálint
 
 Milyen hangulatú mágiarendszer legyen?
 
