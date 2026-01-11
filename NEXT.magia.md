@@ -10,27 +10,6 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 - Hátrány-1,2 ; Előny+1,2
 - összhangtól függően, vagy más körülménytől (pl. szerelmi bánatban ellenállni egy befolyásoló asztrálmágiának)
 
----
-## Összefésülni vagy jól szétválasztani ezeket:
-
-- [ADR.varazslas.menete](ADR.varazslas.menete)
-- [ADR.magia.erossege.es.kimerules](ADR.magia.erossege.es.kimerules)
-####  Varázsláskor Erősség és Komplexitás
-
-Egyszerűsítés: Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a komplexitást pedig az arkánum.
-
-Bálint:
-- Erősség: nem dobásos, hanem hard-limit van biztos tudással == Tradíció
-  - Maximum ekkora erősséget tud "leadni"
-- Komplexitás: Arkánum próba
-
-Pl. Egy óriást átalakítani lepkévé
-- magas Erősség  (E=12)
-- magas Komplexitás (K=18)
-
-1. Ha nincs meg a 12.szintű Tradíció, akkor nem sikerül
-2. Arkánum próba: Célszám: 18
-
 <br />
 
 ---
