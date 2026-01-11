@@ -7,7 +7,7 @@ Milyen hangulatú mágiarendszer legyen?
 
 ## Lasers and Feelings
 
-A meglevő mágiarendszerek a Lasers and Feeling skálán így írhatóak le:
+A meglevő mágiarendszerek a Lasers and Feeling skálán így írhatóak le. A cél, hogy "lőjünk be" egy kívánt értékpárt és a fejlesztés során ezt fejben tartva, ehhez lélekben "visszanyúlva" alkossuk meg a mágiarenszert.
 
 ### 🟢Bálint szerint
 
