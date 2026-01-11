@@ -5,9 +5,11 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 
 Milyen hangulatú mágiarendszer legyen?
 
-## Lasers and Feelings
+## Lasers and Feelings mint "hangulat-metrika"
 
-A meglevő mágiarendszerek a Lasers and Feeling skálán így írhatóak le. A cél, hogy "lőjünk be" egy kívánt értékpárt és a fejlesztés során ezt fejben tartva, ehhez lélekben "visszanyúlva" alkossuk meg a mágiarenszert.
+A cél, hogy "lőjünk be" egy kívánt értékpárt és a fejlesztés során ezt fejben tartva, ehhez lélekben "visszanyúlva" alkossuk meg a mágiarenszert.
+
+A meglevő mágiarendszerek és a Szilánk kívánt jellege a "Lasers and Feelings" skálán így írhatóak le általunk:
 
 ### 🟢Bálint szerint
 
