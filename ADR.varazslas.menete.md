@@ -8,6 +8,8 @@
     - Ezen Erősség ellen lehet majd Fürkészni, Destruálni más mágiatudók által.
     - Az **Időtartam** kitolás is ezt az értéket tolja fel.
 
+<br />
+<br />
 
 ---
 ## ⚜️ MODELL-A: Bálint fullos modellje
