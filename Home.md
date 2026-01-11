@@ -45,7 +45,7 @@
 
 ## Mágikus világkép
 
-- [Szilánk mágia hangulata](ADR.szilank.magia.hangulata.md)
+- [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
@@ -144,7 +144,7 @@
 
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
-- [Szilánk mágia hangulata](ADR.szilank.magia.hangulata.md)
+- [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 - [Mágikus Erőssége és Kimerülés](ADR.magia.erossege.es.kimerules)
 - [Formulák komplexitása](ADR.formulak.komplexitasa)
