@@ -2,7 +2,7 @@
 
 
 
-Egy teljes modell - az egyes szeparált [mágiát érintő ADR doksikban levő sok modell-darabból](Home#m%C3%A1gia-mechanika) 1-1 (legjobbat) kiválasztva és azokból összeállítva.
+Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő sok modell-darabból 1-1 (legjobbat) kiválasztva és azokból összeállítva.
 
 ## Alapelv
 
@@ -18,12 +18,14 @@ Magasmágia, Vulgármágia, stb.
 
 <br />
 
+---
 ## 2. Mágia Arkánumok (képzettségek)
 
 Asztrálmágia, Elemi mágia, stb.
 
 <br />
 
+---
 ## 3. Formák (korábban "módszerek")
 
 **Ezek 3 fokú mágikus fortélyok.**
@@ -41,19 +43,23 @@ Komplexitás képzettségpróbánál
 
 <br />
 
-## 4. Mágia Erőssége
+---
+## 4. Varázslat Erőssége
 
-A Mágia tradíció képzettség szintje határozza meg a mágia Erősséget, a komplexitást pedig az arkánum.
+A változtatás "energiaigényét", nagyságát szimbolizálja.
 
-A változtatás "energiaigényét", nagyságát határozza meg.
+### Max Erősség
+
+A **Mágia tradíció képzettség** szintje limitálja a mágia Erősséget.
 
 ```
 Max varázslat Erősség
  = Mágia Tradíció képzettség
 ```
 
+### Varázslat szükséges Erőssége
+
 ```
-Varázslat szükséges Erőssége
 - vagy te számolod ki / mondod meg
 - vagy a KM mond egy 1-15 közötti értéket
   a leírt kívánt hatás alapján,
@@ -113,7 +119,7 @@ B.) arányosító szorzó
 <br />
 
 ---
-## 5. Mágia Komplexitása
+## 5. Varázslat Komplexitása
 
 Mennyire bonyolult, összetett a mágikus változtatás.\
 A KM határozza meg, mint a Képzettségpróba Nehézséget.
@@ -126,14 +132,18 @@ Mágikus Arkánum szint + k10
 Komplexitás (Célszám)
 ```
 
+### Komplexitás képzettségpróba rontásnál
+
+Széthullik a mágia. Minél nagyobb rontás, annál nagyobb a baj.
+
 ### Módosítók Komplexitás `k10` képzettségdobásra
 
 ```
 k10 dobás Előny-Hátrány skáláján eltolás
- (min, max: [-2;+2])
+    Intervallum: [-2;+2]
 
 -1: Spontán mágia (Harci)
-    Nem létezik formula rá, rögtönzés.
+    Nem létezik a formula, rögtönzés.
 +0: Formulából varázsolt. Ez az alap módszer.
 +1: Varázskönyvből/tekercsből felolvasott
 
@@ -155,26 +165,22 @@ Forma fortély foka
 <br />
 
 ---
-## ⚡ Példa Erősség és Kompexitás értékekre és viszonyára
+## ⚡ 6. Példa Erősség és Kompexitás értékekre és viszonyára
+
+**Óriást átalakítani lepkévé**
 
 ```
-## Óriást átalakítani lepkévé
-
 Magas Erősség  (E=12)
   Sok anyag
 
 Magas Komplexitás (K=18) → erre próba
   Nagyon más a felépítésük
-
-Komplexitás képzettségpróba rontásnál
-  → széthullik a mágia. Minél nagyobb rontás,
-    annál nagyobb a baj.
 ```
 
 <br />
 
 ---
-## ⚡ Példa Arkánum és Forma viszonyára
+## ⚡ 7. Példa Arkánum és Forma viszonyára
 
 ```
 Arkánum
@@ -203,8 +209,10 @@ Ha viszont csábos tánccal próbálkozunk:
 7 + k10 (Előny+1 dobással)
 ```
 
+<br />
+
 ---
-## 6. Auraérintés, mágikus akaratok összemérése
+## 8. Auraérintés, mágikus akaratok összemérése
 
 Ha másik személy a mágia célpontja, akkor Auraérintés kell, majd Aurapárbaj.
 
@@ -232,3 +240,5 @@ Előny-Hátrány skálán eltolás (k10)
 
 +2: ⭕
 ```
+
+---

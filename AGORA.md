@@ -32,7 +32,7 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 <br />
 
 ---
-##  [Méregrendszer](https://github.com/kaktusztea/szilankrpg/wiki/TODO.meregrendszer)
+##  [Méregrendszer](TODO.meregrendszer)
 
 Most `85 %` körül van, a kérdéses részeit befejezni.
 
