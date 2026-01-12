@@ -4,11 +4,46 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
----
-##  Varázsláskor Mágikus akaratra (Aura)
+## Aurapárbaj fogalmának bevezetése
 
-- Hátrány-1,2 ; Előny+1,2
-- összhangtól függően, vagy más körülménytől (pl. szerelmi bánatban ellenállni egy befolyásoló asztrálmágiának)
+Work és Éles doksikban.
+
+<br />
+
+---
+## ADR-be: Összhangok hatása Erősségre
+
+### MODELL-A
+
+```
+[-3;+3] módosító
+
+```
+
+### MODELL-B
+```
+Arányosító szorzó
+ 
+[ x 0.5  ...  x2 ]
+```
+
+<br />
+
+---
+## ADR-be: Összhangok hatása támadó Aura dobására Aurapárbajnál
+
+```
+Előny-Hátrány skálán eltolás (k10)
+
+-2: ⭕
+
+-1: Friss szerelmes érzelmét elorozni
+
++1: frissen összetört szívű fiatal
+    ficsúrt asztrálmágiával elbájolni
+
++2: ⭕
+```
 
 <br />
 

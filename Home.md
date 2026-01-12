@@ -57,7 +57,7 @@
 
 <br />
 
-## Mágia mechanika
+## Mágia mechanika elemek
 
 **Karakteralkotás**
 - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
@@ -73,6 +73,11 @@
 - [ADR: Mágia sebzése](ADR.magia.sebzese)
 
 [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+
+## Fullos mágia mechanikák
+
+- [STUDY: Mágia mechanika by Bálint](STUDY.magia.mechanika.full.balint)
+
 
 ---
 ## Pszí

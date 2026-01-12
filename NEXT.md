@@ -2,6 +2,9 @@
 
 <br />
 
+
+
+---
 ## Előny-Hátrány
 
 ```
@@ -11,10 +14,14 @@ Max: Előny+2
 
 Leírni, hogy ez egy 5 fokú skálát ad a kezünkbe mindenhol.
 
+<br />
+
 ---
 ## Státuszok összevonása
 
 Aminek ugyanaz a hatása. Nem biztos, hogy kell.
+
+<br />
 
 ---
 ## Szöveggondozás és "Nyesegetés"
