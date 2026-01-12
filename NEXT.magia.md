@@ -48,6 +48,13 @@ Előny-Hátrány skálán eltolás (k10)
 <br />
 
 ---
+## Kész Bálint mágia modellnél
+
+Minden szekcióban belinkelni az egyes ADR-t, hogy abból melyik modell került felhasználásra.
+
+<br />
+
+---
 ## Aktualizálni
 
 Ezt a backlogot.
