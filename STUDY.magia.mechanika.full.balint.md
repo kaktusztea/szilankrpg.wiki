@@ -1,14 +1,12 @@
 # Bálint fullos mágia mechanika modellje
 
-
-
 Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő sok modell-darabból 1-1 (legjobbat) kiválasztva és azokból összeállítva.
 
 ## Alapelv
 
-A **Mágia tradíció** képzettség szintje határozza meg a mágia **Erősséget**.
+A **Mágia tradíció** képzettség szintje határozza meg a mágia max **Erősséget**.
 
-A mágikus **Arkánum képzettséget** mérjük össze a varázslat **Komplexitásával**.
+A mágikus **Arkánum képzettséget** mérjük össze próbával a varázslat **Komplexitásával**.
 
 <br />
 
@@ -103,16 +101,18 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 ### Összhangok hatása Erősségre
 
 ```
-A.) [-3;+3] módosító
- VAGY
-B.) arányosító szorzó
+[-3;+3] módosító
+
+ ⭕VAGY⭕
+
+Arányosító szorzó
     [ x 0.5  ...  x2 ]
 ```
 
-**Pluszos**
+#### Pluszos
 - vulkán mellett tüzet varázsolni
 
-**Mínuszos**
+#### Mínuszos
 - tóvidéken tüzet varázsolni
 - Elátkozott vidéken gyógyítani
 
@@ -197,16 +197,17 @@ Forma
 Komplexitás: 12
 ```
 
-Ekkor ha bájitalt itatunk a kereskedővel a dobás:
+
+### Bájital itatásával próbálkozunk a kereskedőnél
 
 ```
-7 + k10 (Hátrány-1 dobással)
+12   vs  7 + k10 (Hátrány-1 dobással)
 ```
 
-Ha viszont csábos tánccal próbálkozunk:
+### Csábos tánccal próbálkozunk a kereskedőnél
 
 ```
-7 + k10 (Előny+1 dobással)
+12   vs   7 + k10 (Előny+1 dobással)
 ```
 
 <br />
@@ -214,15 +215,16 @@ Ha viszont csábos tánccal próbálkozunk:
 ---
 ## 8. Auraérintés, mágikus akaratok összemérése
 
-Ha másik személy a mágia célpontja, akkor Auraérintés kell, majd Aurapárbaj.
+Ha másik személy a mágia célpontja, akkor Auraérintés kell, majd Aurapárbaj jön.
 
 ```
 Varázsló Aura   vs   Célpont Aura
 
-k10 dobható opcionálisan
+k10 dobható opcionálisan magasabb
+  Aura elérésére
 ```
 
-Ha a támadóé az erősebb hat a célpontra a varázslat.
+Ha a varázslóé az erősebb Aura, akkor hat a célpontra a varázslat.
 
 ### Összhangok hatása támadó Aura dobására Aurapárbajnál
 

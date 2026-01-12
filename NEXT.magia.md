@@ -48,24 +48,6 @@ Előny-Hátrány skálán eltolás (k10)
 <br />
 
 ---
-## Erősség slot-ok összevonhatóak
-
-```
-Példa
-
-7: 1 db
-6: 2 db
-5: 3 db
-4: 4 db
-```
-
-Eset:
-- Ellőttem már a 7 E varázslatot. Ekkor `1 E`-vel gyengébből `2 db` pótol `1 db` felette levőt.
-- `2 db 6 E` varázslatért cserébe ellőhetek még egy `7E`-t
-- `3 db 5 E` varázslatért cserébe ellőhetek még egy `7E`-t
-- `4 db 4 E` varázslatért cserébe ellőhetek még egy `7E`-t
-
----
 ## Kész Bálint mágia modellnél
 
 Minden szekcióban belinkelni az egyes ADR-t, hogy abból melyik modell került felhasználásra.

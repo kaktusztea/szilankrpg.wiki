@@ -78,7 +78,6 @@
 
 - [STUDY: Mágia mechanika by Bálint](STUDY.magia.mechanika.full.balint)
 
-
 ---
 ## Pszí
 

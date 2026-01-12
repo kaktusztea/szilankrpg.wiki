@@ -1,5 +1,12 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
+## Erősség slot-ok összevonhatóak legyenek?
+
+[MODELL-A Erősség modell esetén](ADR.magia.erossege.es.kimerules#xyz)
+
+<br />
+
+---
 ## Kezdeményezés varázsláskor - Harcos vs Varázshasználó
 
 Ha a távolság a harcos és mágiatudó között

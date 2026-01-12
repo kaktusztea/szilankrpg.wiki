@@ -50,8 +50,28 @@ Példa: Vulgármágia: `7.szint`
 Ez alatt bármennyit.
 ```
 
+### Kérdés-1 ⭕ Gyengébb ellövése magasabb slotból lehessen?
 
 Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a magasabb (`6,7`) "pool"-ok kárára is.
+
+### Kérdés-2 ⭕ Erősség slot-ok összevonhatóak legyenek?
+
+```
+Példa
+
+7: 1 db
+6: 2 db
+5: 3 db
+4: 4 db
+```
+
+Eset:
+- Ellőttem már a 7 E varázslatot. Ekkor `1 E`-vel gyengébből `2 db` pótol `1 db` felette levőt.
+- `2 db 6 E` varázslatért cserébe ellőhetek még egy `7E`-t
+- `3 db 5 E` varázslatért cserébe ellőhetek még egy `7E`-t
+- `4 db 4 E` varázslatért cserébe ellőhetek még egy `7E`-t
+
+<br />
 
 ---
 ### 🔆Vállalás varázslásra
