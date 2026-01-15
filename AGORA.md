@@ -29,8 +29,8 @@ A másik ötlet a **Kötelékek**. Ez is része lehetne a mágikus harmóniának
 Ez videójátékban tök jól működhet, de asztali szerepjátékban csak a minmaxolásra lenne jó szerintem.\
 A személyiséget neked kell kijátszani, attól szerepjáték. A játékosok ugyanúgy felvennék a befolyásolós mágiától legjobban védő személyiségjegyeket, aztán ugyanúgy nem játszanák ki.
 
-Vannak amúgy már **Leíró Hátterek**, szerintem ennyi bőven elég.
-https://github.com/kaktusztea/szilankrpg/blob/master/md/022_leiro_hatterek.md
+Vannak amúgy már [Leíró Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/022_leiro_hatterek.md), szerintem annyi bőven elég.
+
 
 ### 🟡Márk
 De nincs olyan, hogy a "befolyásolós mágiától legjobban védő személyiségjegyek". Ami egy bizonyos féle befolyástól véd, az fogékonyabbá tesz egy másféle befolyásolásra. A "végösszeg" mindig 0 lenne.
