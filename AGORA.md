@@ -21,7 +21,7 @@ Ma találtam egy jó ötletadó dolgot. Személyiségjegyek mint fejleszthető �
 
 Úgy képzelem, hogy karakteralkotáskor csak egy kisebb mértékig lehet a személyiségjegyeket eltolni, a többit már a játék során kell megtenni. Nem Kp-ból, hanem szerepjátékból.
 
-Az ötletet a **Yakuza: Like a Dragon** adta. Ez már egy full RPG epizód. Itt ugyan csak egyirányú a skála, de ötletnek jó. Itt [egy táblázat a személyiségjegyekről](https://gamefaqs.gamespot.com/ps4/272324-yakuza-like-a-dragon/faqs/78735/personality-and-bonds):
+Az ötletet a **Yakuza: Like a Dragon** adta. Ez már egy full RPG epizód. Itt ugyan csak egyirányú a skála, de ötletnek jó. Itt [egy táblázat a személyiségjegyekről](https://gamefaqs.gamespot.com/ps4/272324-yakuza-like-a-dragon/faqs/78735/personality-and-bonds).
 
 A másik ötlet a **Kötelékek**. Ez is része lehetne a mágikus harmóniának.
 
