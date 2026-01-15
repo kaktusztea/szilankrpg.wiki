@@ -37,16 +37,15 @@ De nincs olyan, hogy a "befolyásolós mágiától legjobban védő személyisé
 
 ### 🟢Bálint
 Értem, de ezt tényleg nem számszerűsíteném.\
-Ha mondjuk éppen szerelembe esett a karakter, akkor nehezebben hat rá olyan mágia, ami mondjuk elcsábítaná. De ez szituáció, hangulat és egyedi helyzet függő kéne legyen, amiről a KM dönt, vagy amire felhívja a figyelmet a karakter. De ezt ne szabályozzuk le fix számokban. Már a Stáuszoknál kezdtem érezni, hogy "túl sok a szabály" - még akkor is, ha az tök jó ötlet volt tőled és jól is sikerült. Nem akarom kivenni, csak nem tetézném tovább újabbakkal.
+Ha mondjuk éppen szerelembe esett a karakter, akkor nehezebben hat rá olyan mágia, ami mondjuk elcsábítaná. De ez szituáció, hangulat és egyedi helyzet függő kéne legyen, amiről a KM dönt, vagy amire felhívja a figyelmet a karakter. De ezt ne szabályozzuk le fix számokban. Már a [Stáuszoknál](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) kezdtem érezni, hogy "túl sok a szabály" - még akkor is, ha az tök jó ötlet volt tőled és jól is sikerült. Nem akarom kivenni, csak nem tetézném tovább újabbakkal.
 
 Ne legyen erre szabály, mert újabb minmaxolható jellemző.\
 Iszonyú lehangoló, mikor fel van írva egy csomó személyiségjegy és közelítőleg se játssza ki valaki, de "véd XY" ellen. Ilyenkor kényszeríteni a játékost, meg felesleges, úgy se ér el vele semmit az ember. Pont ezekre a személyiségen alapuló, félig-meddig színészetbe hajló helyzetekre/jellemvonáskora nem hoznék be semmilyen szabályt.
 
 A metrikával mért személyiségjegyeket is túlzásnak érzem. Hogy játszol ki egy `+1`-es meggondolatlant és egy `+2`-es meggondolatlant? Túl sok szabály.
 
-Sőt, pont megfordítanám:\
-Tetves, a tolvajt konzekvensen úgy alakítja a játékosa, hogy mindig nagyon óvatos és megfontolt, kényszeresen ellenőriz minden eszközt, zárat, amivel foglalkozik.\
-A KM látja, hogy eddig így játszotta (!), ezért mikor egy boszorkány megpróbája a Felelőtlenség Átkával megfertőzni, a banya Hátrány-1-gyel dob az Aurapárbajnál.
+❗Sőt, pont megfordítanám:\
+Tetves, a tolvajt konzekvensen úgy alakítja a játékosa, hogy mindig nagyon óvatos és megfontolt, kényszeresen ellenőriz minden eszközt, zárat, amivel foglalkozik. A KM látja, hogy **eddig így játszotta** (!), ezért mikor egy boszorkány megpróbája a _Felelőtlenség Átkával_ megfertőzni, a banya `Hátrány-1`-gyel dob az **Aurapárbajnál**.
 
 <br />
 
