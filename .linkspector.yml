@@ -19,4 +19,5 @@ ignorePatterns:
   - pattern: 'https://www\.sbzsystems\.com/*'
   - pattern: 'https://www\.kalandozok\.hu/*'
   - pattern: 'https://libretranslate\.com/*'
+  - pattern: 'https://*.gamespot\.com/*'
 
