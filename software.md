@@ -25,7 +25,7 @@ Az alábbi projekteket tervezzük a Szilánk RPG-hez.
 
 ### Input
 
-[Full raw document in markdown](https://raw.githubusercontent.com/kaktusztea/szilankrpg/refs/heads/master/work/szilank.rpg.full.txt)
+[Full raw document in markdown](https://raw.githubusercontent.com/kaktusztea/szilankrpg/refs/heads/master/work/szilank.rpg.full.md)
 
 ### Modell
 
