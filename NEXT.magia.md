@@ -13,6 +13,8 @@ Work és Éles doksikban.
 ---
 ## ADR-be: Összhangok hatása Erősségre
 
+Ez természeti/mágikus körülmény.
+
 ### MODELL-A
 
 ```
@@ -31,6 +33,8 @@ Arányosító szorzó
 
 ---
 ## ADR-be: Összhangok hatása támadó Aura dobására Aurapárbajnál
+
+Ez a célpont Aurája által jellemzett körülmény.
 
 ```
 Előny-Hátrány skálán eltolás (k10)
