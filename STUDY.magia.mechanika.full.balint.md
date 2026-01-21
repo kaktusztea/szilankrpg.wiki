@@ -206,13 +206,15 @@ Komplexitás: 12
 ### Bájital itatásával próbálkozunk a kereskedőnél
 
 ```
-12   vs  7 + k10 (Hátrány-1 dobással)
+12   vs  7 + k10
+Hátrány-1 dobással (Bájitalok Forma)
 ```
 
 ### Csábos tánccal próbálkozunk a kereskedőnél
 
 ```
-12   vs   7 + k10 (Előny+1 dobással)
+12   vs   7 + k10
+Előny+1 dobással (Szexuálmágia Forma)
 ```
 
 <br />
