@@ -21,10 +21,10 @@ A meglevő mágiarendszerek és a Szilánk kívánt jellege a "Lasers and Feelin
 
 - Magus: ⭕ Laser, ⭕ Feeling
 - Codex: ⭕ Laser, ⭕ Feeling
-- Szilánk legyen: ⭕ Laser, ⭕ Feeling
+- Szilánk legyen: **5** Laser, **5** Feeling
 
 ### 🟣Freevo szerint
 
 - Magus: ⭕ Laser, ⭕ Feeling
 - Codex: ⭕ Laser, ⭕ Feeling
-- Szilánk legyen: ⭕ Laser, ⭕ Feeling
+- Szilánk legyen: **5** Laser, **5** Feeling
