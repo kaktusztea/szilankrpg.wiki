@@ -91,7 +91,7 @@ Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további
 
 ⭕ [Kérdéses pontok](ADR.magia.erossege.es.kimerules#k%C3%A9rd%C3%A9s-2--er%C5%91ss%C3%A9g-slot-ok-%C3%B6sszevonhat%C3%B3ak-legyenek)
 
-### 🔆Összeszett próba varázslás Erősségnél
+### 🔆Összetett próba varázslás Erősségnél
 
 Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 
