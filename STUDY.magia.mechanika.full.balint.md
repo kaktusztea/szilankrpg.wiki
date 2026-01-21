@@ -176,8 +176,10 @@ Forma fortély foka
 Magas Erősség  (E=12)
   Sok anyag
 
-Magas Komplexitás (K=18) → erre próba
+Magas Komplexitás (K=18)
   Nagyon más a felépítésük
+  → Képzettségpróba Nehézség: 18
+  → Arkánum: Természetes anyagok mágiája
 ```
 
 <br />
