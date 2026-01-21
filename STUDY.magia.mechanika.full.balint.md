@@ -58,10 +58,11 @@ Max varázslat Erősség
 ### Varázslat szükséges Erőssége
 
 ```
-- vagy te számolod ki / mondod meg
+- vagy az adott varázslat leírásában szerepel
+- vagy te számolod ki / mondod meg mekkorát
+  akarsz (ha skálázható mint pl. egy tűznyíl)
 - vagy a KM mond egy 1-15 közötti értéket
-  a leírt kívánt hatás alapján,
-  amit leírsz neki
+  a leírt kívánt hatás alapján, amit leírsz neki
 ```
 
 ### Keret, Kimerülés
