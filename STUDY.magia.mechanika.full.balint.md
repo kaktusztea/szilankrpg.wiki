@@ -159,7 +159,7 @@ Forma fortély foka
 +0: 2.fok
 +1: 3.fok
 
-+1: minden további Arkánum (db)
+-1: minden további Arkánum (db)
     (Magasmágia esetén minél több az
      arkánum db, annál veszélyesebb -
      intelligens démonná válik)
