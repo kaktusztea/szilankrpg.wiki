@@ -13,7 +13,7 @@ Work és Éles doksikban.
 ---
 ## ADR-be: Összhangok hatása Erősségre
 
-Ez természeti/mágikus körülmény.
+Természeti/mágikus körülmény hatása okoz ilyet.
 
 ### MODELL-A
 
