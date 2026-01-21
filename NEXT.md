@@ -2,25 +2,6 @@
 
 <br />
 
-## Előny-Hátrány
-
-```
-Min: Hátrány-2
-Max: Előny+2
-```
-
-Leírni, hogy ez egy 5 fokú skálát ad a kezünkbe mindenhol.
-
-<br />
-
----
-## Státuszok összevonása
-
-Aminek ugyanaz a hatása. Nem biztos, hogy kell.
-
-<br />
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)

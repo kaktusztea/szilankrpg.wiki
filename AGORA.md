@@ -14,6 +14,47 @@ Esetleg legyen inkább hogy `-2 VÉ` a csökkenésre? Ez lehet, hogy veszélyes,
 <br />
 
 ---
+## Státuszok összevonása, csoportosítása ha szükséges ??
+
+[Javasolt megoldás](https://notebooklm.google.com/notebook/acdc2d2e-2e26-4788-847c-bcb74251667e)
+
+Fő kategóriákra bontás:
+
+`1.` Cselekvőképtelenség (Teljes blokkolás)
+  - Bénultság (2) Paralízis
+  - Eszmélet (3) Ájulás
+  - Zavar (3) Sokk
+  - Félelem (3) Bénító félelem
+
+`2.` Kiszolgáltatottság (Védelmi és Mozgási hátrány)
+
+- Földön fekve
+- Helyhez kötve
+- Fizikai (3) Elcsigázottság
+- Beszorított helyzet (2)
+
+`3.` Általános gyengülés (Dobási Hátrányok)
+
+- Eszmélet (1) Bódultság
+- Eszmélet (2) Kábultság
+- Zavar (1) Kizökkent
+- Sérült (1) S3
+
+`4.` Érzékszervi és Kommunikációs korlátozás
+
+- Érzékvesztés (1-3)
+- Beszéd - zavart
+- Beszéd - némult
+
+`5.` Morális és Mentális állapotok
+
+- Félelem (1) Szorongás
+- Indulat (3) Őrjöngés
+- Trauma (1-2)
+
+<br />
+
+---
 ## Fejleszthető személyiségjegy értékek
 
 ### 🟡Márk

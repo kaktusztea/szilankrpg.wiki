@@ -277,4 +277,4 @@ Fénymágia   - Mozgó Illúzió (4. szint)
   → Erősség: 4 (biztos tudásból megvan)
 ```
 
-<br />
+---
