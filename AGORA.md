@@ -3,17 +3,6 @@
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
 ---
-## [Teljes védekezés taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#teljes-v%C3%A9dekez%C3%A9s-taktika)
-
-Jelenleg: "Ellenfeled csak (`1 + k20T`) értékkel csökkenthet rajtad `VÉ`-t"
-
-És ha pl. egy nagyméretű lénynek alapból `5+K20T` csökkentése lenne...? Akkor ez drasztikus csökkenés.
-
-Esetleg legyen inkább hogy `-2 VÉ` a csökkenésre? Ez lehet, hogy veszélyes, a Harcos elménél sem ezt használjuk direkt.
-
-<br />
-
----
 ## Státuszok összevonása, csoportosítása ha szükséges ??
 
 [Javasolt megoldás](https://notebooklm.google.com/notebook/acdc2d2e-2e26-4788-847c-bcb74251667e)
@@ -87,6 +76,8 @@ A metrikával mért személyiségjegyeket is túlzásnak érzem. Hogy játszol k
 
 ❗Sőt, pont megfordítanám:\
 Tetves, a tolvajt konzekvensen úgy alakítja a játékosa, hogy mindig nagyon óvatos és megfontolt, kényszeresen ellenőriz minden eszközt, zárat, amivel foglalkozik. A KM látja, hogy **eddig így játszotta** (!), ezért mikor egy boszorkány megpróbája a _Felelőtlenség Átkával_ megfertőzni, a banya `Hátrány-1`-gyel dob az **Aurapárbajnál**.
+
+Aki nem játssza ki a karakter személyiségét, az megmarad a nincs-előny, de nincs-hátrány helyzetben. Ez nem büntet, de nem is jutalmaz.
 
 <br />
 
