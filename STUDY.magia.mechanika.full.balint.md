@@ -6,7 +6,7 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 
 A **Mágia tradíció** képzettség szintje határozza meg a mágia max **Erősséget**.
 
-A mágikus **Arkánum képzettséget** mérjük össze próbával a varázslat **Komplexitásával**.
+A mágikus **Arkánum képzettséget** mérjük össze a varázslat **Komplexitásával** képzettségpróba formájában.
 
 <br />
 
