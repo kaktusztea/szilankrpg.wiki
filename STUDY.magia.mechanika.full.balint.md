@@ -70,12 +70,18 @@ Max varázslat Erősség
 Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el.
 
 ```
-Max E:   1 db
-Max E-1: 2 db
-Max E-2: 3 db
-Max E-3: 4 db
-Ez alatt bármennyit.
+Max E   / E-1: 1 db
+Max E-2 / E-3: 2 db
+Max E-4-től lefele bármennyit
 ```
+
+```
+Max E:   1 db
+Max E-2: 2 db
+Max E-4 és alatta: bármennyit
+```
+
+
 
 Példa: Vulgármágia Tradíció: `7.szint`
 

@@ -4,6 +4,61 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
+## Mágia slotok (ADR kell)
+
+### MODELL-B1 (Márk)
+```
+Max E   / E-1: 1 db
+Max E-2 / E-3: 2 db
+Max E-4-től lefele bármennyit
+```
+
+### MODELL-B2 (Márk + Bálint egyszerűsítése)
+
+Így egyszerűsítettem Márk modelljét - hiszen hülye lenne bárki nem a lehetséges max E-vel varázsolni.
+
+```
+Max E:   1 db
+Max E-2: 2 db
+Max E-4 és alatta: bármennyit
+```
+
+### MODELL-C (Bálint, egyszerűbb, egyenletesebb eloszlású)
+
+```
+Max E:   1 db
+Max E-1: 1 db
+Max E-2: 1 db
+Max E-3 és alatta: bármennyit
+```
+
+---
+## Aurafejlesztés képzettség átdolgozva
+
+Csak kis mértékű **bónuszt** ad az Aura értékére.
+
+
+```
+Aura == TSz + Önuralom   ???
+```
+
+| **Aura+k10 ↓**        | **AURA bónusz** |
+| --------------------- | --------------- |
+| **Af Próba Nehézség** |                 |
+| 3 →                   | 0               |
+| 6 →                   | 0               |
+| 9 →                   | 1               |
+| 12 →                  | 3               |
+| 15 →                  | 5               |
+| 18 →                  | 7               |
+| 21 →                  | 9               |
+| 24 →                  | 11              |
+| 27 →                  | 13              |
+| 30 →                  | 15              |
+
+<br />
+
+---
 ## Aurapárbaj fogalmának bevezetése
 
 Work és Éles doksikban.
