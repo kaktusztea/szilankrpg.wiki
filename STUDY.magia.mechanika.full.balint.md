@@ -145,7 +145,7 @@ Széthullik a mágia. Minél nagyobb rontás, annál nagyobb a baj.
 k10 dobás Előny-Hátrány skáláján eltolás
     Intervallum: [-2;+2]
 
--1: Spontán mágia (Harci)
+-1: Spontán mágia
     Nem létezik a formula, rögtönzés.
 +0: Formulából varázsolt. Ez az alap módszer.
 +1: Varázskönyvből/tekercsből felolvasott
