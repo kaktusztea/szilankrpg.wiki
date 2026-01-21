@@ -36,5 +36,3 @@ Google Gemini 2.5 Pro
 ```
 Translate this entire Hungarian Markdown file to natural English, preserving all Markdown formatting, headings, lists, code blocks, and links. Output: a downloadable markdown file. Don't put the output text to the output console.
 ```
-
----
