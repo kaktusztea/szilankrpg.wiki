@@ -99,7 +99,7 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 
 ### Összhangok hatása Erősségre
 
-[Lásd itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre)
+[Lásd itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre-vita)
 
 - Pluszos: vulkán mellett tüzet varázsolni
 - Mínuszos: tóvidéken tüzet varázsolni, Elátkozott vidéken gyógyítani
@@ -207,7 +207,7 @@ Előny+1 dobással (Szexuálmágia Forma)
 ---
 ## 8. Aurakiterjsztés varázsló részéről
 
-[bővebben itt](ADR.aura#aurakiterjesztés-varázsló-részéről)
+[bővebben itt](ADR.aura.kiterjesztes)
 
 Az Auraérintéshez a varázsló kiterjeszti az Auráját és úgy éri el a célpontot.
 Kiterjesztheti
