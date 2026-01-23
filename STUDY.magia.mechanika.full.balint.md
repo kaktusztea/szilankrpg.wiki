@@ -99,7 +99,7 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 
 ### Összhangok hatása Erősségre
 
-[Lásd itt](STUDY.magikus.komponensek.osszhangok#)
+[Lásd itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre)
 
 - Pluszos: vulkán mellett tüzet varázsolni
 - Mínuszos: tóvidéken tüzet varázsolni, Elátkozott vidéken gyógyítani
