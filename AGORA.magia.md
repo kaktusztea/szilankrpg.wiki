@@ -18,28 +18,28 @@
 ---
 ## [Tápolható Aura érték](ADR.aura.kiszamitasa#plusz-1-sikeres-aurafejleszt%C3%A9s-dob%C3%A1s-b%C3%B3nusza) ⭕VITA⭕
 
-Átnézni, hogy mik adhassanak bónuszokat.
+Átnézni, hogy mik adhassanak bónuszokat. Most 7 féle dolog.
 
 <br />
 
 ---
-## [Mágia slot regeneráció](ADR.magia.erosseg.tulvallalasos.kimerules.modell) ⭕VITA -- anchor
+## [Mágia slot regeneráció](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita) ⭕VITA
 
 Melyik legyen?
 
 <br />
 
 ---
-## [Mágia keret](ADR.magia.erossege) ⭕VITA  -- anchor
+## [Mágia keret](ADR.magia.erossege#%EF%B8%8F-modell-a1--fentr%C5%91l-cs%C3%B6kken%C5%91-er%C5%91ss%C3%A9g-pool-1) ⭕VITA
 
 Jó ez a keret modell?
 
 <br />
 
 ---
-## ## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA  -- anchor
+## ## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA
 
-[bővebben itt](STUDY.magikus.komponensek.osszhangok)
+[bővebben itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre-vita)
 
 <br />
 

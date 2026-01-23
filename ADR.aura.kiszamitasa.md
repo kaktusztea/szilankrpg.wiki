@@ -44,7 +44,7 @@ Aura alapértéke
 |                 `30`                 |      `+15`      |
 
 - Siker esetén ad bónuszt.
-- Rontás esetén: 
+- Rontás esetén:
   - levonás Aurára: -2, ami azonnal, az adott támadás/védekezésnél már rögtön érvényesül.
   - De lehet, hogy még így is sikerül. Nem auto kudarc.
   - Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)

@@ -11,7 +11,6 @@ A Mágiaellenállásnak külön oldal kell??
 
 <br />
 
-
 ---
 ## Aurafejlesztés képzettség átdolgozva
 
