@@ -243,6 +243,6 @@ Ha másik személy a mágia célpontja, akkor Auraérintés kell a varázslat be
 Varázsló Aura   vs   Célpont Aura
 ```
 
-[Tápolható az érték](ADR.aura.kiszamitasa) ⭕anchor link⭕
+[Tápolható az érték](ADR.aura.kiszamitasa#plusz-1-sikeres-aurafejleszt%C3%A9s-dob%C3%A1s-b%C3%B3nusza) ⭕VITA⭕
 
 Ha a varázslóé az erősebb Aura, akkor hat a célpontra a varázslat.

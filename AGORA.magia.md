@@ -13,6 +13,36 @@
 
 [link](STUDY.magia.aura.kepessegei#elemi-m%C3%A1gia-ellen-v%C3%A9djen-az-aura)
 
+<br />
+
+---
+## [Tápolható Aura érték](ADR.aura.kiszamitasa#plusz-1-sikeres-aurafejleszt%C3%A9s-dob%C3%A1s-b%C3%B3nusza) ⭕VITA⭕
+
+Átnézni, hogy mik adhassanak bónuszokat.
+
+<br />
+
+---
+## [Mágia slot regeneráció](ADR.magia.erosseg.tulvallalasos.kimerules.modell) ⭕VITA -- anchor
+
+Melyik legyen?
+
+<br />
+
+---
+## [Mágia keret](ADR.magia.erossege) ⭕VITA  -- anchor
+
+Jó ez a keret modell?
+
+<br />
+
+---
+## ## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA  -- anchor
+
+[bővebben itt](STUDY.magikus.komponensek.osszhangok)
+
+<br />
+
 ---
 ## Kezdeményezés varázsláskor - Harcos vs Varázshasználó
 
@@ -22,5 +52,3 @@ Ha a távolság a harcos és mágiatudó között
   - `Hátrány-1` KÉ dobásra harcosnak  VAGY
   - Roham és max `1` db támadás (??)
 - Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
-
----
