@@ -8,3 +8,14 @@ WHERE length(file.inlinks) = 0 AND length(file.outlinks) = 0
 
 ```
 
+
+---
+## Wiki oldalon ".md" vég a lokális file-oknál
+
+```
+git grep -E "ADR.*.md"
+```
+
+Ezeket ki kell szedni, mert törött linket okozhat.
+
+---

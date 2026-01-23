@@ -21,11 +21,11 @@
 ## ⚜️`MODELL-A`: Fix érték, lehet tápolni
 
 ```
-Aura alapértéke 
+Aura alapértéke
+  TSz + Önuralom
 
-TSz + Önuralom
-
-⭕ Van vagy nincs plusz kockadobás??⭕
++ kockadobás legyen?⭕
++ Plusz extrák (lásd lenn)
 ```
 
 ### Plusz-1: Sikeres Aurafejlesztés dobás bónusza
@@ -43,13 +43,28 @@ TSz + Önuralom
 |                 `27`                 |      `+13`      |
 |                 `30`                 |      `+15`      |
 
-### Plusz-2: Amulett, varázstárgy, ereklye
+- Siker esetén ad bónuszt.
+- Rontás esetén: 
+  - levonás Aurára: -2, ami azonnal, az adott támadás/védekezésnél már rögtön érvényesül.
+  - De lehet, hogy még így is sikerül. Nem auto kudarc.
+  - Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)
+    - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aurából
+
+### Plusz-2: Forma (Módszer) 3. foka
+
+Adjon a Forma `3.foka` extra `+2` Aurát ad az adott varázslatra ??? ⭕
+
+Ad már más bónuszt is! ⭕
+
+### Plusz-3: Amulett, varázstárgy, ereklye
 
 - átlagos amulett max 10% extrát adnak
 - de vannak epikus erejű varázstárgyak, mágikus ereklyék
 - ne feledjük, hogy Aurát kell megkötni bennük
 
-### Plusz-3: Szituáció, összhang
+⚡Példa: csak idős nők bájolása ellen véd :)
+
+### Plusz-4: Szituáció, összhang
 
 Ez a célpont Aurája által jellemzett körülmény. ⭕CSAK HA VAN KOCKADOBÁS!!!⭕
 
@@ -67,15 +82,17 @@ Előny-Hátrány skálán eltolás (k10)
 ```
 
 
-### Plusz-4: Fortély (szituáció-függő)
+### Plusz-5: Fortély (szituáció-függő)
 
+Példa??
 
-. Pl. csak idős nők bájolása ellen véd :)
+### Plusz-6: Litániák, versek
 
+Mormolásuk védhet.
 
-+ litániák, versek mormolása védhet
-+ képzettségek másodlagos hatásai adnak. Pl. Hajózás: nyílt vízen védhet.
+### Plusz-7: képzettségek másodlagos hatásai
 
+Pl. Hajózás: nyílt vízen védhet.
 
 <br />
 

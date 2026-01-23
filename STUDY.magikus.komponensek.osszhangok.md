@@ -27,7 +27,7 @@ Arányosító szorzó
 <br />
 
 ---
-## Kérdések
+## Kérdések ## ⭕
 
 - Biztos tudásnak is legyenek szintjei
   - anyagi komponenesek használatával már nem kell dobni

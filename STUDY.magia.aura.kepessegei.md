@@ -55,6 +55,7 @@ Vagy Fortély legyen az Aurafejlesztés képzettséghez?
 
 Épületek Aurája! Legyen.
 
+<br />
 
 ---
 ## Fizikai hatás távoli létrehozása ⭕Ezt inkább a varázsláshoz⭕
@@ -63,9 +64,13 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 
 **Megoldás**: minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
 
+<br />
 
 ---
 ### Mágikus tárgyak készítése ⭕Ezt inkább a varázsláshoz⭕
+
 - Auramegkötés: bele kell kötnöm az Aurámból
 - Max. az Aurafejlesztés szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
 - szimpatikus viszonyba kerülsz velük
+
+---

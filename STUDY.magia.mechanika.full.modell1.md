@@ -205,21 +205,7 @@ Előny+1 dobással (Szexuálmágia Forma)
 <br />
 
 ---
-## 8.a. Auraérintés, mágikus akaratok összemérése (aurapárbaj)
-
-Ha másik személy a mágia célpontja, akkor Auraérintés kell a varázslat bejuttatásához, majd Aurapárbaj, ami eldönti, kinek a mágikus akarata érvényesül.
-
-```
-Varázsló Aura   vs   Célpont Aura
-```
-
-[Tápolható az érték](ADR.aura.kiszamitasa) ⭕anchor link⭕
-
-Ha a varázslóé az erősebb Aura, akkor hat a célpontra a varázslat.
-
----
-
-## 8.b Aurakiterjsztés varázsló részéről
+## 8. Aurakiterjsztés varázsló részéről
 
 [bővebben itt](ADR.aura#aurakiterjesztés-varázsló-részéről)
 
@@ -247,3 +233,16 @@ Csatatér
   szellemkéz: -9
   zóna: -15
 ```
+
+---
+## 9. Auraérintés, mágikus akaratok összemérése (aurapárbaj)
+
+Ha másik személy a mágia célpontja, akkor Auraérintés kell a varázslat bejuttatásához, majd Aurapárbaj, ami eldönti, kinek a mágikus akarata érvényesül.
+
+```
+Varázsló Aura   vs   Célpont Aura
+```
+
+[Tápolható az érték](ADR.aura.kiszamitasa) ⭕anchor link⭕
+
+Ha a varázslóé az erősebb Aura, akkor hat a célpontra a varázslat.
