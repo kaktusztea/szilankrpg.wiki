@@ -3,6 +3,7 @@
 Nagy része megvan az éles anyagban:
 ### → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
 
+<br />
 
 ---
 ## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA
@@ -22,6 +23,8 @@ Arányosító szorzó
 #### Mínuszos
 - tóvidéken tüzet varázsolni
 - Elátkozott vidéken gyógyítani
+
+<br />
 
 ---
 ## Kérdések

@@ -30,7 +30,7 @@ Választás után: ✅ ❌
 Max varázslat Erősség == Mágia Tradíció képzettség
 ```
 
-### Mágia keret
+### Mágia keret ⭕VITA
 
 Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik).
 

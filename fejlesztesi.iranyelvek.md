@@ -23,7 +23,7 @@ Játékosok kreativitásának kiemelt mértékű jutalmazása - a szituációk e
 - misztikus elemekben a nagyon erős hangulati és szituáció-függés, kiszámíthatatlanság. A mágia NEM alternatív fizika. Ugyanaz a varázslat máshogy viselkedhet, vagy könnyebb/nehezebb a körülmények/együttállások/alkalmazó személyétől/hatalmától függően.
 - mágiában kisebb/nagyobb mellékhatások, különösen nagy hatalmú varázslatok esetében
 - papi mágiában igencsak számít az adott isten aktuális "befolyása" a világon, a papok hatalom tekintetében nem tekinthetőek egyenlőnek
-- egyes varázslatok fizikailag is kimerítőek lehetnek ([ADR: mágia kimerülés modell](ADR.magia.kimerules.modell.md))
+- egyes varázslatok fizikailag is kimerítőek lehetnek ([ADR: Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell.md))
 
 
 ---

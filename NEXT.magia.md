@@ -4,57 +4,24 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
-## Mágia slotok (ADR kell)
+---
+## [Aura ADR](ADR.aura) rendbetétele
 
-### MODELL-B1 (Márk)
-```
-Max E   / E-1: 1 db
-Max E-2 / E-3: 2 db
-Max E-4-től lefele bármennyit
-```
+A Mágiaellenállásnak külön oldal kell??
 
-### MODELL-B2 (Márk + Bálint egyszerűsítése)
+<br />
 
-Így egyszerűsítettem Márk modelljét - hiszen hülye lenne bárki nem a lehetséges max E-vel varázsolni.
-
-```
-Max E:   1 db
-Max E-2: 2 db
-Max E-4 és alatta: bármennyit
-```
-
-### MODELL-C (Bálint, egyszerűbb, egyenletesebb eloszlású)
-
-```
-Max E:   1 db
-Max E-1: 1 db
-Max E-2: 1 db
-Max E-3 és alatta: bármennyit
-```
 
 ---
 ## Aurafejlesztés képzettség átdolgozva
 
-Csak kis mértékű **bónuszt** ad az Aura értékére.
-
-
-```
-Aura == TSz + Önuralom   ???
-```
-
-| **Aura+k10 ↓**        | **AURA bónusz** |
-| --------------------- | --------------- |
-| **Af Próba Nehézség** |                 |
-| 3 →                   | 0               |
-| 6 →                   | 0               |
-| 9 →                   | 1               |
-| 12 →                  | 3               |
-| 15 →                  | 5               |
-| 18 →                  | 7               |
-| 21 →                  | 9               |
-| 24 →                  | 11              |
-| 27 →                  | 13              |
-| 30 →                  | 15              |
+- Csak kis mértékű **bónuszt** ad az Aura értékére. [Lásd itt](ADR.aura.kiszamitasa)
+- Karakteralkotót hozzáigazítani
+- doksit (094 oldal) áthozni (vissza) élesből WORK állapotba
+  - aktualizálni az új modell után
+  - átfogalmazások befejezése
+- Aura kiterjesztése: lejön az Aura értékéből. Már nem matek modell határozza meg, hanem helyszín jellege (nagyága) fixen
+- Aura "leengedése". Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.
 
 <br />
 
@@ -62,47 +29,6 @@ Aura == TSz + Önuralom   ???
 ## Aurapárbaj fogalmának bevezetése
 
 Work és Éles doksikban.
-
-<br />
-
----
-## ADR-be: Összhangok hatása Erősségre
-
-Természeti/mágikus körülmény hatása okoz ilyet.
-
-### MODELL-A
-
-```
-[-3;+3] módosító
-
-```
-
-### MODELL-B
-```
-Arányosító szorzó
- 
-[ x 0.5  ...  x2 ]
-```
-
-<br />
-
----
-## ADR-be: Összhangok hatása támadó Aura dobására Aurapárbajnál
-
-Ez a célpont Aurája által jellemzett körülmény.
-
-```
-Előny-Hátrány skálán eltolás (k10)
-
--2: ⭕
-
--1: Friss szerelmes érzelmét elorozni
-
-+1: frissen összetört szívű fiatal
-    ficsúrt asztrálmágiával elbájolni
-
-+2: ⭕
-```
 
 <br />
 
@@ -174,18 +100,6 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 
 <br />
 
----
-## Aura
-
-- 094 oldal:
-  - átfogalmazások befejezése
-  - Aurafejlesztés próba: más nevet neki? Ez legyen az Aura próba esetleg??
-- Karakteralkotó: Biztos Aura: feltételes formázás a táblázatban rá egy kerettel, vagy háttér színnel. Így nem kell külön cella rá
-- Aura kiterjesztése: lejön az Aura értékéből
-- Aura levonás: annyi levonas rontas esetén, amennyi a kockáztatás volt . a tavolsag a biztos auratol
-- Aura "leengedése". Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.
-
-<br />
 
 ---
 ## [ADR: varázslás Formák](STUDY.varazslas.formak)

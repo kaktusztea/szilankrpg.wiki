@@ -1,12 +1,20 @@
 ## Aura
 
-→ [Aura, Mágia Akarata, Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
+→ [ADR: Aura](ADR.aura) főoldal
+
+→ [Éles anyag: Aura, Mágia Akarata, Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
 <br />
 
+---
 ## Elemi mágia ellen védjen az Aura?
 
-Ha igen, akkor az nerfeli a direkt harci mágiát. Elemio lövedék ellen?
+Ezek ellen véd alapból:
+- Asztrál
+- Mentál
+- Fizikai változtatás
+
+Ha Elemi mágia ellen is, akkor az nerfeli a direkt harci mágiát. Elemi lövedék ellen?
 
 <br />
 

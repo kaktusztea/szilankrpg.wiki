@@ -14,4 +14,9 @@ Részét képezi a mágiatörténet, mágialegendák, kultúra.
 - Sum Arkánum Szint?? Nem biztos, hogy jó.
 
 ---
+## Tradícióknak eltérő erőforrás menedzsment
+
+Tehát pl. a slotos Erősség rendszer ne legyen általános. Legyenek eltérések benne tradícióként.
+
+----
 

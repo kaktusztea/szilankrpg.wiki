@@ -1,7 +1,40 @@
 # Tervezésnapló: Varázslók hatótávja, aurakiterjesztés
 **2026-01-05**
 
-## ⚜️MODELL-A: fix hatótáv, nincs csökkenés
+→ [ADR: Aura](ADR.aura) főoldal
+
+## ⚜️MODELL-A: Lépték szerinti csökkenés
+
+Az Auraérintéshez a varázsló kiterjeszti az Auráját és úgy éri el a célpontot.
+
+Kiterjesztheti
+- szellemkézzel
+- zónában
+
+Ekkor az aktuális Aurája gyengül. Ennek léptékeit itt találhatjuk:
+
+```
+Érintés / szemkontaktus
+  szellemkéz: 0
+  zóna: 0
+Szoba
+  szellemkéz: 0
+  zóna: -3
+Terem
+  szellemkéz: -3
+  zóna: -6
+Mező
+  szellemkéz: -6
+  zóna: -9
+Csatatér
+  szellemkéz: -9
+  zóna: -15
+```
+
+<br />
+
+---
+## ⚜️MODELL-B: fix hatótáv, nincs csökkenés
 
 `Aurafejlesztés képzettség x3 méter`
 
@@ -10,7 +43,10 @@
 - ezen belül nincs Mágia Akarata csökkenés (kinyúlsz az Aurával, de nem csökken az értéke)
 - Misztikus fortély: messzebbre tudsz kinyúlni (szorzót növelje, vagy adjon fixen +métert??)
 
-### ⚜️MODELL-B: kiterjesztéssel csökken
+<br />
+
+---
+### ⚜️MODELL-C: kiterjesztéssel csökken
 
 - Nincs limit
 - Szellemkéz kiterjesztéssel: `1/m` Aura csökkenés

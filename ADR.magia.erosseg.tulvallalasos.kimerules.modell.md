@@ -1,4 +1,4 @@
-# Mágia - kimerülés modell
+# Mágia Erősség túlvállalásos kimerülés modell
 
 Ha túlvállalod magadat, annak fizikai hatásai is lehetnek.
 

@@ -1,4 +1,4 @@
-# Bálint fullos mágia mechanika modellje
+# Fullos mágia mechanika modell - MODELL-1
 
 Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő sok modell-darabból 1-1 (legjobbat) kiválasztva és azokból összeállítva.
 
@@ -205,34 +205,45 @@ Előny+1 dobással (Szexuálmágia Forma)
 <br />
 
 ---
-## 8. Auraérintés, mágikus akaratok összemérése
+## 8.a. Auraérintés, mágikus akaratok összemérése (aurapárbaj)
 
-Ha másik személy a mágia célpontja, akkor Auraérintés kell, majd Aurapárbaj jön.
+Ha másik személy a mágia célpontja, akkor Auraérintés kell a varázslat bejuttatásához, majd Aurapárbaj, ami eldönti, kinek a mágikus akarata érvényesül.
 
 ```
 Varázsló Aura   vs   Célpont Aura
-
-k10 dobható opcionálisan magasabb
-  Aura elérésére
 ```
+
+[Tápolható az érték](ADR.aura.kiszamitasa) ⭕anchor link⭕
 
 Ha a varázslóé az erősebb Aura, akkor hat a célpontra a varázslat.
 
-### Összhangok hatása támadó Aura dobására Aurapárbajnál
-
-```
-Előny-Hátrány skálán eltolás (k10)
-
--2: ⭕
-
--1: Friss szerelmes érzelmét elorozni
-    (nehezebb)
-
-+1: frissen összetört szívű fiatal
-    ficsúrt asztrálmágiával elbájolni
-    (könnyebb)
-
-+2: ⭕
-```
-
 ---
+
+## 8.b Aurakiterjsztés varázsló részéről
+
+[bővebben itt](ADR.aura#aurakiterjesztés-varázsló-részéről)
+
+Az Auraérintéshez a varázsló kiterjeszti az Auráját és úgy éri el a célpontot.
+Kiterjesztheti
+- szellemkézzel
+- zónában
+
+Ekkor az aktuális Aurája gyengül. Ennek léptékeit itt találhatjuk:
+
+```
+Érintés / szemkontaktus
+  szellemkéz: 0
+  zóna: 0
+Szoba
+  szellemkéz: 0
+  zóna: -3
+Terem
+  szellemkéz: -3
+  zóna: -6
+Mező
+  szellemkéz: -6
+  zóna: -9
+Csatatér
+  szellemkéz: -9
+  zóna: -15
+```

@@ -59,25 +59,28 @@
 
 ## Mágia mechanika elemek
 
-**Karakteralkotás**
+### 1. **Karakteralkotás**
 - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
 - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
 - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 
-**[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
-- [ADR: Aura kiterjesztés](ADR.aura.kiterjesztes)
+### 2. **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
+- [ADR: Aura főoldal](ADR.aura)
+  - [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei) (egyedi kérdések, problémák)
+  - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
+  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.kiszamitasa)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
-- [ADR: Mágia Erőssége](ADR.magia.erossege.md)
-- [ADR: Mágia - kimerülés modell](ADR.magia.kimerules.modell.md)
+- [ADR: Mágia Erőssége](ADR.magia.erossege)
+- [ADR: Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
 - [ADR: Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
 - [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 - [ADR: Mágia sebzése](ADR.magia.sebzese)
 
-[STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+### 3. [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
-## Egyesített, full mágia mechanika modellek
+### 4. Egyesített, full mágia mechanika modellek
 
-- [STUDY: Mágia mechanika by Bálint](STUDY.magia.mechanika.full.balint)
+- [STUDY: FULL Mágia mechanika MODELL-1](STUDY.magia.mechanika.full.modell1)
 
 ---
 ## Pszí
@@ -147,12 +150,15 @@
 
 ### Misztikus nyitott ADR
 
+- [ADR: Aura főoldal](ADR.aura)
+  - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
+  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.kiszamitasa)
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-- [Mágikus Erőssége](ADR.magia.erossege.md)
-- [ADR: Mágia - kimerülés modell](ADR.magia.kimerules.modell.md)
+- [Mágikus Erőssége](ADR.magia.erossege)
+- [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
 - [Formulák komplexitása](ADR.formulak.komplexitasa)
 - [Varázslás Formák](STUDY.varazslas.formak)
 - [Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
