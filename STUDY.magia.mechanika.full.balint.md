@@ -65,37 +65,27 @@ Max varázslat Erősség
   a leírt kívánt hatás alapján, amit leírsz neki
 ```
 
-### Keret, Kimerülés
+### Mágia keret
 
-Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el.
-
-```
-Max E   / E-1: 1 db
-Max E-2 / E-3: 2 db
-Max E-4-től lefele bármennyit
-```
+Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik).
 
 ```
 Max E:   1 db
-Max E-2: 2 db
-Max E-4 és alatta: bármennyit
+Max E-1: 1 db
+Max E-2: 1 db
+1 - (Max E-3): bármennyit
 ```
-
-
 
 Példa: Vulgármágia Tradíció: `7.szint`
 
 ```
-7 E: 1 db
-6 E: 2 db
-5 E: 3 db
-4 E: 4 db
-Ez alatt bármennyit.
+7 E:   1 db
+6 E:   1 db
+5 E:   1 db
+1-4 E: bármennyit
 ```
 
-Ha mondjuk ellőttél már `3`db `5`-ös Erősségűt, akkor ellőhetsz további `5`-ösöket is, - ha épp úgy akarod - a magasabb (`6,7`) "pool"-ok kárára is.
-
-⭕ [Kérdéses pontok](ADR.magia.erossege.es.kimerules#k%C3%A9rd%C3%A9s-2--er%C5%91ss%C3%A9g-slot-ok-%C3%B6sszevonhat%C3%B3ak-legyenek)
+Magasabb E varázslat slotot is felhasználhatsz alacsonyabb E céljára - ha valamiért ezt akarnád. Például már ellőtted 6E varázslatodat, akkor még meglevő 7E slotodat felhasználhatod 6E formájában is.
 
 ### 🔆Összetett próba varázslás Erősségnél
 
@@ -103,27 +93,16 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 
 ```
 1 db 7E
-2 db 6E
+1 db 6E
 + tovàbb tart a varázslás
 ```
 
 ### Összhangok hatása Erősségre
 
-```
-[-3;+3] módosító
+[Lásd itt](STUDY.magikus.komponensek.osszhangok#)
 
- ⭕VAGY⭕
-
-Arányosító szorzó
-    [ x 0.5  ...  x2 ]
-```
-
-#### Pluszos
-- vulkán mellett tüzet varázsolni
-
-#### Mínuszos
-- tóvidéken tüzet varázsolni
-- Elátkozott vidéken gyógyítani
+- Pluszos: vulkán mellett tüzet varázsolni
+- Mínuszos: tóvidéken tüzet varázsolni, Elátkozott vidéken gyógyítani
 
 <br />
 

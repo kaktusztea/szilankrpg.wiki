@@ -1,4 +1,4 @@
-# Tervezésnapló: Mágia Erőssége ÉS Kimerülés
+# Tervezésnapló: Mágia Erőssége
 **2025-10-05**
 
 Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyamatosan max erővel a mágiatudó?
@@ -6,7 +6,8 @@ Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyama
 ---
 ## Megoldási modellek
 
-- `MODELL-A`: Fentről csökkenő Erősség pool
+- `MODELL-A1`: Fentről csökkenő Erősség pool 1.
+- `MODELL-A2`: Fentről csökkenő Erősség pool 2.
 - `MODELL-B`: Márk, Védő Értékhez hasonló, csökkenő érték
 - `MODELL-C`: Bálint, képzettség Nehézség, ami nő
 - `MODELL-D`: Mágia Erősség kumulatív érték vs threshold
@@ -20,7 +21,41 @@ Választás után: ✅ ❌
 
 <br />
 
-## ⚜️ MODELL-A:  Fentről csökkenő Erősség pool
+---
+## ⚜️ MODELL-A1:  Fentről csökkenő Erősség pool 1.
+
+### Max Erősség
+
+```
+Max varázslat Erősség == Mágia Tradíció képzettség
+```
+
+### Mágia keret
+
+Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik).
+
+```
+Max E:   1 db
+Max E-1: 1 db
+Max E-2: 1 db
+1 - (Max E-3): bármennyit
+```
+
+Példa: Vulgármágia Tradíció: `7.szint`
+
+```
+7 E:   1 db
+6 E:   1 db
+5 E:   1 db
+1-4 E: bármennyit
+```
+
+🔆 Magasabb **E** varázslat slotot is felhasználhatsz alacsonyabb **E** céljára - ha valamiért ezt akarnád. Például ha már elhasználtad `6E` varázslatodat, akkor még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
+
+<br />
+
+---
+## ⚜️ MODELL-A2:  Fentről csökkenő Erősség pool 2.
 
 ### Max Erősség
 
@@ -70,8 +105,6 @@ Eset:
 - `2 db 6 E` varázslatért cserébe ellőhetek még egy `7E`-t
 - `3 db 5 E` varázslatért cserébe ellőhetek még egy `7E`-t
 - `4 db 4 E` varázslatért cserébe ellőhetek még egy `7E`-t
-
-<br />
 
 ---
 ### 🔆Vállalás varázslásra

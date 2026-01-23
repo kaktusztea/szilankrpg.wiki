@@ -3,8 +3,27 @@
 Nagy része megvan az éles anyagban:
 ### → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
 
----
 
+---
+## Mágia Mechanikához: összhangok hatása Erősségre
+
+```
+[-3;+3] módosító
+
+ ⭕VAGY⭕
+
+Arányosító szorzó
+    [ x 0.5  ...  x2 ]
+```
+
+#### Pluszos
+- vulkán mellett tüzet varázsolni
+
+#### Mínuszos
+- tóvidéken tüzet varázsolni
+- Elátkozott vidéken gyógyítani
+
+---
 ## Kérdések
 
 - Biztos tudásnak is legyenek szintjei

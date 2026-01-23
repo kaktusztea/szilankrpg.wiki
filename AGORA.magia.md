@@ -2,7 +2,7 @@
 
 ## Erősség slot-ok összevonhatóak legyenek?
 
-[MODELL-A Erősség modell esetén](ADR.magia.erossege.es.kimerules#k%C3%A9rd%C3%A9s-2--er%C5%91ss%C3%A9g-slot-ok-%C3%B6sszevonhat%C3%B3ak-legyenek)
+[MODELL-A Erősség modell esetén](ADR.magia.erossege.md#kérdés-2--erősség-slot-ok-összevonhatóak-legyenek)
 
 <br />
 
