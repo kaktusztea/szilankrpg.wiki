@@ -1,10 +1,18 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
-## Erősség slot-ok összevonhatóak legyenek?
+<br />
 
-[MODELL-A Erősség modell esetén](ADR.magia.erossege.md#kérdés-2--erősség-slot-ok-összevonhatóak-legyenek)
+## Összhangok hatása Erősségre
+
+[link](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre)
 
 <br />
+
+---
+## Elemi mágia ellen védjen az Aura?
+
+[link](STUDY.magia.aura.kepessegei)
+
 
 ---
 ## Kezdeményezés varázsláskor - Harcos vs Varázshasználó

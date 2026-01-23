@@ -2,9 +2,18 @@
 
 → [Aura, Mágia Akarata, Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
+<br />
+
+## Elemi mágia ellen védjen az Aura?
+
+Ha igen, akkor az nerfeli a direkt harci mágiát. Elemio lövedék ellen?
+
+<br />
+
+---
 ## Auraiskola (aurafejlesztés név helyett)
 
-Nevezzük át a képzettséget.
+Nevezzük át a képzettséget ??
 
 Több funkciója is van ugye: mágia arkánum is. Kell az univerzalis nev.
 

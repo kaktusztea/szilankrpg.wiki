@@ -5,7 +5,7 @@ Nagy része megvan az éles anyagban:
 
 
 ---
-## Mágia Mechanikához: összhangok hatása Erősségre
+## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA
 
 ```
 [-3;+3] módosító
