@@ -11,8 +11,7 @@
 ---
 ## Elemi mágia ellen védjen az Aura?
 
-[link](STUDY.magia.aura.kepessegei)
-
+[link](STUDY.magia.aura.kepessegei#elemi-m%C3%A1gia-ellen-v%C3%A9djen-az-aura)
 
 ---
 ## Kezdeményezés varázsláskor - Harcos vs Varázshasználó
