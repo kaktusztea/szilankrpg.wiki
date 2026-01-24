@@ -58,10 +58,10 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 ## Hány Tradíció vehető fel? Csak 1 db misztikus és 1 db faji
 
 Csak 1 misztikus vehető fel (mágikus indok: a lélek csak egy ilyen forráshoz kapcsolódhat)
-- önkéntes szikra
+- önkéntesen leköthető lélekszikra
 
 E mellé `1` Faj misztérium vehető fel. Mechanikában a tradíciónak felel meg.
-- faj szikra
+- faj lélekszikra
 - Vagy hívjuk Faj-Tradíciónak őket? Jó is meg összezavarós is egyszerre.
 
 <br />
