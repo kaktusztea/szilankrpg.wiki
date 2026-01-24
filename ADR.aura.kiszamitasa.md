@@ -4,7 +4,7 @@
 → [ADR: Aura](ADR.aura) főoldal
 
 ---
-✅`MODELL-A`:
+✅`MODELL-A`: Fix származtatott érték, de lehet apránként tápolni
 
 ❌`MODELL-B`: `Aura Alap + dobás` → Aura célszámra
   - Ezt választottuk, mert dinamikusabb.
@@ -18,7 +18,7 @@
 <br />
 
 ---
-## ⚜️`MODELL-A`: Fix érték, lehet tápolni
+## ⚜️`MODELL-A`: Fix származtatott érték, de lehet apránként tápolni
 
 ```
 Aura alapértéke
