@@ -29,7 +29,7 @@ Grimoire mágia 4 szintje
 
 __
 
-- VAGY: a mellékhatások legyenek erősebbek minél nagyobb a Komplexitás 
+- VAGY: a mellékhatások legyenek erősebbek minél nagyobb a Komplexitás
 - VAGY: mágia Erőssége minél magasabb, annál nagyobb a mellékhatás
 
 __
@@ -240,10 +240,12 @@ Bizonyos kis mágiákat lehessen mutogatás, kiabálás nélkül is elnyomni. Pl
 
 Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-10 (0: holt, 10: nagyon gazdag) Alap: 5.
 
+```
 1: holt terület
 2: 2,5x manaköltség ??? Külső erősre?
 3: 2x manaköltség
 4: 1,5x manaköltség
+```
 
 <br />
 
@@ -304,7 +306,9 @@ Valamilyen reform kéne a mostani helyett, mert az elég béna.
 ---
 ## Drágakőmágia és Rúnamágia
 
-Drágakőmágia és Rúnamágia külön mágiaiskola lesz, képzettségként megszűnnek.
+Drágakőmágia külön Tradíció lesz.
+
+Rúnamágia mágikus Forma lesz.
 
 <br />
 
@@ -349,7 +353,7 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
 <br />
 
 ---
-### Mágia sebzése
+## Mágia sebzése
 
 Noro:\
 "Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagy méretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az `FP`-t, vagy erősíteni kell az `FP/ÉP` átváltást (pld kitörésnél minden `4 FP` után `1 ÉP` teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
@@ -358,7 +362,7 @@ Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bárm
 <br />
 
 ---
-### Asztrálmágia
+## Asztrálmágia
 
 Vegyes ötletek.
 
@@ -392,7 +396,7 @@ Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsí
 <br />
 
 ---
-### Mentálmágia
+## Mentálmágia
 
 - Ha emlék olvasás folyik, vagy valamilyen mentál operáció, akkor az érintett emlékek a homlokterébe kerülhetnek az áldozatnak. Hogy mennyire, az a Mentálmágia képzettségpróbától függ. Pontosabban, hogy mennyivel haladja meg a célszámot. Ha rontás történt, akkor erre még nagyobb az esély (majdnem tuti).
   - ⭕Meghatározni, hogy mekkora erre az esély a különböző próba eredményektől függően⭕
@@ -402,14 +406,14 @@ Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsí
 <br />
 
 ---
-### Fénymágia
+## Fénymágia
 
 Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön ugyanazt megcsinálni, mint a bárdmágiát alkalmazónak és a nehézsége is magasabb legyen. (vagy csak a nehézség legyen magasabb...?)
 
 <br />
 
 ---
-### Csendmágia
+## Csendmágia
 
 ⭕TODO: Kidolgozni teljesen.⭕
 
@@ -420,21 +424,21 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
   - kioltja
   - visszhangoztatja
   - eltéríti: más irányból érkezőnek tűnik
-  - megszűri hangtartomány szerint 
+  - megszűri hangtartomány szerint
     - csak egy konkrét hangtartomány menjen át
     - csak egy konkrét hangtartomány NE menjen át (pl. beszédhangok menjenek csak át)
 
-2. Egy definiált zónán belül 
+2. Egy definiált zónán belül
 
 - mindenhol
   - gyengíti
   - kioltja
   - visszhangoztatja
-  - megszűri hangtartomány szerint 
+  - megszűri hangtartomány szerint
     - csak egy konkrét hangtartomány legyen hallható
     - csak egy konkrét hangtartomány NE legyen hallható (pl. csak beszédhangok legyenek hallatóak)
 - csak bizonyos területen??? (uez)
-- a távolság függvényében 
+- a távolság függvényében
   - intenzívebben halkul a hang (tehát, ha a sima beszédet eddig 10m-ről közepesen jól lehetett hallani, akkor most már csak rosszul)
 
 <br />
@@ -443,14 +447,14 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
 ## "Varázsló/boszorkány iskolák"
 
 Új törvénykönyvből lopott ötletek:
-- pl. különböző, konkrét! boszorkányrendek, ordaniak különböző irányzatai   
+- pl. különböző, konkrét! boszorkányrendek, ordaniak különböző irányzatai
   - Legyenek követelmények?
 - Példa: "Fátyol nővérei boszorkányszekta"
-  - _1. nővér: szexuális kultúra-4.szint, tánc-5.szint, stb.
-  - _2. beavatott: Vulgár-asztrálmágia-5.szint, szexuális kultúra-8.szint, tánc-9.szint, Legendaismeret(Ibara)-5.szint, stb
-  - _3...
-  - _4. Rendfőnöknő: über követelmények  
-- Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)  
+  - `1.` nővér: szexuális kultúra-4.szint, tánc-5.szint, stb.
+  - `2.` beavatott: Vulgár-asztrálmágia-5.szint, szexuális kultúra-8.szint, tánc-9.szint, Legendaismeret(Ibara)-5.szint, stb
+  - `3.` ...
+  - `4.` Rendfőnöknő: über követelmények
+- Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)
   - Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
   - És adjanak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_).
 
