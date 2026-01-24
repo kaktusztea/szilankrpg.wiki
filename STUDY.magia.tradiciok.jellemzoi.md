@@ -55,7 +55,7 @@ Nem jó, ha nagy bónuszokat adunk feljebb. Mert akkor nagyobb hatalmú varázsl
 <br />
 
 ---
-## Tradíció: csak 1 misztikus és 1 faji
+## Hány Tradíció vehető fel? Csak 1 db misztikus és 1 db faji
 
 Csak 1 misztikus vehető fel (mágikus indok: a lélek csak egy ilyen forráshoz kapcsolódhat)
 - önkéntes szikra
@@ -74,11 +74,9 @@ Azaz például egy Nagy Áldás (vagy valami ilyesmi a neve), ami gyógyít is, 
 Meg ott is lehet jelentősége, hogy mondjuk az anyagmágia ne működjön teljesen máshogy egy varázslónál mint mondjuk egy boszorkánymesternél. Vagyis ne legyen ellentmondás mágia filozófiailag közöttük.
 
 - nem koncentrációval kell varázslatait fenntartania, tehát nem törik meg a varázslat, ha megzavarják. Ha következő cselekedete a folytatás, akkor tudja.
-
 - Hátrány:
   - legkevesebb visszajelzést kapja a pap, hogy sikerült-nem sikerült. Nincs visszacsatolás.
   - nincsenek megérzések, mert a csodát terjeszti ki
-
 - Domviknál működik a "jogászkodás".
 - Lingua Domini: Mágia Szférához tartozó ősi nyelv
   - Ha lenne valaki, aki Od-dal is rendelkezik és 15.szinten beszéli a Lingua Dominit, ő képes lenne lelket teremteni.
