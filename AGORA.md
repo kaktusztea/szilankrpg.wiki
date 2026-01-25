@@ -3,7 +3,7 @@
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
 ---
-## [Fejleszthető személyiség értékek](STUDY.fejlesztheto.szemelyiseg.ertekek.md)
+## [Fejleszthető személyiség értékek](STUDY.fejlesztheto.szemelyiseg.ertekek)
 
 Vita, hogy legyenek, vagy ne?
 
