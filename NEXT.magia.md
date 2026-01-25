@@ -8,13 +8,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ## Aura témák rendbetétele, frissítése, szeparálása
 
 - [Aura ADR](ADR.aura)
+  - aktualizálni az új modell után
+  - átfogalmazások befejezése
 - A Mágiaellenállásnak külön oldal kell??
 - Aurafejlesztés képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
     - Csak kis mértékű **bónuszt** ad az Aura értékére.
     - Karakteralkotót hozzáigazítani
 - [Aura doksit](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md) visszamozgatni élesből WORK állapotba
-  - aktualizálni az új modell után
-  - átfogalmazások befejezése
 - Aura kiterjesztése: lejön az Aura értékéből. Már nem matek modell határozza meg, hanem helyszín jellege (nagysága) fixen.
 - Aura "leengedése". Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.
 - Aurapárbaj fogalmának bevezetése. Work és Éles doksikban.
