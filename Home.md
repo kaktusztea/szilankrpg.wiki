@@ -59,7 +59,7 @@
 
 ## Mágia mechanika elemek
 
-### 0. [Aktuális egyesített, full mágia mechanika modell](STUDY.magia.mechanika.full.md) ⚜️
+### 0. [Aktuális egyesített, full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
 
 ### 1. **Karakteralkotás**
 
