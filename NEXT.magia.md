@@ -5,8 +5,9 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## [Aura ADR](ADR.aura) rendbetétele
+## Aura témák rendbetétele, frissítése, szeparálása
 
+- [Aura ADR](ADR.aura)
 - A Mágiaellenállásnak külön oldal kell??
 - Aurafejlesztés képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
     - Csak kis mértékű **bónuszt** ad az Aura értékére.
