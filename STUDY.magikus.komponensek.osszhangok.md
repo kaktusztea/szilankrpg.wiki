@@ -29,18 +29,17 @@ Arányosító szorzó
 ---
 ## Kérdések ## ⭕
 
-- Biztos tudásnak is legyenek szintjei
+- Komponensek elhagyása mágia Tradíció szintjeihez kötve?
   - anyagi komponenesek használatával már nem kell dobni
-  - X szinttel később már nem kell anyagi konponenes sem.
+  - X szinttel később már nem kell anyagi konponens sem.
   - Még x szinttel később már tisztán gondolattal is megy, nem kellenek varázsszavak.
   - Ebbe a számításba a csak tisztán a képzettség számít bele, a tulajdonság nem. Így lehet hasznosabbá tenni magas szinten a gyenge varázslatokat. Itt nagymesterekről van szó, akik kezdő varázslatokat használnak.
 - Komponensek kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
-- Melyik Tradícióknál legyen? Melyik operál vele a legyjobban?
+- Melyik Tradícióknál legyen? Melyik operál vele a leginkább?
   - Vulgármágia
   - Sámánmágiánál
   - Papi mágia
-  - Magasmágiánál is?
-- Tradíció szint emelkedésével kevesebb komponens kell?
+  - Magasmágiánál is vajon?
 - Bónuszok
   - Lehessen halmozni a bónuszokat?
   - Az egyes bónuszoknál a range `[1-3]` legyen, vagy változó? Mennyire ritka, stb.
@@ -56,15 +55,15 @@ Arányosító szorzó
 <br />
 
 ---
-## Összhang – mágikus karma
+## [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
 
-Ha jó, ide migrálni: [Karmák](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gikus-%C3%B6sszhang)
+Ezek vannak jelenleg:
+- [Aura összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-aura%C3%B6sszhang)
+- [Profán](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-prof%C3%A1n)
 
 Nem kerülnek KP-ba, a KM adja, vagy a játékos egyezik meg a KM-el, hogy felvehesse.
-Mintha ilyen lenne az Ars Magícában, de nem biztos... Szóval olyasmi, hogy lehessen külön karmákat felvenni/kapni, hogy pl. „**Esőben varázsló**”, vagy „**Tömegben varázsló**”.
 
-Az első példában esőben kap összhangot, azaz „mana kedvezményt”, hátránya viszont, hogy pl. sivatagban meg büntetést kap.\
-A második példában szereplő varázslót a nagy embertömeg „tuningolja”, ott könnyebben alkalmaz mágiát. Egy kihalt területen viszont büntetés sújtja.
+
 Ezekből legyen pár hangulat színesítő példa-karma leírva, de lehessen újakat is alkotni kikötésekkel. Azaz legyen árnyoldala is, ne olyan legyen, ami mindig érvényesül (pl. „Ébren varázsló” :) és a KM is beleegyezzen. Versenyen csak a szabályrendszer által leírtak vehetőek fel.
 
 Ha valaki több ilyen karmát akar felvenni, az nem baj, de nem üssék egymást és csak a KM-el egyeztetve!
@@ -76,21 +75,14 @@ További cizellálás: lehetnének ennek is „fokozatai” a karma nevében.
 
 ⚡**Példa 1**: Ármánd a varázsló évek óta éjszaka sunnyogva végzi mágiája segítségével orvgyilkosságait. A KM-től megkapja a „Sötétben varázsló (10%)” karmát. Ekkor éjszaka 10% „leárazás” van a varázslataira, nappal viszont ugyanennyivel többet kell rájuk költenie.
 
-⚡**Példa 2**: „'Füst' a rettegett árnyvarázsló, aki egyesek szerint már évszázadok óta riogatja Ifin nemességét néha – több évtizedenként talán csak egyszer-egyszer – feltűnik és nyomtalanul elragad egyet a gőgös seregletből. Állítólag sötéttel táplálkozik, azt lélegzik, egy vele.” A KM – figyelembe véve, hogy 'Füst' gyakorlatilag a sötétség része lett – megadja neki a „**Sötétben varázsló** (`50%`)” karmát. Valójában persze már korábban megkapta ennek a `10`, `20`, `30`, majd `40%`-os „verzióját” is.
+⚡**Példa 2**: „'Füst' a rettegett árnyvarázsló, aki egyesek szerint már évszázadok óta riogatja Ifin nemességét néha – több évtizedenként talán csak egyszer-egyszer – feltűnik és nyomtalanul elragad egyet a gőgös seregletből. Állítólag sötéttel táplálkozik, azt lélegzik, az kering az ereiben.” A KM – figyelembe véve, hogy 'Füst' gyakorlatilag a sötétség része lett – megadja neki a „**Sötétben varázsló** (`50%`)” karmát. Valójában persze már korábban megkapta ennek a `10`, `20`, `30`, majd `40%`-os „verzióját” is.
 
 A fentiekkel jól lehetne modellezni, hogy a legtöbb varázsló a saját, megszokott közegében erős. Aki pedig nem specializálódik, az nem is jut előnyhöz. Valamit valamiért ugye.
 
 <br />
 
 ---
-## TODO: Grimoire hátlap
-
-Feldolgozni.
-
-<br />
-
----
-## TODO-2: Komponenses részek a Metamágiában: [link](STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
+## TODO-1: Komponenses részek a Metamágiában: [link](STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
 
 Egyesíteni a munkadoksival.
 
@@ -99,14 +91,14 @@ Menjen minden a Metamágiába, vagy külön. Inkább külön, mert minden Tradí
 <br />
 
 ---
-## TODO-3: Az Ereklyék aktiválási követelményi
+## TODO-2: Az Ereklyék aktiválási követelményei
 
 Azt totál lefedi ez a fejezet. Megírni.
 
 <br />
 
 ---
-### Példák
+## Példákat is írni az egyes komponensek használatához
 
 - Erő megnöveléséhez medvekarom, stb.
 - Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
@@ -114,7 +106,7 @@ Azt totál lefedi ez a fejezet. Megírni.
 <br />
 
 ---
-### Jelleg szerint
+## Jelleg szerint
 
 - együttállás (ideiglenes, alkalmi)
 - elhasználás / feláldozás (pecsét, ami megsemmisül; érzelmet feláldoz)
@@ -123,7 +115,7 @@ Azt totál lefedi ez a fejezet. Megírni.
 <br />
 
 ---
-### Hatás szerint
+## Hatás szerint
 
 - könnyít (bónusz)
 - követelmény (e nélkül nem megy)
@@ -144,7 +136,7 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 <br />
 
 ---
-### Fizikai-természetes kategóriához
+## Fizikai-természetes kategóriához
 
 Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szintezést
 - tábori felszerelés
@@ -154,8 +146,8 @@ Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szin
 <br />
 
 ---
-### Márk megjegyzése
+## Márk megjegyzése
 
-Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában
+Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában.
 
 ---
