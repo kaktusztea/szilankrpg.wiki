@@ -30,10 +30,13 @@ Aura alapértéke
 
 ### Plusz-1: Sikeres Aurafejlesztés dobás bónusza
 
+```
+Próbadobás
+ Aurafejlesztés + Önuralom + k10
+```
+
 | **Aurafejlesztés<br>Próba Nehézség** | **Aura bónusz** |
-|:------------------------------------:|:---------------:|
-|                 `3`                  |      `+0`       |
-|                 `6`                  |      `+0`       |
+| :----------------------------------: | :-------------: |
 |                 `9`                  |      `+1`       |
 |                 `12`                 |      `+3`       |
 |                 `15`                 |      `+5`       |
@@ -54,7 +57,7 @@ Aura alapértéke
 
 Adjon a Forma `3.foka` extra `+2` Aurát ad az adott varázslatra ??? ⭕
 
-Ad már más bónuszt is! ⭕
+Ez csak random ötlet. És ne feledjük, a Forma-fortély ad már amúgy is más bónuszt! ⭕
 
 ### Plusz-3: Amulett, varázstárgy, ereklye
 

@@ -1,6 +1,6 @@
 ## Formula meta-kategóriák
 
-Ezeket "töltenénk fel" minden Arkánumban.
+Ezeket a kategóriákat "töltenénk fel" ilyen típusú formulákkal minden Arkánumban.
 
 - Detekciók
 - Okozás

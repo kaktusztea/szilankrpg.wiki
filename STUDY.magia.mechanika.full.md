@@ -1,7 +1,10 @@
-# Fullos mágia mechanika modell - MODELL-1
+# Full mágia mechanika modell
 
-Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő sok modell-darabból 1-1 (legjobbat) kiválasztva és azokból összeállítva.
+Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő sok modell-darabból 1-1 (legjobbat) kiválasztva és azokból összeállítva. Bármikor változhat, ez egy "bleeding-edge" munkamodell, amit folyamatosan gyúrunk.
 
+<br />
+
+---
 ## Alapelv
 
 A **Mágia tradíció** képzettség szintje határozza meg a mágia max **Erősséget**.
@@ -12,14 +15,48 @@ A mágikus **Arkánum képzettséget** mérjük össze a varázslat **Komplexit�
 
 ## 1. Mágia Tradíció (képzettség)
 
-Magasmágia, Vulgármágia, stb.
+Magasmágia, Vulgármágia, Ordani Tűzmágia, Bárdmágia, Illuzionista, Természeti mágia, Sámánmágia, Drágakőmágia
 
 <br />
 
 ---
 ## 2. Mágia Arkánumok (képzettségek)
 
-Asztrálmágia, Elemi mágia, stb.
+Anyag szféra
+- Elemi mágia
+- Természetes anyagok mágiája
+
+Lélek szféra
+- Asztrálmágia
+- Mentálmágia
+
+Jelenségek szféra
+- Illúziók
+- Természeti jelenségek
+
+Téridő szféra
+- Időmágia
+- Térmágia
+
+Életerő szféra
+- Életerő Manipulálása
+- Nekromancia
+
+Idézés szféra
+- Belső síkok lényeinek idézése
+- Külső síkok lényeinek idézése
+
+Sors szféra
+- Sors Érzékelés
+- Sors Befolyásolás
+
+Mágia Szféra
+- Aura arkánum, amely azonos az - Aurafejlesztés képzettséggel
+- Metamágia arkánum
+
+Titkos (Teremtés) Szféra
+- Élet Princípiumának a megteremtése. Élőlény megteremtése.
+- Lélekcsíra megteremtése: csak az istenek rendelkeznek vele, halandó nem ismerheti. Halhatatlan.
 
 <br />
 
@@ -67,7 +104,7 @@ Max varázslat Erősség
 
 ### Mágia keret
 
-Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik).
+Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső 3 slot ekkor "töltődik vissza".
 
 ```
 Max E:   1 db
@@ -85,9 +122,9 @@ Példa: Vulgármágia Tradíció: `7.szint`
 1-4 E: bármennyit
 ```
 
-Magasabb E varázslat slotot is felhasználhatsz alacsonyabb E céljára - ha valamiért ezt akarnád. Például már ellőtted 6E varázslatodat, akkor még meglevő 7E slotodat felhasználhatod 6E formájában is.
+Magasabb E varázslat slotot is felhasználhatsz alacsonyabb E céljára - ha valamiért ezt akarnád. Például már ellőtted `6E` varázslatodat, akkor a még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
 
-### 🔆Összetett próba varázslás Erősségnél
+### 🔆 Összetett próba varázslás Erősségnél
 
 Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 
@@ -99,7 +136,7 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 
 ### Összhangok hatása Erősségre
 
-[Lásd itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre-vita)
+[Lásd itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre-vita) ⭕Kitalálni, beileszteni ide⭕
 
 - Pluszos: vulkán mellett tüzet varázsolni
 - Mínuszos: tóvidéken tüzet varázsolni, Elátkozott vidéken gyógyítani
@@ -109,7 +146,7 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 ---
 ## 5. Varázslat Komplexitása
 
-Mennyire bonyolult, összetett a mágikus változtatás.\
+Mennyire bonyolult, összetett a mágikus változtatás.
 A KM határozza meg, mint a Képzettségpróba Nehézséget.
 
 ```
@@ -120,7 +157,11 @@ Mágikus Arkánum szint + k10
 Komplexitás (Célszám)
 ```
 
-### Komplexitás képzettségpróba rontásnál
+⚡ Példa
+- Tűzgolyó megalkotása: alacsony Komplexitás
+- Vakondnak szemet alkotni: nagyon magas Komplexitás
+
+### Komplexitás képzettségpróba rontásánál
 
 Széthullik a mágia. Minél nagyobb rontás, annál nagyobb a baj.
 
@@ -147,13 +188,13 @@ Forma fortély foka
 -1: minden további Arkánum (db)
     (Magasmágia esetén minél több az
      arkánum db, annál veszélyesebb -
-     intelligens démonná válik)
+     intelligens démonná válhat)
 ```
 
 <br />
 
 ---
-## ⚡ 6. Példa Erősség és Kompexitás értékekre és viszonyára
+## ⚡ 6. Példa Erősség és Kompexitás értékeire és viszonyára
 
 **Óriást átalakítani lepkévé**
 
@@ -163,8 +204,8 @@ Magas Erősség  (E=12)
 
 Magas Komplexitás (K=18)
   Nagyon más a felépítésük
-  → Képzettségpróba Nehézség: 18
   → Arkánum: Természetes anyagok mágiája
+  → Képzettségpróba Nehézség: 18
 ```
 
 <br />
@@ -193,6 +234,9 @@ Komplexitás: 12
 ```
 12   vs  7 + k10
 Hátrány-1 dobással (Bájitalok Forma)
+
+Itt nem lesz Aurapárbaj, hiszen nincs
+  Auraérintés a varázslat során.
 ```
 
 ### Csábos tánccal próbálkozunk a kereskedőnél
@@ -200,14 +244,16 @@ Hátrány-1 dobással (Bájitalok Forma)
 ```
 12   vs   7 + k10
 Előny+1 dobással (Szexuálmágia Forma)
+
+Auraérintés és Aurapárbaj szükséges.
 ```
 
 <br />
 
 ---
-## 8. Aurakiterjsztés varázsló részéről
+## 8. Aurakiterjesztés varázsló részéről
 
-[bővebben itt](ADR.aura.kiterjesztes)
+→ [MODELL-A](ADR.aura.kiterjesztes)
 
 Az Auraérintéshez a varázsló kiterjeszti az Auráját és úgy éri el a célpontot.
 Kiterjesztheti
@@ -234,15 +280,19 @@ Csatatér
   zóna: -15
 ```
 
----
-## 9. Auraérintés, mágikus akaratok összemérése (aurapárbaj)
+<br />
 
-Ha másik személy a mágia célpontja, akkor Auraérintés kell a varázslat bejuttatásához, majd Aurapárbaj, ami eldönti, kinek a mágikus akarata érvényesül.
+---
+## 9. Auraérintés, Aurapárbaj (mágikus akaratok összemérése)
+
+Ha másik személy a mágia célpontja, akkor a varázslat bejuttatásához sorban ezekre van szükség:
+- Auraérintés
+- Aurapárbaj: eldönti, kinek a mágikus akarata érvényesül.
 
 ```
 Varázsló Aura   vs   Célpont Aura
 ```
 
-[Tápolható az érték](ADR.aura.kiszamitasa#plusz-1-sikeres-aurafejleszt%C3%A9s-dob%C3%A1s-b%C3%B3nusza) ⭕VITA⭕
+[Aura értéke dinamikusan tápolható, körülmény-függő](ADR.aura.kiszamitasa#plusz-1-sikeres-aurafejleszt%C3%A9s-dob%C3%A1s-b%C3%B3nusza) ⭕VITA⭕
 
-Ha a varázslóé az erősebb Aura, akkor hat a célpontra a varázslat.
+Ha a varázslóé az erősebb aktuális Aura, akkor hat a célpontra a varázslat.

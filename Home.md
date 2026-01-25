@@ -59,12 +59,16 @@
 
 ## Mágia mechanika elemek
 
+### 0. [Aktuális egyesített, full mágia mechanika modell](STUDY.magia.mechanika.full.md) ⚜️
+
 ### 1. **Karakteralkotás**
+
 - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
 - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
 - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 
-### 2. **[ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)** ✨
+### 2. [ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)
+
 - [ADR: Aura főoldal](ADR.aura)
   - [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei) (egyedi kérdések, problémák)
   - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
@@ -78,9 +82,7 @@
 
 ### 3. [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
-### 4. Egyesített, full mágia mechanika modellek
-
-- [STUDY: FULL Mágia mechanika MODELL-1](STUDY.magia.mechanika.full.modell1)
+<br />
 
 ---
 ## Pszí
