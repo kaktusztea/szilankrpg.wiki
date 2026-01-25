@@ -26,14 +26,14 @@ Az **Aura Alap** az Aura része, annak "bázisa", ami mindig jelen van. Egy kara
 
 ### Aurafejlesztés képzettség
 
-Az **Aura Alapon** felül lehetséges - védelmi, vagy mágikus célokból - konkrét gyakorlati képzéssel továbbfejleszteni az Aura erejét. Ezt reprezentálja az [Aurafejlesztés](kepzettsegek.primer.misztikus/aurafejlesztes.md) képzettség.
+Az **Aura Alapon** felül lehetséges - védelmi, vagy mágikus célokból - konkrét gyakorlati képzéssel továbbfejleszteni az Aura erejét. Ezt reprezentálja az Aurafejlesztés ⭕LINK⭕ képzettség.
 
 <br />
 
 ---
 ### Aura aktuális értéke
 
-Az aktuális **Aura** értékére az [Aurafejlesztés](kepzettsegek.primer.misztikus/aurafejlesztes.md) képzettség ad, adhat további pontokat - erre a játékosnak is aktív ráhatása van.
+Az aktuális **Aura** értékére az Aurafejlesztés ⭕LINK⭕ képzettség ad, adhat további pontokat - erre a játékosnak is aktív ráhatása van.
 
 ```
 Aura = Aura Alap
@@ -225,6 +225,3 @@ Ekkor a támadó vs Védő állás így néz ki:
 A nemesembernek szerencséje volt. Nem tudhatta, mekkora lesz ellenfele Mágiájának Akarata, de jól taktikázott és a kockázatot is megfelelő mederben tartotta. Megpróbálhatott volna `+20` Aura értékre dobni, de mivel annak Nehézsége `15`, így annak megdobására csak `20%` esélye lett volna (`6 + k10  vs 15`).
 
 A mágiatudó csalódottan horkant fel, mágiája csődöt mondott.
-
-
-
