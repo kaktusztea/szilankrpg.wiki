@@ -1,13 +1,13 @@
-# Tervezésnapló: Mágiautak
+# Tervezésnapló: Mágia metódusok
 **2025-12-22**
 
-- [Mágiautak főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magiautak.md)
-- [Mágiautak fortélyai](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#mágiautak) (ha kész a lenti, oda átmozgatni)
+- [Mágia metódusok főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magia_metodusok.md)
+- [Mágia metódusok fortélyai](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#mágia-metodusok) (ha kész a lenti, oda átmozgatni)
 
 ---
 ## ⚜️ MODELL-A
 
-## Mágiautak aktuális listája
+## Mágia metódusok aktuális listája
 
 - [Áldás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.utak/aldas.md) 🔺
 - [Átok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.utak/atok.md) 🔺
@@ -49,19 +49,19 @@ Itt is lehet
 ---
 ## Státusz
 
-Jelenleg mindegyik Forma-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.utak/fokuszok_emitterek.md)).
+Jelenleg mindegyik Forma-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md)).
 
 <br />
 
 ---
 ### Kérdés: unlock
 
-A Mágiautak "unlockolják" összhangok, komponensek használatát is?
+A Mágia metódusok "unlockolják" összhangok, komponensek használatát is?
 
 <br />
 
 ---
-## Definíció: kifejteni, hogy mik a Mágiautak
+## Definíció: kifejteni, hogy mik a Mágia metódusok
 
 TODO
 
