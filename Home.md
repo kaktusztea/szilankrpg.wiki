@@ -29,7 +29,7 @@
     - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
     - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
-- `9.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása
+- `9.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása (Történelemismeret, humán próbák)
 - `10.` **GAME**: [Feature tesztek](feature.teszt)
 - `11.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 

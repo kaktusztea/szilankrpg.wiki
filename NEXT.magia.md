@@ -24,7 +24,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ##  Aktuális fullos mágia modellnél
 
-Minden szekcióban belinkelni az egyes ADR-t, hogy abból melyik modell került felhasználásra.
+Minden szekcióban belinkelni az egyes ADR-eket, hogy abból melyik modell került felhasználásra.
 
 <br />
 
