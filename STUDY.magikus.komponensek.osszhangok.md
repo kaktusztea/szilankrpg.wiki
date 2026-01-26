@@ -129,8 +129,8 @@ TODO: hogy jelenítsük meg az adatlapon?
 
 Minden varázslatnál lenne ilyen adatmező. Példa:
 ```
-- Komponens/Összhang {bónusz/követelmény}: "együttállás: túlvilági lény jelenléte"
-                       ((jelleg)): (Komponens kategória) (alkategória)
+Komponens/Összhang {bónusz/követelmény}: "együttállás: túlvilági lény jelenléte"
+    ((jelleg)): (Komponens kategória) (alkategória)
 ```
 
 <br />
@@ -139,6 +139,7 @@ Minden varázslatnál lenne ilyen adatmező. Példa:
 ## Fizikai-természetes kategóriához
 
 Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szintezést
+
 - tábori felszerelés
 - saját labor
 - egyetemi labor (csúcs)
