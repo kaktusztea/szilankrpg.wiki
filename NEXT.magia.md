@@ -5,6 +5,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+## Forma helyett: "Mágiaút"
+
+Átírni mindenhol.
+
+<br />
+
+---
 ## Aura témák rendbetétele, frissítése, szeparálása
 
 - [Aura ADR](ADR.aura)
