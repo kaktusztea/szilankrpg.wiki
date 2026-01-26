@@ -2,7 +2,7 @@
 
 ### Varázslás Formák
 
-Ezek is fortélyok → [ADR: Varázslás Formák](STUDY.varazsutak.md)
+Ezek is fortélyok → [ADR: Varázslás Formák](STUDY.varazsutak)
 
 ⭕ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
