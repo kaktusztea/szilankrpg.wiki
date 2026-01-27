@@ -37,7 +37,7 @@ Jó ez a keret modell?
 <br />
 
 ---
-## ## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA
+## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA
 
 [bővebben itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre-vita)
 
