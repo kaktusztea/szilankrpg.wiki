@@ -44,6 +44,25 @@ Jó ez a keret modell?
 <br />
 
 ---
+## Mágia metódus: Formázás
+
+Ezt esetleg szét lehetne bontani (tűz/víz/szél/föld)?
+
+Vegyük számba, hogy milyen direktben sebző Arkánumok vannak.
+
+🟢 BÁLINT: ⭕ez egy nagyon fontos dolog!!⭕ Ha a nagy Erősségű varázslatok instabilitást okoznak (Freevo ötlete), azzal tök jól lehet korlátozni a fűnyíró tarológépeket és az ötletesebb mágiákra kényszeríteni a játékosokat.
+
+<br />
+
+---
+## Varázslás/kör
+
+- Egységes modellbe
+- Átnézni a mostanit, felülvizsgálni
+
+<br />
+
+---
 ## Kezdeményezés varázsláskor - Harcos vs Varázshasználó
 
 Ha a távolság a harcos és mágiatudó között

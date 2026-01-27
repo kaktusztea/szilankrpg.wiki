@@ -10,6 +10,19 @@ Vita, hogy legyenek, vagy ne?
 <br />
 
 ---
+## Manőver-blokkoló Taktika
+
+Legyen olyan Védő Taktikához hasonló taktika, ami a Manőverek bevetését nehezíti?
+
+Ezzel egy full páncélos lovag tudja blokkolni például a késes fejvadászt, aki pontra támadással nyakon szúrná, ahol nincs vért.
+
+```
+-3 TÉ / +1 MP
+```
+
+<br />
+
+---
 ## Képzettség review ( [Proton Sheets táblázat](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) )
 
 Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
