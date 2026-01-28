@@ -71,7 +71,7 @@ Feldolgozni, szétszórni STUDY, ADR oldalak alá.
 - Aura
 - Mágia fortélyok
 - Mágia Tradíciók dolgai, Tradíciók varázslatai
-- Mágiaiskolák dolgai
+- Arkánumokhoz ötletek
 - Általános mágia ötletek
 
 <br />
