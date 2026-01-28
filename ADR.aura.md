@@ -12,11 +12,13 @@
 ---
 ⭕ Frissíteni a lenti, élesbe szánt anyagot ⭕
 
-## Aura, Mágia Akarata, Mágiaellenállás
+# Aura, Mágia Akarata, Mágiaellenállás
 
 Minden lélekkel rendelkező lény rendelkezik Aurával, amely az Erők Síkján öleli körbe, védelmezi a lelket. Az Aura a karakterek aktív mágikus akarata és egyben Mágiaellenállása is (Asztrál, Mentál, Fizikai).
 
-### Aura Alap
+Tehát a **Mágia Akaratát** és a **Mágiaellenállást** azonos módon kell meghatározni.
+
+## Aura Alap
 
 ```
 Aura Alap = Tsz x 2
@@ -24,7 +26,7 @@ Aura Alap = Tsz x 2
 
 Az **Aura Alap** az Aura része, annak "bázisa", ami mindig jelen van. Egy karakter élete során megedződik, sokat tapasztal. Az **Aura Alap** értéke ebből a tapasztalásból származik, nem igényel semmilyen tanult képzettséget - értéke a **Tapasztalati Szint** (TSz) emelkedésével automatikusan nő.
 
-### Aurafejlesztés képzettség
+## Aurafejlesztés képzettség
 
 Az **Aura Alapon** felül lehetséges - védelmi, vagy mágikus célokból - konkrét gyakorlati képzéssel továbbfejleszteni az Aura erejét. Ezt reprezentálja az Aurafejlesztés ⭕LINK⭕ képzettség.
 
@@ -33,24 +35,29 @@ Az **Aura Alapon** felül lehetséges - védelmi, vagy mágikus célokból - kon
 ---
 ### Aura aktuális értéke
 
-Az aktuális **Aura** értékére az Aurafejlesztés ⭕LINK⭕ képzettség ad, adhat további pontokat - erre a játékosnak is aktív ráhatása van.
+Az aktuális **Aura** értékét az **Aura Alap** határozza meg, de eze kívül számos más tényező is befolyásolhatja.
 
 ```
 Aura = Aura Alap
 
 Opcionális
-     + Aurafejlesztés próba eredménye
-     - Aura kiterjesztés
+  + Aurafejlesztés próba eredménye
+  - Aura kiterjesztés
 
-Összhangok
-
+Módosítók
+  + amulettek, varázstárgyak
+  + szituáció, összhang
+  + litániák, versek mormolása
+  + képzettségek másodlagos hatásai 
 ```
 
 
-```
-Aurafejlesztés próba (opcionális)
+### Bónusz 1: Sikeres Aurafejlesztés dobás bónusza
 
-  Aurafejlesztés + Önuralom +k10
+Ez egy opcionális próba, az alkalmazó által választott Célszámra. Ő dönt mekkora rizikót vállal.
+
+```
+Aurafejlesztés + Önuralom +k10
 ```
 
 ```
@@ -66,47 +73,18 @@ Nehézség  Bónusz
 ```
 
 
-
-Az aktuális **Aura** egy változó érték, sok tényező befolyásolhatja   amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurafejlesztés** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a **biztos tudás**t is, amit az `1`-es dobás (`k10`) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem. ⭕TODO: tisztázni, egyértelműsíteni⭕Ez a "**Biztos Aura**" a támadó felől, és a "**Tudatalatti Mágiaellenállás**" a védekező fél felől.
-
 ```
-Aura számítása
+Sikeres próba
+ + Aura bónusz a táblázatból
 
-Aurafejlesztés Célszámok
-3  →  2 + Aura alap
-6  →  5 + Aura alap
-9  →  10 + Aura alap
-12 →  15 + Aura alap
-15 →  20 + Aura alap
-18 →  25 + Aura alap
-21 →  30 + Aura alap
-24 →  35 + Aura alap
-27 →  40 + Aura alap
-30 →  45 + Aura alap
+Sikertelen próba:
+- Aura levonás: -2
+  azonnal érvényesül
+- NEM automatikus kudarc
+- Regeneráció: 1 / óra
 ```
 
-
-```
-Ha sikerül a próba:
- Aura = érték a táblázatból
-
-Ha nem sikerül a próba:
- Aura = Aura Alap
-```
-
-Tehát a **Mágia Akaratát** és a **Mágiaellenállást** azonos módon kell meghatározni.
-
-<br />
-
-### Rontott Aurafejlesztés próba
-
-⭕ más név?
-
-Ha a fent tárgyalt Aurafejlesztés próbát elrontotta a karakter, további negatív hatásokkal kell szembesülnie:
-
-**Védekező**: 1 körig csak az Alap Aurája számít (`2x TSz`), ez idő alatt nem dobhat magasabb **Aura** érték meghatározására.
-
-**Mágiatudó**: ugyanaz, mint a Védekezőnél + `1 körig` nem képes varázsolni sem!
+🔆 Az ideiglenes Aura csökkenés a varázstárgyakban megkötött Aurát nem érinti.
 
 <br />
 
@@ -191,12 +169,16 @@ fizikai behatás ellen
 Aura +(2x Edzettség)
 ```
 
+Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak számít.
+
+⭕VAGY LEGYEN FIX ÉRTÉK?⭕
+
 <br />
 
 ---
 ### ⚡Példa
 
-⭕TODO: hozzáigazítani a doksi változtatásokhoz
+⭕TODO⭕: hozzáigazítani a doksi változtatásokhoz⭕
 
 #### Varázsló, mint támadó
 

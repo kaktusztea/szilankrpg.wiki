@@ -52,8 +52,9 @@ Próbadobás
 - Rontás esetén:
   - levonás Aurára: -2, ami azonnal, az adott támadás/védekezésnél már rögtön érvényesül.
   - De lehet, hogy még így is sikerül. Nem auto kudarc.
-  - Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)
+  - ⭕VITA⭕Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)
     - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aurából
+
 
 ### Plusz-2: Metódus 3. foka
 
@@ -87,17 +88,44 @@ Előny-Hátrány skálán eltolás (k10)
 ```
 
 
-### Plusz-5: Fortély (szituáció-függő)
+```
+Érzelmi sokk
+  Aura Alap diff: -3  (Asztrális)
 
-Példa??
+Kiégettség
+  Aura Alap diff: +1-3 (Asztrális)
 
-### Plusz-6: Litániák, versek
+Erős koncentrálás másra
+  Összpontosítás próba: [6-9-12-15]
+  Ha nincs meg, -3 Aura
+
+Harci láz
+  Aura Alap diff: +3
+  Asztrál/Mentál hatások ellen
+
+Papi védő áldás
+  Aura Alap diff: +⭕X⭕ adott hatások ellen
+
+Isteni kegy
+
+Védőszellem
+
+Olyan érzelmi befolyás, ami
+  tudat alatt kedvére van a célpontnak
+  Aura Alap diff: -3 ilyen Asztrál hatás ellen
+```
+
+### Plusz-5: Litániák, versek
 
 Mormolásuk védhet.
 
-### Plusz-7: képzettségek másodlagos hatásai
+### Plusz-6: képzettségek másodlagos hatásai
 
 Pl. Hajózás: nyílt vízen védhet.
+
+### Plusz-7: Spéci misztikus fortély
+
+Egy adott típusú befolyásolás ellen védene....
 
 <br />
 
