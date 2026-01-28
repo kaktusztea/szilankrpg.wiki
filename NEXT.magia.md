@@ -11,6 +11,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
   - Mágiaellenállás, mágikus akarat, Aurapárbaj
   - Módosítók
   - Aura kiterjesztés
+  - [Aura jellege](https://github.com/kaktusztea/szilankrpg/wiki/RAW.magia#var%C3%A1zsl%C3%B3-aura-jellege)
 - [Aura ADR](ADR.aura):  aktualizálni a példákat
 - A Mágiaellenállásnak külön oldal kell??
 - Aurafejlesztés képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
