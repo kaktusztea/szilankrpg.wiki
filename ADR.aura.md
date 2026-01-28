@@ -10,16 +10,16 @@
 ### → [Éles oldal: Aura, mágia akarata, mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
 ---
-⭕ Frissíteni ⭕
+⭕ Frissíteni a lenti, élesbe szánt anyagot ⭕
 
 ## Aura, Mágia Akarata, Mágiaellenállás
 
-Minden lélekkel rendelkező lény rendelkezik Aurával, amely az Erők Síkján öleli körbe, védelmezi a lelket. Az Aura a karakterek mágikus akarata és egyben Mágiaellenállása is (Asztrál, Mentál, Fizikai).
+Minden lélekkel rendelkező lény rendelkezik Aurával, amely az Erők Síkján öleli körbe, védelmezi a lelket. Az Aura a karakterek aktív mágikus akarata és egyben Mágiaellenállása is (Asztrál, Mentál, Fizikai).
 
 ### Aura Alap
 
 ```
-Aura Alap  =  Tsz x 2
+Aura Alap = Tsz x 2
 ```
 
 Az **Aura Alap** az Aura része, annak "bázisa", ami mindig jelen van. Egy karakter élete során megedződik, sokat tapasztal. Az **Aura Alap** értéke ebből a tapasztalásból származik, nem igényel semmilyen tanult képzettséget - értéke a **Tapasztalati Szint** (TSz) emelkedésével automatikusan nő.
@@ -37,16 +37,37 @@ Az aktuális **Aura** értékére az Aurafejlesztés ⭕LINK⭕ képzettség ad,
 
 ```
 Aura = Aura Alap
+
+Opcionális
      + Aurafejlesztés próba eredménye
      - Aura kiterjesztés
+
+Összhangok
+
+```
+
+
+```
+Aurafejlesztés próba (opcionális)
+
+  Aurafejlesztés + Önuralom +k10
 ```
 
 ```
-Aurafejlesztés próba:
- Aurafejlesztés + Önuralom +k10
+Nehézség  Bónusz
+9    →    +1
+12   →    +3
+15   →    +5
+18   →    +7
+21   →    +9
+24   →    +11
+27   →    +13
+30   →    +15
 ```
 
-Az **Aura** egy változó érték, amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurafejlesztés** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a **biztos tudás**t is, amit az `1`-es dobás (`k10`) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem. ⭕TODO: tisztázni, egyértelműsíteni⭕Ez a "**Biztos Aura**" a támadó felől, és a "**Tudatalatti Mágiaellenállás**" a védekező fél felől.
+
+
+Az aktuális **Aura** egy változó érték, sok tényező befolyásolhatja   amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurafejlesztés** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a **biztos tudás**t is, amit az `1`-es dobás (`k10`) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem. ⭕TODO: tisztázni, egyértelműsíteni⭕Ez a "**Biztos Aura**" a támadó felől, és a "**Tudatalatti Mágiaellenállás**" a védekező fél felől.
 
 ```
 Aura számítása

@@ -38,7 +38,7 @@
 ---
 ### Működés, kiterjesztés
 
-Parallel a gondolkodás: a Forma-fortélyok kiterjesztik az Arkánum képzettségeket, ahogy a Szabad Fortélyok (is) egyes képzettségeket.
+Parallel a gondolkodás: a Metódus-fortélyok kiterjesztik az Arkánum képzettségeket, ahogy a Szabad Fortélyok (is) egyes képzettségeket.
 
 Itt is lehet
 - Normál kiterjesztés
@@ -49,7 +49,7 @@ Itt is lehet
 ---
 ## Státusz
 
-Jelenleg mindegyik Forma-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md)).
+Jelenleg mindegyik Metódus-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md)).
 
 <br />
 

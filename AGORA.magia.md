@@ -20,6 +20,8 @@
 
 Átnézni, hogy mik adhassanak bónuszokat. Most 7 féle dolog.
 
+**MODELL-A**
+
 <br />
 
 ---

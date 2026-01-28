@@ -1,8 +1,6 @@
 ## Aura
 
-→ [ADR: Aura](ADR.aura) főoldal
-
-→ [Éles anyag: Aura, Mágia Akarata, Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
+[ADR: Aura](ADR.aura) főoldal
 
 <br />
 
@@ -26,6 +24,12 @@ Nevezzük át a képzettséget ??
 Több funkciója is van ugye: mágia arkánum is. Kell az univerzalis nev.
 
 <br />
+
+---
+## Sötétben kinyúlás Aurával, másik Aura keresgélése
+
+Észlelés próba
+
 
 ---
 ## Aurafejlesztés képzettség - Biztos tudás

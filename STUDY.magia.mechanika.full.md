@@ -180,7 +180,7 @@ k10 dobás Előny-Hátrány skáláján eltolás
 +1: Nyugalmi
 +2: Ceremoniális
 
-Forma fortély foka
+Metódus fortély foka
 -1: 1.fok
 +0: 2.fok
 +1: 3.fok
@@ -211,13 +211,13 @@ Magas Komplexitás (K=18)
 <br />
 
 ---
-## ⚡ 7. Példa Arkánum és Forma viszonyára
+## ⚡ 7. Példa Arkánum és Metódus viszonyára
 
 ```
 Arkánum
   Asztrálmágia: 7.szint
 
-Forma
+Metódus
   Bájitalok:    1.fok
   Szexuálmágia: 3.fok
 ```
@@ -233,7 +233,7 @@ Komplexitás: 12
 
 ```
 12   vs  7 + k10
-Hátrány-1 dobással (Bájitalok Forma)
+Hátrány-1 dobással (Bájitalok Metódus)
 
 Itt nem lesz Aurapárbaj, hiszen nincs
   Auraérintés a varázslat során.
@@ -243,7 +243,7 @@ Itt nem lesz Aurapárbaj, hiszen nincs
 
 ```
 12   vs   7 + k10
-Előny+1 dobással (Szexuálmágia Forma)
+Előny+1 dobással (Szexuálmágia Metódus)
 
 Auraérintés és Aurapárbaj szükséges.
 ```

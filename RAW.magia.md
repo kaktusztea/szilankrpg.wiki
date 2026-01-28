@@ -308,7 +308,7 @@ Valamilyen reform kéne a mostani helyett, mert az elég béna.
 
 Drágakőmágia külön Tradíció lesz.
 
-Rúnamágia mágikus Forma lesz.
+Rúnamágia mágikus Metódus lesz.
 
 <br />
 

@@ -1,7 +1,7 @@
 # Aura értékének kiszámítási modelljei
 2026-01-23
 
-→ [ADR: Aura](ADR.aura) főoldal
+[ADR: Aura](ADR.aura) főoldal
 
 ---
 ✅`MODELL-A`: Fix származtatott érték, de lehet apránként tápolni
@@ -22,7 +22,7 @@
 
 ```
 Aura alapértéke
-  TSz + Önuralom
+  TSz + Önuralom   (⭕ vagy 2x TSz ⭕ ??)
 
 + kockadobás legyen?⭕
 + Plusz extrák (lásd lenn)
@@ -34,6 +34,8 @@ Aura alapértéke
 Próbadobás
  Aurafejlesztés + Önuralom + k10
 ```
+
+⭕Probléma: az Önuralom az Alap része is és a próbadobásban is részt vesz⭕
 
 | **Aurafejlesztés<br>Próba Nehézség** | **Aura bónusz** |
 | :----------------------------------: | :-------------: |
@@ -53,11 +55,11 @@ Próbadobás
   - Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)
     - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aurából
 
-### Plusz-2: Forma (Módszer) 3. foka
+### Plusz-2: Metódus 3. foka
 
-Adjon a Forma `3.foka` extra `+2` Aurát ad az adott varázslatra ??? ⭕
+Adjon a Metódus `3.foka` extra `+2` Aurát ad az adott varázslatra ??? ⭕
 
-Ez csak random ötlet. És ne feledjük, a Forma-fortély ad már amúgy is más bónuszt! ⭕
+Ez csak random ötlet. És ne feledjük, a Metódus-fortély ad már amúgy is más bónuszt! ⭕
 
 ### Plusz-3: Amulett, varázstárgy, ereklye
 

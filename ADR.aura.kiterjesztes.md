@@ -1,7 +1,7 @@
 # Tervezésnapló: Varázslók hatótávja, aurakiterjesztés
 **2026-01-05**
 
-→ [ADR: Aura](ADR.aura) főoldal
+[ADR: Aura](ADR.aura) főoldal
 
 ## ⚜️MODELL-A: Lépték szerinti csökkenés
 
@@ -51,10 +51,5 @@ Csatatér
 - Nincs limit
 - Szellemkéz kiterjesztéssel: `1/m` Aura csökkenés
 - Gömbben kiterjesztett Aura: `3/m ` Aura csökkenés  (vagy `2`?)
-
----
-## Sötétben kinyúlás Aurával, másik Aura keresgélése
-
-Észlelés próba
 
 ---
