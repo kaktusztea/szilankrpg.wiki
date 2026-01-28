@@ -2,10 +2,6 @@
 
 ## Csinálható
 
-- VÉ csökkenés: 1 mező legyen, ne lista
-  - ebben az akkumulált érték legyen
-  - legyen mindegy, hogy +/- érték van -e benne, kezelje ugyanúgy
-  - az aktuális harcértékekből vonódjon le
 - [CÉ Módosítók](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k): Karakteralkotóba tegyük be ezeket is választható menübe
 - BUG: Íves bónusz helye jobb vagy bal oldalon
   - `V/S` és `S/V` van a fegyvereknél. Mutatja az elsődleges/másodlagos támadási típust.
