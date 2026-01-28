@@ -30,6 +30,9 @@ Minden szekcióban belinkelni az egyes ADR-eket, hogy abból melyik modell kerü
 
 <br />
 
+—
+Raw mágia: Arkánumokhoz ötletek-et kimozgatni. 
+
 ---
 ## Aktualizálni
 
