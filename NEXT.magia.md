@@ -96,7 +96,7 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 
 
 ---
-## [ADR: varázslás Formák](STUDY.magia.metodusok)
+## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
 
 Kidolgozni őket, kapcsolatukat az arkánumokkal
 
