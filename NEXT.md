@@ -14,6 +14,13 @@ Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/
 <br />
 
 ---
+## json data
+
+Nincsenek már követelmények, lehet egyszerűsíteni!
+
+<br />
+
+---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.

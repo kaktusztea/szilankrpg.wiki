@@ -24,6 +24,60 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+## Komponensek -🟣Freevo ötletei
+
+- ⭕ Ezeket beolvasztani ide: STUDY.magikus.komponensek.osszhangok
+- ⭕ Utána írni Freevo-nak, hogy az éles oldalt és ezt a STUDY oldalt nézze át.
+
+@"Szilánk komponensek, összhangok - sorting" doksi felhasználható
+
+Egy adott Tradíció
+
+- A. megfelelő típusú varázslatok
+- B. mindegy mi az, de vannak valamilyen komponensek
+  - minél többet teszel bele, annál könnyebb ellőni
+    - Erősséget növel vagy Komplexitást csökkent
+- C. Gyűjthetsz limitált mennyiségű drágakövet, amiket kimeríthetsz, de (végleg) elhasználódhat
+  - Mágia slotot ad (?)
+- D. Drágakövet meg kell kötnöd az Aurádban
+  - minden használat csökkenti az akt. Aurádat
+
+<br />
+
+---
+## Resource management (🟣Freevo)
+
+Beilleszteni STUDY vagy ADR doksiba.
+
+Ha túlhasználod a mágiát (Erősségre). Manatúlcsordulás.
+- fizikai károsodás. ÉP sebzés.
+- megőrülsz, elméd megborul.
+
+Lehet ezeket külön mágia Tradíciókra szabni.
+
+<br />
+
+---
+## Mágia stabilitása (🟣Freevo)
+
+Beilleszteni STUDY vagy ADR doksiba.
+
+- Bizonyos helyek bizonytalanabbá teszik.
+- pl. Elátkozott vidéken bizonytalanabb a mágia
+
+Káosz hatás hogy érvényesül. `2 db` kocka dobás:
+- `1.kocka`: milyen **jellegű** hatás (nem konkrét, így ad lehetőséget a játékosnak, KM-nek)
+- `2.kocka`: mekkora értékben (Erősségben)
+
+Sokadik varázslatnál v Erős varázslatnál
+- kiszámíthatatlanabb lesz a mágia
+- pl. Szeráfi alkuval varázslóknál (így a tűzvarázsló hengereket is lehetne korlátozni)
+
+🟢 BÁLINT: ⭕ez egy nagyon fontos dolog!!⭕ Ha a nagy Erősségű varázslatok instabilitást okoznak, azzal tök jól lehet korlátozni a fűnyíró tarológépeket és az ötletesebb mágiákra kényszeríteni a játékosokat.
+
+<br />
+
+---
 ##  Aktuális fullos mágia modellnél
 
 Minden szekcióban belinkelni az egyes ADR-eket, hogy abból melyik modell került felhasználásra.
@@ -31,7 +85,7 @@ Minden szekcióban belinkelni az egyes ADR-eket, hogy abból melyik modell kerü
 <br />
 
 —
-Raw mágia: Arkánumokhoz ötletek-et kimozgatni. 
+Raw mágia: Arkánumokhoz ötletek-et kimozgatni.
 
 ---
 ## Aktualizálni
