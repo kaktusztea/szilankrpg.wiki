@@ -17,6 +17,7 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 - Tetszhalál
 - Pszi ostrom (még nem tudjuk, használjuk -e)
 
+<br />
 
 ---
 ## Aurafejlesztés képzettség részei lesznek alapból
@@ -27,6 +28,7 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 - Ébredés: fix Nehézségre kell dobni. Elalváskor "le lehet tiltani" fogadó oldalon.
 - Testhő változtatás: Csak megfagyás és hőguta elkerülése. Semmi más. Változó Nehézség.
 
+<br />
 
 ---
 ## Nem pszí, hanem mágia formulák lesznek
@@ -40,11 +42,14 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 - Pszeudó. Ez Aurafejlesztés, - mint arkánum -  formula
 - Szinesztézia: Természeti jelenségek arkánum
 
+<br />
 
 ---
 ## [Slan diszciplínák](STUDY.slan.diszciplinak)
 
 Lásd ott.
+
+<br />
 
 ---
 ## ⚜️ Codex diszciplínái
@@ -83,6 +88,7 @@ Review kell.
 | Tagadás                             |                  |
 | Teaszűrő                            | mérgek kiszűrése |
 
+<br />
 
 ---
 ## 💡 Saját diszciplína ötletek
@@ -98,6 +104,7 @@ Review kell.
 - Telepátia hatótáv növelő (Pl Ascyra ezt használta a "hazatelefonálásra")
 - Megnöveli a lehetséges telepátia hatótávot
 
+<br />
 
 ---
 ## Shadowrun diszciplínák
@@ -109,6 +116,7 @@ Review kell.
   - Többet sebez, de csak FP-t. Van "Visszafogott csapás" taktika.
 - Távoli csapás
 
+<br />
 
 ---
 ### [Kráni-pszi](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true)
@@ -135,6 +143,7 @@ Review kell.
 - Manaháló detekció
 - Mágiaismeret
 
+<br />
 
 ---
 ## NEM KELL ❌

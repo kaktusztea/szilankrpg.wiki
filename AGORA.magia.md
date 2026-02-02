@@ -1,5 +1,7 @@
 # AGÓRA - Mágia átbeszélendők személyesen
 
+🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+
 <br />
 
 ## Összhangok hatása Erősségre
@@ -42,6 +44,21 @@ Jó ez a keret modell?
 ## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA
 
 [bővebben itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre-vita)
+
+<br />
+
+---
+## Pszí ⭕VITA
+
+- [Pszí modell](ADR.pszi.modell)
+- [Diszciplínák](STUDY.pszi.diszciplinak)
+
+🟢Bálint:
+- szűnjön meg a Pszí-használat és a Pszí-alkalmazás.
+- maradjon 2 diszciplína, de önnálló képzettségekként:
+  - Telepátia, Telekinézis
+  - Ne legyen Aurafejlesztés képzettséggel kapcsolatuk (?)
+  - Legyen valami követelmény, hogy ne vehesse fel egy sudribunkó kimaxolva?
 
 <br />
 

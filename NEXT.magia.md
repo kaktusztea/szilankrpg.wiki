@@ -54,6 +54,12 @@ Bálint: a Pszít szűkítsük le 2 formulára:
 Legyenek képzettségek és kész.
 Nem is kell függeniük Aurafejlesztéstől.
 
+Frissíteni ezeket:
+- [ADR.pszi.modell](ADR.pszi.modell.md)
+- [STUDY.pszi.diszciplinak](STUDY.pszi.diszciplinak.md)
+
+AGORA.magia alá
+
 <br />
 
 ---
