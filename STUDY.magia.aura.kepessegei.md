@@ -4,15 +4,25 @@
 
 <br />
 
----
-## Elemi mágia ellen védjen az Aura?
+## Aurára ható varázslatok
 
-Ezek ellen véd alapból:
-- Asztrál
-- Mentál
-- Fizikai változtatás
+### `1.`Ezeknél az áldozat Aurája védhet
+
+- asztrál
+- mentál
+- átváltoztatós
+
+### `2.` Elemi mágia ellen védjen az Aura?
 
 Ha Elemi mágia ellen is, akkor az nerfeli a direkt harci mágiát. Elemi lövedék ellen?
+
+Pl. Túzmágia:
+- felgyújtani valakit: aurára ható és véd is ellene
+- rálövök tűznyilat (nem aurára ható). VAGY lehet, hogy az ellen IS hat.
+
+### `3.` Varázslás hosszára is hat
+
+Aurára ható varázslatokat tovább tartson elvarázsolni?
 
 <br />
 
@@ -34,16 +44,13 @@ Több funkciója is van ugye: mágia arkánum is. Kell az univerzalis nev.
 ---
 ## Aurafejlesztés képzettség - Biztos tudás
 
+Legyenek ilyen szinthez kötött követelmények?
+
 - 4: Szellemkéz kiterjesztés
 - 7: Zóna kiterjesztés
 - ??: Aurarejtés/hamisítás
 - stb. ez már a Metamágia teritóriuma
 
-
-### Aurára ható és nem aurára ható varázslatok
-
-(Gyulladj meg (aurára ható, az véd is), rálövök (nem aurára ható))
-→ Aurára ható: tovább tart varázsolni
 
 ---
 ## [Aurarejtés](STUDY.pszi.diszciplinak)

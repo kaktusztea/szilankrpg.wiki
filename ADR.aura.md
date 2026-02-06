@@ -10,7 +10,8 @@
 ### → [Éles oldal: Aura, mágia akarata, mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
 
 ---
-⭕ Frissíteni a lenti, élesbe szánt anyagot ⭕
+
+⭕ Frissíteni a lenti, élesbe szánt anyagot, jelenleg elavult! ⭕
 
 # Aura, Mágia Akarata, Mágiaellenállás
 
@@ -33,7 +34,7 @@ Az **Aura Alapon** felül lehetséges - védelmi, vagy mágikus célokból - kon
 <br />
 
 ---
-### Aura aktuális értéke
+## Aura aktuális értéke
 
 Az aktuális **Aura** értékét az **Aura Alap** határozza meg, de eze kívül számos más tényező is befolyásolhatja.
 

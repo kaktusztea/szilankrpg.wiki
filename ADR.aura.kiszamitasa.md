@@ -11,9 +11,11 @@
   - Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
   - Rossz, mert számolgatósabb.
 
-❌`MODELL-B`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+❌`MODELL-B`: Aura Alap + dobás Aura célszámra
 
-❌`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
+❌`MODELL-C`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+
+❌`MODELL-D`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
 <br />
 
@@ -28,14 +30,14 @@ Aura alapértéke
 + Plusz extrák (lásd lenn)
 ```
 
-### Plusz-1: Sikeres Aurafejlesztés dobás bónusza
+### Plusz-1: Sikeres Aurafejlesztés dobás bónusza  - Támadó Aura +/-
 
 ```
 Próbadobás
  Aurafejlesztés + Önuralom + k10
 ```
 
-⭕Probléma: az Önuralom az Alap része is és a próbadobásban is részt vesz⭕
+⭕Probléma: az Önuralom az Alap része is és a próbadobásban is részt vesz. Az Alapban mindenképp maradjon meg.⭕
 
 | **Aurafejlesztés<br>Próba Nehézség** | **Aura bónusz** |
 | :----------------------------------: | :-------------: |
@@ -51,38 +53,39 @@ Próbadobás
 - Siker esetén ad bónuszt.
 - Rontás esetén:
   - levonás Aurára: -2, ami azonnal, az adott támadás/védekezésnél már rögtön érvényesül.
-  - De lehet, hogy még így is sikerül. Nem auto kudarc.
+  - De lehet, hogy még így is sikerül. Nem automatikus a kudarc.
   - ⭕VITA⭕Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)
-    - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aurából
+  - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aura a tárgyakból.
 
-
-### Plusz-2: Metódus 3. foka
+### Plusz-2: Metódus 3. foka  - Támadó Aura +/-
 
 Adjon a Metódus `3.foka` extra `+2` Aurát ad az adott varázslatra ??? ⭕
 
 Ez csak random ötlet. És ne feledjük, a Metódus-fortély ad már amúgy is más bónuszt! ⭕
+(Előny-Hátrány Komplexitás dobásra)
 
-### Plusz-3: Amulett, varázstárgy, ereklye
+### Plusz-3: Amulett, varázstárgy, ereklye - Védő Aura +/-
 
-- átlagos amulett max 10% extrát adnak
+- nagyon konkrét esetekben, helyzetben valami/valaki ellen véd: ⚡Példa: csak idős nők bájolása ellen véd :)
+- átlagos amulettek max 10% extrát adnak
 - de vannak epikus erejű varázstárgyak, mágikus ereklyék
-- ne feledjük, hogy Aurát kell megkötni bennük
+- ne feledjük, hogy saját Aurát kell megkötni bennük!
 
-⚡Példa: csak idős nők bájolása ellen véd :)
-
-### Plusz-4: Szituáció, összhang
+### Plusz-4: Szituáció, összhang - Támadó kockadobás E/H
 
 Ez a célpont Aurája által jellemzett körülmény. ⭕CSAK HA VAN KOCKADOBÁS!!!⭕
+
+⭕VAGY STATIKUS BÓNUSZ LEGYEN? Használni kéne az Kockadobás E/H rendszert is a Bónuszoknál!⭕
 
 ```
 Előny-Hátrány skálán eltolás (k10)
 
 -2: ⭕
 
--1: Friss szerelmes érzelmét elorozni
+-1: Friss szerelmes érzelmét elorozni (nehezebb)
 
 +1: frissen összetört szívű fiatal
-    ficsúrt asztrálmágiával elbájolni
+    ficsúrt asztrálmágiával elbájolni (könnyebb)
 
 +2: ⭕
 ```
@@ -115,19 +118,19 @@ Olyan érzelmi befolyás, ami
   Aura Alap diff: -3 ilyen Asztrál hatás ellen
 ```
 
-### Plusz-5: Litániák, versek
+### Plusz-5: Litániák, versek  - Védő Aura +
 
 Mormolásuk védhet.
 
-### Plusz-6: képzettségek másodlagos hatásai
+### Plusz-6: képzettségek másodlagos hatásai  - Védő Aura +/-
 
 Pl. Hajózás: nyílt vízen védhet.
 
-### Plusz-7: Spéci misztikus fortély
+### Plusz-7: Spéci misztikus fortély  - Védő Aura +/-
 
 Egy adott típusú befolyásolás ellen védene....
 
-<br />
+<br /><br />
 
 ---
 ## ⚜️`MODELL-B`: Aura Alap + dobás Aura célszámra
@@ -177,10 +180,10 @@ Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kel
 - Jó, mert a magasabb TSz továbbra is erős Aura alapot ad
 - Rossz, mert számolgatósabb, nincs fix aktuális Aura érték
 
-<br />
+<br /><br />
 
 ---
-## ⚜️`MODELL-B`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+## ⚜️`MODELL-C`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
 
 ```
 Aura = szint  x  (3 + Aurafejlesztés képzettség)
@@ -208,7 +211,7 @@ Aura = 4 x 3 = 12
 <br />
 
 ---
-## ⚜️`MODELL-C`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
+## ⚜️`MODELL-D`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
 
 [8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/szilankrpg/raw/master/archive/odt.work/aura.modell-b.ods?raw=true)
 
