@@ -38,7 +38,7 @@ Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány 
 Max E:   1 db
 Max E-1: 1 db
 Max E-2: 1 db
-1 - (Max E-3): bármennyit
+1 ... (Max E-3): bármennyit
 ```
 
 Példa: Vulgármágia Tradíció: `7.szint`
