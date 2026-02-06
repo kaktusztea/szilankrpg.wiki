@@ -47,7 +47,7 @@ Példa: Vulgármágia Tradíció: `7.szint`
 7 E:   1 db
 6 E:   1 db
 5 E:   1 db
-1 ... 4 E: bármennyit
+1..4 E: bármennyit
 ```
 
 🔆 Magasabb **E** varázslat slotot is felhasználhatsz alacsonyabb **E** céljára - ha valamiért ezt akarnád. Például ha már elhasználtad `6E` varázslatodat, akkor még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
