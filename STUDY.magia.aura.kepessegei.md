@@ -4,22 +4,77 @@
 
 <br />
 
+---
+## Aurabontás - ✅ Agóra
+
+- Aurahangolás arkánum Formulája
+- Komplexitás: `6.szint`
+- Statikusan `-2 Aura pont` az célpontnál
+- mint a `VÉ` csökkentés, de inkább magasabb szintű ellenfelek ellen érdemes
+
+Elvesztett Aura pontok visszatérése az áldozatnál:
+- `1 / óra`, mint az FP
+- `1` körös visszanyerés próba, ugyanaz a táblázat
+  - Rontás esetén:
+    - annyit veszít, amennyit vissza akart nyerni
+    - Óránként `1x` próbálkozhat
+
+<br />
+
+---
 ## Aurára ható varázslatok
 
-### `1.`Ezeknél az áldozat Aurája véd
+### `1.`Ezeknél az áldozat Aurája véd - ✅ Agóra
 
 - asztrál
 - mentál
 - átváltoztatós
 
-✅ Agóra: OK
+### `2.` Elemi mágia ellen védjen az Aura? - ✅ Agóra
 
-### `2.` Elemi mágia ellen védjen az Aura?
-
-✅ Agóra:
 - ami Aurán belül hat, az ellen véd. Pl. felgyújtani valakit (az egész embert)
 - akaratod elleni teleportálás ellen is véd
 - Kívülről jövő Elemi mágia ellen ne hasson. Pl. rálövök tűznyilat.
+
+<br />
+
+---
+## Auraérintés érzékelése - ✅ Agóra
+
+```
+Képzettségpróba
+
+(Aurahangolás + Érzékenység)
+```
+
+```
+Nehézségek
+
+Varázslatnál
+  = Varázslat Erőssége
+
+Aurabontásnál
+  = 12 (?⭕TODO)
+
+```
+
+<br />
+
+---
+## Aura "leengedése"
+
+Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.
+
+<br />
+
+---
+##  0 értékű Auránál
+
+- [Zavar (1) Kizökkent](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-zavar-1-kiz%C3%B6kkent) Státusz - ✅ Agóra
+- magabiztosság elszáll, zavarodottság
+- Emberismeret képzettségpróbára `Hátrány-2` -  Befolyásolás ellen
+
+Pl. gazdag özvegy, akinek csak Aurahangoláse van és ledominál más nemeseket és befolyásolja őket.
 
 <br />
 
@@ -28,39 +83,28 @@
 
 Észlelés próba??
 
+<br />
 
 ---
-## Aurahangolás arkánum formulák
+## Aurahangolás-arkánum formulái
 
-- [Aurarejtés](STUDY.pszi.diszciplinak):  fortély legyen az Aurahangolás arkánum alá, vagy sima Formula?
+- [Aurarejtés](STUDY.pszi.diszciplinak): fortély legyen az Aurahangolás arkánum alá, vagy sima Formula?
 - Aurahamisítás
+- stb
 
 
 ---
-## Tegumentum
+## Varázsló aura jellege
+
+A varázsló személyiségétől, aurájától függően mást és mást érezhet az áldozat, ha a mágia aktiválódik rajta.
+
+Ha a varázsló odafigyel ennek elrejtésére (lásd fenn: Aurarejtés), akkor az áldozat nem érzi ezt.
+
+<br />
+
+---
+## Tegumentum - ✅ Agóra
 
 Épületek Aurája! Legyen.
-
-✅ Agóra: OK
-
-<br />
-
----
-## Fizikai hatás távoli létrehozása ⭕Ezt inkább a varázsláshoz⭕
-
-Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, hogy hatékonyabb/ésszerűbb, mi értelme lenne távolról „rálőni” az áldozatra - mint ahogy azt "kéne" :)?
-
-**Megoldás**:
-- minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
-- plusz célzást is kell dobni
-
-<br />
-
----
-### Mágikus tárgyak készítése ⭕Ezt inkább a varázsláshoz⭕
-
-- Auramegkötés: bele kell kötnöm az Aurámból
-- Max. az Aurahangolás szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
-- szimpatikus viszonyba kerülsz velük
 
 ---

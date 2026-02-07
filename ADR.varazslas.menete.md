@@ -34,3 +34,9 @@ Ha a támadóé eléri a a lentiekkel.
 Sikerül -e a mágia komplexitását megdobni.
 
 ---
+## Egyedi szituációk
+
+### Érzelmi befolyás, ami tudat alatt kedvére van a célpontnak
+
+Támadó varázsló: `Előny+1` Aurapárbaj dobásra
+

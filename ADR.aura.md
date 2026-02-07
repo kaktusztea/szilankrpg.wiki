@@ -1,9 +1,10 @@
 # Tervezésnapló: Aura modell
 **2024-04**
 
+- [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
 - [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei)
+- [ADR: Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
 - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
-- [ADR: Aura értékének kiszámítási modelljei](ADR.aura.kiszamitasa)
 - Hogyan számoljuk a Mágiaellenállást?
 
 ---
@@ -11,7 +12,8 @@
 
 ---
 
-⭕ Frissíteni a lenti, élesbe szánt anyagot, jelenleg elavult! ⭕
+## ⭕TODO↓ Kimozgatni a hasznos részeket a lenti, elavult anyagból ADR oldalak alá. A többit törölni ⭕
+
 
 # Aura, Mágia Akarata, Mágiaellenállás
 

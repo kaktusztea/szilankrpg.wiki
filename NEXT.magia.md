@@ -7,24 +7,57 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Aura témák rendbetétele, frissítése, szeparálása
 
-- Aura éles oldal: legyen egy főoldal és aloldalak.
-  - Mágiaellenállás, mágikus akarat, Aurapárbaj
-  - Módosítók
-  - Aura kiterjesztés
-  - [Aura jellege](https://github.com/kaktusztea/szilankrpg/wiki/RAW.magia#var%C3%A1zsl%C3%B3-aura-jellege)
-- [Aura ADR](ADR.aura):  aktualizálni a példákat
-- A Mágiaellenállásnak külön oldal kell??
-- Aurahangolás képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
-    - Csak kis mértékű **bónuszt** ad az Aura értékére.
-    - Karakteralkotót hozzáigazítani
-- Aura kiterjesztése: lejön az Aura értékéből. Már nem matek modell határozza meg, hanem helyszín jellege (nagysága) fixen.
-- Aura "leengedése". Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.
+- [Aura ADR](ADR.aura)
+  - Aloldalak struktúrája még nincs kész - megcsinálni
+  - Kimozgatni a hasznos részeket a lenti, elavult anyagból ADR oldalak alá. A többit törölni.
+- Mágiaellenállásnak külön oldal kell??
 - Aurapárbaj fogalmának bevezetése. Work és Éles doksikban.
 
 <br />
 
 ---
+## [Fullos Mágia mechnika work oldal](STUDY.magia.mechanika.full)
+
+- Tartalomjegyzékeinek frissítése
+  - `2` tartalomjegyzék
+  - Home nyitoóldal tartalomjegyzékkel szinkronba hozni
+  - ADR: Aura aloldalak struktúrája még nincs kész, azt is megcsinálni
+- Hozzáigazítani a fullos oldal struktúráját az új, egységes tartalomjegyzékhez
+
+<br />
+
+
+---
+## [Aurapárbaj módosítói](ADR.auraparbaj.modositoi) oldal rendbeszedése
+
+A tartalom már jó, de formázni, fogalmazni.
+
+<br />
+
+---
+## Fizikai hatás távoli létrehozása ⭕Ezt inkább a varázsláshoz⭕
+
+Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, hogy hatékonyabb/ésszerűbb, mi értelme lenne távolról „rálőni” az áldozatra - mint ahogy azt "kéne" :)?
+
+**Megoldás**:
+- minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
+- plusz célzást is kell dobni
+
+<br />
+
+---
+### Mágikus tárgyak készítése ⭕Ezt inkább a varázsláshoz⭕
+
+- Auramegkötés: bele kell kötnöm az Aurámból
+- Max. az Aurahangolás szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
+- szimpatikus viszonyba kerülsz velük
+
+<br />
+
+---
 ## Mágikus komponensek, összhangok
+
+⭕TODO: Összhangoknál is nézzük át a +/- Előny/Hátrány módosítókra átállást ⭕
 
 Egyesíteni
 - [Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
@@ -77,7 +110,7 @@ Sokadik varázslatnál v Erős varázslatnál
 
 🟢 BÁLINT: ⭕ez egy nagyon fontos dolog!!⭕ Ha a nagy Erősségű varázslatok instabilitást okoznak, azzal tök jól lehet korlátozni a fűnyíró tarológépeket és az ötletesebb mágiákra kényszeríteni a játékosokat.
 
-🟡 Márk: Amúgy is csak 3 slot van, inkább narratív elem legyen. Pl. csatatéren iszonyú mennyiségű mágia hatása ✅
+🟡 Márk: Amúgy is csak 3 slot van, inkább narratív elem legyen. Pl. csatatéren iszonyú mennyiségű mágia hatása - ✅ Agóra
 
 <br />
 

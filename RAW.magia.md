@@ -266,13 +266,6 @@ Játéktechnikailag még nem tudom, mi értelme lenne, de jól hangzik :)
 <br />
 
 ---
-## Varázsló aura jellege
-
-A varázsló személyiségétől, aurájától függően mást és mást érezhet az áldozat, ha a mágia aktiválódik rajta. Ha a varázsló odafigyel ennek elrejtésére (+3 szegmens pl.) akkor az áldozat nem érzi ezt.
-
-<br />
-
----
 ## Ceremoniális mágiák
 
 Kidolgozni őket és több misztikumot, bizonytalanságot bele.

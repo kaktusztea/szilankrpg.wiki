@@ -72,8 +72,9 @@
 
 - [ADR: Aura főoldal](ADR.aura)
   - [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei) (egyedi kérdések, problémák)
+  - [ADR: Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
   - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
-  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.kiszamitasa)
+  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
 - [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
 - [ADR: Mágia Erőssége](ADR.magia.erossege)
 - [ADR: Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
@@ -155,7 +156,7 @@
 
 - [ADR: Aura főoldal](ADR.aura)
   - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
-  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.kiszamitasa)
+  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)

@@ -25,11 +25,11 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
   - Új: Varázslat Komplexitása ([ADR](ADR.formulak.komplexitasa)) (⭕dupla-1)
   - Példa Erősség és Kompexitás értékeire és viszonyára
   - Példa Arkánum és Metódus viszonyára
-- Aura, Mágia akarata, Mágiaellenállás ([ADR](ADR.aura))
-  - Aura kiszámítása, tápolása, Mágiaellenállás ([ADR](ADR.aura.kiszamitasa))
+- Aura ([ADR](ADR.aura))
+  - Aura számítása, Mágiaellenállás ([ADR](ADR.aura.szamitasa.magiaellenallas))
+  - [Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
   - Aura képességei ([STUDY](STUDY.magia.aura.kepessegei))
-  - Aurakiterjesztés varázsló részéről ([ADR](ADR.aura.kiterjesztes.md))
-  - Auraérintés, Aurapárbaj (⭕TODO⭕dupla-1)
+  - Aurakiterjesztés, Varázslók hatótávja ([ADR](ADR.aura.kiterjesztes.md))
 - Mágia metódusok ([STUDY](STUDY.magia.metodusok))
 - Mágikus komponensek, összhangok ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md);  [STUDY](STUDY.magikus.komponensek.osszhangok.md))
 - Mágikus Hatások, Státuszok ([STUDY](STUDY.magikus.hatasok.statuszok))
@@ -296,7 +296,35 @@ Auraérintés és Aurapárbaj szükséges.
 <br />
 
 ---
-## 8. Aurakiterjesztés varázsló részéről
+## 8. Auraérintés, Aurapárbaj, Mágiaellenállás
+
+A mágikus akaratok összemérése történik.
+
+Ha másik személy a mágia célpontja, akkor a varázslat bejuttatásához sorban ezekre van szükség:
+- Auraérintés
+- Aurapárbaj: eldönti, kinek a mágikus akarata érvényesül.
+
+```
+Aura alap
+  2x (TSz + Önuralom)
+```
+
+```
+Varázsló       Célpont
+  akarat        Mágiaellenállás
+
+Aura Alap      Aura alap
++ összhangok   + összhangok
++ extrák       + extrák
++ k20          + 10
+```
+
+Ha a varázslóé az erősebb aktuális Aura, akkor hat a célpontra a varázslat.
+
+<br />
+
+---
+## 9. Aurakiterjesztés varázsló részéről
 
 → [MODELL-A](ADR.aura.kiterjesztes)
 
@@ -325,18 +353,3 @@ Csatatér
   zóna: -15
 ```
 
-<br />
-
----
-## 9. Auraérintés, Aurapárbaj (mágikus akaratok összemérése)
-
-Ha másik személy a mágia célpontja, akkor a varázslat bejuttatásához sorban ezekre van szükség:
-- Auraérintés
-- Aurapárbaj: eldönti, kinek a mágikus akarata érvényesül.
-
-```
-Varázsló Aura   vs   Célpont Aura
-```
-
-
-Ha a varázslóé az erősebb aktuális Aura, akkor hat a célpontra a varázslat.

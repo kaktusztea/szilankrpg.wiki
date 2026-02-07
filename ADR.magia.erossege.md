@@ -6,19 +6,19 @@ Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyama
 ---
 ## Megoldási modellek
 
-- `MODELL-A`: Fentről csökkenő Erősség pool 1.
-- `MODELL-B`: Fentről csökkenő Erősség pool 2.
-- `MODELL-C`: Márk, Védő Értékhez hasonló, csökkenő érték
-- `MODELL-D`: Bálint, képzettség Nehézség, ami nő
-- `MODELL-E`: Mágia Erősség kumulatív érték vs threshold
-- `MODELL-F`: `FP` begyűjtése
-- `MODELL-G`: Kimerülés Rizikó varázslatnál
-- `MODELL-H`: Mágia Erőssége Erősség-próbával
+- ✅ `MODELL-A`: Fentről csökkenő Erősség pool 1.
+- ❌ `MODELL-B`: Fentről csökkenő Erősség pool 2.
+- ❌ `MODELL-C`: Márk, Védő Értékhez hasonló, csökkenő érték
+- ❌ `MODELL-D`: Bálint, képzettség Nehézség, ami nő
+- ❌ `MODELL-E`: Mágia Erősség kumulatív érték vs threshold
+- ❌ `MODELL-F`: `FP` begyűjtése
+- ❌ `MODELL-G`: Kimerülés Rizikó varázslatnál
+- ❌ `MODELL-H`: Mágia Erőssége Erősség-próbával
 
-Választás után:  `MODELL-A` Fentről csökkenő Erősség pool 1. ✅ ❌
-  - Ezt választottuk, mert {érvek felsorolása}
-  - Jó, mert {pozitív következmények felsorolása}
-  - Rossz, mert {negatív következmények felsorolása}
+Választás után: `MODELL-A` Fentről csökkenő Erősség pool 1. ✅
+  - Ezt választottuk, mert egyszerű
+  - Alacsonyabb Erősségű varázslatokat korlátlanul lehet varázsolni
+  - Nagyhatalmú varázslatok korlátos számosságúak
 
 <br />
 
