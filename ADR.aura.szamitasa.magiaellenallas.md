@@ -22,8 +22,6 @@
 ---
 ## ✅⚜️`MODELL-A`: Fix érték, lehet tápolni, Mágiaellenállás fix
 
-## Mágikus akarat, Mágiaellenállás
-
 
 ```
 Aura alap
@@ -31,13 +29,13 @@ Aura alap
 ```
 
 ```
-Varázsló       Célpont
-  akarat        Mágiaellenállás
+Varázsló         Célpont
+ akarata    vs    Mágiaellenállás
 
-Aura Alap      Aura alap
-+ összhangok   + összhangok
-+ extrák       + extrák
-+ k20          + 10
+Aura Alap        Aura alap
++ összhangok     + összhangok
++ extrák         + extrák
++ k20            + 10
 ```
 
 <br /><br />

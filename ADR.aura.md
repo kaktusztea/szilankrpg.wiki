@@ -5,7 +5,6 @@
 - [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei)
 - [ADR: Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
 - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
-- Hogyan számoljuk a Mágiaellenállást?
 
 ---
 ### → [Éles oldal: Aura, mágia akarata, mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
