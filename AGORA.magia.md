@@ -57,7 +57,7 @@ Jó ez a keret modell?
 - szűnjön meg a Pszí-használat és a Pszí-alkalmazás.
 - maradjon 2 diszciplína, de önnálló képzettségekként:
   - Telepátia, Telekinézis
-  - Ne legyen Aurafejlesztés képzettséggel kapcsolatuk (?)
+  - Ne legyen Aurahangolás képzettséggel kapcsolatuk (?)
   - Legyen valami követelmény, hogy ne vehesse fel egy sudribunkó kimaxolva?
 
 <br />

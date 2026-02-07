@@ -73,7 +73,7 @@ bónuszt ad
 ---
 ## Mágiaérzékelés
 
-Hova tartozik, mi a menete? Metamágia formula? Aurafejlesztés próba?
+Hova tartozik, mi a menete? Metamágia formula? Aurahangolás próba?
 
 <br />
 

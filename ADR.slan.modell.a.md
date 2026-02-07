@@ -18,7 +18,7 @@ Chi == Aura
 
    VAGY
 
-Chi = MIN(Harcművészet tradíció szint, Aurafejlesztés szint)
+Chi = MIN(Harcművészet tradíció szint, Aurahangolás szint)
 ```
 
 Minden képesség biztos tudásból mehessen.\

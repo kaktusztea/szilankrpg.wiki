@@ -17,16 +17,16 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 <br />
 
 ---
-## ⚜️`MODELL-A`: Nincs Pszí, Aurafejlesztés alkalmazásai vannak
+## ⚜️`MODELL-A`: Nincs Pszí, Aurahangolás alkalmazásai vannak
 
-**Aurafejlesztés** képzettség kell hozzá
+**Aurahangolás** képzettség kell hozzá
 
 - van diszciplina, ami benne van
 - van diszciplina, ami ezt (Erős) kiterjesztő fortéllyal használató csak
 
 
 Mechanika:
-- Alkalmazás módja: Aurafejlesztés képzettségpróba.
+- Alkalmazás módja: Aurahangolás képzettségpróba.
 - Adrenalinos helyzetben: Összpontosítás képzettségpróbát kellhet dobni.
 
 <br />
@@ -49,7 +49,7 @@ Ez így túl egyszerű és olcsó. Egy sima harcosnak is megéri mindig maxon ta
 
 Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
 - Mágikus akarat: varázsláskor (másra) ez adná az Aura erejét, ami ellen védekezni kell.
-- Aurafejlesztés: Mágiellenállást ad
+- Aurahangolás: Mágiellenállást ad
   - Lehetnének kiterjesztő fortélyok, hogy pl. `1` konkrét arkánum ellen +2 ellenállást ad.
 - Diszciplínák képzettség
   - Szintjei unlockolnak egyes kiterjesztő fortélyokat
@@ -58,7 +58,7 @@ Lehet, hogy kéne mégis külön 2 vagy 3 képzettség:
 
 <br />
 
-### Aurafejlesztés mint mágikus arkánum használata
+### Aurahangolás mint mágikus arkánum használata
 
 A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csak a [diszciplínázás](STUDY.pszi.diszciplinak) megy vele.
 

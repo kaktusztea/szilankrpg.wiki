@@ -2,7 +2,7 @@
 
 ## Csinálható
 
-- Aurafejlesztés képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
+- Aurahangolás képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
     - Csak kis mértékű **bónuszt** ad az Aura értékére.
     - Karakteralkotót hozzáigazítani
 - [CÉ Módosítók](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k): Karakteralkotóba tegyük be ezeket is választható menübe

@@ -13,9 +13,9 @@
 
 ❌`MODELL-B`: Aura Alap + dobás Aura célszámra
 
-❌`MODELL-C`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+❌`MODELL-C`: TSz és Aurahangolás közti fix matematikai kapcsolat
 
-❌`MODELL-D`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
+❌`MODELL-D`: TSz és Aurahangolás közti variált matematikai kapcsolat
 
 <br />
 
@@ -48,7 +48,7 @@ Aura VÉ:
 
 - Ha direkt csak Aurát bontanál a célpontnál
 - Statikusan `-2 aura`
-- Aurafejlesztés arkánum
+- Aurahangolás arkánum
 - Komplexitás: `6.szint`
 - mint a VÉ csökkentés, de inkább magasabb szintű ellenfelek ellen érdemes
 - Fix Formula Sebessége legyen.
@@ -62,7 +62,7 @@ Visszatérés áldozatnál:
 
 ### ✅ Agóra: Auraérintés érzékelése
 
-(Aurafejlesztés + Érzékenység) képzettségpróba
+(Aurahangolás + Érzékenység) képzettségpróba
 
 Nehézség:
 - Varázslatnál == Varázslat Erőssége
@@ -74,21 +74,21 @@ Nehézség:
  - magabiztosság elszáll, zavarodottság
 - Emberismeret Hátrány-2 befolyásolás ellen
 
-Pl. gazdag özvegy, akinek csak Aurafejlesztése van és ledominál más nemeseket és befolyásolja őket.
+Pl. gazdag özvegy, akinek csak Aurahangoláse van és ledominál más nemeseket és befolyásolja őket.
 
 
 
 
-### Plusz-1: Sikeres Aurafejlesztés dobás bónusza  - Támadó Aura +/-
+### Plusz-1: Sikeres Aurahangolás dobás bónusza  - Támadó Aura +/-
 
 ```
 Próbadobás
- Aurafejlesztés + Intelligencia + k10
+ Aurahangolás + Intelligencia + k10
 ```
 
 ⭕Probléma: az Önuralom az Alap része is és a próbadobásban is részt vesz. Az Alapban mindenképp maradjon meg.⭕ ✅ Agóra: Intelligencia lesz.
 
-| **Aurafejlesztés<br>Próba Nehézség** | **Aura bónusz** |
+| **Aurahangolás<br>Próba Nehézség** | **Aura bónusz** |
 | :----------------------------------: | :-------------: |
 |                 `9`                  |      `+1`       |
 |                 `12`                 |      `+3`       |
@@ -104,7 +104,7 @@ Próbadobás
   - levonás Aurára: -2, ami azonnal, az adott támadás/védekezésnél már rögtön érvényesül.
   - De lehet, hogy még így is sikerül. Nem automatikus a kudarc.
   - ⭕VITA⭕Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)
-    - ✅ Agóra:
+    - ✅ Agóra: 1 / óra (mint az FP
   - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aura a tárgyakból.
 
 ✅ Agóra:
@@ -164,7 +164,7 @@ Előny-Hátrány skálán eltolás (k10)
 ```
 
 
-⭕ TODO: ezeket Előny/Hátránya átalakítani⭕
+✅ Agóra: ⭕ TODO: ezeket Előny/Hátránya átalakítani⭕
 
 ```
 Érzelmi sokk
@@ -252,18 +252,18 @@ Képzettségszinttől függ. Aura TÉ/VÉ
 
 ```
 Aura = Aura Alap
-     + Aurafejlesztés próba eredménye
+     + Aurahangolás próba eredménye
      - Aura kiterjesztés
 ```
 
 ```
-Aurafejlesztés próba:
- Aurafejlesztés + Önuralom +k10
+Aurahangolás próba:
+ Aurahangolás + Önuralom +k10
 ```
 
-Az **Aura** egy változó érték, amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurafejlesztés** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a **biztos tudás**t is, amit az `1`-es dobás (`k10`) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem.
+Az **Aura** egy változó érték, amit úgy kapunk meg, hogy a varázsló és a védekező fél is **Aurahangolás** képzettségpróbát dob az **általa önként kiválasztott Nehézségre**. Természetesen választhatják a **biztos tudás**t is, amit az `1`-es dobás (`k10`) által elérhető maximum jelent - ilyenkor nyilván nem kell dobni sem.
 
-| Aurafejlesztés Próba<br>⭕TODO: más név? |       Aura       |
+| Aurahangolás Próba<br>⭕TODO: más név? |       Aura       |
 | :-------------------------------------: | :--------------: |
 |                 `3`   →                 | `2 + Aura alap`  |
 |                 `6`   →                 | `5 + Aura alap`  |
@@ -296,22 +296,22 @@ Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kel
 <br /><br />
 
 ---
-## ⚜️`MODELL-C`: TSz és Aurafejlesztés közti fix matematikai kapcsolat
+## ⚜️`MODELL-C`: TSz és Aurahangolás közti fix matematikai kapcsolat
 
 ```
-Aura = szint  x  (3 + Aurafejlesztés képzettség)
+Aura = szint  x  (3 + Aurahangolás képzettség)
 ```
 
 A `3` statikus alap azért van, hogy a képzettséget nem ismerő karakterek magas szinten azért rendelkezzenek számottevő Mágiaellenállással.
 
 ### ⚡ Példa-1
-Egy `5.` Szintü karakter, Aurafejlesztés: `6.szint`
+Egy `5.` Szintü karakter, Aurahangolás: `6.szint`
 ```
   Aura = 5 x (3+6) = 45
 ```
 
 ### ⚡ Példa-2
-Egy `4.` Szintü karakter, Aurafejlesztés nélkül (tapasztalt, átlagos NJK)
+Egy `4.` Szintü karakter, Aurahangolás nélkül (tapasztalt, átlagos NJK)
 ```
 Aura = 4 x 3 = 12
 ```
@@ -324,7 +324,7 @@ Aura = 4 x 3 = 12
 <br />
 
 ---
-## ⚜️`MODELL-D`: TSz és Aurafejlesztés közti variált matematikai kapcsolat
+## ⚜️`MODELL-D`: TSz és Aurahangolás közti variált matematikai kapcsolat
 
 [8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/szilankrpg/raw/master/archive/odt.work/aura.modell-b.ods?raw=true)
 

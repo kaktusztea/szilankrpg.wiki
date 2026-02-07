@@ -37,22 +37,13 @@ Aurára ható varázslatokat tovább tartson elvarázsolni?
 <br />
 
 ---
-## Auraiskola (aurafejlesztés név helyett)
-
-Nevezzük át a képzettséget ??
-
-Több funkciója is van ugye: mágia arkánum is. Kell az univerzalis nev.
-
-<br />
-
----
 ## Sötétben kinyúlás Aurával, másik Aura keresgélése
 
 Észlelés próba
 
 
 ---
-## Aurafejlesztés képzettség - Biztos tudás
+## Aurahangolás képzettség - Biztos tudás
 
 Legyenek ilyen szinthez kötött követelmények?
 
@@ -67,7 +58,7 @@ Legyenek ilyen szinthez kötött követelmények?
 
 Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
 
-Vagy Fortély legyen az Aurafejlesztés képzettséghez?
+Vagy Fortély legyen az Aurahangolás képzettséghez?
 
 <br />
 
@@ -91,7 +82,7 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 ### Mágikus tárgyak készítése ⭕Ezt inkább a varázsláshoz⭕
 
 - Auramegkötés: bele kell kötnöm az Aurámból
-- Max. az Aurafejlesztés szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
+- Max. az Aurahangolás szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
 - szimpatikus viszonyba kerülsz velük
 
 ---

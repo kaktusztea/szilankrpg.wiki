@@ -27,9 +27,9 @@ Aura Alap = Tsz x 2
 
 Az **Aura Alap** az Aura része, annak "bázisa", ami mindig jelen van. Egy karakter élete során megedződik, sokat tapasztal. Az **Aura Alap** értéke ebből a tapasztalásból származik, nem igényel semmilyen tanult képzettséget - értéke a **Tapasztalati Szint** (TSz) emelkedésével automatikusan nő.
 
-## Aurafejlesztés képzettség
+## Aurahangolás képzettség
 
-Az **Aura Alapon** felül lehetséges - védelmi, vagy mágikus célokból - konkrét gyakorlati képzéssel továbbfejleszteni az Aura erejét. Ezt reprezentálja az Aurafejlesztés ⭕LINK⭕ képzettség.
+Az **Aura Alapon** felül lehetséges - védelmi, vagy mágikus célokból - konkrét gyakorlati képzéssel továbbfejleszteni az Aura erejét. Ezt reprezentálja az Aurahangolás ⭕LINK⭕ képzettség.
 
 <br />
 
@@ -42,7 +42,7 @@ Az aktuális **Aura** értékét az **Aura Alap** határozza meg, de eze kívül
 Aura = Aura Alap
 
 Opcionális
-  + Aurafejlesztés próba eredménye
+  + Aurahangolás próba eredménye
   - Aura kiterjesztés
 
 Módosítók
@@ -53,12 +53,12 @@ Módosítók
 ```
 
 
-### Bónusz 1: Sikeres Aurafejlesztés dobás bónusza
+### Bónusz 1: Sikeres Aurahangolás dobás bónusza
 
 Ez egy opcionális próba, az alkalmazó által választott Célszámra. Ő dönt mekkora rizikót vállal.
 
 ```
-Aurafejlesztés + Önuralom +k10
+Aurahangolás + Önuralom +k10
 ```
 
 ```
@@ -114,7 +114,7 @@ Amennyiben az áldozat nem tud róla, hogy varázsolnak rá, olyankor a **Tudata
 
 ```
 Biztos Aura (TME):
-  Önuralom + Aurafejlesztés + 1
+  Önuralom + Aurahangolás + 1
   → X Aura
 ```
 
@@ -186,7 +186,7 @@ Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak szá
 ```
 TSz: 7 → Aura Alap = 14
 Önuralom: +3
-Aurafejlesztés - 7.szint
+Aurahangolás - 7.szint
 
 Biztos Aura (TME) = 24
   + 14 (Aura Alap)
@@ -198,7 +198,7 @@ Biztos Aura (TME) = 24
 ```
 TSz: 5 → Aura Alap = 10
 Önuralom: +1
-Aurafejlesztés - 5.szint
+Aurahangolás - 5.szint
 
 Biztos Aura (TME) = 15
   +10 (Aura Alap)
@@ -208,9 +208,9 @@ Biztos Aura (TME) = 15
 A varázsló megpróbálja asztrális befolyása alá vonni a nemesembert. Úgy dönt, nem dob, neki elég a Biztos Aura (24), áldozatát jóval gyengébbnek véli.
 
 A nemesember érzékeli az Auraérintést és úgy véli támadója jelentősen erősebb nála - kockázat.
-Szeretne `+25`-öt elérni az Aurafejlesztés próbadobás hatására, hogy Aura alapjával együtt `25`-as Aurát (Mágiaellenállást) érjen el (`10+15`).
+Szeretne `+25`-öt elérni az Aurahangolás próbadobás hatására, hogy Aura alapjával együtt `25`-as Aurát (Mágiaellenállást) érjen el (`10+15`).
 
-A `25`-ös Aurához `12`-es célszámot kell megdobnia az `Önuralom + Aurafejlesztés` képzettségpróbán:
+A `25`-ös Aurához `12`-es célszámot kell megdobnia az `Önuralom + Aurahangolás` képzettségpróbán:
 
 ```
 6 + k10  vs  12

@@ -194,7 +194,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 - Alap Nehézség: 6
 - Minden varázslás növeli ezt a Nehézséget harc közben.
 - Lehet skálázni is: ami erős, az jobban növeli (`[1;2;3]` ?)
-- Képzettség: Összpontosítás? Mágia Tradíció? Aurafejlesztés? Valamilyen származtatott érték? Képzettségek átlaga?
+- Képzettség: Összpontosítás? Mágia Tradíció? Aurahangolás? Valamilyen származtatott érték? Képzettségek átlaga?
 
 ### 🌀Előny-hátrány
 

@@ -19,7 +19,7 @@ Hogy modellezzük a Tradíciókat? Nem csak mágikus, de más jellegű tradíci�
 
 - A Tradíciók átfogó, primer képzettségek
 - Metamágia képzettség == Mágia Tradíció képzettség (ingyen)
-- Aurafejlesztést külön kell fejleszteni
+- Aurahangolást külön kell fejleszteni
 - Tradíció szint követelmények talán lehetnek
 
 #### 🌀Előny-hátrány

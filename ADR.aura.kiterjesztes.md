@@ -36,7 +36,7 @@ Csatatér
 ---
 ## ⚜️MODELL-B: fix hatótáv, nincs csökkenés
 
-`Aurafejlesztés képzettség x3 méter`
+`Aurahangolás képzettség x3 méter`
 
 - minden nem-pap
 - ezen kívül nem tudsz varázsolni

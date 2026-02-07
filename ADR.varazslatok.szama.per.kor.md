@@ -38,7 +38,7 @@ At-Will
 ### 🔆 2. megbeszélésre   ⭕⭕TODO⭕⭕
 
 - Mi lenne, ha max akkora varázslatot lehetne harcban ellőni, ami belefér a Varázskeretbe
-- Át lehetne pakolni Aurafejlesztés képzettség pontokból Varázskeretbe. 1:1 ? 🔺B: ezt ne🔺
+- Át lehetne pakolni Aurahangolás képzettség pontokból Varázskeretbe. 1:1 ? 🔺B: ezt ne🔺
 
 Most a max Varázskeret: 51 (21 + 15 + 15)
 

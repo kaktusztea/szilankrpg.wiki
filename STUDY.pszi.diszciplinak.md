@@ -1,8 +1,8 @@
 # Pszí Diszciplínák
 
-Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a többi meg része lesz alapból az Aurafejlesztés képzettségnek.
+Pszí nem lesz, az erőseket szétszórjuk Aurahangolás-fortélyokba, a többi meg része lesz alapból az Aurahangolás képzettségnek.
 
-## Aurafejlesztést kiterjesztő fortélyok lesznek
+## Aurahangolást kiterjesztő fortélyok lesznek
 
 - Auraérzékelés
 - Aurarejtés
@@ -20,7 +20,7 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 <br />
 
 ---
-## Aurafejlesztés képzettség részei lesznek alapból
+## Aurahangolás képzettség részei lesznek alapból
 
 - Aurakiterjesztés
   - Szellemkéz
@@ -39,7 +39,7 @@ Pszí nem lesz, az erőseket szétszórjuk Aurafejlesztés-fortélyokba, a több
 - Csettintés. Helyette Auraérintés és akkor lehet. Vagy ha van mentálfonalad
 - Tudati háló: Mentálmágia.
 - Zavarás: Ez Metamágia, vagy Mentálmágia
-- Pszeudó. Ez Aurafejlesztés, - mint arkánum -  formula
+- Pszeudó. Ez Aurahangolás, - mint arkánum -  formula
 - Szinesztézia: Természeti jelenségek arkánum
 
 <br />
@@ -157,7 +157,7 @@ Ezeket kiszórtuk. Archívált lista.
 - Hatodik érzék
   - Ez az Észlelés képzettség mesterbónusza.
 - Membrán
-  - Észlelés jellegű dolog, de Aurafejlesztés képzettséggel dobva érzékelünk.
+  - Észlelés jellegű dolog, de Aurahangolás képzettséggel dobva érzékelünk.
 - Ébresztés
 - Egyensúly
 - Emlékfelidézés

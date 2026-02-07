@@ -7,7 +7,7 @@ Jó, hogy külön van a Misztérium és a Tradíció, mert ez többféle karakte
 
 A pszít el lehet vinni ilyen guru/jógi irányba, ha valaki nagyon rá akar menni. Nem tápos, de hasznos tud lenni bizonyos esetekben. És jól párosítható mind szakrális, mind mágikus, mind harcos, mind harcművész karakterekkel. És így legalább nem kell bizonyos kasztoknak kötelezően "szerzetesnek" lennie. Például Connor McGregor egy magas szintű Harcművész, de spirituálisan egy lumpenproli.
 
-Ötlet: az Aurafejlesztéshez felvehető Fortélyok, mint amilyen a telekinézis és a telepátia, legyenek a csakrákhoz rendelve. Szerintem ez a kettő számítson a "legtáposabb" "diszciplínának". A hindu rendszerben 6 vagy 7 csakra van, manapság a 7 a legelterjedtebb. De a Szilánkban legyen 9, ha már ez lett a legmágikusabb szám. Ezeket összeköthetjük a test különböző részeivel, és a 9 Szférával is. Így 9 Aura Fortély lenne, ebből a Telepátia és a Telekinézis számítana összességében a leghasznosabbnak.
+Ötlet: az Aurahangoláshez felvehető Fortélyok, mint amilyen a telekinézis és a telepátia, legyenek a csakrákhoz rendelve. Szerintem ez a kettő számítson a "legtáposabb" "diszciplínának". A hindu rendszerben 6 vagy 7 csakra van, manapság a 7 a legelterjedtebb. De a Szilánkban legyen 9, ha már ez lett a legmágikusabb szám. Ezeket összeköthetjük a test különböző részeivel, és a 9 Szférával is. Így 9 Aura Fortély lenne, ebből a Telepátia és a Telekinézis számítana összességében a leghasznosabbnak.
 
 Olyan rendszer, ahol bizonyos fajta mágiák ellen lehet védelmet szerezni kp-ból, nem általánosságban mindennel szemben. Így felmerül a dilemma a játékosban, hogy megéri-e befektetni ebbe, vagy inkább költök harcra, és lesz ami lesz.
 

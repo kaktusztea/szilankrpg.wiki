@@ -14,7 +14,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
   - [Aura jellege](https://github.com/kaktusztea/szilankrpg/wiki/RAW.magia#var%C3%A1zsl%C3%B3-aura-jellege)
 - [Aura ADR](ADR.aura):  aktualizálni a példákat
 - A Mágiaellenállásnak külön oldal kell??
-- Aurafejlesztés képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
+- Aurahangolás képzettség átdolgozva. [Lásd itt](ADR.aura.kiszamitasa)
     - Csak kis mértékű **bónuszt** ad az Aura értékére.
     - Karakteralkotót hozzáigazítani
 - Aura kiterjesztése: lejön az Aura értékéből. Már nem matek modell határozza meg, hanem helyszín jellege (nagysága) fixen.
@@ -108,7 +108,7 @@ Bálint: a Pszít szűkítsük le 2 formulára:
 - Telekinézis
 
 Legyenek képzettségek és kész.
-Nem is kell függeniük Aurafejlesztéstől.
+Nem is kell függeniük Aurahangolástől.
 
 Frissíteni ezeket:
 - [ADR.pszi.modell](ADR.pszi.modell.md)

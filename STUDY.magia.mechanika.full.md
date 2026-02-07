@@ -51,7 +51,7 @@ Sors szféra
 - Sors Befolyásolás
 
 Mágia Szféra
-- Aura arkánum, amely azonos az - Aurafejlesztés képzettséggel
+- Aura arkánum, amely azonos az - Aurahangolás képzettséggel
 - Metamágia arkánum
 
 Titkos (Teremtés) Szféra
