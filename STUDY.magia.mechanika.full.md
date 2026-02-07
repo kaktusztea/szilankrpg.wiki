@@ -293,6 +293,5 @@ Ha másik személy a mágia célpontja, akkor a varázslat bejuttatásához sorb
 Varázsló Aura   vs   Célpont Aura
 ```
 
-[Aura értéke dinamikusan tápolható, körülmény-függő](ADR.aura.kiszamitasa#plusz-1-sikeres-aurafejleszt%C3%A9s-dob%C3%A1s-b%C3%B3nusza) ⭕VITA⭕
 
 Ha a varázslóé az erősebb aktuális Aura, akkor hat a célpontra a varázslat.

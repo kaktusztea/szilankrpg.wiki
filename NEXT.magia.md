@@ -111,8 +111,8 @@ Legyenek képzettségek és kész.
 Nem is kell függeniük Aurahangolástől.
 
 Frissíteni ezeket:
-- [ADR.pszi.modell](ADR.pszi.modell.md)
-- [STUDY.pszi.diszciplinak](STUDY.pszi.diszciplinak.md)
+- [ADR.pszi.modell](ADR.pszi.modell)
+- [STUDY.pszi.diszciplinak](STUDY.pszi.diszciplinak)
 
 AGORA.magia alá
 

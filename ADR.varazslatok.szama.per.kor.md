@@ -1,7 +1,29 @@
 # Tervezésnapló: Varázslatok száma / kör
 **2025-12-22**
 
-## ⚜️ MODELL-A ( Éles anyag)
+
+## ⚜️ MODELL-A
+
+```
+1 varázslás / kör
+```
+
+
+
+## Plusz támadás Aurafejlesztés formula
+Ilyenkor **ugyanazt** a varázslatot lövöm el egy újabb célpontra.
+Nem használ el több slotot.
+
++3 Komplexitás / + célpont
+- Mindegyik 1 slotot elhasznál!!! Ezért érdemes At-Will módban használni, de dönthetsz úgy is, hogy mindet.
+- Nem kell tehát ugyanazzal az erősséggel ellőni.
+- Mindegy, hogy szellemkézzel kinyúlok, vagy sem. Ha nem nyúlok ki, ne feledjük, hogy ott Mágikus Lövészet is kell!
+
+
+
+
+---
+## ⚜️ MODELL-B
 
 [Támadások száma varázsláskor](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_05_tamadasok_szama_varazslaskor.md)
 
@@ -55,7 +77,7 @@ Ne legyen bonyolult és sok számolás.
 
 
 ---
-## ⚜️ MODELL-B
+## ⚜️ MODELL-C
 ### 1 db Harckeret legyen?
 
 (Gyorsaság-on kívül Intelligencia is számítson be?)
