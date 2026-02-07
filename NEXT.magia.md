@@ -24,7 +24,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Komponensek -🟣Freevo ötletei
+## Komponensek - 🟣Freevo ötletei
 
 - ⭕ Ezeket beolvasztani ide: STUDY.magikus.komponensek.osszhangok
 - ⭕ Utána írni Freevo-nak, hogy az éles oldalt és ezt a STUDY oldalt nézze át.
@@ -74,6 +74,8 @@ Sokadik varázslatnál v Erős varázslatnál
 - pl. Szeráfi alkuval varázslóknál (így a tűzvarázsló hengereket is lehetne korlátozni)
 
 🟢 BÁLINT: ⭕ez egy nagyon fontos dolog!!⭕ Ha a nagy Erősségű varázslatok instabilitást okoznak, azzal tök jól lehet korlátozni a fűnyíró tarológépeket és az ötletesebb mágiákra kényszeríteni a játékosokat.
+
+🟡 Márk: Amúgy is csak 3 slot van, inkább narratív elem legyen. Pl. csatatér.
 
 <br />
 

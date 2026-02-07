@@ -12,6 +12,8 @@
 - mentál
 - átváltoztatós
 
+✅ Agóra:
+- OK
 ### `2.` Elemi mágia ellen védjen az Aura?
 
 Ha Elemi mágia ellen is, akkor az nerfeli a direkt harci mágiát. Elemi lövedék ellen?
@@ -20,9 +22,17 @@ Pl. Túzmágia:
 - felgyújtani valakit: aurára ható és véd is ellene
 - rálövök tűznyilat (nem aurára ható). VAGY lehet, hogy az ellen IS hat.
 
+✅ Agóra:
+- ami Aurán belül hat, az ellen véd
+- akaratod elleni teleportálás ellen is véd
+- Kívülről jövő Elemi mágia ellen ne hasson
+
 ### `3.` Varázslás hosszára is hat
 
 Aurára ható varázslatokat tovább tartson elvarázsolni?
+
+✅ Agóra:
+- Egyelőre ne
 
 <br />
 

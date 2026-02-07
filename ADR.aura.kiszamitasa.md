@@ -24,20 +24,69 @@
 
 ```
 Aura alapértéke
-  TSz + Önuralom   (⭕ vagy 2x TSz ⭕ ??)
+  2x (TSz + Önuralom)
 
-+ kockadobás legyen?⭕
+Védő:
++10
+
+Támadó:
++ k20  (kockadobás legyen)
 + Plusz extrák (lásd lenn)
+
+
+Aura TÉ
+ + Aura Alap
+ + k20  (kockadobás legyen)
+ + Plusz extrák (lásd lenn)
+
+Aura VÉ:
+ + Aura Alap
+ + 10
 ```
+
+### ✅ Agóra: Aurabontás
+
+- Ha direkt csak Aurát bontanál a célpontnál
+- Statikusan `-2 aura`
+- Aurafejlesztés arkánum
+- Komplexitás: `6.szint`
+- mint a VÉ csökkentés, de inkább magasabb szintű ellenfelek ellen érdemes
+- Fix Formula Sebessége legyen.
+
+Visszatérés áldozatnál:
+- 1 / óra, mint az FP
+- 1 körös visszanyerés próba, ugyanaz a táblázat
+  - Rontás esetén:
+    - annyit veszít, amennyit vissza akart nyerni
+    - Óránként 1x próbálkozhat
+
+### ✅ Agóra: Auraérintés érzékelése
+
+(Aurafejlesztés + Érzékenység) képzettségpróba
+
+Nehézség:
+- Varázslatnál == Varázslat Erőssége
+- Aurabontásnál == fix Erősség ⭕MENNYI?⭕
+
+
+### ✅ Agóra:
+0 Auránál: Zavarodottság Státusz?
+ - magabiztosság elszáll, zavarodottság
+- Emberismeret Hátrány-2 befolyásolás ellen
+
+Pl. gazdag özvegy, akinek csak Aurafejlesztése van és ledominál más nemeseket és befolyásolja őket.
+
+
+
 
 ### Plusz-1: Sikeres Aurafejlesztés dobás bónusza  - Támadó Aura +/-
 
 ```
 Próbadobás
- Aurafejlesztés + Önuralom + k10
+ Aurafejlesztés + Intelligencia + k10
 ```
 
-⭕Probléma: az Önuralom az Alap része is és a próbadobásban is részt vesz. Az Alapban mindenképp maradjon meg.⭕
+⭕Probléma: az Önuralom az Alap része is és a próbadobásban is részt vesz. Az Alapban mindenképp maradjon meg.⭕ ✅ Agóra: Intelligencia lesz.
 
 | **Aurafejlesztés<br>Próba Nehézség** | **Aura bónusz** |
 | :----------------------------------: | :-------------: |
@@ -55,7 +104,12 @@ Próbadobás
   - levonás Aurára: -2, ami azonnal, az adott támadás/védekezésnél már rögtön érvényesül.
   - De lehet, hogy még így is sikerül. Nem automatikus a kudarc.
   - ⭕VITA⭕Regeneráció: 1 / óra (mint az FP)    VAGY    Akkor jön vissza, mint a VÉ  (egyelőre az első)
+    - ✅ Agóra:
   - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aura a tárgyakból.
+
+✅ Agóra:
+- Csak támadó dobhatja
+
 
 ### Plusz-2: Metódus 3. foka  - Támadó Aura +/-
 
@@ -64,12 +118,31 @@ Adjon a Metódus `3.foka` extra `+2` Aurát ad az adott varázslatra ??? ⭕
 Ez csak random ötlet. És ne feledjük, a Metódus-fortély ad már amúgy is más bónuszt! ⭕
 (Előny-Hátrány Komplexitás dobásra)
 
+✅ Agóra: statikus +2
+
 ### Plusz-3: Amulett, varázstárgy, ereklye - Védő Aura +/-
 
 - nagyon konkrét esetekben, helyzetben valami/valaki ellen véd: ⚡Példa: csak idős nők bájolása ellen véd :)
 - átlagos amulettek max 10% extrát adnak
 - de vannak epikus erejű varázstárgyak, mágikus ereklyék
 - ne feledjük, hogy saját Aurát kell megkötni bennük!
+
+✅ Agóra:
+
+`1.` Átlagos "piacos" amulett.
+- széles körű `+1` (általános asztrál / mentál)
+- nagyon szűk: `+3`
+  - idős nők bájolása ellen
+  - Szellemtől védő amulettek
+  - Élőholttól védő amulettek
+  - mindentől védő is van (Ranagoltól védő)
+
+`2.` Komponenses
+- ezt is mindenre lehet csinálni, de sokkal erősebb
+- Démoni amulett démontestből cafattal
+- Aquir amulett
+
+
 
 ### Plusz-4: Szituáció, összhang - Támadó kockadobás E/H
 
@@ -91,6 +164,8 @@ Előny-Hátrány skálán eltolás (k10)
 ```
 
 
+⭕ TODO: ezeket Előny/Hátránya átalakítani⭕
+
 ```
 Érzelmi sokk
   Aura Alap diff: -3  (Asztrális)
@@ -106,6 +181,8 @@ Harci láz
   Aura Alap diff: +3
   Asztrál/Mentál hatások ellen
 
+
+⭕ TODO: ezek nem biztos ide jönnek⭕
 Papi védő áldás
   Aura Alap diff: +⭕X⭕ adott hatások ellen
 
@@ -113,22 +190,58 @@ Isteni kegy
 
 Védőszellem
 
+⭕ TODO: ne itt legyen, hanem a varázslatnál konkrétan. Átmozgatni
 Olyan érzelmi befolyás, ami
   tudat alatt kedvére van a célpontnak
   Aura Alap diff: -3 ilyen Asztrál hatás ellen
 ```
 
-### Plusz-5: Litániák, versek  - Védő Aura +
+### Plusz-5: Litániák, versek (fortély kell!) - Védő Aura +
 
 Mormolásuk védhet.
+
+✅ Agóra:
+- mint az amulettek, amíg mormolja
+  - általános, széles (asztrál/mentál/fizikai): `+1`
+  - konkrétabb: `+2`
+  - nagyon konkrét: `+3`
+- harc közben nem
+
+Fortélyok
+- asztrál - 1.fok
+- mentál - 1 fokú
+- fizikai - 1 fokú
+
+Választhat, hogyan használja (mint az amulettek)
+- `1.` Általános tudod. "minden Asztrálmágia / Mentálmágia / Fizikai ellen"
+- `2.` Metódus + Arkánum kombó
+  - "Bájitalos asztrálmágia"
+- `3.` nagyon konkrét szitura
+  - "Öreg nénik betegségmágiája ellen"
+  - "Kört rajzolok a szívem fölé, ami megvéd a szellemektől"
+
+A játékos választja ki, hogy melyik fokot használja és azt is, hogy mi ellen.
+Lore: jellemzően papoktól tanulható. A paraszt is imát mond
+
+A papoknak NEM kell ezeket felvenni, benne van a Tradícióban.
 
 ### Plusz-6: képzettségek másodlagos hatásai  - Védő Aura +/-
 
 Pl. Hajózás: nyílt vízen védhet.
 
-### Plusz-7: Spéci misztikus fortély  - Védő Aura +/-
+- Örület varázslása viharos tengeren.
+- Védelem: a hajóskapitányra nyugodt tengeren nehezebb rá őrületet varázsolni
 
-Egy adott típusú befolyásolás ellen védene....
+✅ Agóra:
+Képzettségszinttől függ. Aura TÉ/VÉ
+
+```
++1: 3.szint
+...
++5: 15.szint
+```
+
+⭕TODO: Összhangoknál is nézzük át ⭕
 
 <br /><br />
 

@@ -178,7 +178,7 @@ k10 dobás Előny-Hátrány skáláján eltolás
 
 +0: Harci
 +1: Nyugalmi
-+2: Ceremoniális
++2: Rituális
 
 Metódus fortély foka
 -1: 1.fok
