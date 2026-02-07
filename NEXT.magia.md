@@ -61,10 +61,10 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 
 Egyesíteni
 - [Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
-- [STUDY](STUDY.magikus.komponensek.osszhangok.md)
+- [STUDY](STUDY.magikus.komponensek.osszhangok)
 - @"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható
 
-🟣Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok.md) oldal alá:
+🟣Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok) oldal alá:
 
 Egy adott Tradíció
 

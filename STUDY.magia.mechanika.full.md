@@ -21,7 +21,7 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
   - Tradíciók ([STUDY: jellemzők](STUDY.magia.tradiciok.jellemzoi); [ADR: működésük](ADR.magia.tradiciok.mukodese))
   - Mágikus Szférák és Arkánumaik ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md))
   - Varázslások száma ([ADR](ADR.varazslatok.szama.per.kor))
-  - Új: Varázslat Erőssége ([ADR: Erősség](ADR.magia.erossege.md); [ADR: Kimerülés](ADR.magia.erosseg.tulvallalasos.kimerules.modell))
+  - Új: Varázslat Erőssége ([ADR: Erősség](ADR.magia.erossege); [ADR: Kimerülés](ADR.magia.erosseg.tulvallalasos.kimerules.modell))
   - Új: Varázslat Komplexitása ([ADR](ADR.formulak.komplexitasa)) (⭕dupla-1)
   - Példa Erősség és Kompexitás értékeire és viszonyára
   - Példa Arkánum és Metódus viszonyára
@@ -29,9 +29,9 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
   - Aura számítása, Mágiaellenállás ([ADR](ADR.aura.szamitasa.magiaellenallas))
   - [Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
   - Aura képességei ([STUDY](STUDY.magia.aura.kepessegei))
-  - Aurakiterjesztés, Varázslók hatótávja ([ADR](ADR.aura.kiterjesztes.md))
+  - Aurakiterjesztés, Varázslók hatótávja ([ADR](ADR.aura.kiterjesztes))
 - Mágia metódusok ([STUDY](STUDY.magia.metodusok))
-- Mágikus komponensek, összhangok ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md);  [STUDY](STUDY.magikus.komponensek.osszhangok.md))
+- Mágikus komponensek, összhangok ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md);  [STUDY](STUDY.magikus.komponensek.osszhangok))
 - Mágikus Hatások, Státuszok ([STUDY](STUDY.magikus.hatasok.statuszok))
 - Varázslás menete ([ADR](ADR.varazslas.menete))
   - Auraérintés, Aurapárbaj (⭕TODO⭕dupla-1)
