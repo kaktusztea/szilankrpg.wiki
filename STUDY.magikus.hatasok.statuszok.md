@@ -2,6 +2,8 @@
 
 Kifejteni őket.
 
+<br />
+
 ---
 ## Időmágia harcban
 
@@ -20,6 +22,8 @@ Ugyanez csak másik irányban.
 - Hátrány-1,2 - Előny+1,2
 - esetleg némi fix plusz harcérték, de nem sok. Ezzel meg tudjuk előzni az overpowert.
 
+<br />
+
 ---
 ### Varázslás képesség elvesztése - HATÁS
 
@@ -34,6 +38,8 @@ Felbontani, skálázni:
 - (2) Nem megy a Rizikó varázslás
 - (3) Nem megy at At-Will varázslás sem, Varázstárgy használata/aktiválása: ?
 
+<br />
+
 ---
 ### Beszéd, Mozgás komponens hiánya
 
@@ -46,18 +52,30 @@ Hatások:
 - nagyobb a random hatás esélye
 - hosszabb ideig tart
 
+<br />
+
+---
 ### Légiesség
 
 TODO
 
+<br />
+
+---
 ### Kizökkenthetetlenség
 
 kell??
 
+<br />
+
+---
 ### Őselem túltengése az Aurában
 
 (??)
 
+<br />
+
+---
 ### Papi fegyver áldása
 
 Csak szakrális esetben legyen ez a modell! Sima "pluszegyes kardnál" plusz harcértékeket adjon.
@@ -67,6 +85,7 @@ Csak szakrális esetben legyen ez a modell! Sima "pluszegyes kardnál" plusz har
 
 <br />
 
+---
 ### Boszmester villám Hatások
 
 Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.

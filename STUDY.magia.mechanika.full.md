@@ -18,25 +18,25 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 ## Tartalomjegyzék
 
 - Mágia alapszabályok
-  - Tradíciók
+  - Tradíciók ([STUDY: jellemzők](STUDY.magia.tradiciok.jellemzoi); [ADR: működésük](ADR.magia.tradiciok.mukodese))
   - Mágikus Szférák és Arkánumaik ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md))
   - Varázslások száma ([ADR](ADR.varazslatok.szama.per.kor))
   - Új: Varázslat Erőssége ([ADR: Erősség](ADR.magia.erossege.md); [ADR: Kimerülés](ADR.magia.erosseg.tulvallalasos.kimerules.modell))
-  - Új: Varázslat Komplexitása ([ADR](ADR.formulak.komplexitasa))
+  - Új: Varázslat Komplexitása ([ADR](ADR.formulak.komplexitasa)) (⭕dupla-1)
   - Példa Erősség és Kompexitás értékeire és viszonyára
   - Példa Arkánum és Metódus viszonyára
 - Aura, Mágia akarata, Mágiaellenállás ([ADR](ADR.aura))
   - Aura kiszámítása, tápolása, Mágiaellenállás ([ADR](ADR.aura.kiszamitasa))
   - Aura képességei ([STUDY](STUDY.magia.aura.kepessegei))
   - Aurakiterjesztés varázsló részéről ([ADR](ADR.aura.kiterjesztes.md))
-  - Auraérintés, Aurapárbaj
+  - Auraérintés, Aurapárbaj (⭕TODO⭕dupla-1)
 - Mágia metódusok ([STUDY](STUDY.magia.metodusok))
 - Mágikus komponensek, összhangok ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md);  [STUDY](STUDY.magikus.komponensek.osszhangok.md))
-- Mágikus Státuszok
+- Mágikus Hatások, Státuszok ([STUDY](STUDY.magikus.hatasok.statuszok))
 - Varázslás menete ([ADR](ADR.varazslas.menete))
-  - Auraérintés, Aurapárbaj (⭕TODO)
+  - Auraérintés, Aurapárbaj (⭕TODO⭕dupla-1)
   - Erősség meghatározása, rekesz felhasználása
-  - Komplexitás-próba (opcionális) ([ADR](ADR.formulak.komplexitasa)) (⭕dupla)
+  - Komplexitás-próba (opcionális) ([ADR](ADR.formulak.komplexitasa)) (⭕dupla-2)
 
 <br />
 

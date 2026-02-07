@@ -7,11 +7,15 @@
 Ha másik személy a mágia célpontja, akkor Auraérintés kell.
 
 ```
-Varázsló      Célpont
-Aura+k10  vs  Aura +k10
+Varázsló       Célpont
+  akarat        Mágiaellenállás
+
+Aura Alap      Aura alap
++ összhangok   +összhangok
++ k20          +10
 ```
 
-Ha a támadóé az erősebb, tovább a lentiekkel.
+Ha a támadóé eléri a a lentiekkel.
 
 ---
 ## 2. Varázslat Erőssége, Kimerülés
