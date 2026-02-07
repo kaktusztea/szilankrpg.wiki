@@ -61,11 +61,13 @@ Titkos (Teremtés) Szféra
 <br />
 
 ---
-## 3. Formák (korábban "módszerek")
+## 3. Metódusok
 
 **Ezek 3 fokú mágikus fortélyok.**
 
 Áldás, Átok, Bábúmágia, Bájitalok, Ceremoniális mágiák, Dalmágia, Fókuszok, Emitterek, Formázás, Gyertyamágia, Jelmágia, Rúnamágia, Litánia, Rituálé, Maszkmágia, Megkötés, Rituális/Tánc mágia, Szexuálmágia, Szimpatikus mágia, Hívás/Idézés, Űzés, Írányítás, Hang, Fény
+
+Amennyiben nem biztos tudásból varázsolsz, hanem kockázatot vállalsz Komplexitás próbát dobnál, akkor a `k10` dobásra Előny-Hátrány hatást gyakorol az éppen használt Metódus fortély foka.
 
 ```
 Előny-Hátrány skálán eltolás
@@ -102,15 +104,15 @@ Max varázslat Erősség
   a leírt kívánt hatás alapján, amit leírsz neki
 ```
 
-### Mágia keret
+### Mágia keret, rekeszek
 
-Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső 3 slot ekkor "töltődik vissza".
+Karaktered egy keretet kap, amely meghatározza, hogy az adott **jelenetben** (egy teljes harc) hány darab, mekkora erősségű (`E`) varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső `3 db` rekesz ekkor "töltődik vissza".
 
 ```
 Max E:   1 db
 Max E-1: 1 db
 Max E-2: 1 db
-1 - (Max E-3): bármennyit
+1 .. (Max E-3): bármennyit
 ```
 
 Példa: Vulgármágia Tradíció: `7.szint`
@@ -119,10 +121,10 @@ Példa: Vulgármágia Tradíció: `7.szint`
 7 E:   1 db
 6 E:   1 db
 5 E:   1 db
-1-4 E: bármennyit
+1..4 E: bármennyit
 ```
 
-Magasabb E varázslat slotot is felhasználhatsz alacsonyabb E céljára - ha valamiért ezt akarnád. Például már ellőtted `6E` varázslatodat, akkor a még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
+🔆 Magasabb `E` varázslat rekeszt is felhasználhatsz alacsonyabb **E** céljára - ha valamiért ezt akarnád. Például ha már elhasználtad `6E` varázslatodat, akkor még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
 
 ### 🔆 Összetett próba varázslás Erősségnél
 
@@ -131,8 +133,9 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 ```
 1 db 7E
 1 db 6E
-+ tovàbb tart a varázslás
++ tovább tart a varázslás
 ```
+
 
 ### Összhangok hatása Erősségre
 

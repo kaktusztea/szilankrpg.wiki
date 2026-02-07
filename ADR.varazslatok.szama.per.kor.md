@@ -8,17 +8,37 @@
 1 varázslás / kör
 ```
 
+### Aura kiterjesztés zónában
+
+[ADR.aura.kiterjesztes](ADR.aura.kiterjesztes)
 
 
-## Plusz támadás Aurafejlesztés formula
-Ilyenkor **ugyanazt** a varázslatot lövöm el egy újabb célpontra.
-Nem használ el több slotot.
+## "Plusz célpont" Aurahangolás-arkánum formula
+
+```
+Azonos varázslatra
 
 +3 Komplexitás / + célpont
-- Mindegyik 1 slotot elhasznál!!! Ezért érdemes At-Will módban használni, de dönthetsz úgy is, hogy mindet.
-- Nem kell tehát ugyanazzal az erősséggel ellőni.
-- Mindegy, hogy szellemkézzel kinyúlok, vagy sem. Ha nem nyúlok ki, ne feledjük, hogy ott Mágikus Lövészet is kell!
+  minden használt Arkánumra
+```
 
+```
+Rekesz igény
+  Minden célpont 1 db
+  választott Rekeszt elhasznál
+```
+
+Ugyan egy körben csak egyszer varázsolhatsz, de dönthetsz úgy, hogy **az adott konkrét varázslatnak** több célpontja legyen. Ekkor varázslatodban használt Arkánumok komplexitása (Célszáma) fixen `+3 / célpont` értékkel nő.
+
+Fontos, hogy minden újabb célpont elhasznál egy rekeszt Mágiakeretedből, ezért sokszor érdemes az "ingyenes", alacsonyabb Erősségű keretből varázsolni.
+
+A számolás szempontjából mindegy, hogy Szellemkézzel kinyúlt Aurával, vagy kinyúlás nélkül varázsolsz.
+
+Szellemkéz kinyúlás esetén az esetleges Aura csökkenésnél a legtávolabbi célpont a mérvadó.
+
+Ne feledd: ha célzást fgénylő mágiát használsz, mindegyik lövedéknél Célzó dobást kell tenned - Mágikus lövészet képzettség segítségével.
+
+Zónában kiterjesztett Aura esetén **nincs** lehetőség Plusz célpont formula használatára.
 
 
 

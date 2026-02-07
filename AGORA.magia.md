@@ -13,12 +13,12 @@
 ---
 ## Elemi mágia ellen védjen az Aura?
 
-[link](STUDY.magia.aura.kepessegei#elemi-m%C3%A1gia-ellen-v%C3%A9djen-az-aura)
+[link](STUDY.magia.aura.kepessegei)
 
 <br />
 
 ---
-## [Tápolható Aura érték](ADR.aura.kiszamitasa#plusz-1-sikeres-aurafejleszt%C3%A9s-dob%C3%A1s-b%C3%B3nusza) ⭕VITA⭕
+## [Tápolható Aura érték](ADR.aura.kiszamitasa) ⭕VITA⭕
 
 Átnézni, hogy mik adhassanak bónuszokat. Most 7 féle dolog.
 

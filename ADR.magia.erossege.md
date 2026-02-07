@@ -30,9 +30,9 @@ Választás után: ✅ ❌
 Max varázslat Erősség == Mágia Tradíció képzettség
 ```
 
-### Mágia keret
+### Mágia keret, rekeszek
 
-Egy keretet kapsz, amely megadja, hogy a **jelenetben** (egy teljes harc) hány darab, mekkora erősségű varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik).
+Karaktered egy keretet kap, amely meghatározza, hogy az adott **jelenetben** (egy teljes harc) hány darab, mekkora erősségű (`E`) varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső `3 db` rekesz ekkor "töltődik vissza".
 
 ```
 Max E:   1 db
@@ -50,7 +50,7 @@ Példa: Vulgármágia Tradíció: `7.szint`
 1..4 E: bármennyit
 ```
 
-🔆 Magasabb **E** varázslat slotot is felhasználhatsz alacsonyabb **E** céljára - ha valamiért ezt akarnád. Például ha már elhasználtad `6E` varázslatodat, akkor még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
+🔆 Magasabb `E` varázslat rekeszt is felhasználhatsz alacsonyabb **E** céljára - ha valamiért ezt akarnád. Például ha már elhasználtad `6E` varázslatodat, akkor még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
 
 <br />
 
