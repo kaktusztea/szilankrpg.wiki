@@ -59,7 +59,7 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 
 ⭕TODO: Összhangoknál is nézzük át a +/- Előny/Hátrány módosítókra átállást ⭕
 
-Egyesíteni
+Egyesíteni, a STUDY sok kérdését feldolgozni, frissíteni, aktualizálni
 - [Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
 - [STUDY](STUDY.magikus.komponensek.osszhangok)
 - @"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható

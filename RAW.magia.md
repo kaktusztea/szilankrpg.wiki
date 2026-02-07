@@ -228,26 +228,6 @@ Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 
 <br />
 
----
-## Apró mágiák
-
-Bizonyos kis mágiákat lehessen mutogatás, kiabálás nélkül is elnyomni. Pl. Tűzvarázsló gyújt/kioltogat apró lángokat.
-
-<br />
-
----
-## Manaháló
-
-Nem állandó, vannak manában gazdag, szegény és holt területek. Skála: 0-10 (0: holt, 10: nagyon gazdag) Alap: 5.
-
-```
-1: holt terület
-2: 2,5x manaköltség ??? Külső erősre?
-3: 2x manaköltség
-4: 1,5x manaköltség
-```
-
-<br />
 
 ---
 ## Varázslás mellékhatások
@@ -286,13 +266,6 @@ Legyenek egyedi nagy varázslatok, amelyeknek csomó követelménye van és nem 
 Olyanok, amelyeket alapból nem ismer a varázshasználó, hiába ismer egy hasonló irányultságú mágiaiskolát.
 
 Kérdés, hogy hogyan alkalmazhasson, más mágiákat.
-
-<br />
-
----
-## Varázslatok időtartama
-
-Valamilyen reform kéne a mostani helyett, mert az elég béna.
 
 <br />
 

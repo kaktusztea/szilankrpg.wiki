@@ -5,12 +5,18 @@
 <br />
 
 ---
-## [Mágiaellenállásba](ADR.aura.szamitasa.magiaellenallas) beszámítson az Arkánum - ⭕VITA⭕
+## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz- ⭕VITA⭕
 
+Beszámítson a támadó által használt Arkánum szintje a védekező oldalon? Lehet h túl táp lenne..? ⭕
 
-Lehet h túl táp..? ⭕
+Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
 
-Számítson bele az Arkánum szintje is (ha van)? Pl. Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
+<br />
+
+---
+## [Mágia slot regeneráció](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita) ⭕VITA
+
+Melyik legyen?
 
 <br />
 
@@ -19,12 +25,28 @@ Számítson bele az Arkánum szintje is (ha van)? Pl. Asztrálmágiában járato
 
 [link](STUDY.magikus.komponensek.osszhangok)
 
+Az alapkoncepció megvan az olda lelején, de csomó kérdéses téma van még lejjebb.
+
 <br />
 
 ---
-## [Mágia slot regeneráció](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita) ⭕VITA
+## [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 
-Melyik legyen?
+Hangolni a táblázatot.
+
+<br />
+
+---
+## Manaháló
+
+Nem állandó, vannak manában gazdag, szegény és holt területek.
+
+```
+holt terület
+-3E
+..
++3E
+```
 
 <br />
 
