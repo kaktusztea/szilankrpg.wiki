@@ -8,29 +8,33 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ## Aura témák rendbetétele, frissítése, szeparálása
 
 - [Aura ADR](ADR.aura)
-  - Aloldalak struktúrája még nincs kész - megcsinálni
+  - Aloldalak struktúráját megcsinálni
   - Kimozgatni a hasznos részeket a lenti, elavult anyagból ADR oldalak alá. A többit törölni.
 - Mágiaellenállásnak külön oldal kell??
-- Aurapárbaj fogalmának bevezetése. Work és Éles doksikban.
 
 <br />
 
 ---
 ## [Fullos Mágia mechnika work oldal](STUDY.magia.mechanika.full)
 
-- Tartalomjegyzékeinek frissítése
-  - `2` tartalomjegyzék
-  - Home nyitoóldal tartalomjegyzékkel szinkronba hozni
-  - ADR: Aura aloldalak struktúrája még nincs kész, azt is megcsinálni
-- Hozzáigazítani a fullos oldal struktúráját az új, egységes tartalomjegyzékhez
+- A 3db Tartalomjegyzék frissítése (az "ADR: Aura" aloldalak struktúrája még nincs kész, azt is megcsinálni, mert az is hat a tartalomjegyzék struktúrára
+- Hozzáigazítani a fullos zanza oldal struktúráját az új, egységes tartalomjegyzékhez
 
 <br />
 
+---
+## [ADR: Aura számítása, mágiaellenállás](ADR.aura.szamitasa.magiaellenallas)
+
+Tartalmilag OK, de a választott MODELL-A alatt átfogalmazás, rövidítés - szikárabbá kell tenni.
+
+<br />
 
 ---
 ## [Aurapárbaj módosítói](ADR.auraparbaj.modositoi) oldal rendbeszedése
 
 A tartalom már jó, de formázni, fogalmazni.
+
+Aurapárbaj fogalmának bevezetése. Work és Éles doksikban.
 
 <br />
 
@@ -41,16 +45,18 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 
 **Megoldás**:
 - minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
-- plusz célzást is kell dobni
+- plusz célzást is kell dobni a távoli ponton létrehozáshot
 
 <br />
 
 ---
-### Mágikus tárgyak készítése ⭕Ezt inkább a varázsláshoz⭕
+### Mágikus tárgyak készítése
 
 - Auramegkötés: bele kell kötnöm az Aurámból
-- Max. az Aurahangolás szintjének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
+- Max. az "Aura Alap" értékének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
 - szimpatikus viszonyba kerülsz velük
+
+→ [STUDY: Varázstárgyak](STUDY.varazstargyak.md)
 
 <br />
 
@@ -64,7 +70,8 @@ Egyesíteni, a STUDY sok kérdését feldolgozni, frissíteni, aktualizálni
 - [STUDY](STUDY.magikus.komponensek.osszhangok)
 - @"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható
 
-🟣Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok) oldal alá:
+
+🟣 Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok) oldal alá:
 
 Egy adott Tradíció
 
@@ -95,6 +102,8 @@ Lehet ezeket külön mágia Tradíciókra szabni.
 ---
 ## Mágia stabilitása (🟣Freevo)
 
+⭕Kimozgatni ADR-be, mint nem megvalósított ötlet ⭕
+
 Beilleszteni STUDY vagy ADR doksiba.
 
 - Bizonyos helyek bizonytalanabbá teszik.
@@ -115,16 +124,18 @@ Sokadik varázslatnál v Erős varázslatnál
 <br />
 
 ---
-##  Aktuális fullos mágia modellnél
+## [RAW mágia ötletek](RAW.magia)
 
-Minden szekcióban belinkelni az egyes ADR-eket, hogy abból melyik modell került felhasználásra.
+Feldolgozni, szétszórni STUDY, ADR, Arkánumok alá kimozgatni.
 
-<br />
-
----
-## Raw mágia
-
-Arkánumokhoz ötletek-et kimozgatni.
+- Szférának, Arkánumok
+- Mágiaelmélet
+- Mágia alapszabályai
+- Aura
+- Mágia fortélyok
+- Mágia Tradíciók dolgai, Tradíciók varázslatai
+- Arkánumokhoz ötletek
+- Általános mágia ötletek
 
 <br />
 
@@ -165,22 +176,6 @@ Kivezetésük az éles doksiból. Archiválás.
 <br />
 
 ---
-## [RAW mágia ötletek](RAW.magia)
-
-Feldolgozni, szétszórni STUDY, ADR oldalak alá.
-
-- Szférának, Arkánumok
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai, Tradíciók varázslatai
-- Arkánumokhoz ötletek
-- Általános mágia ötletek
-
-<br />
-
----
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??
@@ -194,7 +189,6 @@ Jelenleg csomó különböző work doksiban vannak - egységesíteni
 - környezet
 
 <br />
-
 
 ---
 ## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
@@ -218,6 +212,15 @@ Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Form�
 <br />
 
 ---
+## Mágia Arkánum képzettségek
+
+Leírni bennük, hogy ezek mást-mást jelentenek az egyes Tradíciók esetén, de mindegyiknél ezeket kell felvenni.
+
+Leírni, hogy mindegyik tradíció-specifikus formulánál ott vannak az arkánum követelmények. Pl. "Természeti, Asztrál"
+
+<br />
+
+---
 ## Mágia formulák nehézség szintjei
 
 Biztos tudás helyett próba az egyes mágia-formula szint feature-ökre:
@@ -232,13 +235,6 @@ Próba = Biztos tudás szint +3
 ```
 
 ---
-## Mágia Arkánum képzettségek
-
-Leírni bennük, hogy ezek mást-mást jelentenek az egyes Tradíciók esetén, de mindegyiknél ezeket kell felvenni.
-
-Leírni, hogy mindegyik tradíció-specifikus formulánál ott vannak az arkánum követelmények. Pl. "Természeti, Asztrál"
-
----
 ## Mágia mellékhatások, kiszámíthatatlansági tényezők
 
 Hogy jelenjen meg a játékban?
@@ -250,6 +246,8 @@ Milyen jellemzők befolyásolják?
 Esetleg adott mágiatípusok randomabbak legyenek másoknál?
 
 Arkánum-szintű randomitás?
+
+<br />
 
 ---
 ## Istenek jellemzői

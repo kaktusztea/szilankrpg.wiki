@@ -4,6 +4,9 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 
 <br />
 
+⭕TODO: összevonni a 3 tartalomjegyzéket!!
+## Tartalomjegyzék 1
+
 - `1.` Mágia Tradíció (képzettség)
 - `2.` Mágia Arkánumok (képzettségek)
 - `3.` Metódusok
@@ -15,7 +18,7 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 - `9.` Auraérintés, Aurapárbaj (mágikus akaratok összemérése)
 
 
-## Tartalomjegyzék
+## Tartalomjegyzék 2
 
 - Mágia alapszabályok
   - Tradíciók ([STUDY: jellemzők](STUDY.magia.tradiciok.jellemzoi); [ADR: működésük](ADR.magia.tradiciok.mukodese))
@@ -40,6 +43,32 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 
 <br />
 
+## Tartalomjegyzék 3
+### 1. **Karakteralkotás**
+
+- [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
+- [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
+- [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
+
+### 2. [ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)
+
+- [ADR: Aura főoldal](ADR.aura)
+  - [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei) (egyedi kérdések, problémák)
+  - [ADR: Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
+  - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
+  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
+- [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
+- [ADR: Mágia Erőssége](ADR.magia.erossege)
+- [ADR: Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
+- [ADR: Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
+- [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
+- [ADR: Mágia sebzése](ADR.magia.sebzese)
+
+### 3. [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+
+<br /><br />
+
+---
 ---
 ## Alapelv
 

@@ -23,19 +23,41 @@
 ## ✅⚜️`MODELL-A`: Fix érték, lehet tápolni, Mágiaellenállás fix
 
 
+Minden lélekkel rendelkező lény rendelkezik Aurával, amely az Erők Síkján öleli körbe, védelmezi a lelket. Az Aura a karakterek aktív mágikus akarata és egyben Mágiaellenállása is (Asztrál, Mentál, Fizikai).
+
+Az **Aura Alap** az Aura része, annak "bázisa", ami mindig jelen van. Egy karakter élete során megedződik, sokat tapasztal. Az **Aura Alap** értéke ebből a tapasztalásból származik, nem igényel semmilyen tanult képzettséget - értéke a **Tapasztalati Szint** (TSz) emelkedésével automatikusan nő.
+
 ```
 Aura alap
   2x (TSz + Önuralom)
 ```
+
+A varázsló vagy a mágiát létrehozó mágikus akarat, tárgy, terület **aktuális** Aurája. Ez feszül szembe a célpont Aurájával (ha van). A varázsló aktuális Aurája nyilván alacsonyabb lehet ha kinyúl Szellemkezével, vagy Zónában kiterjeszti akaratát. Amennyiben a varázsló dobott értéke eléri, vagy meghaladja a védekező félét, a mágia átjutott annak védelmén és kifejti rá hatását az alsóbb síkokon.
+
+Varázsláskor a varázsló és a védekező fél is meghatározza **Aura** értékékét és ezeket vetik össze. A támadónál ezt **Mágia Akaratának**, a védekezőnél **Mágiaellenállásnak** nevezzük.
+
+Ha a **Mágia Akarata** eléri, vagy meghaladja a **Mágiellenállás** értékét, akkor a mágia átjutott a védelmen és kifejti hatását.
+
+A Mágiaellenállás egységes, nincs külön asztrál/mentál ellenállás, vagy "pajzs". Az **Aura** mind az **Asztrál**, **Mentál** és **Fizikai** síkon érkező befolyásoló/változtató hatás ellen védelmet nyújt. Egyes hatásokkal szemben alkalmanként gyengébb/erősebb lehet.
+
 
 ```
 Varázsló         Célpont
  akarata    vs    Mágiaellenállás
 
 Aura Alap        Aura alap
-+ összhangok     + összhangok
-+ extrák         + extrák
++ módosítók      + módosítók
 + k20            + 10
+```
+
+```
+Módosítók
+  - Aurakiterjesztés (szellemkéz, zóna)
+  + Auraerősítés formula bónusza
+  + amulettek, varázstárgyak
+  + szituáció, összhang
+  + litániák, versek mormolása
+  + képzettségek másodlagos hatásai 
 ```
 
 <br /><br />

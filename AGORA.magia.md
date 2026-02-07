@@ -5,6 +5,14 @@
 <br />
 
 ---
+
+<br />
+
+# → [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
+
+<br />
+
+---
 ## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz- ⭕VITA⭕
 
 Beszámítson a támadó által használt Arkánum szintje a védekező oldalon? Lehet h túl táp lenne..? ⭕
@@ -17,6 +25,28 @@ Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál m�
 ## [Mágia slot regeneráció](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita) ⭕VITA
 
 Melyik legyen?
+
+<br />
+
+---
+## Fizikai ellenállás átalakítással szemben ⭕VITA
+
+Az Asztrál/Mentálnál ez durvább hatású, ezért:
+
+Ha a mágiatudó közvetlenül a célpont testét szeretné átalakítani, akkor nagyobb fába vágta a fejszéjét, mint akár egy sima asztrális befolyásolással. Az ilyen mágia ellen a (fizikai) Mágiaellenáláshoz bónusz járul:
+
+A.) Edzettség mint extra ME
+
+```
+Mágiellenállás extra
+ fizikai behatás ellen
+
++2x Edzettség
+```
+
+Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak számít.
+
+B.) ⭕VAGY LEGYEN FIX ÉRTÉK?⭕
 
 <br />
 

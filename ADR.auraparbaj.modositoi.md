@@ -4,36 +4,47 @@
 [ADR: Aura](ADR.aura) főoldal
 
 ---
-### Plusz-1: Sikeres Aurahangolás dobás bónusza  - Támadó Aura +/- ✅ Agóra
+### Plusz-1: Auraerősítés formula hatása  - Támadó Aura +/- ✅ Agóra
 
-⭕TODO: Ez egy Formula legyen az Aurahangolás alatt. Mi legyen a neve?⭕
+- **Arkánum**: Aurahangolás
+- **Nehézség**: választható
+
+Ez egy opcionális, bármely varázsláskor ingyen alkalmazható formula, amely az alkalmazó által választott Nehézségre végezhető - ő dönti el, mekkora rizikót vállal.
 
 ```
 Próbadobás támadó
  varázsló oldalán (opcionális)
-
-Aurahangolás + Intelligencia + k10
+ 
+Aurahangolás + Önuralom +k10
 ```
 
-| **Aurahangolás<br>Próba Nehézség** | **Aura bónusz** |
-| :----------------------------------: | :-------------: |
-|                 `9`                  |      `+1`       |
-|                 `12`                 |      `+3`       |
-|                 `15`                 |      `+5`       |
-|                 `18`                 |      `+7`       |
-|                 `21`                 |      `+9`       |
-|                 `24`                 |      `+11`      |
-|                 `27`                 |      `+13`      |
-|                 `30`                 |      `+15`      |
+```
+Nehézség  Bónusz
+9    →    +1
+12   →    +3
+15   →    +5
+18   →    +7
+21   →    +9
+24   →    +11
+27   →    +13
+30   →    +15
+```
 
-⭕TODO: formázás, fogalmazás⭕
 
-- Siker esetén a fenti bónuszt kapod Mágikus Akaratodra.
-- Rontás esetén:
-  - levonás Aurára: `-2`, ami azonnal, az adott támadás/védekezésnél már rögtön érvényesül.
-  - De lehet, hogy még így is sikerül. Nem automatikus a kudarc.
-  - Regeneráció: 1 / óra (mint az FP)
-  - varázstárgyakban megkötött Aurát nem érinti. Nem "vonul ki" az Aura a tárgyakból.
+```
+Sikeres próba
+ + Aura bónusz a táblázatból
+   az adott varázslatra (csak)
+
+Sikertelen próba:
+ → Aura Alap levonás: -2
+   azonnal érvényesül
+ → Regeneráció: 1 / óra
+ → NEM okoz automatikus
+   varázslat kudarcot 
+```
+
+🔆 Az ideiglenes Aura Alap csökkenés a varázstárgyakban megkötött Aurát nem érinti.
 
 <br />
 
