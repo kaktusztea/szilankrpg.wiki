@@ -6,15 +6,16 @@ Hogy modellezzük harcban a mágikus fáradást, hogy ne varázsolhasson folyama
 ---
 ## Megoldási modellek
 
-- `MODELL-A1`: Fentről csökkenő Erősség pool 1.
-- `MODELL-A2`: Fentről csökkenő Erősség pool 2.
-- `MODELL-B`: Márk, Védő Értékhez hasonló, csökkenő érték
-- `MODELL-C`: Bálint, képzettség Nehézség, ami nő
-- `MODELL-D`: Mágia Erősség kumulatív érték vs threshold
-- `MODELL-E`: `FP` begyűjtése
-- `MODELL-F`: Kimerülés Rizikó varázslatnál
+- `MODELL-A`: Fentről csökkenő Erősség pool 1.
+- `MODELL-B`: Fentről csökkenő Erősség pool 2.
+- `MODELL-C`: Márk, Védő Értékhez hasonló, csökkenő érték
+- `MODELL-D`: Bálint, képzettség Nehézség, ami nő
+- `MODELL-E`: Mágia Erősség kumulatív érték vs threshold
+- `MODELL-F`: `FP` begyűjtése
+- `MODELL-G`: Kimerülés Rizikó varázslatnál
+- `MODELL-H`: Mágia Erőssége Erősség-próbával
 
-Választás után: ✅ ❌
+Választás után:  `MODELL-A` Fentről csökkenő Erősség pool 1. ✅ ❌
   - Ezt választottuk, mert {érvek felsorolása}
   - Jó, mert {pozitív következmények felsorolása}
   - Rossz, mert {negatív következmények felsorolása}
@@ -22,7 +23,7 @@ Választás után: ✅ ❌
 <br />
 
 ---
-## ⚜️ MODELL-A1:  Fentről csökkenő Erősség pool 1.
+## ⚜️ MODELL-A:  Fentről csökkenő Erősség pool 1.
 
 ### Max Erősség
 
@@ -30,9 +31,9 @@ Választás után: ✅ ❌
 Max varázslat Erősség == Mágia Tradíció képzettség
 ```
 
-### Mágia keret, rekeszek
+### Mágiakeret, rekeszek
 
-Karaktered egy keretet kap, amely meghatározza, hogy az adott **jelenetben** (egy teljes harc) hány darab, mekkora erősségű (`E`) varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső `3 db` rekesz ekkor "töltődik vissza".
+Karaktered egy Mágiakeretet kap, amely meghatározza, hogy az adott **jelenetben** (egy teljes harc) hány darab, mekkora erősségű (`E`) varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső `3 db` rekesz ekkor "töltődik vissza".
 
 ```
 Max E:   1 db
@@ -52,10 +53,12 @@ Példa: Vulgármágia Tradíció: `7.szint`
 
 🔆 Magasabb `E` varázslat rekeszt is felhasználhatsz alacsonyabb **E** céljára - ha valamiért ezt akarnád. Például ha már elhasználtad `6E` varázslatodat, akkor még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
 
+🔆 Erősségre hathatnak az Összhangok
+
 <br />
 
 ---
-## ⚜️ MODELL-A2:  Fentről csökkenő Erősség pool 2.
+## ⚜️ MODELL-B:  Fentről csökkenő Erősség pool 2.
 
 ### Max Erősség
 
@@ -161,7 +164,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 <br />
 
 ---
-## ⚜️`MODELL-B`: Márk, Védő Értékhez hasonló, csökkenő érték
+## ⚜️`MODELL-C`: Márk, Védő Értékhez hasonló, csökkenő érték
 
 - Érték Aurából számítva
 - X érték harcon belül, ami folyamatosan fogy, mint a `VÉ`. Harc végén, ahogy a `VÉ` is - visszatér.
@@ -174,22 +177,9 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 
 <br />
 
----
-## ⚜️`MODELL-B`: Márk, Védő Értékhez hasonló, csökkenő érték
-
-- Érték Aurából számítva
-- X érték harcon belül, ami folyamatosan fogy, mint a `VÉ`. Harc végén, ahogy a `VÉ` is - visszatér.
-
-### 🌀Előny-hátrány
-
-- Jó, mert {érv-1}
-- Semleges, mert {érv-1}
-- Rossz, mert {érv-1}
-
-<br />
 
 ---
-## ⚜️`MODELL-C`: Bálint, képzettség Nehézség, ami nő
+## ⚜️`MODELL-D`: Bálint, képzettség Nehézség, ami nő
 
 - Alap Nehézség: 6
 - Minden varázslás növeli ezt a Nehézséget harc közben.
@@ -205,7 +195,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 <br />
 
 ---
-## ⚜️`MODELL-D`: Mágia Erősség kumulatív érték vs threshold
+## ⚜️`MODELL-E`: Mágia Erősség kumulatív érték vs threshold
 
 Írogatjuk minden varázslásnál, hogy mekkora **Erősséget** lőttem el. Összeadjuk egy jelenet alatt. Ha elér egy thresholdot, valami fáradás hatás.
 
@@ -218,7 +208,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 <br />
 
 ---
-## ⚜️`MODELL-E`: `FP` begyűjtése
+## ⚜️`MODELL-F`: `FP` begyűjtése
 
 A mágikus fáradás megjelenhetne `FP` (Fáradság Pont) „begyűjtésével”.
 
@@ -231,7 +221,7 @@ Varázslatra jellemző testi tünetek (pl. tűzvihartól nagy fáradás, test ki
 - Rossz, mert {érv-1}
 
 ---
-## ⚜️ MODELL-F: Varázslás utáni kimerülés - Rizikó varázslatnál
+## ⚜️ MODELL-G: Varázslás utáni kimerülés - Rizikó varázslatnál
 
 Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol (Rizikó), mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.
 
@@ -265,7 +255,7 @@ A túlcsúszás mértékével csökkenjen ideiglenesen a **Tradíció képzetté
 A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslatoknak nagyobb a Varázslás-Sebessége, így ritkábban lehet ellőni ilyen varázslatokat. ezt magyarázhatjuk a Kimerüléssel is.
 
 ---
-## ⚜️ MODELL-G: Mágia Erőssége Erősség-próbával
+## ⚜️ MODELL-H: Mágia Erőssége Erősség-próbával
 
 ```
 Arkánum-1 + Tulajdonság + k10
@@ -302,6 +292,7 @@ Fénymágia:   4.szint
 Ailtas kicsit több naftát (`8.szint`) tol bele az Elemi mágiából, mint amit biztos kézzel meg tudna tenni - kockáztat.
 
 **Formulák:**
+
 ```
 Elemi mágia - Őselem idézése (8. szint)
   → Erősség: 8 (próba: 5 + Tulajdonság + k10   vs.  célszám: 8)

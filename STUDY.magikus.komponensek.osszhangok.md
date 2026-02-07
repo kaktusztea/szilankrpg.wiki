@@ -6,15 +6,10 @@ Nagy része megvan az éles anyagban:
 <br />
 
 ---
-## Mágia Mechanikához: összhangok hatása Erősségre ⭕VITA
+## Mágia Mechanikához: összhangok hatása Erősségre
 
 ```
 [-3;+3] módosító
-
- ⭕VAGY⭕
-
-Arányosító szorzó
-    [ x 0.5  ...  x2 ]
 ```
 
 #### Pluszos

@@ -6,66 +6,42 @@
 
 ## Aurára ható varázslatok
 
-### `1.`Ezeknél az áldozat Aurája védhet
+### `1.`Ezeknél az áldozat Aurája véd
 
 - asztrál
 - mentál
 - átváltoztatós
 
-✅ Agóra:
-- OK
+✅ Agóra: OK
+
 ### `2.` Elemi mágia ellen védjen az Aura?
 
-Ha Elemi mágia ellen is, akkor az nerfeli a direkt harci mágiát. Elemi lövedék ellen?
-
-Pl. Túzmágia:
-- felgyújtani valakit: aurára ható és véd is ellene
-- rálövök tűznyilat (nem aurára ható). VAGY lehet, hogy az ellen IS hat.
-
 ✅ Agóra:
-- ami Aurán belül hat, az ellen véd
+- ami Aurán belül hat, az ellen véd. Pl. felgyújtani valakit (az egész embert)
 - akaratod elleni teleportálás ellen is véd
-- Kívülről jövő Elemi mágia ellen ne hasson
-
-### `3.` Varázslás hosszára is hat
-
-Aurára ható varázslatokat tovább tartson elvarázsolni?
-
-✅ Agóra:
-- Egyelőre ne
+- Kívülről jövő Elemi mágia ellen ne hasson. Pl. rálövök tűznyilat.
 
 <br />
 
 ---
 ## Sötétben kinyúlás Aurával, másik Aura keresgélése
 
-Észlelés próba
+Észlelés próba??
 
 
 ---
-## Aurahangolás képzettség - Biztos tudás
+## Aurahangolás arkánum formulák
 
-Legyenek ilyen szinthez kötött követelmények?
+- [Aurarejtés](STUDY.pszi.diszciplinak):  fortély legyen az Aurahangolás arkánum alá, vagy sima Formula?
+- Aurahamisítás
 
-- 4: Szellemkéz kiterjesztés
-- 7: Zóna kiterjesztés
-- ??: Aurarejtés/hamisítás
-- stb. ez már a Metamágia teritóriuma
-
-
----
-## [Aurarejtés](STUDY.pszi.diszciplinak)
-
-Legyen képzettség? Így a feketemágiás alakok (boszmest) tudnak sunnyogni.
-
-Vagy Fortély legyen az Aurahangolás képzettséghez?
-
-<br />
 
 ---
 ## Tegumentum
 
 Épületek Aurája! Legyen.
+
+✅ Agóra: OK
 
 <br />
 
@@ -74,7 +50,9 @@ Vagy Fortély legyen az Aurahangolás képzettséghez?
 
 Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, hogy hatékonyabb/ésszerűbb, mi értelme lenne távolról „rálőni” az áldozatra - mint ahogy azt "kéne" :)?
 
-**Megoldás**: minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
+**Megoldás**:
+- minden távolra létrehozott hatás az aurával való kinyúlás/kiterjesztésnek megfelelően „terjedjen ki”. A fenti példánál maradva a varázslás ideje alatt a kinyújtott szellemkéz először halvány, majd egyre erősebb vörös csikként parázslik a levegőben, részint – az áldozat számára – remekül kijelölve a varázsló helyzetét, részben időt hagyva a menekülésre, elmozgásra. Ilyenkor lehet, hogy érdemes lehet a tűzgolyót a varázslónak távol – maga mellett – létrehozni és onnan odairányítani.
+- plusz célzást is kell dobni
 
 <br />
 

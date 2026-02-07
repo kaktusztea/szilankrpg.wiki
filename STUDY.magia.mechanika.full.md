@@ -4,6 +4,42 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 
 <br />
 
+- `1.` Mágia Tradíció (képzettség)
+- `2.` Mágia Arkánumok (képzettségek)
+- `3.` Metódusok
+- `4.` Varázslat Erőssége
+- `5.` Varázslat Komplexitása
+- `6.` Példa Erősség és Kompexitás értékeire és viszonyára
+- `7.` Példa Arkánum és Metódus viszonyára
+- `8.` Aurakiterjesztés varázsló részéről
+- `9.` Auraérintés, Aurapárbaj (mágikus akaratok összemérése)
+
+
+## Tartalomjegyzék
+
+- Mágia alapszabályok
+  - Tradíciók
+  - Mágikus Szférák és Arkánumaik ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md))
+  - Varázslások száma ([ADR](ADR.varazslatok.szama.per.kor))
+  - Új: Varázslat Erőssége ([ADR: Erősség](ADR.magia.erossege.md); [ADR: Kimerülés](ADR.magia.erosseg.tulvallalasos.kimerules.modell))
+  - Új: Varázslat Komplexitása ([ADR](ADR.formulak.komplexitasa))
+  - Példa Erősség és Kompexitás értékeire és viszonyára
+  - Példa Arkánum és Metódus viszonyára
+- Aura, Mágia akarata, Mágiaellenállás ([ADR](ADR.aura))
+  - Aura kiszámítása, tápolása, Mágiaellenállás ([ADR](ADR.aura.kiszamitasa))
+  - Aura képességei ([STUDY](STUDY.magia.aura.kepessegei))
+  - Aurakiterjesztés varázsló részéről ([ADR](ADR.aura.kiterjesztes.md))
+  - Auraérintés, Aurapárbaj
+- Mágia metódusok ([STUDY](STUDY.magia.metodusok))
+- Mágikus komponensek, összhangok ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md);  [STUDY](STUDY.magikus.komponensek.osszhangok.md))
+- Mágikus Státuszok
+- Varázslás menete ([ADR](ADR.varazslas.menete))
+  - Auraérintés, Aurapárbaj (⭕TODO)
+  - Erősség meghatározása, rekesz felhasználása
+  - Komplexitás-próba (opcionális) ([ADR](ADR.formulak.komplexitasa)) (⭕dupla)
+
+<br />
+
 ---
 ## Alapelv
 
@@ -20,7 +56,9 @@ Magasmágia, Vulgármágia, Ordani Tűzmágia, Bárdmágia, Illuzionista, Termé
 <br />
 
 ---
-## 2. Mágia Arkánumok (képzettségek)
+## 2. Mágikus Szférák és Arkánumok
+
+Ezek mint misztikus, primer Képzettségek.
 
 Anyag szféra
 - Elemi mágia
@@ -136,13 +174,17 @@ Nagyobb, hosszabb varázslatoknál a KM előírhat összetett próbát. Példa:
 + tovább tart a varázslás
 ```
 
+## Mágikus összhangok hatása Erősségre
 
-### Összhangok hatása Erősségre
+Rekesz Erősséget módosítanak.
 
-[Lásd itt](STUDY.magikus.komponensek.osszhangok#m%C3%A1gia-mechanik%C3%A1hoz-%C3%B6sszhangok-hat%C3%A1sa-er%C5%91ss%C3%A9gre-vita) ⭕Kitalálni, beileszteni ide⭕
+```
+[-3; +3]
+```
 
-- Pluszos: vulkán mellett tüzet varázsolni
-- Mínuszos: tóvidéken tüzet varázsolni, Elátkozott vidéken gyógyítani
+Példa: Tűzvarázslat
+- 4-es Slotot lövök el, de 7E-vel hat (+3) vulkán mellett.
+- 7-es Slotot lövök el, de 4E-vel hat (-3) tó mellett.
 
 <br />
 

@@ -24,12 +24,14 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Komponensek - 🟣Freevo ötletei
+## Mágikus komponensek, összhangok
 
-- ⭕ Ezeket beolvasztani ide: STUDY.magikus.komponensek.osszhangok
-- ⭕ Utána írni Freevo-nak, hogy az éles oldalt és ezt a STUDY oldalt nézze át.
+Egyesíteni
+- [Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
+- [STUDY](STUDY.magikus.komponensek.osszhangok.md)
+- @"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható
 
-@"Szilánk komponensek, összhangok - sorting" doksi felhasználható
+🟣Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok.md) oldal alá:
 
 Egy adott Tradíció
 
@@ -75,7 +77,7 @@ Sokadik varázslatnál v Erős varázslatnál
 
 🟢 BÁLINT: ⭕ez egy nagyon fontos dolog!!⭕ Ha a nagy Erősségű varázslatok instabilitást okoznak, azzal tök jól lehet korlátozni a fűnyíró tarológépeket és az ötletesebb mágiákra kényszeríteni a játékosokat.
 
-🟡 Márk: Amúgy is csak 3 slot van, inkább narratív elem legyen. Pl. csatatér.
+🟡 Márk: Amúgy is csak 3 slot van, inkább narratív elem legyen. Pl. csatatéren iszonyú mennyiségű mágia hatása ✅
 
 <br />
 
@@ -86,8 +88,12 @@ Minden szekcióban belinkelni az egyes ADR-eket, hogy abból melyik modell kerü
 
 <br />
 
-—
-Raw mágia: Arkánumokhoz ötletek-et kimozgatni.
+---
+## Raw mágia
+
+Arkánumokhoz ötletek-et kimozgatni.
+
+<br />
 
 ---
 ## Aktualizálni
