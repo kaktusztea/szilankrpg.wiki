@@ -17,7 +17,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## [Fullos Mágia mechnika work oldal](STUDY.magia.mechanika.full)
 
-- A 3db Tartalomjegyzék frissítése (az "ADR: Aura" aloldalak struktúrája még nincs kész, azt is megcsinálni, mert az is hat a tartalomjegyzék struktúrára
+- A 3db Tartalomjegyzék frissítése (az "ADR: Aura" aloldalak struktúrája még nincs kész, azt is megcsinálni, mert az is hat a tartalomjegyzék struktúrára)
 - Hozzáigazítani a fullos zanza oldal struktúráját az új, egységes tartalomjegyzékhez
 
 <br />
