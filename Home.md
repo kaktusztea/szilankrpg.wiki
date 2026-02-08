@@ -57,6 +57,7 @@
 - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 
 <br />
+
 ## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
 
 <br />
