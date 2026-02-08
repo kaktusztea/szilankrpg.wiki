@@ -55,7 +55,7 @@ B.) ⭕VAGY LEGYEN FIX ÉRTÉK?⭕
 
 [link](STUDY.magikus.komponensek.osszhangok)
 
-Az alapkoncepció megvan az olda lelején, de csomó kérdéses téma van még lejjebb.
+Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
 
 <br />
 
