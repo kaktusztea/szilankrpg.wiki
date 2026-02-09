@@ -23,7 +23,7 @@ A **Faj Hátterek** lesznek a keret, amelyek összefogják az alábbiakat:
   -  gyakorlatilag egy gyengébb mágiaiskola. Minden fajhoz 1 Arkánum van kötve
     - Pl. Amund: gyengébb Amund-Asztrál mágiaiskola
     - Pl. Dzsenn: gyengébb Dzsenn-Mentál mágiaiskola
-  - Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-formák), amivel finomítjuk és behatároljuk, hogy mit és milyen formában tudja az adott faj gyakorolni különleges képességeit.
+  - Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#var%C3%A1zsl%C3%A1s-metódusok), amivel finomítjuk és behatároljuk, hogy mit és milyen formában tudja az adott faj gyakorolni különleges képességeit.
 - `5`. Faj fortélyok
   - Khál: "Természetes fegyver" felvehető
 - `6.` Ajánlások (fortélyok, képzettségek)
@@ -42,7 +42,7 @@ Faj misztérium képzettség (olyan, mint a "Mágia Tradíció")
 - nem kapja meg a Metamágiát
 - de valami alap dolgot igen, hogy legyen értelme növelni.
 - kulcs szintjei unlockolnak
-  - Formákat (Formázás, Áldás, stb.) - egy adott pool-ból, ami faj-specifikus
+  - Metódusokat (Formázás, Áldás, stb.) - egy adott pool-ból, ami faj-specifikus
   - hatótávot/időtartamot (csak magára, másra is, stb)
 
 ### Megvitatandó ötletek

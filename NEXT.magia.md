@@ -205,9 +205,9 @@ Befejezni, beírni. A fejezet nevét megkülönböztetni a Harcmodortól!
 <br />
 
 ---
-## Tradíciók, Szférák/Arkánumok, Formák, Összhangok kapcsolata
+## Tradíciók, Szférák/Arkánumok, Metódusok, Összhangok kapcsolata
 
-Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Formák, Összhangok kapcsolatáról.
+Egy egyszerű gráf ábrát csinálni a Tradíciók, Szférák/Arkánumok, Metódusok, Összhangok kapcsolatáról.
 
 <br />
 

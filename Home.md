@@ -50,7 +50,7 @@
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
-- [Varázslás Formák](STUDY.magia.metodusok)
+- [Varázslás Metódusok](STUDY.magia.metodusok)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 - [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
@@ -140,7 +140,7 @@
 - [Mágikus Erőssége](ADR.magia.erossege)
 - [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
 - [Formulák komplexitása](ADR.formulak.komplexitasa)
-- [Varázslás Formák](STUDY.magia.metodusok)
+- [Varázslás Metódusok](STUDY.magia.metodusok)
 - [Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
 
 <br />

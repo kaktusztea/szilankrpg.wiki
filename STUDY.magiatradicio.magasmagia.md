@@ -40,7 +40,7 @@ Miben térjenek el?
 - Aura
 - [Metamágia](STUDY.magia.metamagia)
 
-## Formák
+## Metódusok
 
 - Drágakőmágia
 - Rúnamágia (?)

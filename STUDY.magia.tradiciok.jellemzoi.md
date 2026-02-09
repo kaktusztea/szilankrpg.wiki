@@ -18,7 +18,7 @@ Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának 
 
 Minden tradíció alá 2 lista kell:
 - milyen iskolák részhalmazai tartoznak alá
-- milyen Formákat tud használni
+- milyen Metódusokat tud használni
 
 Tradíciónként lesznek csoportosítva a varázslatok
 

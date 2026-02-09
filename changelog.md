@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.03..26.06)
 
 - Rengeteg formázás
-- [Mágia Metódusok](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magia_metodusok.md): korábban "Mágia Formák", az előtt "Mágia Módszerek" végső elnevezése
+- [Mágia Metódusok](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magia_metodusok.md): korábban "~~Mágia Formák~~", az előtt "~~Mágia Módszerek~~" végső elnevezése
 - [Védő Érték csökkentése](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_03_vedo_ertek_csokkentese.md): a fogalom egyértelműsítése
 - Előny-Hátrány bemutatása Tulajdonságpróbánál
 - Előny-Hátrány bemutatása Képzettségpróbánál

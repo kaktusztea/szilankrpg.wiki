@@ -22,7 +22,7 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 
 - Mágia alapszabályok
   - Tradíciók ([STUDY: jellemzők](STUDY.magia.tradiciok.jellemzoi); [ADR: működésük](ADR.magia.tradiciok.mukodese))
-  - Mágikus Szférák és Arkánumaik ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md))
+  - Mágikus Szférák és Arkánumaik ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md); [ADR](ADR.magia.arkanumok.mukodese))
   - Varázslások száma ([ADR](ADR.varazslatok.szama.per.kor))
   - Új: Varázslat Erőssége ([ADR: Erősség](ADR.magia.erossege); [ADR: Kimerülés](ADR.magia.erosseg.tulvallalasos.kimerules.modell))
   - Új: Varázslat Komplexitása ([ADR](ADR.formulak.komplexitasa)) (⭕dupla-1)
@@ -46,8 +46,8 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 ## Tartalomjegyzék 3
 ### 1. **Karakteralkotás**
 
-- [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
-- [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
+        - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
+        - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
 - [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
 
 ### 2. [ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)

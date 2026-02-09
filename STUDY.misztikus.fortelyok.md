@@ -1,8 +1,8 @@
-# Mágikus fortélyok
+# Misztikus fortélyok
 
-### Varázslás Formák
+### Varázslás Metódusok
 
-Ezek is fortélyok → [ADR: Varázslás Formák](STUDY.magia.metodusok)
+Ezek is fortélyok → [ADR: Varázslás Metódusok](STUDY.magia.metodusok)
 
 ⭕ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
 
