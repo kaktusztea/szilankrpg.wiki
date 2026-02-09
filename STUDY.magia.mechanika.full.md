@@ -29,42 +29,26 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
   - Példa Erősség és Kompexitás értékeire és viszonyára
   - Példa Arkánum és Metódus viszonyára
 - Aura ([ADR](ADR.aura))
-  - Aura számítása, Mágiaellenállás ([ADR](ADR.aura.szamitasa.magiaellenallas))
-  - [Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
-  - Aura képességei ([STUDY](STUDY.magia.aura.kepessegei))
-  - Aurakiterjesztés, Varázslók hatótávja ([ADR](ADR.aura.kiterjesztes))
+  - NEW__ Aura jellemzői
+  - NEW__ Speciális Aurák
+  - NEW__ Aurapárbaj
+  - NEW__ Varázshasználó Aura képességei
+  - NEW__ Aura megkötése varázstárgyakban
+  - OLD__ Aura számítása, Mágiaellenállás ([ADR](ADR.aura.szamitasa.magiaellenallas))
+  - OLD__  [Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
+  - OLD__ Aura képességei ([STUDY](STUDY.magia.aura.kepessegei))
+  - OLD__ Aurakiterjesztés, Varázslók hatótávja ([ADR](ADR.aura.kiterjesztes))
 - Mágia metódusok ([STUDY](STUDY.magia.metodusok))
 - Mágikus komponensek, összhangok ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md);  [STUDY](STUDY.magikus.komponensek.osszhangok))
-- Mágikus Hatások, Státuszok ([STUDY](STUDY.magikus.hatasok.statuszok))
-- Varázslás menete ([ADR](ADR.varazslas.menete))
+- Varázslás menete ([ADR](ADR.varazslas.menete))  - ⭕TODO: elavult az oldal, frissíteni. Elég a sub-tartalomjegyzék
+  - Varázslatok száma / kör ([ADR](ADR.varazslatok.szama.per.kor))
   - Auraérintés, Aurapárbaj (⭕TODO⭕dupla-1)
   - Erősség meghatározása, rekesz felhasználása
   - Komplexitás-próba (opcionális) ([ADR](ADR.formulak.komplexitasa)) (⭕dupla-2)
-
-<br />
-
-## Tartalomjegyzék 3
-### 1. **Karakteralkotás**
-
-        - [ADR: Mágia Tradíciók működése](ADR.magia.tradiciok.mukodese)
-        - [ADR: Mágia Arkánumok működése](ADR.magia.arkanumok.mukodese)
-- [STUDY: Misztikus Fortélyok](STUDY.misztikus.fortelyok)
-
-### 2. [ADR: Varázslás menete, Komplexitás próbák](ADR.varazslas.menete)
-
-- [ADR: Aura főoldal](ADR.aura)
-  - [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei) (egyedi kérdések, problémák)
-  - [ADR: Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
-  - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
-  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
-- [ADR: Formulák komplexitása](ADR.formulak.komplexitasa)
-- [ADR: Mágia Erőssége](ADR.magia.erossege)
-- [ADR: Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
-- [ADR: Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
-- [ADR: Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-- [ADR: Mágia sebzése](ADR.magia.sebzese)
-
-### 3. [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+  - Mágia időtartam kitolása ([ADR](ADR.magia.idotartam.kitolasa))
+  - Mágia sebzése ([ADR](ADR.magia.sebzese))
+- Misztikus Fortélyok [STUDY](STUDY.misztikus.fortelyok)
+- Mágikus Hatások, Státuszok ([STUDY](STUDY.magikus.hatasok.statuszok))
 
 <br /><br />
 

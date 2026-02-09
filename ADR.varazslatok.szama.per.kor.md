@@ -6,14 +6,13 @@
 
 ```
 1 varázslás / kör
+
+KÉ dobás dönt mikor
 ```
 
-### Aura kiterjesztés zónában
-
-[ADR.aura.kiterjesztes](ADR.aura.kiterjesztes)
-
-
 ## "Plusz célpont" Aurahangolás-arkánum formula
+
+Ha a mágiatudó szellemkézzel próbálja elérni
 
 ```
 Azonos varázslatra
@@ -32,7 +31,7 @@ Ugyan egy körben csak egyszer varázsolhatsz, de dönthetsz úgy, hogy **az ado
 
 Fontos, hogy minden újabb célpont elhasznál egy rekeszt Mágiakeretedből, ezért sokszor érdemes az "ingyenes", alacsonyabb Erősségű keretből varázsolni.
 
-A számolás szempontjából mindegy, hogy Szellemkézzel kinyúlt Aurával, vagy kinyúlás nélkül varázsolsz.
+A számolás szempontjából mindegy, hogy Szellemkézzel kinyúlt Aurával, vagy kinyúlás nélkül varázsolsz. Zónában kiterjesztett Aura esetén nyilván nincs értelme a formulának, mivel akkor az `1 db` mindenkire hat a zónán belül.
 
 Szellemkéz kinyúlás esetén az esetleges Aura csökkenésnél a legtávolabbi célpont a mérvadó.
 
