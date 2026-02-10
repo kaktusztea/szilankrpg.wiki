@@ -12,6 +12,26 @@
 
 <br />
 
+## Kezdeményezés varázsláskor
+
+### A nem At-Will rekeszeknél differenciáljunk? ⭕VITA
+
+```
+Max E:   Hátrány-2 KÉ dobás
+Max E-1: Hátrány-1 KÉ dobás
+```
+
+### Harcos vs Varázshasználó
+
+Ha a távolság a harcos és mágiatudó között
+- `Max Mozgás` hatókörön belül: sima `KÉ` vs `KÉ`
+- `Max Mozgás x 2` hatókörön belül
+  - `Hátrány-1` KÉ dobásra harcosnak  VAGY
+  - Roham és max `1` db támadás (??)
+- Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
+
+<br />
+
 ---
 ## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz- ⭕VITA⭕
 
@@ -101,15 +121,3 @@ holt terület
 Ezt esetleg szét lehetne bontani (tűz/víz/szél/föld)?
 
 Vegyük számba, hogy milyen direktben sebző Arkánumok vannak.
-
-<br />
-
----
-## Kezdeményezés varázsláskor - Harcos vs Varázshasználó
-
-Ha a távolság a harcos és mágiatudó között
-- `Max Mozgás` hatókörön belül: sima `KÉ` vs `KÉ`
-- `Max Mozgás x 2` hatókörön belül
-  - `Hátrány-1` KÉ dobásra harcosnak  VAGY
-  - Roham és max `1` db támadás (??)
-- Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
