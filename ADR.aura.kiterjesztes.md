@@ -1,9 +1,15 @@
-# Tervezésnapló: Aurakiterjesztés, Varázslók hatótávja,
+# Tervezésnapló: Aurakiterjesztés, Varázslók hatótávja
 **2026-01-05**
 
 [ADR: Aura](ADR.aura) főoldal
 
-## ⚜️MODELL-A: Lépték szerinti csökkenés
+✅ `MODELL-A`: Lépték szerinti csökkenés
+
+❌ `MODELL-B`: Fix hatótáv, nincs csökkenés
+
+❌ `MODELL-C`: Kiterjesztéssel csökken
+
+## ✅⚜️MODELL-A: Lépték szerinti csökkenés
 
 Az Auraérintéshez a varázsló kiterjeszti az Auráját és úgy éri el a célpontot.
 
@@ -34,7 +40,7 @@ Csatatér
 <br />
 
 ---
-## ⚜️MODELL-B: fix hatótáv, nincs csökkenés
+## ❌⚜️MODELL-B: Fix hatótáv, nincs csökkenés
 
 `Aurahangolás képzettség x3 méter`
 
@@ -46,7 +52,7 @@ Csatatér
 <br />
 
 ---
-### ⚜️MODELL-C: kiterjesztéssel csökken
+### ❌⚜️MODELL-C: Kiterjesztéssel csökken
 
 - Nincs limit
 - Szellemkéz kiterjesztéssel: `1/m` Aura csökkenés

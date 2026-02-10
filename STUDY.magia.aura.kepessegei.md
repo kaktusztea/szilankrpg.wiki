@@ -30,7 +30,7 @@ Elvesztett Aura pontok visszatérése az áldozatnál:
 - mentál
 - átváltoztatós
 
-### `2.` Elemi mágia ellen védjen az Aura? - ✅ Agóra
+### `2.` Elemi mágia ellen mikor véd az Aura? - ✅ Agóra
 
 - ami Aurán belül hat, az ellen véd. Pl. felgyújtani valakit (az egész embert)
 - akaratod elleni teleportálás ellen is véd
