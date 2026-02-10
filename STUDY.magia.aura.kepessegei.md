@@ -22,24 +22,24 @@ Elvesztett Aura pontok visszatérése az áldozatnál:
 <br />
 
 ---
-## Aurára ható varázslatok
+## ~~Aurára ható varázslatok🔴🔴 processed✅~~
 
-### `1.`Ezeknél az áldozat Aurája véd - ✅ Agóra
+### ~~`1.`Ezeknél az áldozat Aurája véd - ✅ Agóra~~
 
-- asztrál
-- mentál
-- átváltoztatós
+- ~~asztrál~~
+- ~~mentál~~
+- ~~átváltoztatós~~
 
-### `2.` Elemi mágia ellen mikor véd az Aura? - ✅ Agóra
+### ~~`2.` Elemi mágia ellen mikor véd az Aura? - ✅ Agóra~~
 
-- ami Aurán belül hat, az ellen véd. Pl. felgyújtani valakit (az egész embert)
-- akaratod elleni teleportálás ellen is véd
-- Kívülről jövő Elemi mágia ellen ne hasson. Pl. rálövök tűznyilat.
+- ~~ami Aurán belül hat, az ellen véd. Pl. felgyújtani valakit (az egész embert)~~
+- ~~akaratod elleni teleportálás ellen is véd~~
+- ~~Kívülről jövő Elemi mágia ellen ne hasson. Pl. rálövök tűznyilat.~~
 
 <br />
 
 ---
-## Auraérintés érzékelése - ✅ Agóra
+## ~~Auraérintés érzékelése - ✅ Agóra  🔴🔴 processed✅~~
 
 ```
 Képzettségpróba
@@ -61,9 +61,9 @@ Aurabontásnál
 <br />
 
 ---
-## Aura "leengedése"
+## ~~Aura "leengedése"🔴🔴 processed✅~~
 
-Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.
+~~Akarattal lejjebb vihető az Aura értéke tetszőlegesen, de csak nem kényszer hatására.~~
 
 <br />
 
@@ -103,8 +103,8 @@ Ha a varázsló odafigyel ennek elrejtésére (lásd fenn: Aurarejtés), akkor a
 <br />
 
 ---
-## Tegumentum - ✅ Agóra
+## ~~Tegumentum - ✅ Agóra~~
 
-Épületek Aurája! Legyen.
+~~Épületek Aurája! Legyen.~~
 
 ---
