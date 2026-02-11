@@ -12,6 +12,65 @@
 
 <br />
 
+---
+## Harcon kívül hogy legyenek a slotok használata?
+
+- Hogy legyen a kimerülés?
+- Hogy legyen a regeneráció?
+
+<br />
+
+---
+## At-Will neve
+
+Szabad varázslat
+
+<br />
+
+---
+## Tradíciók egyedivé tétele, differenciálása
+
+### Max E és Slot szám alapon
+
+⚡ Példa-1
+
+```
+Max E: Tradíció szint-2
+Slots: E, E-1, At-will
+```
+
+⚡ Példa-2
+
+```
+Max E: Tradició szint+1
+Slots: E ... E-3, At-Will
+```
+
+⚡ Példa-3
+
+```
+Max E: Tradíció+2
+Slots:
+Max E: 1 db
+1 E: 1 db
+```
+
+### Fáradás varázslástól
+
+Legyen Tradíció, ahol egy slot ellövése FP-t okoz
+
+<br />
+
+---
+## Túl sok Szabad varázslat használata
+
+Random ötlet.
+
+Ha sokat lődözöl Szabad varázslatokat, a KM mondhatja h bejön egy új slot: `E-3 (1db)`
+
+<br />
+
+---
 ## Kezdeményezés varázsláskor
 
 ### A nem At-Will rekeszeknél differenciáljunk? ⭕VITA

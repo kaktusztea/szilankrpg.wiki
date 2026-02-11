@@ -50,7 +50,7 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 - Misztikus Fortélyok [STUDY](STUDY.misztikus.fortelyok)
 - Mágikus Hatások, Státuszok ([STUDY](STUDY.magikus.hatasok.statuszok))
 
-<br /><br />
+<br /> <br />
 
 ---
 ---
