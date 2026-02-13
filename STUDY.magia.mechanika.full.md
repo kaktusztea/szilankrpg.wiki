@@ -17,7 +17,6 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 - `8.` Aurakiterjesztés varázsló részéről
 - `9.` Auraérintés, Aurapárbaj (mágikus akaratok összemérése)
 
-
 ## Tartalomjegyzék 2
 
 - Mágia alapszabályok  102
@@ -365,4 +364,3 @@ Csatatér
   szellemkéz: -9
   zóna: -15
 ```
-

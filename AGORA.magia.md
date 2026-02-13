@@ -4,6 +4,73 @@
 
 <br />
 
+
+Agóra 02.13:
+
+alcazas_alruha:
+- mindenkinek 1 db kiemelt archetípus
+- Kiemelt archetípusodra: -2 Nehézség
+
+
+Pszí == Telekinézis + Telepátia
+
+
+### Pszí Telekinézis
+
+- Természetes anyagok mágiája Arkánum
+ÉS
+- 3 fokú fortély. Lopás képzettséget is használhatod ezzel. Összpontosítás próbát kérhet a KM.
+  - 1.fok: apró tárgyak lassú mozgatása
+  - 2.fok: kard, sisak lassú mozgatása
+  - 3.fok: Önuralom, mintha Erő Tulajdonság lenne, annyit tud megemelni. Élőlényeket védi a ME. Lassú mozgatás: andalogva sétáló ember sebessége.
+    - Ha az áldozat meg tud kapaszkodni, akkor `Erő vs Önuralom` Tulajdonságpróba.
+    - Ha valaki/valami mozog, azt nem lehet irányítani - a lendülete védi. Városőr ME-t legyőzöm és lassan megemelem.
+    - Aki varázstudó ÉS van Aurahangolása
+
+
+### Pszí Telepátia
+
+- Mentálmágia Arkánum: illatot, képet, komplett infókat, több emberrel, csoportban. Képzetlennek is küldhetsz.
+ÉS
+- 3 fokú fortély:
+  - 1.fok: üzenetet képes vagy fogadni
+  - 2.fok: küldeni is tudsz
+  - 3.fok: harc közben is használhatod. 1/kör.
+  - Mentálfonál: bármekkora távolságból lehet. Mindkét félnek kell. Varázsló is megkötheti köztük 1 varázslattal (KP-ért).
+TODO: még kidolgozni jobban.
+
+
+Új Metódus: Kártya. Használjunk fizikai kártyákat.
+
+### Jósnő
+
+A Sors önnálló entitás, az Isteneken kívül áll. A Jelhordozók a Sorson kívül vannak. Mint a "Sacred timeline".
+Attól függ, milyen hatás lesz, hogy milyen kártyát húzol.
+- Erősség
+- Komplexitás:
+  -  3: valaki
+  - 6: "X legyen a célpont."
+  - 9:: "Adott teremen belül" (mindenkire rászakad a plafon).
+  - 12: Csak rájuk, DE ránk ne
+- "Jót / Rosszat akarok"
+-
+- Az, hogy milyen Arkánum idéződik meg, az a kártyahúzástól függ, arra nincs ráhatása.
+
+Vulgármágia tradíció
+- Sors Érzékelés Arkánum  (jóslás)
+- Sors Befolyásolás Arkánum  (imagináció)
+- Kártyavetés Metódus
+
+
+
+
+Aurahangolást csak Tradícióból lehet felvenni.
+
+
+Bárd: hang hordozza a varázslatot, ne szellemkéz.
+
+<br />
+
 ---
 
 <br />
@@ -12,11 +79,46 @@
 
 <br />
 
+
+---
+## Slot regeneráció
+
+1 slot jöjjön vissza óránként. Először a legalacsonyabb.
+
+Gyors visszanyerés:
+- Magasmágiánál Meditáció: 1 óra alatt visszajön mind.
+- Vulgármágus boszorkány/boszorkánymester: Hatalom itala / Kímélő Hatalom itala (pia)
+- Bárdmágia:
+  - előad egy számot hangosan
+- ???
+  - szerencsedobás - valamire
+- Ordani tűzmágia
+- Illuzionista
+  - x
+- Természeti mágia
+  - békés természeti közegben üldögélni, ahol
+- Sámánmágia
+  - vudu amulett
+- Drágakőmágia
+  - kivonsz egy
+
+
+Szexuálmágia Metódus alá tartozó módszer
+- Nemi aktussal visszanyerni Slotokat
+
+
+
+<br />
+
 ---
 ## Harcon kívül hogy legyenek a slotok használata?
 
 - Hogy legyen a kimerülés?
 - Hogy legyen a regeneráció?
+
+1. Mennyi idő alatt jön vissza
+2. Mennyire potens 1 mágia
+  - ha gyengébb, akkor jobban be kell osztani
 
 <br />
 
@@ -66,7 +168,9 @@ Legyen Tradíció, ahol egy slot ellövése FP-t okoz
 
 Random ötlet.
 
-Ha sokat lődözöl Szabad varázslatokat, a KM mondhatja h bejön egy új slot: `E-3 (1db)`
+Agóra:
+- Ha sokat lődözöl Szabad varázslatokat, akkor `FP`-t / `FP`-ket  kapsz.
+- Opcionálisan Edzettség Tulajdonságpróba. Rontás esetén FP.
 
 <br />
 
@@ -80,7 +184,10 @@ Max E:   Hátrány-2 KÉ dobás
 Max E-1: Hátrány-1 KÉ dobás
 ```
 
-### Harcos vs Varázshasználó
+Agóra: Ne.
+
+---
+## Harcos vs Varázshasználó
 
 Ha a távolság a harcos és mágiatudó között
 - `Max Mozgás` hatókörön belül: sima `KÉ` vs `KÉ`
@@ -88,6 +195,8 @@ Ha a távolság a harcos és mágiatudó között
   - `Hátrány-1` KÉ dobásra harcosnak  VAGY
   - Roham és max `1` db támadás (??)
 - Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
+
+Agóra: Ne.
 
 <br />
 
@@ -98,12 +207,17 @@ Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
 
 Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
 
+
+Agóra: Ez legyen Mesterbónusz az Asztrámágia Arkánumra.
+
 <br />
 
 ---
-## [Mágia slot regeneráció](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita) ⭕VITA
+## [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita) ⭕VITA
 
-Melyik legyen?
+Agóra:
+- Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
+- vagy kockadobás
 
 <br />
 
@@ -127,6 +241,10 @@ Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak szá
 
 B.) ⭕VAGY LEGYEN FIX ÉRTÉK?⭕
 
+
+
+Agóra: Formulánál kezeljük éppen, hogy mekkora Erőssségre van szükség. Az Edzettséged nehezíti (emeli az E-t).
+
 <br />
 
 ---
@@ -141,7 +259,7 @@ Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van mé
 ---
 ## [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 
-Hangolni a táblázatot.
+Hangolni a táblázatot. Ha a Formuláknál tartunk.
 
 <br />
 

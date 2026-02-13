@@ -33,7 +33,7 @@ Mechanika:
 
 ## ⚜️ Mentálfonál kialakítása fortély
 
-A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie
+A mentálfonál a telepátiához szükséges, ha nincs látótávolságban a másik fél. Természetesen mind a két félnek fel kell vennie.
 
 🟢 Bálint: több fokú legyen
 - `1. fok`: nagyon jól ismert másik fél kell, akivel már volt telepátia kapcsolat
