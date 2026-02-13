@@ -7,13 +7,12 @@
 - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
 
 ---
-### → [Éles oldal: Aura, mágia akarata, mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
+### → [Éles oldal: Aura, mágia akarata, mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_00_aura.md)
 
 Most üres. Majd oda kell mindent átmozgatni, ha itt kész.
 
 ---
-
-## ⭕TODO↓ Aktualizálni, hozzáigazítani a doksi változtatásokhoz a lenti példákat és kimozgatni ADR oldal alá ⭕
+## ⭕TODO↓ Aktualizálni, hozzáigazítani a doksi változtatásokhoz a lenti példákat és kimozgatni ADR ÉS az Éles oldal alá ⭕
 
 ### ⚡Példa
 

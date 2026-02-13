@@ -1,7 +1,8 @@
-# Tervezésnapló: Formulák Komplexitása
+# Tervezésnapló: Varázslat Komplexitása
 **2025-12-22**
 
-## ⚜️ MODELL-A: Formula Komplexitás: `1-15` mindig
+
+## ⚜️ MODELL-A: Formulák Komplexitása: `1-15` mindig
 
 Egy Arkánumban van X db Formula. Mindegyiket lehet `1-15.szinten` használni.
 A varázslat bonyolultságát, szofisztikáltságát adja. A használt formuláknak mind külön van Komplexitása, ezek az Arkánumok szintjeivel kerülnek összevetésre. A próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek. A siker mértéke (mennyivel lett meg) nem számít.
@@ -20,6 +21,53 @@ A játékos megállapodik a KM-mel, hogy a Formula mennyire komplex (`1-15`).
 
 Nem kell nulláról, a Formula leírásában vannak sorvezetők, mi mennyire komplex.
 
+Mennyire bonyolult, összetett a mágikus változtatás.
+A KM határozza meg, mint a Képzettségpróba Nehézséget.
+
+```
+## Képzettségpróba
+
+Mágikus Arkánum szint + k10
+         vs
+Komplexitás (Célszám)
+```
+
+⚡ Példa
+- Tűzgolyó megalkotása: alacsony Komplexitás
+- Vakondnak szemet alkotni: nagyon magas Komplexitás
+
+### Komplexitás képzettségpróba rontásánál
+
+Széthullik a mágia. Minél nagyobb rontás, annál nagyobb a baj.
+
+### Módosítók Komplexitás `k10` képzettségdobásra
+
+```
+k10 dobás Előny-Hátrány skáláján eltolás
+    Intervallum: [-2;+2]
+
+-1: Spontán mágia
+    Nem létezik a formula, rögtönzés.
++0: Formulából varázsolt. Ez az alap módszer.
++1: Varázskönyvből/tekercsből felolvasott
+
++0: Harci
++1: Nyugalmi
++2: Rituális
+
+Metódus fortély foka
+-1: 1.fok
++0: 2.fok
++1: 3.fok
+
+-1: minden további Arkánum (db)
+    (Magasmágia esetén minél több az
+     arkánum db, annál veszélyesebb -
+     intelligens démonná válhat)
+```
+
+
+---
 ## ⚡Példa-1: "Vízes tűzgolyó"
 
 Ailtas, a varázslótanonc próbálkozik.

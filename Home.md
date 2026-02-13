@@ -139,7 +139,7 @@
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 - [Mágikus Erőssége](ADR.magia.erossege)
 - [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
-- [Formulák komplexitása](ADR.formulak.komplexitasa)
+- [Varázslat komplexitása](ADR.varazslat.komplexitasa.md)
 - [Varázslás Metódusok](STUDY.magia.metodusok)
 - [Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
 
