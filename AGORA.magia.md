@@ -96,7 +96,7 @@ Gyors visszanyerés:
 - Illuzionista
   - x
 - Természeti mágia
-  - békés természeti közegben üldögélni, ahol
+  - békés természeti közegben üldögélni, ahol a mágiagócok erősek
 - Sámánmágia
   - vudu amulett
 - Drágakőmágia
