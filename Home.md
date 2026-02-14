@@ -16,7 +16,7 @@
 - `3.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan)
-- `6.` [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
+- `6.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
 - `7.` Mágiarendszer kidolgozása
   - [Mágikus világkép](#m%C3%A1gikus-vil%C3%A1gk%C3%A9p) (végigmenni sorban a témákon)
   - [Mágia mechanika](#m%C3%A1gia-mechanika-elemek)  (végigmenni sorban a témákon)
