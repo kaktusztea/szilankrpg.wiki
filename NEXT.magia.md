@@ -72,29 +72,39 @@ Használjunk fizikai kártyákat.
 Magyarázat: a **Sors** a MAGUS világán önnálló entitás, az Isteneken kívül áll. A Jelhordozók a Sorson kívül vannak. Mint a "Sacred timeline".
 Attól függ, milyen hatás lesz, hogy milyen kártyát húzol.
 
-Ezeket határozhatod meg:
+Ezeket határozhatod meg a kártyavetéskor (varázsláskor):
+- "Jót / Rosszat akarok". Hogy mi fog történni, arra nincs ráhatásod, az a kártyahúzástól függ.
 - Erősség
 - Komplexitás:
-  -  3: valaki
-  - 6: "X legyen a célpont."
-  - 9:: "Adott teremen belül" (mindenkire rászakad a plafon).
-  - 12: Csak rájuk, DE ránk ne
-- "Jót / Rosszat akarok"
--
-- Az, hogy milyen Arkánum idéződik meg, az a kártyahúzástól függ, arra nincs ráhatása.
+  -  `3`: valaki (random, hogy ki)
+  - `6`: "X legyen a célpont."
+  - `9`: "Adott teremen belül" (mindenkire rászakad a plafon).
+  - `12`: Csak rájuk, DE ránk ne
 
-Vulgármágia tradíció
-- Sors Érzékelés Arkánum  (jóslás)
-- Sors Befolyásolás Arkánum  (imagináció)
-- Kártyavetés Metódus
+Karakteralkotás:
+- Vulgármágia tradíció képzettség
+- Sors Érzékelés Arkánum képzettség (ez a jóslásos arkánum)
+- Sors Befolyásolás Arkánum képzettség (imagináció, tehát "hatás". Igazából csak "meglovagolja" a Sorsot. Amit "akar" az már megtörtén(t))
+- Kártyavetés Metódus fortély
 
+### Random dolgok
 
+- Aurahangolás Arkánum képzettséget csak Tradíció alá lehet felvenni.
+- Bárd: hang hordozza a varázslatát, ne szellemkéz (?)
 
+<br />
 
-Aurahangolást csak Tradícióból lehet felvenni.
+---
+## Agóra Mágia feldolgozása
 
+Van csomó lezárt kérdés.
 
-Bárd: hang hordozza a varázslatot, ne szellemkéz.
+<br />
+
+---
+## 100_magiarendszer oldal tartalomjegyzék
+
+Aktualizálni.
 
 <br />
 

@@ -4,30 +4,30 @@
 
 <br />
 
-
-
 ---
 
 <br />
 
 # → [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
 
-<br />
+⭕ Aktualizálni, ha majd az Élesbe minden kikerült, ami épp megvan.
 
+<br />
 
 ---
 ## Slot regeneráció
 
-1 slot jöjjön vissza óránként. Először a legalacsonyabb.
+✅ Agóra: 1 slot jöjjön vissza óránként. Először a legalacsonyabb. Ez minden Tradícióra igaz.
 
-Gyors visszanyerés:
+✅ 🕓 Agóra Gyors visszanyerés Tradíciónként eltér.
 - Magasmágiánál Meditáció: 1 óra alatt visszajön mind.
 - Vulgármágus boszorkány/boszorkánymester: Hatalom itala / Kímélő Hatalom itala (pia)
 - Bárdmágia:
-  - előad egy számot hangosan
+  - előad egy számot **hangosan**
 - ???
   - szerencsedobás - valamire
 - Ordani tűzmágia
+  - ???
 - Illuzionista
   - x
 - Természeti mágia
@@ -51,21 +51,23 @@ Szexuálmágia Metódus alá tartozó módszer
 - Hogy legyen a kimerülés?
 - Hogy legyen a regeneráció?
 
+Freevo: ez attól függ, hogy ezeket hogyan határozzuk meg
 1. Mennyi idő alatt jön vissza
-2. Mennyire potens 1 mágia
-  - ha gyengébb, akkor jobban be kell osztani
+2. Mennyire potens 1 db mágia: ha gyengébb, akkor jobban be kell osztani
 
 <br />
 
 ---
 ## At-Will neve
 
-Szabad varázslat
+✅ Agóra: Szabad varázslat
 
 <br />
 
 ---
 ## Tradíciók egyedivé tétele, differenciálása
+
+❗Agóra: később erre visszatérni, miután a Tradíciók jellegét kitaláltuk.
 
 ### Max E és Slot szám alapon
 
@@ -92,19 +94,21 @@ Max E: 1 db
 1 E: 1 db
 ```
 
-### Fáradás varázslástól
+### Egyedi Tradíció színező ötletek
 
-Legyen Tradíció, ahol egy slot ellövése FP-t okoz
+- Lehet Tradíció, ahol egy slot ellövése FP-t okoz.
+- x
+
 
 <br />
 
 ---
 ## Túl sok Szabad varázslat használata
 
-Random ötlet.
+Legyen fárasztóbb
 
-Agóra:
-- Ha sokat lődözöl Szabad varázslatokat, akkor `FP`-t / `FP`-ket  kapsz.
+✅ Agóra
+- Ha sokat lődözöl Szabad varázslatokat, akkor `FP`-t / `FP`-ket  kapsz. KM dönti el, hogy mikor, nincs rá, nem kell rá konkrét szabály.
 - Opcionálisan Edzettség Tulajdonságpróba. Rontás esetén FP.
 
 <br />
@@ -119,7 +123,7 @@ Max E:   Hátrány-2 KÉ dobás
 Max E-1: Hátrány-1 KÉ dobás
 ```
 
-Agóra: Ne.
+❌ Agóra: Ne.
 
 ---
 ## Harcos vs Varázshasználó
@@ -131,70 +135,62 @@ Ha a távolság a harcos és mágiatudó között
   - Roham és max `1` db támadás (??)
 - Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
 
-Agóra: Ne.
+❌ Agóra: Ne.
 
 <br />
 
 ---
-## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz- ⭕VITA⭕
+## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
 
-Beszámítson a támadó által használt Arkánum szintje a védekező oldalon? Lehet h túl táp lenne..? ⭕
+Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
 
 Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
 
 
-Agóra: Ez legyen Mesterbónusz az Asztrámágia Arkánumra.
+✅🕓 Agóra: Ez legyen Mesterbónusz az Asztrámágia Arkánumra.
+
+```
+Asztrál ME bónusz
+
+9:  ⭕+3 ME
+12: ⭕+6 ME
+15: ⭕+9 ME
+```
 
 <br />
 
 ---
-## [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita) ⭕VITA
+## [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita)
 
-Agóra:
+✅🕓 Agóra:
 - Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
 - vagy kockadobás
 
 <br />
 
 ---
-## Fizikai ellenállás átalakítással szemben ⭕VITA
+## Fizikai ellenállás átalakítással szemben
 
-Az Asztrál/Mentálnál ez durvább hatású, ezért:
+Az Asztrál/Mentálnál a fizikai átalakítás durvább hatású, ezért ha a mágiatudó közvetlenül a célpont testét szeretné átalakítani, akkor nagyobb fába vágta a fejszéjét, mint akár egy sima asztrális befolyásolással. Az ilyen mágia ellen a (fizikai) Mágiaellenáláshoz bónusz járul:
 
-Ha a mágiatudó közvetlenül a célpont testét szeretné átalakítani, akkor nagyobb fába vágta a fejszéjét, mint akár egy sima asztrális befolyásolással. Az ilyen mágia ellen a (fizikai) Mágiaellenáláshoz bónusz járul:
-
-A.) Edzettség mint extra ME
-
-```
-Mágiellenállás extra
- fizikai behatás ellen
-
-+2x Edzettség
-```
-
-Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak számít.
-
-B.) ⭕VAGY LEGYEN FIX ÉRTÉK?⭕
-
-
-
-Agóra: Formulánál kezeljük éppen, hogy mekkora Erőssségre van szükség. Az Edzettséged nehezíti (emeli az E-t).
+✅🕓 Agóra: Formulánál kezeljük éppen, hogy mekkora **Erőssségű** varázslatra van szükség. Az Edzettséged nehezíti, emeli az E-t. ⭕Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak számít⭕
 
 <br />
 
 ---
 ## Összhangok hatása Erősségre
 
-[link](STUDY.magikus.komponensek.osszhangok)
+[link](STUDY.magikus.komponensek.osszhangok) ⭕TODO: rendbeszedni az oldalt, kérdésekre bontani, hogy tárgyalható legyen⭕
 
 Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
+
 
 <br />
 
 ---
 ## [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 
-Hangolni a táblázatot. Ha a Formuláknál tartunk.
+✅🕓 Agóra: Hangolni a táblázatot. Ha a Formuláknál tartunk.
 
 <br />
 
@@ -210,22 +206,15 @@ holt terület
 +3E
 ```
 
+ ⭕ Agóra: ezt még átbeszélni.
+
 <br />
 
 ---
-## Pszí ⭕VITA
+## Pszí maradékával mi legyen? Slan? ⭕VITA
 
 - [Pszí modell](ADR.pszi.modell)
 - [Diszciplínák](STUDY.pszi.diszciplinak)
-
-🟢Bálint:
-- szűnjön meg a Pszí-használat és a Pszí-alkalmazás.
-- maradjon 2 diszciplína, de önnálló képzettségekként:
-  - Telepátia, Telekinézis
-  - Ne legyen Aurahangolás képzettséggel kapcsolatuk (?)
-  - Legyen valami követelmény, hogy ne vehesse fel egy sudribunkó kimaxolva?
-
-<br />
 
 ---
 ## Mágia metódus: Formázás
