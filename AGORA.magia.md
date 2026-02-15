@@ -15,6 +15,13 @@
 <br />
 
 ---
+## [Gyors varázsló fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/gyors_varazslo.md)
+
+Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély?
+
+<br />
+
+---
 ## Slot regeneráció
 
 ✅ Agóra: 1 slot jöjjön vissza óránként. Először a legalacsonyabb. Ez minden Tradícióra igaz.

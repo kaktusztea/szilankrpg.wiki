@@ -12,24 +12,6 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 Nagy iskolákban oktatják polgároknak is, pl. Pyarroni Egyetemen.
 
-### Pszí Telekinézis
-
-Két módon valósulhat meg, különböző erősséggel.
-
-`1.` Természetes anyagok mágiája Arkánum
-
-Ez az igazy, erős használati módja.
-
-`2.` Pszí Telekinézis - 3 fokú fortély
-- 1.fok: apró tárgyak lassú mozgatása
-- 2.fok: kard, sisak lassú mozgatása
-- 3.fok: Önuralom, mintha Erő Tulajdonság lenne, annyit tud megemelni. Élőlényeket védi a ME.
-  - Ha az áldozat meg tud kapaszkodni, akkor `Erő vs Önuralom` Tulajdonságpróba.
-  - Ha valaki/valami mozog, azt nem lehet irányítani - a lendülete védi. Városőr ME-t legyőzöm és lassan megemelem.
-  - Aki varázstudó ÉS van Aurahangolása
-
-Mozgatás sebessége: egy lassú, andalogva sétáló ember sebessége.
-Extrák: Lopás képzettséget is használhatod ezzel. Összpontosítás próbát kérhet a KM.
 
 
 ### Pszí Telepátia
