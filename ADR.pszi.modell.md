@@ -17,7 +17,15 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 <br />
 
 ---
-## ⚜️`MODELL-A`: Nincs Pszí, Aurahangolás alkalmazásai vannak
+## ⚜️`MODELL-A`: Két Pszí-fortély van
+
+`1.` Pszí Telepátia
+
+`2.` Pszí Telekinézis
+
+
+---
+## ⚜️~~`MODELL-B`~~: Nincs Pszí, Aurahangolás alkalmazásai vannak
 
 **Aurahangolás** képzettség kell hozzá
 
@@ -64,10 +72,9 @@ A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csa
 
 <br />
 
-<br /> <br /> <br /> <br /> <br /> <br />
 
 ---
-## ⚜️~~`MODELL-B`~~: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
+## ⚜️~~`MODELL-C`~~: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
 
 ### Pszí használat (arkánum) képzettség
 
@@ -94,10 +101,70 @@ Lehetővé teszi a diszciplínák kiterjesztését, alkalmazását másra is. 3 
 - Jó, mert nem lesz kivétel, ahogy működik.
 - Pszí kiterjesztés fortély: nem kell alapból felvenni
 
+## 🟣 Pszí kiterjesztés (3*)
+
+Ezzel a fortéllyal kiterjesztheted az alkalmazott pszí diszciplínákat másra, másokra is.
+
+Kapcsolódik: [Pszí használat](../kepzettsegek.primer.misztikus/pszi_hasznalat.md) képzettség.
+
+#### Alapeset
+
+Passzív: az alkalmazó csak magára képes a diszciplínákat alkalmazni﻿.
+
+---
+### 1. fok
+
+🔒 **Követelmény**:
+- [Összpontosítás](../kepzettsegek.primer.misztikus/osszpontositas.md) - `3.szint`
+- [Pszí használat](../kepzettsegek.primer.misztikus/pszi_hasznalat.md) - `3.szint
+
+🌟 **Hatás**:
+- Aktív: magára, vagy egy célszemélyre képes hatni, akit lát.﻿
+- Max hatótáv: `20m`
+- `+5` méterenként `+1` Komplexitás **Pszí használat** képzettségpróbára
+
+---
+### 2. fok
+
+🔒 **Követelmény**:
+- Összpontosítás - `6.szint`
+- Pszí-használat- `6.szint
+
+🌟 **Hatás**:
+- Aktív: magára, vagy legfeljebb ⭕2 célszemélyre képes hatni, akit lát.﻿
+- Max hatótáv: `20`m
+- `+10` méterenként `+1` Komplexitás **Pszí használat** képzettségpróbára
+
+---
+### 3. fok
+
+🔒 **Követelmény**:
+- Összpontosítás - `9.szint`
+- Pszí-használat - ⭕`12.szint
+
+🌟 **Hatás**:
+- Ez a mester szint. Egyben a legerősebb "hálózat" jellegű diszciplínák követelménye is.
+- Aktív-háló: magára, vagy több (⭕?) jól látható emberre képes egyszerre hatni, vagy egy valakire, akit nem lát, de jól ismer.﻿
+- Max hatótáv: `500`m
+- `+20` méterenként `+1` Komplexitás **Pszí használat** képzettségpróbára
+
+---
+### 4.fok
+
+🔒 **Követelmény**: Ki tudja..?
+
+🌟 **Hatás**: Titkos fok. ⭕Legyen?
+
+---
+### Titkos fok?
+
+Lehetséges, hogy létezik egy titkos, 4. fok, amiről alig tudni valamit
+
+
 <br />
 
 ---
-## ⚜️~~`MODELL-C`~~: Pszí használat képzettség + kötelező Pszí kiterjesztés fortély
+## ⚜️~~`MODELL-D`~~: Pszí használat képzettség + kötelező Pszí kiterjesztés fortély
 
 Pszí használat képzettség adja a pyarroni diszciplínákat.
 
@@ -110,7 +177,7 @@ Pszí kiterjesztés fortély (4 fokú) is kell hozzá - ez a technika - megadja,
 <br />
 
 ---
-## ⚜️~~`MODELL-D`~~: Pszi Tradíció képzettség + Pszí arkánum képzettség
+## ⚜️~~`MODELL-E`~~: Pszi Tradíció képzettség + Pszí arkánum képzettség
 
 Pszi használat fortély is legyen inkább **Tradíció képzettség** és 1 db arkánum van alatta: Pszí alkalmazás/arkánum (ebben vannak a diszciplínák). A pszí fortélynak megfelelő fokok itt: `3, 6, 9, 12.` képzettség-szint.
 

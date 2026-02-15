@@ -7,10 +7,6 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Agóra 02.13
 
-alcazas_alruha:
-- mindenkinek legyen 1 db fő, kiemelt archetípusa
-- Kiemelt archetípusodra: -2 (3?) Nehézség
-
 
 ### Pszí elnevezés == Telekinézis + Telepátia
 
@@ -27,7 +23,7 @@ Ez az igazy, erős használati módja.
 `2.` Pszí Telekinézis - 3 fokú fortély
 - 1.fok: apró tárgyak lassú mozgatása
 - 2.fok: kard, sisak lassú mozgatása
-- 3.fok: Önuralom, mintha Erő Tulajdonság lenne, annyit tud megemelni. Élőlényeket védi a ME. 
+- 3.fok: Önuralom, mintha Erő Tulajdonság lenne, annyit tud megemelni. Élőlényeket védi a ME.
   - Ha az áldozat meg tud kapaszkodni, akkor `Erő vs Önuralom` Tulajdonságpróba.
   - Ha valaki/valami mozog, azt nem lehet irányítani - a lendülete védi. Városőr ME-t legyőzöm és lassan megemelem.
   - Aki varázstudó ÉS van Aurahangolása
@@ -62,31 +58,7 @@ Mentálfonál:
   - Varázsló is megkötheti köztük 1 gyors varázslattal -a KP-t ilyenkor is ki kell fizetni
 TODO: még kidolgozni jobban.
 
-
-## Új Metódus: Kártya
-
-Használjunk fizikai kártyákat.
-
-### Példa varázstudó: Jósnő
-
-Magyarázat: a **Sors** a MAGUS világán önnálló entitás, az Isteneken kívül áll. A Jelhordozók a Sorson kívül vannak. Mint a "Sacred timeline".
-Attól függ, milyen hatás lesz, hogy milyen kártyát húzol.
-
-Ezeket határozhatod meg a kártyavetéskor (varázsláskor):
-- "Jót / Rosszat akarok". Hogy mi fog történni, arra nincs ráhatásod, az a kártyahúzástól függ.
-- Erősség
-- Komplexitás:
-  -  `3`: valaki (random, hogy ki)
-  - `6`: "X legyen a célpont."
-  - `9`: "Adott teremen belül" (mindenkire rászakad a plafon).
-  - `12`: Csak rájuk, DE ránk ne
-
-Karakteralkotás:
-- Vulgármágia tradíció képzettség
-- Sors Érzékelés Arkánum képzettség (ez a jóslásos arkánum)
-- Sors Befolyásolás Arkánum képzettség (imagináció, tehát "hatás". Igazából csak "meglovagolja" a Sorsot. Amit "akar" az már megtörtén(t))
-- Kártyavetés Metódus fortély
-
+---
 ### Random dolgok
 
 - Aurahangolás Arkánum képzettséget csak Tradíció alá lehet felvenni.
