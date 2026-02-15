@@ -25,7 +25,7 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 
 
 ---
-## ⚜️~~`MODELL-B`~~: Nincs Pszí, Aurahangolás alkalmazásai vannak
+## ⚜️❌ `MODELL-B`: Nincs Pszí, Aurahangolás alkalmazásai vannak
 
 **Aurahangolás** képzettség kell hozzá
 
@@ -74,7 +74,7 @@ A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csa
 
 
 ---
-## ⚜️~~`MODELL-C`~~: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
+## ⚜️❌ `MODELL-C`: Pszí használat képzettség, Pszí kiterjesztés fortély csak kiterjeszt, nem követelmény
 
 ### Pszí használat (arkánum) képzettség
 
@@ -164,7 +164,7 @@ Lehetséges, hogy létezik egy titkos, 4. fok, amiről alig tudni valamit
 <br />
 
 ---
-## ⚜️~~`MODELL-D`~~: Pszí használat képzettség + kötelező Pszí kiterjesztés fortély
+## ⚜️❌ `MODELL-D`: Pszí használat képzettség + kötelező Pszí kiterjesztés fortély
 
 Pszí használat képzettség adja a pyarroni diszciplínákat.
 
@@ -177,7 +177,7 @@ Pszí kiterjesztés fortély (4 fokú) is kell hozzá - ez a technika - megadja,
 <br />
 
 ---
-## ⚜️~~`MODELL-E`~~: Pszi Tradíció képzettség + Pszí arkánum képzettség
+## ⚜️❌ `MODELL-E`: Pszi Tradíció képzettség + Pszí arkánum képzettség
 
 Pszi használat fortély is legyen inkább **Tradíció képzettség** és 1 db arkánum van alatta: Pszí alkalmazás/arkánum (ebben vannak a diszciplínák). A pszí fortélynak megfelelő fokok itt: `3, 6, 9, 12.` képzettség-szint.
 
@@ -185,5 +185,3 @@ Pszi használat fortély is legyen inkább **Tradíció képzettség** és 1 db 
 
 - Jó, mert mágiához hasonlatos struktúra
 - Rossz, mert túlbonyolított, a Tradíció képzettség, nem tudjuk, mit ad.
-
----
