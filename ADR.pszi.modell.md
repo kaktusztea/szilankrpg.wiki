@@ -19,10 +19,11 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ---
 ## ⚜️✅ `MODELL-A`: Két Pszí-fortély van
 
-`1.` Pszí Telepátia
+`1.` Pszí Telepátia - `3 fokú`
 
-`2.` Pszí Telekinézis
+`2.` Pszí Telekinézis - `3 fokú`
 
+<br />
 
 ---
 ## ⚜️❌ `MODELL-B`: Nincs Pszí, Aurahangolás alkalmazásai vannak
