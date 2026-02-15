@@ -5,60 +5,65 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Metódusok
+## Aura oldalak rendbetétele, frissítése, szeparálása
 
-A Metódus fortélyok 3 fokúak lettek. Átírni Élesben az adatlapjukat.
+[Aura ADR](ADR.aura)
+- Éles struktúra alá bepakolni mindent, ami megvan ADR-ben, STUDY-ban.
+- Amit le kell tárolni ADR alatt, azt ott is letárolni
+- 2 Példaesetet aktualizálni, aloldal alá mozgatni
 
-<br />
-
----
-## Agóra 02.13
-
-
-### Pszí elnevezés == Telekinézis + Telepátia
-
-Nagy iskolákban oktatják polgároknak is, pl. Pyarroni Egyetemen.
-
-
-
-### Pszí Telepátia
-
-Két módon valósulhat meg, különböző erősséggel.
-
-`1.` Mentálmágia Arkánum
-
-Ez az igazy, erős használati módja.
-Ezzel már nem csak szöveget, hanem illatot, képet, komplett infókat küldhetsz.
-Csoportos mködés: több embert összeköthetsz, csoportban.
-Képzetlennek fogadó félnek is küldhetsz.
-
-`2.` Pszí Telepátia - 3 fokú fortély
-
-- 1.fok: üzenetet képes vagy fogadni
-- 2.fok: küldeni is tudsz
-- 3.fok: harc közben is használhatod. 1/kör.
-
-Mentálfonál:
-- 1 fokú fortély (6 KP) / másik személy
-- ha mindkét fél felveszi **egymásra**, akkor működik
-- Ilyenkor bármekkora távolságból lehet üzenni a másiknak
-- A kapcsolat kiépítése 2 módon történhet:
-  - Legalább 1 hónap "összehangolódás"
-  - Varázsló is megkötheti köztük 1 gyors varázslattal -a KP-t ilyenkor is ki kell fizetni
-TODO: még kidolgozni jobban.
-
----
-### Random dolgok
-
-- Aurahangolás Arkánum képzettséget csak Tradíció alá lehet felvenni.
-- Bárd: hang hordozza a varázslatát, ne szellemkéz (?)
+[103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md), [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
+- még csak váz
+- megírni a hiányzó részeket
+- Mágiaellenállásnak külön oldal kell?
 
 <br />
 
+
 ---
-## Agóra Mágia feldolgozása
+## Agóra Mágia oldal feldolgozása ⭕
 
 Van csomó lezárt kérdés.
+
+<br />
+
+
+-----------
+## Tradició adatlapok
+
+Mindegyik Tradíciónak kell egy ilyen adatlap az alábbiakkal kitöltve.
+
+- Max E képlet
+- Rekeszek száma
+- Rekesz regeneráció
+  - Alap (általában 1 / óra)
+  - Gyors: egyedi tradíciónként. Pl. Vulgámágia: Hatalom itala
+- Tanulható Módszer fortélyok
+- Arkánumok
+  - A. Tanulható Arkánumok???
+  - B. Vagy csak Formulák listája legyen, mindegyik alatt egy lista, hogy melyik Arkánumok kellenek hozzá ( MIN(X,Y)? )
+
+<br />
+
+---
+## Erősség és rekeszek fejezet
+
+Különszedni őket két oldalra.
+
+<br />
+
+---
+## Mentálfonál fortély
+
+Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kell, hogy működjön.
+
+<br />
+
+---
+### Agóra Random dolgok
+
+- Aurahangolás Arkánum képzettséget csak Tradíció alá lehet felvenni.
+- Bárd: hang hordozza a varázslatát, ne szellemkéz (?) - Tradíció alá beírni
 
 <br />
 
@@ -70,34 +75,24 @@ Aktualizálni.
 <br />
 
 ---
-## Aura témák rendbetétele, frissítése, szeparálása
-
-- [Aura ADR](ADR.aura)
-  - Aloldalak struktúráját megcsinálni
-  - Kimozgatni a hasznos részeket a lenti, elavult anyagból ADR oldalak alá. A többit törölni.
-- Mágiaellenállásnak külön oldal kell??
-
-<br />
-
----
 ## [Fullos Mágia mechnika work oldal](STUDY.magia.mechanika.full)
 
 - A 3db Tartalomjegyzék frissítése (az "ADR: Aura" aloldalak struktúrája még nincs kész, azt is megcsinálni, mert az is hat a tartalomjegyzék struktúrára)
-- Hozzáigazítani a fullos zanza oldal struktúráját az új, egységes tartalomjegyzékhez
+- Hozzáigazítani a fullos zanza oldal struktúráját ÉS tartalmát (!) az új, egységes tartalomjegyzékhez
 
 <br />
 
 ---
 ## [ADR: Aura számítása, mágiaellenállás](ADR.aura.szamitasa.magiaellenallas)
 
-Tartalmilag OK, de a választott MODELL-A alatt átfogalmazás, rövidítés - szikárabbá kell tenni.
+Tartalmilag OK, de a választott MODELL-A alatt átfogalmazás, rövidítés - szikárabbá kell tenni. Szinkronizálni az Éles anyaggal is.
 
 <br />
 
 ---
 ## [Aurapárbaj módosítói](ADR.auraparbaj.modositoi) oldal rendbeszedése
 
-A tartalom már jó, de formázni, fogalmazni.
+A tartalom már jó, de formázni, fogalmazni. Szinkronizálni az Éles anyaggal is.
 
 Aurapárbaj fogalmának bevezetése. Work és Éles doksikban.
 
@@ -115,7 +110,7 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 <br />
 
 ---
-### Mágikus tárgyak készítése
+## Mágikus tárgyak készítése
 
 - Auramegkötés: bele kell kötnöm az Aurámból
 - Max. az "Aura Alap" értékének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)

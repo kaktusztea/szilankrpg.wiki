@@ -22,11 +22,35 @@ Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/
 <br />
 
 ---
-## Slot regeneráció
+## Aurára ható varázslatok
 
-✅ Agóra: 1 slot jöjjön vissza óránként. Először a legalacsonyabb. Ez minden Tradícióra igaz.
+Asztrál, Mentál, Átváltoztatós, Teleportálós.
 
-✅ 🕓 Agóra Gyors visszanyerés Tradíciónként eltér.
+Ötlet: ne azonnal hassanak, hanem fokozatosan, lassan "kússzanak be". Pl. az új szerelem órák alatt jön be, fokozatosan. A gyorsabb hatás nagyobb E/Komplexitás (?)
+
+<br />
+
+---
+## Szilánk szféra
+
+Ez lehetne a `9.` Szféra
+
+Arkánumai:
+- Kilencek
+- Kalandozók
+
+<br />
+
+---
+## Rekesz regeneráció
+
+⭕Éles alá benyomni a lenti félanyagokat. A "Gyors regeneráció" fogalmát bevezetni. Vagy valami jobb nevet találni neki ⭕
+
+Minden Tradíció adatlapja alá ezt IS
+
+✅ Agóra: 1 slot jöjjön vissza óránként. Először a legalacsonyabb. Ez minden Tradícióra igaz. De lehet, hogy ebben is eltérünk majd??
+
+✅ 🕓 Agóra: Gyors regeneráció Tradíciónként eltér.
 - Magasmágiánál Meditáció: 1 óra alatt visszajön mind.
 - Vulgármágus boszorkány/boszorkánymester: Hatalom itala / Kímélő Hatalom itala (pia)
 - Bárdmágia:
@@ -47,20 +71,6 @@ Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/
 
 Szexuálmágia Metódus alá tartozó módszer
 - Nemi aktussal visszanyerni Slotokat
-
-
-
-<br />
-
----
-## Harcon kívül hogy legyenek a slotok használata?
-
-- Hogy legyen a kimerülés?
-- Hogy legyen a regeneráció?
-
-Freevo: ez attól függ, hogy ezeket hogyan határozzuk meg
-1. Mennyi idő alatt jön vissza
-2. Mennyire potens 1 db mágia: ha gyengébb, akkor jobban be kell osztani
 
 <br />
 
@@ -130,7 +140,7 @@ Max E:   Hátrány-2 KÉ dobás
 Max E-1: Hátrány-1 KÉ dobás
 ```
 
-❌ Agóra: Ne.
+❌ Agóra: Ne. Kezdeményezős ADR-be vele.
 
 ---
 ## Harcos vs Varázshasználó
@@ -142,7 +152,7 @@ Ha a távolság a harcos és mágiatudó között
   - Roham és max `1` db támadás (??)
 - Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
 
-❌ Agóra: Ne.
+❌ Agóra: Ne. ADR-be vele.
 
 <br />
 
@@ -154,7 +164,7 @@ Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
 Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
 
 
-✅🕓 Agóra: Ez legyen Mesterbónusz az Asztrámágia Arkánumra.
+✅🕓 Agóra: Ez legyen Mesterbónusz az adott Arkánumra (pl. Asztrálmágia).
 
 ```
 Asztrál ME bónusz
@@ -187,7 +197,7 @@ Az Asztrál/Mentálnál a fizikai átalakítás durvább hatású, ezért ha a m
 ---
 ## Összhangok hatása Erősségre
 
-[link](STUDY.magikus.komponensek.osszhangok) ⭕TODO: rendbeszedni az oldalt, kérdésekre bontani, hogy tárgyalható legyen⭕
+[link](STUDY.magikus.komponensek.osszhangok) ⭕TODO: rendbeszedni az oldalt, kérdésekre bontani, hogy tárgyalható legyen. Több megjegyzés Freevótól, de nem jól struktúrált ⭕
 
 Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
 
@@ -218,10 +228,13 @@ holt terület
 <br />
 
 ---
-## Pszí maradékával mi legyen? Slan? ⭕VITA
+## [Pszí diszciplínák](STUDY.pszi.diszciplinak) maradékával mi legyen?  ⭕VITA
 
-- [Pszí modell](ADR.pszi.modell)
-- [Diszciplínák](STUDY.pszi.diszciplinak)
+`A.` Slan alá nyomjuk be, amit lehet / kell?
+
+`B.` Legyenek még "Pszí XY" fortélyok?
+
+<br />
 
 ---
 ## Mágia metódus: Formázás
