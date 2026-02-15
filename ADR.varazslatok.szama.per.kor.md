@@ -7,7 +7,8 @@
 ```
 1 varázslás / kör
 
-KÉ dobás dönt mikor
+Általános KÉ dobás
+  dönt, mikor jössz
 ```
 
 ## "Plusz célpont" Aurahangolás-arkánum formula
@@ -96,8 +97,7 @@ Ne legyen bonyolult és sok számolás.
 
 
 ---
-## ⚜️ MODELL-C
-### 1 db Harckeret legyen?
+## ⚜️ MODELL-C: 1 db Harckeret legyen?
 
 (Gyorsaság-on kívül Intelligencia is számítson be?)
 - így nem lenne Varázskeret

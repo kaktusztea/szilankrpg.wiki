@@ -5,6 +5,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+## Metódusok
+
+A Metódus fortélyok 3 fokúak lettek. Átírni Élesben az adatlapjukat.
+
+<br />
+
+---
 ## Agóra 02.13
 
 
