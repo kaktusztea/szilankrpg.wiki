@@ -19,9 +19,51 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ---
 ## ⚜️✅ `MODELL-A`: Két Pszí-fortély van
 
-`1.` Pszí Telepátia - `3 fokú`
+### 🔆 Pszí Telekinézis
 
-`2.` Pszí Telekinézis - `3 fokú`
+Két módon valósulhat meg, különböző erősséggel.
+
+`1.` Természetes anyagok mágiája Arkánum
+
+Ez az igazy, erős használati módja.
+
+`2.` Pszí Telekinézis - 3 fokú fortély
+- 1.fok: apró tárgyak lassú mozgatása
+- 2.fok: kard, sisak lassú mozgatása
+- 3.fok: Önuralom, mintha Erő Tulajdonság lenne, annyit tud megemelni. Élőlényeket védi a ME.
+  - Ha az áldozat meg tud kapaszkodni, akkor `Erő vs Önuralom` Tulajdonságpróba.
+  - Ha valaki/valami mozog, azt nem lehet irányítani - a lendülete védi. Városőr ME-t legyőzöm és lassan megemelem.
+  - Aki varázstudó ÉS van Aurahangolása
+
+Mozgatás sebessége: egy lassú, andalogva sétáló ember sebessége.
+Extrák: Lopás képzettséget is használhatod ezzel. Összpontosítás próbát kérhet a KM.
+
+
+### 🔆 Pszí Telepátia
+
+Két módon valósulhat meg, különböző erősséggel.
+
+`1.` Mentálmágia Arkánum
+
+Ez az igazy, erős használati módja.
+Ezzel már nem csak szöveget, hanem illatot, képet, komplett infókat küldhetsz.
+Csoportos mködés: több embert összeköthetsz, csoportban.
+Képzetlennek fogadó félnek is küldhetsz.
+
+`2.` Pszí Telepátia - 3 fokú fortély
+
+- 1.fok: üzenetet képes vagy fogadni
+- 2.fok: küldeni is tudsz
+- 3.fok: harc közben is használhatod. 1/kör.
+
+Mentálfonál:
+- 1 fokú fortély (6 KP) / másik személy
+- ha mindkét fél felveszi **egymásra**, akkor működik
+- Ilyenkor bármekkora távolságból lehet üzenni a másiknak
+- A kapcsolat kiépítése 2 módon történhet:
+  - Legalább 1 hónap "összehangolódás"
+  - Varázsló is megkötheti köztük 1 gyors varázslattal -a KP-t ilyenkor is ki kell fizetni
+TODO: még kidolgozni jobban.
 
 <br />
 
