@@ -17,7 +17,7 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 <br />
 
 ---
-## ⚜️`MODELL-A`: Két Pszí-fortély van
+## ⚜️✅ `MODELL-A`: Két Pszí-fortély van
 
 `1.` Pszí Telepátia
 
