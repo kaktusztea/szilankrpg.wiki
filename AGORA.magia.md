@@ -12,6 +12,13 @@ Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/
 <br />
 
 ---
+## [Mágiaelmélet](STUDY.magiaelmelet.md)
+
+Először ezt kéne véglegesíteni. Minden erre épül.
+
+<br />
+
+---
 ## [Mágia Tradíciók jellemzői](STUDY.magia.tradiciok.jellemzoi)
 
 Nem mechanika jellegű, hangulati jelleg meghatározása.
@@ -102,6 +109,15 @@ Vagy az adott varázslat hangulatához mondja meg a KM, hogy mit használjon?
 ## [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
 Közösen átnézni, kidolgozni.
+
+<br />
+
+---
+## Mágia sebzése
+
+[ADR: mágia sebzése](ADR.magia.sebzese)
+
+Éles anyagban csinálni neki saját oldalt. Még nincs.
 
 <br />
 

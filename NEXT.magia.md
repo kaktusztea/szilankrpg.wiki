@@ -7,7 +7,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
 
-Megírni a hiányzó részeket
+Megírni a hiányzó részeket.
 
 <br />
 
@@ -23,12 +23,7 @@ Megírni a hiányzó részeket
 
 Kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások vannak. Be kell hivatkozni alatta az Aurapárbajt.
 
-<br />
-
----
-## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
-
-⭕ TODO elemeket lásd ott ⭕
+Az [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_varazslas_menete.md) elég katyvasz. Kitalálni, mi legyen ott.
 
 <br />
 
@@ -84,6 +79,13 @@ Legyen fárasztóbb.
 <br />
 
 ---
+## Mentálfonál fortély
+
+Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kell, hogy működjön.
+
+<br />
+
+---
 ## KÉ: a nem At-Will rekeszeknél differenciáljunk?
 
 ```
@@ -104,6 +106,18 @@ Ha a távolság a harcos és mágiatudó között
 - Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
 
 ❌ Agóra: Ne. ADR-be vele.
+
+<br />
+
+---
+## Varázslat komplexitása
+
+Véglegesíteni az ADR alatti anyagot és migrálni az Éles oldal alá.\
+Ha nem sikerül egyedül, akkor Agóra Mágia oldal alá betenni.
+
+→ [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
+
+→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_05_varazslat_komplexitasa.md)
 
 <br />
 
@@ -186,7 +200,11 @@ A mágiatudó csalódottan horkant fel, mágiája csődöt mondott.
 <br />
 
 ---
-## [Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
+## Varázslat Erősség túlvállalásos kimerülés modell
+
+→ [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
+
+→ [Éles anyag: Varázslat Erőssége](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_04_varazslat_erossege.md#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3)
 
 ✅🕓 Agóra:
 - Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
@@ -235,7 +253,6 @@ Mindegyik Tradíciónak kell egy ilyen adatlap az alábbiakkal kitöltve.
 - csak a harc 1. körében varázsolhat (ha előkészült), utána már nem. Nem egy combat varázsló
 - Legtöbb varázslata ceremoniális
 
-
 <br />
 
 ---
@@ -246,25 +263,10 @@ Különszedni őket két oldalra.
 <br />
 
 ---
-## Mentálfonál fortély
-
-Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kell, hogy működjön.
-
-<br />
-
----
 ## Agóra Random dolgok
 
 - Aurahangolás Arkánum képzettséget csak Tradíció alá lehet felvenni.
 - Bárd: hang hordozza a varázslatát, ne szellemkéz (?) - Tradíció alá beírni
-
-<br />
-
----
-## [Fullos Mágia mechnika work oldal](STUDY.magia.mechanika.full)
-
-- A 3db Tartalomjegyzék frissítése (az "ADR: Aura" aloldalak struktúrája még nincs kész, azt is megcsinálni, mert az is hat a tartalomjegyzék struktúrára)
-- Hozzáigazítani a fullos zanza oldal struktúráját ÉS tartalmát (!) az új, egységes tartalomjegyzékhez
 
 <br />
 

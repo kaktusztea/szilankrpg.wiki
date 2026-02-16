@@ -1,8 +1,10 @@
 # Tervezésnapló: Varázslat Komplexitása
 **2025-12-22**
 
-
 ## ⚜️ MODELL-A: Formulák Komplexitása: `1-15` mindig
+
+Mennyire bonyolult, összetett a mágikus változtatás.
+A KM határozza meg, mint a Képzettségpróba Nehézséget.
 
 Egy Arkánumban van X db Formula. Mindegyiket lehet `1-15.szinten` használni.
 A varázslat bonyolultságát, szofisztikáltságát adja. A használt formuláknak mind külön van Komplexitása, ezek az Arkánumok szintjeivel kerülnek összevetésre. A próba rontása esetén a mágia széthullik, a következmények a rontás mértékétől függnek. A siker mértéke (mennyivel lett meg) nem számít.

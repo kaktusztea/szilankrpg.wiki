@@ -53,14 +53,10 @@
 
 <br />
 
+## Mágia mechanika
+
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 - [ADR: mágia sebzése](ADR.magia.sebzese)
-
----
-
-## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
-
-<br />
 
 ---
 ## Pszí
