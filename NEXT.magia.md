@@ -1,4 +1,4 @@
-## Következő lépések a mágia fejlesztésben
+# Következő lépések a mágia fejlesztésben
 
 Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
