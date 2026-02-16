@@ -1,50 +1,10 @@
 # Aurapárbaj módosítói
 2026-02-07
 
-[ADR: Aura](ADR.aura) főoldal
-
 ---
 ### Plusz-1: Auraerősítés formula hatása  - Támadó Aura +/- ✅ Agóra
 
-- **Arkánum**: Aurahangolás
-- **Nehézség**: választható
 
-Ez egy opcionális, bármely varázsláskor ingyen alkalmazható formula, amely az alkalmazó által választott Nehézségre végezhető - ő dönti el, mekkora rizikót vállal.
-
-```
-Próbadobás támadó
- varázsló oldalán (opcionális)
- 
-Aurahangolás + Önuralom +k10
-```
-
-```
-Nehézség  Bónusz
-9    →    +1
-12   →    +3
-15   →    +5
-18   →    +7
-21   →    +9
-24   →    +11
-27   →    +13
-30   →    +15
-```
-
-
-```
-Sikeres próba
- + Aura bónusz a táblázatból
-   az adott varázslatra (csak)
-
-Sikertelen próba:
- → Aura Alap levonás: -2
-   azonnal érvényesül
- → Regeneráció: 1 / óra
- → NEM okoz automatikus
-   varázslat kudarcot 
-```
-
-🔆 Az ideiglenes Aura Alap csökkenés a varázstárgyakban megkötött Aurát nem érinti.
 
 <br />
 

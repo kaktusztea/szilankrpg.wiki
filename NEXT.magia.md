@@ -7,10 +7,8 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Aura oldalak rendbetétele, frissítése, szeparálása
 
-- [Aura ADR](ADR.aura)
-  - Éles struktúra alá bepakolni mindent, ami megvan ADR-ben, STUDY-ban.
-  - Amit le kell tárolni ADR alatt, azt ott is letárolni, amit nem, azt törölni
-  - 2 Példaesetet aktualizálni, aloldal alá mozgatni
+
+Éles struktúra alá bepakolni mindent, ami megvan ADR-ben, STUDY-ban. Amit le kell tárolni ADR alatt, azt ott is letárolni, amit nem, azt törölni.
 
 - [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi): migrálni [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md) alá
 
@@ -18,12 +16,16 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
   - megírni a hiányzó részeket
   - Mágiaellenállásnak külön oldal kell?
 
+
+- A "varázslás menete" kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások vannak. Be kell hivatkozni alatta az Aurapárbajt.
+
 <br />
 
----
-## Agóra Mágia oldal feldolgozása! ⭕
 
-Van csomó lezárt kérdés.
+---
+## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
+
+⭕ TODO elemeket lásd ott ⭕
 
 <br />
 
@@ -125,18 +127,11 @@ Asztrál ME bónusz
 <br />
 
 ---
-## [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita)
+## [Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
 
 ✅🕓 Agóra:
 - Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
 - vagy kockadobás
-
-<br />
-
----
-## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
-
-⭕ TODO elemeket lásd ott ⭕
 
 <br />
 

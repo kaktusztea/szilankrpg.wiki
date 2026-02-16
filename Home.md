@@ -56,6 +56,12 @@
 
 <br />
 
+- [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi.md)
+- [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok.md)
+- [ADR: mágia sebzése](ADR.magia.sebzese.md)
+
+---
+
 ## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
 
 <br />
@@ -128,16 +134,16 @@
 
 ### Misztikus nyitott ADR
 
-- [ADR: Aura főoldal](ADR.aura)
-  - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
-  - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
+- [Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
+- [Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
 - [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-- [Mágikus Erőssége](ADR.magia.erossege)
-- [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
-- [Varázslat komplexitása](ADR.varazslat.komplexitasa.md)
+- [Mágia sebzése](ADR.magia.sebzese.md)
+- [Varázslat Erőssége](ADR.varazslat.erossege)
+- [Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
+- [Varázslat Komplexitása](ADR.varazslat.komplexitasa.md)
 - [Varázslás Metódusok](STUDY.magia.metodusok)
 - [Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
 
@@ -183,7 +189,6 @@
 ---
 ### Lezárt Misztikus ADR
 
-- [Aura](ADR.aura)
 - [Pap: Domvik Pap](ADR.domvik.pap)
 - [Mágia modellek](ADR.magia.modellek)
 - [Mágikus célzás](ADR.magikus.celzas)

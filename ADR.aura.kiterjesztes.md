@@ -1,8 +1,6 @@
 # Tervezésnapló: Aurakiterjesztés, Varázslók hatótávja
 **2026-01-05**
 
-[ADR: Aura](ADR.aura) főoldal
-
 ✅ `MODELL-A`: Lépték szerinti csökkenés
 
 ❌ `MODELL-B`: Fix hatótáv, nincs csökkenés

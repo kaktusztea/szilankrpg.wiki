@@ -19,8 +19,8 @@ Ha a támadóé eléri a a lentiekkel.
 ---
 ## 2. Varázslat Erőssége, Kimerülés
 
-- [ADR: Mágia Erőssége](ADR.magia.erossege)
-- [ADR: Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell)
+- [ADR: Varázslat Erőssége](ADR.varazslat.erossege)
+- [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
 
 - Ezen Erősség ellen lehet majd Fürkészni, Destruálni más mágiatudók által.
 - Az **Időtartam** kitolás is ezt az értéket tolja fel.

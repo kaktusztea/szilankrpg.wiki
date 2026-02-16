@@ -1,14 +1,11 @@
 # Tervezésnapló: Aura modell
 **2024-04**
 
-- [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
-- [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi)
-- [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
-
 ---
-### → [Éles oldal: Aura, mágia akarata, mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_00_aura.md)
+## Feldolgozni
 
-Most üres. Majd oda kell mindent átmozgatni, ha itt kész.
+[STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi)
+
 
 ---
 ## ⭕TODO↓ Aktualizálni, hozzáigazítani a doksi változtatásokhoz a lenti példákat és kimozgatni ADR ÉS az Éles oldal alá ⭕
