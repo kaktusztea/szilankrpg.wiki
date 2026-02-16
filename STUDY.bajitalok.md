@@ -16,7 +16,6 @@ Ez még egy erősed draft anyag. Kidolgozni. A vajákos is képes kikeverni ilye
     - medveháj
     - telihold
     - rengeteg más növény
-
 - varázs kaják is lehetnek (mint a Lembas kenyér)
 
 ---

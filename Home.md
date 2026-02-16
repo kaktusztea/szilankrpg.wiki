@@ -15,14 +15,11 @@
 - `2.` **AGÓRA**: [Képzettség review Proton Sheets](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) - NEXT: Észlelés
 - `3.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
-- `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan)
+- `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan) - [Diszciplínák](STUDY.pszi.diszciplinak)
 - `6.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
 - `7.` Mágiarendszer kidolgozása
   - [Mágikus világkép](#m%C3%A1gikus-vil%C3%A1gk%C3%A9p) (végigmenni sorban a témákon)
   - [Mágia mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/100_magiarendszer.md)
-  - Pszí
-    - [Pszí modell](ADR.pszi.modell)
-    - [Diszciplínák](STUDY.pszi.diszciplinak)
   - Legalább 1 arkánum (1 adott Tradícióhoz) kidolgozása tesztelés céljából
   - Gyógyítás, Gyógyulás  (`80 %`)
     - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
