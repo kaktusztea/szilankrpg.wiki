@@ -99,7 +99,14 @@ Vagy az adott varázslat hangulatához mondja meg a KM, hogy mit használjon?
 <br />
 
 ---
-## [Pszí diszciplínák](STUDY.pszi.diszciplinak) maradékával mi legyen?  ⭕VITA
+## [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+
+Közösen átnézni, kidolgozni.
+
+<br />
+
+---
+## [Pszí diszciplínák](STUDY.pszi.diszciplinak) maradékával mi legyen? ⭕VITA
 
 `A.` Slan alá nyomjuk be, amit lehet / kell?
 
