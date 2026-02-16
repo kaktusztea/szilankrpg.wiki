@@ -5,12 +5,16 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Megírni a hiányzó részeket
+## [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
 
-- [Aurapárbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_05_auraparbaj.md)
-- [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
+Megírni a hiányzó részeket
 
-[Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md): mindkét fenti oldalon levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni.
+<br />
+
+---
+## [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
+
+[Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalakon levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni.
 
 <br />
 
