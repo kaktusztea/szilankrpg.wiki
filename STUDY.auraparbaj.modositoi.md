@@ -2,23 +2,6 @@
 2026-02-07
 
 ---
-### Plusz-1: Auraerősítés formula hatása  - Támadó Aura +/- ✅ Agóra
-
-
-
-<br />
-
----
-### Plusz-2: Metódus 3. foka  - Támadó Aura +/- ✅ Agóra
-
-```
-Metódus 3.foka esetén
- +2 Mágikus Akaratra (támadó)
-```
-
-<br />
-
----
 ### Plusz-3: Amulett, varázstárgy, ereklye - Védő Aura +/-
 
 ⭕TODO: formázás, fogalmazás⭕
@@ -42,44 +25,6 @@ Metódus 3.foka esetén
 - ezt is mindenre lehet csinálni, de sokkal erősebb
 - Démoni amulett démontestből cafattal
 - Aquir amulett
-
-<br />
-
----
-### Plusz-4: Szituáció, összhang - Támadó kockadobás E/H
-
-```
-Áldozat állapota
- Előny-Hátrány skálán eltolás (k10)
-
--2: Papi védő áldás II.
-     (adott arkánum ellen)
-    Isteni kegy
-
--1: Friss szerelmes érzelmét elorozni (nehezebb)
-      (Asztrálmágia ellen)
-    Áldozat kiégett érzelmileg (Asztrálmágia ellen)
-    Harci láz (Asztrál/Mentálmágia ellen)
-    Papi védő áldás I.
-     (adott arkánum ellen)
-    Védőszellem
-
-+1: frissen összetört szívű fiatal
-    ficsúrt asztrálmágiával elbájolni (könnyebb)
-
-+2: Áldozat érzelmi sokkban
-```
-
-```
-Varázsló állapota
- Előny-Hátrány skálán eltolás (k10)
-
--2: Erős koncentrálás másra
-    + Összpontosítás próba: 15
-
--1: Koncentrálás másra
-    + Összpontosítás próba: 12
-```
 
 <br />
 

@@ -7,20 +7,19 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Aura oldalak rendbetétele, frissítése, szeparálása
 
-
-Éles struktúra alá bepakolni mindent, ami megvan ADR-ben, STUDY-ban. Amit le kell tárolni ADR alatt, azt ott is letárolni, amit nem, azt törölni.
-
 - [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi): migrálni [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md) alá
 
 - [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md), [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
   - megírni a hiányzó részeket
-  - Mágiaellenállásnak külön oldal kell?
-
-
-- A "varázslás menete" kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások vannak. Be kell hivatkozni alatta az Aurapárbajt.
 
 <br />
 
+---
+## "Varázslás menete"
+
+Kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások vannak. Be kell hivatkozni alatta az Aurapárbajt.
+
+<br />
 
 ---
 ## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
@@ -81,9 +80,7 @@ Legyen fárasztóbb
 <br />
 
 ---
-## Kezdeményezés varázsláskor
-
-### A nem At-Will rekeszeknél differenciáljunk? ⭕VITA
+## KÉ: a nem At-Will rekeszeknél differenciáljunk?
 
 ```
 Max E:   Hátrány-2 KÉ dobás
@@ -123,6 +120,64 @@ Asztrál ME bónusz
 12: ⭕+6 ME
 15: ⭕+9 ME
 ```
+
+<br />
+
+---
+## ⚡Példa Aurapárbajra
+
+⭕TODO: aktualizálni, majd migrálni ide: [Aurapárbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_05_auraparbaj.md)
+
+### Varázsló, mint támadó
+
+```
+TSz: 7 → Aura Alap = 14
+Önuralom: +3
+Aurahangolás - 7.szint
+
+Biztos Aura (TME) = 24
+  + 14 (Aura Alap)
+  + 10 (3+7+1)
+```
+
+### Gyanútlan nemesember, mint védekező fél
+
+```
+TSz: 5 → Aura Alap = 10
+Önuralom: +1
+Aurahangolás - 5.szint
+
+Biztos Aura (TME) = 15
+  +10 (Aura Alap)
+  +5  (1+5+1)
+```
+
+### A párbaj
+
+A varázsló megpróbálja asztrális befolyása alá vonni a nemesembert. Úgy dönt, nem dob, neki elég a Biztos Aura (24), áldozatát jóval gyengébbnek véli.
+
+A nemesember érzékeli az Auraérintést és úgy véli támadója jelentősen erősebb nála - kockázat.
+Szeretne `+25`-öt elérni az Aurahangolás próbadobás hatására, hogy Aura alapjával együtt `25`-as Aurát (Mágiaellenállást) érjen el (`10+15`).
+
+A `25`-ös Aurához `12`-es célszámot kell megdobnia az `Önuralom + Aurahangolás` képzettségpróbán:
+
+```
+6 + k10  vs  12
+```
+
+Azaz ha legalább `6`-ot dob k10-en, akkor sikerrel jár. Dob: `8`
+
+Ekkor a támadó vs Védő állás így néz ki:
+
+```
+24 (Varázsló Mágiájának Akarata)
+  vs
+25 (Nemesember Mágiaellenálása)
+```
+
+A nemesembernek szerencséje volt. Nem tudhatta, mekkora lesz ellenfele Mágiájának Akarata, de jól taktikázott és a kockázatot is megfelelő mederben tartotta. Megpróbálhatott volna `+20` Aura értékre dobni, de mivel annak Nehézsége `15`, így annak megdobására csak `20%` esélye lett volna (`6 + k10  vs 15`).
+
+A mágiatudó csalódottan horkant fel, mágiája csődöt mondott.
 
 <br />
 
@@ -167,6 +222,15 @@ Mindegyik Tradíciónak kell egy ilyen adatlap az alábbiakkal kitöltve.
 - Arkánumok
   - A. Tanulható Arkánumok???
   - B. Vagy csak Formulák listája legyen, mindegyik alatt egy lista, hogy melyik Arkánumok kellenek hozzá ( MIN(X,Y)? )
+
+### Példa: Sámán Tradíció
+
+- Max E: Tradíció szint + 2(??)
+- csak Rekeszei vannak
+- nincs Szabad varázslata
+- csak a harc 1. körében varázsolhat (ha előkészült), utána már nem. Nem egy combat varázsló
+- Legtöbb varázslata ceremoniális
+
 
 <br />
 
