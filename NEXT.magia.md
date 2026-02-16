@@ -5,12 +5,12 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Aura oldalak rendbetétele, frissítése, szeparálása
+## Megírni a hiányzó részeket
 
-- [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi): migrálni [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md) alá
+- [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md)
+- [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
 
-- [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md), [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
-  - megírni a hiányzó részeket
+[Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md): mindkét fenti oldalon levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni.
 
 <br />
 
@@ -71,7 +71,7 @@ Szexuálmágia Metódus alá tartozó módszer
 ---
 ## Túl sok Szabad varázslat használata
 
-Legyen fárasztóbb
+Legyen fárasztóbb.
 
 ✅ Agóra
 - Ha sokat lődözöl Szabad varázslatokat, akkor `FP`-t / `FP`-ket  kapsz. KM dönti el, hogy mikor, nincs rá, nem kell rá konkrét szabály.
@@ -249,17 +249,10 @@ Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kel
 <br />
 
 ---
-### Agóra Random dolgok
+## Agóra Random dolgok
 
 - Aurahangolás Arkánum képzettséget csak Tradíció alá lehet felvenni.
 - Bárd: hang hordozza a varázslatát, ne szellemkéz (?) - Tradíció alá beírni
-
-<br />
-
----
-## 100_magiarendszer oldal tartalomjegyzék
-
-Aktualizálni.
 
 <br />
 
@@ -268,22 +261,6 @@ Aktualizálni.
 
 - A 3db Tartalomjegyzék frissítése (az "ADR: Aura" aloldalak struktúrája még nincs kész, azt is megcsinálni, mert az is hat a tartalomjegyzék struktúrára)
 - Hozzáigazítani a fullos zanza oldal struktúráját ÉS tartalmát (!) az új, egységes tartalomjegyzékhez
-
-<br />
-
----
-## [ADR: Aura számítása, mágiaellenállás](ADR.aura.szamitasa.magiaellenallas)
-
-Tartalmilag OK, de a választott MODELL-A alatt átfogalmazás, rövidítés - szikárabbá kell tenni. Szinkronizálni az Éles anyaggal is.
-
-<br />
-
----
-## [Aurapárbaj módosítói](STUDY.auraparbaj.modositoi) oldal rendbeszedése
-
-A tartalom már jó, de formázni, fogalmazni. Szinkronizálni az Éles anyaggal is.
-
-Aurapárbaj fogalmának bevezetése. Work és Éles doksikban.
 
 <br />
 

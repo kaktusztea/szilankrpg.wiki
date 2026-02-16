@@ -45,7 +45,7 @@
 
 ## Mágikus világkép
 
-- [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
+- [ADR: Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágiaelmélet](STUDY.magiaelmelet)
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
@@ -56,7 +56,6 @@
 
 <br />
 
-- [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi.md)
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok.md)
 - [ADR: mágia sebzése](ADR.magia.sebzese.md)
 
