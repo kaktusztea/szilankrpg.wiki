@@ -2,8 +2,7 @@
 **2024-04**
 
 - [ADR: Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
-- [STUDY: Aura képessegei](STUDY.magia.aura.kepessegei)
-- [ADR: Aurapárbaj módosítói](ADR.auraparbaj.modositoi)
+- [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi)
 - [ADR: Aura kiterjesztés varázsló részéről](ADR.aura.kiterjesztes)
 
 ---

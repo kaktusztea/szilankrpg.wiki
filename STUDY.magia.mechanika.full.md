@@ -33,21 +33,12 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
   - NEW__ Aurapárbaj ✅
   - NEW__ Varázshasználó Aura képességei
   - NEW__ Aura megkötése varázstárgyakban
-  - OLD__ Aura számítása, Mágiaellenállás ([ADR](ADR.aura.szamitasa.magiaellenallas)) ⭕Feldolgozni, ADR-be, Élesbe is
-  - OLD__  [Aurapárbaj módosítói](ADR.auraparbaj.modositoi) ⭕Feldolgozni, ADR-be, Élesbe is
-  - OLD__ Aura képességei ([STUDY](STUDY.magia.aura.kepessegei)) ⭕Feldolgozni, ADR-be, Élesbe is
   - OLD__ Aurakiterjesztés, Varázslók hatótávja ([ADR](ADR.aura.kiterjesztes)) ⭕Feldolgozni, ADR-be, Élesbe is
-- Mágia metódusok ([STUDY](STUDY.magia.metodusok))    104
-- Mágikus komponensek, összhangok ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md);  [STUDY](STUDY.magikus.komponensek.osszhangok))     105
-- Misztikus Fortélyok [STUDY](STUDY.misztikus.fortelyok)    107
-- Mágikus Hatások, Státuszok ([STUDY](STUDY.magikus.hatasok.statuszok))   108
-- Varázslás menete ([ADR](ADR.varazslas.menete))  - ⭕TODO: elavult az oldal, frissíteni. Elég a sub-tartalomjegyzék    106
-  - Varázslatok száma / kör ([ADR](ADR.varazslatok.szama.per.kor))
-  - Auraérintés, Aurapárbaj (⭕TODO⭕dupla-1)
-  - Erősség meghatározása, rekesz felhasználása
-  - Komplexitás-próba (opcionális) ([ADR](ADR.varazslat.komplexitasa.md)) (⭕dupla-2)
-  - Mágia időtartam kitolása ([ADR](ADR.magia.idotartam.kitolasa))
-  - Mágia sebzése ([ADR](ADR.magia.sebzese))
+
+
+
+
+
 
 <br /> <br />
 

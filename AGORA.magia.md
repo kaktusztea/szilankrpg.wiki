@@ -21,65 +21,16 @@ Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/
 
 <br />
 
+
 ---
-## Aurára ható varázslatok
+## [Mágia Tradíciók jellemzői](STUDY.magia.tradiciok.jellemzoi)
 
-Asztrál, Mentál, Átváltoztatós, Teleportálós.
+Nem mechanika jellegű, hangulati jelleg meghatározása.
 
-Ötlet: ne azonnal hassanak, hanem fokozatosan, lassan "kússzanak be". Pl. az új szerelem órák alatt jön be, fokozatosan. A gyorsabb hatás nagyobb E/Komplexitás (?)
+Ha ezekben megállapodtunk, akkor lehet a mechanika "Tradíciók egyedivé tétele, differenciálása" szekciót kitalálni.
 
 <br />
 
----
-## Szilánk szféra
-
-Ez lehetne a `9.` Szféra
-
-Arkánumai:
-- Kilencek
-- Kalandozók
-
-<br />
-
----
-## Rekesz regeneráció
-
-⭕Éles alá benyomni a lenti félanyagokat. A "Gyors regeneráció" fogalmát bevezetni. Vagy valami jobb nevet találni neki ⭕
-
-Minden Tradíció adatlapja alá ezt IS
-
-✅ Agóra: 1 slot jöjjön vissza óránként. Először a legalacsonyabb. Ez minden Tradícióra igaz. De lehet, hogy ebben is eltérünk majd??
-
-✅ 🕓 Agóra: Gyors regeneráció Tradíciónként eltér.
-- Magasmágiánál Meditáció: 1 óra alatt visszajön mind.
-- Vulgármágus boszorkány/boszorkánymester: Hatalom itala / Kímélő Hatalom itala (pia)
-- Bárdmágia:
-  - előad egy számot **hangosan**
-- ???
-  - szerencsedobás - valamire
-- Ordani tűzmágia
-  - ???
-- Illuzionista
-  - x
-- Természeti mágia
-  - békés természeti közegben üldögélni, ahol a mágiagócok erősek
-- Sámánmágia
-  - vudu amulett
-- Drágakőmágia
-  - kivonsz egy
-
-
-Szexuálmágia Metódus alá tartozó módszer
-- Nemi aktussal visszanyerni Slotokat
-
-<br />
-
----
-## At-Will neve
-
-✅ Agóra: Szabad varázslat
-
-<br />
 
 ---
 ## Tradíciók egyedivé tétele, differenciálása
@@ -114,93 +65,27 @@ Max E: 1 db
 ### Egyedi Tradíció színező ötletek
 
 - Lehet Tradíció, ahol egy slot ellövése FP-t okoz.
-- x
-
-
-<br />
-
----
-## Túl sok Szabad varázslat használata
-
-Legyen fárasztóbb
-
-✅ Agóra
-- Ha sokat lődözöl Szabad varázslatokat, akkor `FP`-t / `FP`-ket  kapsz. KM dönti el, hogy mikor, nincs rá, nem kell rá konkrét szabály.
-- Opcionálisan Edzettség Tulajdonságpróba. Rontás esetén FP.
+- eltér a rekesz visszatérés sebessége
 
 <br />
 
 ---
-## Kezdeményezés varázsláskor
+## Aurára ható varázslatok
 
-### A nem At-Will rekeszeknél differenciáljunk? ⭕VITA
+Asztrál, Mentál, Átváltoztatós, Teleportálós.
 
-```
-Max E:   Hátrány-2 KÉ dobás
-Max E-1: Hátrány-1 KÉ dobás
-```
-
-❌ Agóra: Ne. Kezdeményezős ADR-be vele.
-
----
-## Harcos vs Varázshasználó
-
-Ha a távolság a harcos és mágiatudó között
-- `Max Mozgás` hatókörön belül: sima `KÉ` vs `KÉ`
-- `Max Mozgás x 2` hatókörön belül
-  - `Hátrány-1` KÉ dobásra harcosnak  VAGY
-  - Roham és max `1` db támadás (??)
-- Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
-
-❌ Agóra: Ne. ADR-be vele.
+Ötlet: ne azonnal hassanak, hanem fokozatosan, lassan "kússzanak be". Pl. az új szerelem órák alatt jön be, fokozatosan. A gyorsabb hatás nagyobb E/Komplexitás (?)
 
 <br />
 
 ---
-## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
+## Szilánk szféra
 
-Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
+Ez lehetne a `9.` Szféra (csak hogy meglegyen a `9 db` 🙂 )
 
-Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
-
-
-✅🕓 Agóra: Ez legyen Mesterbónusz az adott Arkánumra (pl. Asztrálmágia).
-
-```
-Asztrál ME bónusz
-
-9:  ⭕+3 ME
-12: ⭕+6 ME
-15: ⭕+9 ME
-```
-
-<br />
-
----
-## [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita)
-
-✅🕓 Agóra:
-- Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
-- vagy kockadobás
-
-<br />
-
----
-## Fizikai ellenállás átalakítással szemben
-
-Az Asztrál/Mentálnál a fizikai átalakítás durvább hatású, ezért ha a mágiatudó közvetlenül a célpont testét szeretné átalakítani, akkor nagyobb fába vágta a fejszéjét, mint akár egy sima asztrális befolyásolással. Az ilyen mágia ellen a (fizikai) Mágiaellenáláshoz bónusz járul:
-
-✅🕓 Agóra: Formulánál kezeljük éppen, hogy mekkora **Erőssségű** varázslatra van szükség. Az Edzettséged nehezíti, emeli az E-t. ⭕Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak számít⭕
-
-<br />
-
----
-## Összhangok hatása Erősségre
-
-[link](STUDY.magikus.komponensek.osszhangok) ⭕TODO: rendbeszedni az oldalt, kérdésekre bontani, hogy tárgyalható legyen. Több megjegyzés Freevótól, de nem jól struktúrált ⭕
-
-Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
-
+Arkánumai:
+- Kilencek
+- Kalandozók
 
 <br />
 

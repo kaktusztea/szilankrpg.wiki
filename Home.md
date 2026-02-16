@@ -51,7 +51,6 @@
 - [Formula Meta-kategóriák](STUDY.formula.meta.kategoriak)
 - [Varázslás Metódusok](STUDY.magia.metodusok)
 - [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
-- [Aura képességei](STUDY.magia.aura.kepessegei)
 - [Metamágia](STUDY.magia.metamagia)
 - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
 

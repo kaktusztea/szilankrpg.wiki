@@ -7,15 +7,18 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Aura oldalak rendbetétele, frissítése, szeparálása
 
-[Aura ADR](ADR.aura)
-- Éles struktúra alá bepakolni mindent, ami megvan ADR-ben, STUDY-ban.
-- Amit le kell tárolni ADR alatt, azt ott is letárolni
-- 2 Példaesetet aktualizálni, aloldal alá mozgatni
+- [Aura ADR](ADR.aura)
+  - Éles struktúra alá bepakolni mindent, ami megvan ADR-ben, STUDY-ban.
+  - Amit le kell tárolni ADR alatt, azt ott is letárolni, amit nem, azt törölni
+  - 2 Példaesetet aktualizálni, aloldal alá mozgatni
 
-[103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md), [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
-- még csak váz
-- megírni a hiányzó részeket
-- Mágiaellenállásnak külön oldal kell?
+- [ADR: Aurakiterjesztés, Varázslók hatótávja](ADR.aura.kiterjesztes): bemásolni: [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
+
+- [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi): migrálni [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md) alá
+
+- [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md), [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
+  - megírni a hiányzó részeket
+  - Mágiaellenállásnak külön oldal kell?
 
 <br />
 
@@ -26,7 +29,131 @@ Van csomó lezárt kérdés.
 
 <br />
 
------------
+---
+## Rekesz regeneráció
+
+⭕Éles alá benyomni a lenti félanyagokat. A "Gyors regeneráció" fogalmát bevezetni. Vagy valami jobb nevet találni neki ⭕
+
+Minden Tradíció adatlapja alá ezt IS
+
+✅ Agóra: 1 slot jöjjön vissza óránként. Először a legalacsonyabb. Ez minden Tradícióra igaz. De lehet, hogy ebben is eltérünk majd??
+
+✅ 🕓 Agóra: Gyors regeneráció Tradíciónként eltér.
+- Magasmágiánál Meditáció: 1 óra alatt visszajön mind.
+- Vulgármágus boszorkány/boszorkánymester: Hatalom itala / Kímélő Hatalom itala (pia)
+- Bárdmágia:
+  - előad egy számot **hangosan**
+- ???
+  - szerencsedobás - valamire
+- Ordani tűzmágia
+  - ???
+- Illuzionista
+  - x
+- Természeti mágia
+  - békés természeti közegben üldögélni, ahol a mágiagócok erősek
+- Sámánmágia
+  - vudu amulett
+- Drágakőmágia
+  - kivonsz egy
+
+
+Szexuálmágia Metódus alá tartozó módszer
+- Nemi aktussal visszanyerni Slotokat
+
+<br />
+
+---
+## At-Will neve
+
+✅ Agóra: Szabad varázslat
+
+<br />
+
+---
+## Túl sok Szabad varázslat használata
+
+Legyen fárasztóbb
+
+✅ Agóra
+- Ha sokat lődözöl Szabad varázslatokat, akkor `FP`-t / `FP`-ket  kapsz. KM dönti el, hogy mikor, nincs rá, nem kell rá konkrét szabály.
+- Opcionálisan Edzettség Tulajdonságpróba. Rontás esetén FP.
+
+<br />
+
+---
+## Kezdeményezés varázsláskor
+
+### A nem At-Will rekeszeknél differenciáljunk? ⭕VITA
+
+```
+Max E:   Hátrány-2 KÉ dobás
+Max E-1: Hátrány-1 KÉ dobás
+```
+
+❌ Agóra: Ne. Kezdeményezős ADR-be vele.
+
+---
+## Harcos vs Varázshasználó
+
+Ha a távolság a harcos és mágiatudó között
+- `Max Mozgás` hatókörön belül: sima `KÉ` vs `KÉ`
+- `Max Mozgás x 2` hatókörön belül
+  - `Hátrány-1` KÉ dobásra harcosnak  VAGY
+  - Roham és max `1` db támadás (??)
+- Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
+
+❌ Agóra: Ne. ADR-be vele.
+
+<br />
+
+---
+## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
+
+Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
+
+Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
+
+
+✅🕓 Agóra: Ez legyen Mesterbónusz az adott Arkánumra (pl. Asztrálmágia).
+
+```
+Asztrál ME bónusz
+
+9:  ⭕+3 ME
+12: ⭕+6 ME
+15: ⭕+9 ME
+```
+
+<br />
+
+---
+## [Mágia Erősség túlvállalásos kimerülés modell](ADR.magia.erosseg.tulvallalasos.kimerules.modell#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3-vita)
+
+✅🕓 Agóra:
+- Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
+- vagy kockadobás
+
+<br />
+
+---
+## Fizikai ellenállás átalakítással szemben
+
+Az Asztrál/Mentálnál a fizikai átalakítás durvább hatású, ezért ha a mágiatudó közvetlenül a célpont testét szeretné átalakítani, akkor nagyobb fába vágta a fejszéjét, mint akár egy sima asztrális befolyásolással. Az ilyen mágia ellen a (fizikai) Mágiaellenáláshoz bónusz járul:
+
+✅🕓 Agóra: Formulánál kezeljük éppen, hogy mekkora **Erőssségű** varázslatra van szükség. Az Edzettséged nehezíti, emeli az E-t. ⭕Ha az Edzettség értéke negatív, akkor értéke ebben az esetben `0`-nak számít⭕
+
+<br />
+
+---
+## Összhangok hatása Erősségre
+
+[link](STUDY.magikus.komponensek.osszhangok) ⭕TODO: rendbeszedni az oldalt, kérdésekre bontani, hogy tárgyalható legyen. Több megjegyzés Freevótól, de nem jól struktúrált ⭕ Ha kész, betenni az Agóra Mágia alá.
+
+Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
+
+<br />
+
+---
 ## Tradició adatlapok
 
 Mindegyik Tradíciónak kell egy ilyen adatlap az alábbiakkal kitöltve.
@@ -88,7 +215,7 @@ Tartalmilag OK, de a választott MODELL-A alatt átfogalmazás, rövidítés - s
 <br />
 
 ---
-## [Aurapárbaj módosítói](ADR.auraparbaj.modositoi) oldal rendbeszedése
+## [Aurapárbaj módosítói](STUDY.auraparbaj.modositoi) oldal rendbeszedése
 
 A tartalom már jó, de formázni, fogalmazni. Szinkronizálni az Éles anyaggal is.
 
