@@ -121,7 +121,7 @@ A Mágia Tradíció unlock-olja ezeket a formulákat. Ha az nincs meg, akkor csa
 
 ### Pszí használat (arkánum) képzettség
 
-A [Belső Szféra](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md#bels%C5%91-szf%C3%A9ra) alá tartozó Pszí arkánum == azonos a [Pszí használat képzettséggel](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/pszi_hasznalat.md).
+A Belső Szféra alá tartozó Pszí arkánum == azonos a Pszí használat képzettséggel.
 
 - Bázis tudás
 - "Pyarroni" diszciplínák
@@ -148,7 +148,7 @@ Lehetővé teszi a diszciplínák kiterjesztését, alkalmazását másra is. 3 
 
 Ezzel a fortéllyal kiterjesztheted az alkalmazott pszí diszciplínákat másra, másokra is.
 
-Kapcsolódik: [Pszí használat](../kepzettsegek.primer.misztikus/pszi_hasznalat.md) képzettség.
+Kapcsolódik: **Pszí használat** képzettség.
 
 #### Alapeset
 
@@ -158,8 +158,8 @@ Passzív: az alkalmazó csak magára képes a diszciplínákat alkalmazni﻿.
 ### 1. fok
 
 🔒 **Követelmény**:
-- [Összpontosítás](../kepzettsegek.primer.misztikus/osszpontositas.md) - `3.szint`
-- [Pszí használat](../kepzettsegek.primer.misztikus/pszi_hasznalat.md) - `3.szint
+- Összpontosítás - `3.szint`
+- Pszí használat - `3.szint
 
 🌟 **Hatás**:
 - Aktív: magára, vagy egy célszemélyre képes hatni, akit lát.﻿

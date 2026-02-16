@@ -150,7 +150,7 @@ Arkánumok
 
 ---
 ---
-## Papi gyógyítás: [Életerő szféra](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md#%C3%A9leter%C5%91-szf%C3%A9ra-%C3%A9let-hal%C3%A1l)
+## Papi gyógyítás: [Életerő szféra](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md#%C3%A9leter%C5%91-szf%C3%A9ra-%C3%A9let-hal%C3%A1l)
 
 ### Általánosságok
 

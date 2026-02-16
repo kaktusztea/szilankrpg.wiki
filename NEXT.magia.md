@@ -7,8 +7,8 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 ---
 ## Megírni a hiányzó részeket
 
-- [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md)
-- [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
+- [Aurapárbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_05_auraparbaj.md)
+- [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
 
 [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md): mindkét fenti oldalon levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni.
 
@@ -289,7 +289,7 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 - Max. az "Aura Alap" értékének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
 - szimpatikus viszonyba kerülsz velük
 
-→ [STUDY: Varázstárgyak](STUDY.varazstargyak.md)
+→ [STUDY: Varázstárgyak](STUDY.varazstargyak)
 
 <br />
 
@@ -537,14 +537,14 @@ Első: Magasmágia - anyagmágia
 - Grimoire: Ideamágia, Természetes Anyagok mágiája
 - Ars Magícát is átolvasni hozzá
 - Input: Codex - Titkos alkímia, Természetes Anyagok mágiája
-  - szétbontani, az új [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md) struktúrába illeszteni.
+  - szétbontani, az új [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md) struktúrába illeszteni.
 
 <br />
 
 ---
 ## Defensis meditáció (CX)
 
-- Az új mágia [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md) struktúrába?
+- Az új mágia [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md) struktúrába?
 - Lehet, hogy ezeket mágikus fortélyba tenném ki.
 
 Formulák

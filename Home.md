@@ -19,7 +19,7 @@
 - `6.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
 - `7.` Mágiarendszer kidolgozása
   - [Mágikus világkép](#m%C3%A1gikus-vil%C3%A1gk%C3%A9p) (végigmenni sorban a témákon)
-  - [Mágia mechanika](#m%C3%A1gia-mechanika-elemek)  (végigmenni sorban a témákon)
+  - [Mágia mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/100_magiarendszer.md)
   - Pszí
     - [Pszí modell](ADR.pszi.modell)
     - [Diszciplínák](STUDY.pszi.diszciplinak)
@@ -56,8 +56,8 @@
 
 <br />
 
-- [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok.md)
-- [ADR: mágia sebzése](ADR.magia.sebzese.md)
+- [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
+- [ADR: mágia sebzése](ADR.magia.sebzese)
 
 ---
 
@@ -139,10 +139,10 @@
 - [Demonológia](ADR.demonologia)
 - [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-- [Mágia sebzése](ADR.magia.sebzese.md)
+- [Mágia sebzése](ADR.magia.sebzese)
 - [Varázslat Erőssége](ADR.varazslat.erossege)
 - [Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
-- [Varázslat Komplexitása](ADR.varazslat.komplexitasa.md)
+- [Varázslat Komplexitása](ADR.varazslat.komplexitasa)
 - [Varázslás Metódusok](STUDY.magia.metodusok)
 - [Varázslatok száma / kör](ADR.varazslatok.szama.per.kor)
 

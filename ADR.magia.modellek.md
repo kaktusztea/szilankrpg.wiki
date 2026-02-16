@@ -21,12 +21,12 @@ Lásd még: [ADR.tradiciok.kepzettseg.vagy.50kp](ADR.tradiciok.kepzettseg.vagy.5
 
 A mágia tradíciók sima Primer képzettségek. A Szférák/Arkánumok is Primer képzettségek.
 
-- Mana pont nincs.
+- Mana pont nincs
 - Formuláknak van
   - Komplexitása
   - Erőssége
 
-Mágikus akarat vs. Mágiaellenállás: [Átütés vs Aura](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
+Mágikus akarat vs. Mágiaellenállás
 
 <br />
 

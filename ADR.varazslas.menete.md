@@ -1,7 +1,7 @@
 # Tervezésnapló: Varázslás menete
 **2025-12-22**
 
-## 1. [Auraérintés, Aurapárbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_aura_magia_akarata_magiaellenallas.md)
+## 1. Auraérintés, Aurapárbaj
 
 Ha másik személy a mágia célpontja, akkor Auraérintés kell.
 
@@ -28,7 +28,7 @@ Ha a támadóé eléri a a lentiekkel.
 ---
 ## 3. Komplexitás-próba
 
-[ADR: Varázslat komplexitás](ADR.varazslat.komplexitasa.md)
+[ADR: Varázslat komplexitás](ADR.varazslat.komplexitasa)
 
 Sikerül -e a mágia komplexitását megdobni.
 
@@ -38,4 +38,3 @@ Sikerül -e a mágia komplexitását megdobni.
 ### Érzelmi befolyás, ami tudat alatt kedvére van a célpontnak
 
 Támadó varázsló: `Előny+1` Aurapárbaj dobásra
-

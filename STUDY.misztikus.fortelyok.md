@@ -13,11 +13,12 @@ Ezek is fortélyok → [ADR: Varázslás Metódusok](STUDY.magia.metodusok)
   - képzettség v fortély?
 - [Belső síkok lényeinek ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/belso_sikok_lenyeinek_ismerete.md) 🔁
 - [Külső síkok lényeinek ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/kulso_sikok_lenyeinek_ismerete.md) 🔁
-- [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
-- [Mágiatáv növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magiatav_noveles.md)
-- [Mozgó cél mestere mágiához](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/mozgo_cel_mestere_magiahoz.md)
 - [Gyors varázsló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/gyors_varazslo.md)
-- [Pszí alkalmazás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/pszi_kiterjesztes.md) 🔺
+- [Mágiatáv növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magiatav_noveles.md)
+- [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
+- [Mozgó cél mestere mágiához](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/mozgo_cel_mestere_magiahoz.md)
+- [Pszí Telekinézis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/pszi_telekinezis.md)
+- [Pszí Telepátia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/pszi_telepatia.md)
 
 ### TODO: kidolgozni még
 
@@ -32,12 +33,5 @@ Ezek is fortélyok → [ADR: Varázslás Metódusok](STUDY.magia.metodusok)
 ## Fortély: 1:1 konkrét varázslathoz / formulához
 
 Azt az konkrét varázslatot gyorsabban tudod létrehozni (`+KÉ`).
-
-<br />
-
----
-##  Arkánum specifikus mágiaellenállás - fortély
-
-Asztrál specialista: `+2` Aura tisztán Asztrál formulát tartalmazó varázslatra
 
 ---
