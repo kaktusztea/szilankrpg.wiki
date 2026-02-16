@@ -40,7 +40,7 @@ Ne feledd: ha célzást fgénylő mágiát használsz, mindegyik lövedéknél C
 
 Zónában kiterjesztett Aura esetén **nincs** lehetőség Plusz célpont formula használatára.
 
-
+<br />
 
 ---
 ## ⚜️ MODELL-B
@@ -94,7 +94,6 @@ Most a max Varázskeret: 51 (21 + 15 + 15)
 Ne legyen bonyolult és sok számolás.
 
 <br />
-
 
 ---
 ## ⚜️ MODELL-C: 1 db Harckeret legyen?
