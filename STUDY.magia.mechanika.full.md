@@ -4,8 +4,11 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 
 <br />
 
-⭕TODO: összevonni a 3 tartalomjegyzéket!!
-## Tartalomjegyzék 1
+⭕TODO: Ami itt van, az mind legyen meg élesben!!
+⭕Vigyázni, hogy már elévült csomó minden!
+⭕Migrálása után törölhető ez a doksi
+
+## Tartalomjegyzék
 
 - `1.` Mágia Tradíció (képzettség)
 - `2.` Mágia Arkánumok (képzettségek)
@@ -16,28 +19,6 @@ Egy teljes modell - az egyes szeparált mágiát érintő ADR doksikban levő so
 - `7.` Példa Arkánum és Metódus viszonyára
 - `8.` Aurakiterjesztés varázsló részéről
 - `9.` Auraérintés, Aurapárbaj (mágikus akaratok összemérése)
-
-## Tartalomjegyzék 2
-
-- Mágia alapszabályok  102
-  - Tradíciók ([STUDY: jellemzők](STUDY.magia.tradiciok.jellemzoi); [ADR: működésük](ADR.magia.tradiciok.mukodese))
-  - Mágikus Szférák és Arkánumaik ([Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/106_magikus_szferak_arkanumok.md); [ADR](ADR.magia.arkanumok.mukodese))
-  - Varázslások száma ([ADR](ADR.varazslatok.szama.per.kor))
-  - Új: Varázslat Erőssége ([ADR: Erősség](ADR.magia.erossege); [ADR: Kimerülés](ADR.magia.erosseg.tulvallalasos.kimerules.modell))
-  - Új: Varázslat Komplexitása ([ADR](ADR.varazslat.komplexitasa.md)) (⭕dupla-1)
-  - Példa Erősség és Kompexitás értékeire és viszonyára
-  - Példa Arkánum és Metódus viszonyára
-- Aura ([ADR](ADR.aura))  103
-  - NEW__ Aura jellemzői ✅
-  - NEW__ Speciális Aurák ✅
-  - NEW__ Aurapárbaj ✅
-  - NEW__ Varázshasználó Aura képességei
-  - NEW__ Aura megkötése varázstárgyakban
-  - OLD__ Aurakiterjesztés, Varázslók hatótávja ([ADR](ADR.aura.kiterjesztes)) ⭕Feldolgozni, ADR-be, Élesbe is
-
-
-
-
 
 
 <br /> <br />

@@ -12,8 +12,6 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
   - Amit le kell tárolni ADR alatt, azt ott is letárolni, amit nem, azt törölni
   - 2 Példaesetet aktualizálni, aloldal alá mozgatni
 
-- [ADR: Aurakiterjesztés, Varázslók hatótávja](ADR.aura.kiterjesztes): bemásolni: [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
-
 - [STUDY: Aurapárbaj módosítói](STUDY.auraparbaj.modositoi): migrálni [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md) alá
 
 - [103_03_auraparbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_auraparbaj.md), [103_04_varazshasznalo_aura_kepessegei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_varazshasznalo_aura_kepessegei.md)
@@ -23,7 +21,7 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Agóra Mágia oldal feldolgozása ⭕
+## Agóra Mágia oldal feldolgozása! ⭕
 
 Van csomó lezárt kérdés.
 
@@ -136,6 +134,13 @@ Asztrál ME bónusz
 <br />
 
 ---
+## [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
+
+⭕ TODO elemeket lásd ott ⭕
+
+<br />
+
+---
 ## Fizikai ellenállás átalakítással szemben
 
 Az Asztrál/Mentálnál a fizikai átalakítás durvább hatású, ezért ha a mágiatudó közvetlenül a célpont testét szeretné átalakítani, akkor nagyobb fába vágta a fejszéjét, mint akár egy sima asztrális befolyásolással. Az ilyen mágia ellen a (fizikai) Mágiaellenáláshoz bónusz járul:
@@ -220,6 +225,13 @@ Tartalmilag OK, de a választott MODELL-A alatt átfogalmazás, rövidítés - s
 A tartalom már jó, de formázni, fogalmazni. Szinkronizálni az Éles anyaggal is.
 
 Aurapárbaj fogalmának bevezetése. Work és Éles doksikban.
+
+<br />
+
+---
+## [Mágia alapszabályok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_00_magia_alapszabalyok.md) oldal frissítése
+
+Kitalálni, mi legyen itt. Frissíteni.
 
 <br />
 

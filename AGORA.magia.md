@@ -5,22 +5,11 @@
 <br />
 
 ---
-
-<br />
-
-# → [Aktuális full mágia mechanika modell](STUDY.magia.mechanika.full) ⚜️
-
-⭕ Aktualizálni, ha majd az Élesbe minden kikerült, ami épp megvan.
-
-<br />
-
----
 ## [Gyors varázsló fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/gyors_varazslo.md)
 
 Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély?
 
 <br />
-
 
 ---
 ## [Mágia Tradíciók jellemzői](STUDY.magia.tradiciok.jellemzoi)
@@ -30,7 +19,6 @@ Nem mechanika jellegű, hangulati jelleg meghatározása.
 Ha ezekben megállapodtunk, akkor lehet a mechanika "Tradíciók egyedivé tétele, differenciálása" szekciót kitalálni.
 
 <br />
-
 
 ---
 ## Tradíciók egyedivé tétele, differenciálása
@@ -79,17 +67,6 @@ Asztrál, Mentál, Átváltoztatós, Teleportálós.
 <br />
 
 ---
-## Szilánk szféra
-
-Ez lehetne a `9.` Szféra (csak hogy meglegyen a `9 db` 🙂 )
-
-Arkánumai:
-- Kilencek
-- Kalandozók
-
-<br />
-
----
 ## [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 
 ✅🕓 Agóra: Hangolni a táblázatot. Ha a Formuláknál tartunk.
@@ -113,6 +90,15 @@ holt terület
 <br />
 
 ---
+## Arkánum képzettségpróba
+
+Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
+
+Vagy az adott varázslat hangulatához mondja meg a KM, hogy mit használjon?
+
+<br />
+
+---
 ## [Pszí diszciplínák](STUDY.pszi.diszciplinak) maradékával mi legyen?  ⭕VITA
 
 `A.` Slan alá nyomjuk be, amit lehet / kell?
@@ -127,3 +113,5 @@ holt terület
 Ezt esetleg szét lehetne bontani (tűz/víz/szél/föld)?
 
 Vegyük számba, hogy milyen direktben sebző Arkánumok vannak.
+
+---
