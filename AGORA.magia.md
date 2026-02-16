@@ -12,7 +12,7 @@ Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/
 <br />
 
 ---
-## [Mágiaelmélet](STUDY.magiaelmelet.md)
+## [Mágiaelmélet](STUDY.magiaelmelet)
 
 Először ezt kéne véglegesíteni. Minden erre épül.
 
