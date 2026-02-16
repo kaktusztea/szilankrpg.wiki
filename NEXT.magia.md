@@ -19,14 +19,12 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
-
 ---
 ## Agóra Mágia oldal feldolgozása ⭕
 
 Van csomó lezárt kérdés.
 
 <br />
-
 
 -----------
 ## Tradició adatlapok
@@ -196,6 +194,13 @@ Feldolgozni, szétszórni STUDY, ADR, Arkánumok alá kimozgatni.
 - Mágia Tradíciók dolgai, Tradíciók varázslatai
 - Arkánumokhoz ötletek
 - Általános mágia ötletek
+
+<br />
+
+---
+## Időmágia, Térmágia
+
+Codex Grimoire-ból venni Formulákat.
 
 <br />
 
