@@ -4,16 +4,10 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
-## Mágiarendszer tartalomjegyzék
-
-Alpontok hiányoznak.
-
-<br />
-
 ---
-## Formula-Sebesség, Varázskeret
+## Varázslás egyértelműsités
 
-Archiválni őket ADR-be, törölni élesből.
+Ha elhasználtál minden mágia rekeszt, attól még Szabad varázslatokat ellőhetsz továbbra is.
 
 <br />
 

@@ -19,6 +19,13 @@ Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/
 <br />
 
 ---
+## Varázslás után más Akciókat csinálhat a varázsló?
+
+Ha igen, mennyit, hogy számoljuk ki?
+
+<br />
+
+---
 ## [Mágiaelmélet](STUDY.magiaelmelet)
 
 Először ezt kéne véglegesíteni. Minden erre épül.
