@@ -93,30 +93,6 @@ Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kel
 <br />
 
 ---
-## KÉ: a nem At-Will rekeszeknél differenciáljunk?
-
-```
-Max E:   Hátrány-2 KÉ dobás
-Max E-1: Hátrány-1 KÉ dobás
-```
-
-❌ Agóra: Ne. Kezdeményezős ADR-be vele.
-
----
-## Harcos vs Varázshasználó
-
-Ha a távolság a harcos és mágiatudó között
-- `Max Mozgás` hatókörön belül: sima `KÉ` vs `KÉ`
-- `Max Mozgás x 2` hatókörön belül
-  - `Hátrány-1` KÉ dobásra harcosnak  VAGY
-  - Roham és max `1` db támadás (??)
-- Ha ezen kívül, akkor a varázslóé a Kezdeményezés és az ő varázslata hat előbb
-
-❌ Agóra: Ne. ADR-be vele.
-
-<br />
-
----
 ## Varázslat komplexitása
 
 Véglegesíteni az ADR alatti anyagot és migrálni az Éles oldal alá.\
