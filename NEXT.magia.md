@@ -4,6 +4,19 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
+## Mágiarendszer tartalomjegyzék
+
+Alpontok hiányoznak.
+
+<br />
+
+---
+## Formula-Sebesség, Varázskeret
+
+Archiválni őket ADR-be, törölni élesből.
+
+<br />
+
 ---
 ## [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
 

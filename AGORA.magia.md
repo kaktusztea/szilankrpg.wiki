@@ -5,6 +5,13 @@
 <br />
 
 ---
+## Varázsolni jelenleg csak a Tradíció 6. szintjétől lehet
+
+Ez megmaradjon? Egy régi szabály.
+
+<br />
+
+---
 ## [Gyors varázsló fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/gyors_varazslo.md)
 
 Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély?
