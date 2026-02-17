@@ -2,10 +2,60 @@
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
----
-## [Fejleszthető személyiség értékek](STUDY.fejlesztheto.szemelyiseg.ertekek)
+<br />
 
-Vita, hogy legyenek, vagy ne?
+---
+## [Fegyverméret kategóriák VÉ csökkentése](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_04_fegyver_harci_helyzetek.md)
+
+```
+Pengehátrány
+  1 + K20T
+
+Azonos
+  2 + k20T
+
+1 pengés előny
+  2 + k20T
+
+2 pengés előny
+  3 + k20T
+```
+
+⭕Probléma⭕`2 + k20T` VÉ csökkentés mindkét esetben
+-  "Azonos méret"
+- "1 pengés előny"
+
+### A.) Növelni (túl sok, túl gyors!)
+
+```
+Pengehátrány
+  1 + K20T
+
+Azonos
+  2 + k20T
+
+1 pengés előny
+  3 + k20T
+
+2 pengés előny
+  4 + k20T
+```
+
+### B.) Csökkenteni (0 VÉ csökk is lehet!)
+
+```
+Pengehátrány
+  0 + K20T
+
+Azonos
+  1 + k20T
+
+1 pengés előny
+  2 + k20T
+
+2 pengés előny
+  3 + k20T
+```
 
 <br />
 
@@ -17,7 +67,7 @@ Legyen olyan Védő Taktikához hasonló taktika, ami a Manőverek bevetését n
 Ezzel egy full páncélos lovag tudja blokkolni például a késes fejvadászt, aki pontra támadással nyakon szúrná, ahol nincs vért.
 
 ```
--3 TÉ / +1 MP
+-3 TÉ / +1 MP ??
 ```
 
 <br />
