@@ -90,6 +90,16 @@ Legyen fárasztóbb.
 
 Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kell, hogy működjön.
 
+
+- 1 fokú fortély (6 KP) / másik személy
+- ha mindkét fél felveszi **egymásra**, akkor működik
+- Ilyenkor bármekkora távolságból lehet üzenni a másiknak
+- A kapcsolat kiépítése 2 módon történhet:
+  - Legalább 1 hónap "összehangolódás"
+  - Varázsló is megkötheti köztük 1 gyors varázslattal -a KP-t ilyenkor is ki kell fizetni
+TODO: még kidolgozni jobban.
+
+
 <br />
 
 ---
