@@ -1,8 +1,9 @@
+# Varázstárgyak
 
-## Lásd: [Varázstárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md) fejezet
+## Lásd: [Éles: Varázstárgyak fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md) fejezet
 
 ---
-### [Varázstárgyak: Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
+## [Varázstárgyak: Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
 
 Mágikus tárgyaknak legyen Aurája
 
@@ -13,7 +14,6 @@ Mágikus tárgyaknak legyen Aurája
   - ha nem tudja megdobni az összesített ellen-Aurát, akkor egyik tárgy se működik
   - ((Ez legyen)) vagy eldöntheti h melyik tárgyakat használ, azokba sűríti az akaratát. Pl. van rajta mágikus-mellvért, mágikus-pajzs, mágikus-kard. Ő csak a kardot és pajzsot akarja használni, akkor azokban köti meg az esszenciáját. Ekkor (kard Aura + pajzs Aura) vs ember Aura. Ez egy megkötő rituálé. Varázspálca is ilyen.
 - Egyszer használatos varázstárgyakra (bájitalok, tekercsek): itt nem kell ilyen, működnek simán.
-
 
 ## Hány varázstárgyat tud készíteni egy mágiatudó
 
@@ -55,7 +55,7 @@ Felosztása, jelleg szerint. Több szintje legyen, skálázzuk.
 <br />
 
 ---
-### [Varázstárgyak: Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
+## [Varázstárgyak: Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 
 #### Ereklyék
 
@@ -97,7 +97,7 @@ Ehhez vagy kelljen külön elosztó/generátor/manafókusz/varázskör (hívjuk 
 <br />
 
 ---
-### [Varázstárgyak: Szellem által megszállt tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
+## [Varázstárgyak: Szellem által megszállt tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
 
 ⭕TODO⭕
 

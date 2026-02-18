@@ -39,8 +39,6 @@ A Mágiaellenállás egységes, nincs külön asztrál/mentál ellenállás, vag
 
 ### Mágiaellenállás
 
-⭕TODO: szöveg
-
 ```
 Aura
 + 10
@@ -52,8 +50,6 @@ Aura
 
 ###  Mágia akarata
 
-⭕TODO: szöveg
-
 ```
 Aura
 + módosítók
@@ -64,8 +60,6 @@ Aura
 ```
 
 ### Aurapárbaj: Varázsló akarata vs Mágiaellenállás
-
-⭕TODO: szöveg
 
 ```
 Mágia akarata + k20

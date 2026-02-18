@@ -8,10 +8,20 @@ Nagy része megvan az éles anyagban:
 ---
 ## Fókuszok, Emitterek
 
+⭕
 
-- Jelenleg ez egy [Metódus (éles)](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md)
+<br />
 
+---
+## Codex összhangok
 
+  - Varázslat célja
+  - Pillanatnyi hangulat
+  - helyszín hangulata
+  - együttállás
+  - beleélés érzete
+
+<br />
 
 ---
 ## Mágia Mechanikához: összhangok hatása Erősségre
@@ -28,19 +38,6 @@ Nagy része megvan az éles anyagban:
 - Elátkozott vidéken gyógyítani
 
 <br />
-
-
-https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md
-
----
-## Codex összhangok
-
-  - Varázslat célja
-  - Pillanatnyi hangulat
-  - helyszín hangulata
-  - együttállás
-  - beleélés érzete
-  -
 
 ---
 ## Kérdések ## ⭕

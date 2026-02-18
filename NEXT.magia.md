@@ -19,6 +19,15 @@ Megírni a hiányzó részeket.
 <br />
 
 ---
+## Amulettek és szerepük Mágiaellenállásban
+
+- [Kidolgozni: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek)
+- [Behivatkozni: Mágiaellenállás oldalán](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye)
+- [STUDY: Amulettek](STUDY.varazstargyak) legvégén
+
+<br />
+
+---
 ## Mágikus komponensek, összhangok
 
 [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalakon levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni.
@@ -33,7 +42,6 @@ Egyesíteni, a STUDY sok kérdését feldolgozni, frissíteni, aktualizálni
 🟣 Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok) oldal alá:
 
 Egy adott Tradíció
-
 
 <br />
 
