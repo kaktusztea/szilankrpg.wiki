@@ -12,7 +12,12 @@ Legyen olyan Védő Taktikához hasonló taktika, ami a Manőverek bevetését n
 Ezzel egy full páncélos lovag tudja blokkolni például a késes fejvadászt, aki pontra támadással nyakon szúrná, ahol nincs vért.
 
 ```
--3 TÉ / +1 MP ??
+-3 TÉ
+  =
++1 MP "counter-bónusz"
+ manőver esetén, ami
+ ellene irányul
+
 ```
 
 <br />
