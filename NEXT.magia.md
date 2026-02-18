@@ -19,9 +19,21 @@ Megírni a hiányzó részeket.
 <br />
 
 ---
-## [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
+## Mágikus komponensek, összhangok
 
 [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalakon levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni.
+
+⭕TODO: Összhangoknál is nézzük át a +/- Előny/Hátrány módosítókra átállást ⭕
+
+Egyesíteni, a STUDY sok kérdését feldolgozni, frissíteni, aktualizálni
+- [Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
+- [STUDY](STUDY.magikus.komponensek.osszhangok)
+- @"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható
+
+🟣 Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok) oldal alá:
+
+Egy adott Tradíció
+
 
 <br />
 
@@ -293,32 +305,6 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 <br />
 
 ---
-## Mágikus komponensek, összhangok
-
-⭕TODO: Összhangoknál is nézzük át a +/- Előny/Hátrány módosítókra átállást ⭕
-
-Egyesíteni, a STUDY sok kérdését feldolgozni, frissíteni, aktualizálni
-- [Éles](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
-- [STUDY](STUDY.magikus.komponensek.osszhangok)
-- @"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható
-
-
-🟣 Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok) oldal alá:
-
-Egy adott Tradíció
-
-- A. megfelelő típusú varázslatok
-- B. mindegy mi az, de vannak valamilyen komponensek
-  - minél többet teszel bele, annál könnyebb ellőni
-    - Erősséget növel vagy Komplexitást csökkent
-- C. Gyűjthetsz limitált mennyiségű drágakövet, amiket kimeríthetsz, de (végleg) elhasználódhat
-  - Mágia slotot ad (?)
-- D. Drágakövet meg kell kötnöd az Aurádban
-  - minden használat csökkenti az akt. Aurádat
-
-<br />
-
----
 ## Resource management (🟣Freevo)
 
 Beilleszteni STUDY vagy ADR doksiba.
@@ -388,22 +374,22 @@ Ezt a backlogot.
 ---
 ## Pszí
 
+A Pszít leszűkítettük 2 formulára: Telepátia, Telekinézis
+
+
 [Codex diszciplínák](STUDY.pszi.diszciplinak#️-codex-diszciplínái) jelentéseit beírni a táblázatba.
 
 Rendezni a diszciplínákat.
 
-Bálint: a Pszít szűkítsük le 2 formulára:
-- Telepátia
-- Telekinézis
+Bálint:
 
 Legyenek képzettségek és kész.
 Nem is kell függeniük Aurahangolástől.
 
 Frissíteni ezeket:
-- [ADR.pszi.modell](ADR.pszi.modell)
 - [STUDY.pszi.diszciplinak](STUDY.pszi.diszciplinak)
 
-AGORA.magia alá
+
 
 <br />
 

@@ -1,13 +1,14 @@
-# Tervezésnapló: Mágia metódusok
-**2025-12-22**
+# Mágia metódusok
+
+## Éles anyag
 
 - [Mágia metódusok főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magia_metodusok.md)
 - [Mágia metódusok fortélyai](https://github.com/kaktusztea/szilankrpg/blob/master/md/045_misztikus_magia_fortelyok.md#mágia-metodusok) (ha kész a lenti, oda átmozgatni)
 
 ---
-## ⚜️ MODELL-A
-
 ## Mágia metódusok aktuális listája
+
+Mind `3` fokú fortély.
 
 - [Áldás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/aldas.md) 🔺
 - [Átok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/atok.md) 🔺
@@ -15,9 +16,9 @@
 - [Bájitalok](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/bajitalok.md)
 - [Ceremoniális mágiák](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/ceremonialis.md) 🔺
 - [Dalmágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/dalmagia.md) 🔺
-- [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md) 🔺
+- [Fókuszok, emitterek alkotása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek_alkotasa.md) 🔺
 - [Formázás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/formazas.md) 🔺: Lehet, hogy fel kéne bontani több részre (fortélyra), mert így egyben túl táp.
-  -  Formázás 1: Alap
+  - Formázás 1: Alap
   - Formázás 2: Komplex
 - [Gyertyamágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/gyertyamagia.md) 🔺
 - [Jelmágia, Rúnamágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/jelmagia_runamagia.md) 🔺
@@ -43,13 +44,6 @@ Parallel a gondolkodás: a Metódus-fortélyok kiterjesztik az Arkánum képzett
 Itt is lehet
 - Normál kiterjesztés
 - Erős kiterjesztés
-
-<br />
-
----
-## Státusz
-
-Jelenleg mindegyik Metódus-fortélynál egy-egy mondat van csak, ami bevezető (kivéve a [Fókuszok, emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md)).
 
 <br />
 

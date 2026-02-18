@@ -1,17 +1,9 @@
 
 ## TODO
 
-- [Összhangok](STUDY.magikus.komponensek.osszhangok)!!!
-  - Varázslat célja
-  - Pillanatnyi hangulat
-  - helyszín hangulata
-  - együttállás
-  - beleélés érzete
-- [Mágikus fókuszok, emitterek](STUDY.varazstargyak#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 - Mágiaérzékelés
 - Saját mágia megszüntetése: bármikor, energia befektetése nélkül
 - Grimoire-ból még amit lehet
-
 
 ---
 ## Formulák
@@ -35,7 +27,7 @@
 - [Varázslat rejtjelezése](#var%C3%A1zslat-rejtjelez%C3%A9se)
 - [Random](#random)
 - [Hatás-kötés](#hat%C3%A1s-k%C3%B6t%C3%A9s)
-- Szimpatikus mágia
+
 
 ---
 ### Mágia kitartása

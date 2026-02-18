@@ -1,8 +1,8 @@
 
-Lásd: [Varázstárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md) fejezet
+## Lásd: [Varázstárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md) fejezet
 
 ---
-### [Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
+### [Varázstárgyak: Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
 
 Mágikus tárgyaknak legyen Aurája
 
@@ -55,7 +55,7 @@ Felosztása, jelleg szerint. Több szintje legyen, skálázzuk.
 <br />
 
 ---
-### [Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
+### [Varázstárgyak: Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 
 #### Ereklyék
 
@@ -63,7 +63,7 @@ Lehet személyiségük, elvárásaik.
 
 ⭕TODO⭕
 
-#### Mágikus Emitterek
+#### Mágikus Fókuszok, Emitterek
 
 - ereklyének számítanak
 - Csak a hatókörében aktiválódnak a felrúnázott tárgyak.
@@ -84,18 +84,28 @@ Ilyeneket tudhatnak pl:
   - családtag szövetséges kapcsolat
   - passzoló jellem
 
+Ötlet: lehetnének mágikusan helyhez kötött varázstárgyak. Pl. egy erődhöz (annak mágikus "aurájához") kötött tárgyak, amik ha kikerülnek a "tápláló" területről, akkor elveszítik mágikus hatásukat.
+
+Ehhez vagy kelljen külön elosztó/generátor/manafókusz/varázskör (hívjuk Emitternek) jellegű valami (jellemzően a pincében :), vagy egy "egyedi azonosítóval" rendelkező mágikus kisugárzás, ami aktiválja a mágikus hatást a tárgyakban (bocs, ha a megfogalmazás kissé profán). Ha ez a kisugárzás nem éri el őket (váron kívül pl), akkor közönséges tárgyként viselkednek.
+
+⚡Első példa: a mágikus erőd védőinek kardjaiban ott munkálna a hely mágiája, de ha kimennek a kapun és eltávolodnak, akkor már nem.
+
+⚡Második példa: egy ősi nép sírja, amelyet az elhalt régiek, lidércként ott kódorgó lelkei népesítenek be a nem látható világban. A belőlük áradó túlvilági szomorúság lengi be az egész kriptát. Amíg ez az asztrális hatás tart, addig az élőholt védők fegyvereiben aktív a mágia. Amint megbékéltek a lelkek, a fegyverek nem mágikusak többé, feladatukat betöltötték és senki más halandó nem bitorolhatja őket, hogy varázshatásukat másra fordítsa. Sőt, esetleg a védő csontikat is ez "tartja aktívan" (jó, ez már nem fegyver topik téma), és a "megnyugvás" után ők se mozdulnak többé. Ebben a példában a kisugárzó források (emitterek) maguk a lelkek, de más esetben lehet akár természeti hatás is.
+
+⚡Harmadik példa: Harcoló kyr alakulat (anno). Az alakzat közepén halad az emitter varázstárgy, ami aktívvá teszi a fegyvereket X méter sugarú körben és amit az őt hordozó varázslónak/mágiahasználónak egy állandó enyhe koncentrációval kell működtetnie. Ha az ellen esetleg elzsákmányolja a fegyvereket, a mágia kialszik. Sőt az emitterrel se mennek semmire, mert nem tudják használni.
+
 <br />
 
 ---
-### [Szellem által megszállt tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
+### [Varázstárgyak: Szellem által megszállt tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#szellem-%C3%A1ltal-megsz%C3%A1llt-t%C3%A1rgyak)
 
 ⭕TODO⭕
 
 
 ----
-##  Varázslat vs védekezés ellene egyedibbé tétele
+## Amulettek
 
-- Csábítás ellen védő amulett.
-- Hatása: Aura próbádra Előny+1 dobást kapsz, ha csábító mágia ellen kell védekezned.
+Bizonyos típusú mágiák ellen védenek.
+
 
 ---

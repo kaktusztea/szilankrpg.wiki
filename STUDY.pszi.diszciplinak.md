@@ -2,20 +2,6 @@
 
 Pszí nem lesz, az erőseket szétszórjuk Aurahangolás-fortélyokba, a többi meg része lesz alapból az Aurahangolás képzettségnek.
 
-## Aurahangolást kiterjesztő fortélyok lesznek
-
-- Auraérzékelés
-- Aurarejtés
-  - Míg leplezed, addig az Aurád valós értéke kicsit csökken.
-  - Nem tudsz varázsolni
-- Telekinézis
-  - 3 fokú
-  - Kicsi, közepes, nagy tárgyak mozgatása növekedő Nehézség próbánál.
-- Telepátia
-  - 3 fokú (Mentálfonálnál nem kell kinyúlni)
-  - Növeklő Nehézségű alkalmazása: Csettintés, Aktuális érzelem küldése, Pár szavas egyszerű mondat küldése, Rövid összetett mondat küldése; Emlékkép; Emlékfolyam, jelenet küldés - érzelmekkel együtt; Eggyélényegülés. Érzelmek, gondolatok tökéletes átadása
-- Tetszhalál
-- Pszi ostrom (még nem tudjuk, használjuk -e)
 
 <br />
 

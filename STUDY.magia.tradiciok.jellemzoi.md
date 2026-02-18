@@ -67,7 +67,7 @@ E mellé `1` Faj misztérium vehető fel. Mechanikában a tradíciónak felel me
 <br />
 
 ---
-## ⚜️ Papi mágia
+## ⚜️ Szakrális (papi) mágia
 
 A papi varázslatok nem egy szférához tartoznak. Az istenek az ősmágiát használják mozaikokként, és azt küldik át.\
 Azaz például egy Nagy Áldás (vagy valami ilyesmi a neve), ami gyógyít is, meg harcértékeket is ad, az modjuk egy Lélek 8., Életerő 5. követelményű csoda.

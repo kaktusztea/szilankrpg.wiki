@@ -6,6 +6,14 @@ Nagy része megvan az éles anyagban:
 <br />
 
 ---
+## Fókuszok, Emitterek
+
+
+- Jelenleg ez egy [Metódus (éles)](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md)
+
+
+
+---
 ## Mágia Mechanikához: összhangok hatása Erősségre
 
 ```
@@ -21,31 +29,74 @@ Nagy része megvan az éles anyagban:
 
 <br />
 
+
+https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.magia.metodusok/fokuszok_emitterek.md
+
+---
+## Codex összhangok
+
+  - Varázslat célja
+  - Pillanatnyi hangulat
+  - helyszín hangulata
+  - együttállás
+  - beleélés érzete
+  -
+
 ---
 ## Kérdések ## ⭕
 
-- Komponensek elhagyása mágia Tradíció szintjeihez kötve?
-  - anyagi komponenesek használatával már nem kell dobni
-  - X szinttel később már nem kell anyagi konponens sem.
-  - Még x szinttel később már tisztán gondolattal is megy, nem kellenek varázsszavak.
-  - Ebbe a számításba a csak tisztán a képzettség számít bele, a tulajdonság nem. Így lehet hasznosabbá tenni magas szinten a gyenge varázslatokat. Itt nagymesterekről van szó, akik kezdő varázslatokat használnak.
-- Komponensek kötelezőek legyenek, vagy csak könnyítést adjanak a varázsláshoz?
-- Melyik Tradícióknál legyen? Melyik operál vele a leginkább?
-  - Vulgármágia
-  - Sámánmágiánál
-  - Papi mágia
-  - Magasmágiánál is vajon?
-- Bónuszok
-  - Lehessen halmozni a bónuszokat?
-  - Az egyes bónuszoknál a range `[1-3]` legyen, vagy változó? Mennyire ritka, stb.
-    - Első teszt során: max 3 bónuszt lehet összeszedni összesen.
-  - Mennyi legyen a max bónusz?
-  - Legyen max arány (hard limit) ? Pl. 6-ös Erősségű varázslatnak max az 50%-át (3) lehet megspórolni?
-  - Összeadódjanak a Komponens bónuszok és a csoportos varázslás bónuszai? - Igen, de legyen hard limit (?)
-- Mire járjon a bónusz?
-  - a.) Komplexitást könnyítse ??
-  - b.) Erősséget könnyítse ??
-  - c.) mindkettőt   - ez lenne egyelőre?
+### Komponensek elhagyása mágia Tradíció vagy Arkánum szintjeihez kötve?
+
+- `< 6`: anyagi komponenesek kellenek
+- `6-9`: már nem kell anyagi komponens sem
+- `10-12`:  már tisztán gondolattal is megy, nem kellenek varázsszavak.
+
+
+### 🟣Freevo
+- `A.` megfelelő típusú varázslatok   🟢Bálint: ez mit jelent?
+- `B.` mindegy mi az, de vannak valamilyen komponensek
+  - minél többet teszel bele, annál könnyebb ellőni
+  - Erősséget növel vagy Komplexitást csökkent
+
+#### Drágakő
+
+Gyűjthetsz limitált mennyiségű drágakövet, amiket kimeríthetsz, de (végleg) elhasználódhat\
+→ Mágia slotot ad (?)
+
+- A Drágakövet meg kell kötnöd az Aurádban
+- Minden használat csökkenti az aktuális Aurádat
+
+
+### Komponensek kötelezőek legyenek
+
+Vagy csak könnyítést adjanak a varázsláshoz?
+
+
+### Melyik Tradícióknál legyen komponens? Melyik operál vele a leginkább?
+
+- Vulgármágia
+- Sámánmágiánál
+- Papi mágia
+- Magasmágiánál is vajon?
+
+### Bónuszok
+
+#### Lehessen halmozni a bónuszokat?
+
+Az egyes bónuszoknál a range `[1-3]` legyen, vagy változó? Mennyire ritka, stb.
+
+Első teszt során: max 3 bónuszt lehet összeszedni összesen.
+
+#### Mennyi legyen a max bónusz?
+
+- Legyen max arány (hard limit) ? Pl. 6-ös Erősségű varázslatnak max az 50%-át (3) lehet megspórolni?
+- Összeadódjanak a Komponens bónuszok és a csoportos varázslás bónuszai? - Igen, de legyen hard limit (?)
+
+#### Mire járjon a bónusz?
+
+- a.) Komplexitást könnyítse ??
+- b.) Erősséget könnyítse ??
+- c.) mindkettőt   - ez lenne egyelőre?
 
 <br />
 
