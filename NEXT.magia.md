@@ -142,24 +142,24 @@ Asztrál ME bónusz
 ### Varázsló, mint támadó
 
 ```
-TSz: 7 → Aura Alap = 14
+TSz: 7 → Aura = 14
 Önuralom: +3
 Aurahangolás - 7.szint
 
 Biztos Aura (TME) = 24
-  + 14 (Aura Alap)
+  + 14 (Aura)
   + 10 (3+7+1)
 ```
 
 ### Gyanútlan nemesember, mint védekező fél
 
 ```
-TSz: 5 → Aura Alap = 10
+TSz: 5 → Aura = 10
 Önuralom: +1
 Aurahangolás - 5.szint
 
 Biztos Aura (TME) = 15
-  +10 (Aura Alap)
+  +10 (Aura)
   +5  (1+5+1)
 ```
 
@@ -285,7 +285,7 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 ## Mágikus tárgyak készítése
 
 - Auramegkötés: bele kell kötnöm az Aurámból
-- Max. az "Aura Alap" értékének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
+- Max. az "Aura" értékének megfelelő pontot tudsz megkötni varázstárgyakban (az összes varázstárgyat nézve!)
 - szimpatikus viszonyba kerülsz velük
 
 → [STUDY: Varázstárgyak](STUDY.varazstargyak)

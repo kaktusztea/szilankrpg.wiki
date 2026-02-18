@@ -9,7 +9,7 @@ Ha másik személy a mágia célpontja, akkor Auraérintés kell.
 Varázsló       Célpont
   akarat        Mágiaellenállás
 
-Aura Alap      Aura alap
+Aura           Aura
 + összhangok   +összhangok
 + k20          +10
 ```

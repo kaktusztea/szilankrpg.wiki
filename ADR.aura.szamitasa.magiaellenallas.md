@@ -4,12 +4,12 @@
 ---
 ✅ `MODELL-A`: Fix érték, lehet tápolni, Mágiaellenállás fix
 
-❌ `MODELL-B`: `Aura Alap + dobás` → Aura célszámra
+❌ `MODELL-B`: `Aura` + dobás` → Aurahangolás célszámra
   - Ezt választottuk, mert dinamikusabb.
   - Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
   - Rossz, mert számolgatósabb.
 
-❌ `MODELL-B`: Aura Alap + dobás Aura célszámra
+❌ `MODELL-B`: Aura + dobás Aurahangolás célszámra
 
 ❌ `MODELL-C`: TSz és Aurahangolás közti fix matematikai kapcsolat
 
@@ -20,12 +20,12 @@
 ---
 ## ✅⚜️`MODELL-A`: Fix érték, lehet tápolni, Mágiaellenállás fix
 
-Minden lélekkel rendelkező lény rendelkezik Aurával, amely az Erők Síkján öleli körbe, védelmezi a lelket. Az Aura a karakterek aktív mágikus akarata és egyben Mágiaellenállása is (Asztrál, Mentál, Fizikai).
+Az **Aura** a lelked kisugárzása, a fizikai és egyéb síkokon téged óvó energiamező, amely mindig jelen van - bár értéke változhat a körülményektől függően.
 
-Az **Aura Alap** az Aura része, annak "bázisa", ami mindig jelen van. Egy karakter élete során megedződik, sokat tapasztal. Az **Aura Alap** értéke ebből a tapasztalásból származik, nem igényel semmilyen tanult képzettséget - értéke a **Tapasztalati Szint** (TSz) emelkedésével automatikusan nő.
+Egy karakter élete során megedződik, sokat tapasztal. Az **Aura** értéke ebből a tapasztalásból származik, nem igényel semmilyen tanult képzettséget - értéke a **Tapasztalati Szint** (TSz) emelkedésével automatikusan nő.
 
 ```
-Aura alap
+Aura
   2x (TSz + Önuralom)
 ```
 
@@ -42,7 +42,7 @@ A Mágiaellenállás egységes, nincs külön asztrál/mentál ellenállás, vag
 ⭕TODO: szöveg
 
 ```
-Aura alap
+Aura
 + 10
 + módosítók
   → Amulettek, varázstárgyak
@@ -55,7 +55,7 @@ Aura alap
 ⭕TODO: szöveg
 
 ```
-Aura Alap
+Aura
 + módosítók
   → Aurakiterjesztés (szellemkéz, zóna)
   → Auraerősítés formula bónusza
@@ -76,12 +76,12 @@ Mágiaellenállás
 <br /><br />
 
 ---
-## ⚜️❌`MODELL-B`: Aura Alap + dobás Aura célszámra
+## ⚜️❌`MODELL-B`: Aura + dobás Aurahangolás célszámra
 
-#### Aura Alap; Aura kiszámolása
+#### Aura kiszámolása
 
 ```
-Aura = Aura Alap
+Akt.Aura = Aura
      + Aurahangolás próba eredménye
      - Aura kiterjesztés
 ```
@@ -95,23 +95,23 @@ Az **Aura** egy változó érték, amit úgy kapunk meg, hogy a varázsló és a
 
 | Aurahangolás Próba<br>⭕TODO: más név? |       Aura       |
 | :-------------------------------------: | :--------------: |
-|                 `3`   →                 | `2 + Aura alap`  |
-|                 `6`   →                 | `5 + Aura alap`  |
-|                 `9`   →                 | `10 + Aura alap` |
-|                 `12`  →                 | `15 + Aura alap` |
-|                 `15`  →                 | `20 + Aura alap` |
-|                 `18`  →                 | `25 + Aura alap` |
-|                 `21`  →                 | `30 + Aura alap` |
-|                 `24`  →                 | `35 + Aura alap` |
-|                 `27`  →                 | `40 + Aura alap` |
-|                 `30`  →                 | `45 + Aura alap` |
+|                 `3`   →                 | `2 + Aura`  |
+|                 `6`   →                 | `5 + Aura`  |
+|                 `9`   →                 | `10 + Aura` |
+|                 `12`  →                 | `15 + Aura` |
+|                 `15`  →                 | `20 + Aura` |
+|                 `18`  →                 | `25 + Aura` |
+|                 `21`  →                 | `30 + Aura` |
+|                 `24`  →                 | `35 + Aura` |
+|                 `27`  →                 | `40 + Aura` |
+|                 `30`  →                 | `45 + Aura` |
 
 ```
 Ha sikerül a próba:
 Aura = érték a táblázatból
 
 Ha nem sikerül a próba:
-Aura = Aura Alap
+Aura = Aura
 ```
 
 Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kell meghatározni.
@@ -119,7 +119,7 @@ Tehát a **Mágia Átütését** és a **Mágiaellenállást** azonos módon kel
 #### 🌀Előny-hátrány (A)
 
 - Jó, mert az Aura nem egy fix érték lesz, amin nem tud semmit alakítani a játékos. Dönthet úgy, hogy kockáztat a nagyobb aktuális Aura érdekében.
-- Jó, mert a magasabb TSz továbbra is erős Aura alapot ad
+- Jó, mert a magasabb TSz továbbra is erős Auraot ad
 - Rossz, mert számolgatósabb, nincs fix aktuális Aura érték
 
 <br /><br />
