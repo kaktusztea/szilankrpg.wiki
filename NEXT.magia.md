@@ -5,9 +5,23 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+## Erősség és rekeszek fejezet
+
+Különszedni őket két oldalra.
+
+<br />
+
+---
 ## Varázslás egyértelműsités
 
 Ha elhasználtál minden mágia rekeszt, attól még Szabad varázslatokat ellőhetsz továbbra is.
+
+<br />
+
+---
+## Karakteralkotó Aura cella
+
+Külön vezethető cella neki, mert tud csökkenni!
 
 <br />
 
@@ -265,13 +279,6 @@ Mindegyik Tradíciónak kell egy ilyen adatlap az alábbiakkal kitöltve.
 - nincs Szabad varázslata
 - csak a harc 1. körében varázsolhat (ha előkészült), utána már nem. Nem egy combat varázsló
 - Legtöbb varázslata ceremoniális
-
-<br />
-
----
-## Erősség és rekeszek fejezet
-
-Különszedni őket két oldalra.
 
 <br />
 

@@ -11,6 +11,16 @@ A szituációi magánál a képzettségnél vannak leírva. Ne tegyük át inká
 <br />
 
 ---
+## Pengeelőny inkonzisztencia
+
+Nem biztos hogy ez baj.
+
+- Alakzatok: pengeelőny közvetlen bónuszt ad az Azonos állapothoz képest
+- egyéniben: a bónusz elmarad, csak az ellenfél "büntetése" marad meg
+
+<br />
+
+---
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
