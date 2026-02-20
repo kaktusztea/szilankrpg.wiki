@@ -58,7 +58,7 @@
 - [STUDY: Varázskeret, Rekesz regeneráció](STUDY.varazskeret.rekesz.regeneracio)
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 - [ADR: mágia sebzése](ADR.magia.sebzese)
-- [STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai.md)
+- [STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai)
 
 ---
 ## Pszí

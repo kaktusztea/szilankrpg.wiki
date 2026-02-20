@@ -98,7 +98,7 @@ holt terület
 ---
 ## Formula meta kategóriák
 
-[STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak.md)
+[STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak)
 
  ⭕ Agóra: ezt tudatosítani, hogy ezeket a meta-kategóriákat "töltjük majd fel", mikor az egyes Tradíciók egyes Formuláit (Varázslatait) kitaláljuk.
 
@@ -109,7 +109,7 @@ Akár oda is lehet írni majd az egyes Formulák adatlapjára, pl. hogy "Típus:
 ---
 ## Arkánumok szabályai, jellemzői
 
-[STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai.md)
+[STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai)
 
  ⭕Még elég kusza ⭕
 
