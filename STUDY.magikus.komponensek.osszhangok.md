@@ -5,6 +5,8 @@ Nagy része megvan az éles anyagban:
 
 <br />
 
+⭕TODO: ezt az oldalt nagyon rendbe kell tenni. Frissíteni, témákat összevonni, összhangba hozni az Éles oldallal ⭕
+
 ---
 ## Fókuszok, Emitterek
 

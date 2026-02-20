@@ -97,33 +97,11 @@ Az [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_var
 ---
 ## Rekesz regeneráció
 
-⭕Éles alá benyomni a lenti félanyagokat. A "Gyors regeneráció" fogalmát bevezetni. Vagy valami jobb nevet találni neki ⭕
+A lényeg megvan, amit lehet, éles alá.
 
-Minden Tradíció adatlapja alá ezt IS
+[STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio.md)
 
-✅ Agóra: 1 slot jöjjön vissza óránként. Először a legalacsonyabb. Ez minden Tradícióra igaz. De lehet, hogy ebben is eltérünk majd??
-
-✅ 🕓 Agóra: Gyors regeneráció Tradíciónként eltér.
-- Magasmágiánál Meditáció: 1 óra alatt visszajön mind.
-- Vulgármágus boszorkány/boszorkánymester: Hatalom itala / Kímélő Hatalom itala (pia)
-- Bárdmágia:
-  - előad egy számot **hangosan**
-- ???
-  - szerencsedobás - valamire
-- Ordani tűzmágia
-  - ???
-- Illuzionista
-  - x
-- Természeti mágia
-  - békés természeti közegben üldögélni, ahol a mágiagócok erősek
-- Sámánmágia
-  - vudu amulett
-- Drágakőmágia
-  - kivonsz egy
-
-
-Szexuálmágia Metódus alá tartozó módszer
-- Nemi aktussal visszanyerni Slotokat
+Egyes Tradíciók egyedi módszereit később kidolgozni.
 
 <br />
 

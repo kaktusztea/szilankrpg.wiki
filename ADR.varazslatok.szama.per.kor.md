@@ -44,7 +44,7 @@ Rekesz igény
 
 Ugyan egy körben csak egyszer varázsolhatsz, de dönthetsz úgy, hogy **az adott konkrét varázslatnak** több célpontja legyen. Ekkor varázslatodban használt Arkánumok komplexitása (Célszáma) fixen `+3 / célpont` értékkel nő.
 
-Fontos, hogy minden újabb célpont elhasznál egy rekeszt Mágiakeretedből, ezért sokszor érdemes az "ingyenes", alacsonyabb Erősségű keretből varázsolni.
+Fontos, hogy minden újabb célpont elhasznál egy rekeszt Varázskeretedből, ezért sokszor érdemes az "ingyenes", alacsonyabb Erősségű keretből varázsolni.
 
 A számolás szempontjából mindegy, hogy Szellemkézzel kinyúlt Aurával, vagy kinyúlás nélkül varázsolsz. Zónában kiterjesztett Aura esetén nyilván nincs értelme a formulának, mivel akkor az `1 db` mindenkire hat a zónán belül.
 

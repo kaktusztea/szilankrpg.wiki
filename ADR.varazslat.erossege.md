@@ -31,9 +31,9 @@ Választás után: `MODELL-A` Fentről csökkenő Erősség pool 1. ✅
 Max varázslat Erősség == Mágia Tradíció képzettség
 ```
 
-### Mágiakeret, rekeszek
+### Varázskeret, rekeszek
 
-Karaktered egy Mágiakeretet kap, amely meghatározza, hogy az adott **jelenetben** (egy teljes harc) hány darab, mekkora erősségű (`E`) varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső `3 db` rekesz ekkor "töltődik vissza".
+Karaktered egy Varázskeretet kap, amely meghatározza, hogy az adott **jelenetben** (egy teljes harc) hány darab, mekkora erősségű (`E`) varázslatot lőhetsz el. A jelenet a zavartalan nyugalmi pillanatig tart (mikor a `VÉ` csökkenések hatása is elmúlik). A felső `3 db` rekesz ekkor "töltődik vissza".
 
 ```
 Max E:   1 db
@@ -54,6 +54,16 @@ Példa: Vulgármágia Tradíció: `7.szint`
 🔆 Magasabb `E` varázslat rekeszt is felhasználhatsz alacsonyabb **E** céljára - ha valamiért ezt akarnád. Például ha már elhasználtad `6E` varázslatodat, akkor még meglevő `7E` slotodat felhasználhatod `6E` formájában is.
 
 🔆 Erősségre hathatnak az Összhangok
+
+## Varázslat szükséges Erőssége
+
+```
+- vagy az adott varázslat leírásában szerepel
+- vagy te számolod ki / mondod meg mekkorát
+  akarsz (ha skálázható mint pl. egy tűznyíl)
+- vagy a KM mond egy 1-15 közötti értéket
+  a leírt kívánt hatás alapján, amit leírsz neki
+```
 
 <br />
 

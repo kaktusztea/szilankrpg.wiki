@@ -19,6 +19,8 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ---
 ## ⚜️✅ `MODELL-A`: Két Pszí-fortély van
 
+A Pszí más rendszerekhez képes sokkal gyengébb és mindössze `2` diszciplínából áll, amelyek fortélyokként tanulható.
+
 ### 🔆 Pszí Telekinézis
 
 Két módon valósulhat meg, különböző erősséggel.
