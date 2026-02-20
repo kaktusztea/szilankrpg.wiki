@@ -9,6 +9,8 @@
 
 Ez megmaradjon? Ez egy régi szabály.
 
+[Itt van Élesben](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md#m%C3%A1giaismeret): "Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudást nyújt."
+
 <br />
 
 ---
@@ -39,44 +41,32 @@ Nem mechanika jellegű, hangulati jelleg meghatározása.
 
 Ha ezekben megállapodtunk, akkor lehet a mechanika "Tradíciók egyedivé tétele, differenciálása" szekciót kitalálni.
 
-Kapcsolódik: [STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio) (Tradíciónként eltérhet)
-
 <br />
 
 ---
 ## Tradíciók egyedivé tétele, differenciálása
 
-❗Agóra: később erre visszatérni, miután a Tradíciók jellegét kitaláltuk.
+❗🕓 Agóra: később erre visszatérni, miután a Tradíciók jellegét kitaláltuk.
 
-### Max E és Slot szám alapon
+→ [STUDY: Varázskeret, Rekesz Regeneráció](STUDY.varazskeret.rekesz.regeneracio) ⭕Tradíciónként eltérő⭕
 
-⚡ Példa-1
+<br />
 
-```
-Max E: Tradíció szint-2
-Slots: E, E-1, At-will
-```
+---
+## [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 
-⚡ Példa-2
+✅🕓 Agóra: Hangolni a táblázatot. Ha a Formuláknál tartunk.
 
-```
-Max E: Tradició szint+1
-Slots: E ... E-3, At-Will
-```
+<br />
 
-⚡ Példa-3
+---
+## Varázslat komplexitása
 
-```
-Max E: Tradíció+2
-Slots:
-Max E: 1 db
-1 E: 1 db
-```
+→ [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
 
-### Egyedi Tradíció színező ötletek
+⭕TODO: átbeszélni, hogy legyen. Lásd a modelleket az ADR oldalon.
 
-- Lehet Tradíció, ahol egy slot ellövése FP-t okoz.
-- eltér a rekesz visszatérés sebessége
+🟢Bálint: nekem egyik modell se az igazi.
 
 <br />
 
@@ -86,13 +76,6 @@ Max E: 1 db
 Asztrál, Mentál, Átváltoztatós, Teleportálós.
 
 Ötlet: ne azonnal hassanak, hanem fokozatosan, lassan "kússzanak be". Pl. az új szerelem órák alatt jön be, fokozatosan. A gyorsabb hatás nagyobb E/Komplexitás (?)
-
-<br />
-
----
-## [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
-
-✅🕓 Agóra: Hangolni a táblázatot. Ha a Formuláknál tartunk.
 
 <br />
 
@@ -113,11 +96,22 @@ holt terület
 <br />
 
 ---
-## Arkánum képzettségpróba
+## Formula meta kategóriák
 
-Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
+[STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak.md)
 
-Vagy az adott varázslat hangulatához mondja meg a KM, hogy mit használjon?
+ ⭕ Agóra: ezt tudatosítani, hogy ezeket a meta-kategóriákat "töltjük majd fel", mikor az egyes Tradíciók egyes Formuláit (Varázslatait) kitaláljuk.
+
+Akár oda is lehet írni majd az egyes Formulák adatlapjára, pl. hogy "Típus: Hangolás"
+
+<br />
+
+---
+## Arkánumok szabályai, jellemzői
+
+[STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai.md)
+
+ ⭕Még elég kusza ⭕
 
 <br />
 
@@ -147,7 +141,7 @@ Közösen átnézni, kidolgozni.
 <br />
 
 ---
-## Mágia metódus: Formázás
+## Mágia metódus: Formázás (Elemi mágia)
 
 Ezt esetleg szét lehetne bontani (tűz/víz/szél/föld)?
 

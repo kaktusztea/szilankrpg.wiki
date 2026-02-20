@@ -5,34 +5,9 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
-## Erősség és rekeszek fejezet
-
-Különszedni őket két oldalra.
-
-<br />
-
----
-## Varázslás egyértelműsités
-
-Ha elhasználtál minden mágia rekeszt, attól még Szabad varázslatokat ellőhetsz továbbra is.
-
-<br />
-
-## Túl sok Szabad varázslat használata
-
-Legyen fárasztóbb.
-
-✅ Agóra
-- Ha sokat lődözöl Szabad varázslatokat, akkor `FP`-t / `FP`-ket  kapsz. KM dönti el, hogy mikor, nincs rá, nem kell rá konkrét szabály.
-- Opcionálisan Edzettség Tulajdonságpróba. Rontás esetén FP.
-
-<br />
-
----
 ## Mentálfonál fortély
 
 Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kell, hogy működjön.
-
 
 - 1 fokú fortély (6 KP) / másik személy
 - ha mindkét fél felveszi **egymásra**, akkor működik
@@ -59,15 +34,6 @@ Megírni a hiányzó részeket.
 <br />
 
 ---
-## Amulettek és szerepük Mágiaellenállásban
-
-- [Kidolgozni: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek)
-- [Behivatkozni: Mágiaellenállás oldalán](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye)
-- [STUDY: Amulettek](STUDY.varazstargyak) legvégén
-
-<br />
-
----
 ## Mágikus komponensek, összhangok
 
 [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalakon levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni.
@@ -81,7 +47,14 @@ Egyesíteni, a STUDY sok kérdését feldolgozni, frissíteni, aktualizálni
 
 🟣 Freevo ötleteit is beolvasztani a [STUDY](STUDY.magikus.komponensek.osszhangok) oldal alá:
 
-Egy adott Tradíció
+<br />
+
+---
+## Amulettek és szerepük Mágiaellenállásban
+
+- [Kidolgozni: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek)
+- [Behivatkozni: Mágiaellenállás oldalán](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye)
+- [STUDY: Amulettek](STUDY.varazstargyak) legvégén
 
 <br />
 
@@ -95,20 +68,13 @@ Az [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_var
 <br />
 
 ---
-## Rekesz regeneráció
+## Rekesz regeneráció Tradíciónként
 
-A lényeg megvan, amit lehet, éles alá.
+Agóra alatt. Amint megvan, amit lehet, éles alá.
 
 [STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio)
 
 Egyes Tradíciók egyedi módszereit később kidolgozni.
-
-<br />
-
----
-## At-Will neve
-
-✅ Agóra: Szabad varázslat
 
 <br />
 
@@ -130,7 +96,6 @@ Ha nem sikerül egyedül, akkor Agóra Mágia oldal alá betenni.
 Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
 
 Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
-
 
 ✅🕓 Agóra: Ez legyen Mesterbónusz az adott Arkánumra (pl. Asztrálmágia).
 

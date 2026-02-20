@@ -11,6 +11,13 @@ A szituációi magánál a képzettségnél vannak leírva. Ne tegyük át inká
 <br />
 
 ---
+## Célszám és Nehézség
+
+A két fogalom egyértelműsítése és fix használata.
+
+<br />
+
+---
 ## Pengeelőny inkonzisztencia
 
 Nem biztos hogy ez baj.

@@ -5,6 +5,15 @@
 <br />
 
 ---
+## Vannak még fortély követelmények ([harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md))
+
+Ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni. Mi legyen?
+
+Pl:
+- Léglovas harc
+
+
+---
 ## Manőver-blokkoló Taktika
 
 Legyen olyan Védő Taktikához hasonló taktika, ami a Manőverek bevetését nehezíti?

@@ -24,6 +24,39 @@ Alapesetben `1 db` Rekesz töltődik vissza óránként. Ehhez a varázstudónak
 - Aktív Rekesz regeneráció
 - ...
 
+### Modell ötletek: Max E és Slot szám alapon
+
+#### ⚡ Példa-1
+
+```
+Max E: Tradíció szint-2
+Slots: E, E-1, At-will
+```
+
+#### ⚡ Példa-2
+
+```
+Max E: Tradició szint+1
+Slots: E ... E-3, At-Will
+```
+
+#### ⚡ Példa-3
+
+```
+Max E: Tradíció+2
+Slots:
+Max E: 1 db
+1 E: 1 db
+```
+
+### Egyedi Tradíció színező ötletek
+
+- Lehet Tradíció, ahol egy slot ellövése FP-t okoz.
+- eltér a rekesz visszatérés sebessége
+
+
+---
+## Tradíció egyedi regenerációja
 
 ⭕Minden Tradíció adatlapja alá ezt a módszert IS beírni
 
@@ -69,4 +102,3 @@ vudu amulettből kinyert energia
 ### Drágakőmágia
 
 Drágakőben tárolt energiát kivonsz belőle. X alkalom után a kő tönkremegy.
-

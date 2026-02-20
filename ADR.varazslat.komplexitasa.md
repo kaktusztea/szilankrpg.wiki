@@ -3,7 +3,7 @@
 
 ## ⚜️ MODELL-A: Formulák Komplexitása: `1-15` mindig
 
-Mennyire bonyolult, összetett a mágikus változtatás.
+Mennyire bonyolult, összetett a mágikus változtatás.\
 A KM határozza meg, mint a Képzettségpróba Nehézséget.
 
 Egy Arkánumban van X db Formula. Mindegyiket lehet `1-15.szinten` használni.
@@ -38,9 +38,18 @@ Komplexitás (Célszám)
 - Tűzgolyó megalkotása: alacsony Komplexitás
 - Vakondnak szemet alkotni: nagyon magas Komplexitás
 
+
+### Próbadobás: Arkánum képzettségpróba
+
+Lehet h nem egy db Tulajdonsággal kéne dobni?? Vagy egyáltalán elhagyni a Tulajdonságot?
+
+Vagy az adott varázslat hangulatához mondja meg a KM, hogy mit használjon? Túl gyakran lesz az **Érzékenység**, nem?
+
+
 ### Komplexitás képzettségpróba rontásánál
 
 Széthullik a mágia. Minél nagyobb rontás, annál nagyobb a baj.
+
 
 ### Módosítók Komplexitás `k10` képzettségdobásra
 
@@ -63,11 +72,9 @@ Metódus fortély foka
 +1: 3.fok
 
 -1: minden további Arkánum (db)
-    (Magasmágia esetén minél több az
-     arkánum db, annál veszélyesebb -
-     intelligens démonná válhat)
 ```
 
+Magasmágia esetén minél több az **Arkánum db**, annál veszélyesebb - intelligens démonná válhat a varázslat, főleg ha Mentálmágia is szerepel benne.
 
 ---
 ## ⚡Példa-1: "Vízes tűzgolyó"
