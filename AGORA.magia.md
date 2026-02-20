@@ -39,7 +39,7 @@ Nem mechanika jellegű, hangulati jelleg meghatározása.
 
 Ha ezekben megállapodtunk, akkor lehet a mechanika "Tradíciók egyedivé tétele, differenciálása" szekciót kitalálni.
 
-Kapcsolódik: [STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio.md) (Tradíciónként eltérhet)
+Kapcsolódik: [STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio) (Tradíciónként eltérhet)
 
 <br />
 

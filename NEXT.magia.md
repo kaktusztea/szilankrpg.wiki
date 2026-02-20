@@ -99,7 +99,7 @@ Az [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_var
 
 A lényeg megvan, amit lehet, éles alá.
 
-[STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio.md)
+[STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio)
 
 Egyes Tradíciók egyedi módszereit később kidolgozni.
 
@@ -120,7 +120,7 @@ Ha nem sikerül egyedül, akkor Agóra Mágia oldal alá betenni.
 
 → [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
 
-→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_05_varazslat_komplexitasa.md)
+→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md)
 
 <br />
 
@@ -496,7 +496,7 @@ Ha nem sikerül egyedül, akkor Agóra Mágia oldal alá betenni.
 
 → [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
 
-→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_05_varazslat_komplexitasa.md)
+→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md)
 
 <br />
 
