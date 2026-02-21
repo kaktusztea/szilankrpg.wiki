@@ -39,6 +39,7 @@ Ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni. Mi legyen?
 Pl:
 - Léglovas harc
 
+<br />
 
 ---
 ## Manőver-blokkoló Taktika
