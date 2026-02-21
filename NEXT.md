@@ -30,6 +30,13 @@ A szituációi magánál a képzettségnél vannak leírva. Ne tegyük át inká
 <br />
 
 ---
+## Fogalmak egységesítése
+
+"Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni.
+
+<br />
+
+---
 ## Célszám és Nehézség
 
 A két fogalom egyértelműsítése és fix használata.

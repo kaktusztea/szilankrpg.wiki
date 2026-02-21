@@ -4,14 +4,6 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 
 <br />
 
----
-## Fogalmak egységesítése
-
-"Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni.
-
-<br />
-
----
 ## Mentálfonál fortély
 
 Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kell, hogy működjön.
@@ -31,12 +23,7 @@ TODO: még kidolgozni jobban.
 
 Külön vezethető cella neki, mert tud csökkenni!
 
-<br />
-
----
-## [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
-
-Megírni a hiányzó részeket.
+A sima Aura cella neve pedig legyen "Max Aura".
 
 <br />
 
@@ -66,53 +53,18 @@ Egyesíteni, a STUDY sok kérdését feldolgozni, frissíteni, aktualizálni
 <br />
 
 ---
+## [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
+
+Megírni a hiányzó részeket.
+
+<br />
+
+---
 ## "Varázslás menete"
 
 Kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások vannak. Be kell hivatkozni alatta az Aurapárbajt.
 
 Az [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_varazslas_menete.md) elég katyvasz. Kitalálni, mi legyen ott.
-
-<br />
-
----
-## Rekesz regeneráció Tradíciónként
-
-Agóra alatt. Amint megvan, amit lehet, éles alá.
-
-[STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio)
-
-Egyes Tradíciók egyedi módszereit később kidolgozni.
-
-<br />
-
----
-## Varázslat komplexitása
-
-Véglegesíteni az ADR alatti anyagot és migrálni az Éles oldal alá.\
-Ha nem sikerül egyedül, akkor Agóra Mágia oldal alá betenni.
-
-→ [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
-
-→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md)
-
-<br />
-
----
-## [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
-
-Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
-
-Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
-
-✅🕓 Agóra: Ez legyen Mesterbónusz az adott Arkánumra (pl. Asztrálmágia).
-
-```
-Asztrál ME bónusz
-
-9:  ⭕+3 ME
-12: ⭕+6 ME
-15: ⭕+9 ME
-```
 
 <br />
 
@@ -175,7 +127,49 @@ A mágiatudó csalódottan horkant fel, mágiája csődöt mondott.
 <br />
 
 ---
-## Varázslat Erősség túlvállalásos kimerülés modell
+## 🕓 Rekesz regeneráció Tradíciónként
+
+Agóra alatt. Amint megvan, amit lehet, éles alá.
+
+[STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio)
+
+Egyes Tradíciók egyedi módszereit később kidolgozni.
+
+<br />
+
+---
+## 🕓 Varázslat komplexitása
+
+Véglegesíteni az ADR alatti anyagot és migrálni az Éles oldal alá.\
+Ha nem sikerül egyedül, akkor Agóra Mágia oldal alá betenni.
+
+→ [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
+
+→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md)
+
+<br />
+
+---
+## 🕓 [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
+
+Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
+
+Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
+
+✅🕓 Agóra: Ez legyen Mesterbónusz az adott Arkánumra (pl. Asztrálmágia).
+
+```
+Asztrál ME bónusz
+
+9:  ⭕+3 ME
+12: ⭕+6 ME
+15: ⭕+9 ME
+```
+
+<br />
+
+---
+## 🕓 Varázslat Erősség túlvállalásos kimerülés modell
 
 → [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
 
@@ -188,7 +182,7 @@ A mágiatudó csalódottan horkant fel, mágiája csődöt mondott.
 <br />
 
 ---
-## Fizikai ellenállás átalakítással szemben
+## 🕓 Fizikai ellenállás átalakítással szemben
 
 Az Asztrál/Mentálnál a fizikai átalakítás durvább hatású, ezért ha a mágiatudó közvetlenül a célpont testét szeretné átalakítani, akkor nagyobb fába vágta a fejszéjét, mint akár egy sima asztrális befolyásolással. Az ilyen mágia ellen a (fizikai) Mágiaellenáláshoz bónusz járul:
 
