@@ -64,6 +64,10 @@ Még ne, várjuk meg a Slan és Fejvadász Tradíciók sorsát.
 
 Ellenpróbássá alakítani.
 
+A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
+
+Van olyan próba egyáltalán, amikor nem ellenpróbás a szitu?
+
 <br />
 
 ---
