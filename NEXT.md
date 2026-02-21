@@ -21,14 +21,6 @@ Zúzó/Szúró??
 <br />
 
 ---
-## Lopás képzettség
-
-
-A szituációi magánál a képzettségnél vannak leírva. Ne tegyük át inkább a Szituációk közé?
-
-<br />
-
----
 ## Fogalmak egységesítése
 
 "Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni.
@@ -67,6 +59,12 @@ Tradíciókat (5. fejezet) a Mágia alá áttenni?
 
 Még ne, várjuk meg a Slan és Fejvadász Tradíciók sorsát.
 
+---
+## [Lopás/kirablás szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md)
+
+Ellenpróbássá alakítani.
+
+<br />
 
 ---
 ## json data
