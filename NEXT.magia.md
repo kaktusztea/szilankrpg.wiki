@@ -5,6 +5,13 @@ Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
 <br />
 
 ---
+## Fogalmak egységesítése
+
+"Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni.
+
+<br />
+
+---
 ## Mentálfonál fortély
 
 Létrehozni. Konkrét személyhez kell egyenként felvenni. Mindkét félnek kell, hogy működjön.

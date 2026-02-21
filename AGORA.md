@@ -5,6 +5,33 @@
 <br />
 
 ---
+## Bálint: `k20` adjon `2` VÉ csökkentést
+
+Mégis meghagynám a `k20T` dobásnál a `20`-as dobás kiemelt `2` értékét.
+
+Igen, így Pengeelőnyben lehetséges a `-4 VÉ` csökkentés, ami nagyobb, mint a találatkor bekapott `-3 VÉ`, de szerintem ez nem baj.
+
+Ez lehet egy olyan mozdulat, amitől pl. az ellenfél megcsúszik, vagy különösen nehezen tud hárítani. És kicsit színesítene is.
+
+
+```
+Pengehátrány:  1 + k20T (1,2,3)
+Alappenge:     1 + k20T (1,2,3)
+Pengeelőny:    2 + k20T (2,3,4)
+```
+
+De a legfelső értékek ugye csak `k20` dobásnál vannak.
+
+<br />
+
+---
+## Karakteralkotóban Pajzs VÉ adódjon hozzá a VÉ értékekhez?
+
+Azért kérdezem, mert csak akkor van értelme, ha a játékos tudja manipulálni a karakterlapot, mert ha pl. nem veszi fel a pajzsot, vagy leteszi, akkor nem valós értéket mutat a táblázat.
+
+<br />
+
+---
 ## Vannak még fortély követelmények ([harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md))
 
 Ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni. Mi legyen?
@@ -41,11 +68,11 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ---
 ## Faj képességek modellezése
 
-### → [Faj képességek ADR dokumentum](ADR.faj.kepessegek.modellezese)
+### → [ADR: Faj képességek ADR dokumentum](ADR.faj.kepessegek.modellezese)
 
-### → [Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
+### → [Éles: Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
 
-### → [Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F) főfejezet
+### → [Éles: Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F) főfejezet
 
 <br />
 

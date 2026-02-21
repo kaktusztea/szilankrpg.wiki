@@ -3,6 +3,52 @@
 <br />
 
 ---
+## Csekkolni: Karakteralkotóban
+
+A Sebesülés TÉ büntit is beszámít a fegyver harcérték táblázatban?
+
+<br />
+
+---
+## Szilánk
+
+`A.` 1 Szilánkért harc közben visszakaphatsz 3 ÉP-t
+
+`B.` Legyen `1 db` Csapat Szilánk
+
+A csapat határozza meg a kaland elején, hogy egyszerű, vagy teljes egyetértéssel legyen felhasználva.
+
+<br />
+
+---
+## Fegyverrántás
+
+Ha nem sikerül, akkor miután leadtak rá `1` támadást, utána `1` akcióért előhúzhatja a fegyverét.
+
+<br />
+
+---
+## Elpusztíthatatlan
+
+Egyértelműsíteni, hogy nem levonok magamtól, hanem sebesüléskor történik csak.
+
+<br />
+
+---
+## Kopja
+
+Alapértékei álló helyzetben érvényesülnek. Ehhez még jön a Lovas Roham `+10 SP` bónusza.
+
+Megjegyzésbe: ez a harci kopja, NEM a lovagi tornás, puhafás, könnyen törő!
+
+Új fegyver: Tornakopja (puhafás, könnyen törő)
+- SP: 0
+- Átütés: 0
+- Zúzó/Szúró??
+
+<br />
+
+---
 ## Lopás képzettség
 
 

@@ -28,6 +28,16 @@ Ha igen, mennyit, hogy számoljuk ki?
 <br />
 
 ---
+## Szférák
+
+- Gondoljuk újra a csoportokat
+- Antyss Szférák közé
+  - Melyik fajé legyen
+- Élet, Lélek, Természet ???
+
+<br />
+
+---
 ## [Mágiaelmélet](STUDY.magiaelmelet)
 
 Először ezt kéne véglegesíteni. Minden erre épül.

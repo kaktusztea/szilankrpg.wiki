@@ -130,6 +130,35 @@ Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://gith
 Továbbá a félelf megszűnik önálló fajnak lenni, a dzsadokkal együtt immár a "kevert fajúak" közé tartozik.
 
 ---
+## Dzsenn faj misztérium: Pszionika
+
+🟡Márk ötletei:
+
+- Pszionika: önálló tradíció
+- Xavier professzor típusú
+- Jó, mert kivesszük a többiből.
+
+Formulák
+- Képzettségmanipuláció / Képzettségszipoly
+  - Ideglenesen át tud adni képzettségeket
+  - Skálázni kell.
+  - Harci képzettségeket is lehessen?
+- Elmepalota
+- Delúzió (mentális őrület, látomások)
+- Gondolatbeültetések
+- Inception
+
+
+
+---
+## Amund faj misztérium: Fájdalom, negatív érzések
+
+Pozitív érzelmekkel nem foglalkoznak.
+
+- Kín-elementálok idézése
+
+
+---
 ## Függőségek, TODO
 
 [KF: Különleges fegyver szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_05_kulonleges_fegyver_szabaly.md) hivatkozik faj Tradíciókra.
