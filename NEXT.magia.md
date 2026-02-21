@@ -1,6 +1,6 @@
 # Következő lépések a mágia fejlesztésben
 
-Mi a mágiarendszer fejlesztésének menete, mik a következő lépések.
+Feldolgozandó mágia témájú anyagok.
 
 <br />
 
