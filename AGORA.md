@@ -36,8 +36,7 @@ Azért kérdezem, mert csak akkor van értelme, ha a játékos tudja manipuláln
 
 Ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni. Mi legyen?
 
-Pl:
-- Léglovas harc
+Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
 
 <br />
 
