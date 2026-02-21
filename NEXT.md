@@ -2,7 +2,6 @@
 
 <br />
 
----
 ## Kopja
 
 Alapértékei álló helyzetben érvényesülnek. Ehhez még jön a Lovas Roham `+10 SP` bónusza.
