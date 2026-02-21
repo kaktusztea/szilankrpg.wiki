@@ -1,30 +1,19 @@
 # Misztikus fortélyok
 
-### Varázslás Metódusok
+<br />
 
-Ezek is fortélyok → [ADR: Varázslás Metódusok](STUDY.magia.metodusok)
+## [Varázslás Metódusok](STUDY.magia.metodusok)
 
-⭕ A Tradíciókhoz rendeljük őket, vagy Arkánumokhoz?
+Ezek 3 fokú fortélyok.
+
+<br />
 
 ---
-## Általános mágia fortélyok
-
-- [Antissjárás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/antissjaras.md)
-  - képzettség v fortély?
-- [Belső síkok lényeinek ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/belso_sikok_lenyeinek_ismerete.md) 🔁
-- [Külső síkok lényeinek ismerete](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/kulso_sikok_lenyeinek_ismerete.md) 🔁
-- [Gyors varázsló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/gyors_varazslo.md)
-- [Mágiatáv növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magiatav_noveles.md)
-- [Mágikus lövedék gyorsítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/magikus_lovedek_gyorsitasa.md)
-- [Mozgó cél mestere mágiához](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/mozgo_cel_mestere_magiahoz.md)
-- [Pszí Telekinézis](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/pszi_telekinezis.md)
-- [Pszí Telepátia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/pszi_telepatia.md)
-
-### TODO: kidolgozni még
+## Fortély ötletek, kezdemények
 
 - Varázslás komponens elhagyása
   - többször felvehető
-  - mozdulatok; beszéd; fizikai kellék
+  - Komponensek: 1. mozdulatok; 2. beszéd; 3. fizikai kellék
 - "Vakon" varázslás
 
 <br />
@@ -32,6 +21,7 @@ Ezek is fortélyok → [ADR: Varázslás Metódusok](STUDY.magia.metodusok)
 ---
 ## Fortély: 1:1 konkrét varázslathoz / formulához
 
-Azt az konkrét varázslatot gyorsabban tudod létrehozni (`+KÉ`).
+- Ha túl táp, akkor kell hozzá egy fortély is?
+- Azt az konkrét varázslatot gyorsabban tudod létrehozni: `+KÉ`??
 
 ---

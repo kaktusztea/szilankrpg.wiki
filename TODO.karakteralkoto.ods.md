@@ -3,6 +3,7 @@
 ## Csinálható
 
 - A Sebesülés TÉ büntit számítsa be a fegyver harcérték táblázatban
+- Unicode karakteres fortélyok vlookup-ban nem muxik (pl. Ősi kultúrák ismerete)
 - Aurahangolás képzettség átdolgozva. [Lásd itt](ADR.aura.szamitasa.magiaellenallas)
     - Csak kis mértékű **bónuszt** ad az Aura értékére.
     - Karakteralkotót hozzáigazítani
