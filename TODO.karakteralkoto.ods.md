@@ -2,6 +2,7 @@
 
 ## Csinálható
 
+- A Sebesülés TÉ büntit számítsa be a fegyver harcérték táblázatban
 - Aurahangolás képzettség átdolgozva. [Lásd itt](ADR.aura.szamitasa.magiaellenallas)
     - Csak kis mértékű **bónuszt** ad az Aura értékére.
     - Karakteralkotót hozzáigazítani
