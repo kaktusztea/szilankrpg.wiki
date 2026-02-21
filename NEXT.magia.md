@@ -212,6 +212,22 @@ A mágiatudó csalódottan horkant fel, mágiája csődöt mondott.
 <br />
 
 ---
+## [RAW mágia ötletek](RAW.magia)
+
+Feldolgozni, szétszórni STUDY, ADR, Arkánumok alá kimozgatni.
+
+- Szférának, Arkánumok
+- Mágiaelmélet
+- Mágia alapszabályai
+- Aura
+- Mágia fortélyok
+- Mágia Tradíciók dolgai, Tradíciók varázslatai
+- Arkánumokhoz ötletek
+- Általános mágia ötletek
+
+<br />
+
+---
 ## 🕓 Rekesz regeneráció Tradíciónként
 
 Agóra alatt. Amint megvan, amit lehet, éles alá.
@@ -252,7 +268,6 @@ Asztrál ME bónusz
 ```
 
 <br />
-
 
 ---
 ## 🕓 Fizikai ellenállás átalakítással szemben
@@ -299,23 +314,6 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 
 <br />
 
-
----
-## [RAW mágia ötletek](RAW.magia)
-
-Feldolgozni, szétszórni STUDY, ADR, Arkánumok alá kimozgatni.
-
-- Szférának, Arkánumok
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai, Tradíciók varázslatai
-- Arkánumokhoz ötletek
-- Általános mágia ötletek
-
-<br />
-
 ---
 ## Időmágia, Térmágia
 
@@ -324,14 +322,7 @@ Codex Grimoire-ból venni Formulákat.
 <br />
 
 ---
-## Aktualizálni
-
-Ezt a backlogot innen lefelé.
-
-<br />
-
----
-## Varázslat Erősség túlvállalásos kimerülés modell
+## 🕓 Varázslat Erősség túlvállalásos kimerülés modell
 
 → [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
 
@@ -344,60 +335,9 @@ Ezt a backlogot innen lefelé.
 <br />
 
 ---
-## [RAW mágia ötletek](RAW.magia)
-
-Feldolgozni, szétszórni STUDY, ADR, Arkánumok alá kimozgatni.
-
-- Szférának, Arkánumok
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai, Tradíciók varázslatai
-- Arkánumokhoz ötletek
-- Általános mágia ötletek
-
-<br />
-
----
-## Időmágia, Térmágia
-
-Codex Grimoire-ból venni Formulákat.
-
-<br />
-
----
 ## Aktualizálni
 
-Ezt a backlogot.
-
-<br />
-
----
-## Pszí
-
-A Pszít leszűkítettük 2 formulára: Telepátia, Telekinézis
-
-
-[Codex diszciplínák](STUDY.pszi.diszciplinak#️-codex-diszciplínái) jelentéseit beírni a táblázatba.
-
-Rendezni a diszciplínákat.
-
-Bálint:
-
-Legyenek képzettségek és kész.
-Nem is kell függeniük Aurahangolástől.
-
-Frissíteni ezeket:
-- [STUDY.pszi.diszciplinak](STUDY.pszi.diszciplinak)
-
-
-<br />
-
----
-## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
-
-Kidolgozni őket, kapcsolatukat az arkánumokkal
+Ezt a backlogot innen lefelé. Amit kell, azt kérdéssé formázni és Agóra alá áttenni.
 
 <br />
 
@@ -423,20 +363,6 @@ Leírni bennük, hogy ezek mást-mást jelentenek az egyes Tradíciók esetén, 
 Leírni, hogy mindegyik tradíció-specifikus formulánál ott vannak az arkánum követelmények. Pl. "Természeti, Asztrál"
 
 <br />
-
----
-## Mágia formulák nehézség szintjei
-
-Biztos tudás helyett próba az egyes mágia-formula szint feature-ökre:
-
-Felskálázás próbára:
-
-```
-Próba = Biztos tudás szint +3
-
-+2 Tulajdonság (elvi átlag mágiatudónál)
-+1 (legkisebb dobás k10-en))
-```
 
 ---
 ## Mágia mellékhatások, kiszámíthatatlansági tényezők

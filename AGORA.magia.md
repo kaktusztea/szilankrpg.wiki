@@ -126,6 +126,13 @@ Akár oda is lehet írni majd az egyes Formulák adatlapjára, pl. hogy "Típus:
 <br />
 
 ---
+## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
+
+Kidolgozni őket, kapcsolatukat az arkánumokkal
+
+<br />
+
+---
 ## [Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 
 Közösen átnézni, kidolgozni.
@@ -143,6 +150,11 @@ Közösen átnézni, kidolgozni.
 
 ---
 ## [Pszí diszciplínák](STUDY.pszi.diszciplinak) maradékával mi legyen? ⭕VITA
+
+A Pszít leszűkítettük 2 formulára: Telepátia, Telekinézis
+
+- [Codex diszciplínák](STUDY.pszi.diszciplinak#️-codex-diszciplínái) jelentéseit beírni a táblázatba.
+- Rendezni, frissíteni a diszciplínákat: [STUDY.pszi.diszciplinak](STUDY.pszi.diszciplinak)
 
 `A.` Slan alá nyomjuk be, amit lehet / kell?
 
