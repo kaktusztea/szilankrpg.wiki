@@ -2,12 +2,6 @@
 
 <br />
 
-## Elpusztíthatatlan
-
-Egyértelműsíteni, hogy nem levonok magamtól, hanem sebesüléskor történik csak.
-
-<br />
-
 ---
 ## Kopja
 
