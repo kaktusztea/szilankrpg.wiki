@@ -82,7 +82,6 @@ Lásd: [Papi mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/maste
 - Életérzékelés: ⭕TODO⭕
 - Jellemérzékelés: ez is csak Emberismeretet növel. Követelmény: 3.szint
 
-
 ---
 ## Spamming, folyamatos varázslás gátja
 
@@ -90,10 +89,8 @@ Lásd: [Papi mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/maste
   - csatában lehet spammelni a Gyógyítást
   - Domvik pap csata után mindenkit meggyógyíthat
 
-
 ---
 ## Általánosságok, TODO
-
 
 - Aura táblázat: ne 3, hanem 2-es bontás legyen
 
