@@ -81,6 +81,11 @@ Mágikus karmák: összevonni a Komponensek/Összhangokkal??
   - lelkiállapot
   - szimpatikus viszont a célponttal
 - környezet
+- Hangulat, összhang
+
+Példa
+- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
+
 
 ### → [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
 
@@ -138,20 +143,6 @@ Kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások 
 
 Az [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_varazslas_menete.md) elég katyvasz. Kitalálni, mi legyen ott.
 
-
----
-## Varázslás folyamata
-
-- rúnák
-- mozdulatok
-- komponensek
-- varázsigék
-- beleélés
-- rítus
-- összpontosítás
-
-
-<br />
 
 ---
 ## ⚡Példa Aurapárbajra
@@ -227,28 +218,6 @@ Feldolgozni, szétszórni STUDY, ADR, Arkánumok alá kimozgatni.
 
 <br />
 
----
-## 🕓 Rekesz regeneráció Tradíciónként
-
-Agóra alatt. Amint megvan, amit lehet, éles alá.
-
-[STUDY.varazskeret.rekesz.regeneracio](STUDY.varazskeret.rekesz.regeneracio)
-
-Egyes Tradíciók egyedi módszereit később kidolgozni.
-
-<br />
-
----
-## 🕓 Varázslat komplexitása
-
-Véglegesíteni az ADR alatti anyagot és migrálni az Éles oldal alá.\
-Ha nem sikerül egyedül, akkor Agóra Mágia oldal alá betenni.
-
-→ [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
-
-→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md)
-
-<br />
 
 ---
 ## 🕓 [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
@@ -262,9 +231,9 @@ Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál m�
 ```
 Asztrál ME bónusz
 
-9:  ⭕+3 ME
-12: ⭕+6 ME
-15: ⭕+9 ME
+ 9.szint: ⭕+3 ME
+12.szint: ⭕+6 ME
+15.szint: ⭕+9 ME
 ```
 
 <br />
@@ -321,25 +290,6 @@ Codex Grimoire-ból venni Formulákat.
 
 <br />
 
----
-## 🕓 Varázslat Erősség túlvállalásos kimerülés modell
-
-→ [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
-
-→ [Éles anyag: Varázslat Erőssége](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_04_varazslat_erossege.md#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3)
-
-✅🕓 Agóra:
-- Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
-- vagy kockadobás
-
-<br />
-
----
-## Aktualizálni
-
-Ezt a backlogot innen lefelé. Amit kell, azt kérdéssé formázni és Agóra alá áttenni.
-
-<br />
 
 ---
 ## [Mágikus célzás](ADR.magikus.celzas)
@@ -364,27 +314,6 @@ Leírni, hogy mindegyik tradíció-specifikus formulánál ott vannak az arkánu
 
 <br />
 
----
-## Mágia mellékhatások, kiszámíthatatlansági tényezők
-
-Hogy jelenjen meg a játékban?
-
-Mi legyen a matematikai modell?
-
-Milyen jellemzők befolyásolják?
-
-Esetleg adott mágiatípusok randomabbak legyenek másoknál?
-
-Arkánum-szintű randomitás?
-
-<br />
-
----
-## Istenek jellemzői
-
-[link](STUDY.istenek.jellemzoi)
-
-<br />
 
 ---
 ## Pap varázslatok feldolgozása
@@ -394,7 +323,7 @@ A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksi
 <br />
 
 ---
-## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md) adaptálása Varázskerethez
+## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md) adaptálása
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
 
@@ -419,7 +348,7 @@ Megcsinálni.
 <br />
 
 ---
-## TODO: Varázslatok
+## Varázslatokhoz anyaggyűjtés
 
 Végigmegyünk az ETK varázslatokon, Grimoire-on, szelektálunk, összevonunk, szintekre szétszórunk.
 
@@ -453,19 +382,7 @@ Formulák
 - Aurapróba
 - Könnyűtől nehézig: sétálni; futni;  felvenni egy tárgyat;  átmenni egy ajtón, sebezni;  lebegni;  suhanni;  átmenni falon;  repülni;  átcsúszni padlón, menyezeten
 - Harc légies ellenféllel: Aura-ellenpróba
-  - `Aura+k10  vs  Légiesség ereje + k10`
-
-<br />
-
----
-## Buff hogyan működjön
-
-Ne direktben harcértékeket tápoljon!
-
-Freevo:
-- "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
-- Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
-- "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
+  - `Aura+k10  vs  Légiesség varázslat Erőssége + k10`
 
 <br />
 
@@ -488,7 +405,6 @@ Ez sehol nincs leírva. Kitalálni.
 ---
 ## Input
 
-- Codex Grimoire elolvasása!!
-- [lfg.hu - Mozaikmágia projekt](https://lfg.hu/forum/topic/8245-mozaikmagia-projekt/)
+Codex Grimoire elolvasása!!
 
 ---

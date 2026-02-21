@@ -13,50 +13,6 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 <br />
 
 ---
-## Mágia hangulat példa #1.
-
-⭕ *Ide írd a mini történeted.* ⭕
-
-<br />
-
----
-## Mágia és varázslás hossz, komponensek és alignments
-
-Grimoire mágia 4 szintje
-- Rítus - Beleélés - Összpontosítás - ??
-- ezekre is hassanak a status alignment-ek!
-- Ha már magas tudású és nem kell rítus, akkor azt már nem lehet zavarni
-
-__
-
-- VAGY: a mellékhatások legyenek erősebbek minél nagyobb a Komplexitás
-- VAGY: mágia Erőssége minél magasabb, annál nagyobb a mellékhatás
-
-__
-
-- Erősség és Komplexitás:
-  - az Erősség csak biztos tudásból mehessen - így megspórolunk egy dobást
-
-
-Hangulat, összhang
-- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
-
-__
-
-Mágia erősség rontja a KÉ-t (mert hosszabb varázsolni az ez erős mágiát)
-
-<br />
-
----
-## Manahasználat hatása
-
-- Valamelyik Tradíció legyen mana-junkie. Minél gyakrabban használja, annál nehezebben kontrollálja.
-- Manafertőzés (ugyanez, más mechanika)
-- "Channeling" képzettség vagy fortély: minél magasabb, annál tisztábban tudja átengedni magán a manát. Annál kevésbé rombolja a fizikai testét a mana.
-
-<br />
-
----
 ## Elemi mágia - Kitörés
 
 Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
@@ -92,22 +48,12 @@ Mágiacsapdák
 ## Varázsló vs Harcos harci helyzet
 
 - Varázsló reakciója, kezdeményezése (fel tudja-e vonni a pajzsot pl. a dobótőr előtt)
-
 - Harcos hogy kerülhet el egy tűzkitörést? Stb.
 - A távolság felmérése ne menjen automatice
 
 |    -    | 9 m alatt | 9-20m | 21-40m | 40m felett |
 |:-------:|:---------:|:-----:|:------:|:----------:|
 | Tévedés |    1 m    | k4 m  |  k6 m  |    k8 m    |
-
-<br />
-
----
-## Mágia lebomlása, "kopása"
-
-Idővel gyengül a hatása, erőssége. Kidolgozni.
-
-Alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erősségű mozaik számít)?
 
 <br />
 
@@ -133,19 +79,6 @@ Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
 ## Időzítés mozaik
 
 Metamágia, vagy Időmágia legyen?
-
-<br />
-
----
-## Összhangok
-
-Adhatnak boost-ot, kidolgozni őket a'la Codex.
-
-Hasonlóan a Codexhez legyenek itt is összhangok, meg ütközések, de egyszerűbben. Nem kell az ott alkalmazott pentagramma (Grimoire hátlapján levő), kicsit freestyle-osabb legyen, a KM döntse el, mennyi „kedvezmény” jár egy varázslatra egy (vagy több) körülményt (és a JK alakítását is) figyelembe véve. A játékos persze „lobbizhat”, de ne ez (kuncsorgás) vigye el a játék felét.
-
-Meg kell határozni, hogy max mennyi bónuszt/büntetést adhatnak a körülmények.
-
-Szerintem `max +/-50%`
 
 <br />
 
@@ -193,36 +126,6 @@ megcseréli a jobb-balkezességet
 <br />
 
 ---
-## Elemi erő
-
-Az ütések gyengítsék! Ennek is 3 féle SFÉ-je legyen? Szúrás ellen a leggyengébb. Vágás, zúzás ellen kb. ugyanakkora.
-
-<br />
-
----
-## Mágikus jelek védelmei
-
-Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap mágia ellen?
-
-<br />
-
----
-## Jelmágia visszafogása
-
-- Nagyon spéci anyagokra lehessen csak felírni
-
-- az ilyen tárgyak zavarjanak bele a varázslásba (ha több van belőlük)
-
-<br />
-
----
-## Mágia pool
-
-Egy adott hatás mana igénye nem konstans. Ez egy keret, amiből egy adott tartományon belül fenntartható egy konstans állapot. Pl. enyhe öröm, kártevők távoltartása.
-
-<br />
-
----
 ## Mágia előkészítése és megbízhatóság
 Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 
@@ -233,15 +136,6 @@ Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 ## Varázslás mellékhatások
 
 Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
-
-<br />
-
----
-## Varázslatok "érlelése"
-
-→ Hosszú ideig érlelhet, formálhat egy varázslatot egy mágiatudó. Saját képére formálja, csiszolja, tökéletesíti. Ez kihat a lelkivilágára, viselkedésére is!
-
-Játéktechnikailag még nem tudom, mi értelme lenne, de jól hangzik :)
 
 <br />
 
@@ -315,15 +209,6 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
   - Belső iskola szerűség (fortély). Követelménye: Villámmágia: 9. (vagy 12?) szint
   - legyenek villámrúnák, amik felrajzolhatóak (kézre, testre, tárgyra(?))
 - Villám lövés után ózon szag terjenghet a varázsló körül. Esetleg ha magas szintű, akkor folyamatosan.
-
-<br />
-
----
-## Mágia sebzése
-
-Noro:\
-"Lépjünk túl azon, hogy a sebző mágia gyengesége legfeljebb egy tűzvarit tud valamelyest félreállítani :), és nézzük a játéktechnikát: bár emlékeim szerint nem működött valami jól, d20-ban volt valami szabály a sebző mágia túlütésére (E+d20-al kellett talán a fizikai mentőt túlütni?). Kell egy ilyen szabály, csak a változatosság kedvéért működjön jól. Másik szempont a területre ható mágia. Nem mindegy, hogy ugyanaz az E (és Sp) egy tűznyíllal hat rád, vagy egy falon, kitörésben esetleg faramucibb (de nagy méretű) formázásban. Itt ugyanis a valóságos sebzés többszöröse az előzőnek, azonos E esetén. Erre én azt mondom, hogy vagy többszörözni kell az `FP`-t, vagy erősíteni kell az `FP/ÉP` átváltást (pld kitörésnél minden `4 FP` után `1 ÉP` teljesen jogos. Falon átmászva mondjuk 1/10 az átváltás. a tűznyíl, tűzkard pedig csak túlütéssel sebezhet Ép-t)\
-Ui: és persze a villámok is sebezhetnek Ép-t. szvsz képtelenség lenne bármi mást feltételezni"
 
 <br />
 

@@ -42,3 +42,10 @@ Fénymágia - Mozgó Illúzió
 ```
 
 ---
+## Mágia lebomlása, "kopása"
+
+Idővel gyengül a hatása, erőssége. Kidolgozni.
+
+Alapból annyi kör, amennyi az Erőssége (mozaiknál a legalacsonyabb Erősségű mozaik számít)?
+
+---

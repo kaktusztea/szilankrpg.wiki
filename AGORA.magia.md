@@ -60,6 +60,22 @@ Ha ezekben megállapodtunk, akkor lehet a mechanika "Tradíciók egyedivé téte
 
 → [STUDY: Varázskeret, Rekesz Regeneráció](STUDY.varazskeret.rekesz.regeneracio) ⭕Tradíciónként eltérő⭕
 
+Amint megvan, amit lehet, éles alá.
+Egyes Tradíciók egyedi módszereit később kidolgozni.
+
+<br />
+
+---
+## 🕓 Varázslat Erősség túlvállalásos kimerülés modell
+
+→ [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
+
+→ [Éles anyag: Varázslat Erőssége](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_04_varazslat_erossege.md#m%C3%A1gia-slot-regener%C3%A1ci%C3%B3)
+
+✅🕓 Agóra:
+- Legyen ilyen, majd térjünk vissza a Tradíciók meghatározása ÉS Formulák kidolgozása után/során.
+- vagy kockadobás
+
 <br />
 
 ---
@@ -70,9 +86,11 @@ Ha ezekben megállapodtunk, akkor lehet a mechanika "Tradíciók egyedivé téte
 <br />
 
 ---
-## Varázslat komplexitása
+## 🕓 Varázslat komplexitása
 
 → [ADR: Varázslat Komplexitása](ADR.varazslat.komplexitasa)
+
+→ [Éles: Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md)
 
 ⭕TODO: átbeszélni, hogy legyen. Lásd a modelleket az ADR oldalon.
 
@@ -140,6 +158,21 @@ Közösen átnézni, kidolgozni.
 <br />
 
 ---
+## Varázslás folyamata
+
+Mi kell hozzá, mi mikor hagyható el?
+
+- rúnák
+- mozdulatok
+- komponensek
+- varázsigék
+- beleélés
+- rítus
+- összpontosítás
+
+<br />
+
+---
 ## Mágia sebzése
 
 [ADR: mágia sebzése](ADR.magia.sebzese)
@@ -163,10 +196,57 @@ A Pszít leszűkítettük 2 formulára: Telepátia, Telekinézis
 <br />
 
 ---
+## Mágia mellékhatások, kiszámíthatatlansági tényezők
+
+Hogy jelenjen meg a játékban?
+
+Mi legyen a matematikai modell?
+
+Milyen jellemzők befolyásolják?
+
+Esetleg adott mágiatípusok randomabbak legyenek másoknál?
+
+Arkánum-szintű randomitás?
+
+<br />
+
+---
+## Buff hogyan működjön
+
+Ne direktben harcértékeket tápoljon!
+
+Freevo:
+- "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
+- Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
+- "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
+
+<br />
+
+---
+## Mágikus jelek védelmei
+
+Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap mágia ellen?
+
+<br />
+
+---
+## Jelmágia visszafogása
+
+- Nagyon spéci anyagokra lehessen csak felírni
+- az ilyen tárgyak zavarjanak bele a varázslásba (ha több van belőlük)
+
+<br />
+
+---
+## Istenek jellemzői
+
+[link](STUDY.istenek.jellemzoi)
+
+<br />
+
+---
 ## Mágia metódus: Formázás (Elemi mágia)
 
 Ezt esetleg szét lehetne bontani (tűz/víz/szél/föld)?
 
 Vegyük számba, hogy milyen direktben sebző Arkánumok vannak.
-
----

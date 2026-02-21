@@ -63,6 +63,15 @@ Max E: 1 db
 
 ✅ 🕓 Agóra: Gyors regeneráció Tradíciónként eltér. Kidolgozni az egyedi módszereket. Ezek mind Metamágia (??) Formulák? Különböző Metódussal alkalmazhatóak.
 
+### Random ötletek: Manahasználat hatása
+
+- Valamelyik Tradíció legyen mana-junkie. Minél gyakrabban használja, annál nehezebben kontrollálja.
+- Manafertőzés (ugyanez, más mechanika)
+- "Channeling" képzettség vagy fortély: minél magasabb, annál tisztábban tudja átengedni magán a manát. Annál kevésbé rombolja a fizikai testét a mana.
+
+
+
+---
 ### Magasmágia
 
 Meditáció: 1 óra alatt visszajön mind.

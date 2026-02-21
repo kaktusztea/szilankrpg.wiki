@@ -227,3 +227,8 @@ Példa: Asztrálmágia - 7.szint → 70% pontosság.
 - esetleg: ki lehessen pótolni. Pl. nincs elég mana _____
 
 ---
+## Varázslatok "érlelése"
+
+→ Hosszú ideig érlelhet, formálhat egy varázslatot egy mágiatudó. Saját képére formálja, csiszolja, tökéletesíti. Ez kihat a lelkivilágára, viselkedésére is!
+
+Játéktechnikailag még nem tudom, mi értelme lenne, de jól hangzik :)
