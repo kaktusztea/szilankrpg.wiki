@@ -14,8 +14,10 @@ Tervezett cél
 
 Spciális módosított Karakteralkotó a Harckeret és Támadások számának viszonyára.
 
-- [Karakteralkotó ods - Harckeret tesztelő verzió](https://github.com/kaktusztea/szilankrpg.testing/raw/refs/heads/master/teszt_karakterek/2025-03-12_max_tam_kor/karakteralkoto_v8.8.3beta_harckeret_teszt.ods?raw=true)
-- [Harckeret & Támadás/kör statisztikák](https://github.com/kaktusztea/szilankrpg.testing/raw/refs/heads/master/teszt_karakterek/2025-03-12_max_tam_kor/harckeret_tamadas_per_kor.ods?raw=true) - [Screenshots](https://github.com/kaktusztea/szilankrpg.testing/tree/master/teszt_karakterek/2025-03-12_max_tam_kor) (összes táblázat egyben)
+[Állományok](https://github.com/kaktusztea/szilankrpg.testing/tree/master/teszt_karakterek/2025-03-12_max_tam_kor)
+
+- Karakteralkotó ods - Harckeret tesztelő verzió
+- Harckeret & Támadás/kör statisztikák, screenshots
 
 <br />
 
