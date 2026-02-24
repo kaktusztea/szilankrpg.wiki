@@ -50,6 +50,8 @@ Képzettségeket közösen végigellenőrizni. Következő: [Észlelés](https:/
 ---
 ## Faj képességek modellezése
 
+Random, kapcsolódó kérdés: "**Gyorsabb gyógyulás**" új fortély. Ez faj misztérium alá tartozó felvehető fortély legyen, vagy bárki által?
+
 ### → [ADR: Faj képességek ADR dokumentum](ADR.faj.kepessegek.modellezese)
 
 ### → [Éles: Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
