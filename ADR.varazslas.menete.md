@@ -1,6 +1,30 @@
 # Tervezésnapló: Varázslás menete
 **2025-12-22**
 
+[Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_varazslas_menete.md): elég katyvasz. Kitalálni, mi legyen ott.
+
+Kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások vannak. Be kell hivatkozni alatta az Aurapárbajt.
+
+
+
+⭕STUDY-vá alakítani az oldalt, mert nincs több modell jelenleg.
+
+
+---
+Lehet, hogy  ez az oldal csak tartalomjegyzék az korábbi oldalakra??
+
+- Varázslatok száma / kör (behivatkozni)
+- Auraérintés, Aurapárbaj (behivatkozni)
+- Erősség meghatározása, rekesz felhasználása (hivatkozás itt is)
+- Komplexitás-próba (opcionális) (hivatkozás)
+- Mágia időtartam kitolása ([ADR](ADR.magia.idotartam.kitolasa))
+- Mágia sebzése ([ADR](ADR.magia.sebzese))
+
+<br />
+
+---
+⭕TODO: kibővteni. Rekeszek, stb.
+
 ## 1. Auraérintés, Aurapárbaj
 
 Ha másik személy a mágia célpontja, akkor Auraérintés kell.

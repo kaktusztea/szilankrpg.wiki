@@ -5,13 +5,6 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
-## [Mágia alapszabályok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_00_magia_alapszabalyok.md) oldal frissítése
-
-Kitalálni, mi legyen itt. Frissíteni.
-
-<br />
-
----
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??
@@ -72,17 +65,16 @@ Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérd�
 ---
 ## [Varázshasználó Aura képességei](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_06_varazshasznalo_aura_kepessegei.md)
 
-Megírni a hiányzó részeket.
+Megírni a hiányzó részeket. Ami közös döntést igényel, azt TODO-val jelölni és kitenni Agóra Mágia alá.
 
 <br />
 
 ---
-## "Varázslás menete"
+## [ADR: Varázslás menete](ADR.varazslas.menete.md)
 
-Kívül kell legyen az Aura témán, mert nem csak Aurapárbaj-os varázslások vannak. Be kell hivatkozni alatta az Aurapárbajt.
+Kidolgozni, utána Élesbe.
 
-Az [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/108_varazslas_menete.md) elég katyvasz. Kitalálni, mi legyen ott.
-
+<br />
 
 ---
 ## ⚡Példa Aurapárbajra
@@ -206,10 +198,9 @@ Példa: tűzgolyó létrehozása az áldozat mellett / annak arcában evidens, h
 ---
 ## Időmágia, Térmágia
 
-Codex Grimoire-ból venni Formulákat.
+Codex Grimoire-ból venni Formulákat, mert nagyon jók.
 
 <br />
-
 
 ---
 ## [Mágikus célzás](ADR.magikus.celzas)
@@ -233,7 +224,6 @@ Leírni bennük, hogy ezek mást-mást jelentenek az egyes Tradíciók esetén, 
 Leírni, hogy mindegyik tradíció-specifikus formulánál ott vannak az arkánum követelmények. Pl. "Természeti, Asztrál"
 
 <br />
-
 
 ---
 ## Pap varázslatok feldolgozása
@@ -303,22 +293,6 @@ Formulák
 - Könnyűtől nehézig: sétálni; futni;  felvenni egy tárgyat;  átmenni egy ajtón, sebezni;  lebegni;  suhanni;  átmenni falon;  repülni;  átcsúszni padlón, menyezeten
 - Harc légies ellenféllel: Aura-ellenpróba
   - `Aura+k10  vs  Légiesség varázslat Erőssége + k10`
-
-<br />
-
----
-## Mágiaiskolák tanulásának menete
-
-Ez sehol nincs leírva. Kitalálni.
-
-- rítusok, mantrák a varázslásig eljutáshoz
-  - CX: Rítus, Beleélés, Összpontosítás
-- a varázsláskor levegőbe írt rúnák tanulása
-- a varázsszavak tanulása, hang megváltozása varázsláskor
-- manafókusz megteremtése
-- összhangok (pozitív/negatív)
-- manaháló működése, viselkedése
-- kiszámíthatatlansági tényezők
 
 <br />
 
