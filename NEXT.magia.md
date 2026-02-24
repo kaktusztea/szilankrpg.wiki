@@ -70,7 +70,7 @@ Megírni a hiányzó részeket. Ami közös döntést igényel, azt TODO-val jel
 <br />
 
 ---
-## [ADR: Varázslás menete](ADR.varazslas.menete.md)
+## [ADR: Varázslás menete](ADR.varazslas.menete)
 
 Kidolgozni, utána Élesbe.
 
