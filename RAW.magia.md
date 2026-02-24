@@ -223,7 +223,7 @@ Vegyes ötletek.
   - asztrálmágia legyen, ne mentál?
   - Követelmények:
     - Emberismeret követelmény: mondjuk 3-al alacsonyabb szinten kell, hogy meglegyen, mint a mágiaiskola
-    - Stabilitás Tulajdonság egyre magasabb fokai
+    - Önuralom Tulajdonság egyre magasabb fokai
 - Hangulat
   - Nem érzelmet ébreszt valami iránt, hanem egy hangulatot idéz elő, természetesen változtatható erősséggel. Ha az célpont ellentétes hangulatban van, akkor nehezebb.
   - Ehhez lehetne követelmény valamilyen alacsonyabb szintű művészet

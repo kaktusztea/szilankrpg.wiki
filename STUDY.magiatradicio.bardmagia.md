@@ -1,7 +1,7 @@
 ## Bármágia Tradíció
 
 
-Követelmény: 
+Követelmény:
 - Zene – spec. hangszer (4.szint)
 - Ének – 4.szint
 - Érzékenység: +1
@@ -16,6 +16,9 @@ Követelmény:
 - Elemi mágia
   - Fókuszált fény: ez az 1 formula van benne.
 
+## Varázslás módja
+
+Hang hordozza a varázslatát, nem szellemkéz (?).
 
 ## Bárd varázslatok táblázat
 http://users.atw.hu/atlantisz/magus/D20/Varazslatok-Pszi/Bardmagia.pdf

@@ -5,14 +5,6 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
-## Agóra Random dolgok
-
-- Aurahangolás Arkánum képzettséget csak Tradíció alá lehet felvenni.
-- Bárd: hang hordozza a varázslatát, ne szellemkéz (?) - Tradíció alá beírni
-
-<br />
-
----
 ## [Mágia alapszabályok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_00_magia_alapszabalyok.md) oldal frissítése
 
 Kitalálni, mi legyen itt. Frissíteni.
@@ -29,30 +21,6 @@ Ha túlhasználod a mágiát (Erősségre). Manatúlcsordulás.
 - megőrülsz, elméd megborul.
 
 Lehet ezeket külön mágia Tradíciókra szabni.
-
-<br />
-
----
-## Mágia stabilitása (🟣Freevo)
-
-⭕Kimozgatni ADR-be, mint nem megvalósított ötlet ⭕
-
-Beilleszteni STUDY vagy ADR doksiba.
-
-- Bizonyos helyek bizonytalanabbá teszik.
-- pl. Elátkozott vidéken bizonytalanabb a mágia
-
-Káosz hatás hogy érvényesül. `2 db` kocka dobás:
-- `1.kocka`: milyen **jellegű** hatás (nem konkrét, így ad lehetőséget a játékosnak, KM-nek)
-- `2.kocka`: mekkora értékben (Erősségben)
-
-Sokadik varázslatnál v Erős varázslatnál
-- kiszámíthatatlanabb lesz a mágia
-- pl. Szeráfi alkuval varázslóknál (így a tűzvarázsló hengereket is lehetne korlátozni)
-
-🟢 BÁLINT: ⭕ez egy nagyon fontos dolog!!⭕ Ha a nagy Erősségű varázslatok instabilitást okoznak, azzal tök jól lehet korlátozni a fűnyíró tarológépeket és az ötletesebb mágiákra kényszeríteni a játékosokat.
-
-🟡 Márk: Amúgy is csak 3 slot van, inkább narratív elem legyen. Pl. csatatéren iszonyú mennyiségű mágia hatása - ✅ Agóra
 
 <br />
 

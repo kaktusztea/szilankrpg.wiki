@@ -59,6 +59,7 @@
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 - [ADR: mágia sebzése](ADR.magia.sebzese)
 - [STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai)
+- [ADR: Mágia kiszámíthatatlansága](ADR.magia.kiszamithatatlansaga.md)
 
 ---
 ## Pszí
@@ -134,6 +135,7 @@
 - [Demonológia](ADR.demonologia)
 - [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
+- [Mágia kiszámíthatatlansága](ADR.magia.kiszamithatatlansaga.md)
 - [Mágia sebzése](ADR.magia.sebzese)
 - [Varázslat Erőssége](ADR.varazslat.erossege)
 - [Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
