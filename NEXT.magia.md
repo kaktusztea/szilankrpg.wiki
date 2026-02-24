@@ -4,7 +4,6 @@ Feldolgozandó mágia témájú anyagok.
 
 <br />
 
----
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??
