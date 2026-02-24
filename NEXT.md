@@ -18,6 +18,10 @@ SP: 0
 Zúzó/Szúró??
 ```
 
+### Karakteralkotó fegyvertáblázatba
+
+Betenni oda is.
+
 <br />
 
 ---
