@@ -144,6 +144,25 @@ Akár oda is lehet írni majd az egyes Formulák adatlapjára, pl. hogy "Típus:
 <br />
 
 ---
+## 🕓 [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
+
+Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
+
+Példa: Asztrálmágiában járatos karaktert levarázsolni nehezebb Asztrál mágiával.
+
+✅🕓 Agóra: Ez legyen Mesterbónusz az adott Arkánumra (pl. Asztrálmágia).
+
+```
+Asztrál ME bónusz
+
+ 9.szint: ⭕+3 ME
+12.szint: ⭕+6 ME
+15.szint: ⭕+9 ME
+```
+
+<br />
+
+---
 ## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
 
 Kidolgozni őket, kapcsolatukat az arkánumokkal
