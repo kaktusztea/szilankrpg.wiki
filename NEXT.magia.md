@@ -4,12 +4,6 @@ Feldolgozandó mágia témájú anyagok.
 
 <br />
 
-## Mentálfonál fortély
-
-Létrehozni.
-
-<br />
-
 ---
 ## Agóra Random dolgok
 
