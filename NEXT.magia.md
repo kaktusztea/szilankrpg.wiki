@@ -4,7 +4,6 @@ Feldolgozandó mágia témájú anyagok.
 
 <br />
 
----
 ## ⚡Példa Aurapárbajra
 
 ⭕TODO: aktualizálni, majd migrálni ide: [Aurapárbaj](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_05_auraparbaj.md)
