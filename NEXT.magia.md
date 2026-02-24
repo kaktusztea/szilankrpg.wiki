@@ -12,19 +12,6 @@ Kitalálni, mi legyen itt. Frissíteni.
 <br />
 
 ---
-## Resource management (🟣Freevo)
-
-⭕ Beilleszteni STUDY vagy ADR doksiba⭕
-
-Ha túlhasználod a mágiát (Erősségre). Manatúlcsordulás.
-- fizikai károsodás. ÉP sebzés.
-- megőrülsz, elméd megborul.
-
-Lehet ezeket külön mágia Tradíciókra szabni.
-
-<br />
-
----
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??

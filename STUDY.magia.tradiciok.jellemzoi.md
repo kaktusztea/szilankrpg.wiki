@@ -16,13 +16,13 @@ Olyan rendszer, ahol bizonyos fajta mágiák ellen lehet védelmet szerezni kp-b
 
 Pár szavas irányelvek, amik meghatározzák az adott Tradíció mágiájának jellegét.
 
-Minden tradíció alá 2 lista kell:
-- milyen iskolák részhalmazai tartoznak alá
+Konkrét jellemzők:
+- milyen Arkánumok (részhalmazai?) tartoznak alá
 - milyen Metódusokat tud használni
+- [Rekesz regeneráció, visszanyerés módszerei](STUDY.varazskeret.rekesz.regeneracio)
+- [Mágia Erősség túlvállalás](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell) hogy működjön?
 
-Tradíciónként lesznek csoportosítva a varázslatok
-
-- Alatta Formulánként le lesz írva, hogy az adott formula melyik Arkánum alá tartozik.
+Tradíciónként lesznek csoportosítva a varázslatok, alatta Formulánként le lesz írva, hogy az adott formula melyik Arkánum alá tartozik.
 
 
 ---

@@ -10,6 +10,8 @@ Ha túlvállalod magadat, annak fizikai hatásai is lehetnek.
 
 🟣Freevo: big rest alatt jöjjenek csak vissza a slot varázslatok
 
+✅ Agóra eredménye (2026-02): `1 rekesz / óra` geneneráció + Tradíció függő egyéb visszanyerési technikák
+
 <br />
 
 ---
@@ -39,3 +41,11 @@ Max E +3 == -5 FP, -5 ÉP
 - Naponta `1 ÉP` jön vissza
 
 ---
+## MODELL-C: Freevo ötletei
+
+Ha túlhasználod a mágiát (Erősségre). Manatúlcsordulás.
+
+- fizikai károsodás. ÉP sebződés.
+- megőrülsz, elméd megborul.
+
+Lehet ezeket külön mágia Tradíciókra szabni.
