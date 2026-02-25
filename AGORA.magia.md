@@ -28,12 +28,34 @@ Ha igen, mennyit, hogy számoljuk ki?
 <br />
 
 ---
-## Szférák
+## Formula meta kategóriák
+
+[STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak)
+
+🟢Bálint: mielőtt újragondoljuk a Szférákat/Arkánumokat: az egyes Tradíciók varázslatait szerintem [meta-kategóriákba](#formula-meta-kateg%C3%B3ri%C3%A1k) tegyük ÉS **címkézzük** őket Arkánumokkal. Tehát NE Arkánumok alá tegyük a varázslatokat, mert sok van, aminél több Arkánum kell.
+
+
+### Példa: ✨"**Élőholt értelme**" formula
+
+- Tradíció: Vulgármágia
+- Arkánumok
+  - Nekromacia (Komplexitás: 9)
+  - Mentálmágia (Komplexitás: 12)
+- Típus: Felruházás (meta-kategória)
+- Hatás: egy időre értelemmel ruház fel egy élőholtat
+
+ ⭕ Agóra: ezt tudatosítani, hogy ezeket a meta-kategóriákat "töltjük majd fel", mikor az egyes Tradíciók egyes Formuláit (Varázslatait) kitaláljuk.
+
+Akár oda is lehet írni majd az egyes Formulák adatlapjára is a meta-kategóriát, pl. hogy "Típus: Hangolás". Vagy már eleve eszerint csoportosítjuk őket.
+
+<br />
+
+---
+## [Szférák, Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md)
 
 - Gondoljuk újra a csoportokat
-- Antyss Szférák közé
-  - Melyik fajé legyen
-- Élet, Lélek, Természet ???
+- Antyss Szférák közé (Melyik fajé legyen, mint Faj misztérium?)
+- Élet, Lélek, Természet - ezeket újra előhúzni, behozni?
 
 <br />
 
@@ -120,17 +142,6 @@ holt terület
 ```
 
  ⭕ Agóra: ezt még átbeszélni.
-
-<br />
-
----
-## Formula meta kategóriák
-
-[STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak)
-
- ⭕ Agóra: ezt tudatosítani, hogy ezeket a meta-kategóriákat "töltjük majd fel", mikor az egyes Tradíciók egyes Formuláit (Varázslatait) kitaláljuk.
-
-Akár oda is lehet írni majd az egyes Formulák adatlapjára, pl. hogy "Típus: Hangolás"
 
 <br />
 

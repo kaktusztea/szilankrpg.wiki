@@ -35,7 +35,6 @@ Mágikus karmák: összevonni a Komponensek/Összhangokkal??
 Példa
 - "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
 
-
 ### → [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
 
 A  gerinc és főkategóriák itt már megvannak.
@@ -186,16 +185,16 @@ Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendese
 <br />
 
 ---
-## STUDY oldal minden Szférának, Arkánumnak / Tradíció
+## STUDY oldal minden Tradíció varázslatainak
 
-Megcsinálni.
+[Formula meta kategóriák](STUDY.formula.meta.kategoriak) szerint csoportosítani?
 
 <br />
 
 ---
 ## Metamágia formuláinak kidolgozása
 
-[link](STUDY.magia.metamagia)
+Per Tradíció? [STUDY: Mágia Metamágia](STUDY.magia.metamagia)
 
 <br />
 
@@ -215,10 +214,9 @@ Első: Magasmágia - anyagmágia
 ---
 ## Defensis meditáció (CX)
 
-- Az új mágia [szférák/arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md) struktúrába?
-- Lehet, hogy ezeket mágikus fortélyba tenném ki.
+⭕ Fortély, ami kiterjeszti az [Aurahangolás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/aurahangolas.md) Arkánum képzettséget?
 
-Formulák
+Formulák (külön fortélyok, vagy egy "szett")
 - defensor aura
 - aurapajzsok (mágiaiskolánként)
 - auravár
