@@ -34,7 +34,6 @@ Ha igen, mennyit, hogy számoljuk ki?
 
 🟢Bálint: mielőtt újragondoljuk a Szférákat/Arkánumokat: az egyes Tradíciók varázslatait szerintem [meta-kategóriákba](#formula-meta-kateg%C3%B3ri%C3%A1k) tegyük ÉS **címkézzük** őket Arkánumokkal. Tehát NE Arkánumok alá tegyük a varázslatokat, mert sok van, aminél több Arkánum kell.
 
-
 ### Példa: ✨"**Élőholt értelme**" formula
 
 - Tradíció: Vulgármágia
