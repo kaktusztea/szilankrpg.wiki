@@ -4,6 +4,18 @@
 
 <br />
 
+## Közösségi mágia-hangulat ötletelés
+
+Írjunk jellegzetes varázslás-jeleneteket. A cél a hangulat megragadása, semmilyen szabályrendszerhez nem kell alkalmazkodni. Ha sok ilyen összejön, akkor ezek segítségével próbálunk majd hangulatos mágiarendszert alkotni.
+
+Elég egy pár mondatos, hangulatos jelenet.
+
+Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+
+🟢Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
+
+<br />
+
 ---
 ## Varázsolni jelenleg csak a Tradíció 6. szintjétől lehet
 
@@ -125,6 +137,13 @@ Egyes Tradíciók egyedi módszereit később kidolgozni.
 Asztrál, Mentál, Átváltoztatós, Teleportálós.
 
 Ötlet: ne azonnal hassanak, hanem fokozatosan, lassan "kússzanak be". Pl. az új szerelem órák alatt jön be, fokozatosan. A gyorsabb hatás nagyobb E/Komplexitás (?)
+
+<br />
+
+---
+## Mágiaérzékelés
+
+Hova tartozik, mi a menete? Metamágia formula? Aurahangolás próba?
 
 <br />
 

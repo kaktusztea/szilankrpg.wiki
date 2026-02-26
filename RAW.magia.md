@@ -1,17 +1,5 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
-## Közösségi mágia-hangulat ötletelés
-
-Írjunk jellegzetes varázslás-jeleneteket. A cél a hangulat megragadása, semmilyen szabályrendszerhez nem kell alkalmazkodni. Ha sok ilyen összejön, akkor ezek segítségével próbálunk majd hangulatos mágiarendszert alkotni.
-
-Elég egy pár mondatos, hangulatos jelenet.
-
-Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
-
-🟢Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
-
-<br />
-
 ---
 ## Elemi mágia - Kitörés
 
@@ -27,13 +15,6 @@ bónuszt ad
 <br />
 
 ---
-## Mágiaérzékelés
-
-Hova tartozik, mi a menete? Metamágia formula? Aurahangolás próba?
-
-<br />
-
----
 ## Térmágia
 
 Mágiacsapdák
@@ -41,28 +22,6 @@ Mágiacsapdák
 - elteleportálna a varázsló, de az épület börtöncellájába kerül, mert a tércsapda elkapja
 - épületek mágikus védelmeire kéne egy "framework"
   - defensor aura mintájára arkánumonként?
-
-<br />
-
----
-## Varázsló vs Harcos harci helyzet
-
-- Varázsló reakciója, kezdeményezése (fel tudja-e vonni a pajzsot pl. a dobótőr előtt)
-- Harcos hogy kerülhet el egy tűzkitörést? Stb.
-- A távolság felmérése ne menjen automatice
-
-|    -    | 9 m alatt | 9-20m | 21-40m | 40m felett |
-|:-------:|:---------:|:-----:|:------:|:----------:|
-| Tévedés |    1 m    | k4 m  |  k6 m  |    k8 m    |
-
-<br />
-
----
-## Összpontosítás képzettség
-
-→ [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md)
-
-"Pszí és mágia alkalmazása nehéz körülmények között, rázós helyzetekben. Olyan helyzetekben, amelyek a külvilág kizárását igénylik. Normál, nyugodt helyzetben nem kell használni! A diszciplínák alkalmazásainak szintje nem függ ezen képzettségtől."
 
 <br />
 
