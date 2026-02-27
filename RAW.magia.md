@@ -84,7 +84,7 @@ Halottbeszéltetés (testbe visszaidézve könnyebb)
 
 # ⚜️ Arkánum: Metamágia
 
-→ [STUDY.magia.metamagia](STUDY.magia.metamagia.md)
+→ [STUDY.magia.metamagia](STUDY.magia.metamagia)
 
 ### Mágikus érzékelés
 
@@ -111,7 +111,17 @@ Metamágia, vagy Időmágia legyen?
 ---
 # 🔆 Metódus: xx
 
+
 ---
+# ✨ Tradíció: Vulgármágia
+
+### Apró varázslatok
+
+- Borzongás, Izzadás, Tüsszögés. Minimális hatás, de fosatásra és hangulatra jó.
+- megcseréli a jobb-balkezességet
+
+
+
 ## Varázslás mennyire látszik kívülről?
 
 Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
@@ -120,18 +130,6 @@ Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni
 <br />
 
 
----
-## Apró varázslatok
-
-Például Boszorkánymesteri mágiában: apró hatások az áldozaton
-
-(pl. Borzongás, Izzadás, Tüsszögés) Semmi más hatása nincs, de fosatásra és hangulatra jó.
-
-Hogy tudjon aprókat is varázsolni, ne csak kombájn mód legyen.
-
-megcseréli a jobb-balkezességet
-
-<br />
 
 ---
 ## Varázslás mellékhatások
