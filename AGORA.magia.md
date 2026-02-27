@@ -244,6 +244,15 @@ A Pszít leszűkítettük 2 formulára: Telepátia, Telekinézis
 <br />
 
 ---
+## Összpontosítás képzettség
+
+→ [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md)
+
+"Pszí és mágia alkalmazása nehéz körülmények között, rázós helyzetekben. Olyan helyzetekben, amelyek a külvilág kizárását igénylik. Normál, nyugodt helyzetben nem kell használni! A diszciplínák alkalmazásainak szintje nem függ ezen képzettségtől."
+
+<br />
+
+---
 ## Mágia mellékhatások, kiszámíthatatlansági tényezők
 
 Hogy jelenjen meg a játékban?

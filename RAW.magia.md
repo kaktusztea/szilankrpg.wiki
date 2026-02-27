@@ -1,21 +1,67 @@
 ❗ Ezek még csak random ötletek. Akkor lesz érdemes foglalkozni velük, ha a Mágiarendszer szerkezeti alapjai, a mágiaiskolák és a Tradíciók meglesznek.
 
+
 ---
-## Elemi mágia - Kitörés
+# ⚜️ Mágikus jelenségek, körülmények
+
+### Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát
+
+Nehezebb varázsolni?
+
+Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
+
+<br />
+
+---
+# ⚜️ Arkánum: Elemi mágia
+
+### Kitörés
 
 Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
 
 <br />
 
 ---
-## Élő gondolatolvasás harc közben
+# ⚜️ Arkánum: Mentálmágia
 
-bónuszt ad
+### Élő gondolatolvasás harc közben
+
+bónuszt ad.
+
+### Gondolatolvasás mellékhatásai
+
+Ha emlék olvasás folyik, vagy valamilyen mentál operáció, akkor az érintett emlékek a homlokterébe kerülhetnek az áldozatnak. Hogy mennyire, az a Mentálmágia képzettségpróbától függ. Pontosabban, hogy mennyivel haladja meg a célszámot. Ha rontás történt, akkor erre még nagyobb az esély (majdnem tuti).
+
+⭕Meghatározni, hogy mekkora erre az esély a különböző próba eredményektől függően⭕
+
+### Állatokra asztrál- és mentálmágia követelmény
+
+Természetjárás? Idomítás?
+
+<br />
+
+
+---
+# ⚜️ Arkánum: Asztrálmágia
+
+Vegyes ötletek.
+
+- Új személyiséget hozol létre magadnak: lehasítasz magadból személyiség-részeket
+- Itt is alkalmazhatjuk a Codex asztrálmágia körét.
+- „Akaratátvitel” mozaik
+  - asztrálmágia legyen, ne mentál?
+  - Követelmények:
+    - Emberismeret követelmény: mondjuk 3-al alacsonyabb szinten kell, hogy meglegyen, mint a mágiaiskola
+    - Önuralom Tulajdonság egyre magasabb fokai
+- Hangulat
+  - Nem érzelmet ébreszt valami iránt, hanem egy hangulatot idéz elő, természetesen változtatható erősséggel. Ha az célpont ellentétes hangulatban van, akkor nehezebb.
+  - Ehhez lehetne követelmény valamilyen alacsonyabb szintű művészet
+- Alacsony szinten a varázslón is átmegy gyengén az érzelem, amit kiváltani akar. ??
 
 <br />
 
 ---
-## Térmágia
+# ⚜️ Arkánum: Térmágia
 
 Mágiacsapdák
 - pl. Teleportálás eltérítése épületen belül (jelmágiával (rúnák) / tegumentum)
@@ -25,21 +71,45 @@ Mágiacsapdák
 
 <br />
 
+
 ---
-## Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát
+# ⚜️ Arkánum: Nekromancia
 
-Nehezebb varázsolni?
+### Halottbeszéltetés
 
-Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
+Halottbeszéltetés (testbe visszaidézve könnyebb)
+
+
+<br />
+
+# ⚜️ Arkánum: Metamágia
+
+→ [STUDY.magia.metamagia](STUDY.magia.metamagia.md)
+
+### Mágikus érzékelés
+
+Minél alaposabb, annál manaigényesebb körönként. 1-5?
+Szint == Nehézség??
+
+### Mágia előkészítése és megbízhatóság
+Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 
 <br />
 
 ---
-## Időzítés mozaik
+# ⚜️❗Arkánum: Nem besorolt
+### Időzítés mozaik
 
 Metamágia, vagy Időmágia legyen?
 
+## Tapadás/tapadósság mágia
+
+Összhangok, követelmények
+
 <br />
+
+---
+# 🔆 Metódus: xx
 
 ---
 ## Varázslás mennyire látszik kívülről?
@@ -49,27 +119,6 @@ Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni
 
 <br />
 
----
-
-## Halottbeszéltetés
-Halottbeszéltetés (testbe visszaidézve könnyebb)
-
-<br />
-
----
-## Tapadás/tapadósság mágia
-
-Összhangok, követelmények
-
-<br />
-
----
-## Mágikus érzékelés
-
-Minél alaposabb, annál manaigényesebb körönként. 1-5?
-Szint == Nehézség??
-
-<br />
 
 ---
 ## Apró varázslatok
@@ -83,13 +132,6 @@ Hogy tudjon aprókat is varázsolni, ne csak kombájn mód legyen.
 megcseréli a jobb-balkezességet
 
 <br />
-
----
-## Mágia előkészítése és megbízhatóság
-Mágia előkészítése csökkenti a kiszámíthatatlanságot.
-
-<br />
-
 
 ---
 ## Varázslás mellékhatások
@@ -123,11 +165,6 @@ Kérdés, hogy hogyan alkalmazhasson, más mágiákat.
 <br />
 
 ---
-## Drágakőmágia és Rúnamágia
-
-Drágakőmágia külön Tradíció lesz.
-
-Rúnamágia mágikus Metódus lesz.
 
 <br />
 
@@ -172,25 +209,6 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
 <br />
 
 ---
-## Asztrálmágia
-
-Vegyes ötletek.
-
-- Új személyiséget hozol létre magadnak: lehasítasz magadból személyiség-részeket
-- Itt is alkalmazhatjuk a Codex asztrálmágia körét.
-- „Akaratátvitel” mozaik
-  - asztrálmágia legyen, ne mentál?
-  - Követelmények:
-    - Emberismeret követelmény: mondjuk 3-al alacsonyabb szinten kell, hogy meglegyen, mint a mágiaiskola
-    - Önuralom Tulajdonság egyre magasabb fokai
-- Hangulat
-  - Nem érzelmet ébreszt valami iránt, hanem egy hangulatot idéz elő, természetesen változtatható erősséggel. Ha az célpont ellentétes hangulatban van, akkor nehezebb.
-  - Ehhez lehetne követelmény valamilyen alacsonyabb szintű művészet
-- Alacsony szinten a varázslón is átmegy gyengén az érzelem, amit kiváltani akar. ??
-
-<br />
-
----
 ## Asztrálvilág lények, varázslás
 
 Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző hatások felhívhatják ránk az ott élő lények figyelmét. Akkor képesek hatni ránk.
@@ -202,16 +220,6 @@ Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző ha
 - Mentál idézés/átok: a varázsló felhívja a figyelmet az áldozatra a Mentálsíkon és ráidéz egy mentállényt.
 
 Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsíkon és könnyen rájuk akadnak asztrállények. Hely Aura vs JK Aura.
-
-<br />
-
----
-## Mentálmágia
-
-- Ha emlék olvasás folyik, vagy valamilyen mentál operáció, akkor az érintett emlékek a homlokterébe kerülhetnek az áldozatnak. Hogy mennyire, az a Mentálmágia képzettségpróbától függ. Pontosabban, hogy mennyivel haladja meg a célszámot. Ha rontás történt, akkor erre még nagyobb az esély (majdnem tuti).
-  - ⭕Meghatározni, hogy mekkora erre az esély a különböző próba eredményektől függően⭕
-- Állatokra asztrál- és mentálmágia követelmény
-  - Természetjárás? Idomítás?
 
 <br />
 
@@ -274,7 +282,7 @@ Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön 
 ## Mágia taniskolákat meghatározni az egyes Tradíciók alá
 
 - Demonológia a Képzettségek könyvtár alatt van jelenleg.
-- boszorkányok: táncmágiája (Ezer Fátyol Nővérei: dzsad szekta nyomja)
+- Boszorkányok: táncmágiája (Ezer Fátyol Nővérei: dzsad szekta nyomja)
 - Árnymágia, Quars (fejvadászok): szerafizmus legyen! (Kornya)
 - Szerafizmus ne illeszkedjen direkt az újkori magasmágiába
 - sokkal színesebb. Patrónustól függjön, hogy milyen hatalmat, formulákat ad. De hasson ki a felhasználóra.
