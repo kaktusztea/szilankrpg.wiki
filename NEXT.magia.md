@@ -5,22 +5,6 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
-## [RAW mágia ötletek](RAW.magia)
-
-Feldolgozni, szétszórni STUDY, ADR, Arkánumok alá kimozgatni.
-
-- Szférának, Arkánumok
-- Mágiaelmélet
-- Mágia alapszabályai
-- Aura
-- Mágia fortélyok
-- Mágia Tradíciók dolgai, Tradíciók varázslatai
-- Arkánumokhoz ötletek
-- Általános mágia ötletek
-
-<br />
-
----
 ## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
 
 Mágikus karmák: összevonni a Komponensek/Összhangokkal??

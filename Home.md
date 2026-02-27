@@ -36,7 +36,6 @@
 ## Mágiarendszer - RAW
 
 - [RAW mágia ötletek](RAW.magia) 🛠️
-- [RAW varázslatok](RAW.varazslatok) 🛠️
 
 <br />
 

@@ -31,7 +31,15 @@ Például víz felett rossz aludni, stb
 
 ## Kitörés
 
-Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
+- Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
+- nagy tűzkitörés: több idő és látványosan szivárognak tűzszálak a varázslótól abba a pontba.
+- távolság: tovább tart a létrehozás..?
+- erősség: távolság: tovább tart a létrehozás..?
+
+### Felhőkreálás
+
+- elemi mágia - víz
+- Természetjárás
 
 <br />
 
@@ -228,3 +236,40 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
 - Avatár előtti állapot
 - Avatár
 - Nagyon kevés szabály, inkább hangulati festés
+
+<br />
+
+---
+---
+# Vegyes varázslatok
+
+### Őselemből (föld) kulcsmásolás
+
+Nagyon részletes forma kreállása Föld őselemből. Egy meglevő kulcs lemásolása.
+- Kis Erősség
+- Magas Komplexitás
+
+---
+### Feloldódás egy elemben, vagy akár sötétségben
+El lehet így ideiglenesen tűnni, de az érzékelés is nagyon korlátozott lesz.
+Alacsony szinten elkezd beleidomulni az adott elembe, magas szinten feloldódik benne.
+
+---
+### Rekonstrukció mágia
+
+Pl. egy elégetett levél helyreállítása hamuból.
+
+- Komponensek
+- helyszín: ahol tönkretették (pl. elégetés)
+- személy, aki tönkretette
+
+---
+## Teleport
+
+- annál könnyebb,minél jobban ismert a cél.
+- van veszèlye h nem oda sikerül, vagy nem egyben érkezik meg a célba. Veszélyes.
+
+---
+### Lehallgatás távolról
+
+Hova passzol be? (tradíció)

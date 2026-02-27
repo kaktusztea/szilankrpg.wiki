@@ -70,6 +70,10 @@ Akár oda is lehet írni majd az egyes Formulák adatlapjára is a meta-kategór
 
 Csendmágia, Fénymágia hova kerüljön mi legyen? Szféra/Arkánum/Metódus?
 
+Figyelembe venni❗
+- [ADR: varázslás Metódusok](STUDY.magia.metodusok): mi legyen Metódus, mi Arkánum?
+- [RAW mágia ötletek](RAW.magia): az itt leírt varázslatokat, arkánum-ötleteket, jelenségeket is figyelembe venni.
+
 <br />
 
 ---
@@ -98,6 +102,8 @@ Ne egyenként (elemi mágia, természeti(villám)), hanem egységes legyen.
 Korlátok
 - mágikus célzás
 - nagyobb esély észlelésre és kitérésre (minél nagyobb az E, annál könnyebb kitérni, mert idő, míg felgyűlik a Mana)
+- Távolság: tovább tart a létrehozás..?
+- Nagy Erősség: távolság: tovább tart a létrehozás..?
 - ???
 
 <br />
