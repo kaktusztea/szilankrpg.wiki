@@ -68,6 +68,8 @@ Akár oda is lehet írni majd az egyes Formulák adatlapjára is a meta-kategór
 - Antyss Szférák közé (Melyik fajé legyen, mint Faj misztérium?)
 - Élet, Lélek, Természet - ezeket újra előhúzni, behozni?
 
+Csendmágia, Fénymágia hova kerüljön mi legyen? Szféra/Arkánum/Metódus?
+
 <br />
 
 ---
@@ -83,6 +85,20 @@ Először ezt kéne véglegesíteni. Minden erre épül.
 Nem mechanika jellegű, hangulati jelleg meghatározása.
 
 Ha ezekben megállapodtunk, akkor lehet a mechanika "Tradíciók egyedivé tétele, differenciálása" szekciót kitalálni.
+
+<br />
+
+---
+## Fizikai sérülést okozó varázslatok
+
+Valami egységes keretrendszert kidolgozni, amivel nem ezek lesznek a magától értetődő kombájn spellek - és a többi hátrányból indul emiatt.
+
+Ne egyenként (elemi mágia, természeti(villám)), hanem egységes legyen.
+
+Korlátok
+- mágikus célzás
+- nagyobb esély észlelésre és kitérésre (minél nagyobb az E, annál könnyebb kitérni, mert idő, míg felgyűlik a Mana)
+- ???
 
 <br />
 
@@ -217,6 +233,32 @@ Mi kell hozzá, mi mikor hagyható el?
 - beleélés
 - rítus
 - összpontosítás
+
+<br />
+
+---
+## Mágia taniskolákat meghatározni az egyes Tradíciók alá
+
+- Demonológia a Képzettségek könyvtár alatt van jelenleg.
+- Boszorkányok: táncmágiája (Ezer Fátyol Nővérei: dzsad szekta nyomja)
+- Árnymágia, Quars (fejvadászok): szerafizmus legyen! (Kornya)
+- Szerafizmus ne illeszkedjen direkt az újkori magasmágiába
+- sokkal színesebb. Patrónustól függjön, hogy milyen hatalmat, formulákat ad. De hasson ki a felhasználóra.
+- Több defenzív mágiaforma (iskolánként, vagy metamágia alá?)
+
+## "Varázsló/boszorkány iskolák"
+
+Új törvénykönyvből lopott ötletek:
+- pl. különböző, konkrét! boszorkányrendek, ordaniak különböző irányzatai
+  - Legyenek követelmények?
+- Példa: "Fátyol nővérei boszorkányszekta"
+  - `1.` nővér: szexuális kultúra-4.szint, tánc-5.szint, stb.
+  - `2.` beavatott: Vulgár-asztrálmágia-5.szint, szexuális kultúra-8.szint, tánc-9.szint, Legendaismeret(Ibara)-5.szint, stb
+  - `3.` ...
+  - `4.` Rendfőnöknő: über követelmények
+- Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)
+  - Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
+  - És adjanak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_).
 
 <br />
 

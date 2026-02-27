@@ -4,18 +4,32 @@
 ---
 # ⚜️ Mágikus jelenségek, körülmények
 
-### Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát
+## Erős, helyhez kötött varázslatok megkötik a Manahálóból a Manát
 
 Nehezebb varázsolni?
 
 Ha nincs leplezve, messzebbről is érződik (Metamágia próba)
 
-<br />
+## Varázslás mellékhatások
 
+Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
+
+## Varázslás mennyire látszik kívülről?
+
+Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
+Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni. Mennyire érződik a mana felvonása. Vagy ha nem felvonja hanem rögtön varázsol is.
+
+## Babonák beépítése
+
+Például víz felett rossz aludni, stb
+
+<br /><br />
+
+---
 ---
 # ⚜️ Arkánum: Elemi mágia
 
-### Kitörés
+## Kitörés
 
 Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
 
@@ -24,22 +38,21 @@ Lökéshullámot okoz, a varázslóra, társakra is veszélyes lehet
 ---
 # ⚜️ Arkánum: Mentálmágia
 
-### Élő gondolatolvasás harc közben
+## Élő gondolatolvasás harc közben
 
 bónuszt ad.
 
-### Gondolatolvasás mellékhatásai
+## Gondolatolvasás mellékhatásai
 
 Ha emlék olvasás folyik, vagy valamilyen mentál operáció, akkor az érintett emlékek a homlokterébe kerülhetnek az áldozatnak. Hogy mennyire, az a Mentálmágia képzettségpróbától függ. Pontosabban, hogy mennyivel haladja meg a célszámot. Ha rontás történt, akkor erre még nagyobb az esély (majdnem tuti).
 
 ⭕Meghatározni, hogy mekkora erre az esély a különböző próba eredményektől függően⭕
 
-### Állatokra asztrál- és mentálmágia követelmény
+## Állatokra asztrál- és mentálmágia követelmény
 
 Természetjárás? Idomítás?
 
 <br />
-
 
 ---
 # ⚜️ Arkánum: Asztrálmágia
@@ -58,6 +71,18 @@ Vegyes ötletek.
   - Ehhez lehetne követelmény valamilyen alacsonyabb szintű művészet
 - Alacsony szinten a varázslón is átmegy gyengén az érzelem, amit kiváltani akar. ??
 
+## Asztrálsík lényei, varázslás
+
+Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző hatások felhívhatják ránk az ott élő lények figyelmét. Akkor képesek hatni ránk.
+
+- Rossz passzban van: könnyebben ráakadnak az asztrállények
+- Mentális fáradtság egész napos könyvelés: könyebben ráakadnak a mentállények
+- Asztrál idézés/átok: a varázsló felhívja a figyelmet az áldozatra az Asztrálsíkon és ráidéz egy asztrállényt.
+  - Asztrállény megszáll, egy boldogságlény is megszállhat. Bárgyú boldogság hatása.
+- Mentál idézés/átok: a varázsló felhívja a figyelmet az áldozatra a Mentálsíkon és ráidéz egy mentállényt.
+
+Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsíkon és könnyen rájuk akadnak asztrállények. Hely Aura vs JK Aura.
+
 <br />
 
 ---
@@ -75,30 +100,31 @@ Mágiacsapdák
 ---
 # ⚜️ Arkánum: Nekromancia
 
-### Halottbeszéltetés
+## Halottbeszéltetés
 
 Halottbeszéltetés (testbe visszaidézve könnyebb)
 
 
 <br />
 
+---
 # ⚜️ Arkánum: Metamágia
 
 → [STUDY.magia.metamagia](STUDY.magia.metamagia)
 
-### Mágikus érzékelés
+## Mágikus érzékelés
 
 Minél alaposabb, annál manaigényesebb körönként. 1-5?
 Szint == Nehézség??
 
-### Mágia előkészítése és megbízhatóság
+## Mágia előkészítése és megbízhatóság
 Mágia előkészítése csökkenti a kiszámíthatatlanságot.
 
 <br />
 
 ---
 # ⚜️❗Arkánum: Nem besorolt
-### Időzítés mozaik
+## Időzítés mozaik
 
 Metamágia, vagy Időmágia legyen?
 
@@ -106,40 +132,44 @@ Metamágia, vagy Időmágia legyen?
 
 Összhangok, követelmények
 
-<br />
+## Csendmágia
+
+⭕TODO: Kidolgozni teljesen.⭕
+
+### `1.` Egy definiált zóna határon átmenő hangokat
+
+- csak befelé / csak kifelé / mindkét irányba
+  - gyengíti
+  - kioltja
+  - visszhangoztatja
+  - eltéríti: más irányból érkezőnek tűnik
+  - megszűri hangtartomány szerint
+    - csak egy konkrét hangtartomány menjen át
+    - csak egy konkrét hangtartomány NE menjen át (pl. beszédhangok menjenek csak át)
+
+### `2.` Egy definiált zónán belül
+
+- mindenhol
+  - gyengíti
+  - kioltja
+  - visszhangoztatja
+  - megszűri hangtartomány szerint
+    - csak egy konkrét hangtartomány legyen hallható
+    - csak egy konkrét hangtartomány NE legyen hallható (pl. csak beszédhangok legyenek hallatóak)
+- csak bizonyos területen??? (uez)
+- a távolság függvényében
+  - intenzívebben halkul a hang (tehát, ha a sima beszédet eddig 10m-ről közepesen jól lehetett hallani, akkor most már csak rosszul)
+
+## Fénymágia
+
+Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön ugyanazt megcsinálni, mint a bárdmágiát alkalmazónak és a nehézsége is magasabb legyen. (vagy csak a nehézség legyen magasabb...?)
+
+
+<br /><br />
 
 ---
-# 🔆 Metódus: xx
-
-
 ---
-# ✨ Tradíció: Vulgármágia
-
-### Apró varázslatok
-
-- Borzongás, Izzadás, Tüsszögés. Minimális hatás, de fosatásra és hangulatra jó.
-- megcseréli a jobb-balkezességet
-
-
-
-## Varázslás mennyire látszik kívülről?
-
-Varázsláskor az előkészítés mennyi látszik ha nincsenek mozdulatok, stb.
-Pl. beszélgetés közben mennyire lehet meglepetésszerűen mágiával támadni. Mennyire érződik a mana felvonása. Vagy ha nem felvonja hanem rögtön varázsol is.
-
-<br />
-
-
-
----
-## Varázslás mellékhatások
-
-Pl. döglegyek hangja, bomlás szaga (a varázsló egyedi "lenyomata")
-
-<br />
-
----
-## Ceremoniális mágiák
+# 💫 Metódus: Ceremoniális mágiák
 
 Kidolgozni őket és több misztikumot, bizonytalanságot bele.
 
@@ -149,9 +179,6 @@ Pár alapkoncepció:
 - Varázslatok „megkötése”, tárgyba foglalása
 - M*-os könyvekből ötleteket átemelni a játékba (varázslatok, hangulati elemek)
 
-<br />
-
----
 ## Idegen ceremoniális mágiák
 
 Legyenek egyedi nagy varázslatok, amelyeknek csomó követelménye van és nem „szabványosak”. Pl Crantai varázslatok, a fenti Ceremoniális mágiák, stb.
@@ -160,35 +187,18 @@ Olyanok, amelyeket alapból nem ismer a varázshasználó, hiába ismer egy haso
 
 Kérdés, hogy hogyan alkalmazhasson, más mágiákat.
 
-<br />
+
+<br /><br />
 
 ---
-
-<br />
-
 ---
-## Szeráfi mágiák
+# ✨ Tradíció: Vulgármágia
 
-- Sok követelménye legyen
-- Hangulatilag illeszkedjen a világba
-- Ne adjon túl sok tápot
-- Ne adjon átfogó mágikus hatalmat, csak egy konkrét körű mágikus hatást/hatásokat.
-- Magas szinten erősebb kapocs az „Adományozóval”
-- Esetleges testi elváltozások
-- Avatár előtti állapot
-- Avatár
-- Nagyon kevés szabály, inkább hangulati festés
+## Apró varázslatok
 
-<br />
+- Borzongás, Izzadás, Tüsszögés. Minimális hatás, de fosatásra és hangulatra jó.
+- megcseréli a jobb-balkezességet
 
----
-## Babonák beépítése
-
-Például víz felett rossz aludni, stb
-
-<br />
-
----
 ## Villámmágia
 
 Villámot kontrollálni is tudni kell.
@@ -207,81 +217,14 @@ Most nem sebezhet ÉP-t a villám. Ez hülyeség.
 <br />
 
 ---
-## Asztrálvilág lények, varázslás
+# ✨❓ Tradíció: Szeráfi mágiák
 
-Alapból az asztrál és mentálsíkon egy kőnek látszunk. De különböző hatások felhívhatják ránk az ott élő lények figyelmét. Akkor képesek hatni ránk.
-
-- Rossz passzban van: könnyebben ráakadnak az asztrállények
-- Mentális fáradtság egész napos könyvelés: könyebben ráakadnak a mentállények
-- Asztrál idézés/átok: a varázsló felhívja a figyelmet az áldozatra az Asztrálsíkon és ráidéz egy asztrállényt.
-  - Asztrállény megszáll, egy boldogságlény is megszállhat. Bárgyú boldogság hatása.
-- Mentál idézés/átok: a varázsló felhívja a figyelmet az áldozatra a Mentálsíkon és ráidéz egy mentállényt.
-
-Vannak helyek (pl. elátkozott templom), ahol mindenki megjelenik az Asztrálsíkon és könnyen rájuk akadnak asztrállények. Hely Aura vs JK Aura.
-
-<br />
-
----
-## Fénymágia
-
-Ez eddig hiányzott a varázsló eszköztárából. Több manájába kerüljön ugyanazt megcsinálni, mint a bárdmágiát alkalmazónak és a nehézsége is magasabb legyen. (vagy csak a nehézség legyen magasabb...?)
-
-<br />
-
----
-## Csendmágia
-
-⭕TODO: Kidolgozni teljesen.⭕
-
-1. Egy definiált zóna határon átmenő hangokat
-
-- csak befelé / csak kifelé / mindkét irányba
-  - gyengíti
-  - kioltja
-  - visszhangoztatja
-  - eltéríti: más irányból érkezőnek tűnik
-  - megszűri hangtartomány szerint
-    - csak egy konkrét hangtartomány menjen át
-    - csak egy konkrét hangtartomány NE menjen át (pl. beszédhangok menjenek csak át)
-
-2. Egy definiált zónán belül
-
-- mindenhol
-  - gyengíti
-  - kioltja
-  - visszhangoztatja
-  - megszűri hangtartomány szerint
-    - csak egy konkrét hangtartomány legyen hallható
-    - csak egy konkrét hangtartomány NE legyen hallható (pl. csak beszédhangok legyenek hallatóak)
-- csak bizonyos területen??? (uez)
-- a távolság függvényében
-  - intenzívebben halkul a hang (tehát, ha a sima beszédet eddig 10m-ről közepesen jól lehetett hallani, akkor most már csak rosszul)
-
-<br />
-
----
-## "Varázsló/boszorkány iskolák"
-
-Új törvénykönyvből lopott ötletek:
-- pl. különböző, konkrét! boszorkányrendek, ordaniak különböző irányzatai
-  - Legyenek követelmények?
-- Példa: "Fátyol nővérei boszorkányszekta"
-  - `1.` nővér: szexuális kultúra-4.szint, tánc-5.szint, stb.
-  - `2.` beavatott: Vulgár-asztrálmágia-5.szint, szexuális kultúra-8.szint, tánc-9.szint, Legendaismeret(Ibara)-5.szint, stb
-  - `3.` ...
-  - `4.` Rendfőnöknő: über követelmények
-- Lehetne lazábban is! Pl. Egy vulgár mágiaiskola - 5.szinten (tehát megvan a szabadság és a színes karakter lehetőségei)
-  - Legyenek opcionálisan tanulható képzettségek is (x.szintig oktatják)
-  - És adjanak spéci cuccokat (mágia, pszí, amit _meg_lehet_venni_).
-
-<br />
-
----
-## Mágia taniskolákat meghatározni az egyes Tradíciók alá
-
-- Demonológia a Képzettségek könyvtár alatt van jelenleg.
-- Boszorkányok: táncmágiája (Ezer Fátyol Nővérei: dzsad szekta nyomja)
-- Árnymágia, Quars (fejvadászok): szerafizmus legyen! (Kornya)
-- Szerafizmus ne illeszkedjen direkt az újkori magasmágiába
-- sokkal színesebb. Patrónustól függjön, hogy milyen hatalmat, formulákat ad. De hasson ki a felhasználóra.
-- Több defenzív mágiaforma (iskolánként, vagy metamágia alá?)
+- Sok követelménye legyen
+- Hangulatilag illeszkedjen a világba
+- Ne adjon túl sok tápot
+- Ne adjon átfogó mágikus hatalmat, csak egy konkrét körű mágikus hatást/hatásokat.
+- Magas szinten erősebb kapocs az „Adományozóval”
+- Esetleges testi elváltozások
+- Avatár előtti állapot
+- Avatár
+- Nagyon kevés szabály, inkább hangulati festés
