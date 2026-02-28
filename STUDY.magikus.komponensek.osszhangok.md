@@ -1,12 +1,15 @@
 # Mágikus Komponensek, Összhangok
 
-### → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
+## → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
 
 A  gerinc és főkategóriák az éles anyagban már megvannak.
 
 <br />
 
-⭕TODO: ezt az oldalt nagyon rendbe kell tenni. Frissíteni, témákat összevonni, összhangba hozni az Éles oldallal ⭕
+---
+## ⭕TODO
+
+Ezt az oldalt nagyon rendbe kell tenni. Frissíteni, témákat összevonni, összhangba hozni az Éles oldallal ⭕
 
 Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérdésekre bontani, hogy tárgyalható legyen. Ha kész, betenni az Agóra Mágia alá. Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
 
