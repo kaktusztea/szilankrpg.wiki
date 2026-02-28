@@ -2,28 +2,6 @@
 
 <br />
 
-## Kopja
-
-Alapértékei álló helyzetben érvényesülnek. Ehhez még jön a Lovas Roham `+10 SP` bónusza.
-
-Megjegyzésbe: ez a harci kopja, NEM a lovagi tornás, puhafás, könnyen törő!
-
-### Új fegyver: Tornakopja
-
-Puhafás, könnyen törő.
-
-```
-SP: 0
-Átütés: 0
-Zúzó/Szúró??
-```
-
-### Karakteralkotó fegyvertáblázatba
-
-Betenni oda is.
-
-<br />
-
 ---
 ## Fogalmak egységesítése
 
@@ -35,13 +13,6 @@ Betenni oda is.
 ## Célszám és Nehézség
 
 A két fogalom egyértelműsítése és fix használata.
-
-<br />
-
----
-## Karakteralkotóban
-
-A Sebesülés TÉ büntit számítsa be a fegyver harcérték táblázatban
 
 <br />
 
