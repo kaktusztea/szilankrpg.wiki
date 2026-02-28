@@ -32,6 +32,20 @@ Azért kérdezem, mert csak akkor van értelme, ha a játékos tudja manipuláln
 <br />
 
 ---
+## Edge case: Elpuszítthatatlan fortély
+
+Adott egy karakter:
+- [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md) fortély: `2.fok`
+- Már van korábbi sérülés, amiből `ÉP` és `FP`-t is elszenvedett már
+- Aktuális Sebesülés: `1 ÉP` lenne.
+
+Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-ket, viszont itt rögtön `FP`-vé változik.
+
+🟢Bálint: szerintem simán írjuk be plusz, új `FP`-ként.
+
+<br />
+
+---
 ## Vannak még fortély követelmények ([harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md))
 
 Ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni. Mi legyen?
