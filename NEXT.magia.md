@@ -5,48 +5,20 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
-## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
+## Mágikus komponensek, összhangok
 
-Mágikus karmák: összevonni a Komponensek/Összhangokkal??
-
- Mágikus Státuszok - Összehangokkal hogy kapcsolódjon?
-- varázsló jellemzői
-  - lelkiállapot
-  - szimpatikus viszont a célponttal
-- környezet
-- Hangulat, összhang
-
-Példa
-- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
-
-### → [Éles oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md)
-
-A  gerinc és főkategóriák itt már megvannak.
-
-### → [STUDY](STUDY.magikus.komponensek.osszhangok) oldal
-
-Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérdésekre bontani, hogy tárgyalható legyen. Ha kész, betenni az Agóra Mágia alá. Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
-
-@"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható!
-
-### → [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalak
-
-- Az ott levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni
-- Vádő Amulettekre hivatkozni
-
-### → Előny/Hátrány modell
-
-⭕TODO: Összhangoknál is nézzük át a +/- Előny/Hátrány módosítókra átállást ⭕
+Feldolgozni a **[STUDY](STUDY.magikus.komponensek.osszhangok)** oldalt.
 
 <br />
 
 ---
 ## Amulettek és szerepük Mágiaellenállásban
 
-[Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek) → ha a STUDY kész, ide másolni az anyagot
+[Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek) → ha a STUDY kész, ide bemásolni az anyagot
 
-- [STUDY: Amulettek](STUDY.varazstargyak) oldal alján → itt dolgozni az amulettek készítését, jellemzőit ⭕
-- Behivatkozni a [Mágiaellenállás oldalt](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye)  → itt vannak az amulettek ME hatásai leírva! ⭕
+[STUDY: Amulettek](STUDY.varazstargyak) oldal alján → itt dolgozni az amulettek készítését, jellemzőit ⭕
+
+[Mágiaellenállás oldalt](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye) behivatkozni → itt vannak az amulettek ME hatásai leírva! ⭕
 
 <br />
 

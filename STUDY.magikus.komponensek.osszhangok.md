@@ -1,11 +1,58 @@
 # Mágikus Komponensek, Összhangok
 
-Nagy része megvan az éles anyagban:
 ### → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
+
+A  gerinc és főkategóriák az éles anyagban már megvannak.
 
 <br />
 
 ⭕TODO: ezt az oldalt nagyon rendbe kell tenni. Frissíteni, témákat összevonni, összhangba hozni az Éles oldallal ⭕
+
+Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérdésekre bontani, hogy tárgyalható legyen. Ha kész, betenni az Agóra Mágia alá. Az alapkoncepció megvan az oldal legelején, de csomó kérdéses téma van még lejjebb.
+
+@"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható!
+
+<br />
+
+---
+### → [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalak
+
+- Az ott levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni
+- Vádő Amulettekre hivatkozni
+
+<br />
+
+---
+## Előny/Hátrány modell, `E +/-`, Komplexitás `+/-`
+
+⭕TODO: Összhangoknál is nézzük át a +/- Előny/Hátrány módosítókra átállást ⭕
+
+Mi adjon Erősség bónuszt és mi adjon Komplexitás könnyítést? (dobás bónusz, vagy Komplexitás levonás?)
+
+<br />
+
+---
+## Mágikus karmák
+
+Összevonni a Komponensek/Összhangokkal??
+
+<br />
+
+---
+##  Mágikus Státuszok
+
+Összehangokkal hogy kapcsolódjon?
+
+- varázsló jellemzői
+  - lelkiállapot
+  - szimpatikus viszont a célponttal
+- környezet
+- Hangulat, összhang
+
+Példa
+- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
+
+<br />
 
 ---
 ## Fókuszok, Emitterek
@@ -44,7 +91,7 @@ Nagy része megvan az éles anyagban:
 ---
 ## Kérdések ## ⭕
 
-### Komponensek elhagyása mágia Tradíció vagy Arkánum szintjeihez kötve?
+### Komponensek elhagyása mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
 
 - `< 6`: anyagi komponenesek kellenek
 - `6-9`: már nem kell anyagi komponens sem
