@@ -44,7 +44,13 @@ Mi adjon Erősség bónuszt és mi adjon Komplexitás könnyítést? (dobás bó
 ---
 ##  Mágikus Státuszok
 
-Összehangokkal hogy kapcsolódjon?
+Csak technikai jellegű dolgok jöjjenek ide. Ne legyen sok. Példák:
+
+- Mágikus fáradtság
+- Mágiavesztett
+- ‘0’ Aura
+
+Minden más **Összhang** legyen, pl. ezek is:
 
 - varázsló jellemzői
   - lelkiállapot
