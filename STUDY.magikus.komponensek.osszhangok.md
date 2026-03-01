@@ -48,7 +48,7 @@ Mi adjon Erősség bónuszt és mi adjon Komplexitás könnyítést? (dobás bó
 
 - varázsló jellemzői
   - lelkiállapot
-  - szimpatikus viszont a célponttal
+  - szimpatikus viszony a célponttal
 - környezet
 - Hangulat, összhang
 
