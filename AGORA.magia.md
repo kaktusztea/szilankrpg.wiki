@@ -12,7 +12,7 @@ Elég egy pár mondatos, hangulatos jelenet.
 
 Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
-🟢Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
+🟢 Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
 
 <br />
 

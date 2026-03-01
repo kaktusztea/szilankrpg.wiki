@@ -7,7 +7,7 @@ Feldolgozandó mágia témájú anyagok.
 ---
 ## Mágikus komponensek, összhangok
 
-Feldolgozni a **[STUDY](STUDY.magikus.komponensek.osszhangok)** oldalt.
+**[STUDY](STUDY.magikus.komponensek.osszhangok)** oldalt feldolgozni.
 
 <br />
 

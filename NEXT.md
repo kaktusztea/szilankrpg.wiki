@@ -2,7 +2,6 @@
 
 <br />
 
----
 ## Fogalmak egységesítése
 
 "Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni.

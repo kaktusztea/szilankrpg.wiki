@@ -8,7 +8,6 @@
 **Kapcsolódó fejezetek**
 - [Kezdeményező Érték](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#kezdem%C3%A9nyez%C5%91-%C3%A9rt%C3%A9k-k%C3%A9)
 - [Fegyveres Kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_01_kezdemenyezes.md)
-- [Varázslás Kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_01_kezdemenyezes.md#var%C3%A1zsl%C3%A1s-kezdem%C3%A9nyez%C3%A9se)
 
 ### Irányelv
 
@@ -155,4 +154,3 @@ Ha olyan speciális helyzet áll elő, hogy harcolni ÉS varázsolni is szeretn�
 - Viszont ha az alacsonyabb KÉ-típus értéket választod, akkor **bármelyik** támadási formát (mágia/harci) válaszhatod mikor rád kerül a sor
 - Többet is támadhatsz AKKOR ha a választott KÉ-típusban már többet tudsz támadni
 - Támadás/kör: a választott KÉ-típus által adott. Ha támadás típust váltasz, de azzal a típussal nem lenne meg az újabb támadás, akkor természetesen nem is kapod meg.
-
