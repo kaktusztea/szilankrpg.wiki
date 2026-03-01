@@ -167,7 +167,7 @@ Nem kerülnek KP-ba, a KM adja, vagy a játékos egyezik meg a KM-el, hogy felve
 
 Ezekből legyen pár hangulat színesítő példa-karma leírva, de lehessen újakat is alkotni kikötésekkel. Azaz legyen árnyoldala is, ne olyan legyen, ami mindig érvényesül (pl. „Ébren varázsló” :) és a KM is beleegyezzen. Versenyen csak a szabályrendszer által leírtak vehetőek fel.
 
-Ha valaki több ilyen karmát akar felvenni, az nem baj, de nem üssék egymást és csak a KM-el egyeztetve!
+Ha valaki több ilyen karmát akar felvenni, az nem baj, de ne üssék egymást és csak a KM-el egyeztetve!
 
 Sőt: lehetne úgy, hogy bizonyos szint fölött kötelezően fel kell venni ilyeneket és a KM mondja meg a hatást!! :)
 Tehát ha a karakter folyton éjszaka sunnyogva varázsolt, akkor megkapja pl a „**Sötétben varázsló**” összhang-karmát. Ennek hatására viszont nappal hátrány sújtja.
@@ -202,7 +202,7 @@ Azt totál lefedi ez a fejezet. Megírni.
 ## Példákat is írni az egyes komponensek használatához
 
 - Erő megnöveléséhez medvekarom, stb.
-- Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb.
+- Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb. Sőt esetleg a “cél” állatnak is egy darabkája. Pl medvekarom.
 
 <br />
 
@@ -251,5 +251,3 @@ Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szin
 ## Márk megjegyzése
 
 Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik. Ilyen például a levegő, vagy az élőlények jelenléte. El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából. Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában.
-
----
