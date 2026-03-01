@@ -40,6 +40,39 @@ Ha igen, mennyit, hogy számoljuk ki?
 <br />
 
 ---
+## Zónakiterjesztés: legyen fortély?
+
+Alapból csak szellemkézzel tudna kinyúlni a varázsló, de ezt felvéve tudna zónában is.
+
+Ne kelljen Aurahangolás Arkánum hozzá!
+
+<br />
+
+---
+## Plusz Rekesz - Aura pontból
+
+```
+X Aura pont → X Erősségű extra rekesz
+
+Példa:
+7 Aura pont → 1 db 7E rekesz
+```
+
+- Kelljen hozzá fortély?
+- Vagy egyes Tradíciók tudhassák csak ingyé'?
+- Vagy egyes Tradíciók vehessék csak fel fortélyból?
+
+<br />
+
+---
+## Távoli nagy `E` kitörés: lassabban jön létre
+
+Ennek a következménye:\
+Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` függvényében.
+
+<br />
+
+---
 ## Formula meta kategóriák
 
 [STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak)
