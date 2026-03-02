@@ -53,7 +53,7 @@ Ne kelljen Aurahangolás Arkánum hozzá!
 <br />
 
 ---
-## ## Egyes Formuláknak legyen max E tulajdonsága
+## Egyes Formuláknak legyen max E tulajdonsága
 
 Példa: Tűznyíl forma: `max 5E`
 
