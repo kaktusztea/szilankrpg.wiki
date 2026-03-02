@@ -1,4 +1,4 @@
-Ide migrálni a **07 Mágia main** ([odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.dok/07_km100_magia/km100_magia_v0.4.8.odt?raw=true), [pdf](https://github.com/kaktusztea/szilankrpg/blob/master/archive/pdf/km100_07_magia__main.pdf?raw=true)) doksit.
+# Magasmágia Tradíció
 
 ---
 ## Magasmágia hagyományok
@@ -47,7 +47,6 @@ Miben térjenek el?
 - ⭕Idézés (szellemek) (Codexből)
 - ⭕Ceremoniális mágiák (???)
 - 🔴Demonológia (lásd: Misztikus képzettségek)
-
 
 ### Ideamágia
 

@@ -1,3 +1,5 @@
+# Gyógyítás, gyógyulás
+
 Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
 Éles anyag: [Gyógyítás, Gyógyulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_gyogyitas_gyogyulas.md) főfejezet
@@ -247,4 +249,4 @@ Készítésükhöz mi kell?
 # Archív
 
 `TODO_HARC_#38.` ticket alatt egy (túl) részletes modell volt a gyógyulásra - sebek típusától függően, de elvetettük.\
-Archiválva ide: [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true)
+Archiválva ide: `archive/odt.work/done__LEZART_prob_todo.odt`

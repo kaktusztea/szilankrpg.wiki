@@ -149,7 +149,7 @@ Aura = 4 x 3 = 12
 ---
 ## ❌⚜️`MODELL-D`: TSz és Aurahangolás közti variált matematikai kapcsolat
 
-[8 modell - próbálkozás táblázatok](https://github.com/kaktusztea/szilankrpg/raw/master/archive/odt.work/aura.modell-b.ods?raw=true)
+8 modell - próbálkozás táblázatok: `archive/odt.work/aura.modell-b.ods`
 
 #### 🌀Előny-hátrány (C)
 

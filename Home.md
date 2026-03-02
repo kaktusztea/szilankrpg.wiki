@@ -213,9 +213,10 @@
 
 - [ADR.pszi.archive](ADR.pszi.archive)
 - [/archive könyvtár](https://github.com/kaktusztea/szilankrpg/tree/master/archive)
-  - [archiv_torolt_fortelyok.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/archiv_torolt_fortelyok.odt?raw=true)
-  - [LEZART_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__LEZART_prob_todo.odt?raw=true),  [NYITOTT_prob_todo.odt](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/done__NYITOTT_prob_todo.odt?raw=true) (feldolgozva)
-  - [Sebzés és VÉ csökkentés adminisztratív lépéseinek száma (odt)](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt?raw=true)
+  - `archiv_torolt_fortelyok.odt`, `archive/odt.work/archiv_torolt_fortelyok.odt`
+  - `archive/odt.work/done__LEZART_prob_todo.odt`,
+  - NYITOTT_prob_todo.odt: `archive/odt.work/done__NYITOTT_prob_todo.odt` (feldolgozva)
+  - Sebzés és VÉ csökkentés adminisztratív lépéseinek száma: `archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt`
   - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
 
 ---

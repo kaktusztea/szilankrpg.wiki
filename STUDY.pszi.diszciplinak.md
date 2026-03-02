@@ -105,7 +105,9 @@ Review kell.
 <br />
 
 ---
-### [Kráni-pszi](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf?raw=true)
+### Kráni-pszi
+
+`archive/odt.dok/06_km100_pszi/A_krani_pszi_utk.pdf`
 
 - Tudat-fa
 - Elme megnyitása
