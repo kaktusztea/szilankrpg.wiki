@@ -53,6 +53,12 @@ Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérd�
 
 Mi adjon Erősség bónuszt és mi adjon Komplexitás könnyítést? (dobás bónusz, vagy Komplexitás levonás?)
 
+```
+❗❗
+Összhang:  Erősség deltát ad
+Komponens: Kompexitás deltát ad
+```
+
 <br />
 
 ---
@@ -247,9 +253,10 @@ TODO: hogy jelenítsük meg az adatlapon?
 <br />
 
 ---
-### Adatmező
+## Adatmező
 
 Minden varázslatnál lenne ilyen adatmező. Példa:
+
 ```
 Komponens/Összhang {bónusz/követelmény}: "együttállás: túlvilági lény jelenléte"
     ((jelleg)): (Komponens kategória) (alkategória)

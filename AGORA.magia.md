@@ -14,6 +14,10 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 
 🟢 Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
 
+🟡Márk: ((ide írd))
+
+🟣Freevo: ((ide írd))
+
 <br />
 
 ---
@@ -47,6 +51,14 @@ Alapból csak szellemkézzel tudna kinyúlni a varázsló, de ezt felvéve tudna
 Ne kelljen Aurahangolás Arkánum hozzá!
 
 <br />
+
+---
+## ## Egyes Formuláknak legyen max E tulajdonsága
+
+Példa: Tűznyíl forma: `max 5E`
+
+Nem tudsz több energiát belesűríteni.
+
 
 ---
 ## Plusz Rekesz - Aura pontból
