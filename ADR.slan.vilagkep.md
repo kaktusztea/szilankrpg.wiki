@@ -122,7 +122,10 @@ követelménye:
 ---
 ## Hasznos anyagok
 
-### [Magyar Gergely cikke](https://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/kasztok/j%C3%A1tszhat%C3%B3-kasztok/harcm%C5%B1v%C3%A9sz-slan-f%C5%91kaszt/harcm%C5%B1v%C3%A9sz/slan-r273/)
+### Magyar Gergely cikke
+
+Dead link:
+`https://kalandozok.hu/cikkgyujtemeny/kieg%C3%A9sz%C3%ADt%C5%91k/kasztok/j%C3%A1tszhat%C3%B3-kasztok/harcm%C5%B1v%C3%A9sz-slan-f%C5%91kaszt/harcm%C5%B1v%C3%A9sz/slan-r273/)`
 
 Átnézni. Ha kész a rendszer megkeresni e-mailben, hogy hajlandó-e adaptálni az ő írását. Ad-e engedélyt, stb.
 
