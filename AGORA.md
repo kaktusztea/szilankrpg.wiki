@@ -5,6 +5,15 @@
 <br />
 
 ---
+## Checkpoint
+
+**Csapat Szilánkért** lehessen Checkpoint-ot csinálni és visszaállni rá?
+
+Csak `1` jelenettel korábbra és legközelebb mások lesznek a körülmények. A Sors keze.
+
+<br />
+
+---
 ## Bálint: `k20` adjon `2` VÉ csökkentést
 
 Mégis meghagynám a `k20T` dobásnál a `20`-as dobás kiemelt `2` értékét.
@@ -21,6 +30,30 @@ Pengeelőny:    2 + k20T (2,3,4)
 ```
 
 De a legfelső értékek ugye csak `k20` dobásnál vannak.
+
+<br />
+
+---
+## Manőver - Megakasztás fázis
+
+Ez is okozzon VÉ csökkentést sikertelenség esetén?
+
+Vagy csak ha sikeres a Megakasztás?
+
+Szerintem ne okozzon VÉ csökkentést sikertelenség esetén.
+
+<br />
+
+---
+## Új: Manőver: Áttörés (MEV)
+
+- Nehezít:
+  - pajzs ellen
+  - pajzsfal ellen
+- Össze/különvonni ezekkel???
+  - Átsiklás
+  - Lábsöprés / Öklelés  (mindkettő feldöntés)
+    - itt Erő különbség számitson??
 
 <br />
 

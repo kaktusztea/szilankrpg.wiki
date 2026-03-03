@@ -2,6 +2,23 @@
 
 <br />
 
+<br />
+
+----
+## Öklelés manővert átnevezni
+
+Új név: Felöklelés
+
+(Segédlet pdf-ben is!)
+
+<br />
+
+---
+## 069_03_MGT
+
+Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
+
+---
 ## Fogalmak egységesítése
 
 "Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni.
