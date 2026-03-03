@@ -30,15 +30,15 @@ Lehet, hogy  ez az oldal csak tartalomjegyzék az korábbi oldalakra??
 Ha másik személy a mágia célpontja, akkor Auraérintés kell.
 
 ```
-Varázsló       Célpont
-  akarat        Mágiaellenállás
+Mágia       Célpont
+ akarata     Mágiaellenállás
 
 Aura           Aura
 + összhangok   +összhangok
 + k20          +10
 ```
 
-Ha a támadóé eléri a a lentiekkel.
+Ha a Mágia akarata eléri aCélpont Mágiaellenállását (ME), akkor folytatni a lentiekkel.
 
 ---
 ## 2. Varázslat Erőssége, Kimerülés
