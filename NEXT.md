@@ -2,12 +2,10 @@
 
 <br />
 
-<br />
-
 ----
-## Öklelés manővert átnevezni
+## Lábsöprés/Öklelés manővert átnevezni
 
-Új név: Felöklelés
+Új név: "Lábsöprés/Felöklelés"
 
 (Segédlet pdf-ben is!)
 
