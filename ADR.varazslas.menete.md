@@ -46,7 +46,7 @@ Ha a Mágia akarata eléri aCélpont Mágiaellenállását (ME), akkor folytatni
 - [ADR: Varázslat Erőssége](ADR.varazslat.erossege)
 - [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
 
-- Ezen Erősség ellen lehet majd Fürkészni, Destruálni más mágiatudók által.
+- Ezen Erősség ellen lehet majd Fürkészni, Destruálni más mágiatudók által. Ne inkább a Mágia Akarata ellen…?
 - Az **Időtartam** kitolás is ezt az értéket tolja fel.
 
 ---
