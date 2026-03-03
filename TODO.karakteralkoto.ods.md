@@ -24,9 +24,9 @@
 ### Good to Have
 
 - Előny/Hátrány legördülőből: condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
-- [import pandas](https://pandas.pydata.org/docs/reference/api/pandas.read_json.html)
+- import pandas: `https://pandas.pydata.org/docs/reference/api/pandas.read_json.html`
 - Duplikátumok ellenőrzése (képzettség, fortély) automatikusan ha kétszer is ugyanazt választottuk ki egy legördülőből
-https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/
+  `https://www.sbzsystems.com/general-help-issues-cat/eyresi-diplotypon-eggrafon-se-excel-me-libre-office/`
 
 <br />
 

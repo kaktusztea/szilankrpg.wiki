@@ -43,7 +43,7 @@ https://github.com/kaktusztea/szilankrpg/actions/workflows/spellcheck.yml
 
 <br />
 
-**.github/workflows/spellcheck.yaml** 
+**.github/workflows/spellcheck.yaml**
 ```
 name: Spell Check
 on: [push]
@@ -78,7 +78,7 @@ jobs:
           rm -rf dictionaries/hu_HU
 ```
 
-**github/spellcheck-config.yaml** 
+**github/spellcheck-config.yaml**
 ```
 matrix:
 - name: Markdown
@@ -126,8 +126,8 @@ hunspell -d dictionaries/hu_HU/hu_HU -i utf-8
 
 Ez még nem aktív, de ezt a python libraryt érdemes majd használni.
 
-- Hunspell: https://github.com/nytud/hunspellpy
-- aff, dic files (nem tudom, kell -e): [innen](http://hlt.sztaki.hu/resources/hunspell/Hungarian/)
+- Hunspell: `https://github.com/nytud/hunspellpy`
+- aff, dic files (nem tudom, kell -e): `https://hlt.sztaki.hu/resources/hunspell/Hungarian/)`
 ```
 import hunspellpy.hunspellpy as hunspell
 h = hunspell.HunspellPy()

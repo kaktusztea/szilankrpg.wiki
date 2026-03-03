@@ -21,7 +21,8 @@ Követelmény:
 Hang hordozza a varázslatát, nem szellemkéz (?).
 
 ## Bárd varázslatok táblázat
-http://users.atw.hu/atlantisz/magus/D20/Varazslatok-Pszi/Bardmagia.pdf
+
+`http://users.atw.hu/atlantisz/magus/D20/Varazslatok-Pszi/Bardmagia.pdf`
 
 
 ### Vakság varázslat
