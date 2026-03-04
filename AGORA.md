@@ -14,26 +14,6 @@ Csak `1` jelenettel korábbra és legközelebb mások lesznek a körülmények. 
 <br />
 
 ---
-## Bálint: `k20` adjon `2` VÉ csökkentést
-
-Mégis meghagynám a `k20T` dobásnál a `20`-as dobás kiemelt `2` értékét.
-
-Igen, így Pengeelőnyben lehetséges a `-4 VÉ` csökkentés, ami nagyobb, mint a találatkor bekapott `-3 VÉ`, de szerintem ez nem baj.
-
-Ez lehet egy olyan mozdulat, amitől pl. az ellenfél megcsúszik, vagy különösen nehezen tud hárítani. És kicsit színesítene is.
-
-
-```
-Pengehátrány:  1 + k20T (1,2,3)
-Alappenge:     1 + k20T (1,2,3)
-Pengeelőny:    2 + k20T (2,3,4)
-```
-
-De a legfelső értékek ugye csak `k20` dobásnál vannak.
-
-<br />
-
----
 ## Manőver - Megakasztás fázis
 
 Ez is okozzon VÉ csökkentést sikertelenség esetén?
