@@ -12,7 +12,7 @@
 ## Terv
 
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
-- `2.` **AGÓRA**: [Képzettség review Proton Sheets](https://drive.proton.me/urls/PG22KJBNG4#fRaotOA3jfKc) - NEXT: Észlelés
+- `2.` **AGÓRA**: Képzettség review Proton Sheets - NEXT: Észlelés
 - `3.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan) - [Diszciplínák](STUDY.pszi.diszciplinak)
