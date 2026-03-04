@@ -56,9 +56,9 @@ Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-k
 <br />
 
 ---
-## Vannak még fortély követelmények ([harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md))
+## Harci fortélyok követelményei ([harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md))
 
-Ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni. Mi legyen?
+Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni magasabb szinteken. Mi legyen?
 
 Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
 
