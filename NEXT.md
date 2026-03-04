@@ -2,16 +2,6 @@
 
 <br />
 
-----
-## Lábsöprés/Öklelés manővert átnevezni
-
-Új név: "Lábsöprés/Felöklelés"
-
-(Segédlet pdf-ben is!)
-
-<br />
-
----
 ## 069_03_MGT
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
@@ -55,7 +45,7 @@ Ellenpróbássá alakítani.
 
 A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
 
-Van olyan próba egyáltalán, amikor nem ellenpróbás a szitu?
+Van olyan próba egyáltalán, amikor nem ellenpróbás a szitu? Szerintem nincs.
 
 <br />
 
