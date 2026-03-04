@@ -30,10 +30,7 @@ Szerintem ne okozzon VÉ csökkentést sikertelenség esetén.
 - Nehezít:
   - pajzs ellen
   - pajzsfal ellen
-- Össze/különvonni ezekkel???
-  - Átsiklás
-  - Lábsöprés / Öklelés  (mindkettő feldöntés)
-    - itt Erő különbség számitson??
+- Össze/különvonni "Átsiklás" Manőverrel?
 
 <br />
 
