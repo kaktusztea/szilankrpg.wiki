@@ -30,7 +30,7 @@ Szerintem ne okozzon VÉ csökkentést sikertelenség esetén.
 - Nehezít:
   - pajzs ellen
   - pajzsfal ellen
-- Össze/különvonni "Átsiklás" Manőverrel?
+- Össze/különvonni [Átsiklás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#%C3%A1tsikl%C3%A1s) Manőverrel?
 
 <br />
 
