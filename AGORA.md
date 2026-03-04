@@ -56,7 +56,7 @@ Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-k
 <br />
 
 ---
-## Harci fortélyok követelményei ([harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md))
+## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei 
 
 Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni magasabb szinteken. Mi legyen?
 
