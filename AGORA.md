@@ -5,38 +5,6 @@
 <br />
 
 ---
-## Manőver - Megakasztás fázis
-
-Ez is okozzon VÉ csökkentést sikertelenség esetén?
-
-🟢 Agóra: Ne.
-
-<br />
-
----
-## Karakteralkotóban Pajzs VÉ adódjon hozzá a VÉ értékekhez?
-
-Azért kérdezem, mert csak akkor van értelme, ha a játékos tudja manipulálni a karakterlapot, mert ha pl. nem veszi fel a pajzsot, vagy leteszi, akkor nem valós értéket mutat a táblázat.
-
-🟢 Agóra: Legyen egy boolean 0/1 vagy checkbox, mint a "Páncél viselve".
-
-<br />
-
----
-## Edge case: Elpuszíthatatlan fortély
-
-Adott egy karakter:
-- [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md) fortély: `2.fok`
-- Már van korábbi sérülés, amiből `ÉP` és `FP`-t is elszenvedett már
-- Aktuális Sebesülés: `1 ÉP` lenne.
-
-Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-ket, viszont itt rögtön `FP`-vé változik.
-
-🟢Agóra: `1 ÉP` mindenképp menjen be. Ott még nem muxik a fortély. 3 ÉP-től megy,.
-
-<br />
-
----
 ## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei
 
 Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni magasabb szinteken. Mi legyen?

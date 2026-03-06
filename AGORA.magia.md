@@ -21,50 +21,13 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 <br />
 
 ---
-## Varázsolni csak a Tradíció 3. szintjétől lehessen
+## [Mágiaelmélet](STUDY.magiaelmelet)
 
-🟢 Agóra: ezt átírni:
+Először ezt kéne megalkotni/véglegesíteni. Minden erre épül.
+Lore-t is kidolgozni, ne csak alapmechanikát.
 
-[Itt van Élesben](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md#m%C3%A1giaismeret): "Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudást nyújt."
-
-<br />
-
----
-## [Gyors varázsló fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/gyors_varazslo.md)
-
-Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély?
-
-🟢 Agóra: Ne. Egységes KÉ van.
-
-<br />
-
----
-## Varázslás után más Akciókat csinálhat a varázsló?
-
-Ha igen, mennyit, hogy számoljuk ki?
-
-🟢 Agóra:
-063_02_akcio_fogalma - ezt közösen át kéne beszélni.
-063_03_mozgas_harc_kozben
-    Extra mozgás a körben  - aktualizálni
-
-`1.` Free
-- Beszólni, kiáltani
-- Koncentrálást fenttartani
-
-`2.` Mozgás
-
-- Ajtót kinyitni is idetartozik.
-- Fedezékbe ugrás is ide.
-
-`3.` Akció: Támadás/Varázslás   (1 db van mindenkinek)
-- Leadom összes támadásom
-  - Ha nem adom le az összeset, akkor elvesztegetem - NEM átváltható másra.
-- Leadom az 1 db varázslatom
-- Képzettség használat
-
-Az Akció átváltható +1 extra Max Mozgásra (ez már megvan)
-
+- 9-es szám egy fundamentum
+- Szférák/Arkánumok/Metódusok
 
 <br />
 
@@ -75,9 +38,11 @@ Alapból csak szellemkézzel tudna kinyúlni a varázsló, de ezt felvéve tudna
 
 Ne kelljen Aurahangolás Arkánum hozzá!
 
-🟡Márk: Legyen Aurahangolás. Képzettség biztos tudása.
+🟡Márk:
+- Zóna: Legyen Aurahangolás Arkánum biztos tudása.
+- Szellemkéz is Aurahangolás Arkánum alatti tudás legyen. Ha nincs meg, akkor érintéssel megy csak. VAGY szemkontaktus ("Ne hagyd, hogy a banya megérintsen!).
 
-🟡Márk: Szellemkéz is Aurahangolás tudás. Ha nincs meg, akkor érintéssel megy csak. VAGY szemkontaktus.
+🟢 Agóra: még Freevóval is megbeszélni
 
 ```
 3.szint: Szellemkéz
@@ -96,6 +61,8 @@ Nem tudsz több energiát belesűríteni.
 
 🟡Márk: Ne.
 
+🟢 Agóra: még Freevóval is megbeszélni
+
 <br />
 
 ---
@@ -113,7 +80,9 @@ Példa:
 - Vagy egyes Tradíciók vehessék csak fel fortélyból?
 - 🟡Márk: Legyen az Aurahangolás Arkánumnak része (formulája)
 
-🟢 Agóra: Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet.
+🟢 Agóra:
+- Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet.
+- A fenti átváltást még Freevóval is megbeszélni
 
 <br />
 
@@ -123,7 +92,9 @@ Példa:
 Ennek a következménye:\
 Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` függvényében.
 
-🟡Márk: a létrejövés gyorsaságát lehet gyorsítani a Komplexitás növelésével.
+🟡Márk: a létrejövés gyorsaságát lehessen gyorsítani a Komplexitás növelésével.
+
+🟢 Agóra: még Freevóval is megbeszélni
 
 <br />
 
@@ -150,14 +121,7 @@ Akár oda is lehet írni majd az egyes Formulák adatlapjára is a meta-kategór
 <br />
 
 ---
-## [Mágiaelmélet](STUDY.magiaelmelet)
-
-Először ezt kéne véglegesíteni. Minden erre épül.
-
-<br />
-
----
-## [Szférák, Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md)
+## [Szférák, Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md) és [Metódusok](STUDY.magia.metodusok)
 
 - Gondoljuk újra a csoportokat
 - Antyss Szférák közé (Melyik fajé legyen, mint Faj misztérium?)
@@ -166,13 +130,12 @@ Először ezt kéne véglegesíteni. Minden erre épül.
 Csendmágia, Fénymágia hova kerüljön mi legyen? Szféra/Arkánum/Metódus?
 
 Figyelembe venni❗
-- [ADR: varázslás Metódusok](STUDY.magia.metodusok): mi legyen Metódus, mi Arkánum?
+- Mi legyen Metódus, mi Arkánum?
 - [RAW mágia ötletek](RAW.magia): az itt leírt varázslatokat, arkánum-ötleteket, jelenségeket is figyelembe venni.
 
----
-## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
-
-Kidolgozni őket, kapcsolatukat az arkánumokkal
+Slan, Fejvadász esetleg ebbe a rendszerbe legyenek illeszthetőek? Tehát mágia arkánumok lennének a Chi ismereteik
+- Slan Tradíció + Chi Arkánum
+- Fejvadász tradíció + Chi Arkánum (de más formulák)
 
 <br />
 

@@ -2,6 +2,29 @@
 
 ## Csinálható
 
+-----
+## Új: Összecsapás fül
+
+Harcértékek fül:
+
+- checkbox minden fegyver mellé: nálam van -e
+
+Új: Összecsapás fül:
+
+- Végső harcértékek (kék táblázat) (csak azokból, amik nálam vannak)
+  - Beklikelhető az aktuálisan használt.
+  - Csak a beklikkeltek legyenek kontrasztosak, hogy ne legyen zavaró a többi.
+  - A többi fegyversor legyen szürke
+- Kétkezes harc táblázat
+- SP-ÉP táblázat
+- 4 féle SFÉ értéke (csak) + Lefedettség %
+- VÉ veszteség
+- ÉP táblázat
+
+---
+## Vegyes
+
+- Pajzs kézben: Legyen egy boolean 0/1 vagy checkbox, mint a "Páncél viselve".
 - Unicode karakteres fortélyok vlookup-ban nem muxik (pl. Ősi kultúrák ismerete)
 - [CÉ Módosítók](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k): Karakteralkotóba tegyük be ezeket is választható menübe
 - BUG: Íves bónusz helye jobb vagy bal oldalon

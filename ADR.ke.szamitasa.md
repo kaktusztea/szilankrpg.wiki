@@ -19,9 +19,6 @@
 <br />
 
 ---
-### `KÉ` számítása
-
-
 ### Mivel dobjunk?
 
 `k20` ✅
@@ -86,10 +83,6 @@ KÉ dobás: 52
 
 Maradjon.
 
-### Fortély: Gyors varázsló ✅
-
-Maradjon.
-
 ### Fortély: Gyors Kezdeményezés (`3`) ✅
 
 ```
@@ -102,22 +95,37 @@ Bónuszok fokonként
 <br />
 
 ---
-### Varázskeret & Harckeret
+### Akciók száma: `1 db / kör` mindenkinek
 
-Ha keverjük kör közben: ütők ÉS varázslok ugyanabban a körben, mi legyen?
-- a kisebb számít: `MIN(harci támadás db, varázslás db)`
-- Ha ez nincs leírva, beírni.
+Egy körben ezeket teheted meg
+- Szabad cselekvések
+- Mozgás
+- `1 db` Akció
 
-🟡 Márk: **Formula Sebesség** legyen fix, így megvan fixen, hogy hányszor varázsolhatok egy körben ⭕TODO⭕
 
-<br />
+`1.` Szabad cselekvések
 
----
-### Akciók száma
+Ezek nem igényelnek semmit.
+- Beszólni egyet, kiáltani
+- Koncentrálást fenntartani
 
-- Annyi db, mint ahány támadásod ✅
-- Egy körben `max 1 db` Akciót csinálhatsz, ami nem varázslás, vagy harc - és ez is `1db` Támadást elhasznál ✅
-- `1 db` Akcióért cserébe Taktikát válthatok harc közben ❌
+`2.` Mozgás
+
+```
+Max Mozgás egy körben =
+   (5 + Gyorsaság) méter
+```
+
+A Mozgás alá tartzonak ezek a cselekedetek is:
+- Ajtót kinyitni
+- Fedezékbe ugrani
+
+`3.` Mindenkinek `1db` Akciója van körönként
+- Leadom összes támadásom. Nem váltható át `1-1` támadás semmi másra.
+- Leadom az 1 db varázslatom.
+- Képzettség használat
+
+Maga az `1 db` Akció átváltható: +1 extra Max Mozgásra (ez már megvan)
 
 <br />
 

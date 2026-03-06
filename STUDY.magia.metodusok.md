@@ -63,7 +63,7 @@ Mind `3` fokú fortély.
 - Megkötés    / ⭕titkos alkímia? (CX)⭕
 - Rituális/Tánc mágia
 - Szexuálmágia
-- Szimpatikus mágia   (🟡Márk: vagy Metamágia?)
+- Szimpatikus mágia   (🟡Márk: vagy Metamágia?;;  "Igaz név" használata is ide jön)
 - Hívás/Idézés ?
 - Űzés ?
 - Írányítás ?

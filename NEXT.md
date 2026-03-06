@@ -2,6 +2,123 @@
 
 <br />
 
+
+---
+## Áttörés Manőver
+
+Befejezni, félkész most.
+
+<br />
+
+---
+## Manőver - Megakasztás fázis
+
+Ha sikertelen a Megakasztás, az NEM okoz VÉ csökkentést.
+
+🟢 Agóra: ✅
+
+<br />
+
+---
+## Karakteralkotóban Pajzs viselve boolean
+
+🟢 Agóra:
+Ha True, akkor VÉ értéke adódjon hozzá a VÉ fegyveres VÉ értékekhez.
+Legyen egy boolean 0/1 vagy checkbox, mint a "Páncél viselve".
+
+<br />
+
+---
+## Cselekedetek 1 körben
+
+🟢 Agóra: csak 1 Akció lesz.
+063_02_akcio_fogalma
+063_03_mozgas_harc_kozben
+    Extra mozgás a körben  - aktualizálni
+
+⭕TODO: Átírni az Akció oldalakat. Már ne az legyen a top level, hanem a KÖR. Aminek része 1 Akció.
+
+Egy körben ezeket teheted meg
+- Szabad cselekvések
+- Mozgás
+- `1 db` Akció
+
+
+`1.` Szabad cselekvések
+
+Ezek nem igényelnek semmit.
+- Beszólni egyet, kiáltani
+- Koncentrálást fenntartani
+
+`2.` Mozgás
+
+```
+Max Mozgás egy körben =
+   (5 + Gyorsaság) méter
+```
+
+A Mozgás alá tartzonak ezek a cselekedetek is:
+- Ajtót kinyitni
+- Fedezékbe ugrani
+
+`3.` Mindenkinek `1db` Akciója van körönként
+- Leadom összes támadásom. Nem váltható át `1-1` támadás semmi másra.
+- Leadom az 1 db varázslatom.
+- Képzettség használat
+
+Maga az `1 db` Akció átváltható: +1 extra Max Mozgásra (ez már megvan)
+
+<br />
+
+
+---
+## Edge case: Elpuszíthatatlan fortély
+
+Adott egy karakter:
+- [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md) fortély: `2.fok`
+- Már van korábbi sérülés, amiből `ÉP` és `FP`-t is elszenvedett már
+- Aktuális Sebesülés: `1 ÉP` lenne.
+
+Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-ket, viszont itt rögtön `FP`-vé változik.
+
+🟢Agóra: `1 ÉP` mindenképp menjen be. Ott még nem muxik a fortély. 3 ÉP-től megy,.
+
+<br />
+
+------
+## Felmérés
+
+Harci jártasság felmérése
+
+Nehézségek
+`1.` Legnehezebb: harc előtt
+`2.` 1 kör harc után alacsonyabb
+`3.` 2 kör harc után még alacsonyabb
+...
+
+- Harcmodor képzettségpróba kell hozzá. (Legmagasabb Harcmodorod + Érzékenység) értékkel dobsz
+
+Mit tudhatok meg:
+- Mennyire képzett a másik?
+- Jobb/gyengébb nálam?
+- Ki a gyenge láncszem a másik csapatban?
+- Sebesült -e
+- adott fegyverben járatos -e (neked is járatosnak kell lenned benne)
+- fortélyok meglétének felmérésére is vonatkozik (van -e pajzshasználat fortélya, mekkora)
+
+<br />
+
+------
+## Harci tettetés
+
+- Harcmodor képzettségpróba kell hozzá.  (Aktuális Harcmodorod + Ügyesség) értékkel dobsz
+- Alacsonyabb harcértékekkel harcolsz, mint a valós, hogy átverd ellenfeled
+- Megadod, mennyivel legyen alacsonyabb TÉ/VÉ értéked.
+- TÉ/VÉ értéke együtt csökkenthető `5`-ös lépésekkel.
+
+<br />
+
+---
 ## 069_03_MGT
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
