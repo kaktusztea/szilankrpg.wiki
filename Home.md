@@ -13,7 +13,7 @@
 
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
 - `2.` **AGÓRA**: Képzettség review Proton Sheets - NEXT: Észlelés
-- `3.` **AGÓRA**: [Faj képességek modellezése](AGORA#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
+- `3.` **AGÓRA**: [Faj képességek modellezése](AGORA.magia#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
 - `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan) - [Diszciplínák](STUDY.pszi.diszciplinak)
 - `6.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
