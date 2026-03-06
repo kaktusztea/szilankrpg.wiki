@@ -3,11 +3,9 @@
 <br />
 
 ---
-## Karakteralkotóban Pajzs viselve boolean
+## Karakteralkotó új Harc fül
 
-🟢 Agóra:
-Ha True, akkor VÉ értéke adódjon hozzá a VÉ fegyveres VÉ értékekhez.
-Legyen egy boolean 0/1 vagy checkbox, mint a "Páncél viselve".
+Az ÉP táblázat nem muxik.
 
 <br />
 
