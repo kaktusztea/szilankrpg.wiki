@@ -5,21 +5,7 @@
 -----
 ## Új: Összecsapás fül
 
-Harcértékek fül:
-
-- checkbox minden fegyver mellé: nálam van -e
-
-Új: Összecsapás fül:
-
-- Végső harcértékek (kék táblázat) (csak azokból, amik nálam vannak)
-  - Beklikelhető az aktuálisan használt.
-  - Csak a beklikkeltek legyenek kontrasztosak, hogy ne legyen zavaró a többi.
-  - A többi fegyversor legyen szürke
-- Kétkezes harc táblázat
-- SP-ÉP táblázat
-- 4 féle SFÉ értéke (csak) + Lefedettség %
-- VÉ veszteség
-- ÉP táblázat
+Pajzs rongálódás
 
 ---
 ## Vegyes
