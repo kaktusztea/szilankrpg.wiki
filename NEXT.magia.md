@@ -5,27 +5,6 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
-## [Gyors varázsló fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/gyors_varazslo.md)
-
-Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély?
-
-🟢 Agóra: NE. Egységes KÉ van. Törölni a doksiból.
-
-<br />
-
----
-## Varázsolni csak ...
-
-- Tradíció 3. szintjétől lehessen
-- Arkánumot csak a 3.szintjétől lehessen használni
-
-🟢 Agóra: ezt átírni:
-
-[Itt van Élesben](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md#m%C3%A1giaismeret): "Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudást nyújt."
-
-<br />
-
----
 ## Mágikus komponensek, összhangok
 
 **[STUDY](STUDY.magikus.komponensek.osszhangok)** oldalt feldolgozni.

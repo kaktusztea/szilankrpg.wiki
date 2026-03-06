@@ -23,6 +23,17 @@ Lehet, hogy  ez az oldal csak tartalomjegyzék az korábbi oldalakra??
 <br />
 
 ---
+## Megkötések
+
+Varázsolni csak az alábbi szintktől lehet:
+- Tradíció: `3.szint`
+- Arkánum: `3.szint`
+
+Ezek alatt csak nagyon elméleti, alaptudást nyújt.
+
+<br />
+
+---
 ⭕TODO: kibővteni. Rekeszek, stb.
 
 ## 1. Auraérintés, Aurapárbaj
