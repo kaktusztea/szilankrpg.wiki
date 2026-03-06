@@ -20,6 +20,8 @@ Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
 - Legyen mindkettő ([Szellemi Tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_00_szellemi_tradiciok.md))?
 - Fontos, hogy tudjon hasznos tagja lenni a csapatnak. Bár... NJK-nak is jó lehet.
 
+🟡 Márk: a Slan a specializált `1:1` felállás esetén a legjobb.
+
 <br />
 
 ---

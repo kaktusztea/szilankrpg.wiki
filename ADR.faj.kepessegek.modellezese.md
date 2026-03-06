@@ -70,6 +70,11 @@ Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://gith
 ---
 ## Fajok és arkánumaik
 
+⭕ Faj/Kultúra. Tehát ne legyen egységes. Északi-Elf, Déli-Elf.
+
+⭕ Először kitalálni érdekes ötleteket. Pl. Álomjárók. És utána besorolni egy faj/kultúra alá.
+
+
 - Elar: Aura
   - auralátás, aura-hangolás, aurapajzs, érzelmi/térbeli lenyomatok olvasása, finom befolyásolása
 - Feenhar: Elemi mágia

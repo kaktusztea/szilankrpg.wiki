@@ -21,9 +21,9 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 <br />
 
 ---
-## Varázsolni jelenleg csak a Tradíció 6. szintjétől lehet
+## Varázsolni csak a Tradíció 3. szintjétől lehessen
 
-Ez megmaradjon? Ez egy régi szabály.
+🟢 Agóra: ezt átírni:
 
 [Itt van Élesben](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md#m%C3%A1giaismeret): "Ha van **Tradíció** képzettség `3` és `6`. szint között, akkor lehet mágiaiskolákat tanulni, de legfeljebb `1.` és `2.` szinten. Ez csak nagyon elméleti alaptudást nyújt."
 
@@ -34,12 +34,37 @@ Ez megmaradjon? Ez egy régi szabály.
 
 Megmaradjon, vagy elég a [Gyors kezdeményezés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyors_kezdemenyezes.md) fortély?
 
+🟢 Agóra: Ne. Egységes KÉ van.
+
 <br />
 
 ---
 ## Varázslás után más Akciókat csinálhat a varázsló?
 
 Ha igen, mennyit, hogy számoljuk ki?
+
+🟢 Agóra:
+063_02_akcio_fogalma - ezt közösen át kéne beszélni.
+063_03_mozgas_harc_kozben
+    Extra mozgás a körben  - aktualizálni
+
+`1.` Free
+- Beszólni, kiáltani
+- Koncentrálást fenttartani
+
+`2.` Mozgás
+
+- Ajtót kinyitni is idetartozik.
+- Fedezékbe ugrás is ide.
+
+`3.` Akció: Támadás/Varázslás   (1 db van mindenkinek)
+- Leadom összes támadásom
+  - Ha nem adom le az összeset, akkor elvesztegetem - NEM átváltható másra.
+- Leadom az 1 db varázslatom
+- Képzettség használat
+
+Az Akció átváltható +1 extra Max Mozgásra (ez már megvan)
+
 
 <br />
 
@@ -50,15 +75,28 @@ Alapból csak szellemkézzel tudna kinyúlni a varázsló, de ezt felvéve tudna
 
 Ne kelljen Aurahangolás Arkánum hozzá!
 
+🟡Márk: Legyen Aurahangolás. Képzettség biztos tudása.
+
+🟡Márk: Szellemkéz is Aurahangolás tudás. Ha nincs meg, akkor érintéssel megy csak. VAGY szemkontaktus.
+
+```
+3.szint: Szellemkéz
+6.szint: Zónában
+???
+```
+
 <br />
 
 ---
 ## Egyes Formuláknak legyen max E tulajdonsága
 
-Példa: Tűznyíl forma: `max 5E`
+Példa: Tűznyíl forma: `max 5E`.
 
 Nem tudsz több energiát belesűríteni.
 
+🟡Márk: Ne.
+
+<br />
 
 ---
 ## Plusz Rekesz - Aura pontból
@@ -73,6 +111,9 @@ Példa:
 - Kelljen hozzá fortély?
 - Vagy egyes Tradíciók tudhassák csak ingyé'?
 - Vagy egyes Tradíciók vehessék csak fel fortélyból?
+- 🟡Márk: Legyen az Aurahangolás Arkánumnak része (formulája)
+
+🟢 Agóra: Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet.
 
 <br />
 
@@ -82,6 +123,8 @@ Példa:
 Ennek a következménye:\
 Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` függvényében.
 
+🟡Márk: a létrejövés gyorsaságát lehet gyorsítani a Komplexitás növelésével.
+
 <br />
 
 ---
@@ -89,7 +132,7 @@ Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` fü
 
 [STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak)
 
-🟢Bálint: mielőtt újragondoljuk a Szférákat/Arkánumokat: az egyes Tradíciók varázslatait szerintem [meta-kategóriákba](#formula-meta-kateg%C3%B3ri%C3%A1k) tegyük ÉS **címkézzük** őket Arkánumokkal. Tehát NE Arkánumok alá tegyük a varázslatokat, mert sok van, aminél több Arkánum kell.
+🟢 Bálint: mielőtt újragondoljuk a Szférákat/Arkánumokat: az egyes Tradíciók varázslatait szerintem [meta-kategóriákba](#formula-meta-kateg%C3%B3ri%C3%A1k) tegyük ÉS **címkézzük** őket Arkánumokkal. Tehát NE Arkánumok alá tegyük a varázslatokat, mert sok van, aminél több Arkánum kell.
 
 ### Példa: ✨"**Élőholt értelme**" formula
 
@@ -107,6 +150,13 @@ Akár oda is lehet írni majd az egyes Formulák adatlapjára is a meta-kategór
 <br />
 
 ---
+## [Mágiaelmélet](STUDY.magiaelmelet)
+
+Először ezt kéne véglegesíteni. Minden erre épül.
+
+<br />
+
+---
 ## [Szférák, Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md)
 
 - Gondoljuk újra a csoportokat
@@ -119,12 +169,23 @@ Figyelembe venni❗
 - [ADR: varázslás Metódusok](STUDY.magia.metodusok): mi legyen Metódus, mi Arkánum?
 - [RAW mágia ötletek](RAW.magia): az itt leírt varázslatokat, arkánum-ötleteket, jelenségeket is figyelembe venni.
 
+---
+## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
+
+Kidolgozni őket, kapcsolatukat az arkánumokkal
+
 <br />
 
 ---
-## [Mágiaelmélet](STUDY.magiaelmelet)
+## Faj képességek modellezése
 
-Először ezt kéne véglegesíteni. Minden erre épül.
+Random, kapcsolódó kérdés: "**Gyorsabb gyógyulás**" új fortély. Ez faj misztérium alá tartozó felvehető fortély legyen, vagy bárki által?
+
+### → [ADR: Faj képességek ADR dokumentum](ADR.faj.kepessegek.modellezese)
+
+### → [Éles: Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
+
+### → [Éles: Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F) főfejezet
 
 <br />
 
@@ -255,13 +316,6 @@ Asztrál ME bónusz
 12.szint: ⭕+6 ME
 15.szint: ⭕+9 ME
 ```
-
-<br />
-
----
-## [ADR: varázslás Metódusok](STUDY.magia.metodusok)
-
-Kidolgozni őket, kapcsolatukat az arkánumokkal
 
 <br />
 

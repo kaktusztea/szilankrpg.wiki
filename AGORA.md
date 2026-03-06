@@ -5,32 +5,11 @@
 <br />
 
 ---
-## Checkpoint
-
-**Csapat Szilánkért** lehessen Checkpoint-ot csinálni és visszaállni rá?
-
-Csak `1` jelenettel korábbra és legközelebb mások lesznek a körülmények. A Sors keze.
-
-<br />
-
----
 ## Manőver - Megakasztás fázis
 
 Ez is okozzon VÉ csökkentést sikertelenség esetén?
 
-Vagy csak ha sikeres a Megakasztás?
-
-Szerintem ne okozzon VÉ csökkentést sikertelenség esetén.
-
-<br />
-
----
-## Új: Manőver: Áttörés (MEV)
-
-- Nehezít:
-  - pajzs ellen
-  - pajzsfal ellen
-- Össze/különvonni [Átsiklás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#%C3%A1tsikl%C3%A1s) Manőverrel?
+🟢 Agóra: Ne.
 
 <br />
 
@@ -39,10 +18,12 @@ Szerintem ne okozzon VÉ csökkentést sikertelenség esetén.
 
 Azért kérdezem, mert csak akkor van értelme, ha a játékos tudja manipulálni a karakterlapot, mert ha pl. nem veszi fel a pajzsot, vagy leteszi, akkor nem valós értéket mutat a táblázat.
 
+🟢 Agóra: Legyen egy boolean 0/1 vagy checkbox, mint a "Páncél viselve".
+
 <br />
 
 ---
-## Edge case: Elpuszítthatatlan fortély
+## Edge case: Elpuszíthatatlan fortély
 
 Adott egy karakter:
 - [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md) fortély: `2.fok`
@@ -51,12 +32,12 @@ Adott egy karakter:
 
 Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-ket, viszont itt rögtön `FP`-vé változik.
 
-🟢Bálint: szerintem simán írjuk be plusz, új `FP`-ként.
+🟢Agóra: `1 ÉP` mindenképp menjen be. Ott még nem muxik a fortély. 3 ÉP-től megy,.
 
 <br />
 
 ---
-## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei 
+## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei
 
 Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni magasabb szinteken. Mi legyen?
 
@@ -70,19 +51,6 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 Képzettségeket közösen végigellenőrizni. Következő:
 - Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
 - Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
-
-<br />
-
----
-## Faj képességek modellezése
-
-Random, kapcsolódó kérdés: "**Gyorsabb gyógyulás**" új fortély. Ez faj misztérium alá tartozó felvehető fortély legyen, vagy bárki által?
-
-### → [ADR: Faj képességek ADR dokumentum](ADR.faj.kepessegek.modellezese)
-
-### → [Éles: Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
-
-### → [Éles: Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F) főfejezet
 
 <br />
 
