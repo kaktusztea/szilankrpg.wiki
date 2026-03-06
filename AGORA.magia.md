@@ -81,8 +81,8 @@ Példa:
 - 🟡Márk: Legyen az Aurahangolás Arkánumnak része (formulája)
 
 🟢 Agóra:
-- Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet.
 - A fenti átváltást még Freevóval is megbeszélni
+- Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet.
 
 <br />
 
@@ -95,28 +95,6 @@ Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` fü
 🟡Márk: a létrejövés gyorsaságát lehessen gyorsítani a Komplexitás növelésével.
 
 🟢 Agóra: még Freevóval is megbeszélni
-
-<br />
-
----
-## Formula meta kategóriák
-
-[STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak)
-
-🟢 Bálint: mielőtt újragondoljuk a Szférákat/Arkánumokat: az egyes Tradíciók varázslatait szerintem [meta-kategóriákba](#formula-meta-kateg%C3%B3ri%C3%A1k) tegyük ÉS **címkézzük** őket Arkánumokkal. Tehát NE Arkánumok alá tegyük a varázslatokat, mert sok van, aminél több Arkánum kell.
-
-### Példa: ✨"**Élőholt értelme**" formula
-
-- Tradíció: Vulgármágia
-- Arkánumok
-  - Nekromacia (Komplexitás: 9)
-  - Mentálmágia (Komplexitás: 12)
-- Típus: Felruházás (meta-kategória)
-- Hatás: egy időre értelemmel ruház fel egy élőholtat
-
- ⭕ Agóra: ezt tudatosítani, hogy ezeket a meta-kategóriákat "töltjük majd fel", mikor az egyes Tradíciók egyes Formuláit (Varázslatait) kitaláljuk.
-
-Akár oda is lehet írni majd az egyes Formulák adatlapjára is a meta-kategóriát, pl. hogy "Típus: Hangolás". Vagy már eleve eszerint csoportosítjuk őket.
 
 <br />
 
@@ -149,6 +127,28 @@ Random, kapcsolódó kérdés: "**Gyorsabb gyógyulás**" új fortély. Ez faj m
 ### → [Éles: Faj-Hátterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md#faj-h%C3%A1tterek) főfejezet
 
 ### → [Éles: Faj-misztérium képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_01_kepzettseglista.md#faj-miszt%C3%A9riumok-%F0%9F%85%BF%EF%B8%8F) főfejezet
+
+<br />
+
+---
+## Formula meta kategóriák
+
+[STUDY: Formula meta kategóriák](STUDY.formula.meta.kategoriak)
+
+🟢 Bálint: mielőtt újragondoljuk a Szférákat/Arkánumokat: az egyes Tradíciók varázslatait szerintem [meta-kategóriákba](#formula-meta-kateg%C3%B3ri%C3%A1k) tegyük ÉS **címkézzük** őket Arkánumokkal. Tehát NE Arkánumok alá tegyük a varázslatokat, mert sok van, aminél több Arkánum kell.
+
+### Példa: ✨"**Élőholt értelme**" formula
+
+- Tradíció: Vulgármágia
+- Arkánumok
+  - Nekromacia (Komplexitás: 9)
+  - Mentálmágia (Komplexitás: 12)
+- Típus: Felruházás (meta-kategória)
+- Hatás: egy időre értelemmel ruház fel egy élőholtat
+
+ ⭕ Agóra: ezt tudatosítani, hogy ezeket a meta-kategóriákat "töltjük majd fel", mikor az egyes Tradíciók egyes Formuláit (Varázslatait) kitaláljuk.
+
+Akár oda is lehet írni majd az egyes Formulák adatlapjára is a meta-kategóriát, pl. hogy "Típus: Hangolás". Vagy már eleve eszerint csoportosítjuk őket.
 
 <br />
 

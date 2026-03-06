@@ -2,23 +2,6 @@
 
 <br />
 
-
----
-## Áttörés Manőver
-
-Befejezni, félkész most.
-
-<br />
-
----
-## Manőver - Megakasztás fázis
-
-Ha sikertelen a Megakasztás, az NEM okoz VÉ csökkentést.
-
-🟢 Agóra: ✅
-
-<br />
-
 ---
 ## Karakteralkotóban Pajzs viselve boolean
 
