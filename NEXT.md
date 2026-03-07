@@ -2,25 +2,6 @@
 
 <br />
 
----
-## [Kitérés lövés elől](](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l))
-
-"Korlátozottan alkalmas fegyverek" - új apró táblázat Nehézség értékeinek interpolálása az előtte, utána levők közé paszírozva.
-
-<br />
-
----
-## Lándzsa pajzzsal??
-
-Legyen új fegyver
-- Két kézzel jobb a lándzsa harcértéke
-- lándzsa + pajzs: alacsonyabb harcérték és SP  (de a pajzs VÉ ad)
-- lándzsa kis pajzzsal
-- lándzsa közepes pajzzsal
-
-<br />
-
----
 ## Cselekedetek 1 körben
 
 🟢 Agóra: csak 1 Akció lesz.
@@ -62,7 +43,6 @@ Maga az `1 db` Akció átváltható: +1 extra Max Mozgásra (ez már megvan)
 
 <br />
 
-
 ---
 ## Edge case: Elpuszíthatatlan fortély
 
@@ -74,6 +54,24 @@ Adott egy karakter:
 Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-ket, viszont itt rögtön `FP`-vé változik.
 
 🟢Agóra: `1 ÉP` mindenképp menjen be. Ott még nem muxik a fortély. 3 ÉP-től megy,.
+
+<br />
+
+---
+## [Kitérés lövés elől](](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l))
+
+"Korlátozottan alkalmas fegyverek" - új apró táblázat Nehézség értékeinek interpolálása az előtte, utána levők közé paszírozva.
+
+<br />
+
+---
+## Lándzsa pajzzsal??
+
+Legyen új fegyver
+- Két kézzel jobb a lándzsa harcértéke
+- lándzsa + pajzs: alacsonyabb harcérték és SP  (de a pajzs VÉ ad)
+- lándzsa kis pajzzsal
+- lándzsa közepes pajzzsal
 
 <br />
 
