@@ -58,7 +58,7 @@ Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-k
 <br />
 
 ---
-## [Kitérés lövés elől](](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l))
+## [Kitérés lövés elől](](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
 
 "Korlátozottan alkalmas fegyverek" - új apró táblázat Nehézség értékeinek interpolálása az előtte, utána levők közé paszírozva.
 
