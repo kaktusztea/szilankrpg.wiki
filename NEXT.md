@@ -3,9 +3,20 @@
 <br />
 
 ---
-## Karakteralkotó új Harc fül
+## Mágiatáv itt miért nincs benn?
 
-Az ÉP táblázat nem muxik.
+https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l
+
+<br />
+
+---
+## Lándzsa pajzzsal??
+
+Legyen új fegyver
+- Két kézzel jobb a lándzsa harcértéke
+- lándzsa + pajzs: alacsonyabb harcérték és SP  (de a pajzs VÉ ad)
+- lándzsa kis pajzzsal
+- lándzsa közepes pajzzsal
 
 <br />
 
