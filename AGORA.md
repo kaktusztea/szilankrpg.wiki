@@ -57,4 +57,6 @@ A leírásukban megadott kombinálási engedélyek/tiltások jók így?
 
 Átnézni őket.
 
+Input: Elmélkedés Ynev fegyvereiről és páncéljairól: `https://lfg.hu/118700/`
+
 ---

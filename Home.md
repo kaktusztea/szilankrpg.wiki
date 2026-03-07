@@ -28,6 +28,7 @@
 - `8.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása (Történelemismeret, humán próbák)
 - `9.` **GAME**: [Feature tesztek](feature.teszt)
 - `10.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+- `11.` MAGUS alternatív rendszerek fórumban topikot nyitni: `https://lfg.hu/forum/forum/326-alternativ-rendszerek/`
 
 <br />
 
