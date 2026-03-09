@@ -5,9 +5,9 @@
 ## Cselekedetek 1 körben
 
 🟢 Agóra: csak 1 Akció lesz.
-063_02_akcio_fogalma
-063_03_mozgas_harc_kozben
-    Extra mozgás a körben  - aktualizálni
+- [063_01_harci_kor](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md)
+- [063_02_akcio_fogalma](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_02_akcio_fogalma.md)
+- [063_03_mozgas_harc_kozben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_03_mozgas_harc_kozben.md): extra mozgás a körben  - aktualizálni
 
 ⭕TODO: Átírni az Akció oldalakat. Már ne az legyen a top level, hanem a KÖR. Aminek része 1 Akció.
 
@@ -15,7 +15,6 @@ Egy körben ezeket teheted meg
 - Szabad cselekvések
 - Mozgás
 - `1 db` Akció
-
 
 `1.` Szabad cselekvések
 
