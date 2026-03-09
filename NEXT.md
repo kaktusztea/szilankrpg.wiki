@@ -44,6 +44,15 @@ Maga az `1 db` Akció átváltható: +1 extra Max Mozgásra (ez már megvan)
 <br />
 
 ---
+## [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_fegyverrantas_varatlanul.md)
+
+Hozzáigazítani a fenti "Akció" átdolgozáshoz.
+
+Módosítandó szöveg: "Fegyverrántás: ha nem sikerül, 1 akcióért akkor is előhúzhatod"
+
+<br />
+
+---
 ## Edge case: Elpuszíthatatlan fortély
 
 Adott egy karakter:
