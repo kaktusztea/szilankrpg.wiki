@@ -2,47 +2,6 @@
 
 <br />
 
-## Cselekedetek 1 körben
-
-🟢 Agóra: csak 1 Akció lesz.
-- [063_01_harci_kor](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md)
-- [063_02_akcio_fogalma](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_02_akcio_fogalma.md)
-- [063_03_mozgas_harc_kozben](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_03_mozgas_harc_kozben.md): extra mozgás a körben  - aktualizálni
-
-⭕TODO: Átírni az Akció oldalakat. Már ne az legyen a top level, hanem a KÖR. Aminek része 1 Akció.
-
-Egy körben ezeket teheted meg
-- Szabad cselekvések
-- Mozgás
-- `1 db` Akció
-
-`1.` Szabad cselekvések
-
-Ezek nem igényelnek semmit.
-- Beszólni egyet, kiáltani
-- Koncentrálást fenntartani
-
-`2.` Mozgás
-
-```
-Max Mozgás egy körben =
-   (5 + Gyorsaság) méter
-```
-
-A Mozgás alá tartzonak ezek a cselekedetek is:
-- Ajtót kinyitni
-- Fedezékbe ugrani
-
-`3.` Mindenkinek `1db` Akciója van körönként
-- Leadom összes támadásom. Nem váltható át `1-1` támadás semmi másra.
-- Leadom az 1 db varázslatom.
-- Képzettség használat
-
-Maga az `1 db` Akció átváltható: +1 extra Max Mozgásra (ez már megvan)
-
-<br />
-
----
 ## [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_fegyverrantas_varatlanul.md)
 
 Hozzáigazítani a fenti "Akció" átdolgozáshoz.
