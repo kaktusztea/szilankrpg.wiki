@@ -2,28 +2,6 @@
 
 <br />
 
-## [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_fegyverrantas_varatlanul.md)
-
-Hozzáigazítani a fenti "Akció" átdolgozáshoz.
-
-Módosítandó szöveg: "Fegyverrántás: ha nem sikerül, 1 akcióért akkor is előhúzhatod"
-
-<br />
-
----
-## Edge case: Elpuszíthatatlan fortély
-
-Adott egy karakter:
-- [Elpusztíthatatlan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md) fortély: `2.fok`
-- Már van korábbi sérülés, amiből `ÉP` és `FP`-t is elszenvedett már
-- Aktuális Sebesülés: `1 ÉP` lenne.
-
-Ilyenkor mi legyen? Mert ugye az új `ÉP` sebek felülírják a meglevő `FP`-ket, viszont itt rögtön `FP`-vé változik.
-
-🟢Agóra: `1 ÉP` mindenképp menjen be. Ott még nem muxik a fortély. 3 ÉP-től megy,.
-
-<br />
-
 ---
 ## [Kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
 
