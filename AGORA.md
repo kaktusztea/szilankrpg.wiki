@@ -5,18 +5,22 @@
 <br />
 
 ---
-## Pajzs + Kétkezesség fortély bónusza
+## [Edge case] Pajzs + [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) fortély bónusza
 
-A Kétkezesség ne adjon ebben a helyzetben.
+Egyik kézben fegyver, a másikban pajzs.
+
+A Kétkezesség ne adjon ebben a helyzetben Harckeret `+1` bónuszt!
 
 <br />
 
 ---
-## Nyílpuskával lövés után (Akció) kardot húzhatsz?
+## Nyílpuskával lövés után (ez Akció) rögtön kardot húznál
+
+Ezt megteheted még abban a körben?
 
 Ha igen, akkor...
 
-- `A.)` rögtön és semmi hátrány nem ér, már karddal kezedben várhatod a támadásokat
+- `A.)` rögtön megteszed és semmi hátrány nem ér, már karddal kezedben várhatod a támadásokat ugyanebben a körben
 - `B.)` ha a következő támadás pont ellened megy, akkor még kelljen fegyverrántást kell dobnod?
 
 <br />
