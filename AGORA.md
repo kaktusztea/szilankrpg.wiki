@@ -14,7 +14,7 @@ A Kétkezesség ne adjon ebben a helyzetben Harckeret `+1` bónuszt!
 <br />
 
 ---
-## [Edge case] Nyílpuskával lövés után (ez Akció) rögtön kardot húznál
+## [Edge case] Nyílpuskával lövés után (ez [Akció](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md#3-akci%C3%B3)) rögtön kardot húznál
 
 Ezt megteheted még abban a körben?
 
