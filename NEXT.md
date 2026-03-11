@@ -2,16 +2,6 @@
 
 <br />
 
----
-## Lándzsa pajzzsal??
-
-Legyen új fegyver
-- Két kézzel jobb a lándzsa harcértéke
-- lándzsa + pajzs: alacsonyabb harcérték és SP  (de a pajzs VÉ ad)
-- lándzsa kis pajzzsal
-- lándzsa közepes pajzzsal
-
-<br />
 
 ------
 ## Felmérés

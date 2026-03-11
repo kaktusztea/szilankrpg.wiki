@@ -23,6 +23,19 @@ Jelenleg a pajzs a Felszerelés `MGT` értékén keresztül érvényesül. Jó e
 <br />
 
 ---
+## Lándzsa pajzzsal??
+
+Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
+
+Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
+
+- Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
+- Új fegyver: "Lándzsa + közepes pajzs"
+- Új fegyver: "Lándzsa + nagy pajzs"
+
+<br />
+
+---
 ## \[Edge case\] Nyílpuskával lövés után (ez Akció) rögtön kardot húznál
 
 Ezt megteheted még abban a körben?
@@ -33,6 +46,7 @@ Ha igen, akkor...
 - `B.)` ha a következő támadás pont ellened megy, akkor még kelljen fegyverrántást kell dobnod?
 
 <br />
+
 
 ---
 ## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei
