@@ -49,9 +49,9 @@ Mit tudhatok meg:
 <br />
 
 ---
-## Célszám és Nehézség
+## Célszám és Nehézség 🕓
 
-A két fogalom egyértelműsítése és fix használata.
+Várakozás Agórára.
 
 <br />
 

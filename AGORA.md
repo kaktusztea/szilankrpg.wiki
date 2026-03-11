@@ -47,6 +47,14 @@ Ha igen, akkor...
 
 <br />
 
+---
+## Célszám és Nehézség fogalmak
+
+Mindkét fogalom használva van, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen 1-et használni.
+
+Melyiket?
+
+<br />
 
 ---
 ## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei
