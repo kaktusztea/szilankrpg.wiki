@@ -2,37 +2,42 @@
 
 <br />
 
+## Harci jártasság felmérése
 
-------
-## Felmérés
-
-Harci jártasság felmérése
-
-Nehézségek
+Nehézségek csökkenő sorrendben. Kitalálni a konkrét Célszámokat.
 `1.` Legnehezebb: harc előtt
-`2.` 1 kör harc után alacsonyabb
-`3.` 2 kör harc után még alacsonyabb
-...
+`2.` Alacsonyabb: `1` kör harc után
+`3.` Még alacsonyabb `2` kör harc után
 
-- Harcmodor képzettségpróba kell hozzá. (Legmagasabb Harcmodorod + Érzékenység) értékkel dobsz
+[Harcmodor](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) képzettségpróba kell hozzá. (Legmagasabb Harcmodorod + Érzékenység) értékkel dobsz.
 
 Mit tudhatok meg:
 - Mennyire képzett a másik?
 - Jobb/gyengébb nálam?
 - Ki a gyenge láncszem a másik csapatban?
-- Sebesült -e
+- Sebesült -e a másik?
 - adott fegyverben járatos -e (neked is járatosnak kell lenned benne)
-- fortélyok meglétének felmérésére is vonatkozik (van -e pajzshasználat fortélya, mekkora)
+- fortélyok meglétének felmérésére is vonatkozik (van -e Pajzshasználat fortélya, ha van, mekkora?)
+
+Hova kell beírni:
+- Új **Szituációt** csinálni belőle.
+- Harcmodor képzettség alatt behivatkozni címmel az új Szituációt
 
 <br />
 
-------
-## Harci tettetés
+---
+## Tettetés - új Harci Taktika
 
-- Harcmodor képzettségpróba kell hozzá.  (Aktuális Harcmodorod + Ügyesség) értékkel dobsz
-- Alacsonyabb harcértékekkel harcolsz, mint a valós, hogy átverd ellenfeled
-- Megadod, mennyivel legyen alacsonyabb TÉ/VÉ értéked.
-- TÉ/VÉ értéke együtt csökkenthető `5`-ös lépésekkel.
+- Próba: Harcmodor képzettségpróba kell hozzá.  (Aktuális Harcmodorod + Ügyesség) értékkel dobsz
+- Hatás:
+  - Alacsonyabb harcértékekkel harcolsz, mint a valós, hogy átverd ellenfeled
+  - Megadod, mennyivel legyen alacsonyabb TÉ/VÉ értéked.
+  - TÉ/VÉ értéke együtt csökkenthető `5`-ös lépésekkel.
+  - Kevesebbet támadsz
+
+Hova kell beírni:
+- Új Harci Taktikát csinálni belőle.
+- Harcmodor képzettség alatt behivatkozni címmel az új Taktikát
 
 <br />
 
@@ -95,5 +100,3 @@ Nincsenek már követelmények, lehet egyszerűsíteni!
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.
-
----
