@@ -5,7 +5,7 @@
 <br />
 
 ---
-## [Edge case] Pajzs + [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) fortély bónusza
+## \[Edge case\] Pajzs + [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) fortély bónusza
 
 Egyik kézben fegyver, a másikban pajzs.
 
@@ -14,7 +14,16 @@ A Kétkezesség ne adjon ebben a helyzetben Harckeret `+1` bónuszt!
 <br />
 
 ---
-## [Edge case] Nyílpuskával lövés után (ez [Akció](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_01_harci_kor.md#3-akci%C3%B3)) rögtön kardot húznál
+## Pajzs vs Harckeret vs MGT számítása
+
+Ugye az `MGT` lejön `1:1` a Harckeret-ből.
+
+Jelenleg a pajzs a Felszerelés `MGT` értékén keresztül érvényesül. Jó ez így?
+
+<br />
+
+---
+## \[Edge case\] Nyílpuskával lövés után (ez Akció) rögtön kardot húznál
 
 Ezt megteheted még abban a körben?
 

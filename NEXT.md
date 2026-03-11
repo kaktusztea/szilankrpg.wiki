@@ -2,12 +2,6 @@
 
 <br />
 
----
-## Pajzs vs Harckeret vs MGT számítása
-
-Most felszerelés mgt értékén keresztül érvényesül. Jó ez így?
-
-<br />
 
 ---
 ## [Kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l)
