@@ -39,6 +39,7 @@ Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
 - "részeges" kungfu mester
 - taiqi mester
 - jógi
+- ansatsuken (orgyilkos ököl)
 
 <br />
 

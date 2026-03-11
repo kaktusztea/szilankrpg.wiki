@@ -11,6 +11,8 @@ Egyik kézben fegyver, a másikban pajzs.
 
 A Kétkezesség ne adjon ebben a helyzetben Harckeret `+1` bónuszt!
 
+✅ Agóra: Ne.
+
 <br />
 
 ---
@@ -19,6 +21,8 @@ A Kétkezesség ne adjon ebben a helyzetben Harckeret `+1` bónuszt!
 Ugye az `MGT` lejön `1:1` a Harckeret-ből.
 
 Jelenleg a pajzs a Felszerelés `MGT` értékén keresztül érvényesül. Jó ez így?
+
+✅ Agóra: Jó ez így.
 
 <br />
 
@@ -29,9 +33,12 @@ Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcér
 
 Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
 
+- Lándzsa két kézzel: legjobb harértékek
+
+✅ Agóra:
 - Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
-- Új fegyver: "Lándzsa + közepes pajzs"
-- Új fegyver: "Lándzsa + nagy pajzs"
+- Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
+- Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
 
 <br />
 
@@ -44,6 +51,23 @@ Ha igen, akkor...
 
 - `A.)` rögtön megteszed és semmi hátrány nem ér, már karddal kezedben várhatod a támadásokat ugyanebben a körben
 - `B.)` ha a következő támadás pont ellened megy, akkor még kelljen fegyverrántást kell dobnod?
+
+✅ Agóra:
+
+Harcmodor képzettségpróba `12` Célszámra:
+
+```
+Tőr méretű:
+  nincs KÉ dobás módosító
+
+Kard méretű:
+  Hátrány-1 KÉ dobásra
+
+Csatabárd méretű:
+  Hátrány-2 KÉ dobásra
+```
+
+- Fegyverrántás fokai ezt shift-eli a fortélynál leírtaknak megfelelten.
 
 <br />
 
