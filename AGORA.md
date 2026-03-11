@@ -5,6 +5,23 @@
 <br />
 
 ---
+## Pajzs + Kétkezesség fortély bónusza
+
+A Kétkezesség ne adjon ebben a helyzetben.
+
+<br />
+
+---
+## Nyílpuskával lövés után (Akció) kardot húzhatsz?
+
+Ha igen, akkor...
+
+- `A.)` rögtön és semmi hátrány nem ér, már karddal kezedben várhatod a támadásokat
+- `B.)` ha a következő támadás pont ellened megy, akkor még kelljen fegyverrántást kell dobnod?
+
+<br />
+
+---
 ## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei
 
 Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni magasabb szinteken. Mi legyen?
