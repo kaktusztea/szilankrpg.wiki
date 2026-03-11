@@ -63,6 +63,9 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 
 Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
 
+Vagy legyen "lebutítva"/ egyszerűsítve?\
+Tehát mondjuk `1` db képzettség `X.szint` jövetelmény lehet csak minden foknál, VAGY semmi.
+
 <br />
 
 ---
