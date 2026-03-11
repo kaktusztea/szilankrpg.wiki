@@ -14,7 +14,7 @@ A Kétkezesség ne adjon ebben a helyzetben Harckeret `+1` bónuszt!
 <br />
 
 ---
-## Nyílpuskával lövés után (ez Akció) rögtön kardot húznál
+## [Edge case] Nyílpuskával lövés után (ez Akció) rögtön kardot húznál
 
 Ezt megteheted még abban a körben?
 
