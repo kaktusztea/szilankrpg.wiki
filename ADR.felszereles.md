@@ -13,7 +13,14 @@
 ---
 ## MODELL-A ✅
 
-- `Pool: 2 + Erő`
-- közepes tárgy: `-1 pont`
-- nagy tárgy: `-2 pont`
-- Minden pont, ami 0 alá visz: `+3 MGT`
+```
+Felszerelés keret:
+  2 + Erő
+
+Közepes tárgy: 1 pont
+Nagy tárgy: 2 pont
+ 
+Minden pont, ami 0 alá visz: 
+ -1 TÉ / MGT
+ -1 Harckeret / MGT
+```
