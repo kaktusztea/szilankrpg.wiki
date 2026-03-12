@@ -2,14 +2,6 @@
 
 <br />
 
-## "Harckeret növelés" fortély
-
-- Átnevezni: "Gyorsabb támadás"
-- Plusz táp `1.fokon`: használhatod a "Plusz támadás" taktikát
-- Plusz táp: `+1 KÉ / fok`
-
-<br />
-
 -----
 ## Kétkezesség
 

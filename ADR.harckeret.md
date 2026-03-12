@@ -117,12 +117,12 @@ Viszont a fortéllyal és taktikával lehet h mégis jó a mostani érték??
 
 ---
 ---
-## [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) fortély ✅
+## [Gyorsabb támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyorsabb_tamadas.md) fortély ✅
 
 ```
-1.fok: +2 Harckeretre, követelmény: harcmodor - `6.szint`
-2.fok: +4 Harckeretre, követelmény: harcmodor - `9.szint`
-3.fok: +6 Harckeretre, követelmény: harcmodor - `12.szint`
+1.fok: +1 Harckeretre, követelmény: harcmodor - `6.szint`
+2.fok: +2 Harckeretre, követelmény: harcmodor - `9.szint`
+3.fok: +3 Harckeretre, követelmény: harcmodor - `12.szint`
 ```
 
 Gyakorlatilag minden fok felvétele "2 TSz-el közelebb hozza" a plusz támadások "eljövetelét" - ha úgy vesszük, hogy a Harcmodor képzettséget minden TSz lépésnél 2-vel növeli.

@@ -7,7 +7,7 @@
 ---
 ## Fájdalomtűrés megszűnjön? @🟣Freevo
 
-Helyette maradjon az Összpontosítás és az vegye át az ex-Fájdalomtűrés szerepét.
+Helyette maradjon az [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) csak és az vegye át az ex-Fájdalomtűrés szerepét IS.
 
 <br />
 
@@ -21,12 +21,14 @@ AI teszt harc:
 <br />
 
 -----
-## Taktikák, amiket fortélyoz kéne talán kötni @🟣Freevo
+## Taktikák, amiket talán fortélyhoz kéne kötni @🟣Freevo
 
-- Plusz támadás taktika     - ??
-- Sűrű taktika              - ??  Daráló fortély  vagy  egy új fortély ??
-- Támadás erőből            - Támadás erőből fortély
-- Visszafogott taktika  - Harci anatómia fortély
+```
+- Plusz támadás taktika   - Gyorsabb támadás fortély ✅
+- Sűrű taktika            - Daráló fortély  vagy  egy új fortély ❓
+- Támadás erőből          - Támadás erőből fortély ✅
+- Visszafogott taktika    - Harci anatómia fortély ❓
+```
 
 <br />
 
