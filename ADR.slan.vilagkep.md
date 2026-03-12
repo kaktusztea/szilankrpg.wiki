@@ -69,6 +69,7 @@ Primer képzettség, csak `1.szinten` vehető fel.
 - "Chi" pontból" akciózó: Lásd: [MODELL-A](ADR.slan.modell.a)
 - Tradíció szintje ad minden (statikus) bónuszt. Lásd: [MODELL-B](ADR.slan.modell.b)
 - Manőveres irány. Lásd [MODELL-C](ADR.slan.modell.c)
+- A Slan egy Ember(szigetvilági) Faji misztériuma. Lásd [MODELL-D](ADR.slan.modell.d)
 
 `2.` Pszí irány: jógi/szerzetes irány
 
