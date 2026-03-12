@@ -25,10 +25,14 @@ Tehát KP-ból nem kiszervezett mágikus harcértéket veszek, amit a "sima" har
 
 **Slan előnye**: mindig nálad van. A varázstárgyat el lehet veszíteni, de a Chi-harcot nem.
 
+<br />
+
 ### Fejlesztési lépések sorrendje
 
-`1.` lépés: rúnamágiával feltápolt harcos extra statisztikáit megállapítani több Tapasztalati Szinten.
-`2.` lépés: a fenti számokra ráilleszteni egy görbét amivel a Slan lekövetheti ezeket a bónuszokat
+- `1.` lépés: rúnamágiával feltápolt harcos extra statisztikáit megállapítani több Tapasztalati Szinten.
+- `2.` lépés: a fenti számokra ráilleszteni egy görbét amivel a Slan lekövetheti ezeket a bónuszokat
+
+<br />
 
 ### Képzettségek
 
@@ -134,5 +138,3 @@ Ha ezek után mégis elkezdene harcolni, akkor
 "Ninja mágia", ami jelemzően harcon kívüli spéci képességeket takar.
 
 A felvétel mechanikája még nem tisztázott. ⭕TODO⭕
-
-<br />
