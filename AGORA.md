@@ -5,73 +5,33 @@
 <br />
 
 ---
-## \[Edge case\] Pajzs + [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) fortély bónusza
+## Fájdalomtűrés megszűnjön? @🟣Freevo
 
-Egyik kézben fegyver, a másikban pajzs.
-
-A Kétkezesség ne adjon ebben a helyzetben Harckeret `+1` bónuszt!
-
-✅ Agóra: Ne.
+Helyette maradjon az Összpontosítás és az vegye át az ex-Fájdalomtűrés szerepét.
 
 <br />
 
 ---
-## Pajzs vs Harckeret vs MGT számítása
+## Márk: felesleges a max HM érték. Legyen unlimited @🟣Freevo
 
-Ugye az `MGT` lejön `1:1` a Harckeret-ből.
+AI teszt harc:
+- 1. karakter: Hegy fortélyokkal
+- 2. karakter: Hegy unlimited Max HM-mel
 
-Jelenleg a pajzs a Felszerelés `MGT` értékén keresztül érvényesül. Jó ez így?
+<br />
 
-✅ Agóra: Jó ez így.
+-----
+## Taktikák, amiket fortélyoz kéne talán kötni @🟣Freevo
+
+- Plusz támadás taktika     - ??
+- Sűrű taktika              - ??  Daráló fortély  vagy  egy új fortély ??
+- Támadás erőből            - Támadás erőből fortély
+- Visszafogott taktika  - Harci anatómia fortély
 
 <br />
 
 ---
-## Lándzsa pajzzsal??
 
-Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
-
-Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
-
-- Lándzsa két kézzel: legjobb harértékek
-
-✅ Agóra:
-- Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
-- Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
-- Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
-
-<br />
-
----
-## \[Edge case\] Nyílpuskával lövés után (ez Akció) rögtön kardot húznál
-
-Ezt megteheted még abban a körben?
-
-Ha igen, akkor...
-
-- `A.)` rögtön megteszed és semmi hátrány nem ér, már karddal kezedben várhatod a támadásokat ugyanebben a körben
-- `B.)` ha a következő támadás pont ellened megy, akkor még kelljen fegyverrántást kell dobnod?
-
-✅ Agóra:
-
-Harcmodor képzettségpróba `12` Célszámra:
-
-```
-Tőr méretű:
-  nincs KÉ dobás módosító
-
-Kard méretű:
-  Hátrány-1 KÉ dobásra
-
-Csatabárd méretű:
-  Hátrány-2 KÉ dobásra
-```
-
-- Fegyverrántás fokai ezt shift-eli a fortélynál leírtaknak megfelelten.
-
-<br />
-
----
 ## Célszám és Nehézség fogalmak
 
 Mindkét fogalom használva van, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen 1-et használni.
@@ -115,6 +75,7 @@ Most `85 %` körül van, a kérdéses részeit befejezni.
   - [ADR: Slan MODELL-A](ADR.slan.modell.a)
   - [ADR: Slan MODELL-B](ADR.slan.modell.b)
   - [ADR: Slan MODELL-C](ADR.slan.modell.c)
+  - [ADR: Slan MODELL-D](ADR.slan.modell.d)
 - [ADR: Slan Chi harc](ADR.slan.chi.harc)
 - [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - [STUDY: Slan taktikák](STUDY.slan.taktikak)

@@ -15,6 +15,32 @@ Mágikus tárgyaknak legyen Aurája
   - ((Ez legyen)) vagy eldöntheti h melyik tárgyakat használ, azokba sűríti az akaratát. Pl. van rajta mágikus-mellvért, mágikus-pajzs, mágikus-kard. Ő csak a kardot és pajzsot akarja használni, akkor azokban köti meg az esszenciáját. Ekkor (kard Aura + pajzs Aura) vs ember Aura. Ez egy megkötő rituálé. Varázspálca is ilyen.
 - Egyszer használatos varázstárgyakra (bájitalok, tekercsek): itt nem kell ilyen, működnek simán.
 
+
+## Varázstárgy, amulett "aktiválása" / kötődés megvalósítása
+
+Példa: Talizmánt vettél, Mágikus fegyvert veszel
+- Akinek van Aurahangolása, az alapból tudja a kötődést (x.szint)
+- a vajákos megtanítja, hogyan kötődhetsz a varázstárgyhoz, ez egy egyszerű mentális gyakorlat, ami egyedi az adott varázstárgyhoz
+- ha találsz egy varázstárgyat, kell keresned egy vajákost, aki "megfejti" neked a tárgyat és elmondja, hogy kötődhetsz vele
+- ez egy KM által adott **ingyenes Szabad-fortélyt** ad neked az adott varázstárgyhoz
+
+Az Ideáját ismerned kell képzettség formájában.
+
+Egy ~10.Tsz karakter egy ~10.Tsz varázstárgy készítő által csinált tárgyat tud használni.
+
+Pl. szuper kard követelménye
+- Kardvívás - 9.szint
+- X Aura, amennyit meg tudok kötni benne
+
+Aurádat le kell kötni.
+⭕TODO⭕Dilemma:
+- A.) Lehessen részben megkötni
+  vagy
+- B.) NE lehessen megkötni
+
+
+
+
 ## Hány varázstárgyat tud készíteni egy mágiatudó
 
 - megköti a Rúnamágia képzettség pontjait vagy Aura pontjait a tárgyakban (nem csökkenti a képzettségeket). Szimpatikus viszony is van köztük. Mi lesz ha az alkotó meghal? Akkor is megmarad a mágia. Esetleg darabra annyi tárgyat tud létrehozni, amennyi a Rúnamágia képzettsége. Ha elpusztul egy, akkor azt a lekötött pontot visszanyeri. A lekötés nem csökkenti a Rúnamágia képzettségét, csak egy statisztika.
@@ -57,13 +83,26 @@ Felosztása, jelleg szerint. Több szintje legyen, skálázzuk.
 ---
 ## [Varázstárgyak: Ereklyék, Mágikus emitterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#erekly%C3%A9k-m%C3%A1gikus-emitterek)
 
-#### Ereklyék
-
-Lehet személyiségük, elvárásaik.
+### Ereklyék
 
 ⭕TODO⭕
 
-#### Mágikus Fókuszok, Emitterek
+Lehet személyiségük, elvárásaik.
+
+- "Éneklő kard", stb.
+- Itt nem kell hozzá képzettség
+- X Aura, amennyit meg tudok kötni benne VAGY az ereklye **magától** (!) lekötimagában az Aurádat.
+VAGY
+- csak a töredékét tudja adni
+- Az ereklyék keresik a nagy erejű gazdatesteket, mert azoknak nagy Aurájuk van.
+  - minél több Aura kötődik meg benne, annál több bónusz hatást tud kifejteni
+  - negatív hatásait mindig ki tudja fejteni  (???)
+- mi az érdeke az ereklyének? Miért éri meg neki, hogy nagy Aurát kötnek meg benne.
+
+
+
+
+### Mágikus Fókuszok, Emitterek
 
 - ereklyének számítanak
 - Csak a hatókörében aktiválódnak a felrúnázott tárgyak.
@@ -109,3 +148,8 @@ Bizonyos típusú mágiák ellen védenek.
 
 
 ---
+
+## I. Varázstárgyak
+
+## II. Ereklye
+
