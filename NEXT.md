@@ -2,6 +2,17 @@
 
 <br />
 
+---
+## Karakteralkotó: "Gyorsabb támadás" KÉ bonuszait is számítani
+
+Külön segédmező kéne ezeknek:
+
+```
+KÉ / TÉ / VÉ / CÉ bónuszok
+```
+
+<br />
+
 -----
 ## Kétkezesség
 
