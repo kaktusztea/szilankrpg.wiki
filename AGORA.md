@@ -5,14 +5,14 @@
 <br />
 
 ---
-## Fájdalomtűrés megszűnjön? @🟣Freevo
+## 🟡Márk: Fájdalomtűrés megszűnjön? @🟣Freevo
 
 Helyette maradjon az [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) csak és az vegye át az ex-Fájdalomtűrés szerepét IS.
 
 <br />
 
 ---
-## Márk: felesleges a max HM érték. Legyen unlimited @🟣Freevo
+## 🟡Márk: felesleges a max HM érték. Legyen unlimited @🟣Freevo
 
 AI teszt harc ezek között:
 - `1.` karakter: Hegy Max HM értékkel + harci fortélyokkal
@@ -21,7 +21,7 @@ AI teszt harc ezek között:
 <br />
 
 -----
-## Taktikák, amiket talán fortélyhoz kéne kötni @🟣Freevo
+## 🟡Márk: Taktikák, amiket talán fortélyhoz kéne kötni @🟣Freevo
 
 ```
 - Plusz támadás taktika   - Gyorsabb támadás fortély ✅
@@ -41,7 +41,7 @@ AI teszt harc ezek között:
 
 ---
 
-## Célszám és Nehézség fogalmak @🟣Freevo
+## 🟢Bálint: Célszám és Nehézség fogalmak @🟣Freevo
 
 Mindkét fogalom használva van, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen 1-et használni.
 
