@@ -34,7 +34,7 @@ AI teszt harc ezek között:
 
 ---
 
-## Célszám és Nehézség fogalmak
+## Célszám és Nehézség fogalmak @🟣Freevo
 
 Mindkét fogalom használva van, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen 1-et használni.
 
