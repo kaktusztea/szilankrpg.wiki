@@ -14,9 +14,9 @@ Helyette maradjon az [Összpontosítás](https://github.com/kaktusztea/szilankrp
 ---
 ## Márk: felesleges a max HM érték. Legyen unlimited @🟣Freevo
 
-AI teszt harc:
-- 1. karakter: Hegy fortélyokkal
-- 2. karakter: Hegy unlimited Max HM-mel
+AI teszt harc ezek között:
+- `1.` karakter: Hegy Max HM értékkel + harci fortélyokkal
+- `2.` karakter: Hegy unlimited Max HM-mel, ezáltal kevesebb fortéllyal
 
 <br />
 
