@@ -32,7 +32,7 @@ Lore-t is kidolgozni, ne csak alapmechanikát.
 <br />
 
 ---
-## Zónakiterjesztés: legyen fortély?
+## Zónakiterjesztés: legyen fortély? @🟣Freevo
 
 Alapból csak szellemkézzel tudna kinyúlni a varázsló, de ezt felvéve tudna zónában is.
 
@@ -53,7 +53,7 @@ Ne kelljen Aurahangolás Arkánum hozzá!
 <br />
 
 ---
-## Egyes Formuláknak legyen max E tulajdonsága
+## Egyes Formuláknak legyen max E tulajdonsága @🟣Freevo
 
 Példa: Tűznyíl forma: `max 5E`.
 
@@ -66,7 +66,7 @@ Nem tudsz több energiát belesűríteni.
 <br />
 
 ---
-## Plusz Rekesz - Aura pontból
+## Plusz Rekesz - Aura pontból @🟣Freevo
 
 ```
 X Aura pont → X Erősségű extra rekesz
@@ -87,7 +87,7 @@ Példa:
 <br />
 
 ---
-## Távoli nagy `E` kitörés: lassabban jön létre
+## Távoli nagy `E` kitörés: lassabban jön létre @🟣Freevo
 
 Ennek a következménye:\
 Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` függvényében.

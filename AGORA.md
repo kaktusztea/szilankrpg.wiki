@@ -30,6 +30,13 @@ AI teszt harc ezek között:
 - Visszafogott taktika    - Harci anatómia fortély ❓
 ```
 
+[Gyorsabb támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/gyorsabb_tamadas.md) fortély új bónuszai 1. fokon:
+- `+1` Harckeret
+- `+1 KÉ`
+- Használhatod a [Plusz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) harci taktikát
+
+🟢Bálint: nekem túl so, kombinált, különböző dolgot ad @🟣Freevo mit gondolsz?
+
 <br />
 
 ---
