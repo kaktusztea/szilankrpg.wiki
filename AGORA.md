@@ -23,6 +23,8 @@ AI teszt harc ezek között:
 -----
 ## 🟡Márk: Taktikák, amiket talán fortélyhoz kéne kötni @🟣Freevo
 
+Ezen fortélyok hiányában ne is lehessen megpróbálni az adott Harci taktikát.
+
 ```
 - Plusz támadás taktika   - Gyorsabb támadás fortély ✅
 - Sűrű taktika            - Daráló fortély  vagy  egy új fortély ❓
