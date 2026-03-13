@@ -53,7 +53,7 @@ Ne kelljen Aurahangolás Arkánum hozzá!
 <br />
 
 ---
-## Egyes Formuláknak legyen max E tulajdonsága @🟣Freevo
+## 🟢 Bálint: Egyes Formuláknak legyen max E tulajdonsága @🟣Freevo
 
 Példa: Tűznyíl forma: `max 5E`.
 
@@ -82,7 +82,7 @@ Példa:
 
 🟢 Agóra:
 - A fenti átváltást még Freevóval is megbeszélni
-- Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet.
+- Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet, vagy mozaikként hozzáfűzni.
 
 <br />
 
@@ -94,7 +94,7 @@ Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` fü
 
 🟡Márk: a létrejövés gyorsaságát lehessen gyorsítani a Komplexitás növelésével.
 
-🟢 Agóra: még Freevóval is megbeszélni
+🟢Agóra: még Freevóval is megbeszélni
 
 <br />
 
