@@ -32,7 +32,7 @@ Ezen fortélyok hiányában ne is lehessen megpróbálni az adott Harci taktiká
 - Visszafogott taktika    - Harci anatómia fortély ❓
 ```
 
-#### [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_novels.md)
+#### [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md)
 
 - Átnevezzük? "Gyorsabb támadás"-ra?
 - Legyenek új bónuszai
