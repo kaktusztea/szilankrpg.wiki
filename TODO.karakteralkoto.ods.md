@@ -2,15 +2,7 @@
 
 ## Csinálható
 
------
-## Új: Összecsapás fül
-
-Pajzs rongálódás
-
----
-## Vegyes
-
-- Pajzs kézben: Legyen egy boolean 0/1 vagy checkbox, mint a "Páncél viselve".
+- ÉP `E28` cella: automatikus számítás a nem üres mezők alapján
 - Unicode karakteres fortélyok vlookup-ban nem muxik (pl. Ősi kultúrák ismerete)
 - [CÉ Módosítók](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k): Karakteralkotóba tegyük be ezeket is választható menübe
 - BUG: Íves bónusz helye jobb vagy bal oldalon
@@ -30,7 +22,7 @@ Pajzs rongálódás
 <br />
 
 ---
-### Good to Have
+## Good to Have
 
 - Előny/Hátrány legördülőből: condtitional formatting a harcértékeken: más szín ha előny/hátrány be van számolva
 - import pandas: `https://pandas.pydata.org/docs/reference/api/pandas.read_json.html`
@@ -40,7 +32,7 @@ Pajzs rongálódás
 <br />
 
 ---
-### Google Spreadsheet kompatibilitási hibák
+## Google Spreadsheet kompatibilitási hibák
 
 - SP képlet: Távolsági fegyver, Teljes harcértékek
 -  Conditional formatting: Google Spreadsheet has problems with it
