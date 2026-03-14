@@ -4,6 +4,39 @@
 
 <br />
 
+## A `2+` CÉ dobásnál is legyen levonás?
+
+Ha már 2+ alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt is `-4`-gyel menjenek, mint a `TÉ`-nél?
+
+<br />
+
+---
+## 🟢Bálint: Új Fárasztás modell
+
+Probléma: A Fárasztás módosítók számítása bottleneck. Macerás és lassít - főleg ha van Fárasztás fortély is. Javaslat:
+
+#### Fárasztás taktika
+
+Egyszerűsítsünk, ne számítson, hogy találat lett -e volna, hiszen amúgy sem úgy harcolsz, hogy betalálj.
+
+Ekkor nem lesz 2 fajta érték. Fárasztás taktikánál mindig úgy fárasztasz, mintha pengeelőnyben lennél. Akkor is, ha Alappengén vagy és akkor is ha tényleg Pengeelőnyben.
+
+```
+2 + k20T
+```
+
+#### Fárasztás fortély
+
+Ez kell ahhoz, hogy jobban tudj fárasztani - főleg, hogy ez amúgy is egy kiemelt, hatákony és gyakori taktika.
+
+Legyen 1 helyett 2 fokú.
+
+`1.fok`: A `k20T` dobásodat nem is nézzük, fixen `1`-nek számít mindig. Semmi más bónusz nincs.
+
+`2.fok`: A `k20T` dobásodat nem is nézzük, fixen `2`-nek számít mindig. Semmi más bónusz nincs.
+
+<br />
+
 ---
 ## 🟡Márk: Fájdalomtűrés megszűnjön? @🟣Freevo
 
@@ -64,6 +97,24 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 
 Vagy legyen "lebutítva"/ egyszerűsítve?\
 Tehát mondjuk `1` db képzettség `X.szint` jövetelmény lehet csak minden foknál, VAGY semmi.
+
+<br />
+
+---
+## Fegyver: Alabárd
+
+Átbeszélni. Fontos lenne, hogy ne ultimate fegyver legyen - akkor se, ha ez a valósághűség rovására megy.
+
+Most 2 fajta van:
+- Alabárd S+V
+- Alabárd Z  (ehelyett Z/S??)
+
+<br />
+
+---
+## Fegyver: dárda
+
+Ne legyen olyan, hogy egyik vége keskenyhegyű, a másik vastaghegyű. Akkor se, ha ez amúgy lehetséges lenne. Ez sima túltápolás.
 
 <br />
 

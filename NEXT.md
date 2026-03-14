@@ -3,9 +3,7 @@
 <br />
 
 ---
-## Karakteralkotó: "Gyorsabb támadás" KÉ bonuszait is számítani
-
-Külön segédmező kéne ezeknek:
+## Karakteralkotó: Külön segédmező kéne ezeknek
 
 ```
 KÉ / TÉ / VÉ / CÉ bónuszok
@@ -95,11 +93,43 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 
 <br />
 
+----
+## Vért SFÉ újragondolása
+
+### MODELL-X: `1 db` vért SFÉ lenne
+
+A Fegyvereknek (!) lenne előny/hátrány sebzésük:
+
+```
++3 E1 szúró  (Előny-1) - de ez interferál a jó TÉ dobás miatt kapott Előnnyel
++3 vágó
+```
+
+Vagy
+
+```
++3 E1 Lemez ellen
++3 lànc ellen
+```
+
+ Vagy
+
+```
+3 fele Sp
+ +5 poszto, bőr ellen
+ +3 lanc ellen
+ +1 merev ellen
+```
+
+<br />
+
 ---
 ## Teszt harc (Max HM / Unlimited HM)
 
 - `1.` karakter: "Hegy" fortélyokkal
 - `2.` karakter: "Hegy" unlimited Max HM-mel, minden arra pakol, nem vesz fel fortélyokat
+
+<br />
 
 ---
 ## Harci jártasság felmérése
