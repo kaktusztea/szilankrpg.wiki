@@ -53,7 +53,7 @@ AI teszt harc ezek között:
 
 <br />
 
------
+---
 ## 🟡Márk: Taktikák, amiket talán fortélyhoz kéne kötni @🟣Freevo
 
 Ezen fortélyok hiányában ne is lehessen megpróbálni az adott Harci taktikát.
@@ -65,16 +65,26 @@ Ezen fortélyok hiányában ne is lehessen megpróbálni az adott Harci taktiká
 - Visszafogott taktika    - Harci anatómia fortély ❓
 ```
 
-#### [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md)
+<br />
 
-- Átnevezzük? "Gyorsabb támadás"-ra?
-- Legyenek új bónuszai
+---
+## [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) @🟣Freevo
+
+- 🟡Márk: nevezzük át "Gyorsabb támadás"-ra
+- 🟡Márk: Legyenek új bónuszai
   - 1. fokon:
-  - `+1` Harckeret
-  - `+1 KÉ`
-  - Használhatod a [Plusz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) harci taktikát
+  - `+1` Harckeret (eddig csak ezt adta)
+  - `+1 KÉ` ❗új
+  - Használhatod a [Plusz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) harci taktikát ❗új
 
-🟢Bálint: nekem túl sok, kombinált, különböző dolgot ad @🟣Freevo mit gondolsz?
+🟢Bálint: nekem túl sok, kombinált, különböző dolgot ad, szerintem maradjon, ahogy van. Nem valid a kritika, hogy tömbösítve érdemes csak felvenni, hiszen különböző fegyverrel máskor-máskor jön el a plusz támadás.
+
+<br />
+
+---
+## 🟡Márk: Kétkezesség adjon még más bónuszt is @🟣Freevo
+
+Adjon `+1 KÉ` is fixen.
 
 <br />
 

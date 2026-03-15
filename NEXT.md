@@ -11,13 +11,6 @@ KÉ / TÉ / VÉ / CÉ bónuszok
 
 <br />
 
------
-## Kétkezesség
-
-Adjon `+1 KÉ` is fixen.
-
-<br />
-
 ---
 ## Gyors újratöltés
 
