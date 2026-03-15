@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Karakteralkotó: Külön segédmező kéne ezeknek
-
-```
-KÉ / TÉ / VÉ / CÉ bónuszok
-```
-
-<br />
-
----
 ## Gyors újratöltés
 
 - `1.fok`: Teljes Mozgásodat felhasználod a körben újratöltésre, így minden körben lőhetsz
