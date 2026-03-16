@@ -11,6 +11,13 @@ Ha már 2+ alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt i
 <br />
 
 ---
+## Plusz támadás taktika + Forgószél támadás manőver
+
+Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver 1 db támadást használ fel.
+
+<br />
+
+---
 ## [Észrevétlen támadásnál](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s) obszcén mértékű túlütés lenne
 
 Mivel olyankor a `VÉ` csak a [mozgástól függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint).
@@ -59,6 +66,8 @@ Helyette maradjon az [Összpontosítás](https://github.com/kaktusztea/szilankrp
 AI teszt harc ezek között:
 - `1.` karakter: Hegy Max HM értékkel + harci fortélyokkal
 - `2.` karakter: Hegy unlimited Max HM-mel, ezáltal kevesebb fortéllyal
+
+🟢Bálint: csináltam tesztharcot és brutális harcérték különbségek képződtek. Nem volt értelme már fortélyt felvenni, a sima harcérték túlsúly elsöpört mindent.
 
 <br />
 
