@@ -30,9 +30,7 @@ MGT/10 = 1 Felszerelés pont
 <br />
 
 ----
-## Vért SFÉ újragondolása
-
-### MODELL-X: `1 db` vért SFÉ lenne
+## Vért SFÉ újragondolása: `1 db` vért SFÉ lenne
 
 A Fegyvereknek (!) lenne előny/hátrány sebzésük:
 
