@@ -11,6 +11,15 @@ Ha már 2+ alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt i
 <br />
 
 ---
+## [Észrevétlen támadásnál](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s) obszcén mértékű túlütés lenne
+
+Mivel olyankor a `VÉ` csak a [mozgástól függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint).
+
+Mégis kéne egy max limit az extra sebzésre túlütésből.
+
+<br />
+
+---
 ## 🟢Bálint: Új Fárasztás modell
 
 Probléma: A Fárasztás módosítók számítása bottleneck. Macerás és lassít - főleg ha van Fárasztás fortély is. Javaslat:

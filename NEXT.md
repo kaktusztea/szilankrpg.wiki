@@ -77,6 +77,18 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 
 <br />
 
+---
+## Vértek hatása Felszerelésre - raw
+
+- A könnyűvért: `1` Felszerelés pont ??
+- Merevvért: `2` Felszerelés pont ??
+
+```
+MGT/10 = 1 Felszerelés pont
+```
+
+<br />
+
 ----
 ## Vért SFÉ újragondolása
 
