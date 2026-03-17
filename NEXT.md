@@ -2,18 +2,26 @@
 
 <br />
 
-## Lándzsa pajzzsal
+## Harci jártasság felmérése
 
-Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
+Nehézségek csökkenő sorrendben. Kitalálni a konkrét Célszámokat.
+`1.` Legnehezebb: harc előtt
+`2.` Alacsonyabb: `1` kör harc után
+`3.` Még alacsonyabb `2` kör harc után
 
-Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
+[Harcmodor](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) képzettségpróba kell hozzá. (Legmagasabb Harcmodorod + Érzékenység) értékkel dobsz.
 
-- Lándzsa két kézzel: legjobb harértékek
+Mit tudhatok meg:
+- Mennyire képzett a másik?
+- Jobb/gyengébb nálam?
+- Ki a gyenge láncszem a másik csapatban?
+- Sebesült -e a másik?
+- adott fegyverben járatos -e (neked is járatosnak kell lenned benne)
+- fortélyok meglétének felmérésére is vonatkozik (van -e Pajzshasználat fortélya, ha van, mekkora?)
 
-✅ Agóra:
-- Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
-- Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
-- Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
+Hova kell beírni:
+- Új **Szituációt** csinálni belőle.
+- Harcmodor képzettség alatt behivatkozni címmel az új Szituációt
 
 <br />
 
@@ -54,46 +62,6 @@ Vagy
  +3 lanc ellen
  +1 merev ellen
 ```
-
-<br />
-
----
-## Harci jártasság felmérése
-
-Nehézségek csökkenő sorrendben. Kitalálni a konkrét Célszámokat.
-`1.` Legnehezebb: harc előtt
-`2.` Alacsonyabb: `1` kör harc után
-`3.` Még alacsonyabb `2` kör harc után
-
-[Harcmodor](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) képzettségpróba kell hozzá. (Legmagasabb Harcmodorod + Érzékenység) értékkel dobsz.
-
-Mit tudhatok meg:
-- Mennyire képzett a másik?
-- Jobb/gyengébb nálam?
-- Ki a gyenge láncszem a másik csapatban?
-- Sebesült -e a másik?
-- adott fegyverben járatos -e (neked is járatosnak kell lenned benne)
-- fortélyok meglétének felmérésére is vonatkozik (van -e Pajzshasználat fortélya, ha van, mekkora?)
-
-Hova kell beírni:
-- Új **Szituációt** csinálni belőle.
-- Harcmodor képzettség alatt behivatkozni címmel az új Szituációt
-
-<br />
-
----
-## Tettetés - új Harci Taktika
-
-- Próba: Harcmodor képzettségpróba kell hozzá.  (Aktuális Harcmodorod + Ügyesség) értékkel dobsz
-- Hatás:
-  - Alacsonyabb harcértékekkel harcolsz, mint a valós, hogy átverd ellenfeled
-  - Megadod, mennyivel legyen alacsonyabb TÉ/VÉ értéked.
-  - TÉ/VÉ értéke együtt csökkenthető `5`-ös lépésekkel.
-  - Kevesebbet támadsz
-
-Hova kell beírni:
-- Új Harci Taktikát csinálni belőle.
-- Harcmodor képzettség alatt behivatkozni címmel az új Taktikát
 
 <br />
 

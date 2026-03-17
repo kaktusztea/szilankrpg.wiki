@@ -18,9 +18,16 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver 1 db támadá
 <br />
 
 ---
-## Sikertelen Manőver is okozzon VÉ csökkentést?
+## Sikertelen Manőver is okozzon VÉ csökkentést, ugye?
 
-Mint egy sima sikertelen támadás. Vagy ne?
+Mint egy sima sikertelen támadás. Vagy ne..?
+
+<br />
+
+---
+## [Tettetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#tettet%C3%A9s) - új Harci Taktika
+
+Jó így? Külön lehet csak `TÉ`, vagy együtt `TÉ/VÉ` csökkentést csinálni.
 
 <br />
 
@@ -147,7 +154,24 @@ Most 2 fajta van:
 <br />
 
 ---
-## Fegyver: dárda
+## Lándzsa pajzzsal
+
+Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
+
+Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
+
+- Lándzsa két kézzel: legjobb harértékek
+- Sajnos van széleshegyű, meg keskeny hegyű, ez duplázná a lenti kombó számot...
+
+✅ Agóra:
+- Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
+- Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
+- Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
+
+<br />
+
+---
+## Fegyver: Lándzsa
 
 Ne legyen olyan, hogy egyik vége keskenyhegyű, a másik vastaghegyű. Akkor se, ha ez amúgy lehetséges lenne. Ez sima túltápolás.
 
