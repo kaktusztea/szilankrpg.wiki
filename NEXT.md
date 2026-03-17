@@ -58,14 +58,6 @@ Vagy
 <br />
 
 ---
-## Teszt harc (Max HM / Unlimited HM)
-
-- `1.` karakter: "Hegy" fortélyokkal
-- `2.` karakter: "Hegy" unlimited Max HM-mel, minden arra pakol, nem vesz fel fortélyokat
-
-<br />
-
----
 ## Harci jártasság felmérése
 
 Nehézségek csökkenő sorrendben. Kitalálni a konkrét Célszámokat.
