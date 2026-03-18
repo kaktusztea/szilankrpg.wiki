@@ -126,6 +126,16 @@ Szúró: +2 SP láncing és alatta
 Vágó:  +1 SP vért nélküli ellen
 ```
 
+| Vért kategória     | **Fizikai SFÉ** | **Energia SFÉ** | Típus (Bónuszokhoz) |
+| ------------------ |:---------------:|:---------------:| ------------------- |
+| **Posztó / Bunda** |      **2**      |        4        | Lánc alatti         |
+| **Fegyverkabát**   |      **3**      |        5        | Lánc alatti         |
+| **Bőrpáncél**      |      **7**      |       10        | Lánc alatti         |
+| **Brigantin**      |     **11**      |       14        | Lánc alatti         |
+| **Lánc / Sodrony** |     **10**      |        8        | **Fém** és **Lánc** |
+| **Pikkelyvért**    |     **12**      |       11        | **Fém**             |
+| **Lemezpáncél**    |     **15**      |        8        | **Fém**             |
+
 ### Energia sebzés SFÉ külön
 
 Mágikus lövedék típusok ellen.
