@@ -25,6 +25,16 @@ Mint egy sima sikertelen támadás. Vagy ne..?
 <br />
 
 ---
+## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
+
+```
+1 pont: Könnyűvért 50%+ fedésben
+2 pont: Merevvért 50%+ fedésben
+```
+
+<br />
+
+---
 ## [Tettetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#tettet%C3%A9s) - új Harci Taktika
 
 Jó így? Külön lehet csak `TÉ`, vagy együtt `TÉ/VÉ` csökkentést csinálni.

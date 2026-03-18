@@ -2,18 +2,6 @@
 
 <br />
 
-## Vértek hatása Felszerelésre - raw
-
-- Könnyűvért: `1` Felszerelés pont ??
-- Merevvért: `2` Felszerelés pont ??
-
-```
-MGT/10 = 1 Felszerelés pont
-```
-
-<br />
-
-----
 ## Vért SFÉ újragondolása: `1 db` vért SFÉ lenne
 
 A Fegyvereknek (!) lenne előny/hátrány sebzésük:
