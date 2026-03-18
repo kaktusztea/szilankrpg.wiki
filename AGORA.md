@@ -96,7 +96,7 @@ Legyen 1 helyett 2 fokú. - főleg, hogy ez amúgy is egy kiemelt, hatákony és
 ## Fárasztás blokkolása taktika
 
 ```
-A.)
+🔆MODELL-A
 -1 támadás
 
 1 ellenfél simén csökkent csak VÉ-t rajtad,
@@ -104,7 +104,7 @@ A.)
 ```
 
 ```
-B.)
+🔆MODELL-B
 -5 TÉ
 
 1 ellenfél simén csökkent csak VÉ-t rajtad,
@@ -121,24 +121,37 @@ A Fegyvereknek (!) lenne sebzésbónuszuk. Az Előny-Hátrány NEM jó, mert las
 ### Fegyver sebzés típusok
 
 ```
-Zúzó:  +3 SP fém vértek ellen
+⭕Hangolni még
+Zúzó:  +3 SP _fém_ vértek ellen
 Szúró: +2 SP láncing és alatta
-Vágó:  +1 SP vért nélküli ellen
+Vágó:  +1 SP vért nélkül és bőrvért alatt
 ```
 
-| Vért kategória     | **Fizikai SFÉ** | **Energia SFÉ** | Típus (Bónuszokhoz) |
-| ------------------ |:---------------:|:---------------:| ------------------- |
-| **Posztó / Bunda** |      **2**      |        4        | Lánc alatti         |
-| **Fegyverkabát**   |      **3**      |        5        | Lánc alatti         |
-| **Bőrpáncél**      |      **7**      |       10        | Lánc alatti         |
-| **Brigantin**      |     **11**      |       14        | Lánc alatti         |
-| **Lánc / Sodrony** |     **10**      |        8        | **Fém** és **Lánc** |
-| **Pikkelyvért**    |     **12**      |       11        | **Fém**             |
-| **Lemezpáncél**    |     **15**      |        8        | **Fém**             |
+| Vért kategória     | **Fizikai SFÉ** | **Energia SFÉ** | Típus (Bónuszokhoz)     |
+| ------------------ | :-------------: | :-------------: | ----------------------- |
+| **Posztó / Bunda** |      **2**      |        4        | Lánc alatti, Bőr alatti |
+| **Fegyverkabát**   |      **3**      |        5        | Lánc alatti, Bőr alatti |
+| **Bőrpáncél**      |      **7**      |       10        | Lánc alatti             |
+| **Brigantin**      |     **11**      |       14        | Lánc alatti             |
+| **Lánc / Sodrony** |     **10**      |        8        | **Fém** és **Lánc**     |
+| **Pikkelyvért**    |     **12**      |       11        | **Fém**                 |
+| **Lemezpáncél**    |     **15**      |        8        | **Fém**                 |
 
 ### Energia sebzés SFÉ külön
 
 Mágikus lövedék típusok ellen.
+
+### 🔆 Becsült sebesség-növekedés, kognitív teher csökkenés játék alatt
+
+`1.` **Kommunikációs „ping-pong” csökkenése:** Az eredeti rendszerben a védekezőnek meg kell várnia a sebzés típusának közlését, mielőtt egyáltalán elkezdené keresni az értéket a lapján. Az új rendszerben a védekező már a k10-es dobás pillanatában tudja, mi a fix száma, amit le fog vonni, függetlenül attól, mivel ütik meg.
+
+`2.` **Karakterlap keresési ideje:** Egy 4 oszlopos táblázat (Szúró, Vágó, Zúzó, Energia) pásztázása helyett a szem azonnal rátapad az egyetlen „Fizikai SFÉ” értékre. Ez hitenként 1-2 másodperc nyereség, ami egy 4 fős csapat és sok ellenfél esetén körönként fél-egy percet jelenthet.
+
+`3.` **KM tehermentesítése:** A KM-nek (aki gyakran több különböző NJK-t kezel) nem kell fejben tartania vagy jegyzetelnie a szörnyek `3-4`-féle `SFÉ`-jét, elég egyetlen számot felírnia a neveik mellé (pl. Ork: 10/12).
+
+`4.`**Páncéltípus megállapítása:** A támadó feladata némileg nőtt, hogy a harc elején meg kell kérdeznie a vért kategóriáját.
+
+`5.` Játékon kívül. A Páncél generálása is egyszerűsödik.
 
 <br />
 
