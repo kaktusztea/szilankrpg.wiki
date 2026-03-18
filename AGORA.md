@@ -114,9 +114,9 @@ Legyen 1 helyett 2 fokú. - főleg, hogy ez amúgy is egy kiemelt, hatákony és
 <br />
 
 ---
-## Vért SFÉ újragondolása: `1 db` vért SFÉ lenne
+## 🟢Bálint: `1 db` vért SFÉ lenne
 
-A Fegyvereknek (!) lenne sebzésbónuszuk. Az Előny-Hátrány NEM jó, mert lassít és a `[Hátrány-2; Előny+2]` skálán már mozgunk amúgy is a Támadódobás `16-19; 20`, vagy Harci Szituációk hatására.
+A Fegyvereknek (!) lenne sebzésbónuszuk. Az `[Hátrány-2; Előny+2]` skálán mozgás NEM jó, mert a lassít és már mozgunk amúgy is a Támadódobás `16-19; 20`, vagy Harci Szituációk hatására.
 
 ### Fegyver sebzés típusok
 
