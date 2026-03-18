@@ -25,21 +25,11 @@ Mint egy sima sikertelen támadás. Vagy ne..?
 <br />
 
 ---
-## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
-
-```
-1 pont: Könnyűvért 50%+ fedésben
-2 pont: Merevvért 50%+ fedésben
-```
-
-<br />
-
----
 ## [Tettetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#tettet%C3%A9s) - új Harci Taktika
 
-Jó így?
-
-Külön lehet csak `TÉ`, vagy együtt `TÉ/VÉ` csökkentést csinálni.
+Jó így? Lehet
+- csak `TÉ`
+- együtt `TÉ/VÉ` csökkentést is csinálni
 
 <br />
 
@@ -93,7 +83,7 @@ Legyen 1 helyett 2 fokú. - főleg, hogy ez amúgy is egy kiemelt, hatákony és
 <br />
 
 ---
-## Fárasztás blokkolása taktika
+## 🟢Bálint: Fárasztás blokkolása harci taktika
 
 ```
 🔆MODELL-A
@@ -152,6 +142,16 @@ Mágikus lövedék típusok ellen.
 `4.`**Páncéltípus megállapítása:** A támadó feladata némileg nőtt, hogy a harc elején meg kell kérdeznie a vért kategóriáját.
 
 `5.` Játékon kívül. A Páncél generálása is egyszerűsödik.
+
+<br />
+
+---
+## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
+
+```
+1 pont: Könnyűvért 50%+ fedésben
+2 pont: Merevvért 50%+ fedésben
+```
 
 <br />
 
