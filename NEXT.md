@@ -9,17 +9,20 @@
 <br />
 
 ---
-## Jobban struktúrálni fegyver Megjegyzéseket
+## Jobban struktúrálni fegyver Megjegyzéseket 🕓
 
 - Doksiban
 - Karakteralkotóban (2 sorra formázni)
+- Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
 
 <br />
 
 ---
-## Fegyver megjegyzések a Harc fülre is
+## Fegyver megjegyzések a Harc fülre is 🕓
 
 Fegyver sorok magasságát lehet ezért 2 sornyira emelni.
+
+Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
 
 <br />
 
