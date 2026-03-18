@@ -2,45 +2,9 @@
 
 <br />
 
-
----
-## SP → ÉP átváltás: `3:1` modell
-
-```
-SP        ÉP
->3    →  1 ÉP
->6    →  2 ÉP
->9    →  3 ÉP
->12   →  4 ÉP
->15   →  5 ÉP
->18   →  6 ÉP
->21   →  7 ÉP
->24   →  8 ÉP
->27   →  9 ÉP
->30   → 10 ÉP
->33   → 11 ÉP
-```
-
-<br />
-
----
 ## 069_03_MGT
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
-
----
-## Fogalmak egységesítése
-
-"Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni.
-
-<br />
-
----
-## Célszám és Nehézség 🕓
-
-Várakozás Agórára.
-
-<br />
 
 ---
 ## Szöveggondozás és "Nyesegetés"
@@ -68,13 +32,6 @@ Ellenpróbássá alakítani.
 A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
 
 Van olyan próba egyáltalán, amikor nem ellenpróbás a szitu? Szerintem nincs.
-
-<br />
-
----
-## json data
-
-Nincsenek már követelmények, lehet egyszerűsíteni!
 
 <br />
 

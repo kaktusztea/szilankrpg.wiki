@@ -159,6 +159,13 @@ Mágikus lövedék típusok ellen.
 <br />
 
 ---
+## Fogalmak egységesítése
+
+"Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni. Melyik legyen? A "pengeméret" gizdább + a hosszra utal és gondolati mankót is ad, míg a "fegyverméret"-nél ez nem  egyértelmű.
+
+<br />
+
+---
 ## 🟡Márk: Fájdalomtűrés megszűnjön? @🟣Freevo
 
 Helyette maradjon az [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) csak és az vegye át az ex-Fájdalomtűrés szerepét IS.
