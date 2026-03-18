@@ -2,29 +2,23 @@
 
 <br />
 
-## Vért SFÉ újragondolása: `1 db` vért SFÉ lenne
 
-A Fegyvereknek (!) lenne előny/hátrány sebzésük:
-
-```
-+3 E1 szúró  (Előny-1) - de ez interferál a jó TÉ dobás miatt kapott Előnnyel
-+3 vágó
-```
-
-Vagy
+---
+## SP → ÉP átváltás: `3:1` modell
 
 ```
-+3 E1 Lemez ellen
-+3 lànc ellen
-```
-
- Vagy
-
-```
-3 fele Sp
- +5 poszto, bőr ellen
- +3 lanc ellen
- +1 merev ellen
+SP        ÉP
+>3    →  1 ÉP
+>6    →  2 ÉP
+>9    →  3 ÉP
+>12   →  4 ÉP
+>15   →  5 ÉP
+>18   →  6 ÉP
+>21   →  7 ÉP
+>24   →  8 ÉP
+>27   →  9 ÉP
+>30   → 10 ÉP
+>33   → 11 ÉP
 ```
 
 <br />

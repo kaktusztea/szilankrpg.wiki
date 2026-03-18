@@ -4,9 +4,9 @@
 
 <br />
 
-## A `2+` CÉ dobásnál is legyen levonás?
+## A második, harmadik+ CÉ dobásnál is legyen levonás?
 
-Ha már 2+ alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt is `-4`-gyel menjenek, mint a `TÉ`-nél?
+Ha már `2+` alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt is `-4`-gyel menjenek, mint a `TÉ`-nél?
 
 <br />
 
@@ -37,7 +37,9 @@ Mint egy sima sikertelen támadás. Vagy ne..?
 ---
 ## [Tettetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#tettet%C3%A9s) - új Harci Taktika
 
-Jó így? Külön lehet csak `TÉ`, vagy együtt `TÉ/VÉ` csökkentést csinálni.
+Jó így?
+
+Külön lehet csak `TÉ`, vagy együtt `TÉ/VÉ` csökkentést csinálni.
 
 <br />
 
@@ -53,27 +55,80 @@ Mégis kéne egy max limit az extra sebzésre túlütésből.
 ---
 ## 🟢Bálint: Új Fárasztás modell
 
-Probléma: A Fárasztás módosítók számítása bottleneck. Macerás és lassít - főleg ha van Fárasztás fortély is. Javaslat:
+Probléma: A Fárasztás módosítók számítása bottleneck. Macerás és lassít - főleg ha van Fárasztás fortély is.
 
-#### Fárasztás taktika
-
-Egyszerűsítsünk, ne számítson, hogy találat lett -e volna, hiszen amúgy sem úgy harcolsz, hogy betalálj.
+Javaslat: egyszerűsítsünk, ne számítson, hogy találat lett -e volna, hiszen amúgy sem úgy harcolsz, hogy betalálj.
 
 Ekkor nem lesz 2 fajta érték. Fárasztás taktikánál mindig úgy fárasztasz, mintha pengeelőnyben lennél. Akkor is, ha Alappengén vagy és akkor is ha tényleg Pengeelőnyben.
 
+### MODELL-A
+
+ Csak Alappengén és Pengeelőnyben továbbra is. Itt nem is szükséges támadást dobni❗
+
 ```
-2 + k20T
+-3 VÉ: Fárasztás taktika
+-4 VÉ: Fárasztás taktika + fortély 1.fok
+-5 VÉ: Fárasztás taktika + fortély 2.fok
+```
+
+
+### MODELL-B
+#### Fárasztás taktika
+
+```
+2 + k20T  (mindig)
 ```
 
 #### Fárasztás fortély
 
-Ez kell ahhoz, hogy jobban tudj fárasztani - főleg, hogy ez amúgy is egy kiemelt, hatákony és gyakori taktika.
+Legyen 1 helyett 2 fokú. - főleg, hogy ez amúgy is egy kiemelt, hatákony és gyakori taktika.
 
-Legyen 1 helyett 2 fokú.
+ A `k20T` dobást nem is nézzük, semmi más bónusz nincs.
 
-`1.fok`: A `k20T` dobásodat nem is nézzük, fixen `1`-nek számít mindig. Semmi más bónusz nincs.
+```
+1.fok: +1
+2.fok: +2
+```
 
-`2.fok`: A `k20T` dobásodat nem is nézzük, fixen `2`-nek számít mindig. Semmi más bónusz nincs.
+<br />
+
+---
+## Fárasztás blokkolása taktika
+
+```
+A.)
+-1 támadás
+
+1 ellenfél simén csökkent csak VÉ-t rajtad,
+  nem érvényes a Fárasztás taktikája
+```
+
+```
+B.)
+-5 TÉ
+
+1 ellenfél simén csökkent csak VÉ-t rajtad,
+  nem érvényes a Fárasztás taktikája
+```
+
+<br />
+
+---
+## Vért SFÉ újragondolása: `1 db` vért SFÉ lenne
+
+A Fegyvereknek (!) lenne sebzésbónuszuk. Az Előny-Hátrány NEM jó, mert lassít és a `[Hátrány-2; Előny+2]` skálán már mozgunk amúgy is a Támadódobás `16-19; 20`, vagy Harci Szituációk hatására.
+
+### Fegyver sebzés típusok
+
+```
+Zúzó:  +3 SP fém vértek ellen
+Szúró: +2 SP láncing és alatta
+Vágó:  +1 SP vért nélküli ellen
+```
+
+### Energia sebzés SFÉ külön
+
+Mágikus lövedék típusok ellen.
 
 <br />
 
