@@ -2,33 +2,9 @@
 
 <br />
 
-## Harci jártasság felmérése
-
-Nehézségek csökkenő sorrendben. Kitalálni a konkrét Célszámokat.
-`1.` Legnehezebb: harc előtt
-`2.` Alacsonyabb: `1` kör harc után
-`3.` Még alacsonyabb `2` kör harc után
-
-[Harcmodor](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harcmodor.md) képzettségpróba kell hozzá. (Legmagasabb Harcmodorod + Érzékenység) értékkel dobsz.
-
-Mit tudhatok meg:
-- Mennyire képzett a másik?
-- Jobb/gyengébb nálam?
-- Ki a gyenge láncszem a másik csapatban?
-- Sebesült -e a másik?
-- adott fegyverben járatos -e (neked is járatosnak kell lenned benne)
-- fortélyok meglétének felmérésére is vonatkozik (van -e Pajzshasználat fortélya, ha van, mekkora?)
-
-Hova kell beírni:
-- Új **Szituációt** csinálni belőle.
-- Harcmodor képzettség alatt behivatkozni címmel az új Szituációt
-
-<br />
-
----
 ## Vértek hatása Felszerelésre - raw
 
-- A könnyűvért: `1` Felszerelés pont ??
+- Könnyűvért: `1` Felszerelés pont ??
 - Merevvért: `2` Felszerelés pont ??
 
 ```
