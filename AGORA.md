@@ -55,6 +55,8 @@ Ekkor nem lesz 2 fajta érték. Fárasztás taktikánál mindig úgy fárasztasz
 
  Csak Alappengén és Pengeelőnyben továbbra is. Itt nem is szükséges támadást dobni❗
 
+A `k20T` dobást nem is nézzük, semmi más bónusz nincs.
+
 ```
 -3 VÉ: Fárasztás taktika
 -4 VÉ: Fárasztás taktika + fortély 1.fok
@@ -66,14 +68,15 @@ Ekkor nem lesz 2 fajta érték. Fárasztás taktikánál mindig úgy fárasztasz
 #### Fárasztás taktika
 
 ```
-2 + k20T  (mindig)
+2 + k20T
+
+mindig, tehát nem adódik hozzá
+más pl. Pengeelőny sem már
 ```
 
 #### Fárasztás fortély
 
-Legyen 1 helyett 2 fokú. - főleg, hogy ez amúgy is egy kiemelt, hatákony és gyakori taktika.
-
- A `k20T` dobást nem is nézzük, semmi más bónusz nincs.
+Legyen `1` helyett `2` fokú - főleg, hogy ez a konkrét taktika amúgy is egy kiemelt, hatékony és gyakran alkalmazott megoldás.
 
 ```
 1.fok: +1
