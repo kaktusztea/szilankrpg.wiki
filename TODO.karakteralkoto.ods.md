@@ -2,6 +2,7 @@
 
 ## Csinálható
 
+- Fegyver megjegyzések a Harc fülre is. A fegyver sorok magasságát lehet ezért 2 sornyira emelni.
 - ÉP `E28` cella: automatikus számítás a nem üres mezők alapján
 - Unicode karakteres fortélyok vlookup-ban nem muxik (pl. Ősi kultúrák ismerete)
 - [CÉ Módosítók](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md#c%C3%A9-m%C3%B3dos%C3%ADt%C3%B3k): Karakteralkotóba tegyük be ezeket is választható menübe

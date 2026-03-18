@@ -6,6 +6,15 @@
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
 
+<br />
+
+---
+## Fegyver megjegyzések a Harc fülre is
+
+Fegyver sorok magasságát lehet ezért 2 sornyira emelni.
+
+<br />
+
 ---
 ## Szöveggondozás és "Nyesegetés"
 
