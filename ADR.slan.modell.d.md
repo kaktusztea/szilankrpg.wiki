@@ -119,10 +119,8 @@ Kisebb lesz a Chi-harca, mert az Aura egy részét ebbe tette.
 - A Slan "behúzhatja" ellenfelét egy elmékben megvívott küzdelembe
 - Mágiaellenállás véd ellene (ha akarja a másik fél)
 - `1` szívdobbanás alatt végbemegy a valós világban, külső szemlélő számára.
+- Több személyt is behúzhatsz. ⭕Vagy 1:1 és a társak játsszák a klónjaidat, vagy csoportosan?⭕
 
-Két szinten működhet
-- `1.` Basic: nincsenek környezeti elemek, csak sík küzdőtés
-- `2.` Advanced: mintha a környezetet is használnák. Észlelés próba.
 
 A harc a másik "halálával" ér véget. A valóságban viszont nem lesz baja, csak "megtudja", hogy veszített.
 

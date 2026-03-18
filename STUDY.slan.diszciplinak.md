@@ -44,6 +44,9 @@ A M* diszciplínákat egybegyúrtuk
   - szabályozza a szívverését
   - megváltoztatja a szemszínét
   - bélmozgást szabályoz
+  - teljes lassulás, de érzékelsz
+  - kevesebb alvás
+  - nem recseg a bokám
 - Tetszhalál
   - Magas szinten alkalmazható
 - Jelentéktelenség

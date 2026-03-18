@@ -8,6 +8,9 @@
 
 Ha már `2+` alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt is `-4`-gyel menjenek, mint a `TÉ`-nél?
 
+
+🔵Agóra: ne (mert VÉ-t sem csökkent)
+
 <br />
 
 ---
@@ -22,14 +25,28 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver 1 db támadá
 
 Mint egy sima sikertelen támadás. Vagy ne..?
 
+🔵Agóra: okozzon ez is.
+
 <br />
 
 ---
 ## [Tettetés](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#tettet%C3%A9s) - új Harci Taktika
 
-Jó így? Lehet
-- csak `TÉ`
-- együtt `TÉ/VÉ` csökkentést is csinálni
+🔵Agóra:
+
+Sebzés esetén dönthetsz úgy, hogy nem sebzel. "Mellé csaptál".
+
+Harc legelején lehet csak és akkor kell dobni egy képzettségpróbát.
+Tudod -e a mozgásodat úgy változtatni, hogy bénábbnak nézz ki:
+
+```
+Harcmodor képzettség + Ügyesség
+           vs 15
+```
+
+KM: "Mennyi a VÉ-d? OK, akkor VÉ csökkentés."
+
+Játékosnak feltűnhet, hogy béna, de mégis betalál. Ekkor neki (JK) kell rájönnie és tennie aktívan egy [Harci jártasság felmérését](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/harci_jartassag_felmerese.md) (nem foglal Akciót).
 
 <br />
 
@@ -39,6 +56,8 @@ Jó így? Lehet
 Mivel olyankor a `VÉ` csak a [mozgástól függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint).
 
 Mégis kéne egy max limit az extra sebzésre túlütésből.
+
+🔵Agóra: Észrevétlen támadásnál: fix extra sebzés: `+5`, Harci anatómia fortély: `+2/fok`.
 
 <br />
 
@@ -55,14 +74,18 @@ Ekkor nem lesz 2 fajta érték. Fárasztás taktikánál mindig úgy fárasztasz
 
  Csak Alappengén és Pengeelőnyben továbbra is. Itt nem is szükséges támadást dobni❗
 
+🔵Agóra: legyen MODELL-A
+
 A `k20T` dobást nem is nézzük, semmi más bónusz nincs.
 
 ```
 -3 VÉ: Fárasztás taktika
 -4 VÉ: Fárasztás taktika + fortély 1.fok
--5 VÉ: Fárasztás taktika + fortély 2.fok
+
++1: Pengeelőnyben
 ```
 
+Fárasztás fortély: legyen magas követelménye (Harcmodor ⭕9.szint??)
 
 ### MODELL-B
 #### Fárasztás taktika
@@ -156,6 +179,21 @@ Mágikus lövedék típusok ellen.
 2 pont: Merevvért 50%+ fedésben
 ```
 
+🟡Márk: 2 db bünti kategória. Kalandozás közben
+
+Teljes vért, Nagy pajzs cipelni. Segédló, kíséret kell, szekér. Kíséret nélkül:
+- Státusz: Fizikai (2)
+- `1/4` távot tudsz megtenni naponta
+- lovat is csesztetik a nagy tárgyak, macera a karbantartás. A szupervértekre is vonatkozik.
+
+Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
+- Státusz: Fizikai (1)
+- `1/2` távot tudsz megtenni naponta
+
+🔵Agóra: ezt még kidolgozni közösen.
+
+Mágikus pajzs: átalakuló tárgy.
+
 <br />
 
 ---
@@ -189,7 +227,7 @@ AI teszt harc ezek között:
 Ezen fortélyok hiányában ne is lehessen megpróbálni az adott Harci taktikát.
 
 ```
-- Plusz támadás taktika   - Gyorsabb támadás fortély ✅
+- Plusz támadás taktika   - Harckeret növelés fortély ✅
 - Sűrű taktika            - Daráló fortély  vagy  egy új fortély ❓
 - Támadás erőből          - Támadás erőből fortély ✅
 - Visszafogott taktika    - Harci anatómia fortély ❓
@@ -222,7 +260,7 @@ Adjon `+1 KÉ` is fixen.
 
 ## 🟢Bálint: Célszám és Nehézség fogalmak @🟣Freevo
 
-Mindkét fogalom használva van, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen 1-et használni.
+Mindkét fogalom használva van, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen `1`-et használni.
 
 Melyiket?
 
@@ -236,7 +274,7 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
 
 Vagy legyen "lebutítva"/ egyszerűsítve?\
-Tehát mondjuk `1` db képzettség `X.szint` jövetelmény lehet csak minden foknál, VAGY semmi.
+Tehát mondjuk `1` db képzettség `X.szint` követelmény lehet csak minden foknál, VAGY semmi.
 
 <br />
 
