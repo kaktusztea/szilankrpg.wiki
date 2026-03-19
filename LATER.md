@@ -1,12 +1,16 @@
 # Later
 
+<br />
 
----
 ## json data
 
-Nincsenek már követelmények a sima fortélyoknál. Lehet egyszerűsíteni?
-
-De a Harci fortélyoknál még vannak!
+2 fajta fortély:
+- harci: még vannak követelmények. json mezők:
+  - követelmény-képzettség név
+  - követelmény-képzettség szint
+  - free-text. A narratív követelmények is ide jönnek
+- sima
+  - Nincsenek már követelmények a sima fortélyoknál.
 
 <br />
 
