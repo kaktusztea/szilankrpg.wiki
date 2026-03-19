@@ -6,7 +6,7 @@
 
 Ha már `2+` alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt is `-4`-gyel menjenek, mint a `TÉ`-nél?
 
-🔵Agóra: NE, mert VÉ-t sem csökkent.
+🔵Agóra: NE,és VÉ-t sem csökkent.
 
 <br />
 
