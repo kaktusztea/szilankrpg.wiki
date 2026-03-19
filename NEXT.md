@@ -6,8 +6,7 @@
 
 Ha már `2+` alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt is `-4`-gyel menjenek, mint a `TÉ`-nél?
 
-
-🔵Agóra: ne (mert VÉ-t sem csökkent)
+🔵Agóra: NE, mert VÉ-t sem csökkent.
 
 <br />
 
@@ -16,7 +15,7 @@ Ha már `2+` alkalommal tudsz lőni/hajítani egy körben, a plusz lövések itt
 
 Mint egy sima sikertelen támadás. Vagy ne..?
 
-🔵Agóra: okozzon ez is.
+🔵Agóra: IGEN, okozzon ez is.
 
 <br />
 
@@ -24,8 +23,6 @@ Mint egy sima sikertelen támadás. Vagy ne..?
 ## [Észrevétlen támadásnál](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s) obszcén mértékű túlütés lenne
 
 Mivel olyankor a `VÉ` csak a [mozgástól függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint).
-
-Mégis kéne egy max limit az extra sebzésre túlütésből.
 
 🔵Agóra: Észrevétlen támadásnál: fix extra sebzés: `+5`, Harci anatómia fortély: `+2/fok`.
 
@@ -53,9 +50,12 @@ Játékosnak feltűnhet, hogy béna, de mégis betalál. Ekkor neki (JK) kell r�
 <br />
 
 ---
-## Szituáció: lopakodas_rejtozes_es_eszlelese
+## Hátbaszúrás
 
-Magát a leszúrást is beleírni, vagy külön szituációba.
+
+`1.` lépés: [Hátbaszúrás szituációig észrevétlenül lopakodva eljutni - hátulról, látótéren kívülről](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopakodas_rejtozes_es_eszlelese.md#%EF%B8%8F-h%C3%A1tbasz%C3%BAr%C3%A1s-szitu%C3%A1ci%C3%B3ig-%C3%A9szrev%C3%A9tlen%C3%BCl-lopakodva-eljutni---h%C3%A1tulr%C3%B3l-l%C3%A1t%C3%B3t%C3%A9ren-k%C3%ADv%C3%BClr%C5%91l)
+
+`2.` lépés: Egy új szituáció: Hátbaszúrás. A fenti link legyen ez alatt az új oldal alatt és kivenni a Szituációk főoldalról.
 
 <br />
 
@@ -72,7 +72,7 @@ Magát a leszúrást is beleírni, vagy külön szituációba.
 <br />
 
 ---
-## 069_03_MGT
+## [069_03_MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md)
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
 
