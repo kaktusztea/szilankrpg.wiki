@@ -10,9 +10,9 @@
 
 🔵Agóra: legyen ez, a mértéke még kérdéses.
 
- Csak Alappengén és Pengeelőnyben továbbra is. Itt nem is szükséges támadást dobni❗
-
-A `k20T` dobást nem is nézzük, semmi más bónusz nincs.
+- Csak Alappengén és Pengeelőnyben továbbra is.
+- Nem is kell támadást dobni❗❗
+- `k20T` dobást nem is nézzük, semmi más bónusz nincs ❌
 
 ```
 🟡Márk
