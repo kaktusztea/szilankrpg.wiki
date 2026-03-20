@@ -51,6 +51,20 @@ Fárasztás fortély követelmény: Harcmodor ⭕9.szint??
   nem érvényes a Fárasztás taktikája
 ```
 
+```
+🔆MODELL-C
+-1 támadás
+
+1 ellenfél 1 támadása nem csökkent rajtad VÉ-t.
+```
+
+```
+🔆MODELL-D
+-5 TÉ
+
+1 ellenfél 1 támadása nem csökkent rajtad VÉ-t.
+```
+
 <br />
 
 ---
