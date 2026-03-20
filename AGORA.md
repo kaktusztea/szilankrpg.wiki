@@ -23,7 +23,7 @@ Max 5 VÉ csökkentés 🟡Márk
 
 ```
 Max 4 VÉ csökkentés 🟢Bálint
-2 VÉ: Fárasztás taktika   (Alappenge + 1 (k20T helyett))
+2 VÉ: Fárasztás taktika   (Alappenge  + 1 (k20T helyett))
   +1: Fárasztás fortély
   +1: Pengeelőnyben
 ```
