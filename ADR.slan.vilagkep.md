@@ -27,11 +27,13 @@ Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
 ---
 ## Fő sztereotípiák (nem feltétlenül Slan alapú mind)
 
-- Shaolin szerzetes (harcművész)
-- Szamuráj (kardművész)
+ `FM: Faj Misztérium;  MT: Mágia Tradíció`
+
+- Shaolin szerzetes (harcművész): Slan FM
+- Szamuráj (kardművész): Slan FM
 - Ninja
-	- ez maga a Fejvadász vagy más?
-	- árnymágia (Quars)
+	- Fejvadász MT (Aurahangolás Arkánum)
+	- árnymágia (Quars) is ez alá tartozik
 - "Pai Mei"
 - Thai boxos
 - Sumo birkózó
