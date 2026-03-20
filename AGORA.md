@@ -10,24 +10,22 @@
 
 🔵Agóra: legyen ez, a mértéke még kérdéses.
 
-- Csak Alappengén és Pengeelőnyben továbbra is.
+- Csak Alappenge és Pengeelőny helyzetet különböztetünk meg
 - Nem is kell támadást dobni❗❗
-- `k20T` dobást nem is nézzük, semmi más bónusz nincs ❌
+- A `k20T` dobást nem is nézzük, semmi más bónusz nincs ❌
 
 ```
 🟡Márk
 -3 VÉ: Fárasztás taktika
--4 VÉ: Fárasztás taktika + fortély 1.fok
-
-+1: Pengeelőnyben
+  -1: Fárasztás fortély
+  -1: Pengeelőnyben
 ```
 
 ```
 🟢Bálint
--2 VÉ: Fárasztás taktika   (Alappenge + 1)
--3 VÉ: Fárasztás taktika + fortély 1.fok
-
-+1: Pengeelőnyben
+-2 VÉ: Fárasztás taktika   (Alappenge + 1 (k20T helyett))
+  -1: Fárasztás fortély
+  -1: Pengeelőnyben
 ```
 
 Fárasztás fortély követelmény: Harcmodor ⭕9.szint??
