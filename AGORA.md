@@ -119,18 +119,24 @@ Mágikus lövedék típusok ellen.
 2 pont: Merevvért 50%+ fedésben
 ```
 
-🟡Márk: 2 db bünti kategória. Kalandozás közben
+🟡Márk: 2 db bünti kategória, amik kalandozás közben jönnek elő.
 
-Teljes vért, Nagy pajzs cipelni. Segédló, kíséret kell, szekér. Kíséret nélkül:
-- Státusz: Fizikai (2)
-- `1/4` távot tudsz megtenni naponta
-- lovat is csesztetik a nagy tárgyak, macera a karbantartás. A szupervértekre is vonatkozik.
+Teljes vért, Nagy pajzs: cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha folyton rajtad van) rohadt kimerítő. Hatása:
+
+```
+Státusz: Fizikai (2)
++ `1/4` távot tudsz megtenni naponta
++ lovat is csesztetik a nagy tárgyak, macera a karbantartás.
+  Alacsony MGT szupervértekre IS vonatkozik!
+```
 
 Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
-- Státusz: Fizikai (1)
-- `1/2` távot tudsz megtenni naponta
+```
+Státusz: Fizikai (1)
++ `1/2` távot tudsz megtenni naponta
+```
 
-Mágikus pajzs: átalakuló tárgy.
+Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
 
 <br />
 
