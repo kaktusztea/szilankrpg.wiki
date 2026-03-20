@@ -15,17 +15,17 @@
 - A `k20T` dobást nem is nézzük, semmi más bónusz nincs ❌
 
 ```
-🟡Márk: Max -5 VÉ
--3 VÉ: Fárasztás taktika
-  -1: Fárasztás fortély
-  -1: Pengeelőnyben
+🟡Márk: Max 5 VÉ csökkentés
+3 VÉ: Fárasztás taktika
+  +1: Fárasztás fortély
+  +1: Pengeelőnyben
 ```
 
 ```
-🟢Bálint: Max -4 VÉ
--2 VÉ: Fárasztás taktika   (Alappenge + 1 (k20T helyett))
-  -1: Fárasztás fortély
-  -1: Pengeelőnyben
+🟢Bálint: Max 4 VÉ csökkentés
+2 VÉ: Fárasztás taktika   (Alappenge + 1 (k20T helyett))
+  +1: Fárasztás fortély
+  +1: Pengeelőnyben
 ```
 
 Fárasztás fortély követelmény: Harcmodor ⭕9.szint??
