@@ -125,7 +125,8 @@ Teljes vért, Nagy pajzs: cipeléséhez segédló, kíséret, esetleg szekér ke
 
 ```
 Státusz: Fizikai (2)
-+ `1/4` távot tudsz megtenni naponta
++ 1/4 távot tudsz megtenni naponta.
+  Ez hátráltatja a csapatot.
 + lovat is csesztetik a nagy tárgyak, macera a karbantartás.
   Alacsony MGT szupervértekre IS vonatkozik!
 ```
@@ -133,7 +134,8 @@ Státusz: Fizikai (2)
 Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
 ```
 Státusz: Fizikai (1)
-+ `1/2` távot tudsz megtenni naponta
++ 1/2 távot tudsz megtenni naponta
+  Ez hátráltatja a csapatot.
 ```
 
 Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
