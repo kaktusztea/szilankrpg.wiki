@@ -68,12 +68,18 @@ Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://gith
 <br />
 
 ---
-## Fajok és arkánumaik
+## Fajok és Arkánumaik
 
 ⭕ Faj/Kultúra. Tehát ne legyen egységes. Északi-Elf, Déli-Elf.
 
 ⭕ Először kitalálni érdekes ötleteket. Pl. Álomjárók. És utána besorolni egy faj/kultúra alá.
 
+- Ember, Korg: Életerő Manipulálása
+  - gyorsabb gyógyulás magára
+  - betegségimmunitás
+  - Életerősség (teljesen tudat alatti). A tesztoszteron adja a mágia forrását igazából, de ők ennek nincsenek tudatában.
+- Déli ember (pyar, godoni)
+  - Elemi mágia
 
 - Elar: Aura
   - auralátás, aura-hangolás, aurapajzs, érzelmi/térbeli lenyomatok olvasása, finom befolyásolása
@@ -103,12 +109,6 @@ Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://gith
   - plusz sebzés démonok ellen
 - Elf: Természeti jelenségek
 - Kráni elf: Természeti jelenségek
-- Északi ember: Életerő Manipulálása
-  - korgok
-  - gyorsabb gyógyulás magára
-  - betegségimmunitás
-- Déli ember (pyar, godoni)
-  - Elemi mágia
 - Kyr: Sors befolyásolás
   - `MODELL-A`: Kapsz `+1` Szilánk pontot: `5,10,15.szinten`
   - `MODELL-B`: Kaland elején `1 db` képzettségpróba dobás, te döntöd el, hogy milyen Nehézségre.
