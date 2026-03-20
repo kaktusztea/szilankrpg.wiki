@@ -15,14 +15,14 @@
 - A `k20T` dobást nem is nézzük, semmi más bónusz nincs ❌
 
 ```
-🟡Márk
+🟡Márk: Max -5 VÉ
 -3 VÉ: Fárasztás taktika
   -1: Fárasztás fortély
   -1: Pengeelőnyben
 ```
 
 ```
-🟢Bálint
+🟢Bálint: Max -4 VÉ
 -2 VÉ: Fárasztás taktika   (Alappenge + 1 (k20T helyett))
   -1: Fárasztás fortély
   -1: Pengeelőnyben
