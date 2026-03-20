@@ -70,7 +70,7 @@ Fárasztás fortély követelmény: Harcmodor ⭕9.szint??
 
 🟡Márk: Tetszik, még nézzük át közösen.
 
-A Fegyvereknek (!) lenne sebzésbónuszuk. Az `[Hátrány-2; Előny+2]` skálán mozgás NEM jó, mert a lassít és már mozgunk amúgy is a Támadódobás `16-19; 20`, vagy Harci Szituációk hatására.
+A Fegyvereknek (!) lenne sebzésbónuszuk. Az `[Hátrány-2; Előny+2]` skálán mozgás NEM jó, mert lassít és már amúgy is mozgunk a Támadódobás `16-19; 20` értékei, vagy Harci Szituációk hatására.
 
 ### Fegyver sebzés típusok
 
