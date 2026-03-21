@@ -4,8 +4,6 @@
 
 <br />
 
-
----
 ## 🟢Bálint: Új Fárasztás modell @🟣Freevo
 
 🔵Agóra: legyen ez, a mértéke még kérdéses.
@@ -29,6 +27,8 @@ Max 4 VÉ csökkentés 🟢Bálint
 ```
 
 Fárasztás fortély követelmény: Harcmodor ⭕9.szint??
+
+<br />
 
 ---
 ## 🟢Bálint: Fárasztás blokkolása harci taktika
@@ -271,6 +271,8 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 ## Fegyver: Lándzsa
 
 Ne legyen olyan, hogy egyik vége keskenyhegyű, a másik vastaghegyű. Akkor se, ha ez amúgy lehetséges lenne. Ez sima túltápolás.
+
+Fémből készült lándzsa (hogy ne legyen könnyebb a fegyvertörés manőver ellene): nehezebb sokkal (szarabb harcértékek) és `+1` Felszerelés pontot foglaljon, mint a sima.
 
 <br />
 
