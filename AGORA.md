@@ -4,6 +4,20 @@
 
 <br />
 
+## Fogalmak tisztázása szabványosítása
+
+- Szituáció: [Hátbaszúrás - harcon kívül](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcon_kivul.md)
+- Szituáció: [Hátbaszúrás - harcolót](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcolot.md)
+- Harci helyzet: [Észrevétlen támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s) - ez adja spéci VÉ értéket és SP bónuszt
+- Harci helyzet: [Hátulról támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#h%C3%A1tulr%C3%B3l-t%C3%A1mad%C3%A1s) - nem meglepetés szituban
+- Fortély: [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) - SP bónuszt ad "Észrevétlen támadás" harci helyzetben
+- 🟡Márk: legyen egy **új Fortély: Orvtámadás(**?), ami hátbaszúrásnál bónuszt ad.
+  - 🟢Bálint: de hát pont ezt csinálja a **Harci anatómia** is: plusz SP "**Észrevétlen támadás**" helyzetben és "**Pontra támadás**" manővernél
+
+<br />
+
+---
+
 ## 🟢Bálint: Új Fárasztás modell @🟣Freevo
 
 🔵Agóra: legyen ez, a mértéke még kérdéses.
