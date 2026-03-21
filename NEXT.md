@@ -2,14 +2,6 @@
 
 <br />
 
-## Új: Hátbaszúrás fortély
-
-- `1.fok`: `Előny+1` TÉ dobás Észrevétlennél
-- `2.fok`: `Előny+2` TÉ dobás Észrevétlennél, `Előny+1` TÉ dobás Meglepetésnél
-
-<br />
-
----
 ## [069_03_MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md)
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.

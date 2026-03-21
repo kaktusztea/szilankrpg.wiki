@@ -5,6 +5,15 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
+## Jegyzetek feldolgozása
+
+- Faj misztérium mágiaelmélet
+- Kyr faj misztérium
+- Slan faj misztérium
+- [Orvgyilkos Mágia Tradíció ](STUDY.magiatradicio.orvgyilkos.md)
+- Vegyes karakter példák
+
+---
 ## Mágikus komponensek, összhangok
 
 **[STUDY](STUDY.magikus.komponensek.osszhangok)** oldalt feldolgozni.
