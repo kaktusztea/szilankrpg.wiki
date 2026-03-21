@@ -2,11 +2,6 @@
 
 <br />
 
-## Orvtámadás manőver
-
-- nem is manőver??
-- Bálint: vagy az Ellenpróba szimbolizálja a Harci ösztönt? (HM/10 a Manőver Alap)
-
 ## Új: Hátbaszúrás fortély
 
 - `1.fok`: `Előny+1` TÉ dobás Észrevétlennél
