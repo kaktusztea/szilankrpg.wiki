@@ -201,7 +201,7 @@ Tehát ha a karakter folyton éjszaka sunnyogva varázsolt, akkor megkapja pl a 
 
 További cizellálás: lehetnének ennek is „fokozatai” a karma nevében.
 
-⚡**Példa 1**: Ármánd a varázsló évek óta éjszaka sunnyogva végzi mágiája segítségével orvgyilkosságait. A KM-től megkapja a „Sötétben varázsló (10%)” karmát. Ekkor éjszaka 10% „leárazás” van a varázslataira, nappal viszont ugyanennyivel többet kell rájuk költenie.
+⚡**Példa 1**: Ármánd a varázsló évek óta éjszaka sunnyogva végzi mágiája segítségével orgyilkosságait. A KM-től megkapja a „Sötétben varázsló (10%)” karmát. Ekkor éjszaka 10% „leárazás” van a varázslataira, nappal viszont ugyanennyivel többet kell rájuk költenie.
 
 ⚡**Példa 2**: „'Füst' a rettegett árnyvarázsló, aki egyesek szerint már évszázadok óta riogatja Ifin nemességét néha – több évtizedenként talán csak egyszer-egyszer – feltűnik és nyomtalanul elragad egyet a gőgös seregletből. Állítólag sötéttel táplálkozik, azt lélegzik, az kering az ereiben.” A KM – figyelembe véve, hogy 'Füst' gyakorlatilag a sötétség része lett – megadja neki a „**Sötétben varázsló** (`50%`)” karmát. Valójában persze már korábban megkapta ennek a `10`, `20`, `30`, majd `40%`-os „verzióját” is.
 

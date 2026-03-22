@@ -1,4 +1,4 @@
-# Orvgyilkos formulái
+# Orgyilkos formulái
 
 Aurahangolás Arkánum.
 

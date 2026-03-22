@@ -141,7 +141,7 @@ Ezeket kiszórtuk. Archívált lista.
 - Lehallgatás
   - Le lehet hallgatni Telepátiát.
 - Zárt elme
-  - Képes az elmefürkészést becsapni. Fejvadászok, orvgyilkosok kedvelt diszciplínája.
+  - Képes az elmefürkészést becsapni. Fejvadászok, orgyilkosok kedvelt diszciplínája.
 - Hatodik érzék
   - Ez az Észlelés képzettség mesterbónusza.
 - Membrán
