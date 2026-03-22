@@ -271,10 +271,6 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 - [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
 - [Faj Arkánum: Ember, Slan → Aurahangolás](STUDY.faj.arkanum.ember.slan)
 
-Különleges fegyver
-- Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat.
-- Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
-
 <br />
 
 ---
@@ -282,6 +278,14 @@ Különleges fegyver
 
 - [Orgyilkos mágiatradíció](STUDY.magiatradicio.orgyilkos)
 - [Orgyilkos mágiatradíció formulái](STUDY.varazslatok.orgyilkos)
+
+<br />
+
+---
+## Különleges fegyver
+
+- Majd ha tisztáztuk az Orgyilkos, Slan és Fajok témákat.
+- Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 <br />
 
