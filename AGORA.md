@@ -232,7 +232,7 @@ Ezen fortélyok hiányában ne is lehessen megpróbálni az adott Harci taktiká
 <br />
 
 ---
-## 🟡Márk: Kétkezesség adjon még más bónuszt is @🟣Freevo
+## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
 
 Adjon `+1 KÉ` is fixen.
 
