@@ -98,8 +98,7 @@ Review kell.
 - Irányérzék
 - Öngyógyulás
 - Hőmérséklet tolerancia
-- Idegütés
-  - Többet sebez, de csak FP-t. Van "Visszafogott csapás" taktika.
+- Idegütés: többet sebez, de csak FP-t. Van "Visszafogott csapás" taktika.
 - Távoli csapás
 
 <br />

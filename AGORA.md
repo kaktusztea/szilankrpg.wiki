@@ -329,7 +329,6 @@ Most `85 %` körül van, a kérdéses részeit befejezni.
 - [ADR: Slan Chi harc](ADR.slan.chi.harc)
 - [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - [STUDY: Slan taktikák](STUDY.slan.taktikak)
-- [STUDY: Fejvadász Tradíció](STUDY.fejvadasz.tradicio)
 
 Különleges fegyver: Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 

@@ -2,6 +2,15 @@
 
 Meta (faj-misztérium) és Aurahangolás Arkánumba tartozik mindegyik Formula.
 
+Harci jártasság felmérése, 
+<br />
+
+---
+### ⭕ WORK Formulák
+
+- [Codex diszciplínák](STUDY.pszi.diszciplinak) átnézése, mi jöhet ide
+- ⭕ Kobratánc: g0rviki fejvadász stílus, amely jellemzően végtagokat, hasat és lehetőleg kis, páncéltalan részeket támad.
+
 <br />
 
 ---
@@ -140,6 +149,21 @@ Komplexitás:
 - Magas szinten: Teljes érzékelhetetlenség
 
 Ez ugyanaz legyen, mint a ⭕Lopakodás tápolás⭕ Formula?
+
+<br />
+
+---
+### Kobratánc
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+G0rviki fejvadász stílus, amely jellemzően végtagokat, hasat és lehetőleg kis, páncéltalan részeket támad.
 
 <br />
 

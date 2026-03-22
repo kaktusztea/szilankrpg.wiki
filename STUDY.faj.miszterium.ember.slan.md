@@ -51,11 +51,10 @@ Felvételének követelményei:
 ---
 ### Általános szabályok
 
-- [Arkánuma: Aurahangolás](STUDY.faj.arkanum.ember.slan)
+- **[Arkánuma: Aurahangolás](STUDY.faj.arkanum.ember.slan)**
 - A "**Max HM**" értékébe beleszámít a "**Faj-misztérium: Ember-Slan**" és az "**Aurahangolás**" képzettség szintje is.
 - [Természetes fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_fegyver.md) fortély felvehető számukra, mert az "Ember-Slan (szigetvilági) fajnak a teste maga a fegyver!
 - ⭕**Faj-misztérium: Ember-Slan** szintje: Szinesítő Slan diszciplínákat adja (wuxia, stb.)
-
 - ⭕**Aurahangolás** képzettség szintje adja a Chi-harcot kompletten
 - ⭕Egyes Formulák használata Aurát köt le. Nem csökken az Aura, csak le van kötve! Mint egy varázstárgynál.
 

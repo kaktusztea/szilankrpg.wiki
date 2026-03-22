@@ -13,6 +13,7 @@
 - Hanzó vágása
 - Lándzsarúgás: az adott támadásra a pengehossz 3
 - Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak ha elengedi.
+- [Codex diszciplínák](STUDY.pszi.diszciplinak) átnézése, mi jöhet ide
 
 <br />
 
@@ -35,7 +36,7 @@ Az ismert Formulákat ingyenes **Szabad-Fortélyokként** kapja a karakter ha fe
 ---
 ## ✨Formulák✨
 
-Chi harc, Chi csapás, Fegyver ököl, Elérés, Biztos kéz, Átütés, Acélbőr, Aurakard, Szellemi párharc, Rövid ütés, Halálos ujj, Tulajdonság növelés, Ötpontos bénító fogás, Ötpontos bénaságmegszüntető fogás, Harci jártasság felmérése, Wuxia
+Chi harc, Chi csapás, Fegyver ököl, Elérés, Belső idő, Biztos kéz, Átütés, Acélbőr, Aurakard, Szellemi párharc, Rövid ütés, Halálos ujj, Tulajdonság növelés, Ötpontos bénító fogás, Ötpontos bénaságmegszüntető fogás, Harci jártasság felmérése, Wuxia
 
 ⭕Erősség fix, de Komplexitás szerint többféle alkalmazási módjaik vannak⭕
 
@@ -112,6 +113,18 @@ Komplexitás: ⭕
 ```
 
 Puszta kéz "pengehossza" nagyobb mint `+0`
+
+<br />
+
+### ✨ Belső idő
+
+⭕ Mit adjon? Ne fizikai gyorsulás legyen!
+
+```
+Erősség: ⭕
+Komplexitás: ⭕
+```
+
 
 <br />
 
