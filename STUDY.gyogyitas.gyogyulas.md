@@ -140,9 +140,9 @@ Emberfeletti (21) 🎲
 
 Tradíciók, amik tudnak (??)
 - [Vulgármágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_02_vulgarmagia.md)
-- [Ordani Tűzmágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_03_ordani_tuzmagia.md)
-- [Természeti mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_06_termeszeti_magia.md)
-- [Sámánmágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_07_samanmagia.md)
+- [Ordani Tűzmágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_04_ordani_tuzmagia.md)
+- [Természeti mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_07_termeszeti_magia.md)
+- [Sámánmágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_08_samanmagia.md)
 - [Drágakőmágia](STUDY.magiatradicio.dragakomagia)
 
 Arkánumok
