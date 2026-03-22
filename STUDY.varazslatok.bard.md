@@ -1,3 +1,3 @@
-# Bárdmágia varázslatok
+# Bárdmágia formulái
 
 xyz

@@ -1,3 +1,3 @@
-# Sámánmágia varázslatok
+# Sámánmágia formulái
 
 xyz

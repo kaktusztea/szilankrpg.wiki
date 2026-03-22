@@ -87,6 +87,7 @@
     - [Krad pap varázslatai](STUDY.papvarazslat.krad)
 - [Magasmágia](STUDY.magiatradicio.magasmagia)  ✨  [Varázslatok: Magamágia](STUDY.varazslatok.magas)
 - [Vulgármágia](STUDY.magiatradicio.vulgarmagia) ✨ [Varázslatok: Vulgármágia](STUDY.varazslatok.vulgar)
+- [Orvgyilkos Mágia](STUDY.magiatradicio.orvgyilkos) ✨[Varázslatok: Orvgyilkos](STUDY.varazslatok.orvgyilkos.md)
 - [Godoni Tűzmágia](STUDY.magiatradicio.tuzmagia) ✨ [Varázslatok: Godoni Tűzmágia](STUDY.varazslatok.tuz) • [Mágia - Tűzmágia sirámok by Stib](STUDY.magia.tuzmagia.by.Stib)
 - [Bárdmágia](STUDY.magiatradicio.bardmagia) ✨ [Varázslatok: Bárdmágia](STUDY.varazslatok.bard)
 - [Illuzionista](STUDY.magiatradicio.illuzionista) ✨ [Varázslatok: Illuzionista](STUDY.varazslatok.illuzionista)

@@ -1,3 +1,3 @@
-# Drágakőmágia varázslatok
+# Drágakőmágia formulái
 
 xyz

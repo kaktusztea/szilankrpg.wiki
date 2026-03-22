@@ -10,7 +10,6 @@ Feldolgozandó mágia témájú anyagok.
 - Faj misztérium mágiaelmélet
 - Kyr faj misztérium
 - Slan faj misztérium
-- [Orvgyilkos Mágia Tradíció ](STUDY.magiatradicio.orvgyilkos)
 - Vegyes karakter példák
 
 ---

@@ -1,3 +1,3 @@
-# Godoni tűzmágia
+# Godoni tűzmágia formulái
 
 xyz

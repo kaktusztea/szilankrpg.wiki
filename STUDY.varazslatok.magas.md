@@ -1,3 +1,3 @@
-# Magasmágia varázslatok
+# Magasmágia formulái
 
 xyz

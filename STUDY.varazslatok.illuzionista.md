@@ -1,3 +1,3 @@
-# Illuzionista varázslatok
+# Illuzionista formulái
 
 xyz

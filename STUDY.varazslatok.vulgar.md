@@ -1,8 +1,8 @@
-# Vulgármágia varázslatok
+# Vulgármágia formulái
 
 
 ---
-### Villámvarázs
+## Villámvarázs
 
 **Arkánum**: Természeti jelenségek
 
@@ -17,14 +17,14 @@ Kérdés: ha nem biztos tudásból megy, hanem dobható próba, akkor melyik tul
 <br />
 
 ---
-### Árnyékmágia - Árnyékok elszívása
+## Árnyékmágia - Árnyékok elszívása
 
 Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 
 <br />
 
 ---
-### Életerő átadás
+## Életerő átadás
 
 **Arkánum**: Nekromancia
 
@@ -32,7 +32,7 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 
 **Hatótáv**: Változó (Érintés, Közvetlen, Tömeg)
 
-**Csoportosan**: működik 
+**Csoportosan**: működik
 
 **FME**: nem konszenzusos résztvevők
 
@@ -40,7 +40,7 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 - `+0` → Érintéssel
 - `+3` → Érintés nélkül akarom (zónán belül bárkire): +3 személyenként.
 - Átadott ÉP arányok:
-  - `+0   → 3 saját ÉP == 1 átadott ÉP` 
+  - `+0   → 3 saját ÉP == 1 átadott ÉP`
   - `+3   → 2 saját ÉP == 1 átadott ÉP`
   - `+6   → 1 saját ÉP == 1 átadott ÉP`
 - `+3` → Nem saját ÉP-t ad át, hanem valaki másét
@@ -48,7 +48,7 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 **Erősség** = kapott ÉP mennyisége (fogadó oldalon)
 
 
-##### Kisszféra
+### Kisszféra
 
 **3.szint:** -
 
@@ -61,7 +61,6 @@ Az árnyékokat 1 helyre irányítod. Rejtőzéshez remek például.
 **15.szint:** -
 
 
-
 Példa
 - Társam tőlem pár méterre fekszik. A harcoló ellenséges lovagból vonnék ki Életerőt 2/1 arányban.
 - `Komplexitás: 13 = 4 + 3 (2:1 ÉP váltás) +6 (2 nem-érintett személy)`
@@ -70,6 +69,6 @@ Példa
 <br />
 
 ---
-### Élőholt feltámasztása
+## Élőholt feltámasztása
 
 TODO

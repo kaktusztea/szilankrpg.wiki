@@ -1,3 +1,3 @@
-# Természeti mágia varázslatok
+# Természeti mágia formulái
 
 xyz

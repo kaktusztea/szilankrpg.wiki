@@ -1,4 +1,4 @@
-## Papi varázslatok
+# Papi formulái
 
 ⛔ [Ezek a varázslatok](ADR.papi.magia.kihagyott.varazslatok) ne legyenek.
 
