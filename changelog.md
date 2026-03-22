@@ -56,4 +56,4 @@
   - Távharc `VÉ` kalkulátor: átmozgatva Harc fülre
   - `HM: TÉ, VÉ` túllépés csak bepirosítja a hátteret, nem írja ki h "túllépés"
   - Gyors újratöltés: `1` helyett már `2` fokú
-- [Segédlet PDF](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md)
+- [Segédlet PDF](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md) frissítve
