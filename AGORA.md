@@ -105,6 +105,7 @@ A Fegyvereknek (!) lenne sebzésbónuszuk. A `[Hátrány-2; Előny+2]` skálán 
 Zúzó:  +3 SP _fém_ vértek ellen
 Szúró: +2 SP láncing és alatta
 Vágó:  +1 SP vért nélkül és bőrvért alatt
+Vágó+Íves: +2 SP vért nélküli ellen
 ```
 
 | Vért kategória     | **Fizikai SFÉ** | **Energia SFÉ** | Típus (Bónuszokhoz)     |
