@@ -266,6 +266,8 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 - Ezeknek Mf követelménye legyen - fegyver specifikusak
 - Daráló fortély is ide jön, mert Mf a követelménye, nem Harcomodor
 
+🟢Bálint: Na és például a [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md)? Annak a fokainak **Akrobatika** képzettség szint követelményei vannak.
+
 <br />
 
 ---

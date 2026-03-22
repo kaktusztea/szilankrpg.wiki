@@ -29,6 +29,21 @@ Lore-t is kidolgozni, ne csak alapmechanikát.
 - 9-es szám egy fundamentum
 - Szférák/Arkánumok/Metódusok
 
+## [Szférák, Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md) és [Metódusok](STUDY.magia.metodusok)
+
+- Gondoljuk újra a csoportokat
+- Antyss Szférák közé (Melyik fajé legyen, mint Faj misztérium?)
+- Élet, Lélek, Természet - ezeket újra előhúzni, behozni?
+
+Csendmágia, Fénymágia hova kerüljön mi legyen? Szféra/Arkánum/Metódus?
+
+Figyelembe venni❗
+- Mi legyen Metódus, mi Arkánum?
+- [RAW mágia ötletek](RAW.magia): az itt leírt varázslatokat, arkánum-ötleteket, jelenségeket is figyelembe venni.
+- Esetleg legyen Chi Arkánum (?) az Aurahangolás helyett.. ?
+  - Faj-misztérium: Ember-Slan
+  - Orgyilkos mágia tradíció
+
 <br />
 
 ---
@@ -42,7 +57,7 @@ Ne kelljen Aurahangolás Arkánum hozzá!
 - Zóna: Legyen Aurahangolás Arkánum biztos tudása.
 - Szellemkéz is Aurahangolás Arkánum alatti tudás legyen. Ha nincs meg, akkor érintéssel megy csak. VAGY szemkontaktus ("Ne hagyd, hogy a banya megérintsen!).
 
-🟢 Agóra: még Freevóval is megbeszélni
+🔵Agóra: még Freevóval is megbeszélni
 
 ```
 3.szint: Szellemkéz
@@ -61,7 +76,7 @@ Nem tudsz több energiát belesűríteni.
 
 🟡Márk: Ne.
 
-🟢 Agóra: még Freevóval is megbeszélni
+🔵Agóra: még Freevóval is megbeszélni
 
 <br />
 
@@ -80,9 +95,9 @@ Példa:
 - Vagy egyes Tradíciók vehessék csak fel fortélyból?
 - 🟡Márk: Legyen az Aurahangolás Arkánumnak része (formulája)
 
-🟢 Agóra:
+🔵Agóra:
 - A fenti átváltást még Freevóval is megbeszélni
-- Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet, vagy mozaikként hozzáfűzni.
+- Aurahangolás formulái: igazából ability-k, nem kell általában külön cselekedet. Vagy kiegészítőként hozzáfűzhetőek a Formulákhoz.
 
 <br />
 
@@ -94,26 +109,7 @@ Kitérésre az **Akrobatika próba** egyre könnyebb lesz fokozatosan az `E` fü
 
 🟡Márk: a létrejövés gyorsaságát lehessen gyorsítani a Komplexitás növelésével.
 
-🟢Agóra: még Freevóval is megbeszélni
-
-<br />
-
----
-## [Szférák, Arkánumok](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_02_magikus_szferak_arkanumok.md) és [Metódusok](STUDY.magia.metodusok)
-
-- Gondoljuk újra a csoportokat
-- Antyss Szférák közé (Melyik fajé legyen, mint Faj misztérium?)
-- Élet, Lélek, Természet - ezeket újra előhúzni, behozni?
-
-Csendmágia, Fénymágia hova kerüljön mi legyen? Szféra/Arkánum/Metódus?
-
-Figyelembe venni❗
-- Mi legyen Metódus, mi Arkánum?
-- [RAW mágia ötletek](RAW.magia): az itt leírt varázslatokat, arkánum-ötleteket, jelenségeket is figyelembe venni.
-
-Slan, Fejvadász esetleg ebbe a rendszerbe legyenek illeszthetőek? Tehát mágia arkánumok lennének a Chi ismereteik
-- Slan Tradíció + Chi Arkánum
-- Fejvadász tradíció + Chi Arkánum (de más formulák)
+🔵Agóra: még Freevóval is megbeszélni
 
 <br />
 
