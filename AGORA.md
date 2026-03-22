@@ -188,6 +188,8 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver 1 db támadá
 
 Helyette maradjon az [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) csak és az vegye át az ex-Fájdalomtűrés szerepét IS.
 
+🟢Bálint: tök másra vannak. A Fájdalomtűrés kell az átlag harcosnak is. Az Összpontosítás leginkább mágikus, pszionikus necces helyzetekben. kell. Egy gyökér harcos ne tudja már a másodikat is - csak mert bírni akarja a fájdalmat (és csökkenteni a TÉ levonást).
+
 <br />
 
 ---
