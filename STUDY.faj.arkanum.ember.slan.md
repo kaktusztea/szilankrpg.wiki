@@ -2,7 +2,7 @@
 
 <br />
 
-### ⭕ WORK Formulák
+## ⭕ WORK Formulák
 
 - Manőver tápolós Formulák
 - Halálos ujj
@@ -145,7 +145,6 @@ Komplexitás: ⭕
 ---
 ### ✨ Kiáltás
 
-
 ```
 Erősség: ⭕
 Komplexitás: ⭕
@@ -196,7 +195,6 @@ Puszta kéz "pengehossza" nagyobb mint `+0`
 Erősség: ⭕
 Komplexitás: ⭕
 ```
-
 
 <br />
 

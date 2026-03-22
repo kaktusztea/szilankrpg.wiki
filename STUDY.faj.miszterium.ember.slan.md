@@ -20,7 +20,7 @@ Kell egyáltalán a `KF`?
 
 <br />
 
-### 🚧 Fejlesztési irányelvek 🚧
+## 🚧 Fejlesztési irányelvek 🚧
 
 A cél az, hogy egy adott tapasztalati szinten levő rúnamágikus fegyverekkel feltápolt harcosnak megfelelő mértékű tápokat kaphasson azonos szinten a Slan - csak ő `KP`-ból, nem aranyért.
 
@@ -37,7 +37,7 @@ Tehát KP-ból nem kiszervezett mágikus harcértéket veszek, amit a "sima" har
 <br />
 
 ---
-### Faj áttekintés
+## Faj áttekintés
 
 Tiadlan, Enoszuke csingcsangcsung népei.\
 Yn3v egy adott ember-népcsoportjának egyedi misztikus tudása, amit a Xing démonoktól tanultak meg és csak ők képesek alkalmazni.
@@ -49,7 +49,7 @@ Felvételének követelményei:
 <br />
 
 ---
-### Általános szabályok
+## Általános szabályok
 
 - **[Arkánuma: Aurahangolás](STUDY.faj.arkanum.ember.slan)**
 - A "**Max HM**" értékébe beleszámít a "**Faj-misztérium: Ember-Slan**" és az "**Aurahangolás**" képzettség szintje is.
