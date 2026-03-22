@@ -2,7 +2,17 @@
 
 Meta (faj-misztérium) és Aurahangolás Arkánumba tartozik mindegyik Formula.
 
-Harci jártasság felmérése, 
+- Harci jártasság felmérése
+- Mentális térkép készítése
+- Sebzés növelés (név!)
+- Auracsapás
+- Jelentéktelenség
+- Kobratánc
+- Tetszhalál
+- Testuralom
+
+`+` Árnymágia (Quars) (külön Arkánum legyen)
+
 <br />
 
 ---
@@ -61,9 +71,109 @@ Csak hátbaszúrásnál
 <br />
 
 ---
+## ✨ Auracsapás
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+Ki kell nyúlni szellemkézzel, vagy Zónában az Aurával.
+- Zónában is lehet
+- ME van
+- Komplexitás szintek
+  - alacsony: zavarás
+  - magas: kiüti teljesen az ellenfelet
+
+<br />
+
+---
+## ✨ Jelentéktelenség
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: 
+Komplexitás:
+  9: Lopakodás/rejtőzés próbánál Előny+1
+ 12: Lopakodás/rejtőzés próbánál Előny+2
+ 15: ⭕
+ 21: ⭕Teljes érzékelhetetlenség mozdulatlanul
+```
+
+- ME nincs ellene
+- ez egy Aurarejtés, ami fizikai síkon is megvalósul
+- amikor Yneven ránézek valakire
+- kilövi a másik félben a "valaki figyel" érzéket is
+- Magas szinten: Teljes érzékelhetetlenség
+
+Ez ugyanaz legyen, mint a ⭕Lopakodás tápolás⭕ Formula?
+
+<br />
+
+---
+### ✨ Kobratánc
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+G0rviki fejvadász stílus, amely jellemzően végtagokat, hasat és lehetőleg kis, páncéltalan részeket támad.
+
+<br />
+
+---
+## ✨ Tetszhalál
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+Kockázatos, valaki fel kell keltsen.
+
+⭕ Legyen a Testuralom része magas Komplexitással?
+
+<br />
+
+---
+## ✨ Testuralom
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+- kevesebbet alszik (FP, vagy ÉP-t használ fel cserébe)
+- Testhőmérséklet növelés/csökkentés is ez alá tartozik
+- gyorsabban növeszti a szakállát, körmét
+- izzad, elpattant magában hajszálereket
+- szabályozza a szívverését
+- megváltoztatja a szemszínét
+- bélmozgást szabályoz
+
+<br />
+
+---
+---
 ## ✨ Árnymágia (Quars) - Hivatalos
 
 Arkánum: ⭕??????
+
+⭕Ez külön Arkánum legyen szerintem!⭕
 
 Ynevi kóborlások kalandmodul gyűjteményben megjelent Véridők kalandmodul mellékletéből.
 
@@ -93,111 +203,3 @@ Csak toroni Árnyvadász klánból (Morgena)
 - A sötétség pecsétje: az ellenfelet az árnyékán keresztül is meg lehet sebezni. ME van.
 
 <br />
-
----
-## ✨ Auracsapás
-
-Arkánum: ⭕Aurahangolás
-
-```
-Erősség: ⭕
-
-Komplexitás: ⭕
-```
-
-Ki kell nyúlni szellemkézzel, vagy Zónában az Aurával.
-- Zónában is lehet
-- ME van
-- Komplexitás szintek
-  - alacsony: zavarás
-  - magas: kiüti teljesen az ellenfelet
-
-<br />
-
----
-## ✨ Fájdalom csillapítás
-
-Arkánum: ⭕Aurahangolás
-
-```
-Erősség: ⭕
-
-Komplexitás: ⭕
-```
-
-TÉ levonást enyhít S kategóriákban. ??? Kell külön? Nagyon bonyolulttá tenne számításokat.
-
-
----
-## ✨ Jelentéktelenség
-
-Arkánum: ⭕Aurahangolás
-
-```
-Erősség: 
-Komplexitás:
-  9: Lopakodás/rejtőzés próbánál Előny+1
- 12: Lopakodás/rejtőzés próbánál Előny+2
- 15: ⭕
- 21: ⭕Teljes érzékelhetetlenség mozdulatlanul
-```
-
-- ME nincs ellene
-- ez egy Aurarejtés, ami fizikai síkon is megvalósul
-- amikor Yneven ránézek valakire
-- kilövi a másik félben a "valaki figyel" érzéket is
-- Magas szinten: Teljes érzékelhetetlenség
-
-Ez ugyanaz legyen, mint a ⭕Lopakodás tápolás⭕ Formula?
-
-<br />
-
----
-### Kobratánc
-
-Arkánum: ⭕Aurahangolás
-
-```
-Erősség: ⭕
-
-Komplexitás: ⭕
-```
-
-G0rviki fejvadász stílus, amely jellemzően végtagokat, hasat és lehetőleg kis, páncéltalan részeket támad.
-
-<br />
-
----
-## ✨ Tetszhalál
-
-Arkánum: ⭕Aurahangolás
-
-```
-Erősség: ⭕
-
-Komplexitás: ⭕
-```
-
-
-kockázatos, valaki fel kell keltsen.
-
-<br />
-
----
-## ✨ Testuralom
-
-Arkánum: ⭕Aurahangolás
-
-```
-Erősség: ⭕
-
-Komplexitás: ⭕
-```
-
-- kevesebbet alszik (FP, vagy ÉP-t használ fel cserébe)
-- Testhőmérséklet növelés/csökkentés is ez alá tartozik
-- gyorsabban növeszti a szakállát, körmét
-- izzad, elpattant magában hajszálereket
-- szabályozza a szívverését
-- megváltoztatja a szemszínét
-- bélmozgást szabályoz
