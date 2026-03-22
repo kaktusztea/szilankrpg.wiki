@@ -268,8 +268,8 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 ---
 ## Slan
 
-- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan.md)
-- [Faj Arkánum: Ember, Slan → Aurahangolás](STUDY.faj.arkanum.ember.slan.md)
+- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
+- [Faj Arkánum: Ember, Slan → Aurahangolás](STUDY.faj.arkanum.ember.slan)
 
 Különleges fegyver
 - Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat.
