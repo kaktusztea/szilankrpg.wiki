@@ -266,6 +266,26 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 <br />
 
 ---
+## Slan
+
+- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan.md)
+- [Faj Arkánum: Ember, Slan → Aurahangolás](STUDY.faj.arkanum.ember.slan.md)
+
+Különleges fegyver
+- Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat.
+- Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+
+<br />
+
+---
+## Orgyilkos mágia tradíció
+
+- [Orgyilkos mágiatradíció](STUDY.magiatradicio.orgyilkos.md)
+- [Orgyilkos mágiatradíció formulái](STUDY.varazslatok.orgyilkos.md)
+
+<br />
+
+---
 ## Fegyver: Alabárd
 
 Átbeszélni. Fontos lenne, hogy ne ultimate fegyver legyen - akkor se, ha ez a valósághűség rovására megy.
@@ -315,22 +335,6 @@ Képzettségeket közösen végigellenőrizni. Következő:
 ##  [Méregrendszer](TODO.meregrendszer)
 
 Most `85 %` körül van, a kérdéses részeit befejezni.
-
-<br />
-
----
-## Slan
-
-- **[ADR: Slan világkép](ADR.slan.vilagkep)**
-  - [ADR: Slan MODELL-A](ADR.slan.modell.a)
-  - [ADR: Slan MODELL-B](ADR.slan.modell.b)
-  - [ADR: Slan MODELL-C](ADR.slan.modell.c)
-  - [ADR: Slan MODELL-D](ADR.slan.modell.d)
-- [ADR: Slan Chi harc](ADR.slan.chi.harc)
-- [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
-- [STUDY: Slan taktikák](STUDY.slan.taktikak)
-
-Különleges fegyver: Majd ha tisztáztuk a Fejvadász, Slan és Fajok témákat. Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 <br />
 

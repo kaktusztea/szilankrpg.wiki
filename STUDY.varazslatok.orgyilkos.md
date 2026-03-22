@@ -1,12 +1,14 @@
-# Orgyilkos formulái
+# Orgyilkos mágiatradíció formulái
 
 Meta (faj-misztérium) és Aurahangolás Arkánumba tartozik mindegyik Formula.
 
 - Harci jártasság felmérése
 - Mentális térkép készítése
+- Felejtés
 - Sebzés növelés (név!)
 - Auracsapás
 - Jelentéktelenség
+- Kaméleon (ez a Jelentéktelenség része?)
 - Kobratánc
 - Tetszhalál
 - Testuralom
@@ -127,6 +129,11 @@ Komplexitás: ⭕
 
 G0rviki fejvadász stílus, amely jellemzően végtagokat, hasat és lehetőleg kis, páncéltalan részeket támad.
 
+Támadás/kör: pont annyi, amennyi az ellenfél(felek) támadásainak száma az alkalmazó felé összesen, mivel ő csak reagál a támadásokra.
+
+Minden felé irányuló támadás előtt a kobratáncos dob először egy kivételes, **Megakasztó** támadást. Ha az sikeres (sebző), akkor az ellenfél elveszíti a támadását.
+
+
 <br />
 
 ---
@@ -164,6 +171,10 @@ Komplexitás: ⭕
 - szabályozza a szívverését
 - megváltoztatja a szemszínét
 - bélmozgást szabályoz
+- Lélegzet visszatartása
+- megváltoztatja a szemszínét
+- teljes lassulás, de érzékelsz közben (ez a tetszhalál)
+- nem recseg a bokám
 
 <br />
 

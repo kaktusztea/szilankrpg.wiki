@@ -5,15 +5,51 @@
 ### ⭕ WORK Formulák
 
 - Manőver tápolós Formulák
-- Fegyverránáts Formula
+- Halálos ujj
+  - Harc közben ne legyen alkalmazható
+  - Késleltetett hatás csak magas szinten
+- Fegyverrántás Formula
 - Tudatosság Formula
   - Meglepetés szitukban dobhasson, hogy nem lepik meg
   - ha elrontja az Észlelést akkor erre IS dobhat
   - Mint az Észlelésnél
 - Hanzó vágása
 - Lándzsarúgás: az adott támadásra a pengehossz 3
-- Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak ha elengedi.
-- [Codex diszciplínák](STUDY.pszi.diszciplinak) átnézése, mi jöhet ide
+- Pengén állás
+  - Ideiglenesen lefegyverzés is
+  - Nem tudja kihúzni a lába alól a pengét az ellenfél. Csak ha az alkalmazó elengedi.
+- Éteriség (Levitáció): magas Komplexitás
+- Tökéletes csapás
+  - ha már minimum 3 vagy 4 Tám/kör megvan
+  - csak 1x támadhat a körben
+  - fortély kell hozzá?
+  - Hatás: sebzésdobás automatikus `20` a `k20`-on
+- Hamedo taktika
+  - Más taktikával együtt nem.
+  - Követelmény:
+  - Hatás:
+    - csak reagál
+    - aki támadna rá, arra ő támad előbb. Több ellenfélnél is.
+
+```
+ 9: 1 ellenfélre
+12: 2 ellenfélre
+15: 3 ellenfélre
+18: 4 ellenfélre
+```
+
+- `5` pontos szívrepesztő technika
+  - Egyedi, Harcművész-iskola specifikus technika.
+  - A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
+  - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
+- Kitérés
+- Elhárítás: a mozdulatok által keltett széllel elhárítani a nyilakat
+- Energia-felszabadítás
+- Megfélemlítés
+- Összpontosítás
+- Vágy kioltása
+- Zárt elme: elmefürkészés becsapása
+- [Codexes diszciplínák](STUDY.pszi.diszciplinak#%EF%B8%8F-codex-diszcipl%C3%ADn%C3%A1i) átnézése, mi jöhet ide
 
 <br />
 
@@ -36,12 +72,30 @@ Az ismert Formulákat ingyenes **Szabad-Fortélyokként** kapja a karakter ha fe
 ---
 ## ✨Formulák✨
 
-Chi harc, Chi csapás, Fegyver ököl, Elérés, Belső idő, Biztos kéz, Átütés, Acélbőr, Aurakard, Szellemi párharc, Rövid ütés, Halálos ujj, Tulajdonság növelés, Ötpontos bénító fogás, Ötpontos bénaságmegszüntető fogás, Harci jártasság felmérése, Wuxia
+⭕Erősségük fix, de Komplexitás szerint többszintű alkalmazási módjaik vannak⭕
 
-⭕Erősség fix, de Komplexitás szerint többféle alkalmazási módjaik vannak⭕
+- Chi harc
+- Chi csapás
+- Kiáltás
+- Fegyver ököl
+- Elérés
+- Belső idő
+- Biztos kéz
+- Átütés
+- Acélbőr
+- Aurakard
+- Szellemi párharc
+- Rövid ütés
+- Halálos ujj
+- Tulajdonság növelés
+- Ötpontos bénító fogás
+- Ötpontos bénaságmegszüntető fogás
+- Harci jártasság felmérése
+- Wuxia
 
 <br />
 
+---
 ### ✨ Chi harc
 
 Szabad Formula.\
@@ -89,14 +143,31 @@ Komplexitás: ⭕
 <br />
 
 ---
-### ✨ Fegyver ököl
+### ✨ Kiáltás
+
 
 ```
 Erősség: ⭕
 Komplexitás: ⭕
 ```
 
-A Puszta kéz, egy gyengébb kard értékét éri el.
+  `1` támadásodra `SP` bónuszt kapsz. Támadás előtt kell bejelenteni, ha nem talál, elvész a varázslat.
+
+<br />
+
+---
+### ✨ Fegyver ököl
+
+```
+Erősség: ⭕
+Komplexitás
+⭕ 6: TÉ/VÉ: ⭕0,  minden 3.FP → 1 ÉP seb
+⭕ 9: TÉ/VÉ: ⭕+2, minden 2.FP → 1 ÉP seb
+⭕12: TÉ/VÉ: ⭕+4, ÉP sebzés
+⭕15: TÉ/VÉ: ⭕+6
+```
+
+A Puszta kéz értékei emelkednek.
 
 <br />
 
@@ -107,7 +178,7 @@ A Puszta kéz, egy gyengébb kard értékét éri el.
 Erősség: ⭕
 Komplexitás: ⭕
   9: 0.5 penge
- 12:   1 penge
+ 12: 1 penge
  15: 1.5 penge
  18:   2 penge
 ```
@@ -116,6 +187,7 @@ Puszta kéz "pengehossza" nagyobb mint `+0`
 
 <br />
 
+---
 ### ✨ Belső idő
 
 ⭕ Mit adjon? Ne fizikai gyorsulás legyen!
@@ -297,8 +369,14 @@ Komplexitás: ⭕
 
 ⭕TODO
 - Csökkenti az Esés magasból kategóriáját
-- Testsúlycsökkentés
 - Akrobatika próba Nehézségét csökkenti `1` kategóriával (3)
+- "fejlesztett akrobatika" - ez a régi "Testsúlyváltoztatás"
+- fák tetején végigfutni (testsúlyváltozatás + akrobatika)
+- megáll a a kard pengéjén (magas szint). Lehet más Slan diszciplínákkal kombinálni.
+- vizen fut, falon mászik, falon felfut
+- mozdíthatatlanság
+- a levegőben repülve megtörni a saját lendületedet (ez már spéci extragizda manőver)
+- kardozás közben akrobatikus rugdosás?
 
 ```
 

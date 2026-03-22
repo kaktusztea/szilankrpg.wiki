@@ -12,7 +12,6 @@ Legelőször a lentieket kell eldöntenünk, mielőtt bármit csinálunk.
 - Hány irányzata van?
 - Átnevezni "Belső Erő" vagy "Harcművészet" képzettségre?
 - Harci hatása legyen? Ha igen, mi?
-- **[Slan diszciplínák](STUDY.slan.diszciplinak)**
   - mire vonatkozzanak?
   - harcon kívüli dolgok legyenek?
   - harcon belüli dolgok legyenek?
@@ -74,7 +73,6 @@ Primer képzettség, csak `1.szinten` vehető fel.
 
 `2.` Pszí irány: jógi/szerzetes irány
 
-- lásd [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
 - ezek mind a **Slan Tradíció** képzettség alá tartoznak VAGY fortélyokként terjesztik ki?
 - kell hozzá valami Pszí-jellegű képzettség (ha már kitaláltuk :)
 - `MIN(Slan tradíció; Pszi) szint` számít ezeknél. Ez egy szabály-trükk! Gyakorlatilag egy dupla nehézségű képzettséget csinálunk titokban.
@@ -85,18 +83,6 @@ Primer képzettség, csak `1.szinten` vehető fel.
 ## Chi harc
 
 - [ADR: Slan Chi harc](ADR.slan.chi.harc)
-
----
-## Diszciplínák
-
-- [STUDY: Slan diszciplínák](STUDY.slan.diszciplinak)
-
----
-## Slan harci taktikák
-
-- [STUDY: Slan taktikák](STUDY.slan.taktikak)
-
-<br />
 
 ---
 ## Slan fegyverek

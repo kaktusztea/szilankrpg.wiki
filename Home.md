@@ -123,11 +123,6 @@
 
 ### Standard nyitott ADR
 
-- **[ADR: Slan világkép](ADR.slan.vilagkep)**
-  - [ADR: Slan MODELL-A](ADR.slan.modell.a)
-  - [ADR: Slan MODELL-B](ADR.slan.modell.b)
-  - [ADR: Slan MODELL-C](ADR.slan.modell.c)
-- [ADR: Slan Chi harc](ADR.slan.chi.harc)
 - [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Játékstílus](ADR.jatekstilus)
 - [SP to ÉP mapping megszűntetése](ADR.sp_to_ep_mapping_megszuntetese)
@@ -155,6 +150,12 @@
 ---
 ### Lezárt Standard ADR
 
+- **[ADR: Slan világkép](ADR.slan.vilagkep)**
+  - [ADR: Slan MODELL-A](ADR.slan.modell.a)
+  - [ADR: Slan MODELL-B](ADR.slan.modell.b)
+  - [ADR: Slan MODELL-C](ADR.slan.modell.c)
+  - [ADR: Slan MODELL-D](ADR.slan.modell.d)
+  - [ADR: Slan Chi harc](ADR.slan.chi.harc)
 - [Alakzatharc](ADR.alakzatharc)
 - [Belharc](ADR.belharc)
 - [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)

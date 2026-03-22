@@ -31,13 +31,6 @@ Pszí nem lesz, az erőseket szétszórjuk Aurahangolás-fortélyokba, a többi 
 <br />
 
 ---
-## [Slan diszciplínák](STUDY.slan.diszciplinak)
-
-Lásd ott.
-
-<br />
-
----
 ## ⚜️ Codex diszciplínái
 
 Review kell.
