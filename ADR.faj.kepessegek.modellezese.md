@@ -67,6 +67,19 @@ Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://gith
 
 <br />
 
+## 🚧 Erő-balansz, táposság kiegyensúlyozás
+
+Úgy tudjuk az egyes Faj-misztériumok által kapott tápokat egységesre, egymással megegyezőre megcsinálni, hogy `2` fő komponensből állnak és ezek együtt mindig azaonos mennyiségű tápot adnak:
+
+- `1.` Jelleg szerint adott egyedi táp   - `X/10` táposságú
+- `2.` Rekeszek és Formulák              - `Y/10` táposságú
+
+`X+Y=10` táp mindig - ezzel baromi jól tudunk hangolni.
+
+Ha túl gyenge a jelleg bónusz, akkor a Rekesz rendszert megtápoljuk annyira, hogy kb. ugyanannyira legyen együtt tápos, mint más misztérium. Például ha `1.` gyenge, akkor olyan Rekesz-rendszert adunk például, amiben csak Szabad-varázslatok vannak, tehát soha nem fogy ki.
+
+<br />
+
 ---
 ## Fajok és Arkánumaik
 
@@ -78,15 +91,14 @@ Minden faj kap ehhez az arkánumához `1 db` varázslási [Formát](https://gith
   - gyorsabb gyógyulás magára
   - betegségimmunitás
   - Életerősség (teljesen tudat alatti). A tesztoszteron adja a mágia forrását igazából, de ők ennek nincsenek tudatában.
-- Déli ember (pyar, godoni)
-  - Elemi mágia
-
-- Elar: Aura
+- Ember, Déli (pyar, godoni): Elemi mágia
+- Ember, Slan (szigetvilági): Aurahangolás
+- Elar: Aurahangolás
   - auralátás, aura-hangolás, aurapajzs, érzelmi/térbeli lenyomatok olvasása, finom befolyásolása
 - Feenhar: Elemi mágia
   - levegő (tudnak repülni)
 - Gyíklény (Snil): Térmágia
-- Kineta
+- Kineta: Aurahangolás
   - Pszi / Aura
 - Buzzgoblin: Belső síkok lényeinek idézése (Vudu!)
 - Erdőpille: Belső síkok lényeinek idézése

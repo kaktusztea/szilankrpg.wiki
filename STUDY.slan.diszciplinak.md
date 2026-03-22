@@ -1,14 +1,7 @@
 # Slan diszciplínák
 
-Fortélyként vehetőek fel. Esetleg ezek Képzettségek (Slan arkánumok) legyenek?? Ne fortélyok?
 
 Nem csak harci, hanem „szerzetes” jellegű diszciplínák is lesznek. Pl. pránaizmus.
-
-### Slan diszciplínák Erőssége
-
-⭕A harc közben fenntartott diszciplinákná a két képzettség közül a kisebb szint számít
-- Slan Tradíció képzettség
-- Összpontosítás képzettség
 
 <br />
 
@@ -160,9 +153,3 @@ Egyedi, Harcművész-iskola specifikus technika.
 - Még nem tudni, melyik iskoláé lesz.
 - A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
 - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
-
-#### Egyedi technikák
-
-KM dönt, hogy mit enged és milyen követelményekkel tanulható.
-
----

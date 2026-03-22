@@ -1,78 +1,60 @@
 # Orgyilkos formulái
 
-Aurahangolás Arkánum.
+Meta (faj-misztérium) és Aurahangolás Arkánumba tartozik mindegyik Formula.
+
+<br />
 
 ---
-## Auracsapás
+## ✨ Harci jártasság felmérése
 
-Arkánum: Aurahangolás
-
-Ki kell nyúlni szellemkézzel, vagy Zónában az Aurával.
-  - Zónában is lehet
-  - ME van
-  - Komplexitás szintek
-    - alacsony: zavarás
-    - magas: kiüti teljesen
-
----
-## Jelentéktelenség
-
-Arkánum: Aurahangolás
-
-- ME nincs ellene
-- ez egy Aurarejtés, ami fizikai síkon is megvalósul
-- amikor Yneven ránézek valakire
-- kilövi a "valaki figyel" érzéket is
-- Magas szinten: Teljes érzékelhetetlenség
-
----
-## Tetszhalál
-
-Arkánum: Aurahangolás
-
-kockázatos, valaki fel kell keltsen.
-
----
-## Testuralom
-
-Arkánum: Aurahangolás
-
-- kevesebbet alszik (FP, vagy ÉP-t használ fel)
-
----
-## Fájdalom csillapítás
-
-Arkánum: Aurahangolás
-
-TÉ levonást enyhít S kategóriákban. ??? Kell külön? Nagyon bonyolulttá tenne számításokat
-
----
-## ((név)) Lopakodás tápolás
-
-Arkánum: Aurahangolás
+Arkánum: Meta (faj-misztérium)
 
 ```
-Előny+1,2
+Erősség: ⭕
+
+Komplexitás: ⭕
 ```
 
----
-## ((név)) Sebzés növelés
+Akár alvó embernél is. A formula alapból leplezett.
 
-Arkánum: Aurahangolás
+Cserébe magasabb Erősségű (magasabb követelmény), mint a Slan esetén.
+
+<br />
+
+---
+### ✨ Mentális térkép készítése
+
+Arkánum: Meta (faj-misztérium)
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+Például egy épületről.
+
+<br />
+
+---
+## ✨ ((név)) Sebzés növelés
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
 
 Csak hátbaszúrásnál
 
----
-## Jelentéktelenség, Érzékelhetetlenség erősebb
-
-Arkánum: Aurahangolás
-
-alacsonyabb E / Komplexitás?)
+<br />
 
 ---
-## Árnymágia (Quars) - Hivatalos
+## ✨ Árnymágia (Quars) - Hivatalos
 
-Arkánum: ??????
+Arkánum: ⭕??????
 
 Ynevi kóborlások kalandmodul gyűjteményben megjelent Véridők kalandmodul mellékletéből.
 
@@ -100,3 +82,98 @@ Csak toroni Árnyvadász klánból (Morgena)
 - Árnyjáték: árnyékok manipulációja, mozgatása
 - Homálylátás: aki árnyékban van, az látszik, aki fényben, az nem
 - A sötétség pecsétje: az ellenfelet az árnyékán keresztül is meg lehet sebezni. ME van.
+
+<br />
+
+---
+## ✨ Auracsapás
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+Ki kell nyúlni szellemkézzel, vagy Zónában az Aurával.
+- Zónában is lehet
+- ME van
+- Komplexitás szintek
+  - alacsony: zavarás
+  - magas: kiüti teljesen az ellenfelet
+
+<br />
+
+---
+## ✨ Fájdalom csillapítás
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+TÉ levonást enyhít S kategóriákban. ??? Kell külön? Nagyon bonyolulttá tenne számításokat.
+
+
+---
+## ✨ Jelentéktelenség
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: 
+Komplexitás:
+  9: Lopakodás/rejtőzés próbánál Előny+1
+ 12: Lopakodás/rejtőzés próbánál Előny+2
+ 15: ⭕
+ 21: ⭕Teljes érzékelhetetlenség mozdulatlanul
+```
+
+- ME nincs ellene
+- ez egy Aurarejtés, ami fizikai síkon is megvalósul
+- amikor Yneven ránézek valakire
+- kilövi a másik félben a "valaki figyel" érzéket is
+- Magas szinten: Teljes érzékelhetetlenség
+
+Ez ugyanaz legyen, mint a ⭕Lopakodás tápolás⭕ Formula?
+
+<br />
+
+---
+## ✨ Tetszhalál
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+
+kockázatos, valaki fel kell keltsen.
+
+<br />
+
+---
+## ✨ Testuralom
+
+Arkánum: ⭕Aurahangolás
+
+```
+Erősség: ⭕
+
+Komplexitás: ⭕
+```
+
+- kevesebbet alszik (FP, vagy ÉP-t használ fel cserébe)
+- Testhőmérséklet növelés/csökkentés is ez alá tartozik
+- gyorsabban növeszti a szakállát, körmét
+- izzad, elpattant magában hajszálereket
+- szabályozza a szívverését
+- megváltoztatja a szemszínét
+- bélmozgást szabályoz

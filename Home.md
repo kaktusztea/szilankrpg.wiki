@@ -95,6 +95,10 @@
 - [Sámánmágia](STUDY.magiatradicio.samanmagia) ✨ [Varázslatok: Sámánmágia](STUDY.varazslatok.samanmagia)
 - [Drágakőmágia](STUDY.magiatradicio.dragakomagia) ✨ [Varázslatok: Drágakőmágia](STUDY.varazslatok.dragakomagia)
 
+## Faj-misztériumok és Arkánumaik
+
+- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan) ✨ [Faj Arkánum: Ember, Slan → Aurahangolás](STUDY.faj.arkanum.ember.slan)
+
 <br/>
 
 ## [Varázstárgyak](STUDY.varazstargyak)
