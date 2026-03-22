@@ -117,7 +117,7 @@ Hatás: plusz átütés értéket kap a kéz/kard
 - `2.fok`:  2 pontot tudsz módosítani (te döntöd el)
 - `3.fok`:  3 pontot tudsz módosítani (te döntöd el)
 
-`5.`Testuralom (1 fokú) - ✅ Hasznosítva itt: [STUDY.varazslatok.orgyilkos](STUDY.varazslatok.orgyilkos.md)
+`5.`Testuralom (1 fokú) - ✅ Hasznosítva itt: [STUDY.varazslatok.orgyilkos](STUDY.varazslatok.orgyilkos)
 Chi `6-9` - szétosztani ezek között (ez mit jelent??)
   - Testhőmérséklet növelés/csökkentés is ez alá tartozik
   - Magas szinten alkalmazható

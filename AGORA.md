@@ -280,8 +280,8 @@ Különleges fegyver
 ---
 ## Orgyilkos mágia tradíció
 
-- [Orgyilkos mágiatradíció](STUDY.magiatradicio.orgyilkos.md)
-- [Orgyilkos mágiatradíció formulái](STUDY.varazslatok.orgyilkos.md)
+- [Orgyilkos mágiatradíció](STUDY.magiatradicio.orgyilkos)
+- [Orgyilkos mágiatradíció formulái](STUDY.varazslatok.orgyilkos)
 
 <br />
 
