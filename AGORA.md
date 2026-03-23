@@ -281,8 +281,8 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 ---
 ## Orgyilkos mágia
 
-- [Orgyilkos mágiatradíció](STUDY.magiatradicio.orgyilkos)
-- [Orgyilkos mágiatradíció formulái](STUDY.varazslatok.orgyilkos)
+- [Mágiatradíció: Orgyilkos](STUDY.magiatradicio.orgyilkos)
+- [Varázslatok: Orgyilkos](STUDY.varazslatok.orgyilkos)
 
 <br />
 
