@@ -1,21 +1,20 @@
 # Faj varázslatok: Kyr
 
-<br />
+Alias: "Pusztítás".
 
 ## ⭕ WORK Formulák
 
 xyz
-
 
 <br />
 
 ---
 ## Általánosságok
 
-+ Életerő Arkánum: az Életerőt pusztítják
-  → sebzésen felül X ÉP-t elpusztítanak. Nem plusz SP, hanem +ÉP.
-  → effektív szint: Tradíció+Akránum
-- anno emiatt tudták elfoglalni Ynevet
++ Arkánum: Életerő  manipulálása. A Kyr Pusztítók az **Életerőt pusztítják**. Annoez is volt az egyik oka, amiért el tudták foglalni Észak-Ynevet.
+-
+- Effektív szint: Faj-misztérium + Akránum szintje
+
 
 <br />
 
@@ -24,6 +23,8 @@ xyz
 
 ### ✨Életerő pusztítása
 
+A kyr - sima sebzésén felül - `X ÉP` elpusztít, mikro betalál. Nem plusz `SP`, hanem `+ÉP` sebzést okoz.
+
 ```
 Erősség: ⭕
 
@@ -31,8 +32,6 @@ Komplexitás: ⭕
 ```
 
 ```
-Kyr misztérium szint + Életerő Arkánum szint
-
  3:  +1 ÉP
  6:  +2 ÉP
  9:  +3 ÉP
