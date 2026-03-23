@@ -7,9 +7,6 @@ Feldolgozandó mágia témájú anyagok.
 ---
 ## Jegyzetek feldolgozása
 
-- Faj misztérium mágiaelmélet
-- Kyr faj misztérium
-- Slan faj misztérium
 - Vegyes karakter példák
 
 ---
