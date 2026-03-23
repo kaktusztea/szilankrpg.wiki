@@ -280,8 +280,8 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 
 ## Faj-misztérium: Kyr
 
-- [Faj misztérium: Kyr](STUDY.faj.miszterium.kyr.md)
-- [Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr.md)
+- [Faj misztérium: Kyr](STUDY.faj.miszterium.kyr)
+- [Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr)
 
 <br />
 
