@@ -274,7 +274,7 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 ## Slan
 
 - [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
-- [Faj Arkánum: Ember, Slan → Aurahangolás](STUDY.faj.varazslatok.ember.slan.md)
+- [Faj varázslatok: Ember, Slan](STUDY.faj.varazslatok.ember.slan.md)
 
 <br />
 
