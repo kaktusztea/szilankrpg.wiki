@@ -7,7 +7,6 @@ A  gerinc és főkategóriák az éles anyagban már megvannak.
 <br />
 
 
-
 ---
 ## ⭕TODO
 
@@ -18,6 +17,9 @@ Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérd�
 @"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható!
 
 <br />
+
+---
+## Tartalomjegyzék
 
 - Szentek szobrai templomokon
 - Ellen-összhang és pro-összhang mechanika
@@ -104,7 +106,7 @@ Metódus:   Kompexitás dobás deltát ad [Hátrány-2; Előny-2]
 <br />
 
 ---
-## Mágia Mechanikához: összhangok hatása Erősségre
+## Összhangok hatása Erősségre
 
 ```
 [-3;+3] módosító
