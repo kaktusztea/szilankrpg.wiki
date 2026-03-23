@@ -5,11 +5,6 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
-## Jegyzetek feldolgozása
-
-- Vegyes karakter példák
-
----
 ## Mágikus komponensek, összhangok
 
 **[STUDY](STUDY.magikus.komponensek.osszhangok)** oldalt feldolgozni.
