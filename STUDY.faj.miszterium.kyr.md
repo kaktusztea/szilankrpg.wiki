@@ -1,6 +1,6 @@
 # Faj misztérium: Kyr
 
-[Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr.md) (alias: "Pusztítás")
+[Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr) (alias: "Pusztítás")
 
 ---
 ## ⭕ WORK
