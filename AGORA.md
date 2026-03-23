@@ -278,7 +278,13 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 
 <br />
 
----
+## Faj-misztérium: Kyr
+
+- [Faj misztérium: Kyr](STUDY.faj.miszterium.kyr.md)
+- [Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr.md)
+
+<br />
+
 ## Orgyilkos mágia
 
 - [Mágiatradíció: Orgyilkos](STUDY.magiatradicio.orgyilkos)
