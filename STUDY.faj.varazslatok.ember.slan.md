@@ -1,4 +1,4 @@
-# Faj Arkánum: Ember, Slan → Aurahangolás
+# Faj varázslatok: Ember, Slan
 
 <br />
 

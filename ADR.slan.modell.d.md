@@ -62,7 +62,7 @@ Mibe számítanak bele a képzettségek szintjei?
 ---
 ## Chi-harc
 
- ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+ ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 Ez mindent lefed "csomagban" mindent, ami a Slan harci alkalmazása.
 
@@ -80,7 +80,7 @@ Slan képességek használata: Aura lekötést igényel. Pl. Aranyharang: X Aura
 
 ---
 ## Aranyharang, SFÉ
- ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+ ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 A Chi-harc csomag része. A Slan a vért Ideáját valósítja meg az Aurájában.
 
@@ -92,7 +92,7 @@ A nagyobb `SFÉ` számít ezek közül, nem adódnak össze:
 
 ---
 ## Slan fortélyok
- ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+ ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 - [Természetes fegyver](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_fegyver.md) fortély felvehető számukra, mert az "Ember (szigetvilági) fajnak a teste maga a fegyver!
 
@@ -100,7 +100,7 @@ A nagyobb `SFÉ` számít ezek közül, nem adódnak össze:
 
 ---
 ## Magas szintű Slan Formulák
- ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+ ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 Slan Tradíció szintje számít.
 
 Ezen Slan képességek használata Aura lekötést igényel. Pl. Wuxiához `X` Aura lekötése kell. Nem csökken az Aura, csak le van kötve! Mint egy varázstárgynál.

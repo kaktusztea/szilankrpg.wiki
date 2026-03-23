@@ -60,11 +60,11 @@ Vannak **Normál** és **Erős** kiterjesztések is és  `2.foktól` ugye már b
 ---
 ## 🔆 Slan fortély kategória #1. Harci szitukra, helyzetekre specializált
 
-### "1 inches ütés" - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+### "1 inches ütés" - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 Belharcban tudja csak használni, de ott előnyt ad.
 
-### Aranyharang - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+### Aranyharang - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 - minden sebzés csökkenti az SFÉ értékét
 	- ha levédte a sebet, akkor `-1 SFÉ`
@@ -73,27 +73,27 @@ Belharcban tudja csak használni, de ott előnyt ad.
   - Con: csak falhoz szorított VÉ-t kapsz
   - Pro: de visszatöltődik a teljes Aranyharang a `SFÉ` kör végére
 
-### Chi csapás - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+### Chi csapás - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
   - 1 körig nem támad
   - alap harcértékek
   - Chi nagyságú +SP  (mi van, ha nem talál be??)
   - lehet kombinálni
 
-### Biztos kéz (3 fokú) - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+### Biztos kéz (3 fokú) - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
   - `1.fok`: 1-es dobást újradobhatod sebzésdobásnál (köv: Chi: 6.szint)
   - `2.fok`: 3-as dobást újradobhatod sebzésdobásnál (köv: Chi: 9.szint)
   - `3.fok`: 5-ös dobást újradobhatod sebzésdobásnál (köv: Chi: 12.szint)
 
-### Átütés (3.fok) - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+### Átütés (3.fok) - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 Hatás: plusz átütés értéket kap a kéz/kard
 - `1.fok`: Chi / 4 Átütés
 - `2.fok`: Chi / 2 Átütés
 - `3.fok`: Chi 1:1 Átütés
 
-### Slan fegyverrántás - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+### Slan fegyverrántás - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 ???
 
@@ -102,15 +102,15 @@ Hatás: plusz átütés értéket kap a kéz/kard
 ---
 ## 🔆 Slan fortély kategória #2.  Hátrány kiegyenlítő
 
-`1.` puszta kéz kard értékét éri el - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+`1.` puszta kéz kard értékét éri el - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
-`2.` puszta kéz "pengehossza" nagyobb mint +0 - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+`2.` puszta kéz "pengehossza" nagyobb mint +0 - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
-`3.` meglepetés szitukban dobhasson, hogy nem lepik meg - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+`3.` meglepetés szitukban dobhasson, hogy nem lepik meg - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
   - ha elrontja az Észlelést akkor erre IS dobhat
   - Mint az Észlelésnél
 
-`4.` Tulajdonság növelés (fizikai) - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+`4.` Tulajdonság növelés (fizikai) - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 - csak harcon kívül
 - 1 akcióra tudja használni
 - `1.fok`:  1 pontot tudsz módosítani
@@ -127,7 +127,7 @@ Chi `6-9` - szétosztani ezek között (ez mit jelent??)
   - megváltoztatja a szemszínét
   - bélmozgást szabályoz
 
-`6.` Könnyű léptek (wuxia) - ✅ Hasznosítva itt: [STUDY.faj.arkanum.ember.slan](STUDY.faj.arkanum.ember.slan)
+`6.` Könnyű léptek (wuxia) - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 - Csökkenti az Esés magasból kategóriáját
 - testsúlycsökkentés
 - Akrobatika próba Nehézségét csökkenti `1` kategóriával (3)
