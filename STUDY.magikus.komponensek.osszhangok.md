@@ -6,6 +6,8 @@ A  gerinc és főkategóriák az éles anyagban már megvannak.
 
 <br />
 
+
+
 ---
 ## ⭕TODO
 
@@ -17,6 +19,42 @@ Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérd�
 
 <br />
 
+- Szentek szobrai templomokon
+- Ellen-összhang és pro-összhang mechanika
+- [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalak
+- Előny/Hátrány modell, `E +/-`, Komplexitás `+/-`
+- Mágia Mechanikához: összhangok hatása Erősségre
+- Mágikus karmák
+- Mágikus Státuszok
+- Fókuszok, Emitterek
+- Codex összhangok
+- [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
+
+
+Kérdések
+- Komponensek elhagyása mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
+- Freevo
+  - Drágakő
+- Komponensek kötelezőek legyenek
+- Melyik Tradícióknál legyen komponens? Melyik operál vele a leginkább?
+- Bónuszok
+  - Lehessen halmozni a bónuszokat?
+  - Mennyi legyen a max bónusz?
+  - Mire járjon a bónusz?
+
+TODO
+- TODO-1: Komponenses részek a Metamágiában: [link](STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
+- TODO-2: Az Ereklyék aktiválási követelményei
+- Példákat is írni az egyes komponensek használatához
+- Jelleg szerint
+- Hatás szerint
+- Adatmező
+- Fizikai-természetes kategóriához
+- Márk megjegyzése
+
+<br />
+
+---
 ---
 ## Szentek szobrai templomokon
 
@@ -55,13 +93,29 @@ Mi adjon Erősség bónuszt és mi adjon Komplexitás könnyítést? (dobás bó
 
 ```
 ❗❗
-Összhang:  Erősség érték deltát ad
+Összhang:  Erősség deltát [-3;+3]
 Komponens: Kompexitás érték deltát ad
 Metódus:   Kompexitás dobás deltát ad [Hátrány-2; Előny-2]
     1.fok: -1 delta
     2.fok: +0
     3.fok: +1 delta
 ```
+
+<br />
+
+---
+## Mágia Mechanikához: összhangok hatása Erősségre
+
+```
+[-3;+3] módosító
+```
+
+#### Pluszos
+- vulkán mellett tüzet varázsolni
+
+#### Mínuszos
+- tóvidéken tüzet varázsolni
+- Elátkozott vidéken gyógyítani
 
 <br />
 
@@ -73,7 +127,7 @@ Metódus:   Kompexitás dobás deltát ad [Hátrány-2; Előny-2]
 <br />
 
 ---
-##  Mágikus Státuszok
+## Mágikus Státuszok
 
 Csak technikai jellegű dolgok jöjjenek ide. Ne legyen sok. Példák:
 
@@ -113,20 +167,32 @@ Példa
 <br />
 
 ---
-## Mágia Mechanikához: összhangok hatása Erősségre
+## [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
 
-```
-[-3;+3] módosító
-```
+Ezek vannak jelenleg:
+- [Aura összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-aura%C3%B6sszhang)
+- [Profán](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-prof%C3%A1n)
 
-#### Pluszos
-- vulkán mellett tüzet varázsolni
+Nem kerülnek KP-ba, a KM adja, vagy a játékos egyezik meg a KM-el, hogy felvehesse.
 
-#### Mínuszos
-- tóvidéken tüzet varázsolni
-- Elátkozott vidéken gyógyítani
+
+Ezekből legyen pár hangulat színesítő példa-karma leírva, de lehessen újakat is alkotni kikötésekkel. Azaz legyen árnyoldala is, ne olyan legyen, ami mindig érvényesül (pl. „Ébren varázsló” :) és a KM is beleegyezzen. Versenyen csak a szabályrendszer által leírtak vehetőek fel.
+
+Ha valaki több ilyen karmát akar felvenni, az nem baj, de ne üssék egymást és csak a KM-el egyeztetve!
+
+Sőt: lehetne úgy, hogy bizonyos szint fölött kötelezően fel kell venni ilyeneket és a KM mondja meg a hatást!! :)
+Tehát ha a karakter folyton éjszaka sunnyogva varázsolt, akkor megkapja pl a „**Sötétben varázsló**” összhang-karmát. Ennek hatására viszont nappal hátrány sújtja.
+
+További cizellálás: lehetnének ennek is „fokozatai” a karma nevében.
+
+⚡**Példa 1**: Ármánd a varázsló évek óta éjszaka sunnyogva végzi mágiája segítségével orgyilkosságait. A KM-től megkapja a „Sötétben varázsló (10%)” karmát. Ekkor éjszaka 10% „leárazás” van a varázslataira, nappal viszont ugyanennyivel többet kell rájuk költenie.
+
+⚡**Példa 2**: „'Füst' a rettegett árnyvarázsló, aki egyesek szerint már évszázadok óta riogatja Ifin nemességét néha – több évtizedenként talán csak egyszer-egyszer – feltűnik és nyomtalanul elragad egyet a gőgös seregletből. Állítólag sötéttel táplálkozik, azt lélegzik, az kering az ereiben.” A KM – figyelembe véve, hogy 'Füst' gyakorlatilag a sötétség része lett – megadja neki a „**Sötétben varázsló** (`50%`)” karmát. Valójában persze már korábban megkapta ennek a `10`, `20`, `30`, majd `40%`-os „verzióját” is.
+
+A fentiekkel jól lehetne modellezni, hogy a legtöbb varázsló a saját, megszokott közegében erős. Aki pedig nem specializálódik, az nem is jut előnyhöz. Valamit valamiért ugye.
 
 <br />
+
 
 ---
 ## Kérdések ## ⭕
@@ -183,33 +249,6 @@ Első teszt során: max 3 bónuszt lehet összeszedni összesen.
 - a.) Komplexitást könnyítse ??
 - b.) Erősséget könnyítse ??
 - c.) mindkettőt   - ez lenne egyelőre?
-
-<br />
-
----
-## [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
-
-Ezek vannak jelenleg:
-- [Aura összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-aura%C3%B6sszhang)
-- [Profán](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-prof%C3%A1n)
-
-Nem kerülnek KP-ba, a KM adja, vagy a játékos egyezik meg a KM-el, hogy felvehesse.
-
-
-Ezekből legyen pár hangulat színesítő példa-karma leírva, de lehessen újakat is alkotni kikötésekkel. Azaz legyen árnyoldala is, ne olyan legyen, ami mindig érvényesül (pl. „Ébren varázsló” :) és a KM is beleegyezzen. Versenyen csak a szabályrendszer által leírtak vehetőek fel.
-
-Ha valaki több ilyen karmát akar felvenni, az nem baj, de ne üssék egymást és csak a KM-el egyeztetve!
-
-Sőt: lehetne úgy, hogy bizonyos szint fölött kötelezően fel kell venni ilyeneket és a KM mondja meg a hatást!! :)
-Tehát ha a karakter folyton éjszaka sunnyogva varázsolt, akkor megkapja pl a „**Sötétben varázsló**” összhang-karmát. Ennek hatására viszont nappal hátrány sújtja.
-
-További cizellálás: lehetnének ennek is „fokozatai” a karma nevében.
-
-⚡**Példa 1**: Ármánd a varázsló évek óta éjszaka sunnyogva végzi mágiája segítségével orgyilkosságait. A KM-től megkapja a „Sötétben varázsló (10%)” karmát. Ekkor éjszaka 10% „leárazás” van a varázslataira, nappal viszont ugyanennyivel többet kell rájuk költenie.
-
-⚡**Példa 2**: „'Füst' a rettegett árnyvarázsló, aki egyesek szerint már évszázadok óta riogatja Ifin nemességét néha – több évtizedenként talán csak egyszer-egyszer – feltűnik és nyomtalanul elragad egyet a gőgös seregletből. Állítólag sötéttel táplálkozik, azt lélegzik, az kering az ereiben.” A KM – figyelembe véve, hogy 'Füst' gyakorlatilag a sötétség része lett – megadja neki a „**Sötétben varázsló** (`50%`)” karmát. Valójában persze már korábban megkapta ennek a `10`, `20`, `30`, majd `40%`-os „verzióját” is.
-
-A fentiekkel jól lehetne modellezni, hogy a legtöbb varázsló a saját, megszokott közegében erős. Aki pedig nem specializálódik, az nem is jut előnyhöz. Valamit valamiért ugye.
 
 <br />
 
