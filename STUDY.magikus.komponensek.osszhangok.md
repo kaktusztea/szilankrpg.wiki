@@ -55,8 +55,12 @@ Mi adjon Erősség bónuszt és mi adjon Komplexitás könnyítést? (dobás bó
 
 ```
 ❗❗
-Összhang:  Erősség deltát ad
-Komponens: Kompexitás deltát ad  VAGY   [Hátrány-2; Előny-2]
+Összhang:  Erősség érték deltát ad
+Komponens: Kompexitás érték deltát ad
+Metódus:   Kompexitás dobás deltát ad [Hátrány-2; Előny-2]
+    1.fok: -1 delta
+    2.fok: +0
+    3.fok: +1 delta
 ```
 
 <br />
