@@ -28,7 +28,7 @@ Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérd�
 - Mágia Mechanikához: összhangok hatása Erősségre
 - Mágikus karmák
 - Mágikus Státuszok
-- Fókuszok, Emitterek
+- Fókuszok, Emitterek: mit tápoljanak? E, vagy Komplexitás?
 - Codex összhangok
 - [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
 
