@@ -177,9 +177,13 @@ Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül �
 <br />
 
 ---
-## Plusz támadás taktika + Forgószél támadás manőver
+## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) + [Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s)
 
-Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver 1 db támadást használ fel.
+Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támadást használ fel.
+
+[Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s) megkötései jelenleg:
+- VÉ csökkentés: az így végrehajtott támadások **NEM** okoznak `VÉ` csökkentést.
+- Körönként maximum `1x` alkalmazható
 
 <br />
 
