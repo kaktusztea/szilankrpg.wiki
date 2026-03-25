@@ -4,6 +4,37 @@
 
 <br />
 
+---
+## Slan
+
+- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
+- [Faj varázslatok: Ember, Slan](STUDY.faj.varazslatok.ember.slan)
+
+<br />
+
+## Faj-misztérium: Kyr
+
+- [Faj misztérium: Kyr](STUDY.faj.miszterium.kyr)
+- [Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr)
+
+<br />
+
+## Orgyilkos mágia
+
+- [Mágiatradíció: Orgyilkos](STUDY.magiatradicio.orgyilkos)
+- [Varázslatok: Orgyilkos](STUDY.varazslatok.orgyilkos)
+
+<br />
+
+---
+## Különleges fegyver
+
+- Majd ha tisztáztuk az Orgyilkos, Slan és Fajok témákat.
+- Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+
+<br />
+
+---
 ## Fogalmak tisztázása szabványosítása @🟣Freevo
 
 **Kérdés-1**: jók -e ezek az elnevezések?
@@ -271,36 +302,6 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 - Daráló fortély is ide jön, mert Mf a követelménye, nem Harcomodor
 
 🟢Bálint: Na és például a [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md)? Annak a fokainak **Akrobatika** képzettség szint követelményei vannak.
-
-<br />
-
----
-## Slan
-
-- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
-- [Faj varázslatok: Ember, Slan](STUDY.faj.varazslatok.ember.slan)
-
-<br />
-
-## Faj-misztérium: Kyr
-
-- [Faj misztérium: Kyr](STUDY.faj.miszterium.kyr)
-- [Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr)
-
-<br />
-
-## Orgyilkos mágia
-
-- [Mágiatradíció: Orgyilkos](STUDY.magiatradicio.orgyilkos)
-- [Varázslatok: Orgyilkos](STUDY.varazslatok.orgyilkos)
-
-<br />
-
----
-## Különleges fegyver
-
-- Majd ha tisztáztuk az Orgyilkos, Slan és Fajok témákat.
-- Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 <br />
 
