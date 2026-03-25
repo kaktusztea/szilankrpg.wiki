@@ -8,27 +8,35 @@
 
 - Manőver tápolós Formulák
   - `1 MP` nem  `+2`, hanem `+3` / `+4` ad `1 db` manőver végrehajtásánál
-- Fegyverrántás Formula
+- Fegyverrántás Formula (??)
+  - Lehet, hogy nem kell. Simán vegye fel a [Fegyverrántás fortélyt](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/fegyverrantas.md). Azt már ne tápoljuk tovább.
 - Tudatosság Formula
   - Meglepetés szitukban dobhasson, hogy nem lepik meg
   - ha elrontja az Észlelést akkor erre IS dobhat
   - Mint az Észlelésnél
-- Hanzó vágása
+  - De ez egy passzív, állandó dolog legyen? Vagy:
+  - X Erősségű, alapból 1 percig él. De amint Szabad varázslat lesz, korlátlan ideig működhet. Amíg aktív, addig nem lehet mást varázsolni.
+- Hanzó vágása (??)
 - Lándzsarúgás: az adott támadásra a pengehossz 3
 - Pengén állás
   - Ideiglenesen lefegyverzés is
   - Nem tudja kihúzni a lába alól a pengét az ellenfél. Csak ha az alkalmazó elengedi.
+  - 🟢Bálint: ez filmen `1x` vicces, de szerepjátékban újra és újra már elég irritáló lehet
 - Tökéletes csapás
-  - ha már minimum 3 vagy 4 Tám/kör megvan
-  - csak 1x támadhat a körben
+  - ha már minimum `3` vagy `4 Tám/kör` megvan
+  - csak `1x` támadhat a körben
   - fortély kell hozzá?
   - Hatás: sebzésdobás automatikus `20` a `k20`-on
+  - Követelmény
+    - fortély kell?
+    - 🟢Bálint: esetleg csak akkor használható, ha megvan a `TÉ > 15` dobás, ahol amúgy `Előny+1` járna a Sebzés dobásra
 - Hamedo taktika
   - Más taktikával együtt nem.
   - Követelmény:
   - Hatás:
     - csak reagál
-    - aki támadna rá, arra ő támad előbb. Több ellenfélnél is.
+    - aki támadna rá, arra ő támad előbb. Több ellenfélnél is. Mint egy Megakasztó támadás a manővereknél.
+    - 🟢Bálint: edge case: mi van, ha olyan menőver indul ellene, aminél van Megakasztás? Semmi, EZ lesz AZ a Megakasztó támadás (összevonjuk).
 
 ```
  9: 1 ellenfélre
@@ -41,8 +49,9 @@
   - Egyedi, Harcművész-iskola specifikus technika.
   - A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
   - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal. `SFÉ` sem számít ellene.
-- Kitérés
+- Kitérés (??)
 - Elhárítás: a mozdulatok által keltett széllel elhárítani a nyilakat
+  - [Szándékos kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l) távharc taktika kapcsolat? Az ottani Akrobatika képzettségpróbával hogy legyen ez üsszehangolva?
 - Energia-felszabadítás (??)
 - Szumo legyen (?) valahogyan
 
