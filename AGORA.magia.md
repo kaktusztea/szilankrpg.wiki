@@ -34,6 +34,11 @@ Lore-t is kidolgozni, ne csak alapmechanikát.
 - Gondoljuk újra a csoportokat
 - Antyss Szférák közé (Melyik fajé legyen, mint Faj misztérium?)
 - Élet, Lélek, Természet - ezeket újra előhúzni, behozni?
+- Ideamágia
+  - már megfelelően jó tárgyba foglalhatok max akkora extra mágiát, amennyire "jó" az Ideája. Annyi extrát tud befogadni
+  - Rúnamágia módszer: CSAK Magasmágia Tradíció veheti fel (kyr hagyomány).
+  - Magasmágia Tradíció + Ideamágia Arkánum + Rúnamágia metódus  == varázs rúnatárgyak
+
 
 Csendmágia, Fénymágia hova kerüljön mi legyen? Szféra/Arkánum/Metódus?
 
