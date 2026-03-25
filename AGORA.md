@@ -8,7 +8,7 @@
 ## Slan
 
 - [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
-- [Faj varázslatok: Ember, Slan](STUDY.faj.varazslatok.ember.slan)
+- [Faj varázslatok: Ember-Slan](STUDY.faj.varazslatok.ember.slan)
 
 <br />
 

@@ -87,12 +87,12 @@ Ha túl gyenge a jelleg bónusz, akkor a Rekesz rendszert megtápoljuk annyira, 
 
 ⭕ Először kitalálni érdekes ötleteket. Pl. Álomjárók. És utána besorolni egy faj/kultúra alá.
 
-- Ember, Korg: Életerő Manipulálása
+- Ember-Korg: Életerő Manipulálása
   - gyorsabb gyógyulás magára
   - betegségimmunitás
   - Életerősség (teljesen tudat alatti). A tesztoszteron adja a mágia forrását igazából, de ők ennek nincsenek tudatában.
-- Ember, Déli (pyar, godoni): Elemi mágia
-- Ember, Slan (szigetvilági): Aurahangolás
+- Ember-Déli (pyar, godoni): Elemi mágia
+- Ember-Slan (szigetvilági): Aurahangolás
 - Elar: Aurahangolás
   - auralátás, aura-hangolás, aurapajzs, érzelmi/térbeli lenyomatok olvasása, finom befolyásolása
 - Feenhar: Elemi mágia

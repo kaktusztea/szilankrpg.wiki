@@ -1,4 +1,4 @@
-# Faj varázslatok: Ember, Slan
+# Faj varázslatok: Ember-Slan
 
 <br />
 
