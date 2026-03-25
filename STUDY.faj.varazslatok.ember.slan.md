@@ -4,10 +4,10 @@
 
 ## ⭕ WORK Formulák
 
+#### Harci (⭕feldolgozatlan)
+
 - Manőver tápolós Formulák
-- Halálos ujj
-  - Harc közben ne legyen alkalmazható
-  - Késleltetett hatás csak magas szinten
+  - `1 MP` nem  `+2`, hanem `+3` / `+4` ad `1 db` manőver végrehajtásánál
 - Fegyverrántás Formula
 - Tudatosság Formula
   - Meglepetés szitukban dobhasson, hogy nem lepik meg
@@ -18,7 +18,6 @@
 - Pengén állás
   - Ideiglenesen lefegyverzés is
   - Nem tudja kihúzni a lába alól a pengét az ellenfél. Csak ha az alkalmazó elengedi.
-- Éteriség (Levitáció): magas Komplexitás
 - Tökéletes csapás
   - ha már minimum 3 vagy 4 Tám/kör megvan
   - csak 1x támadhat a körben
@@ -41,15 +40,23 @@
 - `5` pontos szívrepesztő technika
   - Egyedi, Harcművész-iskola specifikus technika.
   - A Slan halálos, szigorú ritmusú és sorrendű érintéskombinációk segítségével végzetes blokkot hoz létre ellenfele testében, aki azonnal életét veszti.
-  - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal.
+  - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal. `SFÉ` sem számít ellene.
 - Kitérés
 - Elhárítás: a mozdulatok által keltett széllel elhárítani a nyilakat
-- Energia-felszabadítás
+- Energia-felszabadítás (??)
+- Szumo legyen (?) valahogyan
+
+#### Nem harci (⭕feldolgozatlan)
+
+- [Codexes diszciplínák](STUDY.pszi.diszciplinak#%EF%B8%8F-codex-diszcipl%C3%ADn%C3%A1i) átnézése, mi jöhet ide
+- Éteriség (Levitáció): magas Komplexitás
+- Halálos ujj
+  - Harc közben ne legyen alkalmazható
+  - Késleltetett hatás csak magas szinten
 - Megfélemlítés
 - Összpontosítás
 - Vágy kioltása
 - Zárt elme: elmefürkészés becsapása
-- [Codexes diszciplínák](STUDY.pszi.diszciplinak#%EF%B8%8F-codex-diszcipl%C3%ADn%C3%A1i) átnézése, mi jöhet ide
 
 <br />
 
@@ -74,6 +81,8 @@ Az ismert Formulákat ingyenes **Szabad-Fortélyokként** kapja a karakter ha fe
 
 ⭕Erősségük fix, de Komplexitás szerint többszintű alkalmazási módjaik vannak⭕
 
+#### Harci ✅
+
 - Chi harc
 - Chi csapás
 - Kiáltás
@@ -87,6 +96,9 @@ Az ismert Formulákat ingyenes **Szabad-Fortélyokként** kapja a karakter ha fe
 - Szellemi párharc
 - Rövid ütés
 - Halálos ujj
+
+#### Harcon kívüli ✅
+
 - Tulajdonság növelés
 - Ötpontos bénító fogás
 - Ötpontos bénaságmegszüntető fogás
