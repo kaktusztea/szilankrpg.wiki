@@ -3,7 +3,16 @@
 
 🟢Bálint: gondoljunk rá, hogy a `Mf` és mágia plusz bónuszokat is ad majd a jövőben. Az átváltós módszer azért lett bevezetve, hogy az alsó `SP` tartományban kis sebek legyenek csak, a középben kb. ugyanannyi, mint amennyi `SP`, aztán a legtetején már több - hogy nagy monsztákat is lehessen nagyon sebezni sok bónuszos fegyverekkel.
 
-## MODELL-B
+## MODELL-B1 (🟢Bálint)
+
+```
+k20
+Ha kétjegyű, a 2. számot pluszban hozzáadjuk.
+
+Pl. 14 = 14 + 4 = 18
+```
+
+## MODELL-B2
 
 Csak random ötletelés - semmi konkrét eredmény.
 
