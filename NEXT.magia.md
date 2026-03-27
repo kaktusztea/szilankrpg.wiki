@@ -12,6 +12,30 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
+## Mágikus felszerelések - erősség szerint
+
+- `1.` felruházás (vulgármágikus)
+  - jellemzően extra hatásokat ad, nem harcértéket
+- `2.` rúnamágia (magasmágia)
+- `3.` mágikus drágakövek (drágakőmágia)
+- `4.` szakrális tárgyak
+  - papok szent tárgyai (kard)
+  - isten leküldte (ereklye, van egója)
+- ereklyék (tudattal, egóval rendekezik)
+
+### Milyen hatásokat adnak?
+
+```
++ Harcértékek
++ Előnyök (SP)
++ extra hatások
+ • életerőt szív
+ • asztrálmágiát ad
+```
+
+<br />
+
+---
 ## Amulettek és szerepük Mágiaellenállásban
 
 [Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek) → ha a STUDY kész, ide bemásolni az anyagot
@@ -30,6 +54,31 @@ Feldolgozandó mágia témájú anyagok.
 - szimpatikus viszonyba kerülsz velük
 
 → [STUDY: Varázstárgyak](STUDY.varazstargyak)
+
+<br />
+
+---
+## Fegyver Ideák bónuszai
+
+```
+TÉ,VÉ,CÉ,SP: ∓1 / Idea szint
+```
+
+## Vért Ideák bónuszai
+
+```
+SFÉ:            ∓1 / Idea szint
+MGT könnyítés:  ∓1 / Idea szint
+```
+
+<br />
+
+---
+## ## Ember-Korg faj-misztérium
+
+- nem lehet páncélja, nem lehet ruhája. Ha van rajta, akkor kikapcsol a mágiájuk.
+- `+` SFÉ hogyan?? Valami misztikus módon kéne, hogy ne legyen hátrányban.
+  - esetleg faj-rekeszből tud Harcos elmét varázsolni - később verik le a VÉ-jét...
 
 <br />
 

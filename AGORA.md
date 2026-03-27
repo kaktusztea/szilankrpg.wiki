@@ -27,10 +27,37 @@
 <br />
 
 ---
-## Különleges fegyver
+## 🟡Márk: Fegyvergenerátor
 
-- Majd ha tisztáztuk az Orgyilkos, Slan és Fajok témákat.
-- Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+Ne random legyenek a fegyverek értékei, hanem generáljuk őket, mint a vérteket. Karakteralkotóban külön fül.
+
+### Paraméterek
+
+- pengehossz
+- [fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
+- sebzés típusa (Sz, V, Z)
+- SP
+- átütés értéke
+- íves (igen/nem)
+- kampós (igen/nem)
+- fanyél (igen/nem) - könnyű, de törhető
+- vasalás a faszáron (igen/nem) - harcértéket csökkent
+- övön hordható (igen/nem)
+- többféle fej tehető rá: `-2 TÉ / plusz fej`
+- melyik manőverhez ad pluszt
+
+### Mechanika
+
+- minden fegyvert ezzel készítünk, így a harcértékeik konzisztensek lesznek
+- de `1` db egyedi fegyvert készíthetsz is magadnak a Karakteralkotóban
+- minden spécinek
+  - A.) legyen fonákja is
+  - B.) esetleg egy spéci pontot növeljen és minden ilyen pont csökkent valamit
+
+### Különleges fegyver
+
+- megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
+- Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 <br />
 
