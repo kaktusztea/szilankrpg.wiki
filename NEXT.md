@@ -3,13 +3,26 @@
 <br />
 
 ---
-## Ép reform
-
+## `ÉP` reform
 
 ```
 ÉP alap: 28
  + Edzettség x 4
 ```
+
+Végigvezetni a doksin.
+
+- [Példaharcok adaptálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md)
+- [Fáradtság Pont regenerálódása](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_10_01_ep_fp.md#f%C3%A1radts%C3%A1g-pont-fp)
+- [Sebesülés](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_03_sebesules.md)
+- [Példa Sebesülésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_05_pelda_sebesulesre.md)
+- [Többszörös találat](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_04_talalat.md):
+  - most `+5  →  +2 SP`
+  - legyen: `+5  →  +3 SP`
+- [Sebzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_07_sebzes.md)
+- [Alakzat ÉP](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md#alakzat-%C3%A9p)
+- [Csonkolás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#csonkol%C3%A1s)
+- [Elpusztíthatatlan fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/elpusztithatatlan.md)
 
 <br />
 
