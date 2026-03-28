@@ -54,6 +54,11 @@ Ne random legyenek a fegyverek értékei, hanem generáljuk őket, mint a vérte
   - A.) legyen fonákja is
   - B.) esetleg egy spéci pontot növeljen és minden ilyen pont csökkent valamit
 
+### Lándzsa
+
+- van kéthegyű
+- macera vinni
+
 ### Különleges fegyver
 
 - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek

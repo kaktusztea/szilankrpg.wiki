@@ -28,14 +28,6 @@ Végigvezetni a doksin.
 <br />
 
 ---
-## Lándzsa
-
-- van kéthegyű
-- macera vinni
-
-<br />
-
----
 ## Harci láz
 
 - legyen sima képzettség
