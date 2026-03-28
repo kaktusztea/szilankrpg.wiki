@@ -11,6 +11,8 @@
 
 Végigvezetni a doksin.
 
+- [ÉP / FP](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_10_01_ep_fp.md)
+- [Életerő Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_01_eletero_pont.md)
 - [Példaharcok adaptálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md)
 - [Fáradtság Pont regenerálódása](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_10_01_ep_fp.md#f%C3%A1radts%C3%A1g-pont-fp)
 - [Sebesülés](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_03_sebesules.md)
