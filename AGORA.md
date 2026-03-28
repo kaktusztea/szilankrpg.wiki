@@ -333,7 +333,14 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 - Ezeknek Mf követelménye legyen - fegyver specifikusak
 - Daráló fortély is ide jön, mert Mf a követelménye, nem Harcomodor
 
-🟢Bálint: Na és például a [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md)? Annak a fokainak **Akrobatika** képzettség szint követelményei vannak.
+🟢Bálint: Alternatív modell: szűnjenek meg a Harcmodor követelmények
+
+- `Max (HM/3)` fok vehető fel Harci fortélyokból
+- `2.fokú` fortélyok: `6.Tsz` elérésekor legkorábban
+- `3.fokú` fortélyok: `9.Tsz` elérésekor legkorábban
+- Probléma(?): Manőver Alap is `HM` függő
+
+Na és például a [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md)? Annak a fokainak **Akrobatika** képzettség szint követelményei vannak.
 
 <br />
 
