@@ -337,15 +337,15 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 
 #### Primer fortélyok - nem Harcmodor képzettséggel
 
-- [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) - **Akrobatika** képzettség
-- Lovas harc:  Lovaglás képzettség
-- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md) - Léglovaglás képzettség
 - Elpusztíthatatlan: Fájdalomtűrés képzettség
+- [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) - **Akrobatika** képzettség
 - Harci anatómia: Harcmodor + Összpontosítás képzettség
 - Harcos elme: Összpontosítás képzettség
 - Kínokozás: Harci anatómia fortély - 1. fok
 - Kitartott célzás: Távolsági harcmodor + Összpontosítás képzettség
 - Kitérés lövés elől: Összpontosítás képzettség
+- Lovas harc:  Lovaglás képzettség
+- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md) - Léglovaglás képzettség
 - Testőr: Összpontosítás képzettség
 - Vakharc: Összpontosítás képzettség
 - Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány: Befolyásolás képzettség
