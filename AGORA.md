@@ -322,8 +322,6 @@ Melyiket?
 
 Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni magasabb szinteken. Mi legyen?
 
-Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
-
 🔵Agóra után (Márk, Bálint):
 - Harci fortélyoknak CSAK Harcmodor követelmény-szintjei legyenek.
 - ⭕Na de melyik...? Ha bármelyik megvan, már felveheti? És utána bármelyikkel használhatja? És ha nem, akkor nyilván kell(ene) tartani, hogy melyikkel tudja használni és melyikkel nem.
@@ -333,14 +331,9 @@ Pl: [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/for
 - Ezeknek Mf követelménye legyen - fegyver specifikusak
 - Daráló fortély is ide jön, mert Mf a követelménye, nem Harcomodor
 
-🟢Bálint: Alternatív modell: szűnjenek meg a Harcmodor követelmények
-
-- `Max (HM/3)` fok vehető fel Harci fortélyokból
-- `2.fokú` fortélyok: `6.Tsz` elérésekor legkorábban
-- `3.fokú` fortélyok: `9.Tsz` elérésekor legkorábban
-- Probléma(?): Manőver Alap is `HM` függő
-
-Na és például a [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md)? Annak a fokainak **Akrobatika** képzettség szint követelményei vannak.
+Egyedi fortélyok nem-harcmodor képzettség-követelményei?
+- [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) - **Akrobatika** képzettség
+- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
 
 <br />
 
