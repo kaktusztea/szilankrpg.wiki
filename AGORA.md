@@ -329,26 +329,27 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 🟡Márk:
 - Legyenek Mesterfegyver fortélyok - a harci fortély alkategóriájaként
 - Ezeknek Mf követelménye legyen - fegyver specifikusak
-- Daráló fortély is ide jön, mert Mf a követelménye, nem Harcomodor
 
-Egyedi fortélyok nem-harcmodor képzettség-követelményei?
+#### Mf kapcsolódó fortélyok
+- Daráló
+- Daráló (Mf 2. fok)
+- Lövés hátasról: Lovaglás + Mf + Lovas harc fortélyok
+
+#### Primer fortélyok - nem Harcmodor képzettséggel
 - [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) - **Akrobatika** képzettség
-- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
+- Lovas harc:  Lovaglás képzettség
+- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md) - Léglovaglás képzettség
 - Elpusztíthatatlan: Fájdalomtűrés képzettség
 - Harci anatómia: Harcmodor + Összpontosítás képzettség
 - Harcos elme: Összpontosítás képzettség
+- Kínokozás: Harci anatómia fortély - 1. fok
+- Kitartott célzás: Távolsági harcmodor + Összpontosítás képzettség
 - Kitérés lövés elől: Összpontosítás képzettség
-- Léglovas harc: Léglovaglás képzettség
-- Lovas harc:  Lovaglás / Léglovaglás képzettség
 - Testőr: Összpontosítás képzettség
 - Vakharc: Összpontosítás képzettség
 - Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány: Befolyásolás képzettség
 - Vezető: Fejvadász strategis: Lopakodás/rejtőzés + Fejvadász Tradíció⭕
 - Vezető: Testőrparancsnok: Észlelés + Befolyásolás képzettség
-- Kitartott célzás: Távolsági harcmodor + Összpontosítás képzettség
-- Kínokozás: Harci anatómia fortély - 1. fok
-- Daráló: Mesterfegyver fortély - 2. fok
-- Lövés hátasról: Lovaglás + Mesterfegyver + Lovas harc fortélyok
 
 <br />
 
