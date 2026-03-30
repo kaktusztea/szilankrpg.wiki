@@ -334,6 +334,21 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 Egyedi fortélyok nem-harcmodor képzettség-követelményei?
 - [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) - **Akrobatika** képzettség
 - [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md)
+- Elpusztíthatatlan: Fájdalomtűrés képzettség
+- Harci anatómia: Harcmodor + Összpontosítás képzettség
+- Harcos elme: Összpontosítás képzettség
+- Kitérés lövés elől: Összpontosítás képzettség
+- Léglovas harc: Léglovaglás képzettség
+- Lovas harc:  Lovaglás / Léglovaglás képzettség
+- Testőr: Összpontosítás képzettség
+- Vakharc: Összpontosítás képzettség
+- Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány: Befolyásolás képzettség
+- Vezető: Fejvadász strategis: Lopakodás/rejtőzés + Fejvadász Tradíció⭕
+- Vezető: Testőrparancsnok: Észlelés + Befolyásolás képzettség
+- Kitartott célzás: Távolsági harcmodor + Összpontosítás képzettség
+- Kínokozás: Harci anatómia fortély - 1. fok
+- Daráló: Mesterfegyver fortély - 2. fok
+- Lövés hátasról: Lovaglás + Mesterfegyver + Lovas harc fortélyok
 
 <br />
 
