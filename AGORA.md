@@ -331,11 +331,12 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 - Ezeknek Mf követelménye legyen - fegyver specifikusak
 
 #### Mf kapcsolódó fortélyok
-- Daráló
+
 - Daráló (Mf 2. fok)
 - Lövés hátasról: Lovaglás + Mf + Lovas harc fortélyok
 
 #### Primer fortélyok - nem Harcmodor képzettséggel
+
 - [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) - **Akrobatika** képzettség
 - Lovas harc:  Lovaglás képzettség
 - [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md) - Léglovaglás képzettség
