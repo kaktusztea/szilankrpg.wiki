@@ -37,7 +37,7 @@ Ne random legyenek a fegyverek értékei, hanem generáljuk őket, mint a vérte
 - [fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
 - sebzés típusa (Sz, V, Z)
 - SP
-- átütés értéke
+- átütés értéke - ez összevonható más fegyver sebzés extrákkal?
 - íves (igen/nem)
 - kampós (igen/nem)
 - fanyél (igen/nem) - könnyű, de törhető
