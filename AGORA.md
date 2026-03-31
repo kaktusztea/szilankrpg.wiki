@@ -173,15 +173,14 @@ Vágó:  +1 SP vért nélkül és bőrvért alatt
 Vágó+Íves: +2 SP vért nélküli ellen
 ```
 
-| Vért kategória     | **Fizikai SFÉ** | **Energia SFÉ** | Típus (Bónuszokhoz)     |
-| ------------------ | :-------------: | :-------------: | ----------------------- |
-| **Posztó / Bunda** |      **2**      |        4        | Lánc alatti, Bőr alatti |
-| **Fegyverkabát**   |      **3**      |        5        | Lánc alatti, Bőr alatti |
-| **Bőrpáncél**      |      **7**      |       10        | Lánc alatti             |
-| **Brigantin**      |     **11**      |       14        | Lánc alatti             |
-| **Lánc / Sodrony** |     **10**      |        8        | **Fém** és **Lánc**     |
-| **Pikkelyvért**    |     **12**      |       11        | **Fém**                 |
-| **Lemezpáncél**    |     **15**      |        8        | **Fém**                 |
+| Vért kategória | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
+| -------------- | :---------: | :---------: | ----------------------- |
+| Posztó / Bunda |      4      |      4      | Lánc alatti, Bőr alatti |
+| Fegyverkabát   |      6      |      8      | Lánc alatti, Bőr alatti |
+| Bőrpáncél      |      8      |     14      | Lánc alatti             |
+| Lánc / Sodrony |     10      |     10      | Fém és Lánc             |
+| Pikkelyvért    |     15      |     10      | Fém                     |
+| Lemezpáncél    |     20      |      8      | Fém                     |
 
 ### Energia sebzés SFÉ külön
 
