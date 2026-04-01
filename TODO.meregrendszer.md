@@ -116,7 +116,7 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 <br />
 
 ---
-### [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradsag_pont.md) mint hatás
+### [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradtsag_pont.md) mint hatás
 
 Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 
