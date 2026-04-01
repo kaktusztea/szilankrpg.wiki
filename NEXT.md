@@ -7,19 +7,21 @@
 ### 1. Számítási hiba az FP példában (061_02_faradsag_pont.md)
 
 A Cravignon-példában aritmetikai hiba van:
-k20 dobás: 19
-19-5+2 = 14 SP   ← HIBÁS! 19-5+2 = 16
+- `k20` dobás: 19
+- `19-5+2 = 14 SP`   ← HIBÁS! `19-5+2 = 16`
 
-A helyes eredmény 16 SP, nem 14.
+A helyes eredmény `16 SP`, nem `14`.
 
-Ezen felül az SP→FP átváltás is zavaros:
-- "14 SP → 5 'ÉP' (azaz 4 FP és 1 ÉP)" — de a „Minden 5. FP okoz 1 ÉP" szabály szerint 14 FP → 12 FP + 2 ÉP = 14 rubrika, nem 5.
-- "9 SP → 3 FP" — ez sem egyezik semmilyen dokumentált szabállyal (9/3=3 lenne, de ilyen osztó nincs leírva).
+Ezen felül az `SP→FP` átváltás is zavaros:
+- `14 SP → 5 ÉP` (azaz 4 FP és 1 ÉP)" - de a „Minden 5. FP okoz 1 ÉP" szabály szerint 14 FP → 12 FP + 2 ÉP = 14 rubrika, nem 5.
+- `9 SP → 3 FP` — ez sem egyezik semmilyen dokumentált szabállyal (9/3=3 lenne, de ilyen osztó nincs leírva).
 
 Úgy tűnik, a példa egy nem dokumentált SP→FP konverziós szabályt használ (kb. SP/3 = FP rubrika), ami sehol sincs lefektetve a rendszerben.
 
-A „Még 2 rubrika és S4-be kerül" is hibás: Cravignon 14 ÉP-je S1:4, S2:4, S3:3, S4:3 eloszlású. 8 rubrika után S3 üres, tehát 3
-rubrika kell S4-ig, nem 2.
+
+A „Még 2 rubrika és S4-be kerül" is hibás: Cravignon 14 ÉP-je S1:4, S2:4, S3:3, S4:3 eloszlású.
+
+8 rubrika után S3 üres, tehát 3 rubrika kell S4-ig, nem 2.
 
 
 <br />
