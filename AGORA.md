@@ -45,10 +45,12 @@ Ne random legyenek a fegyverek értékei, hanem generáljuk őket, mint a vérte
    - eltolja a TÉ/VÉ-t valamennyire
 - pontos
    - Pontra támadás manőverre: +2
+   - Csak Szúró lehet
+   - Negatívum: ⭕
    - Ár: +20x
 - pengeformájú
   - Szúró/Vágó tulajdonságot kap
-  -  `+1 TÉ/VÉ/SP`
+  -  `+1 TÉ/VÉ/SP` ⭕ SP lehet h független lesz
 - másfélkezes
   - SP:-2 ha 1 kézzel forgatva
 - kétkezes
