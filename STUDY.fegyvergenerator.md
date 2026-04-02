@@ -3,7 +3,7 @@
 ### Fegyverparaméterek
 
 ```
-- fegyverhossz kategória: `1-7`
+- fegyverhossz kategória: 1-7
 - lándzsahegy átlagos
   - SP: +3
 - lándzsahegy széles
@@ -30,7 +30,7 @@
 - átütés (szám)
   - ⭕ez összevonható más fegyver sebzés extrákkal?
 - íves (i/n)
-  - `SP:+2` páncéltalan ellen
+  - SP:+2 páncéltalan ellen
 - kampós (i/n)
 - szálfegyver fanyél (i/n)
   - könnyű, de törhető
@@ -48,7 +48,7 @@
   - nagy pajzs
 ```
 
-
+---
 ###  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
 
 .
