@@ -33,14 +33,16 @@
 - íves (i/n)
   - SP:+2 páncéltalan ellen
 - kampós (i/n)
-- szálfegyver fanyél (i/n)
-  - könnyű, de törhető
-- szálfegyver vasaltszárú (i/n)
-  - kicsi harcértéket csökkent
-- szálfegyver tömörszárú (i/n)
-  - harcértéket csökkent
+- szálfegyver nyél (set)
+  - 0
+  - fanyelű
+    - könnyű, de törhető
+  - vasaltszárú
+    - kicsi harcértéket csökkent
+  - tömörszárú
+    - harcértéket csökkent
 - övön hordható (i/n)
-- plusz fejdarab
+- plusz fejdarab (szám)
   - (-2 TÉ / plusz fej)
 - manőver bónuszok (lista)
 - utazásnál akadályoztat ( [1,2] )
