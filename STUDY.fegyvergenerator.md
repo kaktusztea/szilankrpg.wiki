@@ -67,13 +67,15 @@
 
 Problema: hogy határozzuk meg a fegyverelőnyt?
 
-#### 0.kategória:  TÉ/VÉ: 0
+```
+0.kategória: TÉ/VÉ: 0
 
 - Alapfegyver: Kő, kemény tompa tárgy
   - SP: +0
 - Kés
   - pengés
-  - `TÉ: 1, VÉ: 1, SP: +1`
+  - TÉ: 1, VÉ: 1, SP: +1
+```
 
 #### 1.kategória: TÉ/VÉ=1
 
