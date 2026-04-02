@@ -2,6 +2,38 @@
 
 <br />
 
+## Kiemelt fortélyok közé
+
+Apró méret (1,2 fok)
+
+<br />
+
+---
+## Új fortély: Természetes páncél
+
+- a lény bőre SFÉ-t ad
+- 3 fok
+- pl. gyíklény (legdurvább), sáskaharcos
+
+<br />
+
+---
+## Ne legyen Páncéldobás
+
+- Torzó kell az SFÉ-hez
+- Pontra támadás manőver
+  - ezzel lehet fedetlen területet találni
+  - hangolni a manővert, ha kell (bár lehet h már jó is)
+
+<br />
+
+---
+## Harcmodor követelmény
+
+Fegyveres harcmodorok közül bármelyik X.szintű.
+
+<br />
+
 ---
 ## [069_03_MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md)
 

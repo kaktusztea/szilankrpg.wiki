@@ -1,6 +1,6 @@
 # Fegyvergenerátor
 
-### Fegyverparaméterek
+## Fegyverparaméterek
 
 ```
 - fegyverhossz kategória: 1-7
@@ -54,7 +54,7 @@
 <br />
 
 ---
-### Mechanika
+## Mechanika
 
 - minden fegyvert ezzel készítünk, így a harcértékeik konzisztensek lesznek
 - de `1` db egyedi fegyvert készíthetsz is magadnak a Karakteralkotóban
@@ -159,7 +159,7 @@ X. Spéci kategória
 <br />
 
 ---
-###  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
+##  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
 
 ```
 -5
@@ -206,6 +206,7 @@ X. Spéci kategória
 
 ---
 ## Ár
+
 A lándzsa a default fegyver, mindig is az volt.
 
 A kard ehhez képes drága.
@@ -218,26 +219,23 @@ A kard ehhez képes drága.
 ### Slan kard
 
 ```
-- Fegyverhossz: 4
-- acél
+- fegyverhossz: 5
 - íves
 - pengés
-- Idea: 2,3,4
+- fém-idea: acél
+- idea: 2,3,4
   - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
   - slan,mesteri     : Idea:3  - mesterré váláskor
   - slan,nagymesteri : Idea:4  - kalandért meg lehet kapni, hatalmas hőstett
   - slan,legendás    : Idea:5  - Hattori Hanzo. Narratív követelmény.
 ```
 
-<br />
-
------
 ### Mara-Sequor
 
 ```
-- Fegyverhossz: 5.kategória
-- Idea: 3,4
+- fegyverhossz: 5
+- idea: 3,4
 - pengés
 - íves
-- Fém-idea: X? (feketeacél)
+- fém-idea: X? (feketeacél)
 ```

@@ -8,6 +8,12 @@ Hogyan modellezzük a fajok egyedi képességeit, egyedi jellemzőit?
 <br />
 
 ---
+## Függőségek, TODO
+
+[KF: Különleges fegyver szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_05_kulonleges_fegyver_szabaly.md) hivatkozik faj Tradíciókra.
+
+
+---
 # ⚜️`MODELL-A`: Faj Hátterek, mint keret, benne Faj-misztérium ás Faj-arkánum képzettségekkel
 
 ## Faj template: Faj Hátterek
@@ -174,8 +180,74 @@ Pozitív érzelmekkel nem foglalkoznak.
 
 - Kín-elementálok idézése
 
+<br />
+
+
 
 ---
-## Függőségek, TODO
 
-[KF: Különleges fegyver szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_05_kulonleges_fegyver_szabaly.md) hivatkozik faj Tradíciókra.
+# Fajok, lények ÉP kategóriái, tartományok
+
+(Lények méretét is frissíteni)
+
+Ember: 30-50 ÉP tartomány
+
+
+### "Nagy méretű lény" fortély
+
+
+```
+1.fok: +20 ÉP, Edzettség: x6
+2.fok: +40 ÉP, Edzettség: x8
+  - 3.fok: +60 ÉP, Edzettség: x10
+```
+
+### Lények ÉP kategóriái
+
+```
+1: Bögöly: 1 ÉP
+```
+
+```
+2: Erdőpille
+  - Fogyatékos csomag: -20 ÉP  (Kis méretű)
+  - Cserébe
+     - kap KP javadalmazást: ⭕+18 KP
+     - valami gizda érzék-fortélyt felvehet KP-ból
+```
+
+
+```
+Standard ÉP range
+
+Goblin, Gnóm
+Ember, Törpe, Ork
+```
+
+```
+Ogár, Vywern, Óriás I (max 4m)
+  - "Nagy méretű lény" fortély: 1.fok kötelező
+```
+
+```
+Óriás II (5-7m)
+  - "Nagy méretű lény" fortély: 2.fok kötelező
+```
+
+```
+Óriás III (8+m)
+  - "Nagy méretű lény" fortély: 3.fok kötelező
+  - 100 ÉP, maximum: 28+60 + 5x10 = 138
+  - Sacron óriás: 10m
+```
+
+```
+Titánok
+- Sárkány
+- ???
+```
+
+
+Hupikék törpikék: kidolgozandó teszt jelleggel
+
+TODO: Fajgenerátor
