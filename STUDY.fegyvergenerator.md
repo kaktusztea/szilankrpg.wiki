@@ -1,6 +1,6 @@
 # Fegyvergenerátor
 
-### Paraméterek
+### Fegyverparaméterek
 
 ```
 - fegyverhossz kategória: `1-7`
