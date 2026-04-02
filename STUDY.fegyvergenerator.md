@@ -20,7 +20,8 @@
    - Ár: +20x
 - pengés
   - Szúró/Vágó tulajdonságot kap
-  -  +1 TÉ/VÉ ⭕ SP független lesz
+  - +1 TÉ/VÉ
+  - ⭕ SP:??
 - másfélkezes
   - SP:-2 ha 1 kézzel van forgatva
 - kétkezes
