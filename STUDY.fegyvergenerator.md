@@ -107,7 +107,7 @@
 ```
 
 ```
-4.kategória: TÉ/VÉ=5
+5.kategória: TÉ/VÉ=5
 
 Ez a "másfélkezes" kategória
 - Másfélkezes kard
@@ -117,14 +117,14 @@ Ez a "másfélkezes" kategória
 ```
 
 ```
-5.kategória: TÉ/VÉ=7
+7.kategória: TÉ/VÉ=7
 
 Ez a "kétkezes" kategória
 - Kétkezes kard
 ```
 
 ```
-6.kategória: TÉ/VÉ=9
+9.kategória: TÉ/VÉ=9
 
 Jellemzően "kétkezes" fegyverek
 - Lándzsa, egykezes
@@ -137,7 +137,7 @@ Kivétel szabály 6.kategóriára: ha pengés IS
 ```
 
 ```
-7.kategória: TÉ/VÉ=12
+12.kategória: TÉ/VÉ=12
 
 Jellemzően "kétkezes" fegyverek
 - Lándzsa, kétkezes
