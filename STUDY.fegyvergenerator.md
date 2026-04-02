@@ -125,13 +125,13 @@ Ez a "kétkezes" kategória
 6.kategória: TÉ/VÉ=9
 
 Jellemzően "kétkezes" fegyverek
+- Lándzsa, egykezes
+   - kétkezes SP bünti jár rá
+   - Sebesség: alacsonyabb?
 
 Kivétel szabály 6.kategóriára: ha pengés IS
 - párbajra alkalmatlan (VÉ:0)
 - csatafegyver, példa: Csatakard (zweihandler)
-- Lándzsa, egykezes
-   - kétkezes SP bünti jár rá
-   - Sebesség: alacsonyabb?
 ```
 
 ```
@@ -161,7 +161,7 @@ X. Spéci kategória
 -3
   TÉ,CÉ,VÉ:-1; SP:-3; Ár:1/7 x
 -2
-  TÉ,CÉ,VÉ:-0; SP:-2; Ár:1/4 x
+  TÉ,CÉ,VÉ:-1; SP:-2; Ár:1/4 x
 -1
   TÉ,CÉ,VÉ:-0; SP:-1; Ár:1/2 x
  0
