@@ -179,10 +179,9 @@ X. Spéci kategória
 ```
 
 -----
-## Fém-Idea (szuper fémek)
+## Fém-Idea
 
-TODO: ezek bónuszait meghatározni (Agóra)
-
+⭕ TODO: ezek bónuszait meghatározni (Agóra)
 
 ```
  0: Acél
