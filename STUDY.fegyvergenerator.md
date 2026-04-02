@@ -196,6 +196,7 @@ X. Spéci kategória
 ---
 ## Ár
 A lándzsa a default fegyver, mindig is az volt.
+
 A kard ehhez képes drága.
 
 ---
@@ -203,21 +204,25 @@ A kard ehhez képes drága.
 
 ### Slan kard
 
-- Fegyverhossz: 4.kategória
+```
+- Fegyverhossz: 4
 - acél
 - íves
-- pengeformájú
+- pengés
 - Idea: 2,3,4
   - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
   - slan,mesteri     : Idea:3  - mesterré váláskor
   - slan,nagymesteri : Idea:4  - kalandért meg lehet kapni, hatalmas hőstett
   - slan,legendás    : Idea:5  - Hattori Hanzo. Narratív követelmény.
+```
 
 -----
 ### Mara-Sequor
+
+```
 - Fegyverhossz: 5.kategória
 - Idea: 3,4
+- pengés
 - íves
 - Fém-idea: X? (feketeacél)
-
-
+```
