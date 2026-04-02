@@ -31,7 +31,7 @@
 
 Ne random legyenek a fegyverek értékei, hanem generáljuk őket, mint a vérteket. Karakteralkotóban külön fül.
 
-[STUDY.fegyvergenerator](STUDY.fegyvergenerator.md)
+[STUDY: fegyvergenerátor](STUDY.fegyvergenerator)
 
 ### Lándzsa
 
