@@ -51,6 +51,8 @@
   - nagy pajzs
 ```
 
+<br />
+
 ---
 ### Mechanika
 
@@ -63,6 +65,8 @@
   - bot
   - Zúzó fegyver
   - TÉ=VÉ
+
+<br />
 
 ---
 ## Fegyverhossz kategóriák
@@ -152,6 +156,8 @@ X. Spéci kategória
 - Ostromfegyverek (pika, stb)
 ```
 
+<br />
+
 ---
 ###  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
 
@@ -180,6 +186,8 @@ X. Spéci kategória
   TÉ,CÉ,VÉ:+3, SP:+5; Ár:13x
 ```
 
+<br />
+
 -----
 ## Fém-Idea
 
@@ -194,12 +202,15 @@ X. Spéci kategória
 +5: Élő ereklye, 1-2. kori ősfém, álomfém
 ```
 
+<br />
 
 ---
 ## Ár
 A lándzsa a default fegyver, mindig is az volt.
 
 A kard ehhez képes drága.
+
+<br />
 
 ---
 ## Konkrét fegyverek
@@ -217,6 +228,8 @@ A kard ehhez képes drága.
   - slan,nagymesteri : Idea:4  - kalandért meg lehet kapni, hatalmas hőstett
   - slan,legendás    : Idea:5  - Hattori Hanzo. Narratív követelmény.
 ```
+
+<br />
 
 -----
 ### Mara-Sequor
