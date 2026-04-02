@@ -65,7 +65,7 @@
 ---
 ## Fegyverhossz kategóriák
 
-Problema: hogy határozzuk meg a fegyverelőnyt?
+⭕ Probléma: hogy határozzuk meg a fegyverelőnyt?
 
 ```
 0.kategória: TÉ/VÉ: 0
@@ -77,68 +77,78 @@ Problema: hogy határozzuk meg a fegyverelőnyt?
   - TÉ: 1, VÉ: 1, SP: +1
 ```
 
-#### 1.kategória: TÉ/VÉ=1
+```
+1.kategória: TÉ/VÉ=1
 
-  - Tőr
-   - pengés
-   - `TÉ: 2, VÉ: 2, SP: +2`
-  - Furkósbot
-   - `TÉ: 1, VÉ: 1`
+- Tőr
+  - pengés
+  - TÉ: 2, VÉ: 2, SP: +2
+- Furkósbot
+  - TÉ: 1, VÉ: 1
+```
 
-#### 2.kategória: TÉ/VÉ=2
+```
+2.kategória: TÉ/VÉ=2
 
 - Egykezes Romboló fegyverek (buzogány, csatabárd, csatacsákány)
 - Rövid kard
+```
 
+```
+3.kategória: TÉ/VÉ=3
 
-#### 3.kategória: TÉ/VÉ=3
-
-- Egykezes kard (Hosszú kard)  == 1m
-   - pengés
-   - SP: 4
+- Egykezes kard (1m)
+  - pengés
+  - SP: 4
 - Fokos
 - Bot, közepes
+```
 
-
-#### 4.kategória: TÉ/VÉ=5
+```
+4.kategória: TÉ/VÉ=5
 
 Ez a "másfélkezes" kategória
 - Másfélkezes kard
    - pengés
    - másfélkezes
-   - `TÉ/VÉ=6, SP=X-2`
+   - TÉ/VÉ=6, SP=X-2
+```
 
-
-#### 5.kategória: TÉ/VÉ=7
+```
+5.kategória: TÉ/VÉ=7
 
 Ez a "kétkezes" kategória
 - Kétkezes kard
+```
 
+```
+6.kategória: TÉ/VÉ=9
 
-#### 6.kategória: TÉ/VÉ=9
+Jellemzően "kétkezes" fegyverek
 
-  Jellemzően "kétkezes" fegyverek
-
-  Kivétel szabály 6.kategóriára: ha pengés IS van
- - párbajra alkalmatlan (`VÉ:0`)
- - csatafegyver, példa: Csatakard (zweihandler)
+Kivétel szabály 6.kategóriára: ha pengés IS
+- párbajra alkalmatlan (VÉ:0)
+- csatafegyver, példa: Csatakard (zweihandler)
 - Lándzsa, egykezes
    - kétkezes SP bünti jár rá
    - Sebesség: alacsonyabb?
+```
 
+```
+7.kategória: TÉ/VÉ=12
 
-#### 7.kategória: TÉ/VÉ=12
-
-  Jellemzően "kétkezes" fegyverek
+Jellemzően "kétkezes" fegyverek
 - Lándzsa, kétkezes
 - Alabárd
 - Hosszú bot
+```
 
-
-#### X. Spéci kategória
-- Puszta kéz: `TÉ/VÉ: -3`
+```
+X. Spéci kategória
+- Puszta kéz: TÉ/VÉ: -3
 - Kopja
 - Ostromfegyverek (pika, stb)
+```
 
 ---
 ###  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
