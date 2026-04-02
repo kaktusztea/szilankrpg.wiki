@@ -50,11 +50,6 @@
 ```
 
 ---
-###  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
-
-.
-
-
 ### Mechanika
 
 - minden fegyvert ezzel készítünk, így a harcértékeik konzisztensek lesznek
@@ -143,12 +138,8 @@ Ez a "kétkezes" kategória
 - Kopja
 - Ostromfegyverek (pika, stb)
 
-
 ---
-## Fegyver minőség - Ideák
-
-068_01_14_fegyverek_minosege_ideaja.md
-
+###  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
 
 ```
 -5
