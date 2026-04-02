@@ -31,58 +31,7 @@
 
 Ne random legyenek a fegyverek értékei, hanem generáljuk őket, mint a vérteket. Karakteralkotóban külön fül.
 
-### Paraméterek
-
-- fegyverhossz kategória: `1-7`
-- lándzsahegy átlag
-  - SP: +3
-- lándzsahegy széles
-  - SP: +4
-- lándzsahegy keskeny
-  - SP: +2
-  - Átütés: 4
-- buzogányfej
-   - eltolja a TÉ/VÉ-t valamennyire
-- pontos
-   - Pontra támadás manőverre: +2
-   - Csak Szúró lehet
-   - Negatívum: ⭕
-   - Ár: +20x
-- pengeformájú
-  - Szúró/Vágó tulajdonságot kap
-  -  `+1 TÉ/VÉ/SP` ⭕ SP lehet h független lesz
-- másfélkezes
-  - SP:-2 ha 1 kézzel forgatva
-- kétkezes
-  - SP:-4 ha 1 kézzel forgatva
-- sebzés típusa (Sz, V, Z)
-- SP
-- átütés értéke - ez összevonható más fegyver sebzés extrákkal?
-- íves
-  - `SP:+2` páncéltalan ellen
-- kampós (igen/nem)
-- szálfegyver nyél
-  - fanyél (igen/nem) - könnyű, de törhető
-  - vasalás a faszáron (igen/nem) - kicsi harcértéket csökkent
-  - tömör: harcértéket csökkent
-- övön hordható (igen/nem)
-- többféle fej tehető rá: `-2 TÉ / plusz fej`
-- melyik manőverhez ad pluszt
-- utazásnál akadályoztat `[1,2]`
-  - ostromfegyverek (pika, stb)
-  - teljes vért
-  - nagy pajzs
-
-
- [fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
-
-### Mechanika
-
-- minden fegyvert ezzel készítünk, így a harcértékeik konzisztensek lesznek
-- de `1` db egyedi fegyvert készíthetsz is magadnak a Karakteralkotóban
-- minden spécinek
-  - A.) legyen fonákja is
-  - B.) esetleg egy spéci pontot növeljen és minden ilyen pont csökkent valamit
+[STUDY.fegyvergenerator](STUDY.fegyvergenerator.md)
 
 ### Lándzsa
 
