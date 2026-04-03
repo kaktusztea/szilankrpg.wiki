@@ -191,20 +191,24 @@ Pozitív érzelmekkel nem foglalkoznak.
 - [Lények méretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md) is frissíteni
 - Hupikék törpikék: kidolgozandó teszt jelleggel, hogy lássuk, bármilyen faj legenerálható
 
-### Új: "Apró méret" kiemelt fortély
+<br />
+
+### Új: 🟣 "Apró méret" kiemelt fortély
 
 ```
 +18 KP visszatérítés
 -20 ÉP (kis méret miatt)
 ```
 
-### Új: "Nagy méretű lény" fortély
+### Új: 🟣 "Nagy méretű lény" fortély
 
 ```
 1.fok: +20 ÉP, Edzettség: x6
 2.fok: +40 ÉP, Edzettség: x8
 3.fok: +60 ÉP, Edzettség: x10
 ```
+
+<br />
 
 ### "Lény ÉP-kategória"
 
