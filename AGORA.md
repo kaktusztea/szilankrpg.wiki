@@ -5,6 +5,27 @@
 <br />
 
 ---
+## 🟡Márk: [Fegyvergenerátor](STUDY.fegyvergenerator)
+
+Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a vértek.
+
+NEXT ⭕
+- SP képlet kitalálása
+- Rúnázás
+- Karakteralkotóban külön fülre tegyünk is egyet.
+
+<br />
+
+---
+## 🟡Márk: [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok)
+
+Kidolgozni, majd integrálni a rendszerbe.
+
+Fajgenerátor!
+
+<br />
+
+---
 ## Slan
 
 - [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
@@ -23,25 +44,6 @@
 
 - [Mágiatradíció: Orgyilkos](STUDY.magiatradicio.orgyilkos)
 - [Varázslatok: Orgyilkos](STUDY.varazslatok.orgyilkos)
-
-<br />
-
----
-## 🟡Márk: Fegyvergenerátor
-
-Ne random legyenek a fegyverek értékei, hanem generáljuk őket, mint a vérteket. Karakteralkotóban külön fül.
-
-[STUDY: fegyvergenerátor](STUDY.fegyvergenerator)
-
-### Lándzsa
-
-- van kéthegyű
-- macera vinni
-
-### Különleges fegyver
-
-- megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
-- Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 <br />
 
@@ -79,6 +81,7 @@ TÉ dobás bónusz
 - Csak Alappenge és Pengeelőny helyzetet különböztetünk meg
 - Nem is kell támadást dobni❗❗
 - A `k20T` dobást nem is nézzük, semmi más bónusz nincs ❌
+- **Fárasztás fortély** követelmény: Harcmodor ⭕9.szint??
 
 ```
 Max 5 VÉ csökkentés 🟡Márk
@@ -93,8 +96,6 @@ Max 4 VÉ csökkentés 🟢Bálint
   +1: Fárasztás fortély
   +1: Pengeelőnyben
 ```
-
-Fárasztás fortély követelmény: Harcmodor ⭕9.szint??
 
 <br />
 
@@ -134,7 +135,7 @@ Fárasztás fortély követelmény: Harcmodor ⭕9.szint??
 <br />
 
 ---
-## 🟢Bálint: `1 db` vért SFÉ lenne @🟣Freevo
+## 🟢Bálint: `1 db` vért SFÉ @🟣Freevo
 
 🟡Márk: Tetszik, még nézzük át közösen.
 
@@ -209,13 +210,6 @@ Státusz: Fizikai (1)
 ```
 
 Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
-
-<br />
-
----
-## Fogalmak egységesítése
-
-"Pengeméret-különbség" és "Fegyverméret-különbség" fogalmak mind használva vannak. Egységesíteni. Melyik legyen? A "pengeméret" gizdább + a hosszra utal és gondolati mankót is ad, míg a "fegyverméret"-nél ez nem  egyértelmű.
 
 <br />
 
@@ -318,56 +312,19 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 #### Primer fortélyok - nem Harcmodor képzettséggel
 
 - Elpusztíthatatlan: Fájdalomtűrés képzettség
-- [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md) - **Akrobatika** képzettség
+- [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md): **Akrobatika** képzettség
 - Harci anatómia: Harcmodor + Összpontosítás képzettség
 - Harcos elme: Összpontosítás képzettség
 - Kínokozás: Harci anatómia fortély - 1. fok
 - Kitartott célzás: Távolsági harcmodor + Összpontosítás képzettség
 - Kitérés lövés elől: Összpontosítás képzettség
 - Lovas harc:  Lovaglás képzettség
-- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md) - Léglovaglás képzettség
+- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md): Léglovaglás képzettség
 - Testőr: Összpontosítás képzettség
 - Vakharc: Összpontosítás képzettség
 - Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány: Befolyásolás képzettség
 - Vezető: Fejvadász strategis: Lopakodás/rejtőzés + Fejvadász Tradíció⭕
 - Vezető: Testőrparancsnok: Észlelés + Befolyásolás képzettség
-
-<br />
-
----
-## Fegyver: Alabárd
-
-Átbeszélni. Fontos lenne, hogy ne ultimate fegyver legyen - akkor se, ha ez a valósághűség rovására megy.
-
-Most 2 fajta van:
-- Alabárd S+V
-- Alabárd Z  (ehelyett Z/S??)
-
-<br />
-
----
-## Lándzsa pajzzsal
-
-Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
-
-Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
-
-- Lándzsa két kézzel: legjobb harértékek
-- Sajnos van széleshegyű, meg keskeny hegyű, ez duplázná a lenti kombó számot...
-
-✅ Agóra:
-- Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
-- Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
-- Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
-
-<br />
-
----
-## Fegyver: Lándzsa
-
-Ne legyen olyan, hogy egyik vége keskenyhegyű, a másik vastaghegyű. Akkor se, ha ez amúgy lehetséges lenne. Ez sima túltápolás.
-
-Fémből készült lándzsa (hogy ne legyen könnyebb a fegyvertörés manőver ellene): nehezebb sokkal (szarabb harcértékek) és `+1` Felszerelés pontot foglaljon, mint a sima.
 
 <br />
 

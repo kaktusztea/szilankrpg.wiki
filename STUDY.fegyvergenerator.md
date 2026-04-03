@@ -1,54 +1,72 @@
 # Fegyvergenerátor
 
+## TODO
+
+
+<br />
+
 ## Fegyverparaméterek
 
 ```
 - fegyverhossz kategória: 1-7
-- lándzsahegy átlagos
-  - SP: +3
-- lándzsahegy széles
-  - SP: +4
-- lándzsahegy keskeny
-  - SP: +2
-  - Átütés: 4
+- lándzsahegy
+  - 0
+  - lándzsahegy átlagos
+    - SP: +3
+  - lándzsahegy széles
+    - SP: +4
+  - lándzsahegy keskeny
+    - SP: +2
+    - Átütés: 4
 - buzogányfej
-   - eltolja a TÉ/VÉ-t ⭕valamennyire
+  - 0
+  - 1: eltolja a TÉ/VÉ-t ⭕valamennyire
+- pengés
+  - 0
+  - 1
+    - Szúró/Vágó tulajdonságot kap
+    - +1 TÉ/VÉ
+    - ⭕ SP:??
+- forgatás
+  - egykezes
+  - másfélkezes: SP:-2 ha 1 kézzel van forgatva
+  - kétkezes:    SP:-4 ha 1 kézzel van forgatva
+- sebzés típusai (Sz, V, Z)
+- íves
+  - 0
+  - 1: SP:+2 páncéltalan ellen
+- kampós
+  - 0
+  - 1: ⭕
 - pontos
    - Pontra támadás manőverre: +2
    - Csak Szúró lehet
    - Negatívum: ⭕
    - Ár: +20x
-- pengés
-  - Szúró/Vágó tulajdonságot kap
-  - +1 TÉ/VÉ
-  - ⭕ SP:??
-- másfélkezes
-  - SP:-2 ha 1 kézzel van forgatva
-- kétkezes
-  - SP:-4 ha 1 kézzel van forgatva
-- sebzés típusai (Sz, V, Z)
-- SP
+- SP (szám)
 - átütés (szám)
   - ⭕ez összevonható más fegyver sebzés extrákkal?
-- íves (i/n)
-  - SP:+2 páncéltalan ellen
-- kampós (i/n)
 - szálfegyver nyél (set)
   - 0
-  - fanyelű
-    - könnyű, de törhető
-  - vasaltszárú
-    - kicsi harcértéket csökkent
-  - tömörszárú
-    - harcértéket csökkent
-- övön hordható (i/n)
+  - fanyelű: könnyű, de ⭕törhető
+  - vasaltszárú: ⭕kicsi harcértéket csökkent
+  - tömörszárú: ⭕harcértéket csökkent
+- övön hordható
+  - 0
+  - 1: ⭕
 - plusz fejdarab (szám)
-  - (-2 TÉ / plusz fej)
+  - 0
+  - 1: TÉ:-2
+  - 2: TÉ:-4
+  - 3: TÉ:-6
 - manőver bónuszok (lista)
-- utazásnál akadályoztat ( [1,2] )
-  - ostromfegyverek (pika, stb)
-  - teljes vért
-  - nagy pajzs
+- utazásnál akadályoztat
+  - 0: nem akadályoz
+  - 1: ⭕
+  - 2
+    - ostromfegyverek (pika, stb)
+    - teljes vért
+    - nagy pajzs
 ```
 
 <br />
@@ -71,7 +89,15 @@
 ---
 ## Fegyverhossz kategóriák
 
-⭕ Probléma: hogy határozzuk meg a fegyverelőnyt?
+### TODO
+
+- NEXT AGÓRA: ⭕SP képlet kitalálása⭕
+  - "pengés"
+  - ""
+- ⭕ Fogalmi átnevezés: "Pengeméret" helyett: Fegyverhossz: `X`
+- ⭕ Hogy határozzuk meg a fegyverelőnyt?
+  - MIN `2` kategória különbségnél
+  - Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
 
 ```
 0.kategória: TÉ/VÉ: 0
@@ -214,6 +240,13 @@ A kard ehhez képes drága.
 <br />
 
 ---
+## Különleges fegyver (KF)
+
+- megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
+- Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+
+
+---
 ## Konkrét fegyverek
 
 ### Slan kard
@@ -239,3 +272,38 @@ A kard ehhez képes drága.
 - íves
 - fém-idea: X? (feketeacél)
 ```
+
+## ⭕ Alabárd
+
+Átbeszélni. Fontos lenne, hogy ne ultimate fegyver legyen - akkor se, ha ez a valósághűség rovására megy.
+
+Most 2 fajta van:
+- Alabárd S+V
+- Alabárd Z  (ehelyett Z/S??)
+
+<br />
+
+---
+## ⭕ Lándzsa pajzzsal
+
+ Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
+
+Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
+
+- Lándzsa két kézzel: legjobb harértékek
+- Sajnos van széleshegyű, meg keskeny hegyű, ez duplázná a lenti kombó számot...
+
+✅ Agóra:
+- Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
+- Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
+- Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
+
+<br />
+
+---
+## ⭕ Lándzsa
+
+- van kéthegyű, de macera vinni
+- Fémből készült lándzsa (hogy ne legyen könnyebb a fegyvertörés manőver ellene):
+  - nehezebb sokkal (szarabb harcértékek)
+  - `+1` Felszerelés pontot foglaljon, mint a sima.

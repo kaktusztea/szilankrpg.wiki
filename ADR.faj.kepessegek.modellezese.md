@@ -182,72 +182,79 @@ Pozitív érzelmekkel nem foglalkoznak.
 
 <br />
 
-
-
 ---
-
 # Fajok, lények ÉP kategóriái, tartományok
 
-(Lények méretét is frissíteni)
+### ⭕TODO
 
-Ember: 30-50 ÉP tartomány
+- **Fajgenerátor** !
+- [Lények méretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md) is frissíteni
+- Hupikék törpikék: kidolgozandó teszt jelleggel, hogy lássuk, bármilyen faj legenerálható
 
+### Új: "Apró méret" kiemelt fortély
 
-### "Nagy méretű lény" fortély
+```
++18 KP visszatérítés
+-20 ÉP (kis méret miatt)
+```
 
+### Új: "Nagy méretű lény" fortély
 
 ```
 1.fok: +20 ÉP, Edzettség: x6
 2.fok: +40 ÉP, Edzettség: x8
-  - 3.fok: +60 ÉP, Edzettség: x10
+3.fok: +60 ÉP, Edzettség: x10
 ```
 
-### Lények ÉP kategóriái
+### "Lény ÉP-kategória"
 
 ```
-1: Bögöly: 1 ÉP
-```
-
-```
-2: Erdőpille
-  - Fogyatékos csomag: -20 ÉP  (Kis méretű)
-  - Cserébe
-     - kap KP javadalmazást: ⭕+18 KP
-     - valami gizda érzék-fortélyt felvehet KP-ból
-```
-
-
-```
-Standard ÉP range
-
-Goblin, Gnóm
-Ember, Törpe, Ork
+1: Bogárméret
+- Bögöly: 1 ÉP
 ```
 
 ```
+2: Apró
+- Erdőpille
+  - "Apró méret" kiemelt fortély
+  - valami gizda érzék-fortélyt felvehet KP-ból
+```
+
+```
+3: Standard ÉP tartomány
+
+- Goblin
+- Gnóm
+- Ember
+- Törpe
+- Ork
+```
+
+```
+4: Nagy I.
+
 Ogár, Vywern, Óriás I (max 4m)
-  - "Nagy méretű lény" fortély: 1.fok kötelező
+  - "Nagy méretű lény" fortély: a 1.fok kötelező
 ```
 
 ```
-Óriás II (5-7m)
-  - "Nagy méretű lény" fortély: 2.fok kötelező
+5: Nagy II.
+
+- Óriás II (5-7m)
+  - "Nagy méretű lény" fortély: a 2.fok kötelező
 ```
 
 ```
-Óriás III (8+m)
-  - "Nagy méretű lény" fortély: 3.fok kötelező
-  - 100 ÉP, maximum: 28+60 + 5x10 = 138
+6: Nagy III.
+
+- Óriás III (8+m)
+  - "Nagy méretű lény" fortély: a 3.fok kötelező
+  - Becslés: 100 ÉP, maximum: 28+60 + 5x10 = 138
   - Sacron óriás: 10m
 ```
 
 ```
-Titánok
+7: Titánok
 - Sárkány
 - ???
 ```
-
-
-Hupikék törpikék: kidolgozandó teszt jelleggel
-
-TODO: Fajgenerátor

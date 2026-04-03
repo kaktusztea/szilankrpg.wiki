@@ -147,6 +147,14 @@ A nagyobb `SFÉ` számít ezek közül, nem adódnak össze:
 - ha levédte a sebet, akkor `-1 SFÉ`
 - ha bement a seb, akkor `-2 SFÉ`
 
+### Törhetetlen a fegyver - mindegyik
+
+Chi-Harcban fegyvered törehetetlenné válik.
+
+### Harci iskolák kötöttségei
+
+- ⭕ pl. ha pajzsot használsz, akkor nem muxik a Chi-harc
+
 <br />
 
 ---

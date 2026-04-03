@@ -2,18 +2,14 @@
 
 <br />
 
-## Kiemelt fortélyok közé
-
-Apró méret (1,2 fok)
-
-<br />
-
 ---
 ## Új fortély: Természetes páncél
 
+```
 - a lény bőre SFÉ-t ad
-- 3 fok
+- 3 fokú
 - pl. gyíklény (legdurvább), sáskaharcos
+```
 
 <br />
 
@@ -38,6 +34,16 @@ Fegyveres harcmodorok közül bármelyik X.szintű.
 ## [069_03_MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md)
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
+
+<br />
+
+---
+## Új fortélyok 🕓
+
+🕓 Ha megvan a : [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok) anyag
+
+- Új: "Apró méret"
+- Új: "Nagy méretű lény"
 
 <br />
 
