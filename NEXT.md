@@ -24,9 +24,9 @@
 <br />
 
 ---
-## Harcmodor követelmény
+## Fortélyok Harcmodor követelménye
 
-Fegyveres harcmodorok közül bármelyik X.szintű.
+Fegyveres harcmodorok közül **bármelyik** X.szintű.
 
 <br />
 
