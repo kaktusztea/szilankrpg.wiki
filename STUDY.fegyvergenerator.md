@@ -98,13 +98,12 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 - **minden fegyvert** ezzel generálunk, így a harcértékeik konzisztensek lesznek
 - minden fegyverparaméternek
-  - A.) legyen fonákja is
-  - B.) esetleg minden paraméter növeljen egy pontot és minden ilyen pont csökkent valamit
-- Kiinduló fegyver: **bot**
-  - erre tesszük rá az X darab paramétert.
-  - Alap tulajdonságok:
-    - Zúzó fegyver
-    - `TÉ=VÉ`
+  - legyen fonákja is
+  - esetleg minden paraméter növeljen egy pontot és minden ilyen pont csökkent valamit
+- Alapfegyver: **bot**
+  - ebből indulunk ki, erre tesszük rá az `X` darab paramétert minden fegyvernél
+  - Zúzó fegyver
+  - `TÉ=VÉ`
 - Karakteralkotó: `1` db egyedi fegyvert készíthetsz is magadnak a Karakteralkotóban
 
 <br />
