@@ -88,7 +88,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 - Alapból mi botokat tervezünk plusz Paraméterekkel. Alap tulajdonságok:
   - bot
   - Zúzó fegyver
-  - TÉ=VÉ
+  - `TÉ=VÉ`
 
 <br />
 
