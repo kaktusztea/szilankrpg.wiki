@@ -17,11 +17,11 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 - fegyverhossz kategória: 1-7
 - lándzsahegy
   - 0
-  - lándzsahegy átlagos
+  - átlagos
     - SP: +3
-  - lándzsahegy széles
+  - széles
     - SP: +4
-  - lándzsahegy keskeny
+  - keskeny
     - SP: +2
     - Átütés: 4
 - pengés
@@ -37,7 +37,10 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - egykezes
   - másfélkezes: SP:-2 ha 1 kézzel van forgatva
   - kétkezes:    SP:-4 ha 1 kézzel van forgatva
-- sebzés típusai (Sz, V, Z)
+- sebzés típusai 🔁
+  - szúró
+  - vágó
+  - zúzó
 - íves
   - 0
   - 1: SP:+2 páncéltalan ellen
@@ -45,10 +48,12 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - 0
   - 1: ⭕
 - pontos
-   - Pontra támadás manőverre: +2
-   - Csak Szúró lehet
-   - Negatívum: ⭕
-   - Ár: +20x
+  - 0
+  - 1
+    - Pontra támadás manőverre: +2
+    - Csak Szúró lehet
+    - Negatívum: ⭕
+    - Ár: +20x
 - SP (szám)
 - átütés (szám)
   - ⭕ez összevonható más fegyver sebzés extrákkal?
