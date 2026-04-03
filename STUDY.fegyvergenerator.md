@@ -312,7 +312,7 @@ A lándzsa a default fegyver (`1x`). A kard **ehhez képes** drága.
 - fém-idea: ⭕X? (feketeacél)
 ```
 
-## ⭕ Alabárd
+### ⭕ Alabárd
 
 Átbeszélni. Fontos lenne, hogy ne ultimate fegyver legyen - akkor se, ha ez a valósághűség rovására megy.
 
@@ -323,7 +323,7 @@ Most 2 fajta van:
 <br />
 
 ---
-## ⭕ Lándzsa
+### ⭕ Lándzsa
 
 - van kéthegyű, de macera vinni
 - Fémből készült lándzsa (hogy ne legyen könnyebb a fegyvertörés manőver ellene):
@@ -333,7 +333,7 @@ Most 2 fajta van:
 <br />
 
 ---
-## ⭕ Lándzsa pajzzsal
+### ⭕ Lándzsa pajzzsal
 
  Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
 
