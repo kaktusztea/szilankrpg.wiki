@@ -94,15 +94,16 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ---
 ## Mechanika
 
-- minden fegyvert ezzel készítünk, így a harcértékeik konzisztensek lesznek
-- de `1` db egyedi fegyvert készíthetsz is magadnak a Karakteralkotóban
-- minden spécinek
+- **minden fegyvert** ezzel generálunk, így a harcértékeik konzisztensek lesznek
+- minden fegyverparaméternek
   - A.) legyen fonákja is
-  - B.) esetleg egy spéci pontot növeljen és minden ilyen pont csökkent valamit
-- Alapból mi botokat tervezünk plusz Paraméterekkel. Alap tulajdonságok:
-  - bot
-  - Zúzó fegyver
-  - `TÉ=VÉ`
+  - B.) esetleg minden paraméter növeljen egy pontot és minden ilyen pont csökkent valamit
+- Kiinduló fegyver: **bot**
+  - erre tesszük rá az X darab paramétert.
+  - Alap tulajdonságok:
+    - Zúzó fegyver
+    - `TÉ=VÉ`
+- Karakteralkotó: `1` db egyedi fegyvert készíthetsz is magadnak a Karakteralkotóban
 
 <br />
 
