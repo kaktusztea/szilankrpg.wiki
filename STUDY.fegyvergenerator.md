@@ -2,12 +2,24 @@
 
 Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a vértek.
 
-### NEXT ⭕
+### AGÓRA ⭕
 
 - SP képlet kitalálása
+  - "pengés": ⭕ +x SP?
+  - "buzogányfej": ⭕ +x SP?
+- ⭕ Hogy határozzuk meg a fegyverelőnyt?
+  - 🟢 Bálint: `MIN 2` kategória különbségnél
+  - 🟢 Bálint: Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
 - Rúnázás
-- Karakteralkotóban külön fülre tegyük a generátort
 - [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) oldalt és fejezeteit teljesen újra kell írni
+
+### NEXT
+
+- Karakteralkotóban külön fülre tegyük a generátort
+- Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
+- Különleges fegyver (KF)
+  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
+  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 <br />
 
@@ -110,16 +122,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 ---
 ## Fegyverhossz kategóriák
-
-### TODO
-
-- NEXT AGÓRA: ⭕SP képlet kitalálása⭕
-  - "pengés": ⭕ +x SP?
-  - "buzogányfej": ⭕ +x SP?
-- ⭕ Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
-- ⭕ Hogy határozzuk meg a fegyverelőnyt?
-  - 🟢 Bálint: `MIN 2` kategória különbségnél
-  - 🟢 Bálint: Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
 
 ```
 0.kategória: TÉ/VÉ: 0
@@ -279,18 +281,9 @@ A fegyver minőségét jelenti.
 ---
 ## Ár
 
-A lándzsa a default fegyver, mindig is az volt.
-
-A kard ehhez képes drága.
+A lándzsa a default fegyver (`1x`). A kard **ehhez képes** drága.
 
 <br />
-
----
-## Különleges fegyver (KF)
-
-- megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
-- Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
-
 
 ---
 ## Konkrét fegyverek
@@ -313,10 +306,10 @@ A kard ehhez képes drága.
 
 ```
 - fegyverhossz: 5
-- idea: 3,4
 - pengés
 - íves
-- fém-idea: X? (feketeacél)
+- fegyver-idea: 3,4
+- fém-idea: ⭕X? (feketeacél)
 ```
 
 ## ⭕ Alabárd
@@ -324,8 +317,8 @@ A kard ehhez képes drága.
 Átbeszélni. Fontos lenne, hogy ne ultimate fegyver legyen - akkor se, ha ez a valósághűség rovására megy.
 
 Most 2 fajta van:
-- Alabárd S+V
-- Alabárd Z  (ehelyett Z/S??)
+- Alabárd `S+V`
+- Alabárd `Z`  (ehelyett Z/S??)
 
 <br />
 
