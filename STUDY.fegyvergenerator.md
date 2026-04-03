@@ -7,6 +7,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 - SP képlet kitalálása
 - Rúnázás
 - Karakteralkotóban külön fülre tegyük a generátort
+- [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) oldalt és fejezeteit teljesen újra kell írni
 
 <br />
 

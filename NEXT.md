@@ -2,18 +2,6 @@
 
 <br />
 
----
-## Új fortély: Természetes páncél
-
-```
-- a lény bőre SFÉ-t ad
-- 3 fokú
-- pl. gyíklény (legdurvább), sáskaharcos
-```
-
-<br />
-
----
 ## Ne legyen Páncéldobás
 
 - Torzó kell az SFÉ-hez
