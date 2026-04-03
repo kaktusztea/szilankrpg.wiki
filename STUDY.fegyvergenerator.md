@@ -1,10 +1,16 @@
 # Fegyvergenerátor
 
-## TODO
+Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a vértek.
 
+### NEXT ⭕
+
+- SP képlet kitalálása
+- Rúnázás
+- Karakteralkotóban külön fülre tegyük a generátort
 
 <br />
 
+---
 ## Fegyverparaméterek
 
 ```
