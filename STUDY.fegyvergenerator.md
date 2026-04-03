@@ -296,6 +296,16 @@ Most 2 fajta van:
 <br />
 
 ---
+## ⭕ Lándzsa
+
+- van kéthegyű, de macera vinni
+- Fémből készült lándzsa (hogy ne legyen könnyebb a fegyvertörés manőver ellene):
+  - nehezebb sokkal (szarabb harcértékek)
+  - `+1` Felszerelés pontot foglaljon, mint a sima.
+
+<br />
+
+---
 ## ⭕ Lándzsa pajzzsal
 
  Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
@@ -309,13 +319,3 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 - Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
 - Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
 - Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
-
-<br />
-
----
-## ⭕ Lándzsa
-
-- van kéthegyű, de macera vinni
-- Fémből készült lándzsa (hogy ne legyen könnyebb a fegyvertörés manőver ellene):
-  - nehezebb sokkal (szarabb harcértékek)
-  - `+1` Felszerelés pontot foglaljon, mint a sima.
