@@ -13,7 +13,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 - Rúnázás
 - [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) oldalt és fejezeteit teljesen újra kell írni
 
-### NEXT
+### Adminisztráció
 
 - Karakteralkotóban külön fülre tegyük a generátort
 - Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
