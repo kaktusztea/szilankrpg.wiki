@@ -12,9 +12,11 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 <br />
 
 ---
-## Fegyverparaméterek
+## Fegyverparaméterek (18)
 
 ```
+- SP ⭕Ez szerintem származtatott
+       érték a lenti 17 paraméterből
 - fegyverhossz kategória: 1-7
 - fegyver-idea: [-5; +5]
 - fém-idea: [1; 5]
@@ -62,7 +64,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
     - Csak Szúró lehet
     - Negatívum: ⭕
     - Ár: +20x
-- SP (szám)
 - átütés (szám)
   - ⭕ez összevonható más fegyver sebzés extrákkal?
 - szálfegyver nyél (set)
