@@ -18,15 +18,15 @@
   - lándzsahegy keskeny
     - SP: +2
     - Átütés: 4
-- buzogányfej
-  - 0
-  - 1: eltolja a TÉ/VÉ-t ⭕valamennyire
 - pengés
   - 0
   - 1
     - Szúró/Vágó tulajdonságot kap
     - +1 TÉ/VÉ
     - ⭕ SP:??
+- buzogányfej
+  - 0
+  - 1: eltolja a TÉ/VÉ-t ⭕valamennyire
 - forgatás
   - egykezes
   - másfélkezes: SP:-2 ha 1 kézzel van forgatva
@@ -92,12 +92,12 @@
 ### TODO
 
 - NEXT AGÓRA: ⭕SP képlet kitalálása⭕
-  - "pengés"
-  - ""
-- ⭕ Fogalmi átnevezés: "Pengeméret" helyett: Fegyverhossz: `X`
+  - "pengés": ⭕ +x SP?
+  - "buzogányfej": ⭕ +x SP?
+- ⭕ Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
 - ⭕ Hogy határozzuk meg a fegyverelőnyt?
-  - MIN `2` kategória különbségnél
-  - Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
+  - 🟢Bálint: `MIN 2` kategória különbségnél
+  - 🟢Bálint: Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
 
 ```
 0.kategória: TÉ/VÉ: 0
