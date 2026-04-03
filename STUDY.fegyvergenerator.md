@@ -17,6 +17,10 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ```
 - SP ⭕Ez szerintem származtatott
        érték a lenti 17 paraméterből
+- átütés
+  - ⭕ez is leszármazzon valamelyik paraméterből??
+  - ⭕ez összevonható más fegyver sebzés extrákkal?
+
 - fegyverhossz kategória: 1-7
 - fegyver-idea: [-5; +5]
 - fém-idea: [1; 5]
@@ -64,8 +68,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
     - Csak Szúró lehet
     - Negatívum: ⭕
     - Ár: +20x
-- átütés (szám)
-  - ⭕ez összevonható más fegyver sebzés extrákkal?
 - szálfegyver nyél (set)
   - 0
   - fanyelű: könnyű, de ⭕törhető
@@ -117,13 +119,14 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - "buzogányfej": ⭕ +x SP?
 - ⭕ Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
 - ⭕ Hogy határozzuk meg a fegyverelőnyt?
-  - 🟢Bálint: `MIN 2` kategória különbségnél
-  - 🟢Bálint: Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
+  - 🟢 Bálint: `MIN 2` kategória különbségnél
+  - 🟢 Bálint: Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
 
 ```
 0.kategória: TÉ/VÉ: 0
 
-- Alapfegyver: Kő, kemény tompa tárgy
+# Fegyverek
+- Kemény tompa tárgy (Kő)
   - SP: +0
 - Kés
   - pengés
@@ -133,6 +136,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ```
 1.kategória: TÉ/VÉ=1
 
+# Fegyverek
 - Tőr
   - pengés
   - TÉ: 2, VÉ: 2, SP: +2
@@ -143,61 +147,81 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ```
 2.kategória: TÉ/VÉ=2
 
-- Egykezes Romboló fegyverek (buzogány, csatabárd, csatacsákány)
+# Fegyverek
+- Egykezes Romboló fegyverek
 - Rövid kard
+- Buzogány
+- Csatabárd
+- Csatacsákány
 ```
 
 ```
 3.kategória: TÉ/VÉ=3
 
+# Fegyverek
 - Egykezes kard (1m)
+  - egykezes
   - pengés
-  - SP: 4
+  - SP: 4 ⭕Ezt próbáluk elérni mechanikával⭕
 - Fokos
+  - egykezes
 - Bot, közepes
+  - egykezes
 ```
 
 ```
 5.kategória: TÉ/VÉ=5
 
-Ez a "másfélkezes" kategória
+# paraméterek: másfélkezes
+
+# Fegyverek
 - Másfélkezes kard
    - pengés
    - másfélkezes
-   - TÉ/VÉ=6, SP=X-2
+   - TÉ/VÉ=6, SP=⭕X-2
 ```
 
 ```
 7.kategória: TÉ/VÉ=7
 
-Ez a "kétkezes" kategória
+# paraméterek: kétkezes
+
+# Fegyverek
 - Kétkezes kard
+   - pengés
+   - kétkezes
 ```
 
 ```
 9.kategória: TÉ/VÉ=9
 
-Jellemzően "kétkezes" fegyverek
-- Lándzsa, egykezes
-   - kétkezes SP bünti jár rá
-   - Sebesség: alacsonyabb?
+# paraméterek: kétkezes
 
-Kivétel szabály 6.kategóriára: ha pengés IS
+# kategória-szabály: ha pengés IS
 - párbajra alkalmatlan (VÉ:0)
 - csatafegyver, példa: Csatakard (zweihandler)
+
+# Fegyverek
+- Lándzsa, egykezes
+   - kétkezes (SP bünti jár rá ugye)
+   - Sebesség: alacsonyabb?
 ```
 
 ```
 12.kategória: TÉ/VÉ=12
 
-Jellemzően "kétkezes" fegyverek
+# paraméterek: kétkezes
+
+# Fegyverek
 - Lándzsa, kétkezes
 - Alabárd
 - Hosszú bot
 ```
 
 ```
-X. Spéci kategória
+X. Speciális kategória
+
+# Fegyverek
 - Puszta kéz: TÉ/VÉ: -3
 - Kopja
 - Ostromfegyverek (pika, stb)
