@@ -104,7 +104,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - ebből indulunk ki, erre tesszük rá az `X` darab paramétert minden fegyvernél
   - Zúzó fegyver
   - `TÉ=VÉ`
-- Karakteralkotó: `1` db egyedi fegyvert készíthetsz is magadnak a Karakteralkotóban
+- Karakteralkotó: `1` db egyedi fegyvert készíthetsz is magadnak vele
 
 <br />
 
