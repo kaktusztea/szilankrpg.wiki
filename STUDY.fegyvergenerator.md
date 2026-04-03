@@ -16,6 +16,13 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 ```
 - fegyverhossz kategória: 1-7
+- fegyver-idea: [-5; +5]
+- fém-idea: [1; 5]
+  - 1: acél
+  - 2: ⭕
+  - 3: ⭕
+  - 4: ⭕
+  - 5: ⭕Élő ereklye, I,II. kori ősfém, álomfém
 - lándzsahegy
   - 0
   - átlagos
@@ -197,7 +204,9 @@ X. Spéci kategória
 <br />
 
 ---
-##  [Fegyver minősége (ideája)](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
+##  [Fegyver-idea](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
+
+A fegyver minőségét jelenti.
 
 ```
 -5
