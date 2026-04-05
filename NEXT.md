@@ -2,7 +2,6 @@
 
 <br />
 
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
