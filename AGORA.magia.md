@@ -8,7 +8,7 @@
 
 - `1.` felruházás (vulgármágikus)
   - jellemzően extra hatásokat ad, nem harcértéket
-- `2.` rúnamágia (magasmágia)
+- `2.` rúnamágia (magasmágia) - [STUDY: Varázstárgyak](STUDY.varazstargyak.md) ❗
 - `3.` mágikus drágakövek (drágakőmágia)
 - `4.` szakrális tárgyak
   - papok szent tárgyai (kard)
@@ -24,6 +24,10 @@
  • életerőt szív
  • asztrálmágiát ad
 ```
+
+### Varázstárgy aktiválása, kötődés
+
+Lásd a [STUDY: Varázstárgyak](STUDY.varazstargyak#var%C3%A1zst%C3%A1rgyak-r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak) oldal alatt.
 
 ### Jelmágia visszafogása
 

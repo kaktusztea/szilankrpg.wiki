@@ -15,7 +15,9 @@ Mágikus tárgyaknak legyen Aurája
   - ((Ez legyen)) vagy eldöntheti h melyik tárgyakat használ, azokba sűríti az akaratát. Pl. van rajta mágikus-mellvért, mágikus-pajzs, mágikus-kard. Ő csak a kardot és pajzsot akarja használni, akkor azokban köti meg az esszenciáját. Ekkor (kard Aura + pajzs Aura) vs ember Aura. Ez egy megkötő rituálé. Varázspálca is ilyen.
 - Egyszer használatos varázstárgyakra (bájitalok, tekercsek): itt nem kell ilyen, működnek simán.
 
+<br />
 
+---
 ## Varázstárgy, amulett "aktiválása" / kötődés megvalósítása
 
 Példa: Talizmánt vettél, Mágikus fegyvert veszel
@@ -38,9 +40,9 @@ Aurádat le kell kötni.
   vagy
 - B.) NE lehessen megkötni
 
+<br />
 
-
-
+---
 ## Hány varázstárgyat tud készíteni egy mágiatudó
 
 - megköti a Rúnamágia képzettség pontjait vagy Aura pontjait a tárgyakban (nem csökkenti a képzettségeket). Szimpatikus viszony is van köztük. Mi lesz ha az alkotó meghal? Akkor is megmarad a mágia. Esetleg darabra annyi tárgyat tud létrehozni, amennyi a Rúnamágia képzettsége. Ha elpusztul egy, akkor azt a lekötött pontot visszanyeri. A lekötés nem csökkenti a Rúnamágia képzettségét, csak egy statisztika.
@@ -99,9 +101,9 @@ VAGY
   - negatív hatásait mindig ki tudja fejteni  (???)
 - mi az érdeke az ereklyének? Miért éri meg neki, hogy nagy Aurát kötnek meg benne.
 
+<br />
 
-
-
+---
 ### Mágikus Fókuszok, Emitterek
 
 - ereklyének számítanak
@@ -142,10 +144,13 @@ Ehhez vagy kelljen külön elosztó/generátor/manafókusz/varázskör (hívjuk 
 
 
 ----
-## Amulettek
+## [Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye)
 
 Bizonyos típusú mágiák ellen védenek.
 
+Jelenleg a **Mágiaellenállás** oldalon található a leírásuk.
+
+<br />
 
 ---
 
