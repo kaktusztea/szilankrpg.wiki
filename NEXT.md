@@ -2,6 +2,16 @@
 
 <br />
 
+## [Lopás/kirablás szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md)
+
+Ellenpróbássá alakítani.
+
+A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
+
+Van olyan próba egyáltalán, amikor nem ellenpróbás a szitu? Szerintem nincs.
+
+<br />
+
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
@@ -36,17 +46,6 @@ Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk
 Tradíciókat (5. fejezet) a Mágia alá áttenni?
 
 Még ne, várjuk meg a Slan és Fejvadász Tradíciók sorsát.
-
----
-## [Lopás/kirablás szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md)
-
-Ellenpróbássá alakítani.
-
-A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
-
-Van olyan próba egyáltalán, amikor nem ellenpróbás a szitu? Szerintem nincs.
-
-<br />
 
 ---
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
