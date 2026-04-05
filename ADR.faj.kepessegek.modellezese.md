@@ -171,8 +171,6 @@ Formulák
 - Gondolatbeültetések
 - Inception
 
-
-
 ---
 ## Amund faj misztérium: Fájdalom, negatív érzések
 

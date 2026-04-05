@@ -9,6 +9,8 @@
 
 Lásd a linket.
 
+`+` Rúnázás, mágikus felszerelések
+
 <br />
 
 ---
@@ -300,6 +302,7 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 
 🔵Agóra után (Márk, Bálint):
 - Harci fortélyoknak CSAK Harcmodor követelmény-szintjei legyenek.
+- Fegyveres harcmodorok közül ha **bármelyik** eléri a követelmény szintjét, akkor felvehető és használható általánosan.
 - ⭕Na de melyik...? Ha bármelyik megvan, már felveheti? És utána bármelyikkel használhatja? És ha nem, akkor nyilván kell(ene) tartani, hogy melyikkel tudja használni és melyikkel nem.
 
 🟡Márk:

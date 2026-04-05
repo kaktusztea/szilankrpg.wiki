@@ -7,10 +7,12 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 - SP képlet kitalálása
   - "pengés": ⭕ +x SP?
   - "buzogányfej": ⭕ +x SP?
+- Átütés értékeinek meghatározása
+- [Fém-Idea](#f%C3%A9m-idea) értekek meghatározása (lenn)
 - ⭕ Hogy határozzuk meg a fegyverelőnyt?
   - 🟢 Bálint: `MIN 2` kategória különbségnél
   - 🟢 Bálint: Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
-- Rúnázás
+- Rúnázás, mágikus felszerelések
 - [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) oldalt és fejezeteit teljesen újra kell írni
 
 ### Adminisztráció

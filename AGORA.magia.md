@@ -4,19 +4,48 @@
 
 <br />
 
-## Közösségi mágia-hangulat ötletelés
+---
+## Mágikus felszerelések - erősség szerint
 
-Írjunk jellegzetes varázslás-jeleneteket. A cél a hangulat megragadása, semmilyen szabályrendszerhez nem kell alkalmazkodni. Ha sok ilyen összejön, akkor ezek segítségével próbálunk majd hangulatos mágiarendszert alkotni.
+- `1.` felruházás (vulgármágikus)
+  - jellemzően extra hatásokat ad, nem harcértéket
+- `2.` rúnamágia (magasmágia)
+- `3.` mágikus drágakövek (drágakőmágia)
+- `4.` szakrális tárgyak
+  - papok szent tárgyai (kard)
+  - isten leküldte (ereklye, van egója)
+- ereklyék (tudattal, egóval rendekezik)
 
-Elég egy pár mondatos, hangulatos jelenet.
+### Milyen hatásokat adnak?
 
-Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+```
++ Harcértékek
++ Előnyök (SP)
++ extra hatások
+ • életerőt szív
+ • asztrálmágiát ad
+```
 
-🟢 Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
+### Jelmágia visszafogása
 
-🟡Márk: ((ide írd))
+- Nagyon spéci anyagokra lehessen csak felírni
+- az ilyen tárgyak zavarjanak bele a varázslásba (ha több van belőlük)?
 
-🟣Freevo: ((ide írd))
+### Mágikus jelek védelmei
+
+Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap mágia ellen?
+
+<br />
+
+---
+## Mágikus Buff hogyan működjön
+
+Ne direktben harcértékeket tápoljon!
+
+Freevo:
+- "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
+- Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
+- "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
 
 <br />
 
@@ -48,6 +77,12 @@ Figyelembe venni❗
 - Esetleg legyen Chi Arkánum (?) az Aurahangolás helyett.. ?
   - Faj-misztérium: Ember-Slan
   - Orgyilkos mágia tradíció
+
+### Arkánumok szabályai, jellemzői
+
+[STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai)
+
+ ⭕Még elég kusza ⭕
 
 <br />
 
@@ -256,15 +291,6 @@ holt terület
 <br />
 
 ---
-## Arkánumok szabályai, jellemzői
-
-[STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai)
-
- ⭕Még elég kusza ⭕
-
-<br />
-
----
 ## 🕓 [Mágiaellenállás](ADR.aura.szamitasa.magiaellenallas) bónusz Arkánumból
 
 Beszámítson a támadó által használt Arkánum szintje a védekező oldalon?
@@ -379,33 +405,6 @@ Arkánum-szintű randomitás?
 <br />
 
 ---
-## Buff hogyan működjön
-
-Ne direktben harcértékeket tápoljon!
-
-Freevo:
-- "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
-- Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
-- "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
-
-<br />
-
----
-## Mágikus jelek védelmei
-
-Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap mágia ellen?
-
-<br />
-
----
-## Jelmágia visszafogása
-
-- Nagyon spéci anyagokra lehessen csak felírni
-- az ilyen tárgyak zavarjanak bele a varázslásba (ha több van belőlük)
-
-<br />
-
----
 ## Istenek jellemzői
 
 [link](STUDY.istenek.jellemzoi)
@@ -418,3 +417,18 @@ Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap m�
 Ezt esetleg szét lehetne bontani (tűz/víz/szél/föld)?
 
 Vegyük számba, hogy milyen direktben sebző Arkánumok vannak.
+
+---
+## Közösségi mágia-hangulat ötletelés
+
+Írjunk jellegzetes varázslás-jeleneteket. A cél a hangulat megragadása, semmilyen szabályrendszerhez nem kell alkalmazkodni. Ha sok ilyen összejön, akkor ezek segítségével próbálunk majd hangulatos mágiarendszert alkotni.
+
+Elég egy pár mondatos, hangulatos jelenet.
+
+Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+
+🟢 Bálint: "A toroniak hadilobogójából áradó fullasztó mágiaelnyomás szinte térdre kényszerítette. Alíg bírta fókuszba húzni a környező manát. Görcsösen markolta a totemet és motyogta a milliószor elsuttogott mondókát. Szerencséjére megérezte a talpa alatti szikla mélyén hömpölygő barlangi folyót. Nem tűz lesz..., vízzel mosom el a kurafikat!"
+
+🟡Márk: ((ide írd))
+
+🟣Freevo: ((ide írd))

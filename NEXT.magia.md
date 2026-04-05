@@ -12,30 +12,6 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
-## Mágikus felszerelések - erősség szerint
-
-- `1.` felruházás (vulgármágikus)
-  - jellemzően extra hatásokat ad, nem harcértéket
-- `2.` rúnamágia (magasmágia)
-- `3.` mágikus drágakövek (drágakőmágia)
-- `4.` szakrális tárgyak
-  - papok szent tárgyai (kard)
-  - isten leküldte (ereklye, van egója)
-- ereklyék (tudattal, egóval rendekezik)
-
-### Milyen hatásokat adnak?
-
-```
-+ Harcértékek
-+ Előnyök (SP)
-+ extra hatások
- • életerőt szív
- • asztrálmágiát ad
-```
-
-<br />
-
----
 ## Amulettek és szerepük Mágiaellenállásban
 
 [Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek) → ha a STUDY kész, ide bemásolni az anyagot
@@ -246,4 +222,3 @@ Formulák (külön fortélyok, vagy egy "szett")
 
 Codex Grimoire elolvasása!!
 
----

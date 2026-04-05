@@ -2,14 +2,6 @@
 
 <br />
 
----
-## Fortélyok Harcmodor követelménye
-
-Fegyveres harcmodorok közül **bármelyik** X.szintű.
-
-<br />
-
----
 ## [069_03_MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md)
 
 Átnevezni: Vért/páncél MGT. Az összefoglaló MGT oldal legyen a toplevel - ne pedig ez.
