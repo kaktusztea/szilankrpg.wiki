@@ -20,19 +20,13 @@ Kapcsolódik:
 ---
 ## 🟡Márk: [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok)
 
-Kidolgozni, majd integrálni a rendszerbe.
-
-Fajgenerátor!
-
-<br />
-
----
-## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
-
-SFÉ értékek beálítása.
+- Kidolgozni, majd integrálni a rendszerbe.
+- [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
+  - primer fortély legyen?
+  - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
+- Legyen **Fajgenerátor**!
 
 <br />
-
 
 ---
 ## Kiemelt fortély KP bónuszai
@@ -41,9 +35,14 @@ Vannak, amik **adnak** első TSz alkalmával bónusz `KP`-t:
 
 [Analfabéta](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/analfabeta.md),  [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md), [Süketség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/suketseg.md), [Tartós sérültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/tartos_serultseg.md), [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/vaksag.md)
 
-⭕**Kérdés-1**: az így kapott KP-k primer ismeretekre is fordíthatóak legyenek?
+Az így kapott KP-k primer ismeretekre is fordíthatóak legyenek?
 
-⭕**Kérdés-2**: [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély primer fortély?
+<br />
+
+---
+## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
+
+SFÉ értékek beálítása.
 
 <br />
 
