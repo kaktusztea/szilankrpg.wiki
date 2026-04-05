@@ -23,7 +23,7 @@ Létrehozni néhányat.
 ---
 ## Harcművész karakterek
 
-Sok féle harcművész létrehozása
+Sok féle harcművész létrehozása.
 
 <br />
 
@@ -49,8 +49,8 @@ Kéne egy ilyen harc. A M* jelenleg erősen individualista harc tekintetében. A
 
 Támadó és Védő alkazat fortélyok használatával.
 
-1. Egyén vs alakzat
-2. Alakzat vs Alakzat
+- `1.` Egyén vs alakzat
+- `2.`Alakzat vs Alakzat
 
 <br />
 

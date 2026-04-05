@@ -12,10 +12,10 @@
 ## Terv
 
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
-- `2.` **AGÓRA**: Képzettség review Proton Sheets - NEXT: Észlelés
-- `3.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
-- `4.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA#slan) - [Diszciplínák](STUDY.pszi.diszciplinak)
-- `5.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
+- `2.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
+- `3.` **AGÓRA**: Képzettség review Proton Sheets - NEXT: Észlelés
+- `4.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA.magia#slan) - [Diszciplínák](STUDY.pszi.diszciplinak)
+- `5.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
 - `6.` Mágiarendszer kidolgozása
   - [Mágikus világkép](#m%C3%A1gikus-vil%C3%A1gk%C3%A9p) (végigmenni sorban a témákon)
   - [Mágia mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/100_magiarendszer.md)

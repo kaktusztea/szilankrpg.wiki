@@ -8,7 +8,7 @@
 
 - `1.` felruházás (vulgármágikus)
   - jellemzően extra hatásokat ad, nem harcértéket
-- `2.` rúnamágia (magasmágia) - [STUDY: Varázstárgyak](STUDY.varazstargyak.md) ❗
+- `2.` rúnamágia (magasmágia) - [STUDY: Varázstárgyak](STUDY.varazstargyak) ❗
 - `3.` mágikus drágakövek (drágakőmágia)
 - `4.` szakrális tárgyak
   - papok szent tárgyai (kard)

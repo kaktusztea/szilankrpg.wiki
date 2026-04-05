@@ -12,13 +12,19 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
+## [RAW.magia](RAW.magia.md) feldolgozása
+
+Kipakolni alóla mindent saját oldalakra.
+
+<br />
+
+---
 ## Amulettek és szerepük Mágiaellenállásban
 
-[Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek) → ha a STUDY kész, ide bemásolni az anyagot
+- [Éles: Mágiaellenállás oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye) alatt vannak jelenleg leírva
+- [STUDY: Amulettek](STUDY.varazstargyak) oldal alján → itt dolgozni az amulettek készítését, jellemzőit ⭕
 
-[STUDY: Amulettek](STUDY.varazstargyak) oldal alján → itt dolgozni az amulettek készítését, jellemzőit ⭕
-
-[Mágiaellenállás oldalt](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye) behivatkozni → itt vannak az amulettek ME hatásai leírva! ⭕
+Ha a STUDY kész, ide bemásolni az anyagot: [Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek)
 
 <br />
 
@@ -30,31 +36,6 @@ Feldolgozandó mágia témájú anyagok.
 - szimpatikus viszonyba kerülsz velük
 
 → [STUDY: Varázstárgyak](STUDY.varazstargyak)
-
-<br />
-
----
-## Fegyver Ideák bónuszai
-
-```
-TÉ,VÉ,CÉ,SP: ∓1 / Idea szint
-```
-
-## Vért Ideák bónuszai
-
-```
-SFÉ:            ∓1 / Idea szint
-MGT könnyítés:  ∓1 / Idea szint
-```
-
-<br />
-
----
-## ## Ember-Korg faj-misztérium
-
-- nem lehet páncélja, nem lehet ruhája. Ha van rajta, akkor kikapcsol a mágiájuk.
-- `+` SFÉ hogyan?? Valami misztikus módon kéne, hogy ne legyen hátrányban.
-  - esetleg faj-rekeszből tud Harcos elmét varázsolni - később verik le a VÉ-jét...
 
 <br />
 

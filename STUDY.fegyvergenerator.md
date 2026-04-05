@@ -264,6 +264,13 @@ A fegyver minőségét jelenti.
 
 <br />
 
+## Vért Ideák bónuszai
+
+```
+SFÉ:            ∓1 / Idea szint
+MGT könnyítés:  ∓1 / Idea szint
+```
+
 -----
 ## Fém-Idea
 

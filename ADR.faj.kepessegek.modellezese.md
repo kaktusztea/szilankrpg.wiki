@@ -97,6 +97,9 @@ Ha túl gyenge a jelleg bónusz, akkor a Rekesz rendszert megtápoljuk annyira, 
   - gyorsabb gyógyulás magára
   - betegségimmunitás
   - Életerősség (teljesen tudat alatti). A tesztoszteron adja a mágia forrását igazából, de ők ennek nincsenek tudatában.
+  - nem lehet páncélja, nem lehet ruhája. Ha van rajta, akkor kikapcsol a mágiájuk.
+  - `+` SFÉ hogyan?? Valami misztikus módon kéne, hogy ne legyen hátrányban.
+    - esetleg faj-rekeszből tud Harcos elmét varázsolni - később verik le a VÉ-jét...
 - Ember-Déli (pyar, godoni): Elemi mágia
 - Ember-Slan (szigetvilági): Aurahangolás
 - Elar: Aurahangolás
