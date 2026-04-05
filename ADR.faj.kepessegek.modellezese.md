@@ -191,7 +191,7 @@ Pozitív érzelmekkel nem foglalkoznak.
 
 <br />
 
-### Új: 🟣 "Apró méret" kiemelt fortély
+### "Apró méret" kiemelt fortély
 
 ```
 +18 KP visszatérítés

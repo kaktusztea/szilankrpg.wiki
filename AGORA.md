@@ -50,6 +50,19 @@ SFÉ értékek beálítása.
 <br />
 
 ---
+## Kiemelt fortély KP bónuszai
+
+Vannak, amik **adnak** első TSz alkalmával bónusz `KP`-t:
+
+[Analfabéta](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/analfabeta.md),  [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md), [Süketség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/suketseg.md), [Tartós sérültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/tartos_serultseg.md), [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/vaksag.md)
+
+⭕**Kérdés-1**: az így kapott KP-k primer ismeretekre is fordíthatóak legyenek?
+
+⭕**Kérdés-2**: [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély primer fortély?
+
+<br />
+
+---
 ## Fogalmak tisztázása szabványosítása @🟣Freevo
 
 **Kérdés-1**: jók -e ezek az elnevezések?
