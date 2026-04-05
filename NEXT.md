@@ -9,12 +9,13 @@
 <br />
 
 ---
-## Új fortélyok 🕓
+## Szöveggondozás és "Nyesegetés"
 
-🕓 Ha megvan a : [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok) anyag
+Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 
-- Új: "Apró méret"
-- Új: "Nagy méretű lény"
+- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
+- Alaprendszer általános átnézése.
+- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 
@@ -33,17 +34,6 @@
 Fegyver sorok magasságát lehet ezért 2 sornyira emelni.
 
 Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
-
-<br />
-
----
-## Szöveggondozás és "Nyesegetés"
-
-Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
-
-- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-- Alaprendszer általános átnézése.
-- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 
