@@ -1,4 +1,4 @@
-# AGÓRA - Mágia
+# Agóra - Mágia
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
