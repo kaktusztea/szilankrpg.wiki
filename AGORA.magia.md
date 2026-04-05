@@ -53,6 +53,28 @@ Freevo:
 <br />
 
 ---
+## Slan
+
+- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
+- [Faj varázslatok: Ember-Slan](STUDY.faj.varazslatok.ember.slan)
+
+<br />
+
+## Faj-misztérium: Kyr
+
+- [Faj misztérium: Kyr](STUDY.faj.miszterium.kyr)
+- [Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr)
+
+<br />
+
+## Orgyilkos mágia
+
+- [Mágiatradíció: Orgyilkos](STUDY.magiatradicio.orgyilkos)
+- [Varázslatok: Orgyilkos](STUDY.varazslatok.orgyilkos)
+
+<br />
+
+---
 ## [Mágiaelmélet](STUDY.magiaelmelet)
 
 Először ezt kéne megalkotni/véglegesíteni. Minden erre épül.
