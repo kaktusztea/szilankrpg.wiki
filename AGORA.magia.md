@@ -1,4 +1,4 @@
-# AGÓRA - Mágia átbeszélendők személyesen
+# AGÓRA - Mágia
 
 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
 
