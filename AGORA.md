@@ -21,6 +21,13 @@ Fajgenerátor!
 <br />
 
 ---
+## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
+
+SFÉ értékek beálítása.
+
+<br />
+
+---
 ## Slan
 
 - [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
