@@ -2,15 +2,6 @@
 
 <br />
 
-## Ne legyen Páncéldobás
-
-- Torzó kell az SFÉ-hez
-- Pontra támadás manőver
-  - ezzel lehet fedetlen területet találni
-  - hangolni a manővert, ha kell (bár lehet h már jó is)
-
-<br />
-
 ---
 ## Fortélyok Harcmodor követelménye
 
