@@ -221,4 +221,3 @@ Formulák (külön fortélyok, vagy egy "szett")
 ## Input
 
 Codex Grimoire elolvasása!!
-

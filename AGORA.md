@@ -7,9 +7,7 @@
 ---
 ## 🟡Márk: [Fegyvergenerátor](STUDY.fegyvergenerator)
 
-Lásd a linket.
-
-`+` Rúnázás, mágikus felszerelések
+Kapcsolódik: [Rúnázás, mágikus felszerelések](AGORA.magia#m%C3%A1gikus-felszerel%C3%A9sek---er%C5%91ss%C3%A9g-szerint)
 
 <br />
 
