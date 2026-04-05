@@ -148,7 +148,7 @@ Max 4 VÉ csökkentés 🟢Bálint
 ```
 ⭕Hangolni még
 Zúzó:  +3 SP _fém_ vértek ellen
-Szúró: +2 SP láncing és alatta
+Szúró: +3 SP láncing és alatta
 Vágó:  +1 SP vért nélkül és bőrvért alatt
 Vágó+Íves: +2 SP vért nélküli ellen
 ```
