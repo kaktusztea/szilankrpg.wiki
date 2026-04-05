@@ -4,7 +4,6 @@
 
 <br />
 
----
 ## Mágikus felszerelések - erősség szerint
 
 - `1.` felruházás (vulgármágikus)
