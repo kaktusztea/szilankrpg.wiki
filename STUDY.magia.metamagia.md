@@ -13,7 +13,7 @@
 - [Fürkészés](#f%C3%BCrk%C3%A9sz%C3%A9s)
 - [Hamis leplezés](#hamis-leplez%C3%A9s)
 - [Hatás-kötés](#hat%C3%A1s-k%C3%B6t%C3%A9s)
-- [Komponens túltelítése](#var%C3%A1zsl%C3%A1si-komponens-t%C3%BAltel%C3%ADt%C3%A9se)
+- [Komponens túltelítése](#komponens-t%C3%BAltel%C3%ADt%C3%A9se)
 - [Leplezés](#leplez%C3%A9s)
 - [Mágia kitartása](#m%C3%A1gia-kitart%C3%A1sa)
 - [Mágia megzavarása](#m%C3%A1gia-megzavar%C3%A1sa)
@@ -217,7 +217,7 @@ Ezzel a mozaikkal lehessen manát szipolyozni más manatestéből. Ez elég táp
 <br />
 
 ---
-## Varázslatok "érlelése"
+## Varázslat érlelése
 
 → Hosszú ideig érlelhet, formálhat egy varázslatot egy mágiatudó. Saját képére formálja, csiszolja, tökéletesíti. Ez kihat a lelkivilágára, viselkedésére is!
 

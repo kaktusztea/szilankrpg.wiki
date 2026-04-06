@@ -19,7 +19,7 @@ Az ott levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / dedupl
 
 ## Kapcsolódik
 
-- [Mágikus Hatások, Státuszok](STUDY.magikus.komponensek.osszhangok.md)
+- [Mágikus Hatások, Státuszok](STUDY.magikus.komponensek.osszhangok)
 
 <br />
 
