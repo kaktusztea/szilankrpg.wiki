@@ -2,7 +2,7 @@
 
 ## → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
 
-A  gerinc és főkategóriák az éles anyagban már megvannak.
+A gerinc és főkategóriák az éles anyagban már megvannak.
 
 <br />
 
