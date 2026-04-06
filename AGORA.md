@@ -47,6 +47,16 @@ SFÉ értékek beálítása.
 <br />
 
 ---
+## Vért vagy Páncél kifejezés használata?
+
+Most full kevert, van, hogy a fejezet címekben mindkettő benne van.
+
+- Narratív részeknél lehet Vért is, egyébként Páncél?
+- Nekem tökre tetszik a Vért kifejezés amúgy.
+
+<br />
+
+---
 ## Fogalmak tisztázása szabványosítása @🟣Freevo
 
 **Kérdés-1**: jók -e ezek az elnevezések?
