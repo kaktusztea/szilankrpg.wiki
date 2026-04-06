@@ -5,18 +5,51 @@ Kifejteni őket.
 <br />
 
 ---
-## Időmágia harcban
+## ✨🔥 Mágikus Hatások
 
-Új Státuszokkal kezeljük majd:
+### H: Mágiavesztett
 
-### "Belassult idő: 1,2,3"
+- `1.` Kooperatív varázslásban képtelen részt venni
+- `2.` Nem megy a Rizikó varázslás (Komplexitás próbák sikertelenek)
+- `3.` Nem megy at At-Will varázslás sem, Varázstárgy használata/aktiválása: ?
 
-pl. Belső idő (ha lesz) (csak szellemi gyorsulás): +1  - ez a max, mert a test maximumát lehet csak elérni.
 
-### "Felgyorsult idő: 1,2,3"
+---
+---
+## ✨✴️ Mágikus Státuszok
+
+Csak technikai jellegű dolgok jöjjenek ide. Ne legyen sok. Példák:
+
+### S: Mágikus fáradtság
+
+TODO
+
+<br />
+
+---
+### S: `0 Aura`
+
+TODO
+
+<br />
+
+---
+### S: "Belassult idő: 1,2,3"
+
+Időmágia harcban.
+
+Belső idő (ha lesz): csak szellemi gyorsulás. A test maximumát lehet csak elérni. `Gyorsaság:+1`
+
+<br />
+
+---
+### S: "Felgyorsult idő: 1,2,3"
 
 Ugyanez csak másik irányban.
 
+<br />
+
+---
 ### Hatások mindkettőnél
 
 - Hátrány-1,2 - Előny+1,2
@@ -25,67 +58,39 @@ Ugyanez csak másik irányban.
 <br />
 
 ---
-### Varázslás képesség elvesztése - HATÁS
-
-NE IDE - ez Hatás (valamilyen Státusz hatására)
-
-Legyen többlépcsős (Hátrány-1,2 Komplexitás dobásra - itt számít, hogy mennyivel cseszte el?)
-
-
-Felbontani, skálázni:
-
-- (1) Kooperatív varázslásban képtelen részt venni
-- (2) Nem megy a Rizikó varázslás
-- (3) Nem megy at At-Will varázslás sem, Varázstárgy használata/aktiválása: ?
-
-<br />
-
----
-### Beszéd, Mozgás komponens hiánya
-
-Ha hiányzik
-- a) beszéd (Némult)
-- b) mozgás komponens (Mozgás - képtelen)
-
-Hatások:
-- gyengébb Erősséggel jön létre a varázslat
-- nagyobb a random hatás esélye
-- hosszabb ideig tart
-
-<br />
-
----
-### Légiesség
+### S: Légiesség
 
 TODO
 
 <br />
 
 ---
-### Kizökkenthetetlenség
+### S: Kizökkenthetetlenség
 
-kell??
+Hatás: Automatikus Siker: Összpontosítás próba (kizökkentés esetén).
 
 <br />
 
 ---
-### Őselem túltengése az Aurában
+### S: Őselem túltengése az Aurában
 
 (??)
 
 <br />
 
 ---
-### Papi fegyver áldása
+### S: Papi fegyver áldása
 
 Csak szakrális esetben legyen ez a modell! Sima "pluszegyes kardnál" plusz harcértékeket adjon.
 
-  - Előny+1: Sebzés
-  - Előny+2: Sebzés
-
-<br />
+```
+Előny+1: Sebzés
+Előny+2: Sebzés
+```
 
 ---
-### Boszmester villám Hatások
+### S: Villámcsapott
 
-Nagy Erősségnél okozhat Zavar(2,3) Státuszt is, Érzékvesztés Státuszt is akár.
+Nagy Erősségnél azonos az alábbi Státuszokkal lehet azonos:
+- `Zavar(2,3)`
+- Érzékvesztés
