@@ -42,13 +42,6 @@ Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk
 <br />
 
 ---
-## Főoldal átrendezése 🕓
-
-Tradíciókat (5. fejezet) a Mágia alá áttenni?
-
-Még ne, várjuk meg a Slan és Fejvadász Tradíciók sorsát.
-
----
 ## [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 Implementálni a csinálható részeket.

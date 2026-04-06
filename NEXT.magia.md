@@ -11,6 +11,15 @@ Feldolgozandó mágia témájú anyagok.
 <br />
 
 ---
+## Slan és Orgyilkos tradíciók
+
+Az új struktúra átvezetése Élesben.
+
+Főoldal átrendezése: Tradíciókat (5. fejezet) a Mágia alá áttenni?
+
+<br />
+
+---
 ## [RAW.magia](RAW.magia) feldolgozása
 
 Kipakolni alóla mindent saját oldalakra.
