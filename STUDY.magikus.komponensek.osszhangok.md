@@ -18,64 +18,6 @@ Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérd�
 <br />
 
 ---
-## Tartalomjegyzék
-
-- Szentek szobrai templomokon
-- Ellen-összhang és pro-összhang mechanika
-- [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalak
-- Előny/Hátrány modell, `E +/-`, Komplexitás `+/-`
-- Mágia Mechanikához: összhangok hatása Erősségre
-- Mágikus karmák
-- Mágikus Státuszok
-- Fókuszok, Emitterek: mit tápoljanak? E, vagy Komplexitás?
-- Codex összhangok
-- [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
-
-### Kérdések
-- Komponensek elhagyása mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
-- Freevo
-  - Drágakő
-- Komponensek kötelezőek legyenek
-- Melyik Tradícióknál legyen komponens? Melyik operál vele a leginkább?
-- Bónuszok
-  - Lehessen halmozni a bónuszokat?
-  - Mennyi legyen a max bónusz?
-  - Mire járjon a bónusz?
-
-### TODO
-- TODO-1: Komponenses részek a Metamágiában: [link](STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
-- TODO-2: Az Ereklyék aktiválási követelményei
-- Példákat is írni az egyes komponensek használatához
-- Jelleg szerint
-- Hatás szerint
-- Adatmező
-- Fizikai-természetes kategóriához
-- Márk megjegyzése
-
-<br />
-
----
----
-## Szentek szobrai templomokon
-
-- Összhangot adhat
-- Tegumentum forrása lehet
-
-<br />
-
----
-## Ellen-összhang és pro-összhang mechanika
-
-`A.` Negativ osszhang: x % esèly nem mukodo magiara.
-
-`B.` Előny/Hátrány
-- Kapsz egy rontás kockát (k10?)  vs  Célszám (fix?)
-- Minél több az ellen-összhang, annál több Hátrány-X -et kapsz.
-- Ugyanez a mechanika pro-összhangnál. Előny+X
-- Egységesíteni
-
-<br />
-
 ---
 ## [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalak
 
@@ -101,30 +43,21 @@ Metódus:   Kompexitás dobás deltát ad [Hátrány-2; Előny-2]
     3.fok: +1 delta
 ```
 
-<br />
+Összhang random ötletek
+- Negativ osszhang: x % esèly nem mukodo magiara.
 
----
-## Összhangok hatása Erősségre
+TODO
+- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
+- Mágikus karmák: Összevonni a Komponensek/Összhangokkal??
+- Fókuszok, Emitterek
+- Codex összhangok
+  - varázslat célja
+  - pillanatnyi hangulat
+  - helyszín hangulata
+  - együttállás
+  - beleélés érzete
 
-```
-[-3;+3] módosító
-```
 
-#### Pluszos
-- vulkán mellett tüzet varázsolni
-
-#### Mínuszos
-- tóvidéken tüzet varázsolni
-- Elátkozott vidéken gyógyítani
-
-<br />
-
----
-## Mágikus karmák
-
-Összevonni a Komponensek/Összhangokkal??
-
-<br />
 
 ---
 ## Mágikus Státuszok
@@ -141,28 +74,7 @@ Minden más **Összhang** legyen, pl. ezek is:
   - lelkiállapot
   - szimpatikus viszony a célponttal
 - környezet
-- Hangulat, összhang
-
-Példa
-- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
-
-<br />
-
----
-## Fókuszok, Emitterek
-
-⭕
-
-<br />
-
----
-## Codex összhangok
-
-  - Varázslat célja
-  - Pillanatnyi hangulat
-  - helyszín hangulata
-  - együttállás
-  - beleélés érzete
+- hangulat, összhang
 
 <br />
 
@@ -174,7 +86,6 @@ Ezek vannak jelenleg:
 - [Profán](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-prof%C3%A1n)
 
 Nem kerülnek KP-ba, a KM adja, vagy a játékos egyezik meg a KM-el, hogy felvehesse.
-
 
 Ezekből legyen pár hangulat színesítő példa-karma leírva, de lehessen újakat is alkotni kikötésekkel. Azaz legyen árnyoldala is, ne olyan legyen, ami mindig érvényesül (pl. „Ébren varázsló” :) és a KM is beleegyezzen. Versenyen csak a szabályrendszer által leírtak vehetőek fel.
 
@@ -192,7 +103,6 @@ További cizellálás: lehetnének ennek is „fokozatai” a karma nevében.
 A fentiekkel jól lehetne modellezni, hogy a legtöbb varázsló a saját, megszokott közegében erős. Aki pedig nem specializálódik, az nem is jut előnyhöz. Valamit valamiért ugye.
 
 <br />
-
 
 ---
 ## Kérdések ## ⭕
@@ -219,13 +129,16 @@ Gyűjthetsz limitált mennyiségű drágakövet, amiket kimeríthetsz, de (végl
 - Minden használat csökkenti az aktuális Aurádat
 
 
-### Komponensek kötelezőek legyenek
-
-Vagy csak könnyítést adjanak a varázsláshoz?
+### K
 
 
-### Melyik Tradícióknál legyen komponens? Melyik operál vele a leginkább?
+### Melyik Tradícióknál legyen komponens?
 
+- Melyik operál vele a leginkább?
+- komponensek kötelezőek legyenek
+- vagy csak könnyítést adjanak a varázsláshoz?
+
+__
 - Vulgármágia
 - Sámánmágiánál
 - Papi mágia
@@ -243,12 +156,6 @@ Első teszt során: max 3 bónuszt lehet összeszedni összesen.
 
 - Legyen max arány (hard limit) ? Pl. 6-ös Erősségű varázslatnak max az 50%-át (3) lehet megspórolni?
 - Összeadódjanak a Komponens bónuszok és a csoportos varázslás bónuszai? - Igen, de legyen hard limit (?)
-
-#### Mire járjon a bónusz?
-
-- a.) Komplexitást könnyítse ??
-- b.) Erősséget könnyítse ??
-- c.) mindkettőt   - ez lenne egyelőre?
 
 <br />
 
@@ -273,15 +180,6 @@ Azt totál lefedi ez a fejezet. Megírni.
 
 - Erő megnöveléséhez medvekarom, stb.
 - Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb. Sőt esetleg a “cél” állatnak is egy darabkája. Pl medvekarom.
-
-<br />
-
----
-## Jelleg szerint
-
-- együttállás (ideiglenes, alkalmi)
-- elhasználás / feláldozás (pecsét, ami megsemmisül; érzelmet feláldoz)
-- folyamatos (pl. egy ereklye kisugárzása)
 
 <br />
 
