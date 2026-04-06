@@ -43,5 +43,3 @@
   ($Harcértékek.$I$59=$Data.$S$32)
   ($Harcértékek.$I$59=$Data.$S$32)  AND ($Alapértékek.C18<$Data.S33)
 ```
-
----
