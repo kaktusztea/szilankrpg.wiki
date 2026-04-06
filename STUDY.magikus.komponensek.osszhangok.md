@@ -6,7 +6,6 @@ A  gerinc és főkategóriák az éles anyagban már megvannak.
 
 <br />
 
-
 ---
 ## ⭕TODO
 
@@ -32,8 +31,7 @@ Feldolgozni az oldalon levő nyers anyagokat. Frissíteni, aktualizálni, kérd�
 - Codex összhangok
 - [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
 
-
-Kérdések
+### Kérdések
 - Komponensek elhagyása mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
 - Freevo
   - Drágakő
@@ -44,7 +42,7 @@ Kérdések
   - Mennyi legyen a max bónusz?
   - Mire járjon a bónusz?
 
-TODO
+### TODO
 - TODO-1: Komponenses részek a Metamágiában: [link](STUDY.magia.metamagia#var%C3%A1zsl%C3%A1si-komponens-hi%C3%A1nya)
 - TODO-2: Az Ereklyék aktiválási követelményei
 - Példákat is írni az egyes komponensek használatához
