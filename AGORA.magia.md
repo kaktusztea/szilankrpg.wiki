@@ -41,6 +41,44 @@ Védelem (papi oltár, varázslói jel, stb) boszorkány, varázsló, bm, pap m�
 <br />
 
 ---
+## 🟣Freevo: Drágakő, mint tároló
+
+Gyűjthetsz limitált mennyiségű drágakövet, amiket kimeríthetsz, de
+
+pro
+- Mágia slotot ad (?)
+
+con:
+- a Drágakövet meg kell kötnöd az Aurádban
+- (végleg) elhasználódhat
+- minden használat csökkenti az aktuális Aurádat
+
+<br />
+
+
+---
+## Komponensek, mérgek, szerek kikeverése
+
+Ezt a hármas szintezést valahogy befűzni.
+
+- tábori felszerelés
+- saját labor
+- egyetemi labor (csúcs)
+
+<br />
+
+---
+## Fizikai-természetes kategóriához
+
+Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szintezést
+
+- tábori felszerelés
+- saját labor
+- egyetemi labor (csúcs)
+
+<br />
+
+---
 ## Mágikus Buff hogyan működjön
 
 Ne direktben harcértékeket tápoljon!

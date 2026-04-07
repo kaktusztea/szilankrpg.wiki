@@ -101,6 +101,8 @@ VAGY
   - negatív hatásait mindig ki tudja fejteni  (???)
 - mi az érdeke az ereklyének? Miért éri meg neki, hogy nagy Aurát kötnek meg benne.
 
+⭕TODO: Ereklyék aktiválási követelményei
+
 <br />
 
 ---

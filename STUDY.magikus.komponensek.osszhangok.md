@@ -1,8 +1,8 @@
 # Mágikus Komponensek, Összhangok
 
-## → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) főfejezet
+## → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) kategóriái
 
-A gerinc és főkategóriák az éles anyagban már megvannak.
+## →[Mágikus Hatások, Státuszok](STUDY.magikus.komponensek.osszhangok) (kapcsolódik)
 
 <br />
 
@@ -17,36 +17,6 @@ Az ott levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / dedupl
 
 <br />
 
-## Kapcsolódik
-
-- [Mágikus Hatások, Státuszok](STUDY.magikus.komponensek.osszhangok)
-
-<br />
-
----
----
-## RAW random
-
-- Negatív összhang: x % esély nem működő mágiára
-- Mágikus karmák: Összevonni a Komponensek/Összhangokkal??
-- Fókuszok, Emitterek mint Összahangok, Komponensek
-- Beszéd, Mozgás komponens hiánya (valamilyen Státusz hatására is akár
-  - gyengébb Erősséggel jön létre a varázslat
-  - nagyobb a random hatás esélye
-  - hosszabb ideig tart
-
-<br />
-
-## Ezeket [Éles anyag kategóriákba](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) soroljuk be?
-
-- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
-- Codex összhangok
-  - varázslat célja
-  - pillanatnyi hangulat
-  - helyszín hangulata
-  - együttállás
-  - beleélés érzete
-
 ---
 ---
 ## Bónuszok kezelése ‼️
@@ -54,98 +24,80 @@ Az ott levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / dedupl
 ```
 Összhang:
   Erősség delta [-3;+3]
+  x % esély nem működő mágiára (negatívnál)
 
 Komponens:
   Kompexitás érték deltát ad
+  Hiánya is?? ⭕
 
 Komponens túltelítése:
   (Metamágia formula)
   Kompexitás érték deltát ad
 
-Metódus:
+Metódus fortély foka:
   Kompexitás dobás delta
   [Hátrány-2; Előny-2]
     1.fok: -1 delta
     2.fok: +0
     3.fok: +1 delta
+
+Karma Háttér [-5;+5] ??
 ```
 
 - Lehessen-e halmozni a bónuszokat? (Első teszt során: `max 3` bónusz összesen).
 - Legyen max arány (hard limit) ? Pl. 6-ös Erősségű varázslatnak max az 50%-át (3) lehet megspórolni?
 - Összeadódjanak a Komponens bónuszok és a csoportos varázslás bónuszai? - Igen, de legyen hard limit (?)
+- [Komponens túltelítése](STUDY.magia.metamagia#komponens-t%C3%BAltel%C3%ADt%C3%A9se) formula
 
 <br />
 
 ---
-## [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
+## Alapkomponensek
 
-Ezek vannak jelenleg:
-- [Aura összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-aura%C3%B6sszhang)
-- [Profán](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-prof%C3%A1n)
-
-Nem kerülnek KP-ba, a KM adja, vagy a játékos egyezik meg a KM-el, hogy felvehesse.
-
-Ezekből legyen pár hangulat színesítő példa-karma leírva, de lehessen újakat is alkotni kikötésekkel. Azaz legyen árnyoldala is, ne olyan legyen, ami mindig érvényesül (pl. „Ébren varázsló” :) és a KM is beleegyezzen. Versenyen csak a szabályrendszer által leírtak vehetőek fel.
-
-Ha valaki több ilyen karmát akar felvenni, az nem baj, de ne üssék egymást és csak a KM-el egyeztetve!
-
-Sőt: lehetne úgy, hogy bizonyos szint fölött kötelezően fel kell venni ilyeneket és a KM mondja meg a hatást!! :)
-Tehát ha a karakter folyton éjszaka sunnyogva varázsolt, akkor megkapja pl a „**Sötétben varázsló**” összhang-karmát. Ennek hatására viszont nappal hátrány sújtja.
-
-További cizellálás: lehetnének ennek is „fokozatai” a karma nevében.
-
-⚡**Példa 1**: Ármánd a varázsló évek óta éjszaka sunnyogva végzi mágiája segítségével orgyilkosságait. A KM-től megkapja a „Sötétben varázsló (10%)” karmát. Ekkor éjszaka 10% „leárazás” van a varázslataira, nappal viszont ugyanennyivel többet kell rájuk költenie.
-
-⚡**Példa 2**: „'Füst' a rettegett árnyvarázsló, aki egyesek szerint már évszázadok óta riogatja Ifin nemességét néha – több évtizedenként talán csak egyszer-egyszer – feltűnik és nyomtalanul elragad egyet a gőgös seregletből. Állítólag sötéttel táplálkozik, azt lélegzik, az kering az ereiben.” A KM – figyelembe véve, hogy 'Füst' gyakorlatilag a sötétség része lett – megadja neki a „**Sötétben varázsló** (`50%`)” karmát. Valójában persze már korábban megkapta ennek a `10`, `20`, `30`, majd `40%`-os „verzióját” is.
-
-A fentiekkel jól lehetne modellezni, hogy a legtöbb varázsló a saját, megszokott közegében erős. Aki pedig nem specializálódik, az nem is jut előnyhöz. Valamit valamiért ugye.
+ varázsláshoz szükséges alapkomponensek:
+- mozdulatok
+- beszéd
+- fizikai kellék
+- Állandó komponensek hiánya (hatás negatív vagy pozitív?)
+  - levegő
+  - élőlények jelenléte (végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában)
 
 <br />
 
----
-## Komponensek elhagyása mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
+### alapkomponensek spontán elhagyása
+
+Valamilyen Státusz hatására is akár (Némaság)
+
+```
+1 db alapkomponens hiánya
+  a. +3 szint Komplexitás ???
+  b. -Erősség
+  c. nagyobb random hatás
+  d. hosszabb ideig tart
+```
+
+### alapkomponensek tudatos elhagyása
+
+Mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
 
 - `< 6`: anyagi komponenesek kellenek
 - `6-9`: már nem kell anyagi komponens sem
 - `10-12`:  már tisztán gondolattal is megy, nem kellenek varázsszavak.
 
-Ha a varázsláshoz szükséges komponens hiányzik, mi legyen?
-- mozdulatok
-- beszéd
-- fizikai kellék
+<br />
 
-```
-1 db komponens hiánya
- → Hatás: +3 szint Komplexitás ???
-```
+---
+## Komponensek hatás mechanikája
 
-### 🟣 Freevo
-- `A.` megfelelő típusú varázslatok   🟢Bálint: ez mit jelent?
-- `B.` mindegy mi az, de vannak valamilyen komponensek
-  - minél többet teszel bele, annál könnyebb ellőni
-  - Erősséget növel vagy Komplexitást csökkent
-
-## Drágakő, mint tároló
-
-Gyűjthetsz limitált mennyiségű drágakövet, amiket kimeríthetsz, de
-
-pro
-- Mágia slotot ad (?)
-
-con:
-- a Drágakövet meg kell kötnöd az Aurádban
-- (végleg) elhasználódhat
-- minden használat csökkenti az aktuális Aurádat
+Melyik legyen?
+- könnyít (bónusz)
+- követelmény (e nélkül nem megy)
 
 <br />
 
 ---
 ### Melyik Tradícióknál legyen komponens?
 
-- Melyik operál vele a leginkább?
-- komponensek kötelezőek legyenek vagy csak könnyítést adjanak a varázsláshoz?
-
-Tradíciók:
 - Vulgármágia
 - Sámánmágiánál
 - Papi mágia
@@ -154,24 +106,7 @@ Tradíciók:
 <br />
 
 ---
-## TODO: Az Ereklyék aktiválási követelményei
-
-Azt totál lefedi ez a fejezet. Megírni.
-
-<br />
-
----
-## Hatás szerint
-
-- könnyít (bónusz)
-- követelmény (e nélkül nem megy)
-
-TODO: hogy jelenítsük meg az adatlapon?
-
-<br />
-
----
-## Adatmező
+## Adatmező Formuláknál (Komponens/Összhang)
 
 Minden varázslatnál lenne ilyen adatmező. Példa:
 
@@ -182,36 +117,46 @@ Komponens/Összhang {bónusz/követelmény}: "együttállás: túlvilági lény 
 
 <br />
 
-
 ---
-## 🟡Márk: Állandó komponensek hiánya
+## Ezeket melyik [kategóriákba](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) soroljuk be?
 
-Vannak komponensek, amik mindig jelen vannak. Igazából minden varázslatnak a részei, csak fel sem tűnik.
-
-- levegő
-- élőlények jelenléte
-
-
-El lehet gondolkozni azon, ha kivesszük ezeket a komponenseket, akkor mi történik. Ez lehet negatív, de akár pozitív hatás is a varázsló szempontjából.
-
-Az értelmes lények hiánya/nagy száma is lehet komponens. Azaz a végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában.
-
-<br />
-
-
----
-## Fizikai-természetes kategóriához
-
-Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szintezést
-
-- tábori felszerelés
-- saját labor
-- egyetemi labor (csúcs)
+- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
+- Codex összhangok
+  - varázslat célja
+  - pillanatnyi hangulat
+  - helyszín hangulata
+  - együttállás
+  - beleélés érzete
 
 <br />
 
 ---
-## Példákat is írni az egyes komponensek használatához
+## [Karma Háttér összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md#karma-háttér-összhang)
+
+Ezek vannak jelenleg:
+- [Aura összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-aura%C3%B6sszhang)
+- [Profán](https://github.com/kaktusztea/szilankrpg/blob/master/md/023_karma_hatterek.md#-m%C3%A1gia-prof%C3%A1n)
+
+⭕ Mágikus karmák: Beolvasszuk a Komponensek/Összhangok rendszerbe?
+
+- Bónusz: `[-5;+5]`
+- A nevükben egy szám is, ami a bónusz nagyságát írja le
+- ingyenesek
+- KM adja, vagy a játékos egyezik meg a KM-el, hogy felvehesse
+- Legyen árnyoldala is, ne olyat, ami mindig érvényesül (pl. „Ébren varázsló”) 
+- a karmák ne üssék egymást
+- X.TSz felett kötelezően fel kell venni (?) ilyeneket és a KM mondja meg a hatást!
+
+⚡**Példa 1**: Ármánd a varázsló évek óta éjszaka sunnyogva végzi mágiája segítségével orgyilkosságait. A KM-től megkapja a „Sötétben varázsló `+1`” karmát. Ekkor éjszaka `1E`-vel alacsonyabb Slot-ból varázsolhat minden mágiát, nappal viszont ugyanennyivel többet kell rájuk költenie.
+
+⚡**Példa 2**: „'Füst' a rettegett árnyvarázsló, aki egyesek szerint már évszázadok óta riogatja Ifin nemességét néha – több évtizedenként talán csak egyszer-egyszer – feltűnik és nyomtalanul elragad egyet a gőgös seregletből. Állítólag sötéttel táplálkozik, azt lélegzik, az kering az ereiben.” A KM – figyelembe véve, hogy 'Füst' gyakorlatilag a sötétség része lett – megadja neki a „**Sötétben varázsló** `+5`” karmát. Valójában persze már korábban megkapta ennek a `+1/+2/+3/+4` „verzióját” is.
+
+A fentiekkel jól lehetne modellezni, hogy a legtöbb varázsló a saját, megszokott közegében erős. Aki pedig nem specializálódik, az nem is jut előnyhöz. Valamit valamiért ugye.
+
+<br />
+
+---
+## TODO: Példákat írni egyes komponensek használatához
 
 - Erő megnöveléséhez medvekarom, stb.
 - Fizikai átváltoztatáshoz kell az áldozat egy személyes tárgya, vagy hajszála, stb. Sőt esetleg a “cél” állatnak is egy darabkája. Pl medvekarom.
