@@ -107,12 +107,14 @@ Mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
 Minden varázslatnál lenne ilyen adatmező. Példa:
 
 ```
-Komponens/Összhang {bónusz/követelmény}
-    ((jelleg)): (Komponens kategória) (alkategória)
+Template:
+  Komponens/Összhang {bónusz/követelmény}
+    - ((jelleg)): (Komponens kategória) - (alkategória)
 
 
-Összhang: "Együttállás: túlvilági lény jelenléte"
-    ()
+Példa:
+  (Ö)sszhang követelmény
+    - Együttállás: "Lény: túlvilági - jelenléte"
 ```
 
 <br />
