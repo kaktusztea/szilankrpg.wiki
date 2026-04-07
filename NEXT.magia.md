@@ -4,12 +4,6 @@ Feldolgozandó mágia témájú anyagok.
 
 <br />
 
-## Mágikus komponensek, összhangok
-
-**[STUDY](STUDY.magikus.komponensek.osszhangok)** oldalt feldolgozni.
-
-<br />
-
 ---
 ## Slan és Orgyilkos tradíciók
 
