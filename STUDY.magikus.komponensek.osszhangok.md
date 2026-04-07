@@ -2,22 +2,19 @@
 
 ## → [Mágikus komponensek, összhangok](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) kategóriái
 
-## →[Mágikus Hatások, Státuszok](STUDY.magikus.komponensek.osszhangok) (kapcsolódik)
+## → [Mágikus Hatások, Státuszok](STUDY.magikus.komponensek.osszhangok) (kapcsolódik)
 
 <br />
 
 ---
----
-## Deduplikálni
+## [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) és [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldalon
 
-Az ott levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / deduplikálni. Védő Amulettekre hivatkozni
+A "Képzettségek másodlagos hatásai" bekezdést szinkronba hozni a komponensekkel.
 
-- [Mágiaellenállás](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md) oldal
-- [Mágia akarata](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_04_magia_akarata.md) oldal
+Védő Amulettekre hivatkozni.
 
 <br />
 
----
 ---
 ## Bónuszok kezelése ‼️
 
@@ -54,11 +51,11 @@ Karma Háttér [-5;+5] ??
 ---
 ## Alapkomponensek
 
- varázsláshoz szükséges alapkomponensek:
+ Varázsláshoz szükséges alapkomponensek:
 - mozdulatok
 - beszéd
 - fizikai kellék
-- Állandó komponensek hiánya (hatás negatív vagy pozitív?)
+- állandó komponensek (hiányuk lehet negatív, de pozitív is)
   - levegő
   - élőlények jelenléte (végtelen erdőben máshogy működnek egyes varázslatok, mint Erion belvárosában)
 
@@ -66,7 +63,7 @@ Karma Háttér [-5;+5] ??
 
 ### alapkomponensek spontán elhagyása
 
-Valamilyen Státusz hatására is akár (Némaság)
+Valamilyen Státusz hatására is akár [Bénultság (2) Paralízis - Némaság](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-b%C3%A9nults%C3%A1g-2-paral%C3%ADzis).
 
 ```
 1 db alapkomponens hiánya
@@ -87,9 +84,8 @@ Mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
 <br />
 
 ---
-## Komponensek hatás mechanikája
+## Komponensek hatás mechanikája mi legyen?
 
-Melyik legyen?
 - könnyít (bónusz)
 - követelmény (e nélkül nem megy)
 
@@ -111,8 +107,12 @@ Melyik legyen?
 Minden varázslatnál lenne ilyen adatmező. Példa:
 
 ```
-Komponens/Összhang {bónusz/követelmény}: "együttállás: túlvilági lény jelenléte"
+Komponens/Összhang {bónusz/követelmény}
     ((jelleg)): (Komponens kategória) (alkategória)
+
+
+Összhang: "Együttállás: túlvilági lény jelenléte"
+    ()
 ```
 
 <br />
