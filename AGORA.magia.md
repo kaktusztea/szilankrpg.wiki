@@ -55,6 +55,10 @@ con:
 
 <br />
 
+---
+## [Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)
+
+Végigmenni a fenti oldal kérdésein.
 
 ---
 ## Komponensek, mérgek, szerek kikeverése
@@ -64,29 +68,6 @@ Ezt a hármas szintezést valahogy befűzni.
 - tábori felszerelés
 - saját labor
 - egyetemi labor (csúcs)
-
-<br />
-
----
-## Fizikai-természetes kategóriához
-
-Szerek, mérgek kikeverése - követelmények közé valahogy ezt a hármas szintezést
-
-- tábori felszerelés
-- saját labor
-- egyetemi labor (csúcs)
-
-<br />
-
----
-## Mágikus Buff hogyan működjön
-
-Ne direktben harcértékeket tápoljon!
-
-Freevo:
-- "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
-- Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
-- "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
 
 <br />
 
@@ -471,6 +452,18 @@ Arkánum-szintű randomitás?
 ## Istenek jellemzői
 
 [link](STUDY.istenek.jellemzoi)
+
+<br />
+
+---
+## Mágikus Buff hogyan működjön
+
+Ne direktben harcértékeket tápoljon!
+
+Freevo:
+- "Arel pap varázsol az íjásznak sasszemet (félhomályban levonás nélkül céloz)."
+- Arel pap ad a harcosnak sasszárnyat (repül a karakter, vagy legalább mondjuk 2x akkora távolságra ugrál)."
+- "Noir pap varázsol rád szerencsét, azaz kapsz szerencsekockát. Egyszer tudod használni, és megduplázhatod az egyik dobásodban eldobott kockák számát."
 
 <br />
 
