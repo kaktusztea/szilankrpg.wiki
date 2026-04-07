@@ -27,25 +27,25 @@ Az ott levő "Képzettségek másodlagos hatásai"-val szinkronba hozni / dedupl
 ---
 ## RAW random
 
-
-@"Szilánk komponensek, összhangok - sorting" jegyzetlap felhasználható!
-
 - Negatív összhang: x % esély nem működő mágiára
-- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
 - Mágikus karmák: Összevonni a Komponensek/Összhangokkal??
 - Fókuszok, Emitterek mint Összahangok, Komponensek
-- Codex összhangok
-  - varázslat célja
-  - pillanatnyi hangulat
-  - helyszín hangulata
-  - együttállás
-  - beleélés érzete
 - Beszéd, Mozgás komponens hiánya (valamilyen Státusz hatására is akár
   - gyengébb Erősséggel jön létre a varázslat
   - nagyobb a random hatás esélye
   - hosszabb ideig tart
 
 <br />
+
+## Ezeket [Éles anyag kategóriákba](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md) soroljuk be?
+
+- "túl sok a kóbor, kárhozott lélek itt, nem tudok asztrális nyugalmat varázsolni!"
+- Codex összhangok
+  - varázslat célja
+  - pillanatnyi hangulat
+  - helyszín hangulata
+  - együttállás
+  - beleélés érzete
 
 ---
 ---
