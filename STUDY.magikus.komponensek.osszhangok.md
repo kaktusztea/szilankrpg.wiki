@@ -102,7 +102,7 @@ Mágia Tradíció vagy Arkánum képzettség szintjeihez kötve?
 <br />
 
 ---
-## Adatmező Formuláknál (Komponens/Összhang)
+## Adatmező Formuláknál ([Komponens/Összhang](https://github.com/kaktusztea/szilankrpg/blob/master/md/105_magikus_komponensek_osszhangok.md))
 
 Minden varázslatnál lenne ilyen adatmező. Példa:
 
