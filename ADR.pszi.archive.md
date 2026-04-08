@@ -19,7 +19,7 @@
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Magasmágia Tradíció)`
   - Ha nincs meg mindkettő ("Magasmágia Tradíció" képzettség, "Pszí használat" képzettség) minimum 3.szinten, **akkor nem tud a karakter varázsolni!**
 - Slan pszí
-  - [Slan tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/053_02_slan_tradicio.md) képzettség része (adja ingyen)
+  - Slan tradíció képzettség része (adja ingyen)
   - Spéci diszciplínákat lásd a "Slan tradíció" leírásánál
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Slan Tradíció)`
   - Chi harc diszciplínái: ezek külön **képzettségek**: ⭕️Aranyharang, Belső idő, Harcmeditáció, Kiáltás⭕️
