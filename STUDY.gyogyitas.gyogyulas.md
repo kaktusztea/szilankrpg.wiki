@@ -2,7 +2,7 @@
 
 Hogy menjen a gyógyítás, gyógyulás a rendszerben.
 
-Éles anyag: [Gyógyítás, Gyógyulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_gyogyitas_gyogyulas.md) főfejezet
+Éles anyag: [Gyógyítás, Gyógyulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_gyogyitas_gyogyulas.md) főfejezet
 
 <br />
 

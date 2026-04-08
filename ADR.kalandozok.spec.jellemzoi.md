@@ -9,7 +9,7 @@ Narratív pontok, amelyet csak a Játékos Karakterek kapnak.
 
 
 ---
-### ✅ [Gyorsabb gyógyulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_gyogyitas_gyogyulas.md)
+### ✅ [Gyorsabb gyógyulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_gyogyitas_gyogyulas.md)
 
 A többi halandóhoz képest gyorsabb gyógyulás (például egy törött végtag napok, és nem hetek alatt gyógyul meg).
 

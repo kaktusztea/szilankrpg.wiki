@@ -40,7 +40,7 @@
 
 ### **Új fejezetek**
 
-- [Példa karakterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/170_pelda_karakterek.md) főfejezet
+- [Példa karakterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_pelda_karakterek.md) főfejezet
 
 ### **Dokumentumok**
 

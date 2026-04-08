@@ -25,7 +25,7 @@
     - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
     - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
-- `7.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_szituaciok.md) meghatározása (Történelemismeret, humán próbák)
+- `7.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása (Történelemismeret, humán próbák)
 - `8.` **GAME**: [Feature tesztek](feature.teszt)
 - `9.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 - `10.` MAGUS alternatív rendszerek fórumban topikot nyitni: `https://lfg.hu/forum/forum/326-alternativ-rendszerek/`

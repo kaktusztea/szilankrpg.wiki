@@ -3,9 +3,9 @@
 
 ### Éles anyagok és hiányosságaik
 
-- [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_meregrendszer.md)
-  - [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md): Hatás súlyossága kérdéses részeinek kidolgozása
-  - [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/153_meregerzekeles.md): Méregkeverés próba alap célszám
+- [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
+  - [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md): Hatás súlyossága kérdéses részeinek kidolgozása
+  - [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_meregerzekeles.md): Méregkeverés próba alap célszám
 - [Meregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/meregkeveres.md): Megjegyzések bekezdés alatti részek konszolidálása
 
 
@@ -123,6 +123,6 @@ Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 <br />
 
 ---
-### [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/151_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
+### [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
 
 Jók az értékek a táblázatban?

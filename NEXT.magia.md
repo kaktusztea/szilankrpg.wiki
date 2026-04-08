@@ -26,7 +26,7 @@ Kipakolni alóla mindent saját oldalakra.
 - [Éles: Mágiaellenállás oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/103_03_magiaellenallas.md#m%C3%B3dos%C3%ADt%C3%B3-amulett-var%C3%A1zst%C3%A1rgy-ereklye) alatt vannak jelenleg leírva
 - [STUDY: Amulettek](STUDY.varazstargyak) oldal alján → itt dolgozni az amulettek készítését, jellemzőit ⭕
 
-Ha a STUDY kész, ide bemásolni az anyagot: [Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/130_varazstargyak.md#amulettek)
+Ha a STUDY kész, ide bemásolni az anyagot: [Éles: Varázstárgyak: Amulettek](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#amulettek)
 
 <br />
 
