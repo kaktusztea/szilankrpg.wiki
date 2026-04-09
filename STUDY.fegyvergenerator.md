@@ -67,11 +67,9 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - kétkezes:    SP:-4 ha 1 kézzel van forgatva
 - sebzés típusai 🔁
   - szúró
-  - vágó
-  - zúzó
-- íves
-  - 0
-  - 1: SP:+2 páncéltalan ellen
+  - vágó, egyenes: TÉ/VÉ:+1
+  - vágó, ives: SP:+2 páncéltalan ellen, nagyobb méregadagot tárolhat
+  - zúzó: +3 SP merev véretk ellen
 - kampós
   - 0
   - 1: ⭕
@@ -80,6 +78,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - 1
     - Pontra támadás manőverre: +2
     - Csak Szúró lehet
+    - Csak egykezes lehet
     - Negatívum: ⭕
     - Ár: +20x
 - szálfegyver nyél (set)
@@ -90,15 +89,15 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 - övön hordható
   - 0
   - 1: ⭕
-- plusz fejdarab (szám)
+- fejdarab (szám)
   - 0
-  - 1: TÉ:-2
-  - 2: TÉ:-4
-  - 3: TÉ:-6
+  - 1: 0
+  - 2: TÉ:-2
+  - 3: TÉ:-4
 - manőver bónuszok (lista)
 - utazásnál akadályoztat
   - 0: nem akadályoz
-  - 1: ⭕
+  - 1: lándzsa, kétfejű
   - 2
     - ostromfegyverek (pika, stb)
     - teljes vért
@@ -133,6 +132,8 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - SP: +0
 - Kés
   - pengés
+  - sebzés típusai
+    - vágó, ives
   - TÉ: 1, VÉ: 1, SP: +1
 ```
 
@@ -142,6 +143,9 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 # Fegyverek
 - Tőr
   - pengés
+  - sebzés típusai
+    - szúró
+    - vágó, egyenes
   - TÉ: 2, VÉ: 2, SP: +2
 - Furkósbot
   - TÉ: 1, VÉ: 1
@@ -166,6 +170,12 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - egykezes
   - pengés
   - SP: 4 ⭕Ezt próbáluk elérni mechanikával⭕
+- rapir
+  - pengés
+  - sebzés típusai
+    - szúró
+    - vágó, egyenes
+  - TÉ:5, VÉ: 5, SP: ⭕X
 - Fokos
   - egykezes
 - Bot, közepes
@@ -300,9 +310,12 @@ A lándzsa a default fegyver (`1x`). A kard **ehhez képes** drága.
 ### Slan kard
 
 ```
-- fegyverhossz: 5
-- íves
+- fegyverhossz: 3
+- másfélkezes
 - pengés
+- sebzés típusai
+  - vágó, íves
+  - szúró
 - fém-idea: acél
 - idea: 2,3,4
   - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
@@ -315,8 +328,10 @@ A lándzsa a default fegyver (`1x`). A kard **ehhez képes** drága.
 
 ```
 - fegyverhossz: 5
+- másfélkezes
 - pengés
-- íves
+- sebzés típusai
+  - vágó, íves
 - fegyver-idea: 3,4
 - fém-idea: ⭕X? (feketeacél)
 ```

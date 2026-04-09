@@ -85,7 +85,7 @@ TÉ dobás bónusz
 
 ## 🟢Bálint: Új Fárasztás modell @🟣Freevo
 
-🔵Agóra: legyen ez, a mértéke még kérdéses.
+🔵Agóra: legyen ez, a mértéke még kérdéses. Próbáljuk ki a Bálint félét.
 
 - Csak Alappenge és Pengeelőny helyzetet különböztetünk meg
 - Nem is kell támadást dobni❗❗
@@ -110,6 +110,8 @@ Max 4 VÉ csökkentés 🟢Bálint
 
 ---
 ## 🟢Bálint: Fárasztás blokkolása harci taktika
+
+🔵Agóra: Ne legyen
 
 ```
 🔆MODELL-A
@@ -156,10 +158,11 @@ Max 4 VÉ csökkentés 🟢Bálint
 
 ```
 ⭕Hangolni még
-Zúzó:  +3 SP _fém_ vértek ellen
+Zúzó:  +3 SP merev vértek ellen
 Szúró: +3 SP láncing és alatta
-Vágó:  +1 SP vért nélkül és bőrvért alatt
-Vágó+Íves: +2 SP vért nélküli ellen
+Vágó, egyenes: +1 SP vért nélkül, posztó, fkabát
+Vágó, ives: +2 SP vért nélküli ellen,
+            természetes páncél ellen
 ```
 
 | Vért kategória | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
@@ -167,9 +170,9 @@ Vágó+Íves: +2 SP vért nélküli ellen
 | Posztó / Bunda |      4      |      4      | Lánc alatti, Bőr alatti |
 | Fegyverkabát   |      6      |      8      | Lánc alatti, Bőr alatti |
 | Bőrpáncél      |      8      |     14      | Lánc alatti             |
-| Lánc / Sodrony |     10      |     10      | Fém és Lánc             |
-| Pikkelyvért    |     15      |     10      | Fém                     |
-| Lemezpáncél    |     20      |      8      | Fém                     |
+| Lánc / Sodrony |     10      |     10      | Fém, lánc               |
+| Pikkelyvért    |     15      |     10      | Fém, merev              |
+| Lemezpáncél    |     20      |      8      | Fém, merev              |
 
 ### Energia sebzés SFÉ külön
 
@@ -254,21 +257,9 @@ AI teszt harc ezek között:
 <br />
 
 ---
-## 🟡Márk: Taktikák, amiket talán fortélyhoz kéne kötni @🟣Freevo
-
-Ezen fortélyok hiányában ne is lehessen megpróbálni az adott Harci taktikát.
-
-```
-- Plusz támadás taktika   - Harckeret növelés fortély ✅
-- Sűrű taktika            - Daráló fortély  vagy  egy új fortély ❓
-- Támadás erőből          - Támadás erőből fortély ✅
-- Visszafogott taktika    - Harci anatómia fortély ❓
-```
-
-<br />
-
----
 ## [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) @🟣Freevo
+
+🔵Agóra: +1 KÉ/fok
 
 - 🟡Márk: nevezzük át "Gyorsabb támadás"-ra
 - 🟡Márk: Legyenek új bónuszai
@@ -297,6 +288,8 @@ Adjon `+1 KÉ` is fixen.
 Mindkét fogalom használva van doksi-szerte, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen `1`-et használni.
 
 Melyiket?
+
+🔵Agóra: Nehézség - a kategóriája. A Célszám az a konkrét szám.
 
 <br />
 
