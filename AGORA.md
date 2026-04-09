@@ -146,6 +146,217 @@ Max 4 VÉ csökkentés 🟢Bálint
 <br />
 
 ---
+## 🟢 Bálint: `1 db` vért SFÉ @🟣Freevo
+
+🔵Agóra: OK az 1 db SFÉ, sebzés típus bónuszok OK.
+
+🟡 Márk: Tetszik, még nézzük át közösen.
+
+✅ A Fegyvereknek (!) lenne sebzésbónuszuk.
+
+❌ A `[Hátrány-2; Előny+2]` skálán mozgás NEM jó, mert lassít és már amúgy is mozgunk a Támadódobás `16-19; 20` értékei, vagy Harci Szituációk hatására.
+
+### Fegyver sebzés típusok
+
+```
+Zúzó
+  +3 SP merev vértek ellen
+Szúró
+  +3 SP láncing és alatta
+Vágó, egyenes
+  +1 SP vért nélkül, posztó, fkabát
+  TÉ/VÉ:+1
+Vágó, ives
+  +2 SP vért nélküli ellen,
+  természetes páncél ellen.
+  Nagyobb méregadagot tárolhat
+```
+
+| Vért kategória | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
+| -------------- | :---------: | :---------: | ----------------------- |
+| Posztó / Bunda |      4      |      4      | Lánc alatti, Bőr alatti |
+| Fegyverkabát   |      6      |      8      | Lánc alatti, Bőr alatti |
+| Bőrpáncél      |      8      |     14      | Lánc alatti             |
+| Lánc / Sodrony |     10      |     10      | Fém, lánc               |
+| Pikkelyvért    |     15      |     10      | Fém, merev              |
+| Lemezpáncél    |     20      |      8      | Fém, merev              |
+
+### Energia sebzés SFÉ külön
+
+Mágikus lövedék típusok ellen.
+
+### 🔆 Becsült sebesség-növekedés, kognitív teher csökkenés játék alatt
+
+`1.` **Kommunikációs „ping-pong” csökkenése:** Az eredeti rendszerben a védekezőnek meg kell várnia a sebzés típusának közlését, mielőtt egyáltalán elkezdené keresni az értéket a lapján. Az új rendszerben a védekező már a k10-es dobás pillanatában tudja, mi a fix száma, amit le fog vonni, függetlenül attól, mivel ütik meg.
+
+`2.` **Karakterlap keresési ideje:** Egy 4 oszlopos táblázat (Szúró, Vágó, Zúzó, Energia) pásztázása helyett a szem azonnal rátapad az egyetlen „Fizikai SFÉ” értékre. Ez hitenként 1-2 másodperc nyereség, ami egy 4 fős csapat és sok ellenfél esetén körönként fél-egy percet jelenthet.
+
+`3.` **KM tehermentesítése:** A KM-nek (aki gyakran több különböző NJK-t kezel) nem kell fejben tartania vagy jegyzetelnie a szörnyek `3-4`-féle `SFÉ`-jét, elég egyetlen számot felírnia a neveik mellé (pl. Ork: 10/12).
+
+`4.`**Páncéltípus megállapítása:** A támadó feladata némileg nőtt, hogy a harc elején meg kell kérdeznie a vért kategóriáját.
+
+`5.` Játékon kívül. A Páncél generálása is egyszerűsödik.
+
+<br />
+
+---
+## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md) @🟣Freevo
+
+🔵Agóra: ezt még kidolgozni közösen.
+
+```
+1 pont: Könnyűvért 50%+ fedésben
+2 pont: Merevvért 50%+ fedésben
+```
+
+🟡Márk: 2 db bünti kategória, amik kalandozás közben jönnek elő.
+
+Teljes vért, Nagy pajzs: cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha folyton rajtad van) rohadt kimerítő. Hatása:
+
+```
+Státusz: Fizikai (2)
++ 1/4 távot tudsz megtenni naponta.
+  Ez hátráltatja a csapatot.
++ lovat is csesztetik a nagy tárgyak, macera a karbantartás.
+  Alacsony MGT szupervértekre IS vonatkozik!
+```
+
+Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
+```
+Státusz: Fizikai (1)
++ 1/2 távot tudsz megtenni naponta
+  Ez hátráltatja a csapatot.
+```
+
+Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
+
+<br />
+
+---
+## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) + [Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s)
+
+Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támadást használ fel.
+
+[Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s) megkötései jelenleg:
+- VÉ csökkentés: az így végrehajtott támadások **NEM** okoznak `VÉ` csökkentést.
+- Körönként maximum `1x` alkalmazható
+
+<br />
+
+---
+## 🟡Márk: Fájdalomtűrés megszűnjön? @🟣Freevo
+
+Helyette maradjon az [Összpontosítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osszpontositas.md) csak és az vegye át az ex-Fájdalomtűrés szerepét IS.
+
+🟢Bálint: tök másra vannak. A Fájdalomtűrés kell az átlag harcosnak is. Az Összpontosítás leginkább mágikus, pszionikus necces helyzetekben. kell. Egy gyökér harcos ne tudja már a másodikat is - csak mert bírni akarja a fájdalmat (és csökkenteni a TÉ levonást).
+
+<br />
+
+---
+## 🟡Márk: felesleges a max HM érték. Legyen unlimited @🟣Freevo
+
+AI teszt harc ezek között:
+- `1.` karakter: Hegy Max HM értékkel + harci fortélyokkal
+- `2.` karakter: Hegy unlimited Max HM-mel, ezáltal kevesebb fortéllyal
+
+🟢Bálint: csináltam tesztharcot és brutális harcérték különbségek képződtek. Nem volt értelme már fortélyt felvenni, a sima harcérték túlsúly elsöpört mindent.
+
+<br />
+
+---
+## [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) @🟣Freevo
+
+🔵Agóra: +1 KÉ/fok
+
+- 🟡Márk: nevezzük át "Gyorsabb támadás"-ra
+- 🟡Márk: Legyenek új bónuszai
+  - 1. fokon:
+  - `+1` Harckeret (eddig csak ezt adta)
+  - `+1 KÉ` ❗új
+  - Használhatod a [Plusz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) harci taktikát ❗új
+
+🟢Bálint: nekem túl sok, kombinált, különböző dolgot ad, szerintem maradjon, ahogy van. Nem valid a kritika, hogy tömbösítve érdemes csak felvenni, hiszen különböző fegyverrel máskor-máskor jön el a plusz támadás. Az átnevezésnek nem vagyok ellene, de a "Gyorsabb támadás" nem jó szerintem.
+
+<br />
+
+---
+## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
+
+Adjon `+1 KÉ` is fixen.
+
+🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
+
+<br />
+
+---
+
+## 🟢Bálint: Célszám és Nehézség fogalmak @🟣Freevo
+
+Mindkét fogalom használva van doksi-szerte, de ugyanazt jelentik. Egyértelműsítéseni kéne és csak fixen `1`-et használni.
+
+Melyiket?
+
+🔵Agóra: Nehézség - a kategóriája. A Célszám az a konkrét szám.🔵Agóra: legyen ez, a mértéke még kérdéses. Próbáljuk ki a Bálint félét.
+
+- Csak Alappenge és Pengeelőny helyzetet különböztetünk meg
+- Nem is kell támadást dobni❗❗
+- A `k20T` dobást nem is nézzük, semmi más bónusz nincs ❌
+- **Fárasztás fortély** követelmény: Harcmodor ⭕9.szint??
+
+```
+Max 5 VÉ csökkentés 🟡Márk
+3 VÉ: Fárasztás taktika
+  +1: Fárasztás fortély
+  +1: Pengeelőnyben
+```
+
+```
+Max 4 VÉ csökkentés 🟢Bálint
+2 VÉ: Fárasztás taktika   (Alappenge  + 1 (k20T helyett))
+  +1: Fárasztás fortély
+  +1: Pengeelőnyben
+```
+
+<br />
+
+---
+## 🟢Bálint: Fárasztás blokkolása harci taktika
+
+🔵Agóra: Ne legyen
+
+```
+🔆MODELL-A
+-1 támadás
+
+1 ellenfél simán csökkent csak VÉ-t rajtad,
+  nem érvényes a Fárasztás taktikája
+```
+
+```
+🔆MODELL-B
+-5 TÉ
+
+1 ellenfél simán csökkent csak VÉ-t rajtad,
+  nem érvényes a Fárasztás taktikája
+```
+
+```
+🔆MODELL-C
+-1 támadás
+
+1 ellenfél 1 támadása nem csökkent rajtad VÉ-t.
+```
+
+```
+🔆MODELL-D
+-5 TÉ
+
+1 ellenfél 1 támadása nem csökkent rajtad VÉ-t.
+```
+
+<br />
+
+---
 ## 🟢Bálint: `1 db` vért SFÉ @🟣Freevo
 
 🟡Márk: Tetszik, még nézzük át közösen.

@@ -8,10 +8,9 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - "pengés": ⭕ +x SP?
   - "buzogányfej": ⭕ +x SP?
 - Átütés értékeinek meghatározása
+- "pengés": ettől "vágó/szúró" támadási jellegeket kap. Vagy szétbontsuk...?
 - [Fém-Idea](#f%C3%A9m-idea) értekek meghatározása (lenn)
-- ⭕ Hogy határozzuk meg a fegyverelőnyt?
-  - 🟢 Bálint: `MIN 2` kategória különbségnél
-  - 🟢 Bálint: Át lettek számozva a kategóriák aszerint, hogy mennyi `TÉ/VÉ` értéket adnak
+- ⭕ Hogy határozzuk meg a fegyverelőnyt? 🟢 Bálint: `MIN 2` kategória különbségnél
 - Rúnázás, mágikus felszerelések
 - [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) oldalt és fejezeteit teljesen újra kell írni
 
@@ -34,7 +33,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 - átütés
   - ⭕ez is leszármazzon valamelyik paraméterből??
   - ⭕ez összevonható más fegyver sebzés extrákkal?
-
 - fegyverhossz kategória: 1-7
 - fegyver-idea: [-5; +5]
 - fém-idea: [1; 5]
@@ -47,11 +45,13 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - 0
   - átlagos
     - SP: +3
+    - átütés: 2
   - széles
     - SP: +4
+    - átütés: 0
   - keskeny
     - SP: +2
-    - Átütés: 4
+    - átütés: 4
 - pengés
   - 0
   - 1
@@ -67,9 +67,9 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - kétkezes:    SP:-4 ha 1 kézzel van forgatva
 - sebzés típusai 🔁
   - szúró
-  - vágó, egyenes: TÉ/VÉ:+1
-  - vágó, ives: SP:+2 páncéltalan ellen, nagyobb méregadagot tárolhat
-  - zúzó: +3 SP merev véretk ellen
+  - vágó, egyenes
+  - vágó, ives
+  - zúzó
 - kampós
   - 0
   - 1: ⭕
