@@ -100,8 +100,8 @@ Ha túl gyenge a jelleg bónusz, akkor a Rekesz rendszert megtápoljuk annyira, 
   - nem lehet páncélja, nem lehet ruhája. Ha van rajta, akkor kikapcsol a mágiájuk.
   - `+` SFÉ hogyan?? Valami misztikus módon kéne, hogy ne legyen hátrányban.
     - esetleg faj-rekeszből tud Harcos elmét varázsolni - később verik le a VÉ-jét...
-- Ember-Déli (pyar, godoni): Elemi mágia
-- Ember-Slan (szigetvilági): Aurahangolás
+- Ember(Déli) (pyar, godoni): Elemi mágia
+- Ember(Slan) (szigetvilági): Aurahangolás
 - Elar: Aurahangolás
   - auralátás, aura-hangolás, aurapajzs, érzelmi/térbeli lenyomatok olvasása, finom befolyásolása
 - Feenhar: Elemi mágia

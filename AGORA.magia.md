@@ -74,8 +74,8 @@ Ezt a hármas szintezést valahogy befűzni.
 ---
 ## Slan
 
-- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan)
-- [Faj varázslatok: Ember-Slan](STUDY.faj.varazslatok.ember.slan)
+- [Faj misztérium: Ember(Slan)](STUDY.faj.miszterium.ember.slan)
+- [Faj varázslatok: Ember(Slan)](STUDY.faj.varazslatok.ember.slan)
 
 <br />
 
@@ -119,7 +119,7 @@ Figyelembe venni❗
 - Mi legyen Metódus, mi Arkánum?
 - [RAW mágia ötletek](RAW.magia): az itt leírt varázslatokat, arkánum-ötleteket, jelenségeket is figyelembe venni.
 - Esetleg legyen Chi Arkánum (?) az Aurahangolás helyett.. ?
-  - Faj-misztérium: Ember-Slan
+  - Faj-misztérium: Ember(Slan)
   - Orgyilkos mágia tradíció
 
 ### Arkánumok szabályai, jellemzői

@@ -97,7 +97,7 @@
 
 ## Faj-misztériumok és Arkánumaik
 
-- [Faj misztérium: Ember-Slan](STUDY.faj.miszterium.ember.slan) ✨ [Faj varázslatok: Ember-Slan](STUDY.faj.varazslatok.ember.slan)
+- [Faj misztérium: Ember(Slan)](STUDY.faj.miszterium.ember.slan) ✨ [Faj varázslatok: Ember(Slan)](STUDY.faj.varazslatok.ember.slan)
 - [Faj misztérium: Kyr](STUDY.faj.miszterium.kyr) ✨ [Faj varázslatok: Kyr](STUDY.faj.varazslatok.kyr)
 
 <br/>
