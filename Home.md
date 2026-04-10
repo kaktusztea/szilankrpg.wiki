@@ -126,7 +126,6 @@
 
 - [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Játékstílus](ADR.jatekstilus)
-- [SP to ÉP mapping megszűntetése](ADR.sp_to_ep_mapping_megszuntetese)
 
 ### Misztikus nyitott ADR
 

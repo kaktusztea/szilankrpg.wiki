@@ -2,13 +2,39 @@
 
 <br />
 
+---
+## [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) @🟣Freevo
+
+🔵Agóra: +1 KÉ/fok extra
+
+<br />
+
+---
+## Célszám és Nehézség fogalmak
+
+Mindkét fogalom használva van doksi-szerte, hogyan/melyiket használjuk?
+
+🔵Agóra:
+- Nehézség: a kategóriája (pl. "Nagyon nehéz")
+- Célszám az a konkrét szám
+
+<br />
+
+---
+### Fegyverek
+
+- Karakteralkotóban külön fülre tegyük a generátort
+- Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
+- Különleges fegyver (KF)
+  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
+  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+
+---
 ## [Lopás/kirablás szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md)
 
 Ellenpróbássá alakítani.
 
 A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
-
-Van olyan próba egyáltalán, amikor nem ellenpróbás a szitu? Szerintem nincs.
 
 <br />
 

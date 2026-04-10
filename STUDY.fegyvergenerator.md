@@ -2,25 +2,53 @@
 
 Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a vértek.
 
-### AGÓRA ⭕
+### SP képlet kitalálása ⭕
 
-- SP képlet kitalálása
-  - "pengés": ⭕ +x SP?
-  - "buzogányfej": ⭕ +x SP?
-- Átütés értékeinek meghatározása
-- "pengés": ettől "vágó/szúró" támadási jellegeket kap. Vagy szétbontsuk...?
-- [Fém-Idea](#f%C3%A9m-idea) értekek meghatározása (lenn)
-- ⭕ Hogy határozzuk meg a fegyverelőnyt? 🟢 Bálint: `MIN 2` kategória különbségnél
-- Rúnázás, mágikus felszerelések
-- [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) oldalt és fejezeteit teljesen újra kell írni
+- "pengés": ⭕ +x SP?
+- "buzogányfej": ⭕ +x SP?
 
-### Adminisztráció
+Esetleg ezeket egy közös Paraméterbe vonjuk össze...? Több választható❗
 
-- Karakteralkotóban külön fülre tegyük a generátort
-- Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
-- Különleges fegyver (KF)
-  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
-  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+```
+Fegyvervég 🔁
+- 0
+- pengehegy
+- buzogányfej
+```
+
+... és ez befolyásolja a "fejdarab szám" Paramétert??
+
+```
+Fejdarab
+  - 0
+  - 1: 0
+  - 2: TÉ:-2
+  - 3: TÉ:-4
+```
+
+### Paraméter: Átütés ⭕
+
+Miből származzon? Fegyvervégből?
+
+### Paraméter: Pengés ⭕
+
+Ettől "vágó/szúró" támadási jellegeket kap. Vagy szétbontsuk...?
+
+### [Fém-Idea](#f%C3%A9m-idea) értekek ⭕
+
+Meghatározni (lenn)
+
+### Fegyverelőnyt hogy határozzunk meg? ⭕
+
+🟢 Bálint: `MIN 2` szám kategória legyen közöttük.
+
+### Rúnázás, mágikus felszerelések ⭕
+
+Kidolgozni.
+
+### [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) ⭕
+
+Fejezeteit teljesen újra kell írni.
 
 <br />
 
@@ -66,10 +94,12 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - másfélkezes: SP:-2 ha 1 kézzel van forgatva
   - kétkezes:    SP:-4 ha 1 kézzel van forgatva
 - sebzés típusai 🔁
-  - szúró
-  - vágó, egyenes
-  - vágó, ives
-  - zúzó
+  - szúró: +3 SP (láncing és alatta)
+  - vágó, egyenes: TÉ/VÉ:+1; +1 SP vért nélkül, posztó, fkabát
+  - vágó, ives: +2 SP vért nélküli ellen,
+                természetes páncél ellen.
+                Nagyobb méregadagot tárolhat
+  - zúzó: +3 SP merev vértek ellen
 - kampós
   - 0
   - 1: ⭕
