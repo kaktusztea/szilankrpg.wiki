@@ -2,21 +2,23 @@
 
 Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a vértek.
 
+## Kidolgozandók
 ### SP képlet kitalálása ⭕
 
 - "pengés": ⭕ +x SP?
 - "buzogányfej": ⭕ +x SP?
 
-Esetleg ezeket egy közös Paraméterbe vonjuk össze...? Több választható❗
+Esetleg ezeket egy **ÚJ** közös Paraméterbe vonjuk össze...? Több választható❗
 
 ```
-Fegyvervég 🔁
+Fegyvervég 🔁  ???
 - 0
 - pengehegy
 - buzogányfej
+- vágófej...?
 ```
 
-... és ez befolyásolja a "fejdarab szám" Paramétert??
+... és ez befolyásolja a "Fejdarab" Paramétert?? Emlékeztetőül:
 
 ```
 Fejdarab
@@ -28,21 +30,27 @@ Fejdarab
 
 ### Paraméter: Átütés ⭕
 
-Miből származzon? Fegyvervégből?
+Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés érték lesz..
 
 ### Paraméter: Pengés ⭕
 
 Ettől "vágó/szúró" támadási jellegeket kap. Vagy szétbontsuk...?
 
-### [Fém-Idea](#f%C3%A9m-idea) értekek ⭕
+### [Fém-Idea](#f%C3%A9m-idea) értékek ⭕
 
 Meghatározni (lenn)
 
+### Több Ideás fegyverek
+
+Hogy tároljuk le ezeket? Pl. a 4 féle Idájú Slan kard.
+
 ### Fegyverelőnyt hogy határozzunk meg? ⭕
 
-🟢 Bálint: `MIN 2` szám kategória legyen közöttük.
+🟢 Bálint: `MIN 2 db` hossz-kategória legyen közöttük.
 
 ### Rúnázás, mágikus felszerelések ⭕
+
+[STUDY: Varázstárgyak](STUDY.varazstargyak.md)
 
 Kidolgozni.
 
@@ -55,12 +63,15 @@ Fejezeteit teljesen újra kell írni.
 ---
 ## Fegyverparaméterek (18)
 
+⭕ Legyen fonákja is egyes paramétereknek
+
 ```
 - SP ⭕Ez szerintem származtatott
        érték a lenti 17 paraméterből
 - átütés
   - ⭕ez is leszármazzon valamelyik paraméterből??
   - ⭕ez összevonható más fegyver sebzés extrákkal?
+
 - fegyverhossz kategória: 1-7
 - fegyver-idea: [-5; +5]
 - fém-idea: [1; 5]
@@ -83,20 +94,20 @@ Fejezeteit teljesen újra kell írni.
 - pengés
   - 0
   - 1
-    - Szúró/Vágó tulajdonságot kap
+    - ⭕⭕Szúró/Vágó tulajdonságot kap⭕
     - +1 TÉ/VÉ
     - ⭕ SP:??
 - buzogányfej
   - 0
   - 1: eltolja a TÉ/VÉ-t ⭕valamennyire
 - forgatás
-  - egykezes
+  - forgatás: egykezes
   - másfélkezes: SP:-2 ha 1 kézzel van forgatva
   - kétkezes:    SP:-4 ha 1 kézzel van forgatva
 - sebzés típusai 🔁
   - szúró: +3 SP (láncing és alatta)
-  - vágó, egyenes: TÉ/VÉ:+1; +1 SP vért nélkül, posztó, fkabát
-  - vágó, ives: +2 SP vért nélküli ellen,
+  - vágó-egyenes: TÉ/VÉ:+1; +1 SP vért nélkül, posztó, fkabát
+  - vágó-íves: +2 SP vért nélküli ellen,
                 természetes páncél ellen.
                 Nagyobb méregadagot tárolhat
   - zúzó: +3 SP merev vértek ellen
@@ -158,13 +169,8 @@ Fejezeteit teljesen újra kell írni.
 0.kategória: TÉ/VÉ: 0
 
 # Fegyverek
-- Kemény tompa tárgy (Kő)
-  - SP: +0
+- Kemény,tompa tárgy (Kő)
 - Kés
-  - pengés
-  - sebzés típusai
-    - vágó, ives
-  - TÉ: 1, VÉ: 1, SP: +1
 ```
 
 ```
@@ -172,24 +178,18 @@ Fejezeteit teljesen újra kell írni.
 
 # Fegyverek
 - Tőr
-  - pengés
-  - sebzés típusai
-    - szúró
-    - vágó, egyenes
-  - TÉ: 2, VÉ: 2, SP: +2
 - Furkósbot
-  - TÉ: 1, VÉ: 1
 ```
 
 ```
 2.kategória: TÉ/VÉ=2
 
 # Fegyverek
-- Egykezes Romboló fegyverek
-- Rövid kard
-- Buzogány
-- Csatabárd
-- Csatacsákány
+- forgatás: egykezes Romboló fegyverek
+- Rövid kard ⭕
+- Buzogány ⭕
+- Csatabárd ⭕
+- Csatacsákány ⭕
 ```
 
 ```
@@ -197,55 +197,47 @@ Fejezeteit teljesen újra kell írni.
 
 # Fegyverek
 - Egykezes kard (1m)
-  - egykezes
-  - pengés
-  - SP: 4 ⭕Ezt próbáluk elérni mechanikával⭕
-- rapir
-  - pengés
-  - sebzés típusai
-    - szúró
-    - vágó, egyenes
-  - TÉ:5, VÉ: 5, SP: ⭕X
-- Fokos
-  - egykezes
-- Bot, közepes
-  - egykezes
+- Rapir
+- Fokos⭕
+  - forgatás: egykezes
+- Bot, közepes⭕
+  - forgatás: egykezes
 ```
 
 ```
 5.kategória: TÉ/VÉ=5
 
-# paraméterek: másfélkezes
+# forgatás: másfélkezes
 
 # Fegyverek
-- Másfélkezes kard
+- Másfélkezes kard⭕
    - pengés
-   - másfélkezes
+   - forgatás: másfélkezes
    - TÉ/VÉ=6, SP=⭕X-2
 ```
 
 ```
 7.kategória: TÉ/VÉ=7
 
-# paraméterek: kétkezes
+# forgatás: kétkezes
 
 # Fegyverek
-- Kétkezes kard
+- Kétkezes kard⭕
    - pengés
-   - kétkezes
+   - forgatás: kétkezes
 ```
 
 ```
 9.kategória: TÉ/VÉ=9
 
-# paraméterek: kétkezes
+# forgatás: kétkezes
 
 # kategória-szabály: ha pengés IS
 - párbajra alkalmatlan (VÉ:0)
 - csatafegyver, példa: Csatakard (zweihandler)
 
 # Fegyverek
-- Lándzsa, egykezes
+- Lándzsa, egykezes⭕
    - kétkezes (SP bünti jár rá ugye)
    - Sebesség: alacsonyabb?
 ```
@@ -253,12 +245,12 @@ Fejezeteit teljesen újra kell írni.
 ```
 12.kategória: TÉ/VÉ=12
 
-# paraméterek: kétkezes
+# forgatás: kétkezes
 
 # Fegyverek
-- Lándzsa, kétkezes
+- Lándzsa, kétkezes⭕
 - Alabárd
-- Hosszú bot
+- Hosszú bot⭕
 ```
 
 ```
@@ -330,21 +322,86 @@ MGT könnyítés:  ∓1 / Idea szint
 ---
 ## Ár
 
-A lándzsa a default fegyver (`1x`). A kard **ehhez képes** drága.
+A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 
 <br />
 
 ---
-## Konkrét fegyverek
+---
+## 🗡️ Konkrét fegyverek
+
+### Kő
+
+```
+TÉ:0, VÉ:0, SP: +0
+```
+
+### Kés
+
+```
+TÉ:1, VÉ:1, SP:+1
+
+- pengés
+- sebzés típusai
+  - szúró
+  - vágó-íves
+```
+
+### Tőr
+
+```
+TÉ:2, VÉ:2, SP:+2
+
+- fegyverhossz: 1
+- pengés
+- sebzés típusai
+  - szúró
+  - vágó-egyenes 
+```
+
+### Furkósbot
+
+```
+TÉ:1, VÉ:1, SP:⭕
+
+- fegyverhossz: 1
+```
+
+### Egykezes kard
+
+```
+TÉ:⭕, VÉ:⭕, SP:⭕
+- forgatás: egykezes
+- pengés
+- sebzés típusai
+  - 1. vágó-egyenes
+  - 2. szúró
+  
+Speciális: más rendszerekben ez a "Hosszú kard"
+```
+
+### Rapír
+
+```
+TÉ:5, VÉ:5, SP:⭕
+
+- fegyverhossz: 3
+- pengés
+- pontos
+- sebzés típusai
+  - 1. szúró
+  - 2. vágó-egyenes
+- övön hordható: ⭕
+```
 
 ### Slan kard
 
 ```
 - fegyverhossz: 3
-- másfélkezes
+- forgatás: másfélkezes
 - pengés
 - sebzés típusai
-  - vágó, íves
+  - vágó-íves
   - szúró
 - fém-idea: acél
 - idea: 2,3,4
@@ -358,15 +415,29 @@ A lándzsa a default fegyver (`1x`). A kard **ehhez képes** drága.
 
 ```
 - fegyverhossz: 5
-- másfélkezes
+- forgatás: másfélkezes
 - pengés
 - sebzés típusai
-  - vágó, íves
+  - vágó-íves
 - fegyver-idea: 3,4
 - fém-idea: ⭕X? (feketeacél)
+- Speciális: Chi-harcban törhetetlen
 ```
 
 ### ⭕ Alabárd
+
+```
+- fegyverhossz: 12
+- forgatás: kétkezes
+- pengés
+- fejdarab: 3
+- sebzés típusai
+  - vágó-íves
+  - szúró
+  - zúzó
+- lándzsahegy: átlagos
+- 
+```
 
 Átbeszélni. Fontos lenne, hogy ne ultimate fegyver legyen - akkor se, ha ez a valósághűség rovására megy.
 
@@ -374,9 +445,6 @@ Most 2 fajta van:
 - Alabárd `S+V`
 - Alabárd `Z`  (ehelyett Z/S??)
 
-<br />
-
----
 ### ⭕ Lándzsa
 
 - van kéthegyű, de macera vinni
@@ -384,12 +452,10 @@ Most 2 fajta van:
   - nehezebb sokkal (szarabb harcértékek)
   - `+1` Felszerelés pontot foglaljon, mint a sima.
 
-<br />
-
----
 ### ⭕ Lándzsa pajzzsal
 
- Legyen(ek) új speciális fegyver(ek), mert két kézzel jobb a lándzsa harcértéke.
+A Lándzsa legyen "Kétkezes" paraméterű. Tehát 1 kézben alacsonyabb az `SP`.
+
 
 Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg pont a Felszerelés MGT-vel tartsuk kordában valahogy? Nagy pajzsot szekéren lehet csak szállítani.
 
@@ -400,3 +466,14 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 - Új fegyver: "Lándzsa + kis pajzs": alacsonyabb harcérték és SP  (de ugye a pajzs VÉ-t ad)
 - Új fegyver: "Lándzsa + közepes pajzs": még alacsonyabb harcérték és SP
 - Új fegyver: "Lándzsa + nagy pajzs": legalacsonyabb harcérték és SP  ÉS a nagy pajzs logisztika
+
+### Wakizashi
+
+```
+- fegyverhossz: 2
+- forgatás: kétkezes ❗
+- pengés
+- sebzés típusai
+  - vágó-íves
+- fegyver-idea: ??
+```

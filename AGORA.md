@@ -222,7 +222,7 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támad
 ---
 ## Primer és Szekunder "között" lakó képzettségek
 
-🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még egy.
+🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még 
 - Összpontosítás
 - Akrobatika
 - Észlelés
