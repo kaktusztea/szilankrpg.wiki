@@ -36,7 +36,7 @@ Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés ér
 
 Ettől "vágó/szúró" támadási jellegeket kap. Vagy szétbontsuk...?
 
-### [Fém-Idea](#f%C3%A9m-idea) értékek ⭕
+### Paraméter: [Fém-Idea](#f%C3%A9m-idea) értékek ⭕
 
 Meghatározni (lenn)
 
@@ -46,7 +46,7 @@ Hogy tároljuk le ezeket? Pl. a 4 féle Idájú Slan kard.
 
 ### Fegyverelőnyt hogy határozzunk meg? ⭕
 
-🟢 Bálint: `MIN 2 db` hossz-kategória legyen közöttük.
+🟢 Bálint: `MIN 2` érték legyen a fegyverhossz kategóriák között.
 
 ### Rúnázás, mágikus felszerelések ⭕
 
