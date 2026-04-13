@@ -2,14 +2,6 @@
 
 <br />
 
----
-## [Harckeret növelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harckeret_noveles.md) @🟣Freevo
-
-🔵Agóra: +1 KÉ/fok extra
-
-<br />
-
----
 ## Célszám és Nehézség fogalmak
 
 Mindkét fogalom használva van doksi-szerte, hogyan/melyiket használjuk?

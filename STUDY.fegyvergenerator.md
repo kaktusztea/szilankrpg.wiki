@@ -50,7 +50,7 @@ Hogy tároljuk le ezeket? Pl. a 4 féle Idájú Slan kard.
 
 ### Rúnázás, mágikus felszerelések ⭕
 
-[STUDY: Varázstárgyak](STUDY.varazstargyak.md)
+[STUDY: Varázstárgyak](STUDY.varazstargyak)
 
 Kidolgozni.
 
