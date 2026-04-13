@@ -1,52 +1,51 @@
-**v26.14** - "[xyz](changelog)"
+**v26.16 - "[xyz](changelog)"**
 
-![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.12..26.14)
+**![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.14..26.16)**
 
-### Sebzésmodell egyszerűsítés
+### Slan: a régi struktúra eltávolítva
 
-- **SP→ÉP átváltás megszűnt**: `SP = ÉP` (1:1), nincs többé átváltó táblázat
-- **ÉP higítás 2,5x**: `ÉP = 28 + (Edzettség x 4)` (korábban: `12 + Edzettség x 2`)
+- Slan fajok és kultúra
+- Slan hátterek
+- Slan fortélyok
 
-- Életerő ábrák frissítve az új ÉP rendszer szerint
-- [Példaharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_03_peldaharc.md) teljesen újraszámolva az új értékekkel
+### Páncélrendszer
 
-### Vért SFÉ egyszerűsítés
+- Páncéldobás mechanika eltávolítva
+- SFÉ mostantól mindig érvényesül (nem feltételes)
+- Fedetlen terület célzásához [Precíz támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) szükséges
 
-- `4` féle SFÉ helyett `2` maradt: `Fizikai SFÉ` és `Energia SFÉ`
-- **Fegyver sebzéstípus bónusz**: a támadás jellege (Szúró/Vágó/Zúzó) ad `SP` bónuszt a vért típusa ellen. Csak a "Fizikai SFÉ" értékét használjuk fegyveres harcban.
+### Harcérték Alap értékek módosítása
 
-### **[Karakteralkotás](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_00_karakteralkotas.md)**
+- TÉ konstans: `7` → `10`
+- VÉ konstans: `24` → `30`
 
-- Egyértelműsítve, hogy a Kezdő Tapasztalati Szint a `3`. Ez alatt csak NJK szereplőknek.
-- **VÉ konstans**: `30` → `24`-re javítva (inkonzisztencia fix)
+### Új Fortélyok
 
-### **[Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)**
+- [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md) (1)
+- [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) (3)
+- [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) (3)
 
-- **[Fárasztó taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#fárasztó-taktika-)** egyszerűsítve
-  - nincs támadás
-  - `2 VÉ` csökkentés összesen, nincs dobás sem
-  - `+1` [Fárasztás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/farasztas.md) fortéllyal
-  - `+1` Pengeelőnyben
+### [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#t%C3%A1mad%C3%A1s-er%C5%91b%C5%91l-taktika) taktika
 
-### **[Manőverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md)**
+- Max: `TÉ:-2, SP:+2`
+- [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md) fortély segítségével növelhető tovább a max limit:
+  - `1. fok`: max `TÉ:-3, SP:+3`
+  - `2. fok`: max `TÉ:-4, SP:+4`
 
-- [Forgószél támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s): megkötések hozzáadva
-  - VÉ csökkentés: az így végrehajtott támadások NEM okoznak `VÉ` csökkentést
-  - Körönként maximum `1x` alkalmazható
+### Harci képzettségek
 
-### **[Tradíciók](https://github.com/kaktusztea/szilankrpg/blob/master/md/050_tradiciok.md)**
+- [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harci_laz.md): Mostantól Primer harci képzettség, nem fortély
 
-- Új: **[Orgyilkos mágia tradíció](https://github.com/kaktusztea/szilankrpg/blob/master/md/051_03_orgyilkos_magia.md)**
+### Faj misztériumok, Arkánumok
 
-### **Új fejezetek**
+- Új: [Ember-Slan háttér](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.faji/ember_slan.md)
+- Új: [Ember-Slan faj misztérium](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_ember_slan.md)
+- Faj arkánumok placeholder oldalak: [magia.faj.arkanumok](https://github.com/kaktusztea/szilankrpg/tree/master/md/magia.faj.arkanumok)
 
-- [Példa karakterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_pelda_karakterek.md) főfejezet
+### Dokumentumok
 
-### **Dokumentumok**
-
-- [Karakteralkotó v9.3.0](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md)
-  - `1 db` `SFÉ` lesz fegyverek ellen, `1 db` energia ellen
-  - `ÉP` számítás: `28 ÉP alap + (Edzettség x4)`
-  - Harc fül átformázása
-- [Segédlet PDF](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md) frissítve
-- Tavaszi nagytakarítás: Rengeteg helyesírási hiba, dupla szóköz, fogalmazási javítások
+- [Karakteralkotó v9.3.1](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md)
+  - ?? ÉP alapértékek módosítva az új TÉ/VÉ konstansokkal
+  - ?? Harci láz képzettség integrálva
+  - ?? Méretmódosító fortélyok hozzáadva
+- GitHub Actions workflow: Python version: `3.14.4`
