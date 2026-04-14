@@ -6,7 +6,7 @@
 
 
 ---
-## 🟡Márk: [Fegyvergenerátor](STUDY.fegyvergenerator)
+## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
 Kapcsolódik:
 - Agóra mágia: [Rúnázás, mágikus felszerelések](AGORA.magia#m%C3%A1gikus-felszerel%C3%A9sek---er%C5%91ss%C3%A9g-szerint)
