@@ -4,29 +4,33 @@
 
 <br />
 
----
-## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
-
-Adjon `+1 KÉ` is fixen.
-
-🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
-
-🔵Agóra: Még nem eldöntött.
-
-<br />
 
 ---
-## Fegyver sebzés típusok és SFÉ értékek
+## 🟡Márk: [Fegyvergenerátor](STUDY.fegyvergenerator)
+
+Kapcsolódik:
+- Agóra mágia: [Rúnázás, mágikus felszerelések](AGORA.magia#m%C3%A1gikus-felszerel%C3%A9sek---er%C5%91ss%C3%A9g-szerint)
+- Éles anyag:
+  - [Varázstárgyak: Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
+  - [Fegyverek Ideája](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja) (nem mágikus)
+  - [Mágia-megkötés Idea-szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
+  - [Élőholtak sebződése](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_08_sebzodes_hatasa.md#élőholtak-sebződése) fontos
+
+### Fegyver sebzés típusok és SFÉ értékek
+
+⭕Vágó-egyenes: TÉ/VÉ:+1⭕
+- ez problémás, mert menet közben, fejben kell hozzáadni.
+- VÉ: NAGYON macera figyelni erre
 
 ```
 Zúzó
   +3 SP merev vértek ellen
 Szúró
   +3 SP láncing és alatta
-Vágó, egyenes
+Vágó-egyenes
   +1 SP vért nélkül, posztó, fkabát
   TÉ/VÉ:+1
-Vágó, ives
+Vágó-íves
   +2 SP vért nélküli ellen,
   természetes páncél ellen.
   Nagyobb méregadagot tárolhat
@@ -41,10 +45,26 @@ Vágó, ives
 | Pikkelyvért    |     15      |     10      | Fém, merev              |
 | Lemezpáncél    |     20      |      8      | Fém, merev              |
 
+## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
+
+SFÉ értékek beálítása.
+
 <br />
 
 ---
-## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md) @🟣Freevo
+## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
+
+Adjon `+1 KÉ` is fixen.
+
+🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
+
+🔵Agóra: Még nem eldöntött.
+
+<br />
+
+
+---
+## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
 
 🔵Agóra: ezt még kidolgozni közösen.
 
@@ -76,18 +96,6 @@ Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül �
 
 <br />
 
----
-## 🟡Márk: [Fegyvergenerátor](STUDY.fegyvergenerator)
-
-Kapcsolódik:
-- Agóra mágia: [Rúnázás, mágikus felszerelések](AGORA.magia#m%C3%A1gikus-felszerel%C3%A9sek---er%C5%91ss%C3%A9g-szerint)
-- Éles anyag:
-  - [Varázstárgyak: Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
-  - [Fegyverek Ideája](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja) (nem mágikus)
-  - [Mágia-megkötés Idea-szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
-  - [Élőholtak sebződése](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_08_sebzodes_hatasa.md#élőholtak-sebződése) fontos
-
-<br />
 
 ---
 ## 🟡Márk: [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok)
@@ -97,6 +105,16 @@ Kapcsolódik:
   - primer fortély legyen?
   - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
 - Legyen **Fajgenerátor**!
+
+<br />
+
+### Kiemelt fortély KP bónuszai
+
+Vannak, amik **adnak** első TSz alkalmával bónusz `KP`-t:
+
+[Analfabéta](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/analfabeta.md),  [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md), [Süketség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/suketseg.md), [Tartós sérültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/tartos_serultseg.md), [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/vaksag.md)
+
+Az így kapott KP-k primer ismeretekre is fordíthatóak legyenek?
 
 <br />
 
@@ -135,24 +153,6 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 - Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány: Befolyásolás képzettség
 - Vezető: Fejvadász strategis: Lopakodás/rejtőzés + Fejvadász Tradíció⭕
 - Vezető: Testőrparancsnok: Észlelés + Befolyásolás képzettség
-
-<br />
-
----
-## Kiemelt fortély KP bónuszai
-
-Vannak, amik **adnak** első TSz alkalmával bónusz `KP`-t:
-
-[Analfabéta](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/analfabeta.md),  [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md), [Süketség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/suketseg.md), [Tartós sérültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/tartos_serultseg.md), [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/vaksag.md)
-
-Az így kapott KP-k primer ismeretekre is fordíthatóak legyenek?
-
-<br />
-
----
-## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
-
-SFÉ értékek beálítása.
 
 <br />
 
@@ -222,7 +222,7 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támad
 ---
 ## Primer és Szekunder "között" lakó képzettségek
 
-🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még 
+🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még
 - Összpontosítás
 - Akrobatika
 - Észlelés
