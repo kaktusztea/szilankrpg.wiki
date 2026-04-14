@@ -22,11 +22,16 @@ Kidolgozni
 | Lánc / Sodrony |     10      |     10      | Fém, lánc               |
 | Pikkelyvért    |     15      |     10      | Fém, merev              |
 | Lemezpáncél    |     20      |      8      | Fém, merev              |
-|                |             |             |                         |
 
 ## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
 
 SFÉ értékek beálítása.
+
+| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
+| --------------- | :---------: | :---------: | ----------------------- |
+| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
 
 <br />
 
