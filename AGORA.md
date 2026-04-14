@@ -20,7 +20,7 @@ Kapcsolódik:
 
 ⭕Vágó-egyenes: TÉ/VÉ:+1⭕
 - ez problémás, mert menet közben, fejben kell hozzáadni.
-- VÉ: NAGYON macera figyelni erre
+- VÉ: NAGYON macera figyelni erre - főleg a KM-nek. Ha már muszáj, akkor legyen CSAK TÉ bónusz (esetleg +2??)
 
 ```
 Zúzó
