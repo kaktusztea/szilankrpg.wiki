@@ -28,10 +28,8 @@ Zúzó
 Szúró
   +3 SP láncing és alatta
 Vágó-egyenes
-  +1 SP vért nélkül, posztó, fkabát
-  TÉ/VÉ:+1
 Vágó-íves
-  +2 SP vért nélküli ellen,
+  +3 SP vért nélküli ellen,
   természetes páncél ellen.
   Nagyobb méregadagot tárolhat
 ```

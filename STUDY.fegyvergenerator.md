@@ -36,7 +36,7 @@ Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés ér
 
 Ettől "vágó/szúró" támadási jellegeket kap. Vagy szétbontsuk...?
 
-### Paraméter: [Fém-Idea](#f%C3%A9m-idea) értékek ⭕
+### Paraméter: [Alapanyag](#f%C3%A9m-idea) értékek ⭕
 
 Meghatározni (lenn)
 
@@ -74,12 +74,29 @@ Fejezeteit teljesen újra kell írni.
 
 - fegyverhossz kategória: 1-7
 - fegyver-idea: [-5; +5]
-- fém-idea: [1; 5]
-  - 1: acél
-  - 2: ⭕
-  - 3: ⭕
-  - 4: ⭕
-  - 5: ⭕Élő ereklye, I,II. kori ősfém, álomfém
+  -5:  TÉ,CÉ,VÉ:-3, SP:-5; Ár:1/13 x
+  -4:  TÉ,CÉ,VÉ:-2, SP:-4; Ár:1/10 x
+  -3:  TÉ,CÉ,VÉ:-1; SP:-3; Ár:1/7 x
+  -2:  TÉ,CÉ,VÉ:-1; SP:-2; Ár:1/4 x
+  -1:  TÉ,CÉ,VÉ:-0; SP:-1; Ár:1/2 x
+   0:  Nincs módosító;     Ár:1x
+  +1:  TÉ,CÉ,VÉ:+0; SP:+1; Ár:2x
+  +2:  TÉ,CÉ,VÉ:+1; SP:+2; Ár:4x
+  +3:  TÉ,CÉ,VÉ:+1; SP:+3; Ár:7x
+  +4:  TÉ,CÉ,VÉ:+2, SP:+4; Ár:10x
+  +5:  TÉ,CÉ,VÉ:+3, SP:+5; Ár:13x
+- Alapanyag: [-5; 5]
+  -5: test (ököl, láb)
+  -4: fa
+  -3: csont/szaru
+  -2: kő
+  -1: bronz
+  +0: acél / vas
+  +1: abbitacél      TÉ/VÉ/CÉ/SP: +1?
+  +2:                TÉ/VÉ/CÉ/SP: +2?
+  +3: 
+  +4: 
+  +5: Élő ereklye, 1-2. kori ősfém, álomfém
 - lándzsahegy
   - 0
   - átlagos
@@ -91,19 +108,16 @@ Fejezeteit teljesen újra kell írni.
   - keskeny
     - SP: +2
     - átütés: 4
-- pengés
+- pengés  (kard jellegű) - TÉ/VÉ:+1
   - 0
-  - 1
+  - vágó-íves: 
+  - vágó-egyenes: 
     - ⭕⭕Szúró/Vágó tulajdonságot kap⭕
     - +1 TÉ/VÉ
     - ⭕ SP:??
-- buzogányfej
-  - 0
-  - 1: eltolja a TÉ/VÉ-t ⭕valamennyire
-- forgatás
-  - forgatás: egykezes
-  - másfélkezes: SP:-2 ha 1 kézzel van forgatva
-  - kétkezes:    SP:-4 ha 1 kézzel van forgatva
+  - szúró
+- pengehossz   - SP-t módosítson⭕
+  - ⭕
 - sebzés típusai 🔁
   - szúró: +3 SP (láncing és alatta)
   - vágó-egyenes: TÉ/VÉ:+1; +1 SP vért nélkül, posztó, fkabát
@@ -111,6 +125,14 @@ Fejezeteit teljesen újra kell írni.
                 természetes páncél ellen.
                 Nagyobb méregadagot tárolhat
   - zúzó: +3 SP merev vértek ellen
+- buzogányfej
+  - 0
+  - 1: eltolja a TÉ/VÉ-t ⭕valamennyire
+- forgatás
+  - forgatás: egykezes
+  - másfélkezes: SP:-2 ha 1 kézzel van forgatva
+  - kétkezes:    SP:-4 ha 1 kézzel van forgatva
+
 - kampós
   - 0
   - 1: ⭕
@@ -303,22 +325,6 @@ SFÉ:            ∓1 / Idea szint
 MGT könnyítés:  ∓1 / Idea szint
 ```
 
------
-## Fém-Idea
-
-⭕ TODO: ezek bónuszait meghatározni (Agóra)
-
-```
- 0: Acél
-+1: Abbitacél      TÉ/VÉ/CÉ/SP: +1?
-+2:                TÉ/VÉ/CÉ/SP: +2?
-+3: 
-+4: 
-+5: Élő ereklye, 1-2. kori ősfém, álomfém
-```
-
-<br />
-
 ---
 ## Ár
 
@@ -403,7 +409,7 @@ TÉ:5, VÉ:5, SP:⭕
 - sebzés típusai
   - vágó-íves
   - szúró
-- fém-idea: acél
+- Alapanyag: acél
 - idea: 2,3,4
   - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
   - slan,mesteri     : Idea:3  - mesterré váláskor
@@ -420,7 +426,7 @@ TÉ:5, VÉ:5, SP:⭕
 - sebzés típusai
   - vágó-íves
 - fegyver-idea: 3,4
-- fém-idea: ⭕X? (feketeacél)
+- Alapanyag: ⭕X? (feketeacél)
 - Speciális: Chi-harcban törhetetlen
 ```
 
