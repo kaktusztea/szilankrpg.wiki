@@ -4,35 +4,15 @@
 
 <br />
 
-
 ---
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
-Kapcsolódik:
-- Agóra mágia: [Rúnázás, mágikus felszerelések](AGORA.magia#m%C3%A1gikus-felszerel%C3%A9sek---er%C5%91ss%C3%A9g-szerint)
-- Éles anyag:
-  - [Varázstárgyak: Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
-  - [Fegyverek Ideája](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja) (nem mágikus)
-  - [Mágia-megkötés Idea-szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
-  - [Élőholtak sebződése](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_08_sebzodes_hatasa.md#élőholtak-sebződése) fontos
+Kidolgozni
 
-### Fegyver sebzés típusok és SFÉ értékek
+<br />
 
-⭕Vágó-egyenes: TÉ/VÉ:+1⭕
-- ez problémás, mert menet közben, fejben kell hozzáadni.
-- VÉ: NAGYON macera figyelni erre - főleg a KM-nek. Ha már muszáj, akkor legyen CSAK TÉ bónusz (esetleg +2??)
-
-```
-Zúzó
-  +3 SP merev vértek ellen
-Szúró
-  +3 SP láncing és alatta
-Vágó-egyenes
-Vágó-íves
-  +3 SP vért nélküli ellen,
-  természetes páncél ellen.
-  Nagyobb méregadagot tárolhat
-```
+---
+### Páncél SFÉ
 
 | Vért kategória | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
 | -------------- | :---------: | :---------: | ----------------------- |
@@ -42,6 +22,7 @@ Vágó-íves
 | Lánc / Sodrony |     10      |     10      | Fém, lánc               |
 | Pikkelyvért    |     15      |     10      | Fém, merev              |
 | Lemezpáncél    |     20      |      8      | Fém, merev              |
+|                |             |             |                         |
 
 ## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
 
