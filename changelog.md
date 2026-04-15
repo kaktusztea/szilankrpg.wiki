@@ -47,7 +47,8 @@
 ### Dokumentumok
 
 - [Karakteralkotó v9.3.1](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md)
-  - ?? ÉP alapértékek módosítva az új TÉ/VÉ konstansokkal
-  - ?? Harci láz képzettség integrálva
-  - ?? Méretmódosító fortélyok hozzáadva
+  - Új fortély: Természetes páncél
+  - Új Kiemelt fortély: Apró méretű lény
+  - Új Kiemelt fortély: Nagy méretű lény
+  - Harckeret növelés: +1 KÉ / fok
 - GitHub Actions workflow: Python version: `3.14.4`
