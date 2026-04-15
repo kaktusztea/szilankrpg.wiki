@@ -14,10 +14,12 @@
 - SFÉ mostantól mindig érvényesül (nem feltételes)
 - Fedetlen terület célzásához [Precíz támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) szükséges
 
-### Harcérték Alap értékek módosítása
+### Harcértékek módosítása
 
 - TÉ konstans: `7` → `10`
 - VÉ konstans: `24` → `30`
+- `MP` javadalmazás: `x2`
+- `1 MP = +1 bónusz` (nem `+2`).
 
 ### Új Fortélyok
 
