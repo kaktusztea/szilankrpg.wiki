@@ -11,7 +11,6 @@ A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbáss�
 
 <br />
 
-
 ---
 ## Fegyverek 🕓
 

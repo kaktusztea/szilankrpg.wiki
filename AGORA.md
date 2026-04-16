@@ -38,7 +38,7 @@ SFÉ értékek beálítása.
 ---
 ## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
 
-Adjon `+1 KÉ` is fixen.
+Adjon `+1 KÉ` bónuszt is fixen.
 
 🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
 
