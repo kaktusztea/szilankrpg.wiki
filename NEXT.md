@@ -2,16 +2,6 @@
 
 <br />
 
-## Célszám és Nehézség fogalmak
-
-Mindkét fogalom használva van doksi-szerte, hogyan/melyiket használjuk?
-
-🔵Agóra:
-- Nehézség: a kategóriája (pl. "Nagyon nehéz")
-- Célszám az a konkrét szám
-
-<br />
-
 ---
 ## [Lopás/kirablás szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md)
 
