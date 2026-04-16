@@ -12,15 +12,6 @@ A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbáss�
 <br />
 
 ---
-## Fegyverek 🕓
-
-- Karakteralkotóban külön fülre tegyük a generátort
-- Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
-- Különleges fegyver (KF)
-  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
-  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
@@ -30,6 +21,15 @@ Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/
 - Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
+
+---
+## Fegyverek 🕓
+
+- Karakteralkotóban külön fülre tegyük a generátort
+- Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
+- Különleges fegyver (KF)
+  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
+  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 ---
 ## Jobban struktúrálni fegyver Megjegyzéseket 🕓
