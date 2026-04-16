@@ -13,15 +13,6 @@ Mindkét fogalom használva van doksi-szerte, hogyan/melyiket használjuk?
 <br />
 
 ---
-### Fegyverek
-
-- Karakteralkotóban külön fülre tegyük a generátort
-- Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
-- Különleges fegyver (KF)
-  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
-  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
-
----
 ## [Lopás/kirablás szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md)
 
 Ellenpróbássá alakítani.
@@ -29,6 +20,16 @@ Ellenpróbássá alakítani.
 A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
 
 <br />
+
+
+---
+## Fegyverek 🕓
+
+- Karakteralkotóban külön fülre tegyük a generátort
+- Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
+- Különleges fegyver (KF)
+  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
+  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 
 ---
 ## Szöveggondozás és "Nyesegetés"
