@@ -4,7 +4,6 @@ Feldolgozandó mágia témájú anyagok.
 
 <br />
 
----
 ## [RAW.magia](RAW.magia) feldolgozása
 
 Kipakolni alóla mindent saját oldalakra.
