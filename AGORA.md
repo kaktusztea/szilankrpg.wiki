@@ -48,6 +48,10 @@ Aktuális:
 - Előnye: nem kell figyelni, hányadik támadásod csinálod! Ez nagyon nagy segítség!!
 - Kis tradeoff: a legelső támadásod max elérhető TÉ értéke `2`-vel kevesebb.
 
+Mit érint:
+- Sűrű taktika: egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk. Ha minden támadás `-2`, akkor a sűrítés csak `+2 TÉ` nyereséget hoz a jelenlegi `+4` helyett.
+- Daráló fortély: a TÉ büntetést `-4`-ről `-3`-ra csökkenti. Az új rendszerben ezt át kell dolgozni
+
 <br />
 
 ---
