@@ -42,18 +42,18 @@ Aktuális:
 - `1.` támadás sima `Max TÉ` értékkel
 - minden további `Max TÉ:-4` fix értékkel megy (nem kumulatív)
 
-Ötlet:
-- Ha több, mint `1 db` támadásod van: "Több támadás módosító": `-3`
-- azaz MINDEN támadásod `Max TÉ -3` értékkel megy
+Ötlet: Y=2 vagy 3
+- Ha több, mint `1 db` támadásod van: "Több támadás módosító": `-Y`
+- azaz MINDEN támadásod `Max TÉ -Y` értékkel megy
 - Előnye: nem kell figyelni, hányadik támadásod csinálod! Ez nagyon nagy segítség!!
-- Kis tradeoff: a legelső támadásod max elérhető TÉ értéke `3`-mal kevesebb.
+- Kis tradeoff: a legelső támadásod max elérhető TÉ értéke `Y`-nal kevesebb.
 - Opcionálisan választhatod, hogy `1 db` támadást adsz le max TÉ-vel  (milyen taktika??)
 
 Mit érint:
-- Sűrű taktika: egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk. Ha minden támadás `-3`, akkor a sűrítés csak `+3 TÉ` nyereséget hoz a jelenlegi `+4` helyett.
+- Sűrű taktika: egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk. Ha minden támadás `-Y`, akkor a sűrítés csak `+Y TÉ` nyereséget hoz a jelenlegi `+4` helyett.
 - Daráló fortély:
-  - `1.fok`: Több támadás módosító: `-2`
-  - `2.fok`: Több támadás módosító: `-1`
+  - `1.fok`: Több támadás módosító: `-(Y-1)`
+  - `2.fok`: Több támadás módosító: `-(Y-2)`
 
 <br />
 
