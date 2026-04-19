@@ -36,6 +36,21 @@ SFÉ értékek beálítása.
 <br />
 
 ---
+## 🟢Bálint: Plusz támadás TÉ levonás kezelése
+
+Aktuális:
+- `1.` támadás sima `Max TÉ` értékkel
+- minden további `Max TÉ:-4` fix értékkel megy (nem kumulatív)
+
+Ötlet
+- Ha több, mint `1 db` támadásod van: "Több támadás módosító": `-2`
+- MINDEN támadásod `Max TÉ -2` értékkel megy
+- Előnye: nem kell figyelni, hányadik támadásod csinálod! Ez nagyon nagy segítség!!
+- Kis tradeoff: a legelső támadásod max elérhető TÉ értéke `2`-vel kevesebb.
+
+<br />
+
+---
 ## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
 
 Adjon `+1 KÉ` bónuszt is fixen.
