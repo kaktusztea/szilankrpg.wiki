@@ -14,7 +14,7 @@ A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbáss�
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
+Next: [Kétkezes harc szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_04_ketkezes_harc_szabalyai.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
