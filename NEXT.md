@@ -2,19 +2,9 @@
 
 <br />
 
----
-## [Lopás/kirablás szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md)
+## [Fegyvergenerátor](STUDY.fegyvergenerator) és Páncélok fogalmai
 
-Ellenpróbássá alakítani.
-
-A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbássá alakítani.
-
-<br />
-
----
-## [Fegyvergenerátor](STUDY.fegyvergenerator) és Páncélok fogalmai - szinkronba kell hozni őket
-
-Egységesíteni mindkettőnél:
+Szinkronba kell hozni őket és egységesíteni mindkettőnél a forgalmakat.
 
 ```
 Anyagminőség(páncél) == Idea(fegyver)
