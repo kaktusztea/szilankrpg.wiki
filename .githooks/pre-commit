@@ -1,0 +1,24 @@
+#!/bin/bash
+# Pre-commit hook: strips .md extension from relative markdown links.
+# Absolute links (http://, https://, paths starting with /) are left untouched.
+#
+# Examples:
+#   [text](AGORA.md)            → [text](AGORA)
+#   [text](NEXT.md#anchor)      → [text](NEXT#anchor)
+#   [text](dir/file.md)         → [text](dir/file)
+#   [text](https://...foo.md)   → NOT MODIFIED
+#   [text](/abs/path.md)        → NOT MODIFIED
+
+CHANGED=0
+
+for f in $(git diff --cached --name-only --diff-filter=ACM | grep '\.md$'); do
+    if grep -qP '\[[^\]]*\]\((?!https?://|/)([^)]*?)\.md([#)])' "$f"; then
+        perl -i -pe 's/\[([^\]]*)\]\((?!https?:\/\/|\/)([^)]*?)\.md(#[^)]*)?\)/[$1]($2$3)/g' "$f"
+        git add "$f"
+        CHANGED=1
+    fi
+done
+
+if [ "$CHANGED" -eq 1 ]; then
+    echo "[pre-commit] Stripped .md extension from relative links."
+fi
