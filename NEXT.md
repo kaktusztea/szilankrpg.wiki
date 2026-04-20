@@ -39,10 +39,11 @@ Anyagtípus: acél, abbit
 
 Gondolkodni a mechanikán.
 
-Nagy méret: lassabb??? Most így van, de balansz kéne.
+- Nagy méret: lassabb??? Most így van, de balansz kéne.
+- kis méretű fegyverek: több támadás...? De akkor egy varrógép többször tud VÉ-t csökkenteni..
 
 ```
-5: kő, ököl,
+5: kő, ököl
 6: tőr
 ```
 
