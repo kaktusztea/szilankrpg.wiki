@@ -12,6 +12,43 @@ A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbáss�
 <br />
 
 ---
+## Keresés: "mennyi időt szánsz rá?"
+
+Módosítók
+- kapkodós
+- 5 perc - default
+- fél óra
+
+<br />
+
+---
+## Fegyverek és Páncélok fogalmai - szinkronba kell hozni őket
+
+Egységesíteni mindkettőnél:
+
+```
+Anyagminőség(páncél) == Idea(fegyver)
+
+Anyagtípus: acél, abbit
+```
+
+<br />
+
+---
+## Fegyver Sebességek
+
+Gondolkodni a mechanikán.
+
+Nagy méret: lassabb??? Most így van, de balansz kéne.
+
+```
+5: kő, ököl,
+6: tőr
+```
+
+<br />
+
+---
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Általános szabályok manőverekre](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_03_manover_szabalyok.md)
