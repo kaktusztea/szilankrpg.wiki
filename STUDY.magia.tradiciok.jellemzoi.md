@@ -11,6 +11,8 @@ A pszít el lehet vinni ilyen guru/jógi irányba, ha valaki nagyon rá akar men
 
 Olyan rendszer, ahol bizonyos fajta mágiák ellen lehet védelmet szerezni kp-ból, nem általánosságban mindennel szemben. Így felmerül a dilemma a játékosban, hogy megéri-e befektetni ebbe, vagy inkább költök harcra, és lesz ami lesz.
 
+<br />
+
 ---
 ## Mágia Tradíciók egyedi jellemzői
 
@@ -24,6 +26,13 @@ Konkrét jellemzők:
 
 Tradíciónként lesznek csoportosítva a varázslatok, alatta Formulánként le lesz írva, hogy az adott formula melyik Arkánum alá tartozik.
 
+### Melyik szint számít Arkánumoknál
+
+Például X Varázslathoz kell 2 Arkánum.
+- az alacsonyabb szintje számít
+- DE egyes tradícióknak lehetne spécije (Pap?): bármelyik megvan, a **magasabb** szintje számít
+
+<br />
 
 ---
 ### Tradíció Szintje mit határoz meg?
@@ -32,6 +41,8 @@ Mágia Tradíció 3.-6. Szintig erős komponens-függőség.
 
 - Egyedi isten-varázslatok használatát a Mágia tradíció szintjéhez kötjük
 - Mágia Erősséget is ehhez kötjük
+
+<br />
 
 ---
 ## Mágikus Tradíció szintekhez kötött kötelező, aztán elhagyható elemei
