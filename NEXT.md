@@ -4,7 +4,7 @@
 
 ## [Fegyvergenerátor](STUDY.fegyvergenerator) és Páncélok fogalmai
 
-Szinkronba kell hozni őket és egységesíteni mindkettőnél a forgalmakat.
+Szinkronba kell hozni őket és egységesíteni mindkettőnél a fogalmakat.
 
 ```
 Anyagminőség(páncél) == Idea(fegyver)
