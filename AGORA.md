@@ -36,6 +36,21 @@ SFÉ értékek beálítása.
 <br />
 
 ---
+## Keresés: "mennyi időt szánsz rá?"
+
+[Nyomok, nyomkövetés városban](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_varos.md)
+
+```
+Célszám módosítók
+
+→ kapkodós +3
+→ 5 perc    0 (default)
+→ fél óra  -3 
+```
+
+<br />
+
+---
 ## 🟢Bálint: Plusz támadás TÉ levonás kezelése
 
 Aktuális:

@@ -12,17 +12,7 @@ A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbáss�
 <br />
 
 ---
-## Keresés: "mennyi időt szánsz rá?"
-
-Módosítók
-- kapkodós
-- 5 perc - default
-- fél óra
-
-<br />
-
----
-## Fegyverek és Páncélok fogalmai - szinkronba kell hozni őket
+## [Fegyvergenerátor](STUDY.fegyvergenerator.md) és Páncélok fogalmai - szinkronba kell hozni őket
 
 Egységesíteni mindkettőnél:
 
