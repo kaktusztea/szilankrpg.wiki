@@ -12,7 +12,7 @@ A Lopás képzettség leírásánál levő "Próba" szekciót is ellenpróbáss�
 <br />
 
 ---
-## [Fegyvergenerátor](STUDY.fegyvergenerator.md) és Páncélok fogalmai - szinkronba kell hozni őket
+## [Fegyvergenerátor](STUDY.fegyvergenerator) és Páncélok fogalmai - szinkronba kell hozni őket
 
 Egységesíteni mindkettőnél:
 
