@@ -67,7 +67,7 @@ Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés ér
 
 ### Több Ideás fegyverek
 
-Hogy tároljuk le ezeket a fegyvertáblázatban? Pl. a 4 féle Idájú Slan kard.
+Hogy tároljuk le ezeket a fegyvertáblázatban? Pl. a 4 féle Ideájú Slan kard.
 
 <br />
 
@@ -111,11 +111,11 @@ Kitalálni őket.
   - 2:  TÉ/VÉ: 2, SP:+2   🔗 forgatás: egykezes
   - 3:  TÉ/VÉ: 3, SP:+3   🔗 forgatás: egykezes
   - 5:  TÉ/VÉ: 5, SP:+4   🔗 forgatás: másfélkezes
-  - 7:  TÉ/VÉ: 7, SP:+5   🔗 forgatás: kétfélkezes
-  - 9:  TÉ/VÉ: 9, SP:+5   🔗 forgatás: kétfélkezes
+  - 7:  TÉ/VÉ: 7, SP:+5   🔗 forgatás: kétkezes
+  - 9:  TÉ/VÉ: 9, SP:+5   🔗 forgatás: kétkezes
     → ha pengés IS: párbajra alkalmatlan (VÉ:0)
     → csatafegyver, példa: Csatakard (zweihandler)
-  - 12: TÉ/VÉ:12, SP:+5   🔗 forgatás: kétfélkezes
+  - 12: TÉ/VÉ:12, SP:+5   🔗 forgatás: kétkezes
 - idea: [-5; +5]
   -5:  TÉ,CÉ,VÉ:-3, SP:-5; Ár:1/13 x
   -4:  TÉ,CÉ,VÉ:-2, SP:-4; Ár:1/10 x
@@ -253,7 +253,7 @@ Kitalálni őket.
 - Lándzsa, rövid (másfélkezes?) ⭕legyen ilyen?
 
 12.kategória: TÉ/VÉ=12, SP:+5
-- Lándzsa-hosszú⭕ (kétfélkezes)
+- Lándzsa-hosszú⭕ (kétkezes)
 - Alabárd
 - Hosszú bot⭕
 ```
