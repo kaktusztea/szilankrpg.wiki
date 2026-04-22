@@ -132,9 +132,9 @@ Kitalálni őket.
   - 0: nem
   - 1: igen - FP sebzést okoz, minden 5.ÉP
 - alapanyag
-  -T: test (ököl, láb, krumpli, fagyott répa), TÉ/VÉ:-3; SP:-5   🔗puha:1 (csak)
-  -5: fa              → SP:-5   - puha:0 innen kezdve ↓ (nem puha)
-  -4: csont/szaru/fa  → SP:-4   - természetes anyagú anyagok, lehet hosszú is
+  -T: test (ököl, láb, krumpli, fagyott répa), TÉ/VÉ:-3; SP:-5  -  🔗puha:1
+  -5: fa              → SP:-5   - 🔗puha:0
+  -4: csont/szaru/fa  → SP:-4   - 🔗puha:0; természetes anyagú anyagok, lehet hosszú is
   -3: kő              → SP:-3   - pengehossz: max 0
   -2: bronz           → SP:-2
   +0: acél / vas      → SP:+0
