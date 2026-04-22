@@ -8,8 +8,6 @@ Lásd: "Szilánk temp - fegyver Sebesség"!
 
 Gondolkodni a mechanikán.
 
-Kis méretű fegyverek: több támadás...? De mellette lehet, hogy nagyobb különbség kéne a VÉ csökkentésnél a Pengeelőnyre, hogy ne alakuljon ki a hülye helyzet, hogy a több támadás miatt egy "varrógép" több VÉ-t tud csökkenteni.
-
 ```
 5: kő, ököl
 6: tőr
