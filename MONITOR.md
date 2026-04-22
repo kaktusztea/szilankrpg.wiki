@@ -59,11 +59,11 @@ Nehézség
 <br />
 
 ---
-## Vértek [SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAra-sf%C3%A9), [MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md) értékei
+## Vértek [SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAra-sf%C3%A9), [MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_vert_MGT.md) értékei
 
 Megfelelőek, vagy hangoljunk rajtuk még?
 
-[Különleges fémek MGT mérséklő értékei jók?](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md#alapanyag)
+[Különleges fémek MGT mérséklő értékei jók?](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_vert_MGT.md#mgt-m%C3%B3dos%C3%ADt%C3%B3-alapanyag-mgt-)
 
 <br />
 
