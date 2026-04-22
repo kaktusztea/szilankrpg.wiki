@@ -4,14 +4,25 @@
 
 ## Fegyver Sebességek
 
+Lásd: "Szilánk temp - fegyver Sebesség"!
+
 Gondolkodni a mechanikán.
 
-- Nagy méret: lassabb?? Most így van, de balansz kéne.
-- kis méretű fegyverek: több támadás...? De akkor egy varrógép többször tud VÉ-t csökkenteni..
+Kis méretű fegyverek: több támadás...? De mellette lehet, hogy nagyobb különbség kéne a VÉ csökkentésnél a Pengeelőnyre, hogy ne alakuljon ki a hülye helyzet, hogy a több támadás miatt egy "varrógép" több VÉ-t tud csökkenteni.
 
 ```
 5: kő, ököl
 6: tőr
+7: egykezes
+8: másfélkezes
+9: kétkezes
+10: szálfegyver
+```
+
+```
+0 + k20T: Pengehátrány ⭕ÚJ
+1 + K20T: Alappenge
+2 + k20T: Pengeelőny
 ```
 
 <br />
