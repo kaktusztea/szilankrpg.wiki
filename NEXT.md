@@ -2,15 +2,9 @@
 
 <br />
 
-## [Fegyvergenerátor](STUDY.fegyvergenerator) és Páncélok fogalmai
+## Vértek MGT oldal
 
-Szinkronba kell hozni őket és egységesíteni mindkettőnél a fogalmakat.
-
-```
-Anyagminőség(páncél) == Idea(fegyver)
-
-Anyagtípus: acél, abbit
-```
+Teljes újratstruktúrálás.
 
 <br />
 

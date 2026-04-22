@@ -277,14 +277,6 @@ A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 <br />
 
 ---
-## Vért Ideák bónuszai
-
-```
-SFÉ:            ∓1 / Idea szint
-MGT könnyítés:  ∓1 / Idea szint
-```
-
----
 ---
 ## 🗡️ Konkrét fegyverek
 

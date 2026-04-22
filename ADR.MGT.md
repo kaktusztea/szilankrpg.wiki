@@ -33,12 +33,12 @@ Hogyan számítsuk ki a Mozgásgátló Tényezőt?
 18: Lemez
 ```
 
-### `2.` Fémalapanyag MGT
+### `2.` Alapanyag MGT
 
 A különböző fém ötvözetek alapanyagai változtathatnak az `MGT` értékén:
 
 ```
-Fémalapanyag MGT
+Alapanyag MGT
 
  +0: Acél
  +6: Bronz
@@ -160,7 +160,7 @@ Torzó MGT
  +2: Átlagos
  +1: Mestermunka
 
-Fémalapanyag
+Alapanyag
  +0: Acél
  +2: Bronz
  -2: Abbitacél
