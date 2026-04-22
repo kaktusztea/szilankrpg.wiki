@@ -131,7 +131,7 @@ Kitalálni őket.
 - puha
   - 0: nem
   - 1: igen - FP sebzést okoz, minden 5.ÉP
-- Alapanyag
+- alapanyag
   -T: test (ököl, láb, krumpli, fagyott répa), TÉ/VÉ:-3; SP:-5   🔗puha:1 (csak)
   -5: fa              → SP:-5   - puha:0 innen kezdve ↓ (nem puha)
   -4: csont/szaru/fa  → SP:-4   - természetes anyagú anyagok, lehet hosszú is
@@ -319,7 +319,6 @@ TÉ:3, VÉ:3, SP:+3
   - szúró
   - vágó-egyenes
 ```
-
 
 ### Furkósbot
 

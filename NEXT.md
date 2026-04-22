@@ -2,13 +2,6 @@
 
 <br />
 
-## Vértek MGT oldal
-
-Teljes újratstruktúrálás.
-
-<br />
-
----
 ## Fegyver Sebességek
 
 Gondolkodni a mechanikán.
