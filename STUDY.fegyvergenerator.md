@@ -31,9 +31,9 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ---
 ### Paraméter: Átütés ⭕
 
-Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés érték lesz..
-
-⭕ez összevonható más fegyver sebzés extrákkal?
+Miből származzon?
+- Aktor:  Új ⭕ nagyon keskeny, de merev hegy
+- Fegyverméret
 
 <br />
 
@@ -77,7 +77,7 @@ Fejezeteit teljesen újra kell írni.
 
 ---
 ---
-## Mechanika
+## Mechanika (fegyveralkotás)
 
 ```
 Alapfegyver: bot
@@ -90,17 +90,16 @@ Alapfegyver: bot
 A fegyverparamétereknek lehetőleg legyen fonákja is!
 ```
 
+## Aktor fogalma
+
+Sebzési "felületek" listája, ami NEM azonos a fejdarabokkal!
+
 ```
-Aktorok jelentése
-
-Sebzési "felületek" *listája*, ami
-NEM azonos a fejdarabokkal!
-
 Példa: Hosszúkard
-• 1 db pengéje van
-• Mégis 2 db Aktor van:
- • pengehegy
- • vágóél-egyenes
+ • 1 db pengéje van
+ • Mégis 2 db Aktor van:
+   • pengehegy
+   • vágóél-egyenes
 ```
 
 ## 🗡️ Fegyver Harcértékek
@@ -148,11 +147,11 @@ SP =
  + Idea SP delta
  + Erőbónusz
 
-'átütés' > 0 lehet
+'átütés' > 0 lehetséges
 
 'pontos' lehetséges
 
-⭕TÉ bónusz (pontosabb)
+⭕+X TÉ bónusz (pontosabb)
 ```
 
 ### Vágó-egyenes (él)
