@@ -11,8 +11,12 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   - [Mágia-megkötés Idea-szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_14_fegyverek_minosege_ideaja.md#-m%C3%A1gikus-fegyverek-%C3%A9s-a-fegyver-ide%C3%A1ja)
   - [Élőholtak sebződése](https://github.com/kaktusztea/szilankrpg/blob/master/md/064_02_08_sebzodes_hatasa.md#élőholtak-sebződése) fontos
 
+<br />
+
 ---
 ## 🔵Agóra
+
+<br />
 
 ### VÉ csökkentés változtatás
 
@@ -22,6 +26,9 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 2 + k20T: Pengeelőny
 ```
 
+<br />
+
+---
 ### Sebességre mi van hatással?
 
 ```
@@ -33,6 +40,9 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
                 Nagyobb méregadagot tárolhat
 ```
 
+<br />
+
+---
 ### SP értékre mi van hatással?
 
 - "pengés": +1 SP
@@ -60,6 +70,7 @@ Fejdarab
 
 <br />
 
+---
 ### Paraméter: Átütés ⭕
 
 Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés érték lesz..
@@ -68,12 +79,7 @@ Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés ér
 
 <br />
 
-### Több Ideás fegyverek
-
-Hogy tároljuk le ezeket a fegyvertáblázatban? Pl. a 4 féle Ideájú Slan kard.
-
-<br />
-
+---
 ### Fegyverelőnyt hogy határozzunk meg? ⭕
 
 - 🟢 Bálint: `MIN 2` érték legyen a fegyverhossz kategóriák között
@@ -81,6 +87,14 @@ Hogy tároljuk le ezeket a fegyvertáblázatban? Pl. a 4 féle Ideájú Slan kar
 
 <br />
 
+---
+### Több Ideás fegyverek
+
+Hogy tároljuk le ezeket a fegyvertáblázatban? Pl. a 4 féle Ideájú Slan kard.
+
+<br />
+
+---
 ### Rúnázás, mágikus felszerelések ⭕
 
 [STUDY: Varázstárgyak](STUDY.varazstargyak)
@@ -89,18 +103,21 @@ Kidolgozni.
 
 <br />
 
-### [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) ⭕
-
-Fejezeteit teljesen újra kell írni.
-
-<br />
-
+---
 ### Legyen fonákja is egyes paramétereknek
 
 Kitalálni őket.
 
 <br />
 
+---
+### [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) ⭕
+
+Fejezeteit teljesen újra kell írni.
+
+<br />
+
+---
 ---
 ## Mechanika
 
@@ -119,6 +136,7 @@ Karakteralkotó: fegyvergenerátor fül. Itt `1` db egyedi fegyvert is készíth
 
 <br />
 
+---
 ---
 ## Fegyverparaméterek (20 db)
 
