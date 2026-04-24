@@ -29,48 +29,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 <br />
 
 ---
-### Sebességre mi van hatással?
-
-```
-íves  (Sebzés: vágó-íves ??)
-
-+1 Sebesség (lassabb a vágóív miatt) ⭕ÚJ!
-+3 SP vért nélküli ellen,
-                természetes páncél ellen.
-                Nagyobb méregadagot tárolhat
-```
-
-<br />
-
----
-### SP értékre mi van hatással?
-
-- "pengés": +1 SP
-- "buzogányfej": ⭕ +x SP?
-
-Esetleg ezeket egy **ÚJ** közös Paraméterbe vonjuk össze...? Több választható❗
-
-```
-Fegyvervég 🔁  ???
-- 0
-- pengehegy
-- buzogányfej
-- vágófej...?
-```
-
-... és ez befolyásolja a "Fejdarab" Paramétert?? Emlékeztetőül:
-
-```
-Fejdarab
-  - 0
-  - 1: 0
-  - 2: TÉ:-2
-  - 3: TÉ:-4
-```
-
-<br />
-
----
 ### Paraméter: Átütés ⭕
 
 Miből származzon? Épp használt Fegyvervégből? Akkor több SP/Átütés érték lesz..
@@ -128,17 +86,120 @@ Alapfegyver: bot
  → ebből indulunk ki, erre
    tesszük rá az X darab paramétert
    minden fegyvernél
+
+A fegyverparamétereknek lehetőleg legyen fonákja is!
 ```
 
-A fegyverparaméternek lehetőleg legyen fonákja is.
+```
+Aktorok jelentése
 
-Karakteralkotó: fegyvergenerátor fül. Itt `1` db egyedi fegyvert is készíthetsz magadnak vele.
+Sebzési "felületek" *listája*, ami
+NEM azonos a fejdarabokkal!
+
+Példa: Hosszúkard
+• 1 db pengéje van
+• Mégis 2 db Aktor van:
+ • pengehegy
+ • vágóél-egyenes
+```
+
+## 🗡️ Fegyver Harcértékek
+
+Ezek az egyes fegyverek végleges értékei, amiket a játékban használunk majd. Mindegyik a lejjebb található **Fegyverparaméterekből** származik le.
+
+```
+Aktorok (lista)
+  TÉ
+  VÉ
+  SP
+  Átütés
+
+  Példa:
+   • 1. Hosszúkard (vágóél-egyenes)  → elsődleges
+      TÉ: 9, VÉ:10, SP:+3, Átütés:0  ⭕dummy értékek!⭕
+   • 2. Hosszúkard (pengehegy)       → másodlagos
+      TÉ: 10, VÉ:12, SP:+4, Átütés:1 ⭕dummy értékek!⭕
+
+Manőver bónuszok (lista)
+
+Akadály (utazásnál)
+  0: nem akadályoz
+  1: lándzsa-kétfejű
+  2
+    → ostromfegyverek (pika, stb)
+    → teljes vért
+    → nagy pajzs
+```
 
 <br />
 
 ---
 ---
-## Fegyverparaméterek (20 db)
+## Sebzéstípusok (4)
+
+### Szúró
+
+```
++3 SP (láncing és alatta)
+
+SP =
+ + Aktor SP delta
+ + Alapanyag SP delta
+ + Idea SP delta
+ + Erőbónusz
+
+'átütés' > 0 lehet
+
+'pontos' lehetséges
+
+⭕TÉ bónusz (pontosabb)
+```
+
+### Vágó-egyenes (él)
+
+```    
+TÉ/VÉ:+2 (alkotáskor) ⭕hogyan?
+
+SP =
+ + Súly SP delta
+ + Aktor SP delta
+ + Alapanyag SP delta
+ + Idea SP delta
+ + Erőbónusz
+```
+
+###  Vágó-íves (él)
+
+```
++3 SP
+  • vért nélküli ellen
+  • természetes páncél ellen
+
+SP =
+ + Súly SP delta
+ + Aktor SP delta
+ + Alapanyag SP delta
+ + Idea SP delta
+ + Erőbónusz
+
+Nagyobb méregadagot tárolhat
+```
+
+### Zúzó
+
+```
++3 SP merev vértek ellen
+
+SP =
+ + Súly SP delta
+ + Aktor SP delta
+ + Alapanyag SP delta
+ + Idea SP delta
+ + Erőbónusz
+```
+
+---
+## Fegyverparaméterek (14 db)
 
 ```
 fegyverhossz kategória
@@ -151,14 +212,84 @@ fegyverhossz kategória
    9:  TÉ/VÉ: 9, SP:+5, ⭕Sebesség:9   🔗 forgatás: kétkezes
     → ha pengés IS: párbajra alkalmatlan (VÉ:0)
     → csatafegyver, példa: Csatakard (zweihandler)
-  12: TÉ/VÉ:12, SP:+5, ⭕Sebesség:10  🔗 forgatás: kétkezes
+  12:  TÉ/VÉ:12, SP:+5, ⭕Sebesség:10  🔗 forgatás: kétkezes
 
-súly   ⭕ÚJ!  ⭕ fegyverkategória kapcsolat??
-              ⭕ Erőbónusz csökkentse? Hogyan?
-  0: -1 Sebesség  (könnyű pl. csak fa)
-  1: +0
-  2: +1 Sebesség, +2 SP vagy +2 Átütés
-  3: +2 Sebesség, +3 SP vagy +3 Átütés
+aktorok 🔁
+  • botvég
+    • sebzéstípus: zúzó
+  • pengehegy
+    • sebzéstípus: szúró
+  • buzogányfej-tompa
+    • sebzéstípus: zúzó
+    • ⭕eltolja a TÉ/VÉ-t ⭕valamennyire
+  • buzogányfej-hegyes
+    • sebzéstípus: ⭕???⭕
+  • vágóél-íves
+    • sebzéstípus: vágó
+    • +1 Sebesség (lassabb a vágóív miatt)
+  • vágóél-egyenes
+    • sebzéstípus: vágó
+  • lándzsahegy-rövid-átlagos
+    • sebzéstípus: szúró
+    • SP: +3
+     átütés: 2
+  • lándzsahegy-rövid-széles
+    • sebzéstípus: szúró
+    • SP: +4
+    • átütés: 0
+  • lándzsahegy-rövid-keskeny
+    • sebzéstípus: szúró
+    • SP: +2
+    • átütés: 4
+  • lándzsahegy-tőrhossz
+    • sebzéstípus: szúró
+    • SP: ⭕
+    • átütés: 0
+  • lándzsahegy-rövidkardhossz
+    • sebzéstípus: szúró
+    • SP: ⭕
+    • átütés: 0
+  • lándzsahegy-hosszúkardhossz
+    • sebzéstípus: szúró
+    • SP: ⭕
+    • átütés: 0
+  • kampós-vég
+    • sebzéstípus: nincs
+    • Lábkirántás Manőverre: +2    🔗fegyverhossz: 9+
+
+fejdarab
+  0: alap Sebesség
+  1: +1 Sebesség
+  2: +2 Sebesség, TÉ:-2
+  3: +3 Sebesség, TÉ:-4
+
+pengés   (kard jellegű)
+  0
+  1
+    • TÉ/VÉ:+1
+    • SP:+1
+
+láncos
+  0
+  1
+    • +1 Sebesség (lassabb a lendítés miatt)
+    • +1 SP       (nagyobb lendület)
+    • Extra: ellenfél pajzs VÉ feleződik
+
+súly
+  könnyű
+   • -1 Sebesség
+   • 🔗 alapanyag: { csont/szaru/fa és alatta }
+  átlagos
+   • +0 Sebesség
+  nehéz
+   • +1 Sebesség
+   • +1 SP vagy +1 Átütés
+   • Erő-követelmény: ⭕+2
+  súlyos
+   • +2 Sebesség
+   • +2 SP vagy +2 Átütés
+   • Erő-követelmény: ⭕+3
 
 idea: [-5; +5]
   -5:  TÉ,CÉ,VÉ:-3, SP:-5; ⭕Sebesség:+2, Ár:1/13 x
@@ -174,79 +305,34 @@ idea: [-5; +5]
   +5:  TÉ,CÉ,VÉ:+3, SP:+5; ⭕Sebesség:-2, ⭕-2 Súly delta, Ár:13x
 
 puha
-  0: nem
-  1: igen - FP sebzést okoz, minden 5.ÉP
+  0
+  1
+    • FP sebzést okoz
+    • minden 5.FP: 1 ÉP
 
 alapanyag
- • test (ököl, láb) → TÉ/VÉ:-3; SP:-5  🔗puha:1 🔗fegyverhossz: 0
- • krumpli,fagyrépa → TÉ/VÉ:-3; SP:-5  🔗puha:1
- • fa               → SP:-5   🔗puha:0
- • csont/szaru/fa   → SP:-4   🔗puha:0  (természetes anyagok)
- • kő               → SP:-3   🔗fegyverhossz: 0
- • bronz            → SP:-2
- • acél / vas       → SP:+0
- • abbitacél        → ⭕TÉ/VÉ/CÉ/SP: +1?
- • mithrill         → ⭕TÉ/VÉ/CÉ/SP: +2?  ⭕🔗súly:-1
+ • test (ököl, láb) → TÉ/VÉ:-3; -5 SP delta  🔗puha:1 🔗fegyverhossz: 0
+ • krumpli,fagyrépa → TÉ/VÉ:-3; -5 SP delta  🔗puha:1 🔗fegyverhossz: 0
+ • csont/szaru/fa   → -4 SP delta   🔗puha:0  (természetes anyagok)
+ • kő               → -3 SP delta   🔗fegyverhossz: 0
+ • bronz            → -2 SP delta
+ • acél / vas       → Alap SP
+ • abbitacél        → ⭕TÉ/VÉ/CÉ:+1; +1 SP delta
+ • mithrill         → ⭕TÉ/VÉ/CÉ:+1; +2 SP delta  ⭕🔗súly:-1
  • lunír            → ⭕                  ⭕🔗súly:-2
  • ......           → ⭕
  • Élő ereklye      → ⭕
  • 1-2. kori ősfém  → ⭕
- • álomfém          → ⭕ 
-
-lándzsahegy-típus
-  • 0
-  • átlagos
-     SP: +3
-     átütés: 2
-  • széles
-     SP: +4
-     átütés: 0
-  • keskeny
-     SP: +2
-     átütés: 4
-
-lándzsafej-hossz   - csak SP-t módosítson?⭕
-                     ⭕Nem "pengehossz", mert azok már kaptak
-                       TÉ/VÉ bónuszt a méretből...?
-  • 0
-  • késhossz:       SP:+1⭕     ⭕rendes nevet neki⭕
-  • tőrhossz:       SP:+2⭕
-  • rövidkardhossz  SP:+3⭕
-  • hosszúkardhossz SP:+4⭕  - ⭕Naginatának +9-es sebzése lenne!!
-
-pengés   (kard jellegű)
-  0
-  1: TÉ/VÉ:+1, SP:+1
-
-láncos   ⭕ÚJ
-  +1 Sebesség (lassabb a lendítés miatt)
-  +1 SP
-  Extra: ellenfél pajzs VÉ feleződik
-
-sebzés típusai 🔁
-  • szúró: +3 SP (láncing és alatta)
-  • vágó-egyenes: - páncéloknál;     alkotáskor: TÉ/VÉ:+2
-  • vágó-íves: +3 SP vért nélküli ellen,
-              természetes páncél ellen.
-              Nagyobb méregadagot tárolhat
-  • zúzó: +3 SP merev vértek ellen
-
-buzogányfej
-  0
-  1: eltolja a TÉ/VÉ-t ⭕valamennyire
+ • álomfém          → ⭕
 
 forgatás
   • egykezes
   • másfélkezes: SP:-2 ha 1 kézzel van forgatva
   • kétkezes:    SP:-4 ha 1 kézzel van forgatva
 
-kampós-vég   ⭕fejdarabba olvasztani..?
-  0
-  1: ⭕Manőver: Lábkirántás szálfegyverrel (+2)
-
 hajlékony
   0: Nem
-  1: Igen   ⭕ VÉ: -x
+  1: Igen   ⭕VÉ: -x
 
 pontos
   0
@@ -254,7 +340,6 @@ pontos
     • Pontra támadás manőverre: +2
     • Csak Szúró lehet
     • Csak egykezes lehet
-    • Negatívum: ⭕
     • Ár: +20x
 
 szálfegyver nyél
@@ -265,23 +350,7 @@ szálfegyver nyél
 
 övön hordható
   0
-  1: ⭕
-
-fejdarab
-  0
-  1: +1 Sebesség
-  2: +2 Sebesség, TÉ:-2
-  3: +3 Sebesség, TÉ:-4
-
-utazásnál akadályoztat
-  0: nem akadályoz
-  1: lándzsa-kétfejű
-  2
-    → ostromfegyverek (pika, stb)
-    → teljes vért
-    → nagy pajzs
-
-manőver bónuszok (lista)
+  1: ⭕TODO
 ```
 
 <br />
@@ -374,7 +443,7 @@ TÉ:2, VÉ:2, SP:+2
 - pengés
 - sebzés típusai
   - szúró
-  - vágó-egyenes 
+  - vágó-egyenes
 ```
 
 ### Kard, rövid
@@ -505,7 +574,7 @@ TÉ:9, VÉ:9, SP:     ⭕
   - szúró
 - szálfegyver nyél: fanyelű
 - fejdarab: 1
-- utazásnál akadályoztat: 0  
+- utazásnál akadályoztat: 0
 ```
 
 ### ⭕ Lándzsa pajzzsal
@@ -534,7 +603,7 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 
 ```
 - fegyverhossz: 12
-- forgatás: kétkezes 
+- forgatás: kétkezes
 - pengés  +1 TÉ/VÉ
 - sebzés típusai
   - vágó-íves
