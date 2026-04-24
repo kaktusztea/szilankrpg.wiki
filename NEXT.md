@@ -2,25 +2,6 @@
 
 <br />
 
-## Fegyver Sebességek
-
-```
- 5: kő, ököl
- 6: tőr
- 7: egykezes
- 8: másfélkezes
- 9: kétkezes
-10: szálfegyver
-```
-
-```
-0 + k20T: Pengehátrány ⭕ÚJ
-1 + K20T: Alappenge
-2 + k20T: Pengeelőny
-```
-
-<br />
-
 ---
 ## Szöveggondozás és "Nyesegetés"
 
