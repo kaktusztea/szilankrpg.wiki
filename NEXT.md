@@ -4,16 +4,12 @@
 
 ## Fegyver Sebességek
 
-Lásd: "Szilánk temp - fegyver Sebesség"!
-
-Gondolkodni a mechanikán.
-
 ```
-5: kő, ököl
-6: tőr
-7: egykezes
-8: másfélkezes
-9: kétkezes
+ 5: kő, ököl
+ 6: tőr
+ 7: egykezes
+ 8: másfélkezes
+ 9: kétkezes
 10: szálfegyver
 ```
 
