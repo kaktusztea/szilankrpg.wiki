@@ -360,7 +360,8 @@ súly
    • Erő-követelmény: ⭕+2
   súlyos
    • +2 Sebesség
-   • +2 SP vagy +2 Átütés
+   • +2 SP vagy +2 Átütés    ⭕Az Erőbonusz is ad (követelmény miatt
+                               tuti lesz nagy Erő). Duplikátum lesz.
    • Erő-követelmény: ⭕+3
 
 idea: [-5; +5]
