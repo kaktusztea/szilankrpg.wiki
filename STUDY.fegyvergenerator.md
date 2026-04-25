@@ -38,11 +38,20 @@ Sebzéstípusok (4) szekció alatt találhatóak a képletek ↓
 <br />
 
 ---
+## Probléma: Súly és Fegyverhossz paraméterek
+
+Nem egymástól elválaszthatóak teljesen.
+
+Pl. a nagyon rövid fegyverek szinte mindig "Könnyű" kategóriába kerülnek és ezáltal rögtön kapnak Sebesség bónuszt, miközben már amúgy is a legjobb Sebesség kategóriában vannak.
+
+
+
+---
 ### Paraméter: Átütés ⭕
 
 Miből származzon?
-- Aktor:  Új ⭕ nagyon keskeny, de merev hegy
-- Fegyverméret
+- Aktor:  Kell egy új Aktor, ami ⭕ nagyon keskeny, de merev hegy ⭕
+- Fegyverméret számít?
 
 <br />
 
@@ -101,7 +110,7 @@ A fegyverparamétereknek lehetőleg legyen fonákja is!
 
 ## Aktor fogalma
 
-Sebzési "felületek" listája, ami NEM azonos a fejdarabokkal, VISZONT van hogy több Aktor eléréséhez növelni szükséges a "fejdarab" paraméter értékét.
+Sebzési "felületek" listája, amellyel egy fegyver rendelkezik és ami NEM azonos a fejdarabokkal, VISZONT van hogy több Aktor eléréséhez növelni szükséges a "fejdarab" paraméter értékét.
 
 ```
 Példa: Hosszúkard
@@ -239,21 +248,30 @@ SP =
 
 ```
 fegyverhossz kategória
-   0:  TÉ/VÉ: 0, SP:+0, ⭕Sebesség:5   🔗 forgatás: egykezes
-   1:  TÉ/VÉ: 1, SP:+1, ⭕Sebesség:5   🔗 forgatás: egykezes
-   2:  TÉ/VÉ: 2, SP:+2, ⭕Sebesség:5   🔗 forgatás: egykezes
-   3:  TÉ/VÉ: 3, SP:+3, ⭕Sebesség:6   🔗 forgatás: egykezes
-   5:  TÉ/VÉ: 5, SP:+4, ⭕Sebesség:6   🔗 forgatás: másfélkezes
-   7:  TÉ/VÉ: 7, SP:+5, ⭕Sebesség:7   🔗 forgatás: kétkezes
-   9:  TÉ/VÉ: 9, SP:+5, ⭕Sebesség:8   🔗 forgatás: kétkezes
+   0:  TÉ/VÉ: 0, SP:+0, ⭕Sebesség:+5   🔗 forgatás: egykezes
+   1:  TÉ/VÉ: 1, SP:+1, ⭕Sebesség:+5   🔗 forgatás: egykezes
+   2:  TÉ/VÉ: 2, SP:+2, ⭕Sebesség:+5   🔗 forgatás: egykezes
+   3:  TÉ/VÉ: 3, SP:+3, ⭕Sebesség:+6   🔗 forgatás: egykezes
+   5:  TÉ/VÉ: 5, SP:+4, ⭕Sebesség:+6   🔗 forgatás: másfélkezes
+   7:  TÉ/VÉ: 7, SP:+5, ⭕Sebesség:+7   🔗 forgatás: kétkezes
+   9:  TÉ/VÉ: 9, SP:+5, ⭕Sebesség:+8   🔗 forgatás: kétkezes
     → ha pengés IS: párbajra alkalmatlan (VÉ:0)
     → csatafegyver, példa: Csatakard (zweihandler)
-  12:  TÉ/VÉ:12, SP:+5, ⭕Sebesség:9  🔗 forgatás: kétkezes
+  12:  TÉ/VÉ:12, SP:+5, ⭕Sebesség:+9  🔗 forgatás: kétkezes
 
 aktorok 🔁
   • botvég
     • sebzéstípus: zúzó
     • SP: ⭕
+
+  • buzogányfej-tompa
+    • sebzéstípus: zúzó
+    • SP: ⭕
+    • ⭕eltolja a TÉ/VÉ-t ⭕valamennyire
+  • buzogányfej-hegyes
+    • sebzéstípus: ⭕???⭕
+    • SP: ⭕
+
   • pengehegy-apró
     • sebzéstípus: szúró
     • SP: ⭕
@@ -263,13 +281,7 @@ aktorok 🔁
   • pengehegy-kard
     • sebzéstípus: szúró
     • SP: ⭕
-  • buzogányfej-tompa
-    • sebzéstípus: zúzó
-    • SP: ⭕
-    • ⭕eltolja a TÉ/VÉ-t ⭕valamennyire
-  • buzogányfej-hegyes
-    • sebzéstípus: ⭕???⭕
-    • SP: ⭕
+
   • vágóél-íves-rövid
     • sebzéstípus: vágó-íves
     • SP: ⭕
@@ -277,9 +289,13 @@ aktorok 🔁
     • sebzéstípus: vágó-íves
     • SP: ⭕
     • +1 sebesség (lassabb a vágóív miatt) ‼️‼️
+  • vágóél-egyenes-rövid
+    • sebzéstípus: vágó-egyenes
+    • SP: ⭕
   • vágóél-egyenes
     • sebzéstípus: vágó-egyenes
     • SP: ⭕
+
   • lándzsahegy-rövid-átlagos
     • sebzéstípus: szúró
     • SP: +3
@@ -331,9 +347,12 @@ láncos
 
 súly
   könnyű
-   • -1 Sebesség
+   • -1 Sebesség  ⭕Probléma: nagyon rövid fegyverek szinte mindig "Könnyű"
+                    kategóriába kerülnek és ezáltal rögtön kapnak
+                    Sebesség bónuszt, miközben már amúgy is a legjobb
+                    Sebesség kategóriában vannak⭕
    • 🔗 alapanyag: { csont/szaru/fa és alatta }
-  átlagos
+  átlagos  (tőrtől-hosszúkardig súlyú??⭕)
    • +0 Sebesség
   nehéz
    • +1 Sebesség
@@ -391,18 +410,21 @@ pontos
   0
   1
     • Pontra támadás manőverre: +2
-    • aktor:    "pengehegy" lehet csak (szúró)
+    • aktor:    "pengehegy" lehet csak (szúró) kizárólag
     • forgatás: "egykezes" lehet csak
     • Ár: +20x
 
 szálfegyver nyél
   • 0
-  • fanyelű: Manőver Fegyvertörésre: +2 Ellenpróbánál ellene
+  • fanyelű: ellene Fegyvertörés manővernél: +2 Ellenpróbánál
   • vasaltszárú: súly:+1 kategória
-  • tömörszárú:  súly:+2 kategória, ⭕+1 Felszerelés pontot foglal
+  • tömörszárú
+    • SP:+1
+    • súly:+2 kategória
+    • ⭕+1 Felszerelés pontot foglal
 
 övön hordható
-  0
+  0: kézben kell vinni
   1: ⭕TODO
 ```
 
@@ -473,7 +495,7 @@ A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 ### Kő
 
 ```
-TÉ:0, VÉ:0, SP: ⭕x⭕-3, Sebesség: 5
+TÉ:0, VÉ:0, SP:  Sebesség: 5
 • fegyverhossz: 0
   • TÉ/VÉ: 0, SP:+0
   • sebesség: 5
@@ -483,12 +505,12 @@ TÉ:0, VÉ:0, SP: ⭕x⭕-3, Sebesség: 5
   • sebesség: +0
 • pengés: 0
 • láncos: 0
-• súly: átlagos
-  • sebesség: +0
+• súly: könnyű
+  • sebesség: -1
 • idea: 0
 • puha: 0
 • alapanyag: kő
-  SP:-3
+  • SP:-3
 • forgatás: egykezes
 • hajlékony: 0
 • pontos: 0
@@ -499,50 +521,68 @@ TÉ:0, VÉ:0, SP: ⭕x⭕-3, Sebesség: 5
 ### Kés
 
 ```
-TÉ:1, VÉ:1, SP:+1
+TÉ:1, VÉ:1, Sebesség: 6
 
-• fegyverhossz: 
-  • sebesség: 
+• fegyverhossz: 0
+  • TÉ,VÉ: 0
+  • sebesség: 5
 • aktorok:
   • vágóél-íves-rövid → SP:⭕x⭕
   • pengehegy-apró:   → SP:⭕x⭕
-• fejdarab: 
-  • sebesség: +0
+• fejdarab: 1 (penge)
+  • sebesség: +1
 • pengés: 1
+  • fejdarab: +1
+  • TÉ/VÉ:+1
+  • SP:+1  
 • láncos: 0
-• súly: átlagos
-  • sebesség: +0
+• súly: könnyű
+  • sebesség: +0 vagy -1?⭕
 • idea: 0
 • puha: 0
-• alapanyag: kő
-  SP:-3
+• alapanyag: acél
+  • SP: nincs delta
 • forgatás: egykezes
 • hajlékony: 0
 • pontos: 0
 • szálfegyver nyél: 0
 • övön horható: 0
-
-
-- pengés
-- sebzés típusai
-  - szúró
-  - vágó-íves
 ```
 
 ### Tőr
 
 ```
-TÉ:2, VÉ:2, SP:+2
+TÉ:2, VÉ:2, Sebesség: 6
 
-- fegyverhossz: 1
-- pengés
-- sebzés típusai
-  - szúró
-  - vágó-egyenes
+• fegyverhossz: 1
+  • TÉ,VÉ: 1
+  • sebesség: +5
+• aktorok:
+  • vágóél-egyenes-rövid → SP:⭕x⭕
+  • pengehegy-apró:      → SP:⭕x⭕
+• fejdarab: 1 (penge)
+  • sebesség: +1
+• pengés: 1
+  • fejdarab: +1
+  • TÉ/VÉ:+1
+  • SP:+1  
+• láncos: 0
+• súly: átlagos
+  • sebesség: +0⭕
+• idea: 0
+• puha: 0
+• alapanyag: acél
+  • SP: nincs delta
+• forgatás: egykezes
+• hajlékony: 0
+• pontos: 0
+• szálfegyver nyél: 0
+• övön horható: 0
 ```
 
 ### Kard, rövid
 
+⭕Aktualizálni⭕
 ```
 TÉ:3, VÉ:3, SP:+3
 - fegyverhossz: 2
@@ -554,6 +594,7 @@ TÉ:3, VÉ:3, SP:+3
 
 ### Furkósbot
 
+⭕Aktualizálni⭕
 ```
 TÉ:1, VÉ:1, SP:⭕
 
@@ -563,7 +604,34 @@ TÉ:1, VÉ:1, SP:⭕
 ### Hosszú kard
 
 ```
-TÉ:4, VÉ:4, SP:4
+TÉ:4, VÉ:4, Sebesség: 7
+
+• fegyverhossz: 3
+  • TÉ,VÉ: 3
+  • sebesség: +6
+• aktorok:
+  • vágóél-egyenes → SP:⭕x⭕
+  • pengehegy:     → SP:⭕x⭕
+• fejdarab: 1 (penge)
+  • sebesség: +1
+• pengés: 1
+  • fejdarab: +1
+  • TÉ/VÉ:+1
+  • SP:+1  
+• láncos: 0
+• súly: átlagos
+  • sebesség: +0
+• idea: 0
+• puha: 0
+• alapanyag: acél
+  • SP: nincs delta
+• forgatás: egykezes
+• hajlékony: 0
+• pontos: 0
+• szálfegyver nyél: 0
+• övön horható: 0
+
+
 - fegyverhossz: 3
 - forgatás: egykezes
 - pengés
@@ -574,6 +642,7 @@ TÉ:4, VÉ:4, SP:4
 
 ### Kard, másfélkezes
 
+⭕Aktualizálni⭕
 ```
 TÉ:5, VÉ:5, SP:5
 - forgatás: másfélkezes
@@ -585,6 +654,7 @@ TÉ:5, VÉ:5, SP:5
 
 ### Kard, kétkezes
 
+⭕Aktualizálni⭕
 ```
 TÉ:8, VÉ:8, SP:6     ⭕Figyelem!!
 - forgatás: kétkezes
@@ -596,6 +666,7 @@ TÉ:8, VÉ:8, SP:6     ⭕Figyelem!!
 
 ### Rapír
 
+⭕Aktualizálni⭕
 ```
 TÉ:5, VÉ:5, SP:⭕
 
@@ -610,6 +681,7 @@ TÉ:5, VÉ:5, SP:⭕
 
 ### Slan kard
 
+⭕Aktualizálni⭕
 ```
 - fegyverhossz: 3
 - forgatás: másfélkezes
@@ -627,6 +699,7 @@ TÉ:5, VÉ:5, SP:⭕
 
 ### Mara-Sequor
 
+⭕Aktualizálni⭕
 ```
 - fegyverhossz: 5
 - forgatás: másfélkezes
@@ -638,8 +711,9 @@ TÉ:5, VÉ:5, SP:⭕
 - Speciális: Chi-harcban törhetetlen
 ```
 
-### ⭕ Alabárd
+### Alabárd
 
+⭕Aktualizálni⭕
 ```
 - fegyverhossz: 12
 - forgatás: kétkezes
@@ -661,6 +735,7 @@ Most 2 fajta van:
 
 ### ⭕ Lándzsa
 
+⭕Aktualizálni⭕
 ```
 TÉ:9, VÉ:9, SP:     ⭕
 - forgatás: kétkezes
@@ -685,6 +760,7 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 
 ### Wakizashi
 
+⭕Aktualizálni⭕
 ```
 - fegyverhossz: 2
 - forgatás: kétkezes ❗
@@ -696,6 +772,7 @@ Plusz vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen minden
 
 ### Naginata
 
+⭕Aktualizálni⭕
 ```
 - fegyverhossz: 12
 - forgatás: kétkezes
