@@ -53,22 +53,32 @@ Célszám módosítók
 ---
 ## 🟢Bálint: Plusz támadás TÉ levonás kezelése
 
-Aktuális:
-- `1.` támadás sima `Max TÉ` értékkel
-- minden további `Max TÉ:-4` fix értékkel megy (nem kumulatív)
 
-Ötlet: Y=2 vagy 3
-- Ha több, mint `1 db` támadásod van: "Több támadás módosító": `-Y`
-- azaz MINDEN támadásod `Max TÉ -Y` értékkel megy
-- Előnye: nem kell figyelni, hányadik támadásod csinálod! Ez nagyon nagy segítség!!
-- Kis tradeoff: a legelső támadásod max elérhető TÉ értéke `Y`-nal kevesebb.
-- Opcionálisan választhatod, hogy `1 db` támadást adsz le max TÉ-vel  (milyen taktika??)
+```
+Aktuális
 
-Mit érint:
-- Sűrű taktika: egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk. Ha minden támadás `-Y`, akkor a sűrítés csak `+Y TÉ` nyereséget hoz a jelenlegi `+4` helyett.
-- Daráló fortély:
-  - `1.fok`: Több támadás módosító: `-(Y-1)`
-  - `2.fok`: Több támadás módosító: `-(Y-2)`
+1. támadás: Max TÉ értékkel
+
+Minden további: Max TÉ:-4 fix
+  értékkel megy (nem kumulatív)
+```
+
+```
+Ötlet
+
+Ha legalább 2 támadásod van:
+TÉ:- minden támadásra (1. támadásra is)
+```
+
+#### Mit érint?
+
+**Sűrű taktika**
+- Egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk.
+- Ha minden támadás `-Y`, akkor a sűrítés csak `+Y TÉ` nyereséget hoz a jelenlegi `+4` helyett.
+
+**Daráló fortély**
+- `1.fok`: Több támadás módosító: `-(Y-1)`
+- `2.fok`: Több támadás módosító: `-(Y-2)`
 
 <br />
 
