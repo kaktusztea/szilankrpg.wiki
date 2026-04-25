@@ -29,6 +29,15 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 <br />
 
 ---
+## SP Alap számítása
+
+Lásd Sebzés típusok alatt találhatóak a képletek.
+
+SP Alap: súly kategória sp delta. Például "egykezes", de nehéz csatabárdnak lehet nagy sebzése, ha nehéz.
+
+<br />
+
+---
 ### Paraméter: Átütés ⭕
 
 Miből származzon?
@@ -77,7 +86,7 @@ Fejezeteit teljesen újra kell írni.
 
 ---
 ---
-## Mechanika (fegyveralkotás)
+## ⚙️ Mechanika (fegyveralkotás)
 
 ```
 Alapfegyver: bot
@@ -92,43 +101,62 @@ A fegyverparamétereknek lehetőleg legyen fonákja is!
 
 ## Aktor fogalma
 
-Sebzési "felületek" listája, ami NEM azonos a fejdarabokkal!
+Sebzési "felületek" listája, ami NEM azonos a fejdarabokkal, VISZONT van hogy több Aktor eléréséhez növelni szükséges a "fejdarab" paraméter értékét.
 
 ```
 Példa: Hosszúkard
- • 1 db pengéje van
- • Mégis 2 db Aktor van:
+ • 1 db pengéje van, DE...
+ • 2 db Aktor van rajta:
    • pengehegy
    • vágóél-egyenes
 ```
 
-## 🗡️ Fegyver Harcértékek
+#### ⭕TODO⭕
+
+Eddig 1 db Aktor módosít a Sebesség értéken: "vágóél-íves" (`+1` Sebesség (lassabb a vágóív miatt))
+
+Legyen máshol is, vagy szűntessük ezt meg? Úgy is minden Aktornak külön sora lesz, "nem kér kenyeret" :)
+
+
+## 🗡️ Fegyver Harcértékek (végső)
 
 Ezek az egyes fegyverek végleges értékei, amiket a játékban használunk majd. Mindegyik a lejjebb található **Fegyverparaméterekből** származik le.
 
+Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (eltérnek az értékek). Ez csak látszólag bonyolít, mert csomó egyéb paraméter, ami eddig volt (pl. "íves", "MK", "KF") eltűnik az oszlopokból.
+
 ```
-Aktorok (lista)
+1. Fegyvermódok ("list of sets")
   TÉ
   VÉ
+  Aktor (vágóél-egyenes; pengehegy...)
   SP
+  Sebzéstípus
   Átütés
+  Sebesség
 
   Példa:
-   • 1. Hosszúkard (vágóél-egyenes)  → elsődleges
+   • 1.Hosszúkard (vágóél-egyenes)  → elsődleges támadási forma
       TÉ: 9, VÉ:10, SP:+3, Átütés:0  ⭕dummy értékek!⭕
-   • 2. Hosszúkard (pengehegy)       → másodlagos
+   • 2.Hosszúkard (pengehegy)       → másodlagos támadási forma
       TÉ: 10, VÉ:12, SP:+4, Átütés:1 ⭕dummy értékek!⭕
 
-Manőver bónuszok (lista)
+2. Forgatás (1k, mk, kk)
 
-Akadály (utazásnál)
-  0: nem akadályoz
-  1: lándzsa-kétfejű
-  2
-    → ostromfegyverek (pika, stb)
-    → teljes vért
-    → nagy pajzs
+3. Fegyverhossz (n)
+
+4. Manőver bónuszok (lista)
+
+5. Akadály (utazásnál)
+   0: nem akadályoz
+   1: lándzsa-kétfejű
+   2
+     → ostromfegyverek (pika, stb)
+     → teljes vért
+     → nagy pajzs
 ```
+
+#### ⭕TODO⭕
+Esetleg a "forgatás" is menjen be a "set" alá, mert különböző Aktorok használata lehet másféle forgatású?
 
 <br />
 
@@ -137,7 +165,7 @@ Akadály (utazásnál)
 ## Sebzéstípusok (4)
 
 A Szúró típusnál nem számít az erőkar, mert nem csapást végzünk.\
-Így annál nem számít a Súly SP delta‼️
+Így annál nem számít a "Súly" paraméter SP deltája‼️
 
 ### Szúró
 
@@ -205,16 +233,16 @@ SP =
 
 ```
 fegyverhossz kategória
-   0:  TÉ/VÉ: 0, SP:+0, ⭕Sebesség:6   🔗 forgatás: egykezes
-   1:  TÉ/VÉ: 1, SP:+1, ⭕Sebesség:6   🔗 forgatás: egykezes
-   2:  TÉ/VÉ: 2, SP:+2, ⭕Sebesség:6   🔗 forgatás: egykezes
-   3:  TÉ/VÉ: 3, SP:+3, ⭕Sebesség:7   🔗 forgatás: egykezes
-   5:  TÉ/VÉ: 5, SP:+4, ⭕Sebesség:7   🔗 forgatás: másfélkezes
-   7:  TÉ/VÉ: 7, SP:+5, ⭕Sebesség:8   🔗 forgatás: kétkezes
-   9:  TÉ/VÉ: 9, SP:+5, ⭕Sebesség:9   🔗 forgatás: kétkezes
+   0:  TÉ/VÉ: 0, SP:+0, ⭕Sebesség:5   🔗 forgatás: egykezes
+   1:  TÉ/VÉ: 1, SP:+1, ⭕Sebesség:5   🔗 forgatás: egykezes
+   2:  TÉ/VÉ: 2, SP:+2, ⭕Sebesség:5   🔗 forgatás: egykezes
+   3:  TÉ/VÉ: 3, SP:+3, ⭕Sebesség:6   🔗 forgatás: egykezes
+   5:  TÉ/VÉ: 5, SP:+4, ⭕Sebesség:6   🔗 forgatás: másfélkezes
+   7:  TÉ/VÉ: 7, SP:+5, ⭕Sebesség:7   🔗 forgatás: kétkezes
+   9:  TÉ/VÉ: 9, SP:+5, ⭕Sebesség:8   🔗 forgatás: kétkezes
     → ha pengés IS: párbajra alkalmatlan (VÉ:0)
     → csatafegyver, példa: Csatakard (zweihandler)
-  12:  TÉ/VÉ:12, SP:+5, ⭕Sebesség:10  🔗 forgatás: kétkezes
+  12:  TÉ/VÉ:12, SP:+5, ⭕Sebesség:9  🔗 forgatás: kétkezes
 
 aktorok 🔁
   • botvég
@@ -228,7 +256,7 @@ aktorok 🔁
     • sebzéstípus: ⭕???⭕
   • vágóél-íves
     • sebzéstípus: vágó
-    • +1 Sebesség (lassabb a vágóív miatt)
+    • +1 Sebesség (lassabb a vágóív miatt) ‼️‼️
   • vágóél-egyenes
     • sebzéstípus: vágó
   • lándzsahegy-rövid-átlagos
@@ -258,10 +286,11 @@ aktorok 🔁
   • kampós-vég
     • sebzéstípus: nincs
     • Lábkirántás Manőverre: +2    🔗fegyverhossz: 9+
+    • fejdarab: +1 növelés
 
 fejdarab
-  0: alap Sebesség
-  1: +1 Sebesség
+  0: alap Sebesség   (bot)
+  1: +1 Sebesség     (penge, zúzófej is fejdarab!) 
   2: +2 Sebesség, TÉ:-2
   3: +3 Sebesség, TÉ:-4
 
@@ -270,6 +299,7 @@ pengés   (kard jellegű)
   1
     • TÉ/VÉ:+1
     • SP:+1
+    • fejdarab: +1 növelés❗
 
 láncos
   0
