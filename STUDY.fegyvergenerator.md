@@ -113,10 +113,12 @@ Példa: Hosszúkard
 
 #### ⭕TODO⭕
 
-Eddig 1 db Aktor módosít a Sebesség értéken: "vágóél-íves" (`+1` Sebesség (lassabb a vágóív miatt))
+Módosítsanak a Sebesség értéken egyes paraméterek?
 
-Legyen máshol is, vagy szűntessük ezt meg? Úgy is minden Aktornak külön sora lesz, "nem kér kenyeret" :)
+Most, jelenleg `1 db` Aktor módosít Sebesség paramétert:\
+→ "vágóél-íves": `+1` Sebesség (lassabb a vágóív miatt)
 
+Legyen máshol is, vagy szűntessük ezt meg? Mivel úgy is minden Aktornak külön sora lesz, meghagyhatjuk, "nem kér kenyeret" :)
 
 ## 🗡️ Fegyver Harcértékek (végső)
 
@@ -136,9 +138,9 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 
   Példa:
    • 1.Hosszúkard (vágóél-egyenes)  → elsődleges támadási forma
-      TÉ: 9, VÉ:10, SP:+3, Átütés:0  ⭕dummy értékek!⭕
+      TÉ: 9, VÉ:10, SP:+3, Sebzéstípus: vágó-egyenes, Átütés:0, Sebesség  ⭕dummy értékek!⭕
    • 2.Hosszúkard (pengehegy)       → másodlagos támadási forma
-      TÉ: 10, VÉ:12, SP:+4, Átütés:1 ⭕dummy értékek!⭕
+      TÉ: 10, VÉ:12, SP:+4, Sebzéstípus: szúró, Átütés:1, Sebesség        ⭕dummy értékek!⭕
 
 2. Forgatás (1k, mk, kk)
 
@@ -156,7 +158,10 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 ```
 
 #### ⭕TODO⭕
-Esetleg a "forgatás" is menjen be a "set" alá, mert különböző Aktorok használata lehet másféle forgatású?
+
+Esetleg a "forgatás" is menjen be a "fegyvermód set" alá, mert különböző Aktorok használata lehet másféle forgatású?
+
+Ez lehet egy plusz megszorító elem (adott sebzés Aktor csak adott forgatással használható).
 
 <br />
 
@@ -165,8 +170,8 @@ Esetleg a "forgatás" is menjen be a "set" alá, mert különböző Aktorok hasz
 ## Sebzéstípusok (4)
 
 - A Szúró típusnál nem számít az erőkar, mert nem csapást végzünk.
-- Így annál nem számít a "Súly" paraméter SP deltája‼️
-- Például "egykezes", de nehéz csatabárdnak lehet nagy sebzése, ha nehéz.
+- Így Szúró sebzésnél **NEM** számít a "Súly" paraméter SP deltája‼️
+- Például egy kisebb, "egykezes", **DE NEHÉZ** csatabárdnak lehet nagy sebzése.
 
 ### 💥Szúró
 
@@ -249,21 +254,29 @@ aktorok 🔁
   • botvég
     • sebzéstípus: zúzó
     • SP: ⭕
-  • pengehegy
+  • pengehegy-apró
+    • sebzéstípus: szúró
+    • SP: ⭕
+  • pengehegy-tőr
+    • sebzéstípus: szúró
+    • SP: ⭕
+  • pengehegy-kard
     • sebzéstípus: szúró
     • SP: ⭕
   • buzogányfej-tompa
     • sebzéstípus: zúzó
+    • SP: ⭕
     • ⭕eltolja a TÉ/VÉ-t ⭕valamennyire
   • buzogányfej-hegyes
     • sebzéstípus: ⭕???⭕
+    • SP: ⭕
   • vágóél-íves-rövid
     • sebzéstípus: vágó-íves
     • SP: ⭕
   • vágóél-íves
     • sebzéstípus: vágó-íves
     • SP: ⭕
-    • +1 Sebesség (lassabb a vágóív miatt) ‼️‼️
+    • +1 sebesség (lassabb a vágóív miatt) ‼️‼️
   • vágóél-egyenes
     • sebzéstípus: vágó-egyenes
     • SP: ⭕
@@ -460,13 +473,55 @@ A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 ### Kő
 
 ```
-TÉ:0, VÉ:0, SP: +0
+TÉ:0, VÉ:0, SP: ⭕x⭕-3, Sebesség: 5
+• fegyverhossz: 0
+  • TÉ/VÉ: 0, SP:+0
+  • sebesség: 5
+• aktorok:
+  • buzogányfej-tompa → SP:⭕x⭕
+• fejdarab: 0
+  • sebesség: +0
+• pengés: 0
+• láncos: 0
+• súly: átlagos
+  • sebesség: +0
+• idea: 0
+• puha: 0
+• alapanyag: kő
+  SP:-3
+• forgatás: egykezes
+• hajlékony: 0
+• pontos: 0
+• szálfegyver nyél: 0
+• övön horható: 0
 ```
 
 ### Kés
 
 ```
 TÉ:1, VÉ:1, SP:+1
+
+• fegyverhossz: 
+  • sebesség: 
+• aktorok:
+  • vágóél-íves-rövid → SP:⭕x⭕
+  • pengehegy-apró:   → SP:⭕x⭕
+• fejdarab: 
+  • sebesség: +0
+• pengés: 1
+• láncos: 0
+• súly: átlagos
+  • sebesség: +0
+• idea: 0
+• puha: 0
+• alapanyag: kő
+  SP:-3
+• forgatás: egykezes
+• hajlékony: 0
+• pontos: 0
+• szálfegyver nyél: 0
+• övön horható: 0
+
 
 - pengés
 - sebzés típusai
