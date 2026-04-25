@@ -136,6 +136,9 @@ Akadály (utazásnál)
 ---
 ## Sebzéstípusok (4)
 
+A Szúró típusnál nem számít az erőkar, mert nem csapást végzünk.\
+Így annál nem számít a Súly SP delta‼️
+
 ### Szúró
 
 ```
