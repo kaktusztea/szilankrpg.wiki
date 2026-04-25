@@ -33,9 +33,7 @@ Ez azért kell, hogy az apró fegyveres sok-támadásos "varrógépek" ne csökk
 ---
 ## SP Alap számítása
 
-Lásd Sebzés típusok alatt találhatóak a képletek.
-
-SP Alap: súly kategória sp delta. Például "egykezes", de nehéz csatabárdnak lehet nagy sebzése, ha nehéz.
+Sebzéstípusok (4) szekció alatt találhatóak a képletek ↓
 
 <br />
 
@@ -166,10 +164,11 @@ Esetleg a "forgatás" is menjen be a "set" alá, mert különböző Aktorok hasz
 ---
 ## Sebzéstípusok (4)
 
-A Szúró típusnál nem számít az erőkar, mert nem csapást végzünk.\
-Így annál nem számít a "Súly" paraméter SP deltája‼️
+- A Szúró típusnál nem számít az erőkar, mert nem csapást végzünk.
+- Így annál nem számít a "Súly" paraméter SP deltája‼️
+- Például "egykezes", de nehéz csatabárdnak lehet nagy sebzése, ha nehéz.
 
-### Szúró
+### 💥Szúró
 
 ```
 +3 SP (láncing és alatta)
@@ -187,7 +186,7 @@ SP =
 ⭕+X TÉ bónusz (pontosabb)
 ```
 
-### Vágó-egyenes (él)
+### 💥Vágó-egyenes (él)
 
 ```    
 TÉ/VÉ:+2 (alkotáskor) ⭕hogyan?
@@ -200,7 +199,7 @@ SP =
  + Erőbónusz
 ```
 
-###  Vágó-íves (él)
+### 💥Vágó-íves (él)
 
 ```
 +3 SP
@@ -217,7 +216,7 @@ SP =
 Nagyobb méregadagot tárolhat
 ```
 
-### Zúzó
+### 💥Zúzó
 
 ```
 +3 SP merev vértek ellen
@@ -249,22 +248,29 @@ fegyverhossz kategória
 aktorok 🔁
   • botvég
     • sebzéstípus: zúzó
+    • SP: ⭕
   • pengehegy
     • sebzéstípus: szúró
+    • SP: ⭕
   • buzogányfej-tompa
     • sebzéstípus: zúzó
     • ⭕eltolja a TÉ/VÉ-t ⭕valamennyire
   • buzogányfej-hegyes
     • sebzéstípus: ⭕???⭕
+  • vágóél-íves-rövid
+    • sebzéstípus: vágó-íves
+    • SP: ⭕
   • vágóél-íves
-    • sebzéstípus: vágó
+    • sebzéstípus: vágó-íves
+    • SP: ⭕
     • +1 Sebesség (lassabb a vágóív miatt) ‼️‼️
   • vágóél-egyenes
-    • sebzéstípus: vágó
+    • sebzéstípus: vágó-egyenes
+    • SP: ⭕
   • lándzsahegy-rövid-átlagos
     • sebzéstípus: szúró
     • SP: +3
-     átütés: 2
+    • átütés: 2
   • lándzsahegy-rövid-széles
     • sebzéstípus: szúró
     • SP: +4
@@ -287,12 +293,12 @@ aktorok 🔁
     • átütés: 0
   • kampós-vég
     • sebzéstípus: nincs
+    • SP: ⭕
     • Lábkirántás Manőverre: +2    🔗fegyverhossz: 9+
-    • fejdarab: +1 növelés
 
 fejdarab
   0: alap Sebesség   (bot)
-  1: +1 Sebesség     (penge, zúzófej is fejdarab!) 
+  1: +1 Sebesség     (penge, zúzófej, kampó is az!) 
   2: +2 Sebesség, TÉ:-2
   3: +3 Sebesség, TÉ:-4
 
@@ -372,15 +378,15 @@ pontos
   0
   1
     • Pontra támadás manőverre: +2
-    • Csak Szúró lehet
-    • Csak egykezes lehet
+    • aktor:    "pengehegy" lehet csak (szúró)
+    • forgatás: "egykezes" lehet csak
     • Ár: +20x
 
 szálfegyver nyél
   • 0
-  • fanyelű: Manőver Fegyvertörésre: +2 Ellenpróbánál
-  • vasaltszárú: súly:+1
-  • tömörszárú:  súly:+2, ⭕+1 Felszerelés pontot foglal
+  • fanyelű: Manőver Fegyvertörésre: +2 Ellenpróbánál ellene
+  • vasaltszárú: súly:+1 kategória
+  • tömörszárú:  súly:+2 kategória, ⭕+1 Felszerelés pontot foglal
 
 övön hordható
   0
@@ -390,7 +396,7 @@ szálfegyver nyél
 <br />
 
 ---
-## Fegyverhossz és fegyverek
+## Példafegyverek Fegyverhossz paraméterre
 
 ```
 0.kategória: TÉ/VÉ=0, SP:+0
