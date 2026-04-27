@@ -117,7 +117,7 @@ Példa: Hosszúkard
  • 1 db pengéje van, DE...
  • 2 db Aktor van rajta:
    • pengehegy
-   • vágóél-egyenes
+   • vágóél-egyenes-átlagos
 ```
 
 #### ⭕TODO⭕
@@ -125,7 +125,7 @@ Példa: Hosszúkard
 Módosítsanak a Sebesség értéken egyes paraméterek?
 
 Most, jelenleg `1 db` Aktor módosít Sebesség paramétert:\
-→ "vágóél-íves": `+1` Sebesség (lassabb a vágóív miatt)
+→ "vágóél-íves-átlagos+": `+1` Sebesség (lassabb a vágóív miatt)
 
 Legyen máshol is, vagy szűntessük ezt meg? Mivel úgy is minden Aktornak külön sora lesz, meghagyhatjuk, "nem kér kenyeret" :)
 
@@ -139,14 +139,14 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 1. Fegyvermódok ("list of sets")
   TÉ
   VÉ
-  Aktor (vágóél-egyenes; pengehegy...)
+  Aktor (vágóél-egyenes-átlagos; pengehegy...)
   SP
   Sebzéstípus
   Átütés
   Sebesség
 
   Példa:
-   • 1.Hosszúkard (vágóél-egyenes)  → elsődleges támadási forma
+   • 1.Hosszúkard (vágóél-egyenes-átlagos)  → elsődleges támadási forma
       TÉ: 9, VÉ:10, SP:+3, Sebzéstípus: vágó-egyenes, Átütés:0, Sebesség  ⭕dummy értékek!⭕
    • 2.Hosszúkard (pengehegy)       → másodlagos támadási forma
       TÉ: 10, VÉ:12, SP:+4, Sebzéstípus: szúró, Átütés:1, Sebesség        ⭕dummy értékek!⭕
@@ -263,15 +263,15 @@ aktorok 🔁
   • botvég
     • sebzéstípus: zúzó
     • SP: ⭕
-
+  ━━━━━━━━
   • buzogányfej-tompa
     • sebzéstípus: zúzó
     • SP: ⭕
     • ⭕eltolja a TÉ/VÉ-t ⭕valamennyire
-  • buzogányfej-hegyes
+  • buzogányfej-szöges
     • sebzéstípus: ⭕???⭕
     • SP: ⭕
-
+  ━━━━━━━━
   • pengehegy-apró
     • sebzéstípus: szúró
     • SP: ⭕
@@ -281,21 +281,30 @@ aktorok 🔁
   • pengehegy-kard
     • sebzéstípus: szúró
     • SP: ⭕
-
-  • vágóél-íves-rövid
-    • sebzéstípus: vágó-íves
-    • SP: ⭕
-  • vágóél-íves
-    • sebzéstípus: vágó-íves
-    • SP: ⭕
-    • +1 sebesség (lassabb a vágóív miatt) ‼️‼️
+  ━━━━━━━━
   • vágóél-egyenes-rövid
     • sebzéstípus: vágó-egyenes
     • SP: ⭕
-  • vágóél-egyenes
-    • sebzéstípus: vágó-egyenes
+  • vágóél-íves-rövid
+    • sebzéstípus: vágó-íves
     • SP: ⭕
 
+  • vágóél-egyenes-átlagos
+    • sebzéstípus: vágó-egyenes
+    • SP: ⭕
+  • vágóél-íves-átlagos
+    • sebzéstípus: vágó-íves
+    • SP: ⭕
+    • +1 sebesség (lassabb a vágóív miatt) ‼️‼️
+
+  • vágóél-egyenes-nagy
+    • sebzéstípus: vágó-egyenes
+    • SP: ⭕
+  • vágóél-íves-nagy
+    • sebzéstípus: vágó-íves
+    • SP: ⭕
+    • +1 sebesség (lassabb a vágóív miatt) ‼️‼️
+  ━━━━━━━━
   • lándzsahegy-rövid-átlagos
     • sebzéstípus: szúró
     • SP: +3
@@ -320,10 +329,12 @@ aktorok 🔁
     • sebzéstípus: szúró
     • SP: ⭕
     • átütés: 0
+  ━━━━━━━━
   • kampós-vég
     • sebzéstípus: nincs
     • SP: ⭕
     • Lábkirántás Manőverre: +2    🔗fegyverhossz: 9+
+
 
 fejdarab
   0: alap Sebesség   (bot)
@@ -611,7 +622,7 @@ TÉ:4, VÉ:4, Sebesség: 7
   • TÉ,VÉ: 3
   • sebesség: +6
 • aktorok:
-  • vágóél-egyenes → SP:⭕x⭕
+  • vágóél-egyenes-átlagos → SP:⭕x⭕
   • pengehegy:     → SP:⭕x⭕
 • fejdarab: 1 (penge)
   • sebesség: +1
