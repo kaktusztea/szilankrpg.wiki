@@ -2,6 +2,9 @@
 
 Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a páncélgenerátornál, így a harcértékeik konzisztensek lesznek.
 
+- [STUDY.fegyvergenerator.2](STUDY.fegyvergenerator.2)
+- [STUDY.fegyvergenerator_aktor_sp](STUDY.fegyvergenerator_aktor_sp)
+
 ## Kapcsolódik
 
 - Agóra mágia: [Rúnázás, mágikus felszerelések](AGORA.magia#m%C3%A1gikus-felszerel%C3%A9sek---er%C5%91ss%C3%A9g-szerint)
