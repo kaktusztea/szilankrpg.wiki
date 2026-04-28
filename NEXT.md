@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Általános szabályok manőverekre](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_03_manover_szabalyok.md)
+Next: [Általános manőverek listája](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
