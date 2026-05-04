@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Példa Manőver alkalmazására: Lábsöprés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_08_02_pelda_manover_labsopres.md)
+Next: [Lovas, léglovas harc szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_01_lovas_harc_szabalyai.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
