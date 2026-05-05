@@ -15,11 +15,11 @@
 
 ### Szituációk
 
-- [Meglopni, kirabolni valakit](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md): teljes kidolgozás (ellenpróbás szituáció, példák)
+- [Meglopni, kirabolni valakit](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md) kidolgozva: ellenpróbás szituáció, példák.
 
 ### Szöveggondozás
 
-- [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md):
+- [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
 - [Manőverek bevezető](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_00_manoverek.md)
 - [Manőver Pontok](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_02_manover_pontok.md)
 - [Manőver szabályok](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_03_manover_szabalyok.md)
