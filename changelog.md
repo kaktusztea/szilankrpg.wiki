@@ -1,54 +1,35 @@
-**v26.16 - "[xyz](changelog)"**
+**v26.19 - "[changelog](changelog)"**
 
-**![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.14..26.16)**
+**![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.16..26.19)**
 
-### Slan: a régi struktúra eltávolítva
+### Vértek, Páncélok
 
-- Slan fajok és kultúra
-- Slan hátterek
-- Slan fortélyok
+- Fogalomváltások:
+  - `Fémalapanyag` → `Alapanyag`
+  - `Anyagminőség` → `Idea`
+- [Vért MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_vert_MGT.md) oldal átstruktúrálása (átnevezés: `069_03_MGT.md` → `069_03_vert_MGT.md`)
 
-### Páncélrendszer
+### Fogalmi egységesítés
 
-- Páncéldobás mechanika eltávolítva
-- SFÉ mostantól mindig érvényesül (nem feltételes)
-- Fedetlen terület célzásához [Precíz támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) szükséges
+- `Nehézség` és `Célszám` fogalmak egységesítése a teljes szabályrendszerben (szituációk, manőverek, mágia)
 
-### Harcértékek módosítása
+### Szituációk
 
-- TÉ konstans: `7` → `10`
-- VÉ konstans: `24` → `30`
-- `MP` javadalmazás: `x2`
-- `1 MP = +1 bónusz` (nem `+2`).
+- [Meglopni, kirabolni valakit](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/lopas_kirablas.md): teljes kidolgozás (ellenpróbás szituáció, példák)
 
-### Új Fortélyok
+### Szöveggondozás
 
-- [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md) (1)
-- [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) (3)
-- [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) (3)
-
-### [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#t%C3%A1mad%C3%A1s-er%C5%91b%C5%91l-taktika) taktika
-
-- Max: `TÉ:-2, SP:+2`
-- [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md) fortély segítségével növelhető tovább a max limit:
-  - `1. fok`: max `TÉ:-3, SP:+3`
-  - `2. fok`: max `TÉ:-4, SP:+4`
-
-### Harci képzettségek
-
-- [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.harci/harci_laz.md): Mostantól Primer harci képzettség, nem fortély
-
-### Faj misztériumok, Arkánumok
-
-- Új: [Ember-Slan háttér](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.faji/ember_slan.md)
-- Új: [Ember-Slan faj misztérium](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_ember_slan.md)
-- Faj arkánumok placeholder oldalak: [magia.faj.arkanumok](https://github.com/kaktusztea/szilankrpg/tree/master/md/magia.faj.arkanumok)
+- [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md):
+- [Manőverek bevezető](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_00_manoverek.md)
+- [Manőver Pontok](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_02_manover_pontok.md)
+- [Manőver szabályok](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_03_manover_szabalyok.md)
+- [Manőver végrehajtásának lépései](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_04_manover_vegbevitele.md)
+- [Általános Manőverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md)
+- [Belharcos Manőverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_06_belharcos_manoverek.md)
+- [Példa: Lefegyverzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_08_01_pelda_manover_lefegyverzes.md)
+- [Példa: Lábsöprés](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_08_02_pelda_manover_labsopres.md)
+- [Harc lóhátról, légi hátasról](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_00_harc_hatasrol.md)
 
 ### Dokumentumok
 
-- [Karakteralkotó v9.3.1](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md)
-  - Új fortély: Természetes páncél
-  - Új Kiemelt fortély: Apró méretű lény
-  - Új Kiemelt fortély: Nagy méretű lény
-  - Harckeret növelés: +1 KÉ / fok
-- GitHub Actions workflow: Python version: `3.14.4`
+- [Karakteralkotó v9.3.1](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md): apró fixek
