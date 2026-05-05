@@ -21,6 +21,13 @@ Next: [Lovas, léglovas harc szabályai](https://github.com/kaktusztea/szilankrp
 - Különleges fegyver (KF)
   - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
   - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
+- Végső fegyver adatlapon: aktor mapping: egyszerűsített név
+
+```
+- vágóél-egyenes-rövid → vágó(1)
+- vágóél-íves-átlagos  → vágó(2)
+- lándzsahegy-tőrhossz → szúró(1)
+```
 
 ---
 ## Jobban struktúrálni fegyver Megjegyzéseket 🕓
@@ -37,6 +44,14 @@ Next: [Lovas, léglovas harc szabályai](https://github.com/kaktusztea/szilankrp
 Fegyver sorok magasságát lehet ezért 2 sornyira emelni.
 
 Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
+
+<br />
+
+---
+## Bestiarium Hungaricum könyv
+
+- varázslatok készítése
+- bestiák készítése
 
 <br />
 
