@@ -10,7 +10,7 @@
 
 ---
 ## Terv
-x
+
 - `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
 - `2.` **AGÓRA**: [Fegyvergenerátor](STUDY.fegyvergenerator)
 - `3.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
