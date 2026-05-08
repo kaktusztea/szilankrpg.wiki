@@ -278,14 +278,3 @@ Képzettségeket közösen végigellenőrizni. Következő:
 ##  [Méregrendszer](TODO.meregrendszer)
 
 Most `85 %` körül van, a kérdéses részeit befejezni.
-
-<br />
-
----
-## Fegyverek harcértékei ( [Proton Sheets táblázat](https://drive.proton.me/urls/TZZ6S0HQ90#FZRMdEkpkxw4) )
-
-Átnézni őket.
-
-Input: Elmélkedés Ynev fegyvereiről és páncéljairól: `https://lfg.hu/118700/`
-
----
