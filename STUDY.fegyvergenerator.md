@@ -29,8 +29,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 2 + k20T: Pengeelőny
 ```
 
-Márk: vétó!
-
 Ez azért kell, hogy az apró fegyveres sok-támadásos "varrógépek" ne csökkentsenek több VÉ-t, mint mondjuk egy kardos.
 
 <br />
