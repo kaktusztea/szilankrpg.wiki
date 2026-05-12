@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Lovas, léglovas harc szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_01_lovas_harc_szabalyai.md)
+Next: [Lovas, léglovas manőverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_manoverek.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
