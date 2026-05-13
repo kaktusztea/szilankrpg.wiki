@@ -93,6 +93,17 @@ Adjon `+1 KÉ` bónuszt is fixen.
 
 <br />
 
+---
+## Legyen VÉ levonás a Lovas roham taktikánál is, mint a sima Roham taktikánál?
+
+Jelenleg nincs.
+
+🟢Bálint: szerintem nem kell, maga a lovas roham akkor elrettentő támadó kapacitást ad, ami miatt nem tartom szükségesnek a `VÉ` levonást.
+
+Döntés kihat erre: [Lovas, léglovas akasztása](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_manoverek.md#%EF%B8%8F-lovas-l%C3%A9glovas-akaszt%C3%A1sa) Manőver\
+... a "Lovas roham" / "Lovas támadás galoppból" és egyéb harci taktikákból adódó `VÉ` levonások természetesen
+
+<br />
 
 ---
 ## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
