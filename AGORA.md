@@ -102,7 +102,7 @@ Jelenleg nincs.
 
 Döntés kihat erre: [Lovas, léglovas akasztása](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_manoverek.md#%EF%B8%8F-lovas-l%C3%A9glovas-akaszt%C3%A1sa) Manőver
 - ha lesz VÉ levonás (újra) rohamozó oldalon, akkor visszatenni ezt a szövegrészletet
-- "Megelőző támadásodnál támadódat a [Lovas roham](067_03_lovas_harci_taktikak#lovas-roham--l%C3%A9glovas-roham) / [Lovas támadás galoppból](067_03_lovas_harci_taktikak#lovas-t%C3%A1mad%C3%A1s-galoppb%C3%B3l) és egyéb harci taktikákból adódó `VÉ` levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni."
+- "Megelőző támadásodnál támadódat a [Lovas roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak#lovas-roham--l%C3%A9glovas-roham) / [Lovas támadás galoppból](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak#lovas-t%C3%A1mad%C3%A1s-galoppb%C3%B3l) és egyéb harci taktikákból adódó `VÉ` levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni."
 
 
 <br />
