@@ -65,8 +65,7 @@
 ---
 ## Pszí
 
-- [ADR: Pszí modell](ADR.pszi.modell)
-- [STUDY: Pszí Diszciplínák](STUDY.pszi.diszciplinak)
+- [STUDY: Pszí Diszciplínák](STUDY.pszi.diszciplinak) szétszórása mágia és Aurafejlesztés között
 
 <br/>
 
@@ -151,12 +150,6 @@
 ---
 ### Lezárt Standard ADR
 
-- **[ADR: Slan világkép](ADR.slan.vilagkep)**
-  - [ADR: Slan MODELL-A](ADR.slan.modell.a)
-  - [ADR: Slan MODELL-B](ADR.slan.modell.b)
-  - [ADR: Slan MODELL-C](ADR.slan.modell.c)
-  - [ADR: Slan MODELL-D](ADR.slan.modell.d)
-  - [ADR: Slan Chi harc](ADR.slan.chi.harc)
 - [Alakzatharc](ADR.alakzatharc)
 - [Belharc](ADR.belharc)
 - [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
@@ -174,12 +167,19 @@
 - [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) (Konklúzió?)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
+- [Pszí modell](ADR.pszi.modell)
 - [Képzettségek: törölt](ADR.kepzettsegek.torolt)
 - [Manőver Ellenpróba dobás](ADR.manover.ellenproba.dobas)
 - [MGT modellek](ADR.MGT)
 - [NJK Manőver Pont](ADR.njk.manover.pont)
 - [Nyelvismeret](ADR.nyelvismeret)
 - [Sebzés bónusz érzékeny pontokra támadásnál](ADR.sebzes.bonusz.erzekeny.pontokra.tamadasnal)
+- [Slan világkép](ADR.slan.vilagkep)
+  - [ADR: Slan MODELL-A](ADR.slan.modell.a)
+  - [ADR: Slan MODELL-B](ADR.slan.modell.b)
+  - [ADR: Slan MODELL-C](ADR.slan.modell.c)
+  - [ADR: Slan MODELL-D](ADR.slan.modell.d)
+  - [ADR: Slan Chi harc](ADR.slan.chi.harc)
 - [Szilánk](ADR.szilank)
 - [Szociális fortélyok](ADR.szocialis.fortelyok)
 - [Támadódobás: k100 vs k20](ADR.k100.vs.k20)

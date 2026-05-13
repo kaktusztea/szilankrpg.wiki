@@ -273,3 +273,18 @@ Pl. egy elégetett levél helyreállítása hamuból.
 ### Lehallgatás távolról
 
 Hova passzol be? (tradíció)
+
+---
+## Imagináció mágia
+
+Mindig kell neki egy "kehely", egy forma, amin keresztül megtörténik.
+
+### 1. Jogismeret
+
+Kijogászkodja, hogy nem is volt gyilkosság. Megváltozik a valoság visszamenőlegesen. Feketemágia.
+
+### 2. Gazdaságismeret
+
+Eltérő könyvelés, a valóság hozzáidomul. Minél nagyobb az eltérés, annál nagyobb Erősség ÉS Komplexitás kell.
+
+---

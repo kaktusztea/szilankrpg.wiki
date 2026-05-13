@@ -8,8 +8,8 @@ Hogy modellezzük a Pszí használatát és használatának jellegét?
 ---
 ## Megoldási modellek
 
-- MODELL-A
-  - Ezt választottuk, mert ...
+- ✅ MODELL-A
+  - Ezt választottuk, mert egyszerű és a pszí lényegében tényleg csak ez a két diszciplína 95%-ban. 
 - ❌ MODELL-B
 - ❌ MODELL-C
 - ❌ MODELL-D: Beírni ⭕

@@ -1,6 +1,8 @@
 # Pszí Diszciplínák
 
-Pszí nem lesz, az erőseket szétszórjuk Aurahangolás-fortélyokba, a többi meg része lesz alapból az Aurahangolás képzettségnek.
+Pszí nem lesz (a telepátián és telekinézisen kívül).
+
+A meglevő listán átmegyünk, az erőseket szétszórjuk Aurahangolás-fortélyokba, a többi meg része lesz alapból az Aurahangolás képzettségnek.
 
 
 <br />
