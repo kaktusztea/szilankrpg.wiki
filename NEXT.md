@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Vért MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_vert_MGT.md)
+Next: [Páncél példák](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_07_pancel_peldak.md) - Példa 2
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
