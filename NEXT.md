@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md)
+Next: [Vért MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_vert_MGT.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
