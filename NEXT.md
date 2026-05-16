@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Lánzsdavívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_04_landzsavivo_fegyverek.md)
+Next: [SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
