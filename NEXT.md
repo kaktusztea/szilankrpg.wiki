@@ -14,6 +14,13 @@ Next: [Távolsági harc](https://github.com/kaktusztea/szilankrpg/blob/master/md
 <br />
 
 ---
+## Lőfegyverek harcértékei
+
+Fúvócső hova tartozik? Átnézni a táblázatot.
+
+<br />
+
+---
 ## Fegyverek 🕓
 
 - Karakteralkotóban külön fülre tegyük a generátort
