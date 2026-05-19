@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Távolsági harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/070_tavolsagi_harc.md)
+Next: [Célzó Érték számítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
