@@ -4,6 +4,82 @@
 
 <br />
 
+## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
+
+A leírásukban megadott kombinálási engedélyek/tiltások jók így?
+
+<br />
+
+---
+## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) + [Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s)
+
+Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támadást használ fel.
+
+[Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s) megkötései jelenleg:
+- VÉ csökkentés: az így végrehajtott támadások **NEM** okoznak `VÉ` csökkentést.
+- Körönként maximum `1x` alkalmazható
+
+<br />
+
+---
+## Primer és Szekunder "között" lakó képzettségek
+
+🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még
+- Összpontosítás
+- Akrobatika
+- Észlelés
+- Nyomozás
+
+🟢Bálint: nem így látom, ez "kill-only" gondolkodás. Egy kaland messze nem csak harcból áll.
+
+<br />
+
+---
+## 🟢Bálint: Plusz támadás TÉ levonás kezelése
+
+```
+Aktuális
+
+1. támadás: Max TÉ értékkel
+
+Minden további: Max TÉ:-4 fix
+  értékkel megy (nem kumulatív)
+```
+
+```
+Ötlet
+
+Ha legalább 2 támadásod van:
+TÉ:-3 minden támadásra (1. támadásra is)
+```
+
+#### Mit érint?
+
+**Sűrű taktika**
+- Egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk.
+- Ha minden támadás `-Y`, akkor a sűrítés csak `+Y TÉ` nyereséget hoz a jelenlegi `+4` helyett.
+🔵Agóra: szűnjön meg a Sűrű taktika
+
+**Daráló fortély**
+- `1.fok`: Több támadás módosító: `-(Y-1)`
+- `2.fok`: Több támadás módosító: `-(Y-2)`
+🔵Agóra: szűnjön meg a Daráló fortély
+
+
+🟡Márk-modell: 2 támadástól: annyi TÉ levonás minden támadásnál, amennyi a max tám/kör.
+
+- Pl. 4 tám/kör: TÉ:-4
+- Vagy 1-et támadsz max TÉ-vel, vagy többet max levonással.
+
+🔵Agóra: megrajzolni a függvényeket összehasonlításként.
+
+🔵Agóra: TÉ:-3
+
+🔵Agóra: 1 támadás taktika: csak 1-et támadsz, de azt eredeti TÉ-vel, tehát TÉ:+3
+- Karakterlakotóban látszódjon, hogy a 2+ támadástól kezdve már a levont TÉ érték van a rubrikában. Hint a TÉ oszlopon.
+
+<br />
+
 ---
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
@@ -32,81 +108,6 @@ SFÉ értékek beálítása.
 | Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
 | Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
 | Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
-
-<br />
-
----
-## Keresés: "mennyi időt szánsz rá?"
-
-[Nyomok, nyomkövetés városban](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_varos.md)
-
-```
-Célszám módosítók
-
-→ kapkodós +3
-→ 5 perc    0 (default)
-→ fél óra  -3
-```
-
-🔵Agóra: áttérünk az Hátrány/Előny modellre.
-
-<br />
-
----
-## 🟢Bálint: Plusz támadás TÉ levonás kezelése
-
-
-```
-Aktuális
-
-1. támadás: Max TÉ értékkel
-
-Minden további: Max TÉ:-4 fix
-  értékkel megy (nem kumulatív)
-```
-
-```
-Ötlet
-
-Ha legalább 2 támadásod van:
-TÉ:-3 minden támadásra (1. támadásra is)
-```
-
-#### Mit érint?
-
-**Sűrű taktika**
-- Egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk.
-- Ha minden támadás `-Y`, akkor a sűrítés csak `+Y TÉ` nyereséget hoz a jelenlegi `+4` helyett.
-
-**Daráló fortély**
-- `1.fok`: Több támadás módosító: `-(Y-1)`
-- `2.fok`: Több támadás módosító: `-(Y-2)`
-
-<br />
-
----
-## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
-
-Adjon `+1 KÉ` bónuszt is fixen.
-
-🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
-
-🔵Agóra: Még nem eldöntött.
-
-<br />
-
----
-## Legyen VÉ levonás a Lovas roham taktikánál is, mint a sima Roham taktikánál?
-
-Jelenleg nincs.
-
-🟢Bálint: szerintem nem kell, maga a lovas roham akkor elrettentő támadó kapacitást ad, ami miatt nem tartom szükségesnek a `VÉ` levonást.
-
-Döntés kihat erre: [Lovas, léglovas akasztása](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_manoverek.md#%EF%B8%8F-lovas-l%C3%A9glovas-akaszt%C3%A1sa) Manőver
-- ha lesz VÉ levonás (újra) rohamozó oldalon, akkor visszatenni ezt a szövegrészletet
-- "Megelőző támadásodnál támadódat a [Lovas roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-roham--l%C3%A9glovas-roham) / [Lovas támadás galoppból](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-t%C3%A1mad%C3%A1s-galoppb%C3%B3l) és egyéb harci taktikákból adódó `VÉ` levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni."
-
-🔵Agóra: OK, ne legyen VÉ levonás.
 
 <br />
 
@@ -151,6 +152,49 @@ Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül �
   - primer fortély legyen?
   - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
 - Legyen **Fajgenerátor**!
+
+<br />
+
+---
+## Keresés: "mennyi időt szánsz rá?"
+
+[Nyomok, nyomkövetés városban](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_varos.md)
+
+```
+Célszám módosítók
+
+→ kapkodós +3
+→ 5 perc    0 (default)
+→ fél óra  -3
+```
+
+🔵Agóra: áttérünk az Hátrány/Előny modellre.
+
+<br />
+
+---
+## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
+
+Adjon `+1 KÉ` bónuszt is fixen.
+
+🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
+
+🔵Agóra: Még nem eldöntött.
+
+<br />
+
+---
+## Legyen VÉ levonás a Lovas roham taktikánál is, mint a sima Roham taktikánál?
+
+Jelenleg nincs.
+
+🟢Bálint: szerintem nem kell, maga a lovas roham akkor elrettentő támadó kapacitást ad, ami miatt nem tartom szükségesnek a `VÉ` levonást.
+
+Döntés kihat erre: [Lovas, léglovas akasztása](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_manoverek.md#%EF%B8%8F-lovas-l%C3%A9glovas-akaszt%C3%A1sa) Manőver
+- ha lesz VÉ levonás (újra) rohamozó oldalon, akkor visszatenni ezt a szövegrészletet
+- "Megelőző támadásodnál támadódat a [Lovas roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-roham--l%C3%A9glovas-roham) / [Lovas támadás galoppból](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-t%C3%A1mad%C3%A1s-galoppb%C3%B3l) és egyéb harci taktikákból adódó `VÉ` levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni."
+
+🔵Agóra: OK, ne legyen VÉ levonás.
 
 <br />
 
@@ -263,37 +307,6 @@ TÉ dobás bónusz
 ```
 
 Ehhez illeszteni kell az [Alakzatharc VÉ csökkentéseit](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) is!
-
-<br />
-
----
-## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
-
-A leírásukban megadott kombinálási engedélyek/tiltások jók így?
-
-<br />
-
----
-## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) + [Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s)
-
-Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támadást használ fel.
-
-[Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s) megkötései jelenleg:
-- VÉ csökkentés: az így végrehajtott támadások **NEM** okoznak `VÉ` csökkentést.
-- Körönként maximum `1x` alkalmazható
-
-<br />
-
----
-## Primer és Szekunder "között" lakó képzettségek
-
-🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még
-- Összpontosítás
-- Akrobatika
-- Észlelés
-- Nyomozás
-
-🟢Bálint: nem így látom, ez "kill-only" gondolkodás. Egy kaland messze nem csak harcból áll.
 
 <br />
 
