@@ -104,7 +104,6 @@ Döntés kihat erre: [Lovas, léglovas akasztása](https://github.com/kaktusztea
 - ha lesz VÉ levonás (újra) rohamozó oldalon, akkor visszatenni ezt a szövegrészletet
 - "Megelőző támadásodnál támadódat a [Lovas roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-roham--l%C3%A9glovas-roham) / [Lovas támadás galoppból](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-t%C3%A1mad%C3%A1s-galoppb%C3%B3l) és egyéb harci taktikákból adódó `VÉ` levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni."
 
-
 <br />
 
 ---
@@ -139,7 +138,6 @@ Státusz: Fizikai (1)
 Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
 
 <br />
-
 
 ---
 ## 🟡Márk: [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok)
