@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Célzó Érték számítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/071_tavharc_ce.md)
+Next: [Fegyver Osztó és Cella értéke a távolsági Védő Értékben](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_oszto_cella.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
