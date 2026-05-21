@@ -45,8 +45,10 @@ Célszám módosítók
 
 → kapkodós +3
 → 5 perc    0 (default)
-→ fél óra  -3 
+→ fél óra  -3
 ```
+
+🔵Agóra: áttérünk az Hátrány/Előny modellre.
 
 <br />
 
@@ -104,6 +106,8 @@ Döntés kihat erre: [Lovas, léglovas akasztása](https://github.com/kaktusztea
 - ha lesz VÉ levonás (újra) rohamozó oldalon, akkor visszatenni ezt a szövegrészletet
 - "Megelőző támadásodnál támadódat a [Lovas roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-roham--l%C3%A9glovas-roham) / [Lovas támadás galoppból](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-t%C3%A1mad%C3%A1s-galoppb%C3%B3l) és egyéb harci taktikákból adódó `VÉ` levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni."
 
+🔵Agóra: OK, ne legyen VÉ levonás.
+
 <br />
 
 ---
@@ -150,13 +154,16 @@ Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül �
 
 <br />
 
-### Kiemelt fortély KP bónuszai
+---
+## Kiemelt fortély KP bónuszai
 
 Vannak, amik **adnak** első TSz alkalmával bónusz `KP`-t:
 
 [Analfabéta](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/analfabeta.md),  [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md), [Süketség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/suketseg.md), [Tartós sérültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/tartos_serultseg.md), [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/vaksag.md)
 
 Az így kapott KP-k primer ismeretekre is fordíthatóak legyenek?
+
+🔵Agóra: Primer KP-t kapsz. Ha megszűnik a hátrány, akkor vissza kell adnod a KP-t.
 
 <br />
 
@@ -181,20 +188,30 @@ Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. 
 
 #### Primer fortélyok - nem Harcmodor képzettséggel
 
+Ezek megmaradnak:
 - Elpusztíthatatlan: Fájdalomtűrés képzettség
 - [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md): **Akrobatika** képzettség
-- Harci anatómia: Harcmodor + Összpontosítás képzettség
-- Harcos elme: Összpontosítás képzettség
-- Kínokozás: Harci anatómia fortély - 1. fok
-- Kitartott célzás: Távolsági harcmodor + Összpontosítás képzettség
-- Kitérés lövés elől: Összpontosítás képzettség
-- Lovas harc:  Lovaglás képzettség
-- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md): Léglovaglás képzettség
-- Testőr: Összpontosítás képzettség
-- Vakharc: Összpontosítás képzettség
-- Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány: Befolyásolás képzettség
+- Kínokozás: Harci anatómia fortély - `1. fok`
+- Lovas harc:
+  - Lovaglás képzettség
+  - 🔵Agóra: +Harcmodor
+- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md):
+  - Léglovaglás képzettség
+  -  🔵Agóra: +Harcmodor
+- Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány:
+  - Alakzatharc
+  -  Befolyásolás képzettség
 - Vezető: Fejvadász strategis: Lopakodás/rejtőzés + Fejvadász Tradíció⭕
 - Vezető: Testőrparancsnok: Észlelés + Befolyásolás képzettség
+
+
+Eltávolított Összpontosítás képzettségek
+- Kitartott célzás: Távolsági harcmodor + ~~Összpontosítás képzettség~~
+- Kitérés lövés elől: ~~Összpontosítás képzettség~~
+- Harci anatómia: Harcmodor + ~~Összpontosítás képzettség~~
+- Harcos elme: ~~Összpontosítás képzettség~~
+- Testőr: ~~Összpontosítás képzettség~~
+- Vakharc: ~~Összpontosítás képzettség~~
 
 <br />
 
@@ -205,6 +222,10 @@ Most full kevert, van, hogy a fejezet címekben mindkettő benne van.
 
 - Narratív részeknél lehet Vért is, egyébként Páncél?
 - Nekem tökre tetszik a Vért kifejezés amúgy.
+
+🔵Agóra:
+- Páncél: szabályokban így hivatkozzunk rá (páncél anyaga, Páncél MGT)
+- Vért: a konkrét elnevezéseknél lehet pl. bőrvért, lemezvért, mellvért
 
 <br />
 
