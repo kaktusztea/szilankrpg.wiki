@@ -67,7 +67,7 @@ Minden további: Max TÉ:-4 fix
 Ötlet
 
 Ha legalább 2 támadásod van:
-TÉ:- minden támadásra (1. támadásra is)
+TÉ:-3 minden támadásra (1. támadásra is)
 ```
 
 #### Mit érint?
