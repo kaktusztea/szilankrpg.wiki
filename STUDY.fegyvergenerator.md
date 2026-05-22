@@ -256,8 +256,8 @@ fegyverhossz kategória
    2:  TÉ/VÉ: 2, SP:+2, ⭕Sebesség:+5   🔗 forgatás: egykezes
    3:  TÉ/VÉ: 3, SP:+3, ⭕Sebesség:+6   🔗 forgatás: egykezes
    5:  TÉ/VÉ: 5, SP:+4, ⭕Sebesség:+6   🔗 forgatás: másfélkezes
-   7:  TÉ/VÉ: 7, SP:+5, ⭕Sebesség:+7   🔗 forgatás: kétkezes
-   9:  TÉ/VÉ: 9, SP:+5, ⭕Sebesség:+8   🔗 forgatás: kétkezes
+   7:  TÉ/VÉ: 7, SP:+5, ⭕Sebesség:+7   🔗 forgatás: kétkezes, Beszorított(2)
+   9:  TÉ/VÉ: 9, SP:+5, ⭕Sebesség:+8   🔗 forgatás: kétkezes, Beszorított(2)
     → ha pengés IS: párbajra alkalmatlan (VÉ:0)
     → csatafegyver, példa: Csatakard (zweihandler)
   12:  TÉ/VÉ:12, SP:+5, ⭕Sebesség:+9  🔗 forgatás: kétkezes

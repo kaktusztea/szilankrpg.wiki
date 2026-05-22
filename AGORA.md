@@ -35,52 +35,6 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támad
 <br />
 
 ---
-## 🟢Bálint: Plusz támadás TÉ levonás kezelése
-
-```
-Aktuális
-
-1. támadás: Max TÉ értékkel
-
-Minden további: Max TÉ:-4 fix
-  értékkel megy (nem kumulatív)
-```
-
-```
-Ötlet
-
-Ha legalább 2 támadásod van:
-TÉ:-3 minden támadásra (1. támadásra is)
-```
-
-#### Mit érint?
-
-**Sűrű taktika**
-- Egy támadás beáldozásával egy másik (büntetett) támadást alap TÉ-vel dobjunk.
-- Ha minden támadás `-Y`, akkor a sűrítés csak `+Y TÉ` nyereséget hoz a jelenlegi `+4` helyett.
-🔵Agóra: szűnjön meg a Sűrű taktika
-
-**Daráló fortély**
-- `1.fok`: Több támadás módosító: `-(Y-1)`
-- `2.fok`: Több támadás módosító: `-(Y-2)`
-🔵Agóra: szűnjön meg a Daráló fortély
-
-
-🟡Márk-modell: 2 támadástól: annyi TÉ levonás minden támadásnál, amennyi a max tám/kör.
-
-- Pl. 4 tám/kör: TÉ:-4
-- Vagy 1-et támadsz max TÉ-vel, vagy többet max levonással.
-
-🔵Agóra: megrajzolni a függvényeket összehasonlításként.
-
-🔵Agóra: TÉ:-3
-
-🔵Agóra: 1 támadás taktika: csak 1-et támadsz, de azt eredeti TÉ-vel, tehát TÉ:+3
-- Karakterlakotóban látszódjon, hogy a 2+ támadástól kezdve már a levont TÉ érték van a rubrikában. Hint a TÉ oszlopon.
-
-<br />
-
----
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
 Kidolgozni
