@@ -3,7 +3,7 @@
 
 Hogyan számítsuk ki a Mozgásgátló Tényezőt?
 
-[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_vert_MGT.md)
+[Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_pancel_MGT.md)
 
 ## Megoldási modellek
 

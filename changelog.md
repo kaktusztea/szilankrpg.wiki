@@ -34,7 +34,7 @@
 - [Pajzs fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_09_pajzs_fegyverek.md)
 - [Páncélok jellemzői](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_01_pancelok_jellemzoi.md)
 - [SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md)
-- [Vért MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_vert_MGT.md)
+- [Páncél MGT](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_pancel_MGT.md)
 - [Védett terület](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_04_vedett_terulet.md)
 - [Merevvértviselet fortély bónuszai](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_05_vertviselet_fortely_bonuszai.md)
 - [Páncél ára](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_06_pancel_ara.md)
