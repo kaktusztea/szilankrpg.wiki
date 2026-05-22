@@ -3,25 +3,13 @@
 <br />
 
 ---
-## Összpontosítás igénylő szituációk
-
-Necces szitukban:
-- Önuralom próba
-- Önuralommal dobni a képzettségpróbát
-
-<br />
-
----
 ## Vért vagy Páncél kifejezés használata?
 
 Most full kevert, van, hogy a fejezet címekben mindkettő benne van.
+Ez legyen:
 
-- Narratív részeknél lehet Vért is, egyébként Páncél?
-- Nekem tökre tetszik a Vért kifejezés amúgy.
-
-🔵Agóra:
-- Páncél: szabályokban így hivatkozzunk rá (páncél anyaga, Páncél MGT). Mondatokban is.
-- Vért: a konkrét elnevezéseknél lehet pl. bőrvért, lemezvért, mellvért
+- Páncél: szabályokban így hivatkozzunk rá (páncél anyaga, Páncél MGT). Oldalcímekben, mondatokban is.
+- Vért: a konkrét páncél elnevezéseknél lehet pl. bőrvért, lemezvért, mellvért. Máshol ne legyen.
 
 <br />
 
