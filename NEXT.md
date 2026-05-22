@@ -3,19 +3,6 @@
 <br />
 
 ---
-## Karakteralkotó TÉ
-
-Automatikusan:
-
-```
-ha TÉ>1, akkor TÉ:-3
-```
-
-Hint szöveg a TÉ oszlopokra, ahol leírjuk, hogy ha 1 támadás taktikánál TÉ:+3.
-
-<br />
-
----
 ## Ezt az Agóra elemet átnézni, jobban kidolgozni:
 
 ### Hátbaszúrás: fogalmak tisztázása szabványosítása @🟣Freevo
