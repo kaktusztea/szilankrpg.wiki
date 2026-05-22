@@ -3,24 +3,6 @@
 <br />
 
 ---
-## Vért vagy Páncél kifejezés használata?
-
-Most full kevert, van, hogy a fejezet címekben mindkettő benne van.
-Ez legyen:
-
-- Páncél: szabályokban így hivatkozzunk rá (páncél anyaga, Páncél MGT). Oldalcímekben, mondatokban is.
-- Vért: a konkrét páncél elnevezéseknél lehet pl. bőrvért, lemezvért, mellvért. Máshol ne legyen.
-
-<br />
-
----
-## Összegyűjteni
-
-Vannak -e nem-harci statikus bónuszt adó fortélyok, aminek statikus bónuszai képzettségpróbánál a dobó fél oldalán jelentkeznek?
-
-<br />
-
----
 ## Ezt az Agóra elemet átnézni, jobban kidolgozni:
 
 ### Hátbaszúrás: fogalmak tisztázása szabványosítása @🟣Freevo
