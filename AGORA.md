@@ -4,9 +4,29 @@
 
 <br />
 
-## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
+---
+## Keresés: "mennyi időt szánsz rá?"
 
-A leírásukban megadott kombinálási engedélyek/tiltások jók így?
+[Nyomok, nyomkövetés városban](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_varos.md)
+
+```
+Célszám módosítók
+
+→ kapkodós +3
+→ 5 perc    0 (default)
+→ fél óra  -3
+```
+
+Megállapodtunk, hogy a Célszám-módosító értékek megmaradnak.
+
+<br />
+
+---
+## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
+
+Adjon `+1 KÉ` bónuszt is fixen.
+
+🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
 
 <br />
 
@@ -19,25 +39,132 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támad
 - VÉ csökkentés: az így végrehajtott támadások **NEM** okoznak `VÉ` csökkentést.
 - Körönként maximum `1x` alkalmazható
 
-<br />
-
----
-## Primer és Szekunder "között" lakó képzettségek
-
-🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még
-- Összpontosítás
-- Akrobatika
-- Észlelés
-- Nyomozás
-
-🟢Bálint: nem így látom, ez "kill-only" gondolkodás. Egy kaland messze nem csak harcból áll.
+🟢Bálint: ha a Forgószél támadás "elhasználna" minden támadást, akkor nem lenne értelme használni egyáltalán. Szóval ne ebbe az irányba menjünk.
 
 <br />
 
 ---
-## [Fegyvergenerátor](STUDY.fegyvergenerator)
+## Bónusz // Előny-Hátrány mechanika képzettségpróbáknál
 
-Kidolgozni
+- Szituációs módosítók maradnak, ahogy vannak: statikus módosítók a KM kezében.
+- "Fortélyok statikus bónuszai":
+  - a harciak már beépülnek a harcértékekbe statikus módosítóként - ez jó.
+  - nem-harci statikus bónuszok a dobó fél oldalán: ha vannak, ezekből legyen Előny+1,2
+
+#### Nem-harci fortélyok statikus képzettségpróba bónusszal (dobó fél oldalán)
+
+| Fortély                 | Bónusz | Képzettség                                                                         |
+| ----------------------- | ------ | ---------------------------------------------------------------------------------- |
+| Élettan                 | +2     | Méregkeverés                                                                       |
+| Kézműves: Fegyverkovács | +2     | Kézművesség (fegyver kovácsolás)                                                   |
+| Kézműves: Páncélkovács  | +2     | Kézművesség (páncél kovácsolás)                                                    |
+| Mechanika (1. fok)      | +2     | Zárnyitás                                                                          |
+| Mechanika (2. fok)      | +4     | Zárnyitás                                                                          |
+| Éber alvó               | +2     | Észlelés (alvás közben)                                                            |
+| Fakír (1. fok)          | +2     | Fájdalomtűrés próba                                                                |
+| Fakír (2. fok)          | +4     | Fájdalomtűrés próba                                                                |
+| Csomózás (1. fok)       | +2     | Ügyesség ellenpróba                                                                |
+| Csomózás (2. fok)       | +4     | Ügyesség ellenpróba                                                                |
+| Kötelékből szab. (1.)   | +2     | Ügyesség ellenpróba                                                                |
+| Kötelékből szab. (2.)   | +4     | Ügyesség ellenpróba                                                                |
+
+#### Nem-harci fortélyok statikus Tulajdonságpróba bónusszal (dobó fél oldalán)
+
+| Fortély                 | Bónusz | Próba                                                                              |
+| ----------------------- | ------ | ---------------------------------------------------------------------------------- |
+| Méregálló (1. fok)      | +1     | Edzettség (méregellenállás)                                                        |
+| Méregálló (2. fok)      | +2     | Edzettség (méregellenállás)                                                        |
+| Méregálló (3. fok)      | +3     | Edzettség (méregellenállás)                                                        |
+| Emberentúli szaglás     | +2     | Szaglás Tulajdonságpróba                                                           |
+
+#### Vezető fortélyok (csoportos próba értékre, nem egyéni dobásra)
+
+| Fortély                              | Bónusz | Csoportos képzettség                                                    |
+| ------------------------------------ | ------ | ----------------------------------------------------------------------- |
+| Vezető: Bölcsészprofesszor (1/2.)    | +2/+4  | Lexikum                                                                 |
+| Vezető: Hajóskapitány (1/2.)         | +2/+4  | Hajózás                                                                 |
+| Vezető: Nyomozó (1/2.)              | +2/+4  | Nyomozás                                                                |
+| Vezető: Orvosprofesszor (1/2.)       | +2/+4  | Orvoslás                                                                |
+| Vezető: Rendező (1/2.)              | +2/+4  | Előadóművészet                                                          |
+| Vezető: Tudósprofesszor (1/2.)       | +2/+4  | Kvantikum                                                               |
+
+<br />
+
+---
+## Fortélyok követelményei @🟣Freevo
+
+Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
+
+🔵Agóra után (Márk, Bálint):
+- Harci fortélyoknak alapoból CSAK Harcmodor követelmény-szintjei legyenek.
+- Fegyveres harcmodorok közül ha **bármelyik** eléri a követelmény szintjét, akkor felvehető és használható általánosan.
+
+🟡Márk: Legyenek Mesterfegyver-kapcsolódó fortélyok - a harci fortély alkategóriájaként. Ezeknek fegyver specifikusak Mf követelménye legyen
+
+### 🔆 Harci fortélyok, amelyeknek Harcmodoron kívül más képzettség követelménye is van
+
+| Fortély                                | Egyéb képzettség követelmény                                      |
+| -------------------------------------- | ----------------------------------------------------------------- |
+| Alakzat: támadó                        | Alakzatharc                                                       |
+| Alakzat: védekező                      | Alakzatharc                                                       |
+| Elpusztíthatatlan (1. fok)             | Fájdalomtűrés `7.szint`                                           |
+| Elpusztíthatatlan (2. fok)             | Fájdalomtűrés `10.szint`                                          |
+| Léglovas harc (1-3. fok)               | Léglovaglás `3/6/9.szint`                                         |
+| Lovas harc (1-3. fok)                  | Lovaglás `6/9/12.szint`                                           |
+| Harci akrobatika (1. fok)              | Akrobatika `6.szint`                                              |
+| Harci akrobatika (2. fok)              | Akrobatika `9.szint`                                              |
+| Harci akrobatika (3. fok)              | Akrobatika `12.szint`                                             |
+| Vezető: Alakzatparancsnok (1-2. fok)   | Hadászat, Alakzatharc `6/9.szint`, Befolyásolás `3.szint`         |
+| Vezető: Fejvadász strategis (1-2. fok) | Lopakodás/rejtőzés `6/9.szint`   + Fejvadász Tradíció⭕            |
+| Vezető: Léglovaskapitány (1-2. fok)    | Hadászat, Befolyásolás `3.szint`                                  |
+| Vezető: Lovaskapitány (1-2. fok)       | Hadászat, Befolyásolás `3.szint`                                  |
+| Vezető: Testőrparancsnok (1-2. fok)    | Észlelés `6.szint`, Alakzatharc `9.szint`, Befolyásolás `3.szint` |
+
+### 🔆Fortélyok, amelyeknek fortély követelménye van
+
+#### Harci fortélyok
+
+| Fortély                      | Követelmény fortély                       |
+| ---------------------------- | ----------------------------------------- |
+| Harci anatómia (2-3. fok)    | Élettan `1.fok`                           |
+| Harci kocsihajtás (1-2. fok) | Kocsihajtás `1.fok`                       |
+| Kínokozás                    | Harci anatómia                            |
+| Lövés hátasról (1. fok)      | Mesterfegyver `1.fok`, Lovas harc `2.fok` |
+| Lövés hátasról (2. fok)      | Mesterfegyver `2.fok`, Lovas harc `3.fok` |
+
+### Általános fortélyok
+
+| Fortély                    | Követelmény fortély                           |
+| -------------------------- | --------------------------------------------- |
+| Hamisítás                  | Kultúrkör, Festészet, Kalligráfia, Szobrászat |
+| Hangutánzás                | Nyelvismeret (Alap/Udvari), Kultúrkör         |
+| Szájról olvasás            | Nyelvismeret (Udvari)                         |
+| Villamgyors keresés/rejtés | Keresés/rejtés `1.fok`                        |
+| Gyöngyhalász (1. fok)      | Úszás `1.fok`                                 |
+| Gyöngyhalász (2. fok)      | Úszás `2.fok`                                 |
+
+### Szabad fortélyok
+
+| Fortély                  | Követelmény fortély              |
+| ------------------------ | -------------------------------- |
+| Különleges faj boncolása | Harci anatómia, Élettan          |
+| Színjátszás              | Nyelvismeret (Udvari)            |
+| Irodalom                 | Kultúrkör, Nyelvismeret (Udvari) |
+| Tánc: belső stílus       | Kultúrkör                        |
+
+### Távharc fortélyok
+
+| Fortély                 | Követelmény fortély                       |
+| ----------------------- | ----------------------------------------- |
+| Lövés hátasról (1. fok) | Mesterfegyver `1.fok`, Lovas harc `2.fok` |
+| Lövés hátasról (2. fok) | Mesterfegyver `2.fok`, Lovas harc `3.fok` |
+
+<br />
+
+---
+## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
+
+A leírásukban megadott kombinálási engedélyek/tiltások jók így?
 
 <br />
 
@@ -66,35 +193,9 @@ SFÉ értékek beálítása.
 <br />
 
 ---
-## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
+## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
-🔵Agóra: ezt még kidolgozni közösen.
-
-```
-1 pont: Könnyűvért 50%+ fedésben
-2 pont: Merevvért 50%+ fedésben
-```
-
-🟡Márk: 2 db bünti kategória, amik kalandozás közben jönnek elő.
-
-Teljes vért, Nagy pajzs: cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha folyton rajtad van) rohadt kimerítő. Hatása:
-
-```
-Státusz: Fizikai (2)
-+ 1/4 távot tudsz megtenni naponta.
-  Ez hátráltatja a csapatot.
-+ lovat is csesztetik a nagy tárgyak, macera a karbantartás.
-  Alacsony MGT szupervértekre IS vonatkozik!
-```
-
-Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
-```
-Státusz: Fizikai (1)
-+ 1/2 távot tudsz megtenni naponta
-  Ez hátráltatja a csapatot.
-```
-
-Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
+Kidolgozni
 
 <br />
 
@@ -110,149 +211,6 @@ Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül �
 <br />
 
 ---
-## Keresés: "mennyi időt szánsz rá?"
-
-[Nyomok, nyomkövetés városban](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_varos.md)
-
-```
-Célszám módosítók
-
-→ kapkodós +3
-→ 5 perc    0 (default)
-→ fél óra  -3
-```
-
-🔵Agóra: áttérünk az Hátrány/Előny modellre.
-
-<br />
-
----
-## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
-
-Adjon `+1 KÉ` bónuszt is fixen.
-
-🟢Bálint: Mindig vagy csak Kétkezes harcban? Amúgy ez megint a bónuszok halmozása. Nem hiszem, hogy ez kéne.
-
-🔵Agóra: Még nem eldöntött.
-
-<br />
-
----
-## Legyen VÉ levonás a Lovas roham taktikánál is, mint a sima Roham taktikánál?
-
-Jelenleg nincs.
-
-🟢Bálint: szerintem nem kell, maga a lovas roham akkor elrettentő támadó kapacitást ad, ami miatt nem tartom szükségesnek a `VÉ` levonást.
-
-Döntés kihat erre: [Lovas, léglovas akasztása](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_04_lovas_manoverek.md#%EF%B8%8F-lovas-l%C3%A9glovas-akaszt%C3%A1sa) Manőver
-- ha lesz VÉ levonás (újra) rohamozó oldalon, akkor visszatenni ezt a szövegrészletet
-- "Megelőző támadásodnál támadódat a [Lovas roham](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-roham--l%C3%A9glovas-roham) / [Lovas támadás galoppból](https://github.com/kaktusztea/szilankrpg/blob/master/md/067_03_lovas_harci_taktikak.md#lovas-t%C3%A1mad%C3%A1s-galoppb%C3%B3l) és egyéb harci taktikákból adódó `VÉ` levonások természetesen sújtják, így extrém veszélyes egy ilyen pikába hátassal belefutni."
-
-🔵Agóra: OK, ne legyen VÉ levonás.
-
-<br />
-
----
-## Kiemelt fortély KP bónuszai
-
-Vannak, amik **adnak** első TSz alkalmával bónusz `KP`-t:
-
-[Analfabéta](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/analfabeta.md),  [Apró méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/apro_meretu_leny.md), [Süketség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/suketseg.md), [Tartós sérültség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/tartos_serultseg.md), [Vakság](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/vaksag.md)
-
-Az így kapott KP-k primer ismeretekre is fordíthatóak legyenek?
-
-🔵Agóra: Primer KP-t kapsz. Ha megszűnik a hátrány, akkor vissza kell adnod a KP-t.
-
-<br />
-
----
-## [Harci fortélyok](https://github.com/kaktusztea/szilankrpg/blob/master/md/044_harci_fortelyok.md) követelményei @🟣Freevo
-
-Más fortélyoknak eltöröltük a követelményeit, de ezek nem kihúzhatóak. Gáz lenne, ha rögtön fel lehetne venni magasabb szinteken. Mi legyen?
-
-🔵Agóra után (Márk, Bálint):
-- Harci fortélyoknak CSAK Harcmodor követelmény-szintjei legyenek.
-- Fegyveres harcmodorok közül ha **bármelyik** eléri a követelmény szintjét, akkor felvehető és használható általánosan.
-- ⭕Na de melyik...? Ha bármelyik megvan, már felveheti? És utána bármelyikkel használhatja? És ha nem, akkor nyilván kell(ene) tartani, hogy melyikkel tudja használni és melyikkel nem.
-
-🟡Márk:
-- Legyenek Mesterfegyver fortélyok - a harci fortély alkategóriájaként
-- Ezeknek Mf követelménye legyen - fegyver specifikusak
-
-#### Mf kapcsolódó fortélyok
-
-- Daráló (Mf 2. fok)
-- Lövés hátasról: Lovaglás + Mf + Lovas harc fortélyok
-
-#### Primer fortélyok - nem Harcmodor képzettséggel
-
-Ezek megmaradnak:
-- Elpusztíthatatlan: Fájdalomtűrés képzettség
-- [Harci akrobatika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_akrobatika.md): **Akrobatika** képzettség
-- Kínokozás: Harci anatómia fortély - `1. fok`
-- Lovas harc:
-  - Lovaglás képzettség
-  - 🔵Agóra: +Harcmodor
-- [Léglovas harc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/leglovas_harc.md):
-  - Léglovaglás képzettség
-  -  🔵Agóra: +Harcmodor
-- Vezető: Alakzatparancsnok / Lovaskapitány / Léglovaskapitány:
-  - Alakzatharc
-  -  Befolyásolás képzettség
-- Vezető: Fejvadász strategis: Lopakodás/rejtőzés + Fejvadász Tradíció⭕
-- Vezető: Testőrparancsnok: Észlelés + Befolyásolás képzettség
-
-
-Eltávolított Összpontosítás képzettségek
-- Kitartott célzás: Távolsági harcmodor + ~~Összpontosítás képzettség~~
-- Kitérés lövés elől: ~~Összpontosítás képzettség~~
-- Harci anatómia: Harcmodor + ~~Összpontosítás képzettség~~
-- Harcos elme: ~~Összpontosítás képzettség~~
-- Testőr: ~~Összpontosítás képzettség~~
-- Vakharc: ~~Összpontosítás képzettség~~
-
-<br />
-
----
-## Vért vagy Páncél kifejezés használata?
-
-Most full kevert, van, hogy a fejezet címekben mindkettő benne van.
-
-- Narratív részeknél lehet Vért is, egyébként Páncél?
-- Nekem tökre tetszik a Vért kifejezés amúgy.
-
-🔵Agóra:
-- Páncél: szabályokban így hivatkozzunk rá (páncél anyaga, Páncél MGT)
-- Vért: a konkrét elnevezéseknél lehet pl. bőrvért, lemezvért, mellvért
-
-<br />
-
----
-## Hátbaszúrás: fogalmak tisztázása szabványosítása @🟣Freevo
-
-**Kérdés-1**: jók -e ezek az elnevezések?
-
-- Szituáció: [Hátbaszúrás - harcon kívül](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcon_kivul.md)
-- Szituáció: [Hátbaszúrás - harcolót](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcolot.md)
-- Harci helyzet: [Észrevétlen támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s) - ez adja spéci VÉ értéket és SP bónuszt
-- Harci helyzet: [Hátulról támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#h%C3%A1tulr%C3%B3l-t%C3%A1mad%C3%A1s) - nem meglepetés szituban
-- Fortély: [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) - SP bónuszt ad "Észrevétlen támadás" harci helyzetben
-
-**Kérdés-2**:\
-🟡Márk: legyen egy **új Fortély: Hátbaszúrás(**?), ami hátbaszúrásnál TÉ dobás Előnyt ad:
-
-```
-TÉ dobás bónusz
-1.fok: Előny+1 Észrevétlennél
-2.fok: Előny+2 Észrevétlennél
-       Előny+1 Meglepetésnél
-```
-
-🟢Bálint: nem elég, hogy a **Harci anatómia** fortély SP bónuszt ad "**Észrevétlen támadás**" helyzetben és "**Pontra támadás**" manővernél? "**Észrevétlen támadás**" esetben amúgy is csak a mozgás jellege adja a `VÉ`-t.
-
-<br />
-
----
 ## Fárasztás taktika
 
 ```
@@ -261,6 +219,19 @@ TÉ dobás bónusz
 ```
 
 Ehhez illeszteni kell az [Alakzatharc VÉ csökkentéseit](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) is!
+
+<br />
+
+---
+## Primer és Szekunder "között" lakó képzettségek
+
+🟡Márk: ezekre nem éri meg "rendes" KP-t költeni. Legyen KP, Szekunder KP, Szabad Fortélyok mellé még
+- Összpontosítás
+- Akrobatika
+- Észlelés
+- Nyomozás
+
+🟢Bálint: nem így látom, ez "kill-only" gondolkodás. Egy kaland messze nem csak harcból áll.
 
 <br />
 
