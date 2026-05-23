@@ -91,7 +91,7 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támad
 <br />
 
 ---
-## Fortélyok követelményei @🟣Freevo
+## Fortélyok képzettség követelményei @🟣Freevo
 
 Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
 
@@ -100,6 +100,11 @@ Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
 - Fegyveres harcmodorok közül ha **bármelyik** eléri a követelmény szintjét, akkor felvehető és használható általánosan.
 
 🟡Márk: Legyenek Mesterfegyver-kapcsolódó fortélyok - a harci fortély alkategóriájaként. Ezeknek fegyver specifikusak Mf követelménye legyen
+
+
+🟢Bálint: mi lenne ha minden harci fortélynak fixen 2 képzettség követelménye lenne
+- Harcmodor
+- valami más ami passzol hozzá
 
 ### 🔆 Harci fortélyok, amelyeknek Harcmodoron kívül más képzettség követelménye is van
 
