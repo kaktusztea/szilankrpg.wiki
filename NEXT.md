@@ -52,6 +52,7 @@ Státusz: Fizikai (2)
 ```
 
 Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
+
 ```
 Státusz: Fizikai (1)
 + 1/2 távot tudsz megtenni naponta
