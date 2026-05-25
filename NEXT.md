@@ -3,33 +3,6 @@
 <br />
 
 ---
-## Ezt az Agóra elemet átnézni, jobban kidolgozni:
-
-### Hátbaszúrás: fogalmak tisztázása szabványosítása @🟣Freevo
-
-**Kérdés-1**: jók -e ezek az elnevezések?
-
-- Szituáció: [Hátbaszúrás - harcon kívül](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcon_kivul.md)
-- Szituáció: [Hátbaszúrás - harcolót](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcolot.md)
-- Harci helyzet: [Észrevétlen támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#%C3%A9szrev%C3%A9tlen-t%C3%A1mad%C3%A1s) - ez adja spéci VÉ értéket és SP bónuszt
-- Harci helyzet: [Hátulról támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_harci_poziciok.md#h%C3%A1tulr%C3%B3l-t%C3%A1mad%C3%A1s) - nem meglepetés szituban
-- Fortély: [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) - SP bónuszt ad "Észrevétlen támadás" harci helyzetben
-
-**Kérdés-2**:\
-🟡Márk: legyen egy **új Fortély: Hátbaszúrás(**?), ami hátbaszúrásnál TÉ dobás Előnyt ad:
-
-```
-TÉ dobás bónusz
-1.fok: Előny+1 Észrevétlennél
-2.fok: Előny+2 Észrevétlennél
-       Előny+1 Meglepetésnél
-```
-
-🟢Bálint: nem elég, hogy a **Harci anatómia** fortély SP bónuszt ad "**Észrevétlen támadás**" helyzetben és "**Pontra támadás**" manővernél? "**Észrevétlen támadás**" esetben amúgy is csak a mozgás jellege adja a `VÉ`-t.
-
-<br />
-
----
 ## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
 
 🔵Agóra: ezt még kidolgozni közösen.

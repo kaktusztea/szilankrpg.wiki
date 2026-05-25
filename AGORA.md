@@ -31,6 +31,36 @@ Adjon `+1 KÉ` bónuszt is fixen.
 <br />
 
 ---
+## Új Fortély: Hátbaszúrás
+
+- Szituáció: [Hátbaszúrás - békés ellenfelet](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_bekes_ellenfelet.md)
+- Szituáció: [Hátbaszúrás - harcoló ellenfelet](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcolo_ellenfelet.md)
+
+### 🟡Márk: TÉ dobás Előnyt adjon a fortély
+
+```
+TÉ dobás bónusz
+1.fok: Előny+1 Észrevétlennél
+2.fok: Előny+2 Észrevétlennél
+       Előny+1 Meglepetésnél
+```
+
+❗ Con: A "**Hátulról támadás**" harci helyzet bónuszát már amúgy is megkapod (Támadás: Előny+2), szóval ez ki van maxolva.
+
+### 🟢Bálint: bónuszt adjon (az opcionális) Precíz támadás manőverre Hátulról támadás szituációban
+
+```
+1.fok: +2
+2.fok: +4
+```
+
+#### Kérdés: nem túl sok táp, hogy alapból még ad `+5 SP` bónuszt is?
+
+Tehát nem túl sok az Előny+2 támadás mellé? És akkor még jöhet extrában ugye a [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély bónusza is [Precíz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) manőver esetén.
+
+<br />
+
+---
 ## [Plusz támadás taktika](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md#plusz-t%C3%A1mad%C3%A1s-taktika) + [Forgószél támadás manőver](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#forg%C3%B3sz%C3%A9l-t%C3%A1mad%C3%A1s)
 
 Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támadást használ fel.
