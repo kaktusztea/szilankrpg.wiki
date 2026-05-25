@@ -31,12 +31,14 @@ Adjon `+1 KÉ` bónuszt is fixen.
 <br />
 
 ---
-## Új Fortély: Hátbaszúrás
+## Hátbaszúrás
 
 - Szituáció: [Hátbaszúrás - békés ellenfelet](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_bekes_ellenfelet.md)
 - Szituáció: [Hátbaszúrás - harcoló ellenfelet](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcolo_ellenfelet.md)
 
-### 🟡Márk: TÉ dobás Előnyt adjon a fortély
+### `I.` Új Fortély: Hátbaszúrás
+
+#### 🟡Márk: TÉ dobás Előnyt adjon a fortély
 
 ```
 TÉ dobás bónusz
@@ -47,7 +49,7 @@ TÉ dobás bónusz
 
 ❗ Con: A "**Hátulról támadás**" harci helyzet bónuszát már amúgy is megkapod (Támadás: Előny+2), szóval ez ki van maxolva.
 
-### 🟢Bálint: bónuszt adjon (az opcionális) Precíz támadás manőverre Hátulról támadás szituációban
+#### 🟢Bálint: bónuszt adjon (az opcionális) Precíz támadás manőverre Hátulról támadás szituációban
 
 ```
 1.fok: +2
@@ -63,6 +65,10 @@ Tehát nem túl sok az Előny+2 támadás mellé? És akkor még jöhet extrába
 - ha rontja, akkor milyen közel lesz hozzá?
 - több próba kell?
 - hány próba kell?
+
+### `II.` Észrevétlen támadás esetén brutál többszörös túlütés
+
+Ilyenkor ugye az [Ellenfél VÉ annak mozgási jellegétől függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint), ezért esélyesen alacsony lesz.
 
 <br />
 
