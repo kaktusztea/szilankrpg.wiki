@@ -68,7 +68,7 @@ Tehát nem túl sok az Előny+2 támadás mellé? És akkor még jöhet extrába
 
 ### `II.` Észrevétlen támadás esetén brutál többszörös túlütés
 
-Ilyenkor ugye az [Ellenfél VÉ annak mozgási jellegétől függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint), ezért esélyesen alacsony lesz.
+Ilyenkor ugye az [Ellenfél VÉ annak mozgási jellegétől függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint), ezért a VÉ alacsony lesz. Amúgy is jár már bónusz, de ez brutál kimaxolja. Ez baj, vagy nem?
 
 <br />
 
