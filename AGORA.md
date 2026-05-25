@@ -54,9 +54,15 @@ TÉ dobás bónusz
 2.fok: +4
 ```
 
-#### Kérdés: nem túl sok táp, hogy alapból még ad `+5 SP` bónuszt is?
+#### Kérdés-1: nem túl sok táp, hogy alapból még ad `+5 SP` bónuszt is?
 
 Tehát nem túl sok az Előny+2 támadás mellé? És akkor még jöhet extrában ugye a [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély bónusza is [Precíz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) manőver esetén.
+
+#### Kérdés-2: Lopakodás hátbakerülésre
+
+- ha rontja, akkor milyen közel lesz hozzá?
+- több próba kell?
+- hány próba kell?
 
 <br />
 
