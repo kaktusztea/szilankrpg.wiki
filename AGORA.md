@@ -58,21 +58,26 @@ TÉ dobás bónusz
 2.fok: +4
 ```
 
-#### 🔆 Kérdés-1: nem túl sok táp, hogy alapból még ad `+5 SP` bónuszt is?
+<br />
 
-Tehát nem túl sok az Előny+2 támadás mellé? És akkor még jöhet extrában ugye a [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély bónusza is [Precíz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) manőver esetén.
+#### 🔆 Kérdés-1: nem túl sok a bónusz?
 
-#### 🔆 Kérdés-2: Lopakodás hátbakerülésre
+- `+5 SP` bónuszt
+- Előny+2 Támadó dobásra (Hátulról)
+- Extrában ugye a [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély bónusza is [Precíz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) manőver esetén.
+- Észrevétlen támadás esetén brutál többszörös túlütés
+   - Ilyenkor ugye az [Ellenfél VÉ annak mozgási jellegétől függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint), ezért a VÉ alacsony lesz.
+   - Amúgy is jár már bónusz, de ez brutál kimaxolja.
+
+Nem túl sok ez együtt, vagy pont jó így?
+
+<br />
+
+#### 🔆 Kérdés-2: Lopakodás hátbakerülés során
 
 - ha rontja, akkor milyen közel lesz hozzá?
 - több próba kell?
 - hány próba kell?
-
-<br />
-
-### `II.` Észrevétlen támadás esetén brutál többszörös túlütés
-
-Ilyenkor ugye az [Ellenfél VÉ annak mozgási jellegétől függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint), ezért a VÉ alacsony lesz. Amúgy is jár már bónusz, de ez brutál kimaxolja. Ez baj, vagy nem?
 
 <br />
 
