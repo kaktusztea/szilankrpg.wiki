@@ -3,44 +3,6 @@
 <br />
 
 ---
-## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
-
-🔵Agóra: ezt még kidolgozni közösen.
-
-Már megvan az `MGT` hatása harcértékre (Harckeret, TÉ(merevvértnél)), ez e mellé jönne.
-
-```
-1 pont: Könnyűvért 50%+ fedésben
-2 pont: Merevvért 50%+ fedésben
-```
-
-🟡Márk: 2 db bünti kategória, amik kalandozás közben jönnek elő.
-
-#### `1.` Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
-
-```
-+ Státusz: Fizikai (1)
-+ 1/2 távot tudsz megtenni naponta
-  Ez hátráltatja a csapatot.
-```
-
-#### `2.` Teljes vért, Nagy pajzs
-
-Cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha folyton rajtad van) rohadt kimerítő. Hatása:
-
-```
-+ Státusz: Fizikai (2)
-+ 1/4 távot tudsz megtenni naponta.
-  Ez hátráltatja a csapatot.
-+ lovat is csesztetik a nagy tárgyak, macera a karbantartás.
-  Alacsony MGT szupervértekre IS vonatkozik!
-```
-
-#### `3.` Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
-
-<br />
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Fegyver Osztó és Cella értéke a távolsági Védő Értékben](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_oszto_cella.md)
