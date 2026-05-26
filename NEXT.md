@@ -7,6 +7,8 @@
 
 🔵Agóra: ezt még kidolgozni közösen.
 
+Már megvan az `MGT` hatása harcértékre (Harckeret, TÉ(merevvértnél)), ez e mellé jönne.
+
 ```
 1 pont: Könnyűvért 50%+ fedésben
 2 pont: Merevvért 50%+ fedésben
