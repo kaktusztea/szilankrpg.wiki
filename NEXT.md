@@ -14,25 +14,27 @@
 
 🟡Márk: 2 db bünti kategória, amik kalandozás közben jönnek elő.
 
-Teljes vért, Nagy pajzs: cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha folyton rajtad van) rohadt kimerítő. Hatása:
+#### `1.` Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
 
 ```
-Státusz: Fizikai (2)
++ Státusz: Fizikai (1)
++ 1/2 távot tudsz megtenni naponta
+  Ez hátráltatja a csapatot.
+```
+
+#### `2.` Teljes vért, Nagy pajzs
+
+Cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha folyton rajtad van) rohadt kimerítő. Hatása:
+
+```
++ Státusz: Fizikai (2)
 + 1/4 távot tudsz megtenni naponta.
   Ez hátráltatja a csapatot.
 + lovat is csesztetik a nagy tárgyak, macera a karbantartás.
   Alacsony MGT szupervértekre IS vonatkozik!
 ```
 
-Félvért, közepes pajzs, stb. cipelni. Kíséret nélkül:
-
-```
-Státusz: Fizikai (1)
-+ 1/2 távot tudsz megtenni naponta
-  Ez hátráltatja a csapatot.
-```
-
-Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
+#### `3.` Mágikus könnyítések magasabb szinteken: mágikus pajzs, ami harcon kívül át tud alakulni valami apró tárggyá.
 
 <br />
 
