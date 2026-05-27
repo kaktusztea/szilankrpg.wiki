@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Fegyver Osztó és Cella értéke a távolsági Védő Értékben](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_tavharc_ve_oszto_cella.md)
+Next: [Szorzó értéke a távolsági Védő Értékben](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
