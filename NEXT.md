@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Szorzó értéke a távolsági Védő Értékben](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharc_ve_szorzo.md)
+Next: [Célpont Védő Érték kiszámítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_celpont_vedo_ertek.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
