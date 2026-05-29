@@ -14,6 +14,14 @@ Next: [Célpont Védő Érték kiszámítása](https://github.com/kaktusztea/szi
 <br />
 
 ---
+## [Fegyvergenerátor](STUDY.fegyvergenerator)
+
+- [STUDY.fegyvergenerator.2](STUDY.fegyvergenerator.2)
+- [STUDY.fegyvergenerator_aktor_sp](STUDY.fegyvergenerator_aktor_sp)
+
+<br />
+
+---
 ## Lőfegyverek harcértékei
 
 Fúvócső hova tartozik? Átnézni a táblázatot.
