@@ -2,6 +2,18 @@
 
 <br />
 
+## Üldözés modell (szituáció)
+
+- Gyorsaság ellenpróba (Sprint fortély extrát ad)
+- Távolság: 1 db szám. Minél távolabb vagy, annál nagyobb.
+  - Ha megnyersz egy ellenpróbát, akkor csökken 1-gyel
+  - Ha elvesztesz egy ellenpróbát, akkor nő 1-gyel
+  - Ha 0-ra csökkented, akkor utolérted.
+
+A szám nem mindig publikus. Nagy távolságú üldözéseknél pl. a KM nem mondja meg. Olyankor ráadásul más ismeretekre dobathat próbákat.
+
+<br />
+
 ---
 ## Szöveggondozás és "Nyesegetés"
 
