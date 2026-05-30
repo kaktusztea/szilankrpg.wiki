@@ -5,7 +5,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-Next: [Célpont Védő Érték kiszámítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_celpont_vedo_ertek.md)
+Next: [Távharc fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md)
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Alaprendszer általános átnézése.
