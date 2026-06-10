@@ -33,7 +33,7 @@ Adjon `+1 KÉ` bónuszt is fixen.
 ---
 ## Hátbaszúrás
 
-- Szituáció: [Hátbaszúrás - békés ellenfelet](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_bekes_ellenfelet.md)
+- Szituáció: [Hátbaszúrás - harcon kívül](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcon_kivul.md)
 - Szituáció: [Hátbaszúrás - harcoló ellenfelet](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcolo_ellenfelet.md)
 
 <br />
