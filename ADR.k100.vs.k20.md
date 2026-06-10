@@ -40,7 +40,7 @@ Lásd [AGÓRA](AGORA)
 <br />
 
 ---
-### [Harcos elme](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/harcos_elme.md) fortély ⭕
+### Harcos elme fortély ⭕
 
 Lásd [AGÓRA](AGORA)
 
@@ -91,7 +91,7 @@ Lásd [AGÓRA](AGORA)
 <br />
 
 ---
-### [Harci alakzat taktikái](https://github.com/kaktusztea/szilankrpg/blob/k20/md/065_03_harc_alakzatban.md#alakzat-taktik%C3%A1i-man%C5%91verek) ✅
+### Harci alakzat taktikái✅
 
 Adaptálni
 
@@ -110,14 +110,14 @@ Adaptálni
 ---
 ### Fegyverek minősége (Ideája) ✅
 
-[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/068_01_fegyverek_altalanos_szabalyai.md#fegyverek-min%C5%91s%C3%A9ge-ide%C3%A1ja)
+-
 
 <br />
 
 
 
 ---
-### [Elemi mágia TÉ/VÉ](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.arkanumok/elemi_magia.md) értékek ✅
+### Elemi mágia TÉ/VÉ értékek ✅
 
 Konverzió
 
@@ -126,9 +126,7 @@ Konverzió
 ---
 ### Fájdalomtűrés mérsékli az `S` kategóriák TÉ büntetését ✅
 
-[Sebesülés fejezet](https://github.com/kaktusztea/szilankrpg/blob/k20/md/061_03_sebesules.md)
-
-[Fájdalomtűrés](https://github.com/kaktusztea/szilankrpg/blob/k20/md/kepzettsegek.primer.altalanos/fajdalomtures.md) képzettség: `4.szintjétől` kezdve csökkenti a `TÉ` büntetéseket, minden `2. szinten`,  `1`-gyel.
+Fájdalomtűrés képzettség: `4.szintjétől` kezdve csökkenti a `TÉ` büntetéseket, minden `2. szinten`,  `1`-gyel.
 
 | szint | `S2` | `S3` | `S4` |
 |:-----:|:----:|:----:|:----:|
@@ -173,7 +171,7 @@ Konverzió
 <br />
 
 ---
-### [Páros harc](https://github.com/kaktusztea/szilankrpg/blob/k20/md/fortelyok.harci/paros_harc.md) fortély ✅
+### Páros harc fortély ✅
 
 Átdolgozni.
 
@@ -182,7 +180,7 @@ Konverzió
 ---
 ### Pajzs fegyverek harcértékei ✅
 
-[Bővebben](https://github.com/kaktusztea/szilankrpg/blob/k20/md/068_09_pajzs_fegyverek.md)
+-
 
 <br />
 
