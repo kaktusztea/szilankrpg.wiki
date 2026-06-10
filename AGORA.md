@@ -9,12 +9,14 @@
 
 [Nyomok, nyomkövetés városban](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_varos.md)
 
+ 🔵 Agóra OK
+
 ```
 Célszám módosítók
 
-→ kapkodós +3
-→ 5 perc    0 (default)
-→ fél óra  -3
++3: Kapkodós, időnyomás alatt
++0: x idő után abba kell hagyni, mert feltűnik (Ace Ventura)
+-3: rérős, nincs időnyomás
 ```
 
 Megállapodtunk, hogy a Célszám-módosító értékek megmaradnak.
