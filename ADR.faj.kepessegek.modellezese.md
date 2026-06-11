@@ -189,7 +189,7 @@ Pozitív érzelmekkel nem foglalkoznak.
 ### ⭕TODO
 
 - **Fajgenerátor** !
-- [Lények méretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_07_lenyek.md) is frissíteni
+- [Lények méretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_05_fizikai_es_kornyezeti_helyzetek.md#lények-méret-különbsége-06) is frissíteni
 - Hupikék törpikék: kidolgozandó teszt jelleggel, hogy lássuk, bármilyen faj legenerálható
 
 <br />

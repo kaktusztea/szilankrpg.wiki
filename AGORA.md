@@ -5,25 +5,6 @@
 <br />
 
 ---
-## Keresés: "mennyi időt szánsz rá?"
-
-[Nyomok, nyomkövetés városban](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_varos.md)
-
- 🔵 Agóra OK
-
-```
-Célszám módosítók
-
-+3: Kapkodós, időnyomás alatt
-+0: x idő után abba kell hagyni, mert feltűnik (Ace Ventura)
--3: rérős, nincs időnyomás
-```
-
-Megállapodtunk, hogy a Célszám-módosító értékek megmaradnak.
-
-<br />
-
----
 ## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
 
 Adjon `+1 KÉ` bónuszt is fixen.
@@ -33,49 +14,12 @@ Adjon `+1 KÉ` bónuszt is fixen.
 <br />
 
 ---
-## Hátbaszúrás
+## Orvtámadás
 
-- Szituáció: [Hátbaszúrás - harcon kívül](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcon_kivul.md)
-- Szituáció: [Hátbaszúrás - harcoló ellenfelet](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/hatbaszuras_harcolo_ellenfelet.md)
+- Szituáció: [Orvtámadás - harcon kívül](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/orvtamadas_harcon_kivul.md)
+- Szituáció: [Orvtámadás - harcoló ellenfélre](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/orvtamadas_harcolo_ellenfelre.md)
 
-<br />
-
-### `I.` Új Fortély: Hátbaszúrás
-
-#### 🟡Márk: TÉ dobás Előnyt adjon a fortély
-
-```
-TÉ dobás bónusz
-1.fok: Előny+1 Észrevétlennél
-2.fok: Előny+2 Észrevétlennél
-       Előny+1 Meglepetésnél
-```
-
-❗ Con: A "**Hátulról támadás**" harci helyzet bónuszát már amúgy is megkapod (Támadás: Előny+2), szóval ez ki van maxolva.
-
-#### 🟢Bálint: bónuszt adjon (az opcionális) Precíz támadás manőverre Hátulról támadás szituációban
-
-```
-1.fok: +2
-2.fok: +4
-```
-
-<br />
-
-#### 🔆 Kérdés-1: nem túl sok a bónusz?
-
-- `+5 SP` bónuszt
-- Előny+2 Támadó dobásra (Hátulról)
-- Extrában ugye a [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) fortély bónusza is [Precíz támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#prec%C3%ADz-t%C3%A1mad%C3%A1s) manőver esetén.
-- Észrevétlen támadás esetén brutál többszörös túlütés
-   - Ilyenkor ugye az [Ellenfél VÉ annak mozgási jellegétől függ](https://github.com/kaktusztea/szilankrpg/blob/master/md/062_01_ke_te_ve_ce.md#v%C3%A9d%C5%91-%C3%A9rt%C3%A9k-v%C3%A9---mozg%C3%A1s-jellege-%C3%A9s-m%C3%A9rete-szerint), ezért a VÉ alacsony lesz.
-   - Amúgy is jár már bónusz, de ez brutál kimaxolja.
-
-Nem túl sok ez együtt, vagy pont jó így?
-
-<br />
-
-#### 🔆 Kérdés-2: Lopakodás hátbakerülés során
+#### 🔆 Kérdés: Lopakodás orvtámadáshoz
 
 - ha rontja, akkor milyen közel lesz hozzá?
 - több próba kell?
