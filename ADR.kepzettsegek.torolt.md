@@ -13,7 +13,7 @@ A fentieket a KM összegzi és osztályzatot ad rá: `[-5; +5]` intervallumban, 
 #### Ősi kultúrák ismerete
 
 - Kultúránként kell tanulni (összhang persze lehet, ha indokolt - pl. Dawa és Ryek esetén).
-- Magas szinten (`9. fok felett`) általában nem nélkülözheti sem az adott [Ősi nyelv ismeretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md), sem a saját kutatást. ⭕TODO⭕
+- Magas szinten (`9. fok felett`) általában nem nélkülözheti sem az adott [Ősi nyelv ismeretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/misztikus/osi_nyelv_ismerete.md), sem a saját kutatást. ⭕TODO⭕
 - Néhány kivételtől eltekintve nem ártatlan dolog ilyet tanulni: kevés helyen, titkos tudásként oktatják.
 - Az ősi kutúrák ismerete - épp mert olyan keveset tudunk róluk - nem csak a történelem ismeretet foglalják magukban, hanem az egész kultúráét (már amennyi tudható erről), azaz nincs külön ősi kultúrák vallásismeret, építészettörténet, stb.
 - Ősi kultúrák: Cranta, Kyria, Dawa, Ryek, Démonikus Óbirodalom, Godon, Aquír (⭕észak és dél külön?⭕), Elf, Törpe, Amund, Dzsenn, ⭕Ork (?)⭕

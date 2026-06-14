@@ -14,7 +14,7 @@ Lásd ott.
 <br />
 
 ---
-## [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség
+## [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/orvoslas.md) képzettség
 
 Ez még hiányzik:
 - Betegségek kezelése
@@ -146,7 +146,7 @@ Tradíciók, amik tudnak (??)
 - [Drágakőmágia](STUDY.magiatradicio.dragakomagia)
 
 Arkánumok
-- [Életerő manipulálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/eletero_manipulalasa.md)
+- [Életerő manipulálása](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/arkanumok/eletero_manipulalasa.md)
 
 <br />
 
@@ -161,7 +161,7 @@ Arkánumok
 - egy személyt csak 1x lehet gyógyítani imák között
 - akit gyógyítok, annak kell bemutatnia egy áldozatot, ha másodszorra is gyógyítják
 - ⚜️ Orvoslás == Gyógyítás Arkánum
-- [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/orvoslas.md) képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
+- [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/orvoslas.md) képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
   - Ugyanaz, ami most az Orvoslás, csak besoroljuk a szférák alá.
 - A Pap viszont az **Életerő** szférát veszi fel. Papi gyógyítás, ami sokkal hatékonyabb, mint a Gyógyítás varázslat, vagy az Orvoslás képzettség
 

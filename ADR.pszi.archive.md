@@ -8,7 +8,7 @@
 **A többi (lent) a fenti iskola "kiterjesztése". Ez a lista "összefogja" a követelményeiket.**
 
 - Dzsenn pszí
-  - [Dzsenn misztérium](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md) képzettség része (adja ingyen)
+  - [Dzsenn misztérium](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/faj.miszteriumok/faj_miszterium_dzsenn.md) képzettség része (adja ingyen)
   - Követelmény: [Faj: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/hatterek.faji/dzsenn.md) Faj-Háttér
   - Diszciplínák alkalmazási szintje: `MIN(Pszí alkalmazás; Dzsenn Tradíció)`
   - Spéci diszciplínákat lásd a Dzsenn tradíció leírásánál

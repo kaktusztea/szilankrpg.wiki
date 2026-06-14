@@ -143,7 +143,7 @@ Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
 | Szájról olvasás            | Nyelvismeret (Udvari)                         |
 | Villamgyors keresés/rejtés | Keresés/rejtés `1.fok`                        |
 | Gyöngyhalász (1. fok)      | Úszás `1.fok`                                 |
-| Gyöngyhalász (2. fok)      | Úszás `2.fok`                                 |
+
 
 ### Szabad fortélyok
 
@@ -279,7 +279,7 @@ Cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha foly
 ## Képzettség review ( [Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz) )
 
 Képzettségeket közösen végigellenőrizni. Következő:
-- Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/eszleles.md)
+- Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/eszleles.md)
 - Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
 
 <br />

@@ -128,7 +128,7 @@ A [DRAFT varázslatokat](STUDY.varazslatok.pap) feldolgozni és felvinni a doksi
 <br />
 
 ---
-## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md) adaptálása
+## [Elemi Mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/arkanumok/elemi_magia.md) adaptálása
 
 Hogy legyen egy példa Arkánum, amivel tudunk tesztelni. Félig megvan. Rendesen átformázni.
 
@@ -168,7 +168,7 @@ Első: Magasmágia - anyagmágia
 ---
 ## Defensis meditáció (CX)
 
-⭕ Fortély, ami kiterjeszti az [Aurahangolás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/aurahangolas.md) Arkánum képzettséget?
+⭕ Fortély, ami kiterjeszti az [Aurahangolás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/arkanumok/aurahangolas.md) Arkánum képzettséget?
 
 Formulák (külön fortélyok, vagy egy "szett")
 - defensor aura

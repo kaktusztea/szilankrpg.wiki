@@ -6,7 +6,7 @@
 - [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
   - [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md): Hatás súlyossága kérdéses részeinek kidolgozása
   - [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_meregerzekeles.md): Méregkeverés próba alap célszám
-- [Meregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/meregkeveres.md): Megjegyzések bekezdés alatti részek konszolidálása
+- [Meregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md): Megjegyzések bekezdés alatti részek konszolidálása
 
 
 ---

@@ -13,7 +13,7 @@ Miben térjenek el?
 ---
 ## Magasmágia arkánumok
 
-- [Elemi mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.arkanumok/elemi_magia.md)
+- [Elemi mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/arkanumok/elemi_magia.md)
 - Természetes anyagok mágiája (Ideamágia is ide tartozik)
 - Asztrálmágia
 - Mentálmágia

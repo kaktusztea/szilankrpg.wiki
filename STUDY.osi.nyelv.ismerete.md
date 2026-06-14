@@ -1,9 +1,9 @@
 ## Ősi nyelv ismerete (by Márk)
 
-[Ősi nyelv ismerete képzettség - éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.misztikus/osi_nyelv_ismerete.md)
+[Ősi nyelv ismerete képzettség - éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/misztikus/osi_nyelv_ismerete.md)
 
 🟢Bálint:
-- Eléggé összefolyik most a "Dzsenn misztérium" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
+- Eléggé összefolyik most a "Dzsenn misztérium" (pl. [Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/faj.miszteriumok/faj_miszterium_dzsenn.md)) és az "Ősi nyelv ismerete". Ezt tisztázni. ⚜️Márk szerint ezen túl vagyunk.
 - Ősi nyelv ismerete?? vagy csináljunk (újra) Elemi sík nyelve fortélyt?
 - Lingua Domini: Mágia Szférához tartozó ősi nyelv
 
@@ -85,8 +85,8 @@ Bevezető.
 ### Követelmény
 
 Egyes fajok ősi nyelvéhez követelmény a hozzá tartozó Faj misztérium megléte. Például:
-- [Faj misztérium: Amund](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_amund.md)
-- [Faj misztérium: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.faj.miszterium/faj_miszterium_dzsenn.md)
+- [Faj misztérium: Amund](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/faj.miszteriumok/faj_miszterium_amund.md)
+- [Faj misztérium: Dzsenn](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/faj.miszteriumok/faj_miszterium_dzsenn.md)
 
 ⭕ ha ez egy fortély, akkor tegyük az "Erős kiterjesztés" szekcióba.⭕
 ⭕ ((ha nincs, törölni))

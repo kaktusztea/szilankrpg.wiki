@@ -119,7 +119,7 @@ Milyen képzettségeknél lehet csoportos szellemi próbát dobni és milyen for
 ### Taktikák
 
 - Ezek "vezető" típusú fortélyok legyenek. Ami még nem az, azt azzá tenni.
-- [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer.altalanos/hadaszat.md) képzettséget terjesztik ki.
+- [Hadászat](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/hadaszat.md) képzettséget terjesztik ki.
   - ha több fokúak lesznek, akkor ugye `2. fokon` jár `+2`, `2.fokon` jár `+4` már.
 - Csoportos fizikai képzettségpróba büntetéseit tompítják vagy szellemi limitet emelnek + egyéb extrák
 - Többfokúvá tenni őket (3?) most, hogy már harci fortélyok
