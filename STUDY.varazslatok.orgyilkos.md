@@ -190,7 +190,7 @@ Ynevi kóborlások kalandmodul gyűjteményben megjelent Véridők kalandmodul m
 
 Csak toroni Árnyvadász klánból (Morgena)
 
-- https://www.kalandozok.hu/magus/ismeretlen/magia/egyebmagia/arnymagia(ismeretlen)ismeretlen.pdf
+- `https://www.kalandozok.hu/magus/ismeretlen/magia/egyebmagia/arnymagia(ismeretlen)ismeretlen.pdf`
 - Árnyak tánca: Árnyak táncolnak, elvonják a figyelmet
 - Élő árny: Árnyék élő szolga lesz
 - Rettentő árny: Félelmet keltő árnyalak támad
@@ -203,7 +203,7 @@ Csak toroni Árnyvadász klánból (Morgena)
 
 ## Árnymágia - Rajongói anyag
 
-- https://www.kronikak.hu/2011/04/15/uj-kaszt-arnyvadasz/
+- `https://www.kronikak.hu/2011/04/15/uj-kaszt-arnyvadasz/`
 - Árnyékpalást, Fátyolaura: + Lopakodás/rejtőzés
 - Teljes sötétség: 10m sugarú körben teljes sötétség
 - Éjszaka szavai: éjközépkor telepátia más árnyvadásszal (képek, emlékek, érzelmek is)
