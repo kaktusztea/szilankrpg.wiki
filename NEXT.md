@@ -2,6 +2,69 @@
 
 <br />
 
+---
+## Belharc: szituáció legyen!
+
+A harci helyzetekből átmozgatni mindent, ott csak a Belharci állapot maradjon.
+
+<br />
+
+---
+## Sunyi támadások
+
+Szituációk: Sunyi támadások  +  Orvtámadás harci helyzet
+
+Az Orvtámadás harci helyzetnél sok megjegyzés van. Azokat átvinni a Szitu alá VAGY csökkenteni a számukat valahogy.
+
+<br />
+
+---
+## Fortélyok, amik Manővereket tápolnak
+
+Eddig csak ennyi van, lehetne még. Egységesíteni a bónuszokat.
+
+```
+  Harci akrobatika
+    kibontakozás manőver
+      1.fok: +1
+      2.fok: +3
+
+  Harci anatómia
+    leütés_hátulról manőver
+      1.fok: +2
+      2.fok: +4
+      3.fok: +6
+    precíz_támadás manőver
+      1.fok: +2
+      2.fok: +4
+      3.fok: +6
+```
+
+Ha ezeket megtartjuk, akkor a Webapp alatt: Fortélyok hatása manőverre
+  - a manőverek csak hatástext-ben vannak! Bevezetni őket a manőver bónusz rendszerbe
+  - Manőver hatás bevezetése: FORTÉLY--> Manőver bónusz, HA az adott manőver van kiválasztva!
+- de lehet h eleg az info sor
+
+
+---
+## Természetes páncél fortély SFÉ értékei
+
+WORK portálon van róla valami?
+
+Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
+
+<br />
+
+---
+## Harci helyzetek és taktikák
+
+Végigmenni rajtuk, hogy melyik milyen másikkal kombinálható, kizáró kapcsolatok.
+- harci helyzettel
+- harci taktikával
+
+<br />
+
+---
 ## Üldözés modell (szituáció)
 
 - Gyorsaság ellenpróba (Sprint fortély extrát ad)

@@ -5,6 +5,20 @@
 <br />
 
 ---
+## Ha betelik egy S kategória pont
+
+... akkor már átesünk a következő `S` kategóriába vagy még nem?
+
+<br />
+
+
+---
+## Harci helyzetek átnevezés: Harci státusz?
+
+csak a tisztázás végett: a "Harci helyzetek" igazából Státuszok, csak harci területet érintik.
+
+
+---
 ## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo
 
 Adjon `+1 KÉ` bónuszt is fixen.

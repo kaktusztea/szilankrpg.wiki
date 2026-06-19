@@ -2,15 +2,16 @@
 
 <br />
 
-## json data
+## engine_spec.md egyesített md fájlba
 
-2 fajta fortély:
-- harci: még vannak követelmények. json mezők:
-  - követelmény-képzettség név
-  - követelmény-képzettség szint
-  - free-text. A narratív követelmények is ide jönnek
-- sima
-  - Nincsenek már követelmények a sima fortélyoknál.
+A full egyesített 1 file md végére be lehetne illeszteni az engine_spec fajlt?
+
+<br />
+
+---
+## Kaland mesélő NotebookLM
+
+Notebooklm-nek beadni a mentett karakter json fajl es meseltetni egy kalandot.
 
 <br />
 
