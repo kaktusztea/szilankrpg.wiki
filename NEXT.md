@@ -22,6 +22,13 @@ A "Körülmények" típusúakat beolvasztani a Pozitív és Semleges alá.
 <br />
 
 ---
+## Webapp
+
+Stressz teszt, karakter kreálás, értékek ellenőrzése.
+
+<br />
+
+---
 ## Sunyi támadások
 
 Szituációk: Sunyi támadások  +  Orvtámadás harci helyzet
