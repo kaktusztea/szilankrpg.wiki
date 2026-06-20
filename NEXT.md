@@ -10,6 +10,18 @@ A harci helyzetekből átmozgatni mindent, ott csak a Belharci állapot maradjon
 <br />
 
 ---
+## Harci helyzetek
+
+A "Körülmények" típusúakat beolvasztani a Pozitív és Semleges alá.
+
+---
+## Segédlet pdf
+
+Új Harci helyzeteket is betenni.
+
+<br />
+
+---
 ## Sunyi támadások
 
 Szituációk: Sunyi támadások  +  Orvtámadás harci helyzet
