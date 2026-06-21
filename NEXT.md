@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Belharc: szituáció legyen!
-
-A harci helyzetekből átmozgatni mindent, ott csak a Belharci állapot maradjon.
-
-<br />
-
----
 ## Harci helyzetek
 
 A "Körülmények" típusúakat beolvasztani a Pozitív és Semleges alá.
@@ -29,11 +22,9 @@ Stressz teszt, karakter kreálás, értékek ellenőrzése.
 <br />
 
 ---
-## Sunyi támadások
+## [Orvtámadás harcon kívül szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/orvtamadas_harcon_kivul.md)
 
-Szituációk: Sunyi támadások  +  Orvtámadás harci helyzet
-
-Az Orvtámadás harci helyzetnél sok megjegyzés van. Azokat átvinni a Szitu alá VAGY csökkenteni a számukat valahogy.
+Átformázni.
 
 <br />
 
