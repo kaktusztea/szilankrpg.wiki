@@ -22,13 +22,6 @@ Stressz teszt, karakter kreálás, értékek ellenőrzése.
 <br />
 
 ---
-## [Orvtámadás harcon kívül szituáció](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/orvtamadas_harcon_kivul.md)
-
-Átformázni.
-
-<br />
-
----
 ## Fortélyok, amik Manővereket tápolnak
 
 Eddig csak ennyi van, lehetne még. Egységesíteni a bónuszokat.
