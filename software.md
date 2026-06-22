@@ -4,10 +4,8 @@ Az alábbi projekteket tervezzük a Szilánk RPG-hez.
 
 ## Alkalmazások
 
-- [Kezdeményezés mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
-- karakteralkotó (pyscript)
-- vértgenerátor (pyscript)
-- méreggenerátor (pyscript)
+- [Party Kezdeményezés webapp alá](ADR.kezdemenyezes.gyorsitas.mobilapp)
+- Méreggenerátor
 
 ---
 ## Adat konvertálások
