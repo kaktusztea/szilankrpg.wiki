@@ -9,16 +9,10 @@ Az alábbi projekteket tervezzük a Szilánk RPG-hez.
 - vértgenerátor (pyscript)
 - méreggenerátor (pyscript)
 
+---
 ## Adat konvertálások
 
-- exportálás: a teljes [md](https://github.com/kaktusztea/szilankrpg/tree/master/md) könyvtár az összes markdown álománnyal legyen exportálva `1 db` **pdf** dokumentumba, ahol a belső linkek is működnek
-
-## Alternatív Office tools
-
-- Onlyoffice: kipróbáltam, nem jó. Rögtön csinál egy lokális xlsx másolatos az ods állományból.
-- Proton Sheets (még nem elég jó)
-
-<br />
+Exportálás: a teljes [md](https://github.com/kaktusztea/szilankrpg/tree/master/md) könyvtár az összes markdown állománnyal legyen exportálva `1 db` **pdf** dokumentumba, ahol a belső linkek is működnek
 
 ---
 ## Teljes szöveg angolra fordítása
@@ -29,7 +23,7 @@ Az alábbi projekteket tervezzük a Szilánk RPG-hez.
 
 ### Modell
 
-Google Gemini 2.5 Pro
+Google Gemini Pro
 
 ### Prompt
 

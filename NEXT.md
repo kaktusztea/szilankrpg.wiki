@@ -3,14 +3,16 @@
 <br />
 
 ---
-## Harci helyzetek
-
-A "Körülmények" típusúakat beolvasztani a Pozitív és Semleges alá.
-
----
 ## Segédlet pdf
 
 Új Harci helyzeteket is betenni.
+
+<br />
+
+---
+## Lopakodás/rejtőzés módosítók
+
+Ne Nehézséget módosítsanak, hanem bónuszt, MERT ellenpróbás!
 
 <br />
 
@@ -48,6 +50,7 @@ Ha ezeket megtartjuk, akkor a Webapp alatt: Fortélyok hatása manőverre
   - Manőver hatás bevezetése: FORTÉLY--> Manőver bónusz, HA az adott manőver van kiválasztva!
 - de lehet h eleg az info sor
 
+<br />
 
 ---
 ## Természetes páncél fortély SFÉ értékei

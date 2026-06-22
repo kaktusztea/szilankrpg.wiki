@@ -2,8 +2,6 @@
 
 → [NEXT](NEXT) • [NEXT Mágia](NEXT.magia) • **[AGÓRA](AGORA)** • [AGÓRA Mágia](AGORA.magia)
 
-→ [Karakteralkotó ods](TODO.karakteralkoto.ods)
-
 → [LATER](LATER) • [MONITOR](MONITOR) • [Health check](HEALTH) • [Fejlesztési irányelvek](fejlesztesi.iranyelvek) • [Software tervek](software)
 
 → [Feature teszt lista](feature.teszt) • [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
@@ -226,5 +224,6 @@
   - NYITOTT_prob_todo.odt: `archive/odt.work/done__NYITOTT_prob_todo.odt` (feldolgozva)
   - Sebzés és VÉ csökkentés adminisztratív lépéseinek száma: `archive/odt.work/study_sebzes_es_VE_csokk_lepesszama_modell.odt`
   - [Íjászok vs Daemon a 'House of the Dragon' S01E03-ban](archive.tavharc.01)
+  - [Karakteralkotó ods](TODO.karakteralkoto.ods)
 
 ---
