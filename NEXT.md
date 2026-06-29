@@ -11,6 +11,17 @@
 <br />
 
 ---
+## Táp
+
+- Nagy pajzs mint elsődleges fegyver
+- Belharci helyzet
+- Belharcos - 2.fok (fortély)
+
+Belharc max kis pajzzsal lehet?
+
+<br />
+
+---
 ## Alakzatharc
 
 - Hányadik fok a max? 2?
