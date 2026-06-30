@@ -1,6 +1,6 @@
 **v26.27 - "[changelog](changelog)"**
 
-**![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.23..26.27)**
+**![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.22..26.27)**
 
 ## Új webes karakteralkotó! ✨
 
