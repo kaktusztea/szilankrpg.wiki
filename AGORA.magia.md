@@ -186,6 +186,12 @@ Példa:
 <br />
 
 ---
+## Plusz Mágia akarat ÉP-ből
+
+
+
+
+---
 ## Távoli nagy `E` kitörés: lassabban jön létre @🟣Freevo
 
 Ennek a következménye:\

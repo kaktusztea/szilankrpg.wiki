@@ -36,7 +36,6 @@ Varázsláskor a varázsló és a védekező fél is meghatározza **Aura** ért
 Ha a **Mágia Akarata** eléri, vagy meghaladja a **Mágiellenállás** értékét, akkor a mágia átjutott a védelmen és kifejti hatását.
 
 A Mágiaellenállás egységes, nincs külön asztrál/mentál ellenállás, vagy "pajzs". Az **Aura** mind az **Asztrál**, **Mentál** és **Fizikai** síkon érkező befolyásoló/változtató hatás ellen védelmet nyújt. Egyes hatásokkal szemben alkalmanként gyengébb/erősebb lehet.
-
 ### Mágiaellenállás
 
 ```
@@ -58,6 +57,12 @@ Aura
   → Metódus 3. foka
   → Szituáció, összhang
 ```
+
+#### Extrák Mágia akaratához
+
+- [Művészi alkotás mágikus akarata](STUDY.magiaelmelet#m%C5%B1v%C3%A9szi-alkot%C3%A1s-m%C3%A1gikus-akarata)
+- `1 ÉP = +1 Mágia akarat` → lehet esetéeg 1-1 Tradíció spéci képessége
+
 
 ### Aurapárbaj: Varázsló akarata vs Mágiaellenállás
 
