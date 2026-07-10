@@ -43,8 +43,8 @@
 
 ## Szöveggondozás
 
-- [Célpont Védő Érték kiszámítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/074_tavharc_celpont_vedo_ertek.md)
-- [Távolsági Harc taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md)
+- [Célpont Védő Érték kiszámítása](https://github.com/kaktusztea/szilankrpg/blob/master/md/072_03_tavharc_celpont_vedo_ertek.md)
+- [Távolsági Harc taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md)
 - [Távolsági harc csatamagia esetén](https://github.com/kaktusztea/szilankrpg/blob/master/md/076_tavharc_csatamagia_eseten.md)
 - [Területlövés](https://github.com/kaktusztea/szilankrpg/blob/master/md/077_teruletloves.md)
 - [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md)

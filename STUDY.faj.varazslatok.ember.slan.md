@@ -51,7 +51,7 @@
   - Hatás: A harcművész 2 körig nem cselekedhet semmit, csak védekezik (védekező harcot és védekező taktikát nem használhat). Ezalatt felkészíti belső energiáit a csapásra. A harmadik körben már dobhat kezdeményezést és amint rá kerül a sor 3 db támadást adhat le rögtön egymás után, melyek alapból nem sebeznek semmit, de ha mindhárom támadás találatot érne el, akkor a harcművész sikerrel végrehajtotta a halálos technikát és ellenfele azonnal meghal. `SFÉ` sem számít ellene.
 - Kitérés (??)
 - Elhárítás: a mozdulatok által keltett széllel elhárítani a nyilakat
-  - [Szándékos kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/075_tavharc_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l) távharc taktika kapcsolat? Az ottani Akrobatika képzettségpróbával hogy legyen ez üsszehangolva?
+  - [Szándékos kitérés lövés elől](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md#sz%C3%A1nd%C3%A9kos-kit%C3%A9r%C3%A9s-l%C3%B6v%C3%A9s-el%C5%91l) távharc taktika kapcsolat? Az ottani Akrobatika képzettségpróbával hogy legyen ez üsszehangolva?
 - Energia-felszabadítás (??)
 - Szumo legyen (?) valahogyan
 
