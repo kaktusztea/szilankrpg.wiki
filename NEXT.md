@@ -3,7 +3,7 @@
 <br />
 
 ---
-## Teszt
+## Teszt
 
 [adr/teszt](adr/teszt)
 
