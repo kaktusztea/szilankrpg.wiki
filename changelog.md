@@ -22,6 +22,7 @@ v26.32 - "[changelog](changelog)"
   - Kiterjesztés-hiány figyelmeztetés: ha egy fortély képzettségeket terjeszt ki, de nincs egy darab ilyen sem felvéve, akkor a sor piros jelzést kap, Játék módban lenyílik az info panel
 - Rengeteg bugfix
   - Kétkezes harc lehetséges 2 db ugyanolyan  a típusú fegyverrel
+  - Mágiatáv "fegyverek" CÉ kalkulációjának javítása
   - Hiányos fortély leírások pótlása
 - Refactor, unit-tests
 
