@@ -3,6 +3,130 @@
 <br />
 
 ---
+
+## [Lövéskitérés](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md)
+
+Bejöjjön a 6-os Nehézség is? Sok helyen az már hatótávon túlnyúlna, de nem baj, mert a hatótáv nem egységes.
+
+<br />
+
+---
+## Alapeset to Harci helyzet
+
+- Hol vannak még Alapesetek?
+- Használjuk az Előny-Hátrány rendszert, ahol lehet!!!
+
+### I. Spec. "távharci helyzetek" -- apró részei a távharcnak
+Távharc fülön jelenhetne meg a hatás, Aktív fülön nem kell
+
+#### Fortély: Mozgó cél mestere fegyverrel
+
+- Átnevez: Szorzó mozgás fegyverrel
+- Kiszámíthatatlan célpont: 4x Szorzó. Harcoló célpont: 5x Szorzó.
+
+#### Fortély: Mozgó cél mestere mágiához
+
+- ⭕Átnevez: Szorzó mozgás mágiával
+- Kiszámíthatatlan Szorzó: 4x. Harcoló Szorzó: 5x.
+
+#### Fortély: Lövés futás közben
+
+- ⭕Átnevez: Távszorzó futás fejlesztése
+- Lassú futás közben +2x Szorzó büntetés a célpont VÉ kiszámításánál.
+
+### II. Státuszok
+
+#### Státusz: Érzékvesztés - Látás (x)
+
+Fortély: "Infralátás"
+
+#### Státusz: Víz alatt
+
+Ez nem biztos, hogy kéne!!
+
+Fortély: Gyöngyhalász   (átnevez: "Víz alatt fejlesztése")
+
+#### Fortély: Úszás
+
+Ez nem biztos, hogy kéne!! Nem kell neki Státusz
+
+<br />
+
+---
+## Tápolós fortélyok
+
+### Általános fortély lista, amik tápolnak
+
+- harci taktikát
+- harci helyzetet
+- manővert
+
+\1. Hany db van/legyen?
+
+\2. Legyen még plusz?? Sok legyen?
+- Taktika fejlesztő fortélyok
+- Harci helyzet fejlesztő fortélyok
+- Manőver fejlesztő fortélyok
+
+### Példa
+
+-  "Fárasztás taktika fejlesztése" → új fortély
+-  (VÉ csökk: 2 helyett 3 / kör)
+
+### Files
+
+```
+md/fortelyok.harci/taktikak.fejlesztese/
+harci.helyzetek.fejlesztett
+```
+
+<br />
+
+---
+## Szituációk
+
+Az alábbi helyzetekben a bónuszokat írjuk össze előbb és AZOKRA illesszük a harci helyzeteket
+
+<br />
+
+### I. Érzékelhetetlen támadó   vs   nappali fényben harcoló
+
+```
+Orvtámadás   vs   alap
+```
+
+<br />
+
+### II. Vakharc
+
+```
+1. Vakharc harci helyzet    vs  ugyanilyen körülmények
+                             Tehát a másiknak is félhomány van.
+
+2. Vakharc félhomályban   vs   Vakharc félhomályban
+
+Hallás: nem számít direktben, CSAK ha mellette
+  még Orvtámadás harci helyzetet is akar az egyik fél.
+
+3. Orvtámadás sötétben:
+  a sötét a Lopakodás/Rejtőzés vs Észlelésben ad bónuszt
+```
+
+<br />
+
+### III. Láthatatlan harcoló  vs. nappali fényben harcoló
+
+```
+Láthatatlan - teljesen    vs    alap
+```
+
+### IV. Láthatatlan harcoló   vs.  Sötét
+
+Spec eset, bónuszok megszűnnek.
+
+<br />
+
+---
 ## Fegyverrántás váratlanul - harci helyzet
 
 - kiszerkeszteni Szituációba, amit lehet
