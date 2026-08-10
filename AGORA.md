@@ -11,12 +11,21 @@
 
 <br />
 
-
 ---
 ## Harci helyzetek átnevezés: Harci státusz?
 
 csak a tisztázás végett: a "Harci helyzetek" igazából Státuszok, csak harci területet érintik.
 
+<br />
+
+---
+## [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) kiemelt fortély
+
+Most városnyi területet fed le.
+
+Legyen inkább régió ismerete?
+
+<br />
 
 ---
 ## 🟡Márk: [Kétkezesség](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/ketkezesseg.md) adjon még más bónuszt is @🟣Freevo

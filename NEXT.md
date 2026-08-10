@@ -3,10 +3,24 @@
 <br />
 
 ---
+## [Egyszerűsítő javaslatok](NEXT.egyszerusitesek)
 
+Átnézni őket.
+
+<br />
+
+---
 ## [Lövéskitérés](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md)
 
 Bejöjjön a 6-os Nehézség is? Sok helyen az már hatótávon túlnyúlna, de nem baj, mert a hatótáv nem egységes.
+
+<br />
+
+---
+## "Mozgó cél mestere fegyverrel/mágiához" fortély
+
+- Átnevezni, mert nem értelmes a neve
+- ugyanez a "... fegyverrel" fortélynál is
 
 <br />
 
@@ -123,8 +137,6 @@ Láthatatlan - teljesen    vs    alap
 ### IV. Láthatatlan harcoló   vs.  Sötét
 
 Spec eset, bónuszok megszűnnek.
-
-<br />
 
 ---
 ## Fegyverrántás váratlanul - harci helyzet
