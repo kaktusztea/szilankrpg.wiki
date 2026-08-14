@@ -3,9 +3,56 @@
 <br />
 
 ---
-## [Egyszerűsítő javaslatok](NEXT.egyszerusitesek)
+## Új manőver szabály
 
-Átnézni őket.
+Körönként `1 db` manővert használhatsz csak.
+
+<br />
+
+---
+## Taktika értékek változása
+
+- Kiváró taktika
+    - `TÉ:+2 → 3`
+- Teljes Védekezés → felmegy `VÉ:+8`-ra
+
+<br />
+
+---
+## Harci taktikákat módosító/tápoló fortélyok
+
+Csak ezeket a taktikákat érinti  (sávos taktikák   ---  külön venni őket új bekezdésbe)
+- Támadó
+- Védő
+- Támadás erőből
+- Kezdeményező (levinni 3-ra a maxot)
+
+Legmagasabb Harcmodor szint számít, az adja a skála kitolást
+
+- `6.szint: max +4`
+- `9.szint: max +5`
+- `12.szint: max +6`
+
+---
+## Ha betelik egy S kategória pont
+
+... akkor már átesünk a következő `S` kategóriába vagy még nem?
+
+🔵Agóra után (M,B): Nem, nem kezdődik még az új. Beírni.
+
+<br />
+
+---
+## [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) kiemelt fortély @🟣Freevo
+
+Most városnyi területet fed le.
+
+Legyen inkább régió ismerete?
+
+🔵Agóra: ezt fedi le
+- falvaknál egy uradalmat (több falu és a vár)
+- város/városállam
+- nagyvárosnak egy kerülete (erioni, shuluri negyed, shuluri torony (3))
 
 <br />
 
@@ -21,6 +68,13 @@ Bejöjjön a 6-os Nehézség is? Sok helyen az már hatótávon túlnyúlna, de 
 
 - Átnevezni, mert nem értelmes a neve
 - ugyanez a "... fegyverrel" fortélynál is
+
+<br />
+
+---
+## [Egyszerűsítő javaslatok](NEXT.egyszerusitesek)
+
+Átnézni őket.
 
 <br />
 
@@ -175,15 +229,6 @@ Ha ezeket megtartjuk, akkor a Webapp alatt: Fortélyok hatása manőverre
   - a manőverek csak hatástext-ben vannak! Bevezetni őket a manőver bónusz rendszerbe
   - Manőver hatás bevezetése: FORTÉLY--> Manőver bónusz, HA az adott manőver van kiválasztva!
 - de lehet h eleg az info sor
-
-<br />
-
----
-## Természetes páncél fortély SFÉ értékei
-
-WORK portálon van róla valami?
-
-Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
 
 <br />
 
