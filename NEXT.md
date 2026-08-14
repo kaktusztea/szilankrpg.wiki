@@ -67,36 +67,6 @@ Ez nem biztos, hogy kéne!! Nem kell neki Státusz
 <br />
 
 ---
-## Tápolós fortélyok
-
-### Általános fortély lista, amik tápolnak
-
-- harci taktikát
-- harci helyzetet
-- manővert
-
-\1. Hany db van/legyen?
-
-\2. Legyen még plusz?? Sok legyen?
-- Taktika fejlesztő fortélyok
-- Harci helyzet fejlesztő fortélyok
-- Manőver fejlesztő fortélyok
-
-### Példa
-
--  "Fárasztás taktika fejlesztése" → új fortély
--  (VÉ csökk: 2 helyett 3 / kör)
-
-### Files
-
-```
-md/fortelyok.harci/taktikak.fejlesztese/
-harci.helyzetek.fejlesztett
-```
-
-<br />
-
----
 ## Szituációk
 
 Az alábbi helyzetekben a bónuszokat írjuk össze előbb és AZOKRA illesszük a harci helyzeteket
@@ -176,13 +146,6 @@ Belharc max kis pajzzsal lehet?
 ## Lopakodás/rejtőzés módosítók
 
 Ne Nehézséget módosítsanak, hanem bónuszt, MERT ellenpróbás!
-
-<br />
-
----
-## Webapp
-
-Stressz teszt, karakter kreálás, értékek ellenőrzése.
 
 <br />
 
@@ -300,7 +263,7 @@ Fúvócső hova tartozik? Átnézni a táblázatot.
 ---
 ## Fegyver megjegyzések a Harc fülre is 🕓
 
-Fegyver sorok magasságát lehet ezért 2 sornyira emelni.
+Katt a fegyver nevén.
 
 Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
 

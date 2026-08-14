@@ -64,6 +64,74 @@ Együtt alkalmazható legyen? Elvileg igen, hiszen minden Manőver `1 db` támad
 <br />
 
 ---
+## Tamadó taktika és egyéb taktikák maximumai
+
+Most `[1; 3]` a tartomány, ami `k20`-hoz (randomitás) viszonyítva max `15%`.
+
+Legyen növelés `[1; 5]`-re mondjuk, ami a randomitás `25%`-a?
+
+Többi taktikát is felülvizsgálni, ha változtatunk.
+
+<br />
+
+
+---
+## 1️⃣ Harci taktiákat módosító/tápoló fortélyok
+
+Legyen több?
+
+- Támadás erőből (2)
+    - `1.fok: TÉ:-4, SP:+4` elérhető
+    - `2.fok: TÉ:-5,-6, SP:+5,+6` elérhető
+
+Legyen több?
+
+## 2️⃣ Manővereket módosító fortélyok
+
+Legyen több?
+
+- Harci akrobatika (3)
+    - Átsiklás és Kibontakozás Manőverre: `+1-3` bónuszt kapsz
+- Harci anatómia (3)
+    - Leütés hátulról Manőver esetén `+2/4/6 MP` bónusz **Ellenpróbánál**
+    - Precíz támadás Manőver esetén: `+2/4/6 MP` bónusz **Ellenpróbánál
+- Lefegyverzés mestere (2)
+    - Lefegyverzés / Fegyvertörés Manőver esetén `+2/4 MP` bónusz **Ellenpróbánál
+
+__
+- Léglovas harc (3)
+    - Léglovas Manővereket végezhetsz.
+- Lovas harc (3)
+    - Lovas Manővereket végezhetsz.
+- Mesterfegyver
+    - Bizonyos manőverek végbevitelének követelménye lehet ennek a fortélynak valamely foka
+- Pajzshasználat
+    - Tanulhatsz pajzsos manőver ismereteket
+
+### Általános fortély lista, amik tápolnak
+
+\1. Hany db van/legyen?
+
+\2. Legyen még plusz?? Sok legyen?
+- Taktika fejlesztő fortélyok
+- Harci helyzet fejlesztő fortélyok
+- Manőver fejlesztő fortélyok
+
+### Példa
+
+-  "Fárasztás taktika fejlesztése" → új fortély
+-  (VÉ csökk: 2 helyett 3 / kör)
+
+<br />
+
+---
+## Mást támadsz, miközben valaki téged támad
+
+Ha nem azt támadod, aki téged támad, akkor ellenfeled Támadó dobása: `Előny+1` (?)
+
+<br />
+
+---
 ## Bónusz // Előny-Hátrány mechanika képzettségpróbáknál
 
 - Szituációs módosítók maradnak, ahogy vannak: statikus módosítók a KM kezében.
