@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Új manőver szabály
-
-Körönként `1 db` manővert használhatsz csak.
-
-<br />
-
----
 ## Taktika értékek változása
 
 - Kiváró taktika
