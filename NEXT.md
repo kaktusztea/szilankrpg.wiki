@@ -9,6 +9,8 @@
     - `TÉ:+2 → 3`
 - Teljes Védekezés → felmegy `VÉ:+8`-ra
 
+Segédlet pdf frissítése
+
 <br />
 
 ---
