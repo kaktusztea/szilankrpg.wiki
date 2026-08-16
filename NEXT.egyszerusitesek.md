@@ -263,7 +263,6 @@ A `taktika-calc.ts`-ben: ha `módosítók` üres → nem ad semmit a taktikaMods
 | 1   | Pajzshasználat tábla         | Data layer tömörítés | ❌ Nem                                 |
 | 2   | Kétkezes harc tábla          | Data layer tömörítés | ❌ Nem                                 |
 | 3   | Csatolt tag MGT              | Data layer tömörítés | ❌ Nem                                 |
-| 4   | 1 támadás taktika            | Szabálymódosítás     | ✅ Igen (taktika törlés, átfogalmazás) |
 | 5   | Visszafogott + HA kioltás    | Szabály+data együtt  | ✅ Igen (minimális átfogalmazás)       |
 | 6   | Hárítófegyver Alapeset       | Implementáció        | ❌ Nem                                 |
 | 7   | Természetes fegyver override | Implementáció        | ❌ Nem                                 |
