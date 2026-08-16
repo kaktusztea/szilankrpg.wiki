@@ -34,29 +34,6 @@ Legmagasabb Harcmodor szint számít, az adja a skála kitolást
 - `12.szint: max +6`
 
 ---
-## Ha betelik egy S kategória pont
-
-... akkor már átesünk a következő `S` kategóriába vagy még nem?
-
-🔵Agóra után (M,B): Nem, nem kezdődik még az új. Beírni.
-
-<br />
-
----
-## [Helyismeret](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/helyismeret.md) kiemelt fortély @🟣Freevo
-
-Most városnyi területet fed le.
-
-Legyen inkább régió ismerete?
-
-🔵Agóra: ezt fedi le
-- falvaknál egy uradalmat (több falu és a vár)
-- város/városállam
-- nagyvárosnak egy kerülete (erioni, shuluri negyed, shuluri torony (3))
-
-<br />
-
----
 ## [Lövéskitérés](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md)
 
 Bejöjjön a 6-os Nehézség is? Sok helyen az már hatótávon túlnyúlna, de nem baj, mert a hatótáv nem egységes.
