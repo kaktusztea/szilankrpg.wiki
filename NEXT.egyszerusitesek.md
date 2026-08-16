@@ -112,34 +112,6 @@ Reactive rule: egyetlen 2D lookup (vagy if-chain a 3 típusra + stringCtx kidolg
 <br />
 
 ---
-## 4. "1 támadás" taktika + több támadás TÉ levonás - szabályrendszer-szintű egyszerűsítés
-
-**Probléma:** Két szabály létezik kizárólag egymás kioltására:
-- §23: >1 támadás → TÉ:-3 (mindig, az elsőre is)
-- "1 támadás" taktika: TÉ:+3
-
-Ha valaki egyetlen támadást használ (nem alkalmazza a többet), a nettó eredmény 0. Két mechanizmus = semmi.
-
-**Javaslat:**
-A TÉ levonás ne legyen állandó büntetés, hanem **a több támadás aktív használatának ára:**
-
-```
-Alap: 1 támadás → TÉ: 0 (normál állapot)
-Plusz támadás használata: TÉ: -3 (minden támadásra, beleértve az elsőt)
-
-```
-
-Az "1 támadás" taktika megszűnik - helyette a játékos egyszerűen nem használja a plusz támadásait (ami az alap állapot). Aki több támadást akar → vállalja a -3-at.
-
-**Megszűnik:**
-- "1 támadás" taktika entry (kombó szabályokkal, whitelist-tel)
-- A TÉ:-3 / TÉ:+3 kioltás logika
-
-**Szabályrendszer hatás:** ✅ A md/ szöveg módosul: "Több támadás használata esetén minden támadásra TÉ:-3." Az "1 támadás" taktika fejezete törlődik. Tartalmi szabálymódosítás, de a játékmechanika eredménye azonos.
-
-<br />
-
----
 ## 5. Visszafogott + Harci anatómia TÉ kioltás - szabályrendszer-szintű egyszerűsítés
 
 **Probléma:** Visszafogott: TÉ:-3/-6/-9. Harci anatómia feltételes módosítója (`taktika:visszafogott`): TÉ:+3/+6/+9. Nettó: 0.
