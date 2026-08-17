@@ -8,7 +8,7 @@ Hogyan modellezzük, hogy ha extra sebzést akar a karakter bevinni úgy, hogy �
 
 - ✅MODELL-A: [Harci anatómia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/harci_anatomia.md) ad bónuszt [Területre/Pontra Támadás](https://github.com/kaktusztea/szilankrpg/blob/master/md/066_05_altalanos_manoverek.md#ter%C3%BCletre--pontra-t%C3%A1mad%C3%A1s) manőver használata során
   - Ezt választottuk, mert
-  - Megjegyzés: már van [Támadás erőből](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/tamadas_erobol.md) fortély, amit lehet használni  `TÉ → SP` átváltásra
+  - Megjegyzés: **Támadás erőből** fortély, amit lehet használni  `TÉ → SP` átváltásra
 - ❌MODELL-B: Harci taktika legyen: Sebző Taktika, `+1 SP → -3 TÉ`
 
 <br />
