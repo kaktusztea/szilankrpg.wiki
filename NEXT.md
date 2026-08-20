@@ -3,17 +3,6 @@
 <br />
 
 ---
-## Taktika értékek változása
-
-- Kiváró taktika
-    - `TÉ:+2 → 3`
-- Teljes Védekezés → felmegy `VÉ:+8`-ra
-
-Segédlet pdf frissítése
-
-<br />
-
----
 ## Harci taktikákat módosító/tápoló fortélyok
 
 Csak ezeket a taktikákat érinti  (sávos taktikák   ---  külön venni őket új bekezdésbe)
