@@ -2,13 +2,6 @@
 
 <br />
 
-## Alakzatharc
-
-- Hányadik fok a max? 2?
-- yaml fájlban a Fokok leírása, mik a különbségek.
-
-<br />
-
 ---
 ## Fegyverrántás váratlanul - harci helyzet
 
