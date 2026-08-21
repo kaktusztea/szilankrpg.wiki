@@ -15,7 +15,7 @@ Megoldás esetleg: Belharc max kis pajzzsal lehet...?
 <br />
 
 ---
-## [Fortélyok képzettség követelményei ](ADR.fortelyok.es.kepzettsegek.kovetelmenyei.md)
+## [Fortélyok képzettség követelményei ](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
 
 Lásd ott.
 

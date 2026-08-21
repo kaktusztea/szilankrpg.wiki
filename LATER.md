@@ -2,7 +2,7 @@
 
 <br />
 
-## [webapp data layer egyszerüsítések](ADR.webapp.datalayer.egyszerusitesek.md)
+## [webapp data layer egyszerüsítések](ADR.webapp.datalayer.egyszerusitesek)
 
 Átnézni. Óvatosan, mert sok helyen elvészhet a mechanika alkalmazási lánc!
 
