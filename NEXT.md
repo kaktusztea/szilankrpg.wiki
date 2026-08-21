@@ -17,6 +17,8 @@ Legmagasabb Harcmodor szint számít, az adja a skála kitolást
 - `9.szint: max +5`
 - `12.szint: max +6`
 
+<br />
+
 ---
 ## [Lövéskitérés](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md)
 
