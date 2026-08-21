@@ -3,23 +3,6 @@
 <br />
 
 ---
-## Harci taktikákat módosító/tápoló fortélyok
-
-Csak ezeket a taktikákat érinti  (sávos taktikák   ---  külön venni őket új bekezdésbe)
-- Támadó
-- Védő
-- Támadás erőből
-- Kezdeményező (levinni 3-ra a maxot)
-
-Legmagasabb Harcmodor szint számít, az adja a skála kitolást
-
-- `6.szint: max +4`
-- `9.szint: max +5`
-- `12.szint: max +6`
-
-<br />
-
----
 ## [Lövéskitérés](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md)
 
 Bejöjjön a 6-os Nehézség is? Sok helyen az már hatótávon túlnyúlna, de nem baj, mert a hatótáv nem egységes.
