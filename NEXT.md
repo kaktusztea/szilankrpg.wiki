@@ -3,13 +3,6 @@
 <br />
 
 ---
-## Lopakodás/rejtőzés módosítók
-
-Ne Nehézséget módosítsanak, hanem bónuszt, MERT ellenpróbás!
-
-<br />
-
----
 ## Üldözés modell (szituáció)
 
 - Gyorsaság ellenpróba (Sprint fortély extrát ad)
