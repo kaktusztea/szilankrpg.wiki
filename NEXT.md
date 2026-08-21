@@ -1,49 +1,7 @@
 # Következő lépések a fejlesztésben
 
-## Szituációk
-
-Az alábbi helyzetekben a bónuszokat írjuk össze előbb és AZOKRA illesszük a harci helyzeteket
-
 <br />
 
-### I. Érzékelhetetlen támadó   vs   nappali fényben harcoló
-
-```
-Orvtámadás   vs   alap
-```
-
-<br />
-
-### II. Vakharc
-
-```
-1. Vakharc harci helyzet    vs  ugyanilyen körülmények
-                             Tehát a másiknak is félhomány van.
-
-2. Vakharc félhomályban   vs   Vakharc félhomályban
-
-Hallás: nem számít direktben, CSAK ha mellette
-  még Orvtámadás harci helyzetet is akar az egyik fél.
-
-3. Orvtámadás sötétben:
-  a sötét a Lopakodás/Rejtőzés vs Észlelésben ad bónuszt
-```
-
-<br />
-
-### III. Láthatatlan harcoló  vs. nappali fényben harcoló
-
-```
-Láthatatlan - teljesen    vs    alap
-```
-
-### IV. Láthatatlan harcoló   vs.  Sötét
-
-Spec eset, bónuszok megszűnnek.
-
-<br /><br />
-
----
 ## Fortély Alapeset to Harci helyzet
 
 - Hol vannak még Alapesetek?
@@ -53,17 +11,15 @@ Harci szekér - ez nem harci helyzet... vagy mégis?
 
 <br />
 
-### I. Spec. "távharci helyzetek" -- apró részei a távharcnak
+### ⚜️ Spec. "távharci helyzetek" -- apró részei a távharcnak
 Távharc fülön jelenhetne meg a hatás, Aktív fülön nem kell
 
-#### Fortély: Mozgó cél mestere fegyverrel
+#### Fortély: Mozgó cél könnyítése (fegyveres)
 
-- Átnevez: Szorzó mozgás fegyverrel
 - Kiszámíthatatlan célpont: 4x Szorzó. Harcoló célpont: 5x Szorzó.
 
-#### Fortély: Mozgó cél mestere mágiához
+#### Fortély: Mozgó cél könnyítése (mágia)
 
-- ⭕Átnevez: Szorzó mozgás mágiával
 - Kiszámíthatatlan Szorzó: 4x. Harcoló Szorzó: 5x.
 
 #### Fortély: Lövés futás közben
@@ -73,7 +29,7 @@ Távharc fülön jelenhetne meg a hatás, Aktív fülön nem kell
 
 <br />
 
-### II. Státuszok
+### ⚜️ Státuszok
 
 #### Státusz: Érzékvesztés - Látás (x)
 
