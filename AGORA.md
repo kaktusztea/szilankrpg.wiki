@@ -85,9 +85,10 @@ Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
 ---
 ## Általános fortély lista, amik tápolnak
 
-\1. Hany db van/legyen?
+#### 1. Hany db van/legyen?
 
-\2. Legyen még plusz?? Sok legyen?
+#### 2. Legyen még plusz?? Sok legyen?
+
 - Taktika fejlesztő fortélyok
 - Harci helyzet fejlesztő fortélyok
 - Manőver fejlesztő fortélyok
@@ -165,30 +166,13 @@ Pajzshasználat
 | [Éber alvó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/eber_alvo.md)                            | +2     | Észlelés (alvás közben)          |
 | [Fakír](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/fakir.md) (1. fok)                           | +2     | Fájdalomtűrés próba              |
 | [Fakír](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/fakir.md) (2. fok)                           | +4     | Fájdalomtűrés próba              |
-| [Csomózás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (1. fok)                     | +2     | Ügyesség ellenpróba              |
-| [Csomózás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (2. fok)                     | +4     | Ügyesség ellenpróba              |
-| [Kötelékből szabadulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (1.)            | +2     | Ügyesség ellenpróba              |
-| [Kötelékből szabadulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (2.)            | +4     | Ügyesség ellenpróba              |
 
-#### Nem-harci fortélyok statikus Tulajdonságpróba bónusszal (dobó fél oldalán)
-
-| Fortély                 | Bónusz | Próba                                                                              |
-| ----------------------- | ------ | ---------------------------------------------------------------------------------- |
-| [Méregálló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/meregallo.md) (1. fok)      | +1     | Edzettség (méregellenállás)                                                        |
-| [Méregálló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/meregallo.md) (2. fok)      | +2     | Edzettség (méregellenállás)                                                        |
-| [Méregálló](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/meregallo.md) (3. fok)      | +3     | Edzettség (méregellenállás)                                                        |
-| [Emberentúli szaglás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/emberentuli_szaglas.md)     | +2     | Szaglás Tulajdonságpróba                                                           |
-
-#### Vezető fortélyok (csoportos próba értékre, nem egyéni dobásra)
-
-| Fortély                              | Bónusz | Csoportos képzettség                                                    |
-| ------------------------------------ | ------ | ----------------------------------------------------------------------- |
-| [Vezető: Bölcsészprofesszor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_bolcseszprofesszor.md) (1/2.)    | +2/+4  | Lexikum                                                                 |
-| [Vezető: Hajóskapitány](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_hajoskapitany.md) (1/2.)         | +2/+4  | Hajózás                                                                 |
-| [Vezető: Nyomozó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_nyomozo.md) (1/2.)              | +2/+4  | Nyomozás                                                                |
-| [Vezető: Orvosprofesszor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_orvosprofesszor.md) (1/2.)       | +2/+4  | Orvoslás                                                                |
-| [Vezető: Rendező](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_rendezo.md) (1/2.)              | +2/+4  | Előadóművészet                                                          |
-| [Vezető: Tudósprofesszor](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/vezeto_tudosprofesszor.md) (1/2.)       | +2/+4  | Kvantikum                                                               |
+| Fortély                                                                                                               |     | Tulajdonság         |
+| --------------------------------------------------------------------------------------------------------------------- | --- | ------------------- |
+| [Csomózás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (1. fok)          | +2  | Ügyesség ellenpróba |
+| [Csomózás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (2. fok)          | +4  | Ügyesség ellenpróba |
+| [Kötelékből szabadulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (1.) | +2  | Ügyesség ellenpróba |
+| [Kötelékből szabadulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (2.) | +4  | Ügyesség ellenpróba |
 
 <br />
 

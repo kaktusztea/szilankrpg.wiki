@@ -2,19 +2,22 @@
 
 <br />
 
+## Alakzatharc
+
+- Hányadik fok a max? 2?
+- yaml fájlban a Fokok leírása, mik a különbségek.
+
+<br />
+
 ---
 ## Fegyverrántás váratlanul - harci helyzet
 
 - kiszerkeszteni Szituációba, amit lehet
 - a harci helyzet maradjon szikár
 
-<br />
+Ez egy komplex szituáció, aminek nincs egyértelmű, statikus „Előny+1 TÉ" hatása.
 
----
-## Alakzatharc
-
-- Hányadik fok a max? 2?
-- yaml fájlban a Fokok leírása, mik a különbségek.
+A 4. eset (meglepetésből) Előny+1 KÉ-t ad, és nyert kezdeményezésnél Meglepetés bónuszait kapod - de ez nem a helyzet saját TÉ hatása.
 
 <br />
 
@@ -54,6 +57,8 @@ A szám nem mindig publikus. Nagy távolságú üldözéseknél pl. a KM nem mon
 - Hol vannak még Alapesetek?
 - Használjuk az Előny-Hátrány rendszert, ahol lehet!!!
 
+Harci szekér - ez nem harci helyzet... vagy mégis?
+
 ### I. Spec. "távharci helyzetek" -- apró részei a távharcnak
 Távharc fülön jelenhetne meg a hatás, Aktív fülön nem kell
 
@@ -87,6 +92,24 @@ Fortély: Gyöngyhalász   (átnevez: "Víz alatt fejlesztése")
 #### Fortély: Úszás
 
 Ez nem biztos, hogy kéne!! Nem kell neki Státusz
+
+#### 🟡Függőség
+
+  - minden Alapeset megszűnjön és Státusz / Harci helyzet legyen?
+  - amint ez eldőlt...
+
+  alkalmazni a lentieket:
+
+  - BUG: Márk karakterénél nem jelennek meg a Fortély bónuszok Aktív fülön
+  - "Mozgó cél mestere mágiához": ne legyen Alapeset, hogy ne jelenjen meg ott
+__
+- "emlékeztető" mező majd eltávolítható a fortélyok yaml entry-kből, ha megszűnik a Hatás pool
+- Harci anatómia: csökkenti a Visszafogott Taktika TÉ büntetését -- ez még nem aktív, csak narratív.
+  Először megvizsgálni, hogy
+  - van-e hatás-mechanizmus implemetálva a taktikákra
+  - ha igen, akkor melyik taktikákra -- CSAK a Visszafogott Taktikára?
+- Harci helyzetek picker: lila keret a "fejleszett" fortélyoknak
+
 
 <br /><br />
 
