@@ -1,4 +1,4 @@
-# Szilánk RPG - Egyszerűsítő javaslatok (engine_spec alapján)
+# Szilánk RPG webapp - data layer egyszerűsítő javaslatok (engine_spec alapján)
 
 Az 1-3 és 6-9 javaslatok pusztán a webapp data layer / kód egyszerűsítései - a szabályrendszer szövege és logikája változatlan marad, a webapp ugyanazt az eredményt adja, csak kevesebb indirekcióval.
 

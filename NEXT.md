@@ -3,29 +3,53 @@
 <br />
 
 ---
-## [Lövéskitérés](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md)
+## Fegyverrántás váratlanul - harci helyzet
 
-Bejöjjön a 6-os Nehézség is? Sok helyen az már hatótávon túlnyúlna, de nem baj, mert a hatótáv nem egységes.
-
-<br />
-
----
-## "Mozgó cél mestere fegyverrel/mágiához" fortély
-
-- Átnevezni, mert nem értelmes a neve
-- ugyanez a "... fegyverrel" fortélynál is
+- kiszerkeszteni Szituációba, amit lehet
+- a harci helyzet maradjon szikár
 
 <br />
 
 ---
-## [Egyszerűsítő javaslatok](NEXT.egyszerusitesek)
+## Alakzatharc
 
-Átnézni őket.
+- Hányadik fok a max? 2?
+- yaml fájlban a Fokok leírása, mik a különbségek.
 
 <br />
 
 ---
-## Alapeset to Harci helyzet
+## Lopakodás/rejtőzés módosítók
+
+Ne Nehézséget módosítsanak, hanem bónuszt, MERT ellenpróbás!
+
+<br />
+
+---
+## Harci helyzetek és taktikák
+
+Végigmenni rajtuk, hogy melyik milyen másikkal kombinálható, kizáró kapcsolatok.
+- harci helyzettel
+- harci taktikával
+
+<br />
+
+---
+## Üldözés modell (szituáció)
+
+- Gyorsaság ellenpróba (Sprint fortély extrát ad)
+- Távolság: 1 db szám. Minél távolabb vagy, annál nagyobb.
+  - Ha megnyersz egy ellenpróbát, akkor csökken 1-gyel
+  - Ha elvesztesz egy ellenpróbát, akkor nő 1-gyel
+  - Ha 0-ra csökkented, akkor utolérted.
+
+A szám nem mindig publikus. Nagy távolságú üldözéseknél pl. a KM nem mondja meg. Olyankor ráadásul más ismeretekre dobathat próbákat.
+
+<br /><br />
+
+---
+---
+## Fortély Alapeset to Harci helyzet
 
 - Hol vannak még Alapesetek?
 - Használjuk az Előny-Hátrány rendszert, ahol lehet!!!
@@ -64,8 +88,9 @@ Fortély: Gyöngyhalász   (átnevez: "Víz alatt fejlesztése")
 
 Ez nem biztos, hogy kéne!! Nem kell neki Státusz
 
-<br />
+<br /><br />
 
+---
 ---
 ## Szituációk
 
@@ -108,108 +133,7 @@ Láthatatlan - teljesen    vs    alap
 
 Spec eset, bónuszok megszűnnek.
 
----
-## Fegyverrántás váratlanul - harci helyzet
-
-- kiszerkeszteni Szituációba, amit lehet
-- a harci helyzet maradjon szikár
-
-<br />
-
----
-## Táp
-
-- Nagy pajzs mint elsődleges fegyver
-- Belharci helyzet
-- Belharcos - 2.fok (fortély)
-
-Belharc max kis pajzzsal lehet?
-
-<br />
-
----
-## Alakzatharc
-
-- Hányadik fok a max? 2?
-- yaml fájlban a Fokok leírása, mik a különbségek.
-
-<br />
-
----
-## Segédlet pdf
-
-Új Harci helyzeteket is betenni.
-
-<br />
-
----
-## Lopakodás/rejtőzés módosítók
-
-Ne Nehézséget módosítsanak, hanem bónuszt, MERT ellenpróbás!
-
-<br />
-
----
-## Fortélyok, amik Manővereket tápolnak
-
-Eddig csak ennyi van, lehetne még. Egységesíteni a bónuszokat.
-
-```
-  Harci akrobatika
-    kibontakozás manőver
-      1.fok: +1
-      2.fok: +3
-
-  Harci anatómia
-    leütés_hátulról manőver
-      1.fok: +2
-      2.fok: +4
-      3.fok: +6
-    precíz_támadás manőver
-      1.fok: +2
-      2.fok: +4
-      3.fok: +6
-```
-
-Ha ezeket megtartjuk, akkor a Webapp alatt: Fortélyok hatása manőverre
-  - a manőverek csak hatástext-ben vannak! Bevezetni őket a manőver bónusz rendszerbe
-  - Manőver hatás bevezetése: FORTÉLY--> Manőver bónusz, HA az adott manőver van kiválasztva!
-- de lehet h eleg az info sor
-
-<br />
-
----
-## Harci helyzetek és taktikák
-
-Végigmenni rajtuk, hogy melyik milyen másikkal kombinálható, kizáró kapcsolatok.
-- harci helyzettel
-- harci taktikával
-
-<br />
-
----
-## Üldözés modell (szituáció)
-
-- Gyorsaság ellenpróba (Sprint fortély extrát ad)
-- Távolság: 1 db szám. Minél távolabb vagy, annál nagyobb.
-  - Ha megnyersz egy ellenpróbát, akkor csökken 1-gyel
-  - Ha elvesztesz egy ellenpróbát, akkor nő 1-gyel
-  - Ha 0-ra csökkented, akkor utolérted.
-
-A szám nem mindig publikus. Nagy távolságú üldözéseknél pl. a KM nem mondja meg. Olyankor ráadásul más ismeretekre dobathat próbákat.
-
-<br />
-
----
-## Szöveggondozás és "Nyesegetés"
-
-Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
-
-- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-- Alaprendszer általános átnézése.
-- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
-
-<br />
+<br /><br />
 
 ---
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
@@ -223,6 +147,18 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 ## Lőfegyverek harcértékei
 
 Fúvócső hova tartozik? Átnézni a táblázatot.
+
+<br />
+
+
+---
+## Szöveggondozás és "Nyesegetés"
+
+Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
+
+- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
+- Alaprendszer általános átnézése.
+- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 <br />
 

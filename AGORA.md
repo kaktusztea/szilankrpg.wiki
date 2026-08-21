@@ -4,6 +4,16 @@
 
 <br />
 
+## Táp szitu
+
+- Nagy pajzs mint elsődleges fegyver
+- Belharci helyzet
+- Belharcos - 2.fok (fortély)
+
+Belharc max kis pajzzsal lehet?
+
+<br />
+
 ---
 ## Fortélyok képzettség követelményei @🟣Freevo
 
@@ -87,23 +97,51 @@ Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
 
 Legyen több?
 
-- Harci akrobatika (3)
-    - Átsiklás és Kibontakozás Manőverre: `+1-3` bónuszt kapsz
-- Harci anatómia (3)
-    - Leütés hátulról Manőver esetén `+2/4/6 MP` bónusz **Ellenpróbánál**
-    - Precíz támadás Manőver esetén: `+2/4/6 MP` bónusz **Ellenpróbánál
-- Lefegyverzés mestere (2)
-    - Lefegyverzés / Fegyvertörés Manőver esetén `+2/4 MP` bónusz **Ellenpróbánál
+```
+Harci akrobatika
+    Átsiklás manőver
+      1.fok: +1
+      2.fok: +2
+      3.fok: +3    
+    Kibontakozás manőver
+      1.fok: +1
+      2.fok: +2
+      3.fok: +3
 
-__
-- Léglovas harc (3)
-    - Léglovas Manővereket végezhetsz.
-- Lovas harc (3)
-    - Lovas Manővereket végezhetsz.
-- Mesterfegyver
-    - Bizonyos manőverek végbevitelének követelménye lehet ennek a fortélynak valamely foka
-- Pajzshasználat
-    - Tanulhatsz pajzsos manőver ismereteket
+Harci anatómia
+    Leütés_hátulról manőver
+      1.fok: +2
+      2.fok: +4
+      3.fok: +6
+    Precíz_támadás manőver
+      1.fok: +2
+      2.fok: +4
+      3.fok: +6
+    Visszafogott taktika
+      1.fok: TÉ büntetést enyhít: 3
+      2.fok: TÉ büntetést enyhít: 6
+      3.fok: TÉ büntetést enyhít: 9
+    
+Lefegyverzés mestere (2)
+    Lefegyverzés / Fegyvertörés manőver
+      1.fok: +2
+      1.fok: +4 
+```
+
+```
+Léglovas harc (3)
+  - Léglovas Manővereket végezhetsz.
+
+Lovas harc (3)
+  - Lovas Manővereket végezhetsz.
+
+Mesterfegyver
+  - Bizonyos manőverek végbevitelének követelménye
+    lehet ennek a fortélynak valamely foka
+
+Pajzshasználat
+  - Tanulhatsz pajzsos manőver ismereteket
+```
 
 <br />
 

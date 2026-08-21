@@ -2,6 +2,14 @@
 
 <br />
 
+## [webapp data layer egyszerüsítések](ADR.webapp.datalayer.egyszerusitesek.md)
+
+Átnézni. Óvatosan, mert sok helyen elvészhet a mechanika alkalmazási lánc!
+
+<br />
+
+---
+
 ## engine_spec.md egyesített md fájlba
 
 A full egyesített 1 file md végére be lehetne illeszteni az engine_spec fajlt?
