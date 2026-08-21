@@ -4,83 +4,20 @@
 
 <br />
 
-## Táp szitu
+## Táp szitu edge case
 
-- Nagy pajzs mint elsődleges fegyver
-- Belharci helyzet
+- Nagy pajzs mint elsődleges fegyver (k. nagy VÉ)
+- Belharci helyzet (csak 0 pengés fegyverek számítanak)
 - Belharcos - 2.fok (fortély)
 
-Belharc max kis pajzzsal lehet?
+Megoldás esetleg: Belharc max kis pajzzsal lehet...?
 
 <br />
 
 ---
-## Fortélyok képzettség követelményei @🟣Freevo
+## [Fortélyok képzettség követelményei ](ADR.fortelyok.es.kepzettsegek.kovetelmenyei.md)
 
-Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
-
-🔵Agóra után (Márk, Bálint):
-- Harci fortélyoknak alapoból CSAK Harcmodor követelmény-szintjei legyenek.
-- Fegyveres harcmodorok közül ha **bármelyik** eléri a követelmény szintjét, akkor felvehető és használható általánosan.
-
-🟡Márk: Legyenek Mesterfegyver-kapcsolódó fortélyok - a harci fortély alkategóriájaként. Ezeknek fegyver specifikusak Mf követelménye legyen
-
-
-🟢Bálint: mi lenne ha minden harci fortélynak fixen 2 képzettség követelménye lenne
-- Harcmodor
-- valami más ami passzol hozzá
-
-### 🔆 Harci fortélyok, amelyeknek Harcmodoron kívül más képzettség követelménye is van
-
-| Fortély                                | Egyéb képzettség követelmény                                      |
-| -------------------------------------- | ----------------------------------------------------------------- |
-| Alakzat: támadó                        | Alakzatharc                                                       |
-| Alakzat: védekező                      | Alakzatharc                                                       |
-| Elpusztíthatatlan (1. fok)             | Fájdalomtűrés `7.szint`                                           |
-| Elpusztíthatatlan (2. fok)             | Fájdalomtűrés `10.szint`                                          |
-| Léglovas harc (1-3. fok)               | Léglovaglás `3/6/9.szint`                                         |
-| Lovas harc (1-3. fok)                  | Lovaglás `6/9/12.szint`                                           |
-| Harci akrobatika (1. fok)              | Akrobatika `6.szint`                                              |
-| Harci akrobatika (2. fok)              | Akrobatika `9.szint`                                              |
-| Harci akrobatika (3. fok)              | Akrobatika `12.szint`                                             |
-| Vezető: Alakzatparancsnok (1-2. fok)   | Hadászat, Alakzatharc `6/9.szint`, Befolyásolás `3.szint`         |
-| Vezető: Fejvadász strategis (1-2. fok) | Lopakodás/rejtőzés `6/9.szint`   + Fejvadász Tradíció⭕            |
-| Vezető: Léglovaskapitány (1-2. fok)    | Hadászat, Befolyásolás `3.szint`                                  |
-| Vezető: Lovaskapitány (1-2. fok)       | Hadászat, Befolyásolás `3.szint`                                  |
-| Vezető: Testőrparancsnok (1-2. fok)    | Észlelés `6.szint`, Alakzatharc `9.szint`, Befolyásolás `3.szint` |
-
-🔵Agóra után (M,F,B): a fentiek maradjanak
-
-### 🔆Fortélyok, amelyeknek fortély követelménye van
-
-#### Harci fortélyok
-
-| Fortély                      | Követelmény fortély |                                                               |
-| ---------------------------- | ------------------- | ------------------------------------------------------------- |
-| Harci anatómia (2-3. fok)    | Élettan `1.fok`     | 🟢OK.                                                         |
-| Harci kocsihajtás (1-2. fok) | Kocsihajtás `1.fok` | 🟢Muszáj így, mert a Harci-t nem lehet szekunder KP-ból venni |
-
-### Általános fortélyok
-
-⭕Ellenőrizni, hogy nem változtak-e meg már a lentiek!
-
-| Fortély                    | Követelmény fortély                           |
-| -------------------------- | --------------------------------------------- |
-| Hamisítás                  | Kultúrkör, Festészet, Kalligráfia, Szobrászat |
-| Hangutánzás                | Nyelvismeret (Alap/Udvari), Kultúrkör         |
-| Szájról olvasás            | Nyelvismeret (Udvari)                         |
-| Villamgyors keresés/rejtés | Keresés/rejtés `1.fok`                        |
-| Gyöngyhalász (1. fok)      | Úszás `1.fok`                                 |
-
-### Szabad fortélyok
-
-| Fortély                  | Követelmény fortély              |
-| ------------------------ | -------------------------------- |
-| Különleges faj boncolása | Harci anatómia, Élettan          |
-| Irodalom                 | Kultúrkör, Nyelvismeret (Udvari) |
-| Tánc: belső stílus       | Kultúrkör                        |
-
-<br />
+Lásd ott.
 
 ---
 ## Általános fortély lista, amik tápolnak
@@ -93,10 +30,14 @@ Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
 - Harci helyzet fejlesztő fortélyok
 - Manőver fejlesztő fortélyok
 
+<br />
+
 ---
 ## Manővereket módosító fortélyok
 
-Legyen több?
+Legyen több? A lentiek nincsenek "túltöltve"? Vágjuk szét a bónuszokat több fortélyra?
+
+Eseteg ezek a Márk-féle "Mesterfegyver-kapcsolódó fortélyok" legyenek? 
 
 ```
 Harci akrobatika
@@ -143,36 +84,6 @@ Mesterfegyver
 Pajzshasználat
   - Tanulhatsz pajzsos manőver ismereteket
 ```
-
-<br />
-
----
-## Bónusz // Előny-Hátrány mechanika képzettségpróbáknál
-
-- Szituációs módosítók maradnak, ahogy vannak: statikus módosítók a KM kezében.
-- "Fortélyok statikus bónuszai":
-  - a harciak már beépülnek a harcértékekbe statikus módosítóként - ez jó.
-  - nem-harci statikus bónuszok a dobó fél oldalán: ha vannak, ezekből legyen Előny+1,2
-
-#### Nem-harci fortélyok statikus képzettségpróba bónusszal (dobó fél oldalán)
-
-| Fortély                                                                                                                          | Bónusz | Képzettség                       |
-| -------------------------------------------------------------------------------------------------------------------------------- | ------ | -------------------------------- |
-| [Élettan](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/elettan.md)                                | +2     | Méregkeverés                     |
-| [Kézműves: Fegyverkovács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kezmuves_fegyverkovacs.md) | +2     | Kézművesség (fegyver kovácsolás) |
-| [Kézműves: Páncélkovács](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/kezmuves_pancelkovacs.md)   | +2     | Kézművesség (páncél kovácsolás)  |
-| [Mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md) (1. fok)                   | +2     | Zárnyitás                        |
-| [Mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/mechanika.md) (2. fok)                   | +4     | Zárnyitás                        |
-| [Éber alvó](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/eber_alvo.md)                            | +2     | Észlelés (alvás közben)          |
-| [Fakír](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/fakir.md) (1. fok)                           | +2     | Fájdalomtűrés próba              |
-| [Fakír](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/fakir.md) (2. fok)                           | +4     | Fájdalomtűrés próba              |
-
-| Fortély                                                                                                               |     | Tulajdonság         |
-| --------------------------------------------------------------------------------------------------------------------- | --- | ------------------- |
-| [Csomózás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (1. fok)          | +2  | Ügyesség ellenpróba |
-| [Csomózás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (2. fok)          | +4  | Ügyesség ellenpróba |
-| [Kötelékből szabadulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (1.) | +2  | Ügyesség ellenpróba |
-| [Kötelékből szabadulás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.altalanos/csomozas.md) (2.) | +4  | Ügyesség ellenpróba |
 
 <br />
 

@@ -22,15 +22,6 @@ Ne Nehézséget módosítsanak, hanem bónuszt, MERT ellenpróbás!
 <br />
 
 ---
-## Harci helyzetek és taktikák
-
-Végigmenni rajtuk, hogy melyik milyen másikkal kombinálható, kizáró kapcsolatok.
-- harci helyzettel
-- harci taktikával
-
-<br />
-
----
 ## Üldözés modell (szituáció)
 
 - Gyorsaság ellenpróba (Sprint fortély extrát ad)
