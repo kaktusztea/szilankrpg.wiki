@@ -1,71 +1,5 @@
 # Következő lépések a fejlesztésben
 
-<br />
-
----
-## Fortély Alapeset to Harci helyzet
-
-- Hol vannak még Alapesetek?
-- Használjuk az Előny-Hátrány rendszert, ahol lehet!!!
-
-Harci szekér - ez nem harci helyzet... vagy mégis?
-
-### I. Spec. "távharci helyzetek" -- apró részei a távharcnak
-Távharc fülön jelenhetne meg a hatás, Aktív fülön nem kell
-
-#### Fortély: Mozgó cél mestere fegyverrel
-
-- Átnevez: Szorzó mozgás fegyverrel
-- Kiszámíthatatlan célpont: 4x Szorzó. Harcoló célpont: 5x Szorzó.
-
-#### Fortély: Mozgó cél mestere mágiához
-
-- ⭕Átnevez: Szorzó mozgás mágiával
-- Kiszámíthatatlan Szorzó: 4x. Harcoló Szorzó: 5x.
-
-#### Fortély: Lövés futás közben
-
-- ⭕Átnevez: Távszorzó futás fejlesztése
-- Lassú futás közben +2x Szorzó büntetés a célpont VÉ kiszámításánál.
-
-### II. Státuszok
-
-#### Státusz: Érzékvesztés - Látás (x)
-
-Fortély: "Infralátás"
-
-#### Státusz: Víz alatt
-
-Ez nem biztos, hogy kéne!!
-
-Fortély: Gyöngyhalász   (átnevez: "Víz alatt fejlesztése")
-
-#### Fortély: Úszás
-
-Ez nem biztos, hogy kéne!! Nem kell neki Státusz
-
-#### 🟡Függőség
-
-  - minden Alapeset megszűnjön és Státusz / Harci helyzet legyen?
-  - amint ez eldőlt...
-
-  alkalmazni a lentieket:
-
-  - BUG: Márk karakterénél nem jelennek meg a Fortély bónuszok Aktív fülön
-  - "Mozgó cél mestere mágiához": ne legyen Alapeset, hogy ne jelenjen meg ott
-__
-- "emlékeztető" mező majd eltávolítható a fortélyok yaml entry-kből, ha megszűnik a Hatás pool
-- Harci anatómia: csökkenti a Visszafogott Taktika TÉ büntetését -- ez még nem aktív, csak narratív.
-  Először megvizsgálni, hogy
-  - van-e hatás-mechanizmus implemetálva a taktikákra
-  - ha igen, akkor melyik taktikákra -- CSAK a Visszafogott Taktikára?
-- Harci helyzetek picker: lila keret a "fejleszett" fortélyoknak
-
-
-<br /><br />
-
----
----
 ## Szituációk
 
 Az alábbi helyzetekben a bónuszokat írjuk össze előbb és AZOKRA illesszük a harci helyzeteket
@@ -106,6 +40,72 @@ Láthatatlan - teljesen    vs    alap
 ### IV. Láthatatlan harcoló   vs.  Sötét
 
 Spec eset, bónuszok megszűnnek.
+
+<br /><br />
+
+---
+## Fortély Alapeset to Harci helyzet
+
+- Hol vannak még Alapesetek?
+- Használjuk az Előny-Hátrány rendszert, ahol lehet!!!
+
+Harci szekér - ez nem harci helyzet... vagy mégis?
+
+<br />
+
+### I. Spec. "távharci helyzetek" -- apró részei a távharcnak
+Távharc fülön jelenhetne meg a hatás, Aktív fülön nem kell
+
+#### Fortély: Mozgó cél mestere fegyverrel
+
+- Átnevez: Szorzó mozgás fegyverrel
+- Kiszámíthatatlan célpont: 4x Szorzó. Harcoló célpont: 5x Szorzó.
+
+#### Fortély: Mozgó cél mestere mágiához
+
+- ⭕Átnevez: Szorzó mozgás mágiával
+- Kiszámíthatatlan Szorzó: 4x. Harcoló Szorzó: 5x.
+
+#### Fortély: Lövés futás közben
+
+- ⭕Átnevez: Távszorzó futás fejlesztése
+- Lassú futás közben +2x Szorzó büntetés a célpont VÉ kiszámításánál.
+
+<br />
+
+### II. Státuszok
+
+#### Státusz: Érzékvesztés - Látás (x)
+
+Fortély: "Infralátás"
+
+#### Státusz: Víz alatt
+
+Ez nem biztos, hogy kéne!!
+
+Fortély: Gyöngyhalász   (átnevez: "Víz alatt fejlesztése")
+
+#### Fortély: Úszás
+
+Ez nem biztos, hogy kéne!! Nem kell neki Státusz
+
+#### 🟡Függőség
+
+  - minden Alapeset megszűnjön és Státusz / Harci helyzet legyen?
+  - amint ez eldőlt...
+
+  alkalmazni a lentieket:
+
+  - BUG: Márk karakterénél nem jelennek meg a Fortély bónuszok Aktív fülön
+  - "Mozgó cél mestere mágiához": ne legyen Alapeset, hogy ne jelenjen meg ott
+__
+- "emlékeztető" mező majd eltávolítható a fortélyok yaml entry-kből, ha megszűnik a Hatás pool
+- Harci anatómia: csökkenti a Visszafogott Taktika TÉ büntetését -- ez még nem aktív, csak narratív.
+  Először megvizsgálni, hogy
+  - van-e hatás-mechanizmus implemetálva a taktikákra
+  - ha igen, akkor melyik taktikákra -- CSAK a Visszafogott Taktikára?
+- Harci helyzetek picker: lila keret a "fejleszett" fortélyoknak
+
 
 <br /><br />
 
