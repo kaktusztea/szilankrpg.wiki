@@ -3,18 +3,6 @@
 <br />
 
 ---
-## Fegyverrántás váratlanul - harci helyzet
-
-- kiszerkeszteni Szituációba, amit lehet
-- a harci helyzet maradjon szikár
-
-Ez egy komplex szituáció, aminek nincs egyértelmű, statikus „Előny+1 TÉ" hatása.
-
-A 4. eset (meglepetésből) Előny+1 KÉ-t ad, és nyert kezdeményezésnél Meglepetés bónuszait kapod - de ez nem a helyzet saját TÉ hatása.
-
-<br />
-
----
 ## Lopakodás/rejtőzés módosítók
 
 Ne Nehézséget módosítsanak, hanem bónuszt, MERT ellenpróbás!
