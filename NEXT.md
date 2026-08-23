@@ -2,6 +2,32 @@
 
 <br />
 
+## "Helyzetfüggő módosítók" fogalom bevezetése a képzettségeknél
+
+Ezek a képzettségek statikus módosítói, amik szituáció/helyzet függőek.
+
+- csak 2 képzettségnél van "Dobás módosító körülmények", de ott Előny/Hátrány hatása van
+  - Etikett
+  - Fájdalomtűrés
+- Célszám módosító körülmények
+  - Szinte mindenhol ez van ÉS a data layer-ben ezek az értékek lettek "tükrözve", mint "Helyzetfüggő módosítók"
+  - végigvezetni a szabályrendszeren minden képzettségnél
+    - tükrözést
+    - átnevezni "Helyzetfüggő módosítók"-ra a bekezdések nevét
+
+<br />
+
+---
+## Helyzetfüggő módosítók hiányoznak ezeknél
+
+- Aurahangolás
+- Orvoslás
+- Idézés
+- Ősi nyelv ismerete
+
+<br />
+
+---
 ## Fortély Alapeset to Harci helyzet
 
 - Hol vannak még Alapesetek?

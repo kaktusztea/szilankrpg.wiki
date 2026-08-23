@@ -6,7 +6,7 @@
 
 ## Táp szitu edge case
 
-- Nagy pajzs mint elsődleges fegyver (k. nagy VÉ)
+- Nagy pajzs mint elsődleges fegyver (k.va nagy VÉ)
 - Belharci helyzet (csak 0 pengés fegyverek számítanak)
 - Belharcos - 2.fok (fortély)
 
@@ -37,7 +37,7 @@ Lásd ott.
 
 Legyen több? A lentiek nincsenek "túltöltve"? Vágjuk szét a bónuszokat több fortélyra?
 
-Eseteg ezek a Márk-féle "Mesterfegyver-kapcsolódó fortélyok" legyenek? 
+Eseteg ezek a Márk-féle "Mesterfegyver-kapcsolódó fortélyok" legyenek?
 
 ```
 Harci akrobatika
@@ -135,6 +135,13 @@ Kidolgozni
   - primer fortély legyen?
   - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
 - Legyen **Fajgenerátor**!
+
+<br />
+
+---
+## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
+
+Bónuszait hangolni.
 
 <br />
 
