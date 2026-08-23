@@ -143,6 +143,8 @@ Kidolgozni
 
 Bónuszait hangolni.
 
+Új: "Harci taktikák, manőverek tiltottak"  -- ez OK?
+
 <br />
 
 ---
