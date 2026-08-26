@@ -7,7 +7,6 @@
 
 - Aurahangolás
 - Orvoslás
-- Idézés
 - Ősi nyelv ismerete
 
 <br />
