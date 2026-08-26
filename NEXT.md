@@ -3,15 +3,6 @@
 <br />
 
 ---
-## Helyzetfüggő módosítók hiányoznak ezeknél
-
-- Aurahangolás
-- Orvoslás
-- Ősi nyelv ismerete
-
-<br />
-
----
 ## Fortély Alapeset to Harci helyzet
 
 - Hol vannak még Alapesetek?

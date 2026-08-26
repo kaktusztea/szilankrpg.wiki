@@ -4,6 +4,15 @@ Feldolgozandó mágia témájú anyagok.
 
 <br />
 
+---
+## Helyzetfüggő módosítók hiányoznak ezeknél
+
+- Aurahangolás
+- Ősi nyelv ismerete
+
+<br />
+
+---
 ## [RAW.magia](RAW.magia) feldolgozása
 
 Kipakolni alóla mindent saját oldalakra.
