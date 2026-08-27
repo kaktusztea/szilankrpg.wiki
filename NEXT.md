@@ -3,6 +3,13 @@
 <br />
 
 ---
+##  Mászás képzettség Módosító körülményei
+
+Átnézni, mert vannak még spéci egyedi esetei is.
+
+<br />
+
+---
 ## Fortély Alapeset to Harci helyzet
 
 - Hol vannak még Alapesetek?
