@@ -12,7 +12,7 @@ Vállalás módosítón keresztül lehessen bevetni az Erőt?
 - Erő-nyi Vállalás pont-rontás semlegesítődik. A jeleneten belül el is fogy.
 Pl: rontott mászás, mentés próba jön (új dobás)
 - Erő: `+2`
-- ‘-3’ a rontás miatt
+- `-3` a rontás miatt
 - Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` esetén van végzetes hiba.
 - Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
 
