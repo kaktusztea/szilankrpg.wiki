@@ -3,9 +3,9 @@
 <br />
 
 ---
-##  Mászás képzettség Módosító körülményei
+##  Mászás képzettség
 
-Átnézni, mert vannak még spéci egyedi esetei is.
+Erő bevetése mechanika most kivétel szabály.
 
 <br />
 
