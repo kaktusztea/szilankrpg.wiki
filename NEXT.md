@@ -3,7 +3,7 @@
 <br />
 
 ---
-##  Mászás képzettség
+## Mászás képzettség
 
 Erő bevetése mechanika most kivétel szabály.
 
