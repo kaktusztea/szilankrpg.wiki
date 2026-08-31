@@ -3,18 +3,95 @@
 <br />
 
 ---
-## Mászás képzettség
+## Harci akrobatika fortély
+
+- Átsiklas manőver táp - nem kell
+- Kibontakozás manőver - nem kell
+
+<br />
+
+---
+## Új: Nyúlcipő fortély (2)
+
+- Átsiklas manőver: +2/4
+- Kibontakozás manőver: +2/4
+
+<br />
+
+---
+## Harci anatómia fortély
+
+- ne 3, csak 2 bónuszt adjon
+- Leütés hátulról: az Orgyilkos fortély alá mehetne
+
+<br />
+
+---
+## Alapesetek: 4 szekcióra bontani őket
+
+- Harci: Harc fülre
+- Távharci: Távharci fülre
+- Mágia: Misztikus fül
+- Nem harci: Aktív fül
+
+Jelölések
+- Ami legalább 1.fokú, annak lila keret
+- Ami auto számítva van, annak zöld keret
+
+<br />
+
+---
+## Szerepjátékos módosító
+
+
+```
+-3, +3, +6
+```
+
+A `-6` kiesik, mert alázó a játékosnak, hogy béna volt, meg ha nem akarja kijátszani, akkor ne okozzon auto balszerencsét.
+
+Webappon is átvezetni.
+
+<br />
+
+----
+## Képzettségpróba mentődobás
+
+Olyan rontás után,
+
+Vállalásba beforgatható X Tulajdonság
+
+### Mászás képzettség
 
 Erő bevetése mechanika most kivétel szabály.
 
-
 Vállalás módosítón keresztül lehessen bevetni az Erőt?
-- Erő-nyi Vállalás pont-rontás semlegesítődik. A jeleneten belül el is fogy.
+- Erő-nyi Vállalás pont-rontás semlegesítődik.
+- A jeleneten belül el is fogy.
+
 Pl: rontott mászás, mentés próba jön (új dobás)
 - Erő: `+2`
 - `-3` a rontás miatt
 - Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` esetén van végzetes hiba.
 - Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
+
+<br />
+
+---
+## Manőverek letiltása
+
+- ha hiányzik követelmény. Például Lovas manőverek VAGY
+- mindig meg lehet probalni, de fortellyal
+  - nincs levonas vagy
+  - van bonusz
+
+<br />
+
+---
+## Manőver tápoló fortélyok
+
+- 2 db manővert tápoljon mind
+- 1.fok: +2, 2.fok: +4
 
 <br />
 

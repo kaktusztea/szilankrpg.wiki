@@ -4,6 +4,14 @@
 
 <br />
 
+----
+## Papi tradició
+
+Átnevezzük Szakrális tradícióra?
+
+<br />
+
+---
 ## Mágikus felszerelések - erősség szerint
 
 - `1.` felruházás (vulgármágikus)
