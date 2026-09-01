@@ -3,10 +3,36 @@
 <br />
 
 ---
-## Harci anatómia fortély
+## Manőverfókusz: foo → Manőver tápoló fortélyok
 
-- ne 3, csak 2 bónuszt adjon
-- Leütés hátulról: az Orgyilkos fortély alá mehetne
+- 1 vagy 2 db manővert tápoljon
+- 1.fokú: +2 Ellenpróbára
+
+<br />
+
+| Fortély       | Manőver(ek)                                 | darab manőver | Nehézség | Hatás  | Miért                 |
+| ------------- | ------------------------------------------- | ------------- | -------- | ------ | --------------------- |
+| Nyúlcipő      | Átsiklás + Kibontakozás                     | 2             | 6 / 5    | C      | menekülés, nem döntő  |
+| ???           | Felállás földről + Áttörés                  | 2             | 6 / 5    | C      | mozgás-utility        |
+| Belharcmozgás | Belharcba kerülés + Belharcból kibontakozás | 2             | 9 / 5    | B      | magas belépő fékez    |
+| Helyezkedés   | Mögékerülés + Terelés                       | 2             | 4-8 / 8  | B      | pozíció, sebzésmentes |
+| Fegyvertörés  | Fegyvertörés                                | 1             | 12       | A (S?) | magas hatás, magas N  |
+| Gáncs         | "Lábsöprés / Felöklelés"                    | 1             | 8        | A      | erős földre-vivő      |
+| Pajzsrongálás | Pajzsrongálás                               | 1             | 6        | B      | tartós, niche         |
+
+---
+## Fortélyok felosztása
+
+Ezen a felosztáson gondolkozom:
+
+**Manőverfókusz: Szike (1 fok)**            (Ez az ex Harci anatómia fortély, 2. és 3. fok törölve)
+  - csak `1 fokú`. Ez nem baj, túl durva lett volna a 2. és 3. fok bónuszai
+  - Manőver bónusz: Leütés hátulról: +2   (marad itt)
+  - Manőver bónusz: Precíz támadás: +2
+  - Visszafogott Taktika: bünti enyhítés   -- ez lóg ki szabály szerint, mert NEM Manőver, VISZONT logikailag ide tartozik mégis. Ez a vacillállásom központja most.
+  - a `3.fok` bónuszai NE vesszenek el!
+    - Ismer olyan kényes pontokat, amelyekkel béníthat, görcsöt vagy kábulatot okozhat, és az ilyen technikával okozott ugyanilyen hatásokat szüntethet meg.
+    - Szemgolyót szedhet ki harc közben: Sikeres [Precíz támadás](../066_05_altalanos_manoverek#precíz-támadás) Manőver (**Nehézség** alacsonyabb:`10`) Puszta kézzel
 
 <br />
 
@@ -24,7 +50,7 @@ Szabályrendszeren, Webappon is átvezetni.
 <br />
 
 ----
-## Képzettségpróba mentődobás - Agórára is bevinni
+## Képzettségpróba mentődobás - Agórára is bevinni ha kész
 
 Olyan rontás után, ami végzetes lenne lehet mentődobást tenni.
 
@@ -59,13 +85,7 @@ Pl: rontott mászás, mentés próba jön (új dobás)
 
 <br />
 
----
-## Manőver tápoló fortélyok
 
-- 2 db manővert tápoljon mind
-- 1.fok: +2, 2.fok: +4
-
-<br />
 
 ---
 ## Fortély Alapeset to Harci helyzet
