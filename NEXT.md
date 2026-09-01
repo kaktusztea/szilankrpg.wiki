@@ -3,22 +3,6 @@
 <br />
 
 ---
-## Harci akrobatika fortély
-
-- Átsiklas manőver táp - nem kell
-- Kibontakozás manőver - nem kell
-
-<br />
-
----
-## Új: Nyúlcipő fortély (2)
-
-- Átsiklas manőver: +2/4
-- Kibontakozás manőver: +2/4
-
-<br />
-
----
 ## Harci anatómia fortély
 
 - ne 3, csak 2 bónuszt adjon
@@ -27,22 +11,7 @@
 <br />
 
 ---
-## Alapesetek: 4 szekcióra bontani őket
-
-- Harci: Harc fülre
-- Távharci: Távharci fülre
-- Mágia: Misztikus fül
-- Nem harci: Aktív fül
-
-Jelölések
-- Ami legalább 1.fokú, annak lila keret
-- Ami auto számítva van, annak zöld keret
-
-<br />
-
----
 ## Szerepjátékos módosító
-
 
 ```
 -3, +3, +6
@@ -50,20 +19,23 @@ Jelölések
 
 A `-6` kiesik, mert alázó a játékosnak, hogy béna volt, meg ha nem akarja kijátszani, akkor ne okozzon auto balszerencsét.
 
-Webappon is átvezetni.
+Szabályrendszeren, Webappon is átvezetni.
 
 <br />
 
 ----
-## Képzettségpróba mentődobás
+## Képzettségpróba mentődobás - Agórára is bevinni
 
-Olyan rontás után,
+Olyan rontás után, ami végzetes lenne lehet mentődobást tenni.
 
-Vállalásba beforgatható X Tulajdonság
+Kitalálni a mechanikát.
+- Most: `-3` büntivel újradobás
+- Vállalás (1,2,3) értékébe beforgatható X Tulajdonság. Lásd lenn a Mászás példával. De ezt tegyük általánossá.
+- KM mondja meg, hogy melyik tulajdonság. Az alapos pihenésig lecsökken
 
 ### Mászás képzettség
 
-Erő bevetése mechanika most kivétel szabály.
+Erő bevetése mechanika most kivétel szabály. Ezt tegyük mentődobássá.
 
 Vállalás módosítón keresztül lehessen bevetni az Erőt?
 - Erő-nyi Vállalás pont-rontás semlegesítődik.
