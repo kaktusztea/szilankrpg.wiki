@@ -29,10 +29,15 @@ Ezen a felosztáson gondolkozom:
   - csak `1 fokú`. Ez nem baj, túl durva lett volna a 2. és 3. fok bónuszai
   - Manőver bónusz: Leütés hátulról: +2   (marad itt)
   - Manőver bónusz: Precíz támadás: +2
-  - Visszafogott Taktika: bünti enyhítés   -- ez lóg ki szabály szerint, mert NEM Manőver, VISZONT logikailag ide tartozik mégis. Ez a vacillállásom központja most.
-  - a `3.fok` bónuszai NE vesszenek el!
+
+
+  - a `3.fok` bónuszai NE vesszenek el!  -- ezeket betehetjük a "Precíz támadás" alá módosítóként
     - Ismer olyan kényes pontokat, amelyekkel béníthat, görcsöt vagy kábulatot okozhat, és az ilyen technikával okozott ugyanilyen hatásokat szüntethet meg.
     - Szemgolyót szedhet ki harc közben: Sikeres [Precíz támadás](../066_05_altalanos_manoverek#precíz-támadás) Manőver (**Nehézség** alacsonyabb:`10`) Puszta kézzel
+
+Foglyulejtő fortély (1)
+  - Visszafogott Taktika: minden levonást nulláz
+  - Átnézni pontosab a taktikát
 
 <br />
 
