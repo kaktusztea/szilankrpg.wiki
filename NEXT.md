@@ -5,8 +5,8 @@
 ---
 ## Manőverfókusz: foo → Manőver tápoló fortélyok
 
-- 1 vagy 2 db manővert tápoljon
-- 1.fokú: +2 Ellenpróbára
+- `1` vagy `2 db` manővert tápoljon (manőver erejétől függ)
+- `1.fokú`: `+2` Ellenpróbára
 
 <br />
 
@@ -33,7 +33,7 @@ Ezen a felosztáson gondolkozom:
 
   - a `3.fok` bónuszai NE vesszenek el!  -- ezeket betehetjük a "Precíz támadás" alá módosítóként
     - Ismer olyan kényes pontokat, amelyekkel béníthat, görcsöt vagy kábulatot okozhat, és az ilyen technikával okozott ugyanilyen hatásokat szüntethet meg.
-    - Szemgolyót szedhet ki harc közben: Sikeres [Precíz támadás](../066_05_altalanos_manoverek#precíz-támadás) Manőver (**Nehézség** alacsonyabb:`10`) Puszta kézzel
+    - Szemgolyót szedhet ki harc közben: Sikeres Precíz támadás Manőver (**Nehézség** alacsonyabb:`10`) Puszta kézzel
 
 Foglyulejtő fortély (1)
   - Visszafogott Taktika: minden levonást nulláz
