@@ -30,6 +30,7 @@ Ezen a felosztáson gondolkozom:
   - Manőver bónusz: Leütés hátulról: +2   (marad itt)
   - Manőver bónusz: Precíz támadás: +2
 
+  - Kínokozás fortély hatását is átírni!!!
 
   - a `3.fok` bónuszai NE vesszenek el!  -- ezeket betehetjük a "Precíz támadás" alá módosítóként
     - Ismer olyan kényes pontokat, amelyekkel béníthat, görcsöt vagy kábulatot okozhat, és az ilyen technikával okozott ugyanilyen hatásokat szüntethet meg.
