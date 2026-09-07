@@ -2,6 +2,21 @@
 
 <br />
 
+## Viszafogott taktika (egyszerűsítés)
+
+```
+TÉ:-5   →  Hátrány-2 Sebzés dobásra
+TÉ:-10  →  nincs kockadobás, csak a fegyver alap sebzése
+```
+
+Kapcsolódó, új fortély: **Tasli**??
+
+```
+TÉ levonás nélkül minimum sebzés
+```
+
+<br />
+
 ---
 ## Manőverfókusz: foo → Manőver tápoló fortélyok
 
@@ -19,6 +34,8 @@
 | Fegyvertörés  | Fegyvertörés                                | 1             | 12       | A (S?) | magas hatás, magas N  |
 | Gáncs         | "Lábsöprés / Felöklelés"                    | 1             | 8        | A      | erős földre-vivő      |
 | Pajzsrongálás | Pajzsrongálás                               | 1             | 6        | B      | tartós, niche         |
+
+<br />
 
 ---
 ## Fortélyok felosztása
@@ -38,7 +55,7 @@ Ezen a felosztáson gondolkozom:
 
 Foglyulejtő fortély (1)
   - Visszafogott Taktika: minden levonást nulláz
-  - Átnézni pontosab a taktikát
+  - Átnézni pontosabban a taktikát
 
 <br />
 
@@ -52,6 +69,39 @@ Foglyulejtő fortély (1)
 A `-6` kiesik, mert alázó a játékosnak, hogy béna volt, meg ha nem akarja kijátszani, akkor ne okozzon auto balszerencsét.
 
 Szabályrendszeren, Webappon is átvezetni.
+
+<br />
+
+---
+## Csonkolás manőver
+
+Igazából a **Precíz támadás** manőver egy speciális esete? Érdemes lenne összevonni őket?
+
+<br />
+
+---
+## [Fegyvergenerátor](STUDY.fegyvergenerator)
+
+A három oldalt egyesíteni.
+
+- [STUDY.fegyvergenerator.2](STUDY.fegyvergenerator.2)
+- [STUDY.fegyvergenerator_aktor_sp](STUDY.fegyvergenerator_aktor_sp)
+
+<br />
+
+---
+## Milyen "csapda-fortélyok" vannak még?
+
+Amiket senki nem akarna felvenni.
+
+<br />
+
+---
+## Kombó-folyamatok feltérképezése
+
+- Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
+- A manőver-tuningoló fortélyok chat-ből lehet továbbmenni
+- Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
 
 <br />
 
@@ -90,8 +140,6 @@ Pl: rontott mászás, mentés próba jön (új dobás)
   - van bonusz
 
 <br />
-
-
 
 ---
 ## Fortély Alapeset to Harci helyzet
@@ -153,15 +201,6 @@ __
   - van-e hatás-mechanizmus implemetálva a taktikákra
   - ha igen, akkor melyik taktikákra -- CSAK a Visszafogott Taktikára?
 - Harci helyzetek picker: lila keret a "fejleszett" fortélyoknak
-
-
-<br /><br />
-
----
-## [Fegyvergenerátor](STUDY.fegyvergenerator)
-
-- [STUDY.fegyvergenerator.2](STUDY.fegyvergenerator.2)
-- [STUDY.fegyvergenerator_aktor_sp](STUDY.fegyvergenerator_aktor_sp)
 
 <br />
 
