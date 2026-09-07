@@ -5,14 +5,14 @@
 ## Viszafogott taktika (egyszerűsítés)
 
 ```
-TÉ:-5   →  Hátrány-2 Sebzés dobásra
-TÉ:-10  →  nincs kockadobás, csak a fegyver alap sebzése
+TÉ:-10   →  Hátrány-2 Sebzés dobásra
 ```
 
 Kapcsolódó, új fortély: **Tasli**??
 
 ```
 TÉ levonás nélkül minimum sebzés
+(Dobás sincs)
 ```
 
 <br />
