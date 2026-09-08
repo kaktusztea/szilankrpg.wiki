@@ -18,7 +18,9 @@ Lábsöprés / Felöklelés  → Földrevitel ?
 TÉ:-10   →  Hátrány-2 Sebzés dobásra
 ```
 
-Kapcsolódó, új fortély: **Tasli**??
+Kapcsolódó, új fortély:
+- Tasli ??
+- Taktikafejlesztés: Visszafogott
 
 ```
 TÉ levonás nélkül minimum sebzés
