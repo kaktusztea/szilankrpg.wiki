@@ -2,16 +2,6 @@
 
 <br />
 
-## Manőver átnevezés
-
-```
-Lábsöprés / Felöklelés  → Földrevitel ?
-                        → Feldöntés   ?
-```
-
-<br />
-
----
 ## Viszafogott taktika (egyszerűsítés)
 
 ```
@@ -47,15 +37,71 @@ Bónusz: +2 Ellenpróbára
 
 <br />
 
-| Fortély       | Manőver(ek)                                 | darab manőver | Nehézség | Hatás  | Miért                 |
-| ------------- | ------------------------------------------- | ------------- | -------- | ------ | --------------------- |
-| Nyúlcipő      | Átsiklás + Kibontakozás                     | 2             | 6 / 5    | C      | menekülés, nem döntő  |
-| Visszamozgás  | Felállás földről + Áttörés                  | 2             | 6 / 5    | C      | mozgás-utility        |
-| Belharcmozgás | Belharcba kerülés + Belharcból kibontakozás | 2             | 9 / 5    | B      | magas belépő fékez    |
-| Helyezkedések | Mögékerülés + Terelés                       | 2             | 4-8 / 8  | B      | pozíció, sebzésmentes |
-| Fegyvertörés  | Fegyvertörés                                | 1             | 12       | A (S?) | magas hatás, magas N  |
-| Gáncs         | "Lábsöprés / Felöklelés" (vagy az új neve)  | 1             | 8        | A      | erős földre-vivő      |
-| Pajzsrongálás | Pajzsrongálás                               | 1             | 6        | B      | tartós, niche         |
+| Fortély        | Manőver(ek)                                 | darab manőver | Nehézség | Hatás  | Miért                 |
+| -------------- | ------------------------------------------- | ------------- | -------- | ------ | --------------------- |
+| Nyúlcipő       | Átsiklás + Kibontakozás                     | 2             | 6 / 5    | C      | menekülés, nem döntő  |
+| ??Visszamozgás | Felállás földről + Áttörés                  | 2             | 6 / 5    | C      | mozgás-utility        |
+| Belharcmozgás  | Belharcba kerülés + Belharcból kibontakozás | 2             | 9 / 5    | B      | magas belépő fékez    |
+| Helyezkedések  | Mögékerülés + Terelés                       | 2             | 4-8 / 8  | B      | pozíció, sebzésmentes |
+| Fegyvertörés   | Fegyvertörés                                | 1             | 12       | A (S?) | magas hatás, magas N  |
+| Gáncs          | "Lábsöprés / Felöklelés" (vagy az új neve)  | 1             | 8        | A      | erős földre-vivő      |
+| Pajzsrongálás  | Pajzsrongálás                               | 1             | 6        | B      | tartós, niche         |
+
+<br />
+
+
+---
+## Manővereket módosító fortélyok
+
+Márk-féle "Mesterfegyver-kapcsolódó fortélyok" legyenek?
+
+
+Ez a RÉGI állapot:
+```
+Harci akrobatika
+    Átsiklás manőver
+      1.fok: +1
+      2.fok: +2
+      3.fok: +3    
+    Kibontakozás manőver
+      1.fok: +1
+      2.fok: +2
+      3.fok: +3
+
+Harci anatómia
+    Leütés_hátulról manőver
+      1.fok: +2
+      2.fok: +4
+      3.fok: +6
+    Precíz_támadás manőver
+      1.fok: +2
+      2.fok: +4
+      3.fok: +6
+    Visszafogott taktika
+      1.fok: TÉ büntetést enyhít: 3
+      2.fok: TÉ büntetést enyhít: 6
+      3.fok: TÉ büntetést enyhít: 9
+    
+Lefegyverzés mestere (2)
+    Lefegyverzés / Fegyvertörés manőver
+      1.fok: +2
+      1.fok: +4 
+```
+
+```
+Léglovas harc (3)
+  - Léglovas Manővereket végezhetsz.
+
+Lovas harc (3)
+  - Lovas Manővereket végezhetsz.
+
+Mesterfegyver
+  - Bizonyos manőverek végbevitelének követelménye
+    lehet ennek a fortélynak valamely foka
+
+Pajzshasználat
+  - Tanulhatsz pajzsos manőver ismereteket
+```
 
 <br />
 
