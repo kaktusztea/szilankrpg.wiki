@@ -113,11 +113,6 @@ Igazából a **Precíz támadás** manőver egy speciális esete? Érdemes lenne
 ---
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
-A három oldalt egyesíteni.
-
-- [STUDY.fegyvergenerator.2](STUDY.fegyvergenerator.2)
-- [STUDY.fegyvergenerator_aktor_sp](STUDY.fegyvergenerator_aktor_sp)
-
 <br />
 
 ---
