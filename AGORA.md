@@ -4,13 +4,20 @@
 
 <br />
 
-## Táp szitu edge case
+---
+## [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
 
-- Nagy pajzs mint elsődleges fegyver (k.va nagy VÉ)
-- Belharci helyzet (csak 0 pengés fegyverek számítanak)
-- Belharcos - 2.fok (fortély)
+- primer fortély legyen?
+- Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
 
-Megoldás esetleg: Belharc max kis pajzzsal lehet...?
+<br />
+
+---
+## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
+
+Bónuszait hangolni.
+
+Új: "Harci taktikák, manőverek tiltottak, kivéve Roham taktika"  -- ez OK?
 
 <br />
 
@@ -43,7 +50,18 @@ Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél min
 <br />
 
 ---
-## [Fortélyok képzettség követelményei ](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
+## Táp edge case
+
+- Nagy pajzs mint elsődleges fegyver (k.va nagy VÉ)
+- Belharci helyzet (csak 0 pengés fegyverek számítanak)
+- Belharcos - 2.fok (fortély)
+
+Megoldás esetleg: Belharc max kis pajzzsal lehet...?
+
+<br />
+
+---
+## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
 
 Lásd ott.
 
@@ -70,47 +88,6 @@ Lásd ott.
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
 A leírásukban megadott kombinálási engedélyek/tiltások jók így?
-
-<br />
-
-
----
-## 🟡Márk: [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok)
-
-- Kidolgozni, majd integrálni a rendszerbe.
-- [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
-  - primer fortély legyen?
-  - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
-- Legyen **Fajgenerátor**!
-
-<br />
-
----
-## 🟡Márk: Legyen bestiagenerátor
-
-- Legyen ott is KP költés. Tehát karaktert alkotva készítsük el, passzoljon a rendszerbe.
-- Bestia fortélyok vagy bestia mágia képességek, amik KP-ba kerülnek
-
-<br />
-
----
-## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
-
-Bónuszait hangolni.
-
-Új: "Harci taktikák, manőverek tiltottak"  -- ez OK?
-
-<br />
-
----
-## Fárasztás taktika
-
-```
-🟡 Márk:   3 VÉ csökkentés
-🟢 Bálint: 2 VÉ csökkentés
-```
-
-Ehhez illeszteni kell az [Alakzatharc VÉ csökkentéseit](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) is!
 
 <br />
 
@@ -153,15 +130,17 @@ Cipeléséhez segédló, kíséret, esetleg szekér kell. Ezek nélkül (ha foly
 <br />
 
 ---
+##  [Méregrendszer](TODO.meregrendszer)
+
+Most `85 %` körül van, a kérdéses részeit befejezni.
+
+<br />
+
+---
 ## Képzettség review ( [Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz) )
 
 Képzettségeket közösen végigellenőrizni. Következő:
 - Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/eszleles.md)
 - Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
 
-<br />
-
 ---
-##  [Méregrendszer](TODO.meregrendszer)
-
-Most `85 %` körül van, a kérdéses részeit befejezni.

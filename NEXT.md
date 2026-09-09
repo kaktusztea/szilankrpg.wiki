@@ -2,6 +2,21 @@
 
 <br />
 
+
+---
+## Fárasztás taktika
+
+Modellezni.
+
+```
+🟡 Márk:   3 VÉ csökkentés
+🟢 Bálint: 2 VÉ csökkentés
+```
+
+Ehhez illeszteni kell az [Alakzatharc VÉ csökkentéseit](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) is!
+
+<br />
+
 ---
 ## Manőver tápoló fortélyok
 

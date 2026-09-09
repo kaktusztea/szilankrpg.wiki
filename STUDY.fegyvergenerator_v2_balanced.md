@@ -173,6 +173,20 @@ kardot lemez ellen), a **vágó-íves** a páncéltalan mészárlás királya, a
 középút (lánc ellen is használható). Merev vért ellen az **Átütés** (Aktor/anyag) segít:
 csökkenti az effektív SFÉ-t.
 
+> **Tudatos eltérés az éles rendszertől + kognitív teher.** Az éles rendszer (`069_02_SFE`,
+> `ADR.pancel.struktura.kutatas`) szándékosan **egyetlen Fizikai SFÉ**-re egyszerűsödött, és a
+> sebzéstípus-hatás ott **csak bónusz** (büntetés nélkül) — a cél a gyorsaság volt az asztalnál.
+> Ez a mátrix visszahoz büntetéseket, de a teher minimális marad, mert:
+> - A módosító a **támadó SP-oldalán** van, **nem a védő SFÉ-jén** → a védő továbbra is **egyetlen
+>   fix SFÉ**-t von le, a k10 pillanatában, a típus bejelentésére várás nélkül (az éles egyszerűsítés
+>   fő haszna megmarad).
+> - **Per támadás ~0 plusz interakció:** a támadó a bónusz-only modellben is hozzáadott egy számot;
+>   itt egy előjeleset ad hozzá. A hurok nem lassul.
+> - **Setup egyszeri:** harconként/páncélosztályonként 1 lookup fegyvermódonként (a KM úgyis bemondja
+>   a vért fajtáját). Papíron ez a **fegyver saját 5-értékű sora** a karakterlapon (nem a teljes tábla);
+>   appban **0 lookup** (a fegyverkártya kiírja páncélosztályonként az effektív SP-t).
+> - A többlet nagyrészt **döntési mélység** ("melyik fegyver/mód e vért ellen?") — ez a cél, nem súrlódás.
+
 Közös SP-képlet minden típusnál:
 ```
 SP = Fegyverhossz SP + Aktor SP + Alapanyag SP + Idea SP + Erőbónusz
@@ -748,6 +762,85 @@ de mindkét szélen kikap (tőr a páncéltalannál, buzogány a lemeznél).
   nem a legendás penge. Így egy legendás fegyver is szituáció-függő.
 - **Módon belüli trade-off:** a szúró jobb a réseknél (`+2/+3` könnyű vért), a vágó-egyenes jobb
   TÉ/VÉ-t ad (védekezés), a vágó-íves nagyobb sebzést húson — de a fém vért mindet bünteti.
+
+### Hosszútávú hatás: Sebesség és a támadásszám (szintfüggő)
+
+Éles modell (`063_04`, `ADR.tobb.tamadas.harckeret.modell`):
+```
+Harckeret = Harcmodor szint + Gyorsaság − Páncél MGT
+Támadás/kör = 1 + ⌊Harckeret / Fegyver Sebesség⌋
+  (Primer harcmodor szint plafonja = Tapasztalati szint, max 21)
+  (2+ támadásnál fix −3 TÉ minden csapásra; van "1 támadás taktika" levonás nélkül)
+```
+
+Támadások száma / kör (dedikált harcos, könnyű vért):
+```
+Sebesség:          5   6   7   8   9  10  11  12  13  14
+ALACSONY  HK=5     2   1   1   1   1   1   1   1   1   1
+KÖZEPES   HK=13    3   3   2   2   2   2   2   2   2   1
+MAGAS     HK=24    5   5   4   4   3   3   3   3   2   2
+MAGAS+lemez HK=12  3   3   2   2   2   2   2   2   1   1
+```
+
+**A támadásszám lépcsős függvény, széles sávokkal — ez tervezési korlát:**
+- **Alacsony szinten** szinte lapos: csak a Seb 5 kap 2. támadást, minden más 1. Ekkor a Sebesség
+  gyakorlatilag irreleváns a támadásszámra; nem éri meg attack-countot hajszolni (az 1→2. támadás
+  ráadásul `−3` TÉ-be kerül).
+- **Közepes szinten** a Seb 7–13 mind `2` támadás (egy Hosszú kard és egy Alabárd ugyanannyi). Csak
+  a Seb ≤6 (`3`) és a Seb 14 (`1`) lóg ki.
+- **Magas szinten** válik szét igazán (5/4/3/2), itt a gyors fegyver (Seb 5–7) messze elhúz. A 2.+
+  extra támadások tiszta nyereség, mert a `−3` TÉ már "ki van fizetve".
+- **Nehézvért (MGT)** visszahúzza a Harckeretet — a lemezes hős magas szinten úgy támad, mint egy
+  közepes szintű páncéltalan.
+
+**Következmény a balanszra:** a Sebesség **durva, szintfüggő, lépcsős** eszköz — egy `+1` általában
+egy sávon belülre esik (nulla hatás), ritkán viszont egy egész támadást levág (szikla). Ezért a
+Sebesség NEM finomhangoló: csak akkor használjuk, ha egy fegyvert szándékosan egy lassabb
+attack-sávba akarunk tenni, és ilyenkor a fenti táblával ellenőrizzük a küszöböt. A **finomhangolás
+a folytonos karokon** történjen: SP, VÉ, típus×páncél mátrix, Átütés, Erő-követelmény.
+
+> **Caveat a fenti tempó-teszthez:** a "kat / Sebesség" throughput-metrika a Sebesség-et folytonosnak
+> kezeli, ezért **túlbecsüli** a kis Sebesség-különbségek hatását. A valós játék egész támadásszámmal
+> dolgozik (lásd a fenti táblát). A tempó-teszt így a relatív rangsorra jó, de a `±1` Sebesség
+> finom-hatását felülértékeli.
+
+<br />
+
+---
+## Kapcsolódás az éles szabályrendszerhez (ADR-ek)
+
+A generátor több ponton az éles `md/` szabályokra és a döntött ADR-ekre épül. Megerősítések,
+kapcsolódások és tudatos eltérések:
+
+**Megerősített alapok (a modell konzisztens az élessel):**
+- **Tempó-teszt alapja:** `ADR.tobb.tamadas.harckeret.modell` → `Plusz támadások = Harckeret / Fegyver Sebesség`
+  (Harckeret = Harcmodor szint + Gyorsaság − 3). A balansz-teszt "effektív kat / Sebesség"
+  throughput-metrikája **pontosan ezt** tükrözi; a "magasabb Sebesség = lassabb" konvenció is innen jön.
+- **SFÉ értékek:** `069_02_SFE` — Fizikai `2/3/7/10/15/20` (posztó…lemez). A szimulátor ezekkel számol.
+- **Átütés:** `Aktuális SFÉ = SFÉ − Átütés` (`064_02_05`) — pontos egyezés.
+- **Anyaghierarchia:** az éles páncél-anyag SFÉ/MGT sorrend (Acél < Abbitacél < Mithrill < Lunír,
+  Lunír a legkönnyebb) egybevág a fegyver-oldali anyagsorrenddel (lunír = súly−2/leggyorsabb).
+
+**Kapcsolódások (más alrendszerek kezelik a részleteket):**
+- **Másodlagos sebzésmód = `Hátrány-1 Sebzésdobásra`** (`064_02_05`, státusz). A multi-Aktor
+  "elsődleges/másodlagos" címkék erre a meglévő éles mechanikára képződnek le (nem flat SP-büntetés).
+- **Lándzsa + nagy pajzs ↔ Alakzatharc** (`ADR.alakzatharc`): a falanx-erő a külön Alakzatharc
+  alrendszerből jön (képzettség-gate, pengeméret VÉ-csökkentés sávok), NEM a fegyverből. Ez erősíti
+  a balanszot: az egyéni fegyver gyenge (`SP−4`), az erő csak alakzatban, gate mögött bomlik ki.
+- **'pontos' paraméter ↔ Pontra támadás** (`ADR.sebzes.bonusz.erzekeny.pontokra`): a Harci anatómia
+  fortély ad `+2 SP/fok`-ot (csak vértmentes ponton). Ez alátámasztja, hogy a szúró NE kapjon flat
+  TÉ-t — az átfedést az ADR is kerüli.
+- **Feketeacél "Chi-harcban törhetetlen" ↔ `ADR.slan.chi.harc`** (Mara-Sequor anyaga).
+- **Felszerelés pont** (`ADR.felszereles`): keret `2 + Erő`, közepes 1 / nagy 2 pont. A tömörszárú
+  `+1 Felszerelés pont` és az övön hordható paraméterek ebbe illeszkednek.
+
+**Tudatos eltérések (az új rendszer célja szerint):**
+- **Típus×páncél mátrix (bónusz + büntetés)** — az éles `csak bónusz` + egyetlen SFÉ modellhez képest.
+  Indoklás és kognitív-teher elemzés: lásd a Sebzéstípusok → mátrix szekció keretes megjegyzését.
+- **Agóra VÉ csökkentés** (`0/1/2 + k20T`) — lefelé hangolt javaslat a döntött `ADR.ve.csokkentes`
+  alaphoz (`1/2/2/3 + k20T`) képest, hogy az apró-fegyveres "varrógépek" ne csökkentsenek túl sok VÉ-t.
+- **könnyű = −1 SP, szúró nincs flat TÉ, legendás anyagok** — mind az új balansz-logikából, nem az
+  éles fegyvertáblából (az igazodás nem cél).
 
 <br />
 

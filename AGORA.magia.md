@@ -4,6 +4,25 @@
 
 <br />
 
+---
+## 🟡Márk: [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok)
+
+- Kidolgozni, majd integrálni a rendszerbe.
+- [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
+  - primer fortély legyen?
+  - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
+- Legyen **Fajgenerátor**!
+
+<br />
+
+---
+## 🟡Márk: Legyen bestiagenerátor
+
+- Legyen ott is KP költés. Tehát karaktert alkotva készítsük el, passzoljon a rendszerbe.
+- Bestia fortélyok vagy bestia mágia képességek, amik KP-ba kerülnek
+
+<br />
+
 ----
 ## Papi tradició
 
