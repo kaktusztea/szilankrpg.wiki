@@ -127,6 +127,9 @@ Pajzshasználat
 - [v1: unified alap](STUDY.fegyvergenerator)
 - [v2: balanced](STUDY.fegyvergenerator_v2_balanced)
 
+__
+- [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
+
 <br />
 
 ---
