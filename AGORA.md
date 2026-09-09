@@ -73,12 +73,6 @@ A leírásukban megadott kombinálási engedélyek/tiltások jók így?
 
 <br />
 
----
-## [Fegyvergenerátor](STUDY.fegyvergenerator)
-
-Kidolgozni
-
-<br />
 
 ---
 ## 🟡Márk: [Fajok, lények ÉP kategóriái, tartományok](ADR.faj.kepessegek.modellezese#fajok-l%C3%A9nyek-%C3%A9p-kateg%C3%B3ri%C3%A1i-tartom%C3%A1nyok)
@@ -88,6 +82,14 @@ Kidolgozni
   - primer fortély legyen?
   - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
 - Legyen **Fajgenerátor**!
+
+<br />
+
+---
+## 🟡Márk: Legyen bestiagenerátor
+
+- Legyen ott is KP költés. Tehát karaktert alkotva készítsük el, passzoljon a rendszerbe.
+- Bestia fortélyok vagy bestia mágia képességek, amik KP-ba kerülnek
 
 <br />
 

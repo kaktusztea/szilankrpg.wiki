@@ -68,6 +68,15 @@ Pajzshasználat
 
 <br />
 
+
+---
+## [Fegyvergenerátor](STUDY.fegyvergenerator)
+
+- [v1: unified alap](STUDY.fegyvergenerator)
+- [v2: balanced](STUDY.fegyvergenerator_v2_balanced)
+
+<br />
+
 ---
 ## Fortélyok felosztása
 
