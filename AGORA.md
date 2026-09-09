@@ -29,8 +29,12 @@ Lásd ott.
 #### 2. Legyen még plusz?? Sok legyen?
 
 - Taktika fejlesztő fortélyok
+    - Taktikafókusz: Lefegyverzés
+    - Taktikafókusz: Nyúlcipő
+    - Taktikafókusz: ...
 - Harci helyzet fejlesztő fortélyok
 - Manőver fejlesztő fortélyok
+    - Manőverfókusz: foo
 
 <br />
 

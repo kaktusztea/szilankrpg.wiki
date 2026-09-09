@@ -2,59 +2,22 @@
 
 <br />
 
-## Viszafogott taktika (egyszerűsítés)
-
-```
-TÉ:-10   →  Hátrány-2 Sebzés dobásra
-```
-
-Kapcsolódó, új fortély:
-- Tasli ??
-- Taktikafejlesztés: Visszafogott
-
-```
-TÉ levonás nélkül minimum sebzés
-(Dobás sincs)
-```
-
-<br />
-
 ---
 ## Manőver tápoló fortélyok
 
-`1` vagy `2 db` manővert tápoljon (manőver erejétől függ). Fortély nevek:
-
-- Manőverfókusz: foo (1 db)
-- Dupla manőverfókusz: bar (2 db)
-
-VAGY
-
-"Manőverfókusz: Belharcba kerülés + Belharcból kibontakozás"
-
-```
-Bónusz: +2 Ellenpróbára
-```
+| Fortély         | Manőver(ek)                                 | darab manőver |
+| --------------- | ------------------------------------------- | ------------- |
+| ?? Gáncs        | "Lábsöprés / Felöklelés" (vagy az új neve)  | 1             |
+| ?? Visszamozgás | Felállás földről + Áttörés                  | 2             |
 
 <br />
-
-| Fortély        | Manőver(ek)                                 | darab manőver | Nehézség | Hatás  | Miért                 |
-| -------------- | ------------------------------------------- | ------------- | -------- | ------ | --------------------- |
-| Nyúlcipő       | Átsiklás + Kibontakozás                     | 2             | 6 / 5    | C      | menekülés, nem döntő  |
-| ??Visszamozgás | Felállás földről + Áttörés                  | 2             | 6 / 5    | C      | mozgás-utility        |
-| Belharcmozgás  | Belharcba kerülés + Belharcból kibontakozás | 2             | 9 / 5    | B      | magas belépő fékez    |
-| Helyezkedések  | Mögékerülés + Terelés                       | 2             | 4-8 / 8  | B      | pozíció, sebzésmentes |
-| Fegyvertörés   | Fegyvertörés                                | 1             | 12       | A (S?) | magas hatás, magas N  |
-| Gáncs          | "Lábsöprés / Felöklelés" (vagy az új neve)  | 1             | 8        | A      | erős földre-vivő      |
-| Pajzsrongálás  | Pajzsrongálás                               | 1             | 6        | B      | tartós, niche         |
-
-<br />
-
 
 ---
 ## Manővereket módosító fortélyok
 
 Márk-féle "Mesterfegyver-kapcsolódó fortélyok" legyenek?
 
+Manőverfókusz: Szike (1 fok)   (Ez az ex Harci anatómia fortély, 2. és 3. fok törölve)
 
 Ez a RÉGI állapot:
 ```
