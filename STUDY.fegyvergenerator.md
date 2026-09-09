@@ -171,7 +171,8 @@ SP =
 ### 💥Vágó-egyenes (él)
 
 ```    
-TÉ/VÉ:+2 (alkotáskor) ⭕hogyan?
+TÉ/VÉ:+2 (alkotáskor) → az Aktor mérete szerint elosztva (lásd Aktorok szekció:
+                        egyenes-rövid +1; egyenes-átlagos/nagy +2)
 
 SP =
  + Súly SP delta
