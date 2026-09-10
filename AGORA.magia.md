@@ -512,3 +512,12 @@ Komment jelölők: 🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálin
 🟡Márk: ((ide írd))
 
 🟣Freevo: ((ide írd))
+
+---
+## 🕓 Nem-mágikus képzettségek "Mesterbónuszok" szekciói
+
+`9`, `12`, `15.szint`: ezeken már (fél)mágikus hatások jönnek.
+
+Ha már tisztában vagyunk a mágiarendszerrel, akkor azokat is feltölthetjük.
+
+---

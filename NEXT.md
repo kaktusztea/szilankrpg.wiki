@@ -3,55 +3,6 @@
 <br />
 
 ---
-## Táp edge case
-
-Ez a kombó nagyon tápos / mindent vivő:
-- Nagy pajzs mint elsődleges fegyver (nagyon nagy VÉ)
-- Belharci helyzet (csak 0 pengés fegyverek számítanak)
-- Belharcos - 2.fok (fortély)
-
-Megoldás esetleg: Belharc max kis pajzzsal lehet...?
-
-<br />
-
----
-## Páncél SFÉ
-
-Hangolni ezeket.
-
-| Vért kategória | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
-| -------------- | :---------: | :---------: | ----------------------- |
-| Posztó / Bunda |      4      |      4      | Lánc alatti, Bőr alatti |
-| Fegyverkabát   |      6      |      8      | Lánc alatti, Bőr alatti |
-| Bőrpáncél      |      8      |     14      | Lánc alatti             |
-| Lánc / Sodrony |     10      |     10      | Fém, lánc               |
-| Pikkelyvért    |     15      |     10      | Fém, merev              |
-| Lemezpáncél    |     20      |      8      | Fém, merev              |
-
-## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
-
-SFÉ értékek beálítása.
-
-Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
-
-| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
-| --------------- | :---------: | :---------: | ----------------------- |
-| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
-
-<br />
-
----
-## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
-
-Bónuszait hangolni.
-
-Új: "Harci taktikák, manőverek tiltottak, kivéve Roham taktika"  -- ez OK?
-
-<br />
-
----
 ## Manőver tápoló fortélyok
 
 | Fortély         | Manőver(ek)                                 | darab manőver |
@@ -107,6 +58,55 @@ Mesterfegyver
 Pajzshasználat
   - Tanulhatsz pajzsos manőver ismereteket
 ```
+
+<br />
+
+---
+## Táp edge case
+
+Ez a kombó nagyon tápos / mindent vivő:
+- Nagy pajzs mint elsődleges fegyver (nagyon nagy VÉ)
+- Belharci helyzet (csak 0 pengés fegyverek számítanak)
+- Belharcos - 2.fok (fortély)
+
+Megoldás esetleg: Belharc max kis pajzzsal lehet...?
+
+<br />
+
+---
+## Páncél SFÉ
+
+Hangolni ezeket.
+
+| Vért kategória | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
+| -------------- | :---------: | :---------: | ----------------------- |
+| Posztó / Bunda |      4      |      4      | Lánc alatti, Bőr alatti |
+| Fegyverkabát   |      6      |      8      | Lánc alatti, Bőr alatti |
+| Bőrpáncél      |      8      |     14      | Lánc alatti             |
+| Lánc / Sodrony |     10      |     10      | Fém, lánc               |
+| Pikkelyvért    |     15      |     10      | Fém, merev              |
+| Lemezpáncél    |     20      |      8      | Fém, merev              |
+
+## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
+
+SFÉ értékek beálítása.
+
+Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
+
+| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
+| --------------- | :---------: | :---------: | ----------------------- |
+| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
+
+<br />
+
+---
+## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
+
+Bónuszait hangolni.
+
+Új: "Harci taktikák, manőverek tiltottak, kivéve Roham taktika"  -- ez OK?
 
 <br />
 
