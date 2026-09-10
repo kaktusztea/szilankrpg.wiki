@@ -10,21 +10,6 @@
 | ?? Gáncs        | "Lábsöprés / Felöklelés" (vagy az új neve) | 1             |
 | ?? Visszamozgás | Felállás földről + Áttörés                 | 2             |
 
-```
-Léglovas harc (3) fortély
-  - Léglovas Manővereket végezhetsz.
-
-Lovas harc (3) fortély
-  - Lovas Manővereket végezhetsz.
-
-Mesterfegyver fortély
-  - Bizonyos manőverek végbevitelének követelménye
-    lehet ennek a fortélynak valamely foka
-
-Pajzshasználat fortély
-  - Tanulhatsz pajzsos manőver ismereteket
-```
-
 <br />
 
 ---
