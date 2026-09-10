@@ -3,14 +3,7 @@
 <br />
 
 ---
-## Manőverek
-### I. Manőver tápoló fortélyok
-
-Manőverfókusz: Visszamozgás
-- Áttörés
-- Felállás földről
-
-### II. Manőverek letiltása?
+## Manőverek letiltása?
 
 - Letilt, ha
   - hiányzik követelmény
@@ -68,6 +61,13 @@ Balanszolás.
 <br />
 
 ---
+## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
+
+Átvezetni a döntéseket ott.
+
+<br />
+
+---
 ## Általános fortély lista, amik tápolnak
 
 #### 1. Hany db van/legyen?
@@ -88,13 +88,6 @@ Balanszolás.
 <br />
 
 ---
-## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
-
-Átvezetni a döntéseket ott.
-
-<br />
-
----
 ## Milyen "csapda-fortélyok" vannak még?
 
 Amiket senki nem akarna felvenni.
@@ -107,32 +100,6 @@ Amiket senki nem akarna felvenni.
 - Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
 - A manőver-tuningoló fortélyok chat-ből lehet továbbmenni
 - Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
-
-<br />
-
-----
-## Képzettségpróba mentődobás - Agórára is bevinni ha kész
-
-Olyan rontás után, ami végzetes lenne lehet mentődobást tenni.
-
-Kitalálni a mechanikát.
-- Most: `-3` büntivel újradobás
-- Vállalás (1,2,3) értékébe beforgatható X Tulajdonság. Lásd lenn a Mászás példával. De ezt tegyük általánossá.
-- KM mondja meg, hogy melyik tulajdonság. Az alapos pihenésig lecsökken
-
-### Mászás képzettség
-
-Erő bevetése mechanika most kivétel szabály. Ezt tegyük mentődobássá.
-
-Vállalás módosítón keresztül lehessen bevetni az Erőt?
-- Erő-nyi Vállalás pont-rontás semlegesítődik.
-- A jeleneten belül el is fogy.
-
-Pl: rontott mászás, mentés próba jön (új dobás)
-- Erő: `+2`
-- `-3` a rontás miatt
-- Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` esetén van végzetes hiba.
-- Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
 
 <br />
 
@@ -197,6 +164,32 @@ __
   - ha igen, akkor melyik taktikákra -- CSAK a Visszafogott Taktikára?
 - Harci helyzetek picker: lila keret a "fejleszett" fortélyoknak
 
+<br />
+
+----
+## Képzettségpróba mentődobás - Agórára is bevinni ha kész
+
+Olyan rontás után, ami végzetes lenne lehet mentődobást tenni.
+
+Kitalálni a mechanikát.
+- Most: `-3` büntivel újradobás
+- Vállalás (1,2,3) értékébe beforgatható X Tulajdonság. Lásd lenn a Mászás példával. De ezt tegyük általánossá.
+- KM mondja meg, hogy melyik tulajdonság. Az alapos pihenésig lecsökken
+
+### Mászás képzettség
+
+Erő bevetése mechanika most kivétel szabály. Ezt tegyük mentődobássá.
+
+Vállalás módosítón keresztül lehessen bevetni az Erőt?
+- Erő-nyi Vállalás pont-rontás semlegesítődik.
+- A jeleneten belül el is fogy.
+
+Pl: rontott mászás, mentés próba jön (új dobás)
+- Erő: `+2`
+- `-3` a rontás miatt
+- Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` esetén van végzetes hiba.
+- Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
+
 <br /><br />
 
 ---
@@ -205,8 +198,7 @@ __
 - [v1: unified alap](STUDY.fegyvergenerator)
 - [v2: balanced](STUDY.fegyvergenerator_v2_balanced)
 
-__
-- [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
+Fegyverlista: [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
 
 ### Lőfegyverek harcértékei
 
