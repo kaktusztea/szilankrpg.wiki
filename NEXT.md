@@ -15,13 +15,6 @@ Megoldás esetleg: Belharc max kis pajzzsal lehet...?
 <br />
 
 ---
-## Fárasztás taktika
-
-Illeszteni kell az [Alakzatharc VÉ csökkentéseit](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) is!
-
-<br />
-
----
 ## Páncél SFÉ
 
 Hangolni ezeket.
