@@ -17,7 +17,7 @@ Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 érték
 ---
 ## [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
 
-- Primer fortély legyen?  Igen/Nem   (🟢Bálint: igen, mert harcérték előnyt ad)
+- Primer fortély legyen?  Igen/Nem   (🟢Bálint: igen, mert ÉP bónuszt ad)
 - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
 
 <br />
