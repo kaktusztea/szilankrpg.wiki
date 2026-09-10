@@ -24,23 +24,6 @@ Igazából a **Precíz támadás** manőver egy speciális esete? Érdemes lenne
 <br />
 
 ---
-## Táp edge case - MEGOLDVA
-
-Ez a kombó nagyon tápos / mindent vivő:
-- Nagy pajzs mint elsődleges fegyver (nagyon nagy VÉ)
-- Belharci helyzet (csak 0 pengés fegyverek számítanak)
-- Belharcos - 2.fok (fortély)
-
-Megoldás:
-- BelharcBAN minden pajzs értéke KIS pajzsnak számít
-- Belharcba kerülés manővernél Ellenpróba nehezedik a belharcos számára
-  - Kis pajzs: `+1`
-  - Közepes pajzs: `+2`
-  - Nagy pajzs: `+3`
-
-<br />
-
----
 ## Szerepjátékos módosító
 
 ```
