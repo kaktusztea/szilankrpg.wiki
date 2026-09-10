@@ -10,16 +10,14 @@ Manőverfókusz: Visszamozgás
 - Áttörés
 - Felállás földről
 
-### II. Csonkolás manőver
+### II. Manőverek letiltása?
 
-Igazából a **Precíz támadás** manőver egy speciális esete? Érdemes lenne összevonni őket?
-
-### III. Manőverek letiltása
-
-- ha hiányzik követelmény. Például Lovas manőverek VAGY
-- mindig meg lehet probalni, de fortellyal
-  - nincs levonas vagy
-  - van bonusz
+- Letilt, ha
+  - hiányzik követelmény
+  - például Lovas manőverek
+- mindig meg lehet próbálni fortéllyal
+  - `1.` nincs levonás
+  - `2.` van bónusz
 
 <br />
 
