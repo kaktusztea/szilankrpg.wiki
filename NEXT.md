@@ -24,19 +24,6 @@ Igazából a **Precíz támadás** manőver egy speciális esete? Érdemes lenne
 <br />
 
 ---
-## Szerepjátékos módosító
-
-```
--3, +3, +6
-```
-
-A `-6` kiesik, mert alázó a játékosnak, hogy béna volt, meg ha nem akarja kijátszani, akkor ne okozzon auto balszerencsét.
-
-Szabályrendszeren, Webappon is átvezetni.
-
-<br />
-
----
 ## Páncél SFÉ
 
 Hangolni ezeket.
@@ -212,17 +199,6 @@ __
   - ha igen, akkor melyik taktikákra -- CSAK a Visszafogott Taktikára?
 - Harci helyzetek picker: lila keret a "fejleszett" fortélyoknak
 
-<br />
-
----
-## Szöveggondozás és "Nyesegetés"
-
-Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
-
-- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-- Alaprendszer általános átnézése.
-- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
-
 <br /><br />
 
 ---
@@ -264,5 +240,16 @@ Fúvócső hova tartozik? Átnézni a táblázatot.
 Katt a fegyver nevén.
 
 Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
+
+<br />
+
+---
+## Szöveggondozás és "Nyesegetés"
+
+Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
+
+- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
+- Alaprendszer általános átnézése.
+- Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 ---
