@@ -6,10 +6,9 @@
 ## Manőverek
 ### I. Manőver tápoló fortélyok
 
-| Fortély                    | Manőver(ek)                | darab manőver |
-| -------------------------- | -------------------------- | ------------- |
-| Manőverfókusz: Földrevitel | Földrevitel                | 1             |
-| ?? Visszamozgás            | Felállás földről + Áttörés | 2             |
+Manőverfókusz: Visszamozgás
+- Áttörés
+- Felállás földről
 
 ### II. Csonkolás manőver
 
