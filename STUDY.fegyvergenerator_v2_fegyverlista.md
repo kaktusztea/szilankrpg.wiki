@@ -4,7 +4,7 @@ Az éles `068_0x` közelharci fegyvertáblák **mainstream** fegyverei a jelenle
 generátorral leszármaztatva, **harcmodoronként külön táblázatban** (mint az éles doksiban).
 Forrás: [STUDY.fegyvergenerator_v2_balanced](STUDY.fegyvergenerator_v2_balanced).
 
-- **Generátor:** `STUDY.fegyvergenerator_v2_fegyverlista.gen.py` (a `STUDY.fegyvergenerator.balance.py`
+- **Generátor:** `szilank.code/code/fegyvergenerator_fegyverlista.py` (a `szilank.code/code/fegyvergenerator_balansz.py`
   modelljét használja) — a táblák **reprodukálhatók**, újrafuttathatók.
 - **Értékek:** Erő=0 bázis (a játékban az Erőbónusz hozzáadódik az SP-hez). A típus×páncél módosító
   NEM ezekben van, hanem harc közben a páncél fajtájától függ (lásd a v2 mátrixot).

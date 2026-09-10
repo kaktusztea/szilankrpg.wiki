@@ -20,7 +20,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ## Nyitott kérdések / megoldott döntések
 
 > A korábban `⭕` jelöléssel szétszórt kérdések nagy részét kidolgoztuk és balanszra
-> teszteltük (lásd [Balansz teszt](#balansz-teszt) szekció + `STUDY.fegyvergenerator.balance.py`).
+> teszteltük (lásd [Balansz teszt](#balansz-teszt) szekció + `szilank.code/code/fegyvergenerator_balansz.py`).
 > Alább a **meghozott döntések**, majd a **még nyitott** elemek.
 
 ### ✅ Megoldott döntések
@@ -691,7 +691,7 @@ X. Speciális kategória
 
 > **Nem cél a régi éles fegyvertáblához igazodni** — ez új rendszer, a mérce a balansz és a
 > szituáció-függő egyediség. A példák a végleges modellel (típus×páncél mátrix) készültek;
-> a teljes gépi számítás: `STUDY.fegyvergenerator.balance.py` (regresszió: MIND OK).
+> a teljes gépi számítás: `szilank.code/code/fegyvergenerator_balansz.py` (regresszió: MIND OK).
 
 ### Hosszúkard (Erő=2) — a két mód szituáció-függő
 
@@ -730,7 +730,7 @@ buzogány veri. Nincs mindent vivő fegyver.
 ---
 ## Balansz teszt
 
-> Determinisztikus szimuláció: `STUDY.fegyvergenerator.balance.py` — a paramétertáblákból
+> Determinisztikus szimuláció: `szilank.code/code/fegyvergenerator_balansz.py` — a paramétertáblákból
 > generálja minden fegyver harcértékeit, és tempóval súlyozott sebzést számol páncélonként.
 > A szkript **reprodukálja** a lenti Konkrét fegyverek GAME értékeit (regresszió: MIND OK),
 > a könnyű=`-1` SP döntés két értéket állít (Kés vágó `+2`→`+1`, Kő `-1`→`-2`).
