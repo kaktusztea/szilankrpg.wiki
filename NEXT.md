@@ -5,57 +5,23 @@
 ---
 ## Manőver tápoló fortélyok
 
-| Fortély         | Manőver(ek)                                 | darab manőver |
-| --------------- | ------------------------------------------- | ------------- |
-| ?? Gáncs        | "Lábsöprés / Felöklelés" (vagy az új neve)  | 1             |
-| ?? Visszamozgás | Felállás földről + Áttörés                  | 2             |
-
-**Manőverfókusz: Szike** (1 fokú)   (Ez az ex Harci anatómia fortély, 2. és 3. fok törölve)
-
-Ez a RÉGI állapot:
-```
-Harci akrobatika
-    Átsiklás manőver
-      1.fok: +1
-      2.fok: +2
-      3.fok: +3    
-    Kibontakozás manőver
-      1.fok: +1
-      2.fok: +2
-      3.fok: +3
-
-Harci anatómia
-    Leütés_hátulról manőver
-      1.fok: +2
-      2.fok: +4
-      3.fok: +6
-    Precíz_támadás manőver
-      1.fok: +2
-      2.fok: +4
-      3.fok: +6
-    Visszafogott taktika
-      1.fok: TÉ büntetést enyhít: 3
-      2.fok: TÉ büntetést enyhít: 6
-      3.fok: TÉ büntetést enyhít: 9
-    
-Lefegyverzés mestere (2)
-    Lefegyverzés / Fegyvertörés manőver
-      1.fok: +2
-      1.fok: +4 
-```
+| Fortély         | Manőver(ek)                                | darab manőver |
+| --------------- | ------------------------------------------ | ------------- |
+| ?? Gáncs        | "Lábsöprés / Felöklelés" (vagy az új neve) | 1             |
+| ?? Visszamozgás | Felállás földről + Áttörés                 | 2             |
 
 ```
-Léglovas harc (3)
+Léglovas harc (3) fortély
   - Léglovas Manővereket végezhetsz.
 
-Lovas harc (3)
+Lovas harc (3) fortély
   - Lovas Manővereket végezhetsz.
 
-Mesterfegyver
+Mesterfegyver fortély
   - Bizonyos manőverek végbevitelének követelménye
     lehet ennek a fortélynak valamely foka
 
-Pajzshasználat
+Pajzshasználat fortély
   - Tanulhatsz pajzsos manőver ismereteket
 ```
 
