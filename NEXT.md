@@ -59,14 +59,7 @@ Bónuszait hangolni.
 | ?? Gáncs        | "Lábsöprés / Felöklelés" (vagy az új neve)  | 1             |
 | ?? Visszamozgás | Felállás földről + Áttörés                  | 2             |
 
-<br />
-
----
-## Manővereket módosító fortélyok
-
-Márk-féle "Mesterfegyver-kapcsolódó fortélyok" legyenek?
-
-Manőverfókusz: Szike (1 fok)   (Ez az ex Harci anatómia fortély, 2. és 3. fok törölve)
+**Manőverfókusz: Szike** (1 fokú)   (Ez az ex Harci anatómia fortély, 2. és 3. fok törölve)
 
 Ez a RÉGI állapot:
 ```
@@ -117,6 +110,41 @@ Pajzshasználat
 
 <br />
 
+---
+## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
+
+A leírásukban megadott kombinálási engedélyek/tiltások jók így?
+
+Balanszolás.
+
+<br />
+
+---
+## Általános fortély lista, amik tápolnak
+
+#### 1. Hany db van/legyen?
+
+#### 2. Legyen még plusz??
+
+- Taktika fejlesztő fortélyok
+    - Taktikafókusz: Lefegyverzés
+    - Taktikafókusz: Nyúlcipő
+    - Taktikafókusz: ...
+- Manőver fejlesztő fortélyok
+    - Manőverfókusz: foo
+    - ezek nagyrészt megvannak, még pár hiányzik
+- Harci helyzet fejlesztő fortélyok
+  - TODO -- lehet, hogy nem is kellenek, csak bonyolítanának
+  - lekérdezni, hogy mik vannak jelenleg
+
+<br />
+
+---
+## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
+
+Átvezetni a döntéseket ott.
+
+<br />
 
 ---
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)

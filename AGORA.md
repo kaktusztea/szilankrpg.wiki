@@ -10,45 +10,15 @@
 ÚJRA kelljen dobni, tehát NE a támadó dobás `k20` értéke számítson, mert az eltorztja az esélyeket.\
 Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 értéket ad.
 
+🟢Bálint: legyen újradobás
+
 <br />
 
 ---
 ## [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
 
-- primer fortély legyen?
+- Primer fortély legyen?  Igen/Nem   (🟢Bálint: igen, mert harcérték előnyt ad)
 - Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
-
-<br />
-
-
----
-## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
-
-Lásd ott.
-
-<br />
-
----
-## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
-
-A leírásukban megadott kombinálási engedélyek/tiltások jók így?
-
-<br />
-
----
-## Általános fortély lista, amik tápolnak
-
-#### 1. Hany db van/legyen?
-
-#### 2. Legyen még plusz?? Sok legyen?
-
-- Taktika fejlesztő fortélyok
-    - Taktikafókusz: Lefegyverzés
-    - Taktikafókusz: Nyúlcipő
-    - Taktikafókusz: ...
-- Harci helyzet fejlesztő fortélyok
-- Manőver fejlesztő fortélyok
-    - Manőverfókusz: foo
 
 <br />
 
