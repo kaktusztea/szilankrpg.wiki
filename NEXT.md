@@ -3,16 +3,21 @@
 <br />
 
 ---
+## Táp edge case
+
+Ez a kombó nagyon tápos / mindent vivő:
+- Nagy pajzs mint elsődleges fegyver (nagyon nagy VÉ)
+- Belharci helyzet (csak 0 pengés fegyverek számítanak)
+- Belharcos - 2.fok (fortély)
+
+Megoldás esetleg: Belharc max kis pajzzsal lehet...?
+
+<br />
+
+---
 ## Fárasztás taktika
 
-Modellezni.
-
-```
-🟡 Márk:   3 VÉ csökkentés
-🟢 Bálint: 2 VÉ csökkentés
-```
-
-Ehhez illeszteni kell az [Alakzatharc VÉ csökkentéseit](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) is!
+Illeszteni kell az [Alakzatharc VÉ csökkentéseit](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md) is!
 
 <br />
 

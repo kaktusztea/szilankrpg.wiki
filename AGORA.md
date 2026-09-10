@@ -5,6 +5,14 @@
 <br />
 
 ---
+## VÉ csökkentés K20T dobás
+
+ÚJRA kelljen dobni, tehát NE a támadó dobás `k20` értéke számítson, mert az eltorztja az esélyeket.\
+Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 értéket ad.
+
+<br />
+
+---
 ## [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
 
 - primer fortély legyen?
@@ -12,16 +20,6 @@
 
 <br />
 
----
-## Táp edge case
-
-- Nagy pajzs mint elsődleges fegyver (k.va nagy VÉ)
-- Belharci helyzet (csak 0 pengés fegyverek számítanak)
-- Belharcos - 2.fok (fortély)
-
-Megoldás esetleg: Belharc max kis pajzzsal lehet...?
-
-<br />
 
 ---
 ## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
