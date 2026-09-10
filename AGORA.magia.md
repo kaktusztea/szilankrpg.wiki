@@ -21,6 +21,11 @@
 - Legyen ott is KP költés. Tehát karaktert alkotva készítsük el, passzoljon a rendszerbe.
 - Bestia fortélyok vagy bestia mágia képességek, amik KP-ba kerülnek
 
+### Bestiarium Hungaricum könyv
+
+- varázslatok készítése
+- bestiák készítése
+
 <br />
 
 ----

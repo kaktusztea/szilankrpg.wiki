@@ -3,24 +3,54 @@
 <br />
 
 ---
-## Manőver tápoló fortélyok
+## Manőverek
+### I. Manőver tápoló fortélyok
 
-| Fortély         | Manőver(ek)                                | darab manőver |
-| --------------- | ------------------------------------------ | ------------- |
-| ?? Gáncs        | "Lábsöprés / Felöklelés" (vagy az új neve) | 1             |
-| ?? Visszamozgás | Felállás földről + Áttörés                 | 2             |
+| Fortély                    | Manőver(ek)                | darab manőver |
+| -------------------------- | -------------------------- | ------------- |
+| Manőverfókusz: Földrevitel | Földrevitel                | 1             |
+| ?? Visszamozgás            | Felállás földről + Áttörés | 2             |
+
+### II. Csonkolás manőver
+
+Igazából a **Precíz támadás** manőver egy speciális esete? Érdemes lenne összevonni őket?
+
+### III. Manőverek letiltása
+
+- ha hiányzik követelmény. Például Lovas manőverek VAGY
+- mindig meg lehet probalni, de fortellyal
+  - nincs levonas vagy
+  - van bonusz
 
 <br />
 
 ---
-## Táp edge case
+## Táp edge case - MEGOLDVA
 
 Ez a kombó nagyon tápos / mindent vivő:
 - Nagy pajzs mint elsődleges fegyver (nagyon nagy VÉ)
 - Belharci helyzet (csak 0 pengés fegyverek számítanak)
 - Belharcos - 2.fok (fortély)
 
-Megoldás esetleg: Belharc max kis pajzzsal lehet...?
+Megoldás:
+- BelharcBAN minden pajzs értéke KIS pajzsnak számít
+- Belharcba kerülés manővernél Ellenpróba nehezedik a belharcos számára
+  - Kis pajzs: `+1`
+  - Közepes pajzs: `+2`
+  - Nagy pajzs: `+3`
+
+<br />
+
+---
+## Szerepjátékos módosító
+
+```
+-3, +3, +6
+```
+
+A `-6` kiesik, mert alázó a játékosnak, hogy béna volt, meg ha nem akarja kijátszani, akkor ne okozzon auto balszerencsét.
+
+Szabályrendszeren, Webappon is átvezetni.
 
 <br />
 
@@ -98,64 +128,6 @@ Balanszolás.
 <br />
 
 ---
-## [Fegyvergenerátor](STUDY.fegyvergenerator)
-
-- [v1: unified alap](STUDY.fegyvergenerator)
-- [v2: balanced](STUDY.fegyvergenerator_v2_balanced)
-
-__
-- [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
-
-<br />
-
----
-## Fortélyok felosztása
-
-Ezen a felosztáson gondolkozom:
-
-**Manőverfókusz: Szike (1 fok)**            (Ez az ex Harci anatómia fortély, 2. és 3. fok törölve)
-  - csak `1 fokú`. Ez nem baj, túl durva lett volna a 2. és 3. fok bónuszai
-  - Manőver bónusz: Leütés hátulról: +2   (marad itt)
-  - Manőver bónusz: Precíz támadás: +2
-
-  - Kínokozás fortély hatását is átírni!!!
-
-  - a `3.fok` bónuszai NE vesszenek el!  -- ezeket betehetjük a "Precíz támadás" alá módosítóként
-    - Ismer olyan kényes pontokat, amelyekkel béníthat, görcsöt vagy kábulatot okozhat, és az ilyen technikával okozott ugyanilyen hatásokat szüntethet meg.
-    - Szemgolyót szedhet ki harc közben: Sikeres Precíz támadás Manőver (**Nehézség** alacsonyabb:`10`) Puszta kézzel
-
-Foglyulejtő fortély (1)
-  - Visszafogott Taktika: minden levonást nulláz
-  - Átnézni pontosabban a taktikát
-
-<br />
-
----
-## Szerepjátékos módosító
-
-```
--3, +3, +6
-```
-
-A `-6` kiesik, mert alázó a játékosnak, hogy béna volt, meg ha nem akarja kijátszani, akkor ne okozzon auto balszerencsét.
-
-Szabályrendszeren, Webappon is átvezetni.
-
-<br />
-
----
-## Csonkolás manőver
-
-Igazából a **Precíz támadás** manőver egy speciális esete? Érdemes lenne összevonni őket?
-
-<br />
-
----
-## [Fegyvergenerátor](STUDY.fegyvergenerator)
-
-<br />
-
----
 ## Milyen "csapda-fortélyok" vannak még?
 
 Amiket senki nem akarna felvenni.
@@ -194,16 +166,6 @@ Pl: rontott mászás, mentés próba jön (új dobás)
 - `-3` a rontás miatt
 - Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` esetén van végzetes hiba.
 - Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
-
-<br />
-
----
-## Manőverek letiltása
-
-- ha hiányzik követelmény. Például Lovas manőverek VAGY
-- mindig meg lehet probalni, de fortellyal
-  - nincs levonas vagy
-  - van bonusz
 
 <br />
 
@@ -271,14 +233,6 @@ __
 <br />
 
 ---
-## Lőfegyverek harcértékei
-
-Fúvócső hova tartozik? Átnézni a táblázatot.
-
-<br />
-
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
@@ -287,10 +241,22 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - Alaprendszer általános átnézése.
 - Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
-<br />
+<br /><br />
 
 ---
-## Fegyverek 🕓
+## [Fegyvergenerátor](STUDY.fegyvergenerator)
+
+- [v1: unified alap](STUDY.fegyvergenerator)
+- [v2: balanced](STUDY.fegyvergenerator_v2_balanced)
+
+__
+- [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
+
+### Lőfegyverek harcértékei
+
+Fúvócső hova tartozik? Átnézni a táblázatot.
+
+### Fegyverek 🕓
 
 - Karakteralkotóban külön fülre tegyük a generátort
 - Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
@@ -305,33 +271,16 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - lándzsahegy-tőrhossz → szúró(1)
 ```
 
----
-## Jobban struktúrálni fegyver Megjegyzéseket 🕓
+### Jobban struktúrálni fegyver Megjegyzéseket 🕓
 
 - Doksiban
 - Karakteralkotóban (2 sorra formázni)
 - Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
 
-<br />
-
----
-## Fegyver megjegyzések a Harc fülre is 🕓
+### Fegyver megjegyzések a Harc fülre is 🕓
 
 Katt a fegyver nevén.
 
 Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
 
-<br />
-
 ---
-## Bestiarium Hungaricum könyv
-
-- varázslatok készítése
-- bestiák készítése
-
-<br />
-
----
-## [Karakteralkotó ods](TODO.karakteralkoto.ods)
-
-Implementálni a csinálható részeket.
