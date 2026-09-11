@@ -15,6 +15,18 @@
 <br />
 
 ---
+## Van még más távharc taktika fortély?
+
+Csekkolni.
+
+---
+## Lehet meg "xyzfókusz: foo" kategóriákat létrehozni?
+
+Csekkolni.
+
+<br />
+
+---
 ## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
 
 SFÉ értékek beálítása, balanszolása.
