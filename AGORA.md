@@ -23,6 +23,15 @@ Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 érték
 <br />
 
 ---
+## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély + sima páncél kombó
+
+Hogy legyen?
+
+Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
+
+<br />
+
+---
 ## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
 
 🔵Agóra: ezt még kidolgozni közösen.

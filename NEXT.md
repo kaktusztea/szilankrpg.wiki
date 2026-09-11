@@ -3,45 +3,6 @@
 <br />
 
 ---
-## Manőverek letiltása?
-
-- Letilt, ha
-  - hiányzik követelmény
-  - például Lovas manőverek
-- mindig meg lehet próbálni fortéllyal
-  - `1.` nincs levonás
-  - `2.` van bónusz
-
-<br />
-
----
-## Van még más távharc taktika fortély?
-
-Csekkolni.
-
----
-## Lehet meg "xyzfókusz: foo" kategóriákat létrehozni?
-
-Csekkolni.
-
-<br />
-
----
-## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély
-
-SFÉ értékek beálítása, balanszolása.
-
-Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
-
-| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
-| --------------- | :---------: | :---------: | ----------------------- |
-| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
-
-<br />
-
----
 ## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
 
 Bónuszait hangolni.
@@ -53,16 +14,22 @@ Bónuszait hangolni.
 ---
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
-A leírásukban megadott kombinálási engedélyek/tiltások jók így?
+- A leírásukban megadott kombinálási engedélyek/tiltások jók így? Balanszolás.
+- Van még más Távharc taktika fortély? Csekkolni.
 
-Balanszolás.
+<br />
+
+---
+## Lehet meg "xyzfókusz: foo" kategóriákat létrehozni?
+
+Csekkolni.
 
 <br />
 
 ---
 ## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
 
-Átvezetni a döntéseket ott.
+Elvileg semmi nem változik. Ellenőrizni, hogy nem változott-e valami.
 
 <br />
 
@@ -188,6 +155,21 @@ Pl: rontott mászás, mentés próba jön (új dobás)
 - `-3` a rontás miatt
 - Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` esetén van végzetes hiba.
 - Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
+
+<br />
+
+---
+## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély 🕓
+
+SFÉ értékek beálítása, balanszolása.
+
+Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
+
+| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
+| --------------- | :---------: | :---------: | ----------------------- |
+| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
 
 <br /><br />
 
