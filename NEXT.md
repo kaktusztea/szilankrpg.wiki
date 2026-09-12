@@ -59,15 +59,6 @@ Amiket senki nem akarna felvenni.
 <br />
 
 ---
-## Kombó-folyamatok feltérképezése
-
-- Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
-- A manőver-tuningoló fortélyok chat-ből lehet továbbmenni
-- Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
-
-<br />
-
----
 ## Fortély Alapeset to Harci helyzet
 
 - Hol vannak még Alapesetek?
@@ -111,7 +102,7 @@ Fortély: Gyöngyhalász   (átnevez: "Víz alatt fejlesztése")
 
 Ez nem biztos, hogy kéne!! Nem kell neki Státusz
 
-#### 🟡Függőség
+#### 🟡 Függőség
 
   - minden Alapeset megszűnjön és Státusz / Harci helyzet legyen?
   - amint ez eldőlt...
@@ -130,6 +121,15 @@ __
 
 <br />
 
+---
+## Kombó-folyamatok feltérképezése
+
+- Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
+- A manőver-tuningoló fortélyok chat-ből lehet továbbmenni
+- Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
+
+<br />
+
 ----
 ## Képzettségpróba mentődobás - Agórára is bevinni ha kész
 
@@ -138,9 +138,10 @@ Olyan rontás után, ami végzetes lenne lehet mentődobást tenni.
 Kitalálni a mechanikát.
 - Most: `-3` büntivel újradobás
 - Vállalás (1,2,3) értékébe beforgatható X Tulajdonság. Lásd lenn a Mászás példával. De ezt tegyük általánossá.
-- KM mondja meg, hogy melyik tulajdonság. Az alapos pihenésig lecsökken
+- KM mondja meg, hogy melyik tulajdonság. Az alapos pihenésig stabilan lecsökken.
+- Csak fizikai, vagy szellemi Tulajdonságok is beforgathatóak legyenek?
 
-### Mászás képzettség
+### Példa mentődobásra: Mászás képzettség
 
 Erő bevetése mechanika most kivétel szabály. Ezt tegyük mentődobássá.
 
@@ -201,14 +202,8 @@ Fúvócső hova tartozik? Átnézni a táblázatot.
 ### Jobban struktúrálni fegyver Megjegyzéseket 🕓
 
 - Doksiban
-- Karakteralkotóban (2 sorra formázni)
+- Webappban: kattintás a fegyver nevén?
 - Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
-
-### Fegyver megjegyzések a Harc fülre is 🕓
-
-Katt a fegyver nevén.
-
-Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
 
 <br />
 
