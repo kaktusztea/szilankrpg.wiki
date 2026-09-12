@@ -3,11 +3,9 @@
 <br />
 
 ---
-## [Harci láz fortély](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
+## [Harci láz képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
 
-Bónuszait hangolni.
-
-Új: "Harci taktikák, manőverek tiltottak, kivéve Roham taktika"  -- ez OK?
+Bónuszait hangolni. Balanszolás.
 
 <br />
 
