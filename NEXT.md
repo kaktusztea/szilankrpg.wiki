@@ -3,9 +3,11 @@
 <br />
 
 ---
-## Milyen "csapda-fortélyok" vannak még?
+## Pók, Biztos kezű mászó fortélyok
 
-Amiket senki nem akarna felvenni.
+ - külön-külön két fortély-slotot és 12 KP-t kér két különböző mászás-büntetésre
+ - egy összevont fortély talán jobb lenne. Az lehetne a "Pók".
+ - Biztos kezű mászó: hogy passzol a "Kézettség mentődobás" tervhez?
 
 <br />
 
@@ -81,32 +83,6 @@ __
 
 <br />
 
-----
-## Képzettségpróba mentődobás - Agórára is bevinni ha kész
-
-Olyan rontás után, ami végzetes lenne lehet mentődobást tenni.
-
-Kitalálni a mechanikát.
-- Most: `-3` büntivel újradobás
-- Vállalás (1,2,3) értékébe beforgatható X Tulajdonság. Lásd lenn a Mászás példával. De ezt tegyük általánossá.
-- KM mondja meg, hogy melyik tulajdonság. Az alapos pihenésig stabilan lecsökken.
-- Csak fizikai, vagy szellemi Tulajdonságok is beforgathatóak legyenek?
-
-### Példa mentődobásra: Mászás képzettség
-
-Erő bevetése mechanika most kivétel szabály. Ezt tegyük mentődobássá.
-
-Vállalás módosítón keresztül lehessen bevetni az Erőt?
-- Erő-nyi Vállalás pont-rontás semlegesítődik.
-- A jeleneten belül el is fogy.
-
-Pl: rontott mászás, mentés próba jön (új dobás)
-- Erő: `+2`
-- `-3` a rontás miatt
-- Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` esetén van végzetes hiba.
-- Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
-
-<br />
 
 ---
 ## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély 🕓

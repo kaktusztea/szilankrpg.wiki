@@ -31,6 +31,42 @@ Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél min
 
 <br />
 
+----
+## Képzettségpróba mentődobás
+
+Olyan rontás után, ami végzetes lenne, lehetne mentődobást tenni.
+
+### Aktuális (most csak Mászásnál)
+
+```
+-3 büntivel újradobás
+```
+
+### Terv
+
+- Vállalás (1,2,3) értékébe beforgatható X Tulajdonság. Ennyi pont-rontás semlegesítődik.
+  - Lásd lenn a Mászás példával. De ezt tegyük általánossá.
+- KM mondja meg, hogy melyik Tulajdonság.
+- Az alapos pihenésig a "bevetett" Tulajdonság stabilan lecsökken.
+
+### Kérdés
+
+Csak fizikaiak,, vagy szellemi Tulajdonságok is beforgathatóak legyenek?
+
+### Példa mentődobásra: Mászás képzettség
+
+Vállalás módosítón keresztül lehessen bevetni az Erőt?
+- Erő-nyi Vállalás pont-rontás semlegesítődik.
+- A jeleneten belül el is fogy.
+
+Pl: rontott mászás, mentés próba jön (új dobás)
+- Erő: `+2`
+- `-3` a rontás miatt
+- Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` vállalás-dobás-érték esetén van végzetes hiba.
+- Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
+
+<br />
+
 ---
 ## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
 
