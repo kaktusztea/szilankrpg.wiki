@@ -39,10 +39,10 @@ Elvileg semmi nem változik. Ellenőrizni, hogy nem változott-e valami.
 #### 2. Legyen még plusz??
 
 - Taktika fejlesztő fortélyok
-    - Taktikafókusz: Lefegyverzés
-    - Taktikafókusz: Nyúlcipő
-    - Taktikafókusz: ...
+    - Taktikafókusz: Távoltartás
 - Manőver fejlesztő fortélyok
+    - Manőverfókusz: Lefegyverzés
+    - Manőverfókusz: Nyúlcipő
     - Manőverfókusz: foo
     - ezek nagyrészt megvannak, még pár hiányzik
 - Harci helyzet fejlesztő fortélyok
