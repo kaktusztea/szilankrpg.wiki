@@ -14,6 +14,17 @@
 ---
 ## Fortély Alapeset to Harci helyzet
 
+
+### Alapesetek: 4 szekcióra bontani őket a webapp-ban
+
+- Harci: Harc fülre
+- Távharci: Távharci fülre
+- Mágia: Misztikus fül
+- Minden egyéb: Aktív fül
+
+
+### Nyitott
+
 - Hol vannak még Alapesetek?
 - Használjuk az Előny-Hátrány rendszert, ahol lehet!!!
 
@@ -22,15 +33,18 @@ Harci szekér - ez nem harci helyzet... vagy mégis?
 <br />
 
 ### ⚜️ Spec. "távharci helyzetek" -- apró részei a távharcnak
+
 Távharc fülön jelenhetne meg a hatás, Aktív fülön nem kell
 
 #### Fortély: Mozgó cél könnyítése (fegyveres)
 
-- Kiszámíthatatlan célpont: 4x Szorzó. Harcoló célpont: 5x Szorzó.
+- Kiszámíthatatlan célpont: 4x Szorzó
+- Harcoló célpont: 5x Szorzó
 
 #### Fortély: Mozgó cél könnyítése (mágia)
 
-- Kiszámíthatatlan Szorzó: 4x. Harcoló Szorzó: 5x.
+- Kiszámíthatatlan Szorzó: 4x
+- Harcoló Szorzó: 5x
 
 #### Fortély: Lövés futás közben
 
