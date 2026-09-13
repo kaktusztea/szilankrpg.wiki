@@ -15,40 +15,38 @@ Legtöbb fortélynak eltöröltük a követelményeit, de még maradtak.
 
 ### 🔆 Harci fortélyok, amelyeknek Harcmodoron kívül más képzettség követelménye is van
 
-| Fortély                                | Egyéb képzettség követelmény                                      |
-| -------------------------------------- | ----------------------------------------------------------------- |
-| Alakzat: támadó                        | Alakzatharc                                                       |
-| Alakzat: védekező                      | Alakzatharc                                                       |
-| Elpusztíthatatlan (1. fok)             | Fájdalomtűrés `7.szint`                                           |
-| Elpusztíthatatlan (2. fok)             | Fájdalomtűrés `10.szint`                                          |
-| Léglovas harc (1-3. fok)               | Léglovaglás `3/6/9.szint`                                         |
-| Lovas harc (1-3. fok)                  | Lovaglás `6/9/12.szint`                                           |
-| Harci akrobatika (1. fok)              | Akrobatika `6.szint`                                              |
-| Harci akrobatika (2. fok)              | Akrobatika `9.szint`                                              |
-| Harci akrobatika (3. fok)              | Akrobatika `12.szint`                                             |
-| Vezető: Alakzatparancsnok (1-2. fok)   | Hadászat, Alakzatharc `6/9.szint`, Befolyásolás `3.szint`         |
-| Vezető: Fejvadász strategis (1-2. fok) | Lopakodás/rejtőzés `6/9.szint`   + Fejvadász Tradíció⭕            |
-| Vezető: Léglovaskapitány (1-2. fok)    | Hadászat, Befolyásolás `3.szint`                                  |
-| Vezető: Lovaskapitány (1-2. fok)       | Hadászat, Befolyásolás `3.szint`                                  |
-| Vezető: Testőrparancsnok (1-2. fok)    | Észlelés `6.szint`, Alakzatharc `9.szint`, Befolyásolás `3.szint` |
+| Fortély                                | Egyéb képzettség követelmény                                  |
+| -------------------------------------- | ------------------------------------------------------------- |
+| Elpusztíthatatlan (1. fok)             | Fájdalomtűrés `7.szint`                                       |
+| Elpusztíthatatlan (2. fok)             | Fájdalomtűrés `10.szint`                                      |
+| Harci akrobatika (1-3. fok)            | Akrobatika `6/9/12.szint`                                     |
+| Harci kocsihajtás (1-2. fok)           | Kocsihajtás fortély `1.fok`, Lovaglás/Léglovaglás `6/9.szint` |
+| Léglovas harc (1-3. fok)               | Léglovaglás `3/6/9.szint`                                     |
+| Lovas harc (1-3. fok)                  | Lovaglás `6/9/12.szint`                                       |
+| Manőverfókusz: Fegyvertörés (1. fok)   | Mesterfegyver fortély `1.fok`                                 |
+| Manőverfókusz: Lefegyverzés (1. fok)   | Mesterfegyver fortély `1.fok`                                 |
+| Manőverfókusz: Szike (1. fok)          | Élettan fortély `1.fok`                                       |
+| Vezető: Alakzatparancsnok (1-2. fok)   | Alakzatharc `6/9.szint`, Befolyásolás `3.szint`               |
+| Vezető: Fejvadász strategis (1-2. fok) | Lopakodás/rejtőzés `6/9.szint`                                |
+| Vezető: Léglovaskapitány (1-2. fok)    | Léglovaglás `6/9.szint`, Befolyásolás `3.szint`               |
+| Vezető: Lovaskapitány (1-2. fok)       | Lovaglás `6/9.szint`, Befolyásolás `3.szint`                  |
+| Vezető: Testőrparancsnok (1. fok)      | Észlelés `6.szint`                                            |
+| Vezető: Testőrparancsnok (2. fok)      | Alakzatharc `9.szint`, Befolyásolás `3.szint`                 |
 
 🔵Agóra után (M,F,B): a fentiek maradjanak
 🟢Bálint: mi lenne ha minden harci fortélynak fixen 2 képzettség követelménye lenne
 - Harcmodor
 - valami más ami passzol hozzá, ne csak a fentieknek legyen +1 követelménye. Végigmenni a fortélyokon
 
-
 ### 🔆Fortélyok, amelyeknek fortély követelménye van
 
 🔵Agóra után (M,F,B): Ezek jók így.
 
-| Fortély                    | Követelmény fortély                           |
-| -------------------------- | --------------------------------------------- |
-| Hamisítás                  | Kultúrkör, Festészet, Kalligráfia, Szobrászat |
-| Hangutánzás                | Nyelvismeret (Alap/Udvari), Kultúrkör         |
-| Szájról olvasás            | Nyelvismeret (Udvari)                         |
-| Villamgyors keresés/rejtés | Keresés/rejtés `1.fok`                        |
-| Gyöngyhalász (1. fok)      | Úszás `1.fok`                                 |
+| Fortély                    | Követelmény fortély                       |
+| -------------------------- | ----------------------------------------- |
+| Szájról olvasás            | Nyelvismeret (Udvari)                     |
+| Villamgyors keresés/rejtés | Észlelés: 3.szint; Keresés/rejtés `1.fok` |
+| Gyöngyhalász (1. fok)      | Úszás `2.fok`                             |
 
 ### Szabad fortélyok
 

@@ -3,44 +3,25 @@
 <br />
 
 ---
-## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
-
-- A leírásukban megadott kombinálási engedélyek/tiltások jók így? Balanszolás.
-- Van még más Távharc taktika fortély? Csekkolni.
-
-<br />
-
----
-## Lehet meg "xyzfókusz: foo" kategóriákat létrehozni?
-
-Csekkolni.
-
-<br />
-
----
-## [Fortélyok képzettség követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
-
-Elvileg semmi nem változik. Ellenőrizni, hogy nem változott-e valami.
-
-<br />
-
----
-## Általános fortély lista, amik tápolnak
-
-#### 1. Hany db van/legyen?
-
-#### 2. Legyen még plusz??
+## Csoportos tápolós fortélyok
 
 - Taktika fejlesztő fortélyok
     - Taktikafókusz: Távoltartás
+    - Taktikafókusz: Roham
 - Manőver fejlesztő fortélyok
+    - Manőverfókusz: Fegyvertörés
+    - Manőverfókusz: Földrevitel
     - Manőverfókusz: Lefegyverzés
-    - Manőverfókusz: Nyúlcipő
-    - Manőverfókusz: foo
-    - ezek nagyrészt megvannak, még pár hiányzik
-- Harci helyzet fejlesztő fortélyok
-  - TODO -- lehet, hogy nem is kellenek, csak bonyolítanának
-  - lekérdezni, hogy mik vannak jelenleg
+    - Manőverfókusz: Szike
+    - Manőverfókusz:ok: Belharcmozgás
+    - Manőverfókuszok: Helyezkedések
+    - Manőverfókusz:ok: Kitörés
+    - Manőverfókuszok: Nyúlcipő
+
+
+TODO: Harci helyzet fejlesztő fortélyok
+  - Legyenek? Lehet, hogy nem is kellenek, csak bonyolítanának
+  - listázd, hogy mik vannak jelenleg
 
 <br />
 
