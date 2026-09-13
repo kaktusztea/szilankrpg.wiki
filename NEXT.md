@@ -3,29 +3,6 @@
 <br />
 
 ---
-## Csoportos tápolós fortélyok
-
-- Taktika fejlesztő fortélyok
-    - Taktikafókusz: Távoltartás
-    - Taktikafókusz: Roham
-- Manőver fejlesztő fortélyok
-    - Manőverfókusz: Fegyvertörés
-    - Manőverfókusz: Földrevitel
-    - Manőverfókusz: Lefegyverzés
-    - Manőverfókusz: Szike
-    - Manőverfókusz:ok: Belharcmozgás
-    - Manőverfókuszok: Helyezkedések
-    - Manőverfókusz:ok: Kitörés
-    - Manőverfókuszok: Nyúlcipő
-
-
-TODO: Harci helyzet fejlesztő fortélyok
-  - Legyenek? Lehet, hogy nem is kellenek, csak bonyolítanának
-  - listázd, hogy mik vannak jelenleg
-
-<br />
-
----
 ## Milyen "csapda-fortélyok" vannak még?
 
 Amiket senki nem akarna felvenni.
