@@ -3,13 +3,6 @@
 <br />
 
 ---
-## [Harci láz képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
-
-Bónuszait hangolni. Balanszolás.
-
-<br />
-
----
 ## [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md)
 
 - A leírásukban megadott kombinálási engedélyek/tiltások jók így? Balanszolás.
