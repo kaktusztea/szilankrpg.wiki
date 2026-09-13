@@ -7,15 +7,8 @@
 → [Feature teszt lista](feature.teszt) • [TODO: Mágia szituációk, Próbák](TODO.magia.szituaciok)
 
 ---
-## Terv
+## Mágiarendszer kidolgozása
 
-- `1.` Bálint: Szöveggondozás, [Nyesegetés](NEXT#sz%C3%B6veggondoz%C3%A1s-%C3%A9s-nyeseget%C3%A9s): átolvasni a fejezeteket, egyszerűsítés, formázás
-- `2.` **AGÓRA**: [Fegyvergenerátor](STUDY.fegyvergenerator)
-- `3.` **AGÓRA**: [Harci taktikák](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_02_harci_taktikak.md): kombó engedélyek/tiltások jók így?
-- `4.` **AGÓRA**: [Méregrendszer](TODO.meregrendszer) (`85 %`) kérdéses részeit befejezni
-- `5.` **AGÓRA**: [Slan és fejvadász integrációja](AGORA.magia#slan) - [Diszciplínák](STUDY.pszi.diszciplinak)
-- `6.` **AGÓRA**: Képzettség review Proton Sheets - NEXT: Észlelés
-- `7.` Mágiarendszer kidolgozása
   - [Mágikus világkép](#m%C3%A1gikus-vil%C3%A1gk%C3%A9p) (végigmenni sorban a témákon)
   - [Mágia mechanika](https://github.com/kaktusztea/szilankrpg/blob/master/md/100_magiarendszer.md)
   - [Faj képességek modellezése](AGORA.magia#faj-k%C3%A9pess%C3%A9gek-modellez%C3%A9se)
@@ -24,10 +17,7 @@
     - [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
     - [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
   - [Ősi nyelv ismerete](STUDY.osi.nyelv.ismerete) (Márk)
-- `8.` **AGÓRA**: Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása (Történelemismeret, humán próbák)
-- `9.` **GAME**: [Feature tesztek](feature.teszt)
-- `10.` Bálint: [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
-- `11.` MAGUS alternatív rendszerek fórumban topikot nyitni: `https://lfg.hu/forum/forum/326-alternativ-rendszerek/`
+  - [Slan és fejvadász integrációja](AGORA.magia#slan) • [Diszciplínák](STUDY.pszi.diszciplinak)
 
 <br />
 
@@ -122,7 +112,6 @@
 
 ### Standard nyitott ADR
 
-- [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Játékstílus](ADR.jatekstilus)
 
 ### Misztikus nyitott ADR
@@ -131,6 +120,7 @@
 - [Aura értékének kiszámítási modelljei](ADR.aura.szamitasa.magiaellenallas)
 - [Pszí modell](ADR.pszi.modell)
 - [Demonológia](ADR.demonologia)
+- [Faj képességek modellezése](ADR.faj.kepessegek.modellezese)
 - [Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
 - [Mágia időtartam kitolása](ADR.magia.idotartam.kitolasa)
 - [Mágia kiszámíthatatlansága](ADR.magia.kiszamithatatlansaga)

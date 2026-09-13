@@ -217,3 +217,18 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - Túlbonyolított részek összegyűjtése: mi blokkolja a gördülékenységet, a játék sebességét? Ami blokkol, azt egyszerűsítéseni.
 
 ---
+## Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása
+
+Történelemismeret, humán próbák.
+
+---
+## [Feature tesztek](feature.teszt)
+
+Elvégezni.
+
+---
+## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+
+Elkészíteni.
+
+---

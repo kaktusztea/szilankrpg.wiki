@@ -43,3 +43,5 @@ Játékos központú, DE a játékosnak a karakter értékeinek megfelelően kel
 - Old style:
   - Batman not Superman
   - Én nagyon ezt támogatom.
+
+---

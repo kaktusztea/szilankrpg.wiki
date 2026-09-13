@@ -109,3 +109,12 @@ Képzettség adatlap yaml követelmények: ne tegyünk különbséget a tulajdon
 - Itt tartok: Megvan a fortely.yaml skeleton és a template is, valamint a Jinja konvertáló python script is.\
 Működik a Fortélyok yaml-be konvertálása és generálása, csak nagyon lassú az egyes yaml alapú fortély file-ok elkészítése, folyton sémát is kell módosítani.\
 Jelenleg ennél a fortélynál tartok: `Forgószél támadás`.
+
+<br />
+
+---
+## MAGUS alternatív rendszerek fórumban topikot nyitni
+
+`https://lfg.hu/forum/forum/326-alternativ-rendszerek/`
+
+---

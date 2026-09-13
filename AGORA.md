@@ -84,3 +84,9 @@ Képzettségeket közösen végigellenőrizni. Következő:
 - Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
 
 ---
+## Slan és fejvadász
+
+- [Slan és fejvadász integrációja](AGORA.magia#slan)
+- [Diszciplínák](STUDY.pszi.diszciplinak)
+
+---
