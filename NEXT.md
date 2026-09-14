@@ -7,11 +7,7 @@
 - [v1: unified alap - balanszolás előtt](STUDY.fegyvergenerator)
 - [v2: balanced](STUDY.fegyvergenerator_v2_balanced) • [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
 
-### Lőfegyverek harcértékei
-
-Átnézni azt a táblázatot is.
-
-### Fegyverek 🕓
+### Fegyverek
 
 - Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
 - Különleges fegyver (KF)
@@ -25,11 +21,15 @@
 - lándzsahegy-tőrhossz → szúró(1)
 ```
 
+### Lőfegyverek harcértékei
+
+Átnézni azt a táblázatot is.
+
 ### Jobban struktúrálni fegyver Megjegyzéseket 🕓
 
 - Doksiban
 - Webappban: kattintás a fegyver nevén?
-- Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
+- Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem) (lásd [v2: balanced](STUDY.fegyvergenerator_v2_balanced)), akkor foglalkozzunk ezzel 🕓
 
 ### Webapp
 
