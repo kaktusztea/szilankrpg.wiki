@@ -9,11 +9,10 @@
 
 ### Lőfegyverek harcértékei
 
-Fúvócső hova tartozik? Átnézni a táblázatot.
+Átnézni azt a táblázatot is.
 
 ### Fegyverek 🕓
 
-- Karakteralkotóban külön fülre tegyük a generátort
 - Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
 - Különleges fegyver (KF)
   - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
@@ -31,6 +30,10 @@ Fúvócső hova tartozik? Átnézni a táblázatot.
 - Doksiban
 - Webappban: kattintás a fegyver nevén?
 - Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
+
+### Webapp
+
+- Karakteralkotóban külön fülre tegyük a generátort
 
 <br />
 
