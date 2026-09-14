@@ -1,71 +1,80 @@
-v26.35 - "[changelog](changelog)"
+v26.38 - "[changelog](changelog)"
 
-![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.34..26.35)
-
-## [Szilánk webapp](https://kaktusztea.github.io/szilankrpg/)
-
-### Képzettségpróba fejlesztések
-
-- Státuszok automatikus hatása próbadobásra
-  - Ha a karaktereden aktív státusz van (pl. Kábult, Megfélemlített), annak Előny/Hátrány hatása automatikusan bekalkulálódik a Képzettségpróba dobásba.
-  - A bontás megtekinthető a Dobás gomb alatt.
-- Szerepjátékos módosító: a KM szubjektív `+/-` módosítót adhat a próbához (játékos előadásmódjától függően).
-- Képlet megjelenítés:  a képzettségpróba ablakban a képlet már dobás előtt látható.
-
-### Képzettség és Fortély részletek
-
-- Részletes infó panel: Képzettség és Fortély kiválasztóban lenyitható részletes leírás (követelmények, hatások, szabályrendszer link).
-- Szituációk megjelenítése: ahol egy képzettséghez tartoznak szituációk, azok linkként megjelennek.
-- Dobás ikon és szabályrendszer link közvetlenül a képzettség neve mellett.
-
-### Helyzetfüggő módosítók
-
-- Új rendszer
-- A korábbi „Célszám módosítók" új néven és bővített rendszerben működnek.
-- Minden képzettségnél megjelennek a releváns helyzeti módosítók (pl. Álcázásnál „Félhomály: +2", Nyomolvasásnál „Eső után: -3").
-- Fortélyok is adhatnak Helyzetfüggő módosítót.
-
-### Egyéb újdonságok
-
-- Karakter neve megjelenik a QR kód alatti képen (könnyebb megosztás).
-- Új karakter létrehozásakor automatikus sorszámozás.
-- KP keret bontása színnel kiemelt.
-- Próbadobás ablakok bezáró gombja nagyobb, könnyebben kattintható.
-
-### Hibajavítások
-
-- iOS megosztás javítva.
-- Karakter importálás gyorsabb.
-
-<br />
+![](https://raw.githubusercontent.com/kaktusztea/szilankrpg/master/md/images/github.logo.small.png) [Commit diff](https://github.com/kaktusztea/szilankrpg/compare/26.35..26.38)
 
 ---
 ## [Szabályrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md)
 
 ### Taktikák
 
-- Teljes védekezés: `VÉ` bónusz `+8`-ra emelve.
-- Harci taktikák kategorizálva: skálázható (fokozatosan erősödő) és nem skálázható.
+- **Fárasztás**: VÉ csökkentés `-2`-ről `-3`-ra emelve.
+- **Érintő** taktika: nem kombinálható a Támadó és Kiváró taktikákkal.
+- **1 támadás** és **Tettés** taktikák mostantól kombinálhatóak.
+- **Távharc taktikák** nem kombinálhatóak a sima Harci és Lovas taktikákkal.
+- **Teljes védekezés**: szöveg egyértelműsítve.
+- Harci taktikák inkonzisztenciái feloldva, kombinálhatósági szabályok tisztázva.
 
 ### Fortélyok
 
-- Mozgó cél könnyítése ([fegyveres](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.tavharc/mozgo_cel_konnyitese_fegyveres.md)/[mágia](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.misztikus/mozgo_cel_konnyitese_magia.md)): átnevezve a korábbi „Mozgó cél mestere (fegyveres/mágiához)" névről.
-- [Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md): aktiválásakor tilos harci taktikát és manővert használni.
+- Új **Taktikafókusz** fortélyok: Visszafogott, Roham, Kitartott célzás.
+- Új **Manőverfókusz** fortélyok: Kitörés, Földrevitel, Fegyvertörés, Belharcmozgás, Helyezkedések, Lefegyverzés, Nyúlcipő, Szike.
+- Vezető: Testőrparancsnok követelménye javítva (2. fok).
+- Kínokozás fortély frissítve.
 
-### Harci helyzetek, szituációk
+### Manőverek
 
-- [Lövéskitérés](https://github.com/kaktusztea/szilankrpg/blob/master/md/073_tavharci_taktikak.md#l%C3%B6v%C3%A9skit%C3%A9r%C3%A9s): Nehézség: `6` bevezetve
-- [Vakharc - sötétben, láthatatlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/vakharc_sotetben_lathatatlanul.md#L4):  új szituáció részletes szabályokkal.
-- [Fegyverrántás](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/fegyverrantas.md): új szituációi kidolgozva.
-- [Menekülés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/menekules_uldozes_futas.md): üldözés szituációk hozzáadva.
+- Bevezettük itt is a **Normál** és **Erős** követelményeket. Ha a Normál követelmény sem teljesül, a manőver `Hátrány-2` Ellenpróba dobásra megy.
+- Helyzetfüggő módosítók bevezetése itt is (mint a képzettségeknél)
+- Új néven: **Földrevitel** (korábban Lábsöprés / Felöklelés) és **Forgószél** (korábban Forgószél támadás).
+- **Lefegyverzés** és **Fegyvertörés** külön manőverekre bontva.
+- Precíz támadás frissítve (a Harci anatómia átalakult/megszűnt, ezért már nem ad `+SP`-t).
 
 ### Képzettségek
 
-- [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/eszleles.md): Zavaró körülmények egyszerűsítve: már csak -3 és -6 létezik (a korábbi több fokozat helyett).
-- [Lopakodás/rejtőzés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/lopakodas_rejtozes.md): minden módosító egyszerű levonás (ellenpróbás helyzetben nincs külön célszám módosító).
-- [Vakharc](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/vakharc_fejlesztese.md), [Infralátás](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.erzekek/infralatas.md): szövegek egyértelműsítve.
+- **Harci láz**: virtuális ÉP keret bevezetve; aktiválásakor csak a Roham taktika engedélyezett, harci manőver nem használható; értékek hangolva.
+- Helyzetfüggő módosítók frissítve/bővítve: Akrobatika, Méregkeverés, Nyomozás, Hadászat, Orvoslás, Álcázás/álruha, Etikett, Mászás.
+- **Tiltó követelmények** bevezetve (pl. Analfabéta kizárja a Kalligráfiát).
+- Tánc belső stílus és Hangutánzás követelményei hangolva.
+
+### Harci helyzetek, szituációk
+
+- **Pajzsok** hatása kidolgozva Belharcba kerülésnél és Belharci szituációban.
+- Harc alakzatban: VÉ csökkentés és Fárasztás frissítve.
 
 ### Vegyes
 
-- „Varázsló" háttér átnevezve: "Varázstudó"
-- [Segédlet PDF](https://github.com/kaktusztea/szilankrpg/raw/master/segedlet/szilank_segedlet_ingame.pdf?raw=true) frissítve.
+- **SFÉ** (Sebzésfelfogó Érték) struktúra módosítva.
+- Szerepjátékos módosító egységesítve: `-3 / 0 / +3`.
+- Számos link- és formázási javítás.
+- Normál követelmények jelölője az eddigi 🟩 helyett: 🟨  (Képzettség-kiterjesztésnél és Manőver követelménynél is)
+
+<br />
+
+---
+## [Szilánk webapp](https://kaktusztea.github.io/szilankrpg/)
+
+### Manőverek
+
+- Manőver dobás: **Normál** és **Erős** követelmények kezelése. Fázisonkénti lépegetés, Siker/Kudarc jelzés és a helyzetfüggő módosítók egy helyen látszanak.
+- Manővereknél is megjelennek a Helyzetfüggő módosítók.
+- Manőver picker: színes kiemelés és az „Alap" manőver megjelenítése a listában.
+
+### NJK switcher (KM eszköz)
+
+- Új fix sáv, amivel a KM a nem-játékos karakterek (NJK) között gyorsan válthat.
+
+### Egyéb újdonságok
+
+- Részletes infó panel: a Képzettség és Fortély kiválasztóban lenyitható a részletes leírás.
+- Fortély kiterjesztett képzettségek színes kiemelése.
+- Duplikált karakter verziózása egységesítve.
+- Alapeset boxok szeparálva a jobb áttekinthetőségért.
+
+### Hibajavítások
+
+- Páncél fel/le undo javítva.
+- ESC (bezárás) működés javítva.
+- Fegyver picker egységesítve.
+- Több apró hiba javítva.
+
+---
