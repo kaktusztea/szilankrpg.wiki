@@ -28,14 +28,14 @@ Példák:
 
 ```
 VÉ csökkentés
-  1 + k20T
+  k20T
 ```
 
 ### Fegyverméret - Azonos
 
 ```
 Mindkét fél csökkentése
-  2 + k20T
+  1 + k20T
 ```
 
 ### Fegyverméret - 1 pengés előny
@@ -43,13 +43,6 @@ Mindkét fél csökkentése
 ```
 VÉ csökkentés
   2 + k20T
-```
-
-### Fegyverméret - 2 pengés előny
-
-```
-VÉ csökkentés
-  3 + k20T
 ```
 
 <br />
