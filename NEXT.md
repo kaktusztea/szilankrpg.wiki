@@ -2,16 +2,6 @@
 
 <br />
 
----
-## Kombó-folyamatok feltérképezése
-
-- Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
-- Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
-- Szilánk elemzés: láncolt tápolás
-
-<br />
-
----
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
 - [v1: unified alap](STUDY.fegyvergenerator)
@@ -43,6 +33,15 @@ Fúvócső hova tartozik? Átnézni a táblázatot.
 - Doksiban
 - Webappban: kattintás a fegyver nevén?
 - Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
+
+<br />
+
+---
+## Kombó-folyamatok feltérképezése
+
+- Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
+- Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
+- Szilánk elemzés: láncolt tápolás
 
 <br />
 
