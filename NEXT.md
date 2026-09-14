@@ -4,10 +4,8 @@
 
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
-- [v1: unified alap](STUDY.fegyvergenerator)
-- [v2: balanced](STUDY.fegyvergenerator_v2_balanced)
-
-Fegyverlista: [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
+- [v1: unified alap - balanszolás előtt](STUDY.fegyvergenerator)
+- [v2: balanced](STUDY.fegyvergenerator_v2_balanced) • [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
 
 ### Lőfegyverek harcértékei
 
