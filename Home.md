@@ -196,7 +196,6 @@
 - [NJK karakterlap odt](https://github.com/kaktusztea/szilankrpg/blob/master/md/szabalyrendszer.md#m%C3%A1sodlagos-karakterlapok)
 - [vlookup_kepletek](https://github.com/kaktusztea/szilankrpg/blob/master/archive/odt.work/vlookup_kepletek.txt)
 - [Changelog](changelog)
-- [Kereszt-táblázat: Lexikum ↔ Művészetismeret ↔ Kvantikum](segedlet.kvantikum.lexikum.muvesztismeret)
 
 ---
 ## AQ elemzések
