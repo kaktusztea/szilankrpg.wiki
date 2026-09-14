@@ -12,21 +12,6 @@
 <br />
 
 ---
-## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély 🕓
-
-SFÉ értékek beálítása, balanszolása.
-
-Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
-
-| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
-| --------------- | :---------: | :---------: | ----------------------- |
-| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
-
-<br /><br />
-
----
 ## [Fegyvergenerátor](STUDY.fegyvergenerator)
 
 - [v1: unified alap](STUDY.fegyvergenerator)
@@ -58,6 +43,21 @@ Fúvócső hova tartozik? Átnézni a táblázatot.
 - Doksiban
 - Webappban: kattintás a fegyver nevén?
 - Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem), akkor foglalkozzunk ezzel 🕓
+
+<br />
+
+---
+## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély 🕓
+
+SFÉ értékek beálítása, balanszolása.
+
+Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
+
+| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
+| --------------- | :---------: | :---------: | ----------------------- |
+| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
+| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
 
 <br />
 
