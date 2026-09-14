@@ -40,6 +40,9 @@
 ---
 ## Kombó-folyamatok feltérképezése
 
+- Orvtámadás: csak az első támadásra vonatkoznak a bónuszok!!!
+
+__
 - Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
 - Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
 - Szilánk elemzés: láncolt tápolás
