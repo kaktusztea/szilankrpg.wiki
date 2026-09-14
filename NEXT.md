@@ -3,25 +3,15 @@
 <br />
 
 ---
-## Pók, Biztos kezű mászó fortélyok
-
- - külön-külön két fortély-slotot és 12 KP-t kér két különböző mászás-büntetésre
- - egy összevont fortély talán jobb lenne. Az lehetne a "Pók".
- - Biztos kezű mászó: hogy passzol a "Kézettség mentődobás" tervhez?
-
-<br />
-
----
 ## Fortély Alapeset to Harci helyzet
 
-
+Átnézni.
 ### Alapesetek: 4 szekcióra bontani őket a webapp-ban
 
 - Harci: Harc fülre
 - Távharci: Távharci fülre
 - Mágia: Misztikus fül
 - Minden egyéb: Aktív fül
-
 
 ### Nyitott
 
@@ -92,11 +82,10 @@ __
 ## Kombó-folyamatok feltérképezése
 
 - Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
-- A manőver-tuningoló fortélyok chat-ből lehet továbbmenni
 - Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat
+- Szilánk elemzés: láncolt tápolás
 
 <br />
-
 
 ---
 ## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély 🕓
