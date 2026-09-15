@@ -2,6 +2,13 @@
 
 <br />
 
+## [STUDY.szabalykonyv_todo_audit](STUDY.szabalykonyv_todo_audit)
+
+Pótolni a hiányzó részeket.
+
+<br />
+
+---
 ## [webapp data layer egyszerüsítések](ADR.webapp.datalayer.egyszerusitesek)
 
 Átnézni. Óvatosan, mert sok helyen elvészhet a mechanika alkalmazási lánc!
