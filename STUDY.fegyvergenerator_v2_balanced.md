@@ -46,12 +46,22 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 - **Forgatás a "fegyvermód set"-ben** → **igen**, a Forgatás a fegyvermód set része (megszorító elem: adott Aktor csak adott forgatással).
 
+### ✅ Scope-döntések (lezárva)
+
+- **Rúnázás, mágikus felszerelések** — **külön kezelve**, nem része ennek a generátornak
+  (lásd [STUDY: Varázstárgyak](STUDY.varazstargyak)). A generátor scope-ja: **nem-mágikus közelharci fegyverek**.
+- **Távfegyverek (hajító / lő)** — **kizárva** ebből a generátorból (külön távharc alrendszer).
+- **Pajzsok** — külön alrendszer (nem ez a generátor).
+- **Sebesség-módosító Aktorok** — **nem bővítjük**: a Sebesség lépcsős, nem finomhangoló eszköz
+  (lásd Balansz teszt → szintfüggő támadásszám). Marad a jelenlegi (íves + hosszúkardhossz lándzsahegy `+1`).
+
 ### ⭕ Még nyitott
 
-- **Rúnázás, mágikus felszerelések** — kidolgozni. Lásd: [STUDY: Varázstárgyak](STUDY.varazstargyak).
-- **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** — az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás).
-- **Sebesség-módosító Aktorok** — jelenleg csak az íves + hosszúkardhossz lándzsahegy lassít (`+1`). Marad-e ennyi, vagy bővítsük? (Alacsony prioritás, "nem kér kenyeret".)
-- **További fonákok** — a legtöbb paraméternek már van fonákja (lásd táblák); a maradék finomhangolás játékteszt után.
+- **Ár-modell** — paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
+- **Speciális fegyverek** (Garott, Méregfog, Béltépő, Csatacsákány-beakadás, Kopja, Urumi,
+  hárítófegyverek, Puszta kéz) — best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel? Döntendő.
+- **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** — az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás; integráció).
+- **További fonákok** — finomhangolás játékteszt után.
 
 <br />
 
@@ -61,15 +71,18 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 <br />
 
-### VÉ csökkentés változtatás
+### VÉ csökkentés ✅ DÖNTÖTT
 
 ```
-0 + k20T: Pengehátrány ⭕ÚJ
-1 + K20T: Alappenge
+0 + k20T: Pengehátrány
+1 + k20T: Alappenge (azonos pengeméret)
 2 + k20T: Pengeelőny
 ```
 
-Ez azért kell, hogy az apró fegyveres sok-támadásos "varrógépek" ne csökkentsenek több VÉ-t, mint mondjuk egy kardos.
+Ez azért kell, hogy az apró fegyveres sok-támadásos "varrógépek" ne csökkentsenek több VÉ-t,
+mint mondjuk egy kardos. Ez a `0/1/2 + k20T` a **döntött modell** — felváltja az
+`ADR.ve.csokkentes` korábbi `1/2/2/3 + k20T` alapját. (A reach előnye is ezen a folytonos
+VÉ-csökkentésen keresztül jelentkezik — lásd Megoldott döntések → Fegyverelőny.)
 
 <br />
 
@@ -636,6 +649,10 @@ szálfegyver nyél
 ---
 ## Példafegyverek Fegyverhossz paraméterre
 
+> Ez illusztratív kategória-besorolás. A **mérvadó, generált harcértékek** a
+> [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) doksiban vannak — az alábbi példák mind
+> **kiszámíthatók a generátorból** (a korábbi ⭕ jelölések feloldva).
+
 ```
 0.kategória: TÉ/VÉ=0, SP:+0
 - Kemény,tompa tárgy (Kő)
@@ -647,10 +664,10 @@ szálfegyver nyél
 
 2.kategória: TÉ/VÉ=2, SP:+2
 - Romboló fegyverek
-- Rövid kard ⭕
-- Buzogány ⭕
-- Csatabárd ⭕
-- Csatacsákány ⭕
+- Rövid kard
+- Buzogány
+- Csatabárd
+- Csatacsákány
 
 3.kategória: TÉ/VÉ=3, SP:+3
 - Hosszú kard (1m)
@@ -669,8 +686,8 @@ szálfegyver nyél
 - Alabárd (kétkezes)
 
 12.kategória: TÉ/VÉ=12, SP:+5
-- Lándzsa-hosszú⭕ (kétkezes)
-- Hosszú bot⭕
+- Lándzsa-hosszú / Pika (kétkezes)
+- Hosszú bot
 ```
 
 ```
@@ -1186,3 +1203,40 @@ Naginata (vágóél-íves-nagy, vágó-íves)
   TÉ:14, VÉ:14, SP:+11, Átütés:0, Sebesség:11
   Forgatás: kétkezes, Fegyverhossz: 12
 ```
+
+<br />
+
+---
+## Speciális fegyverek (generátoron kívül)
+
+Ezek NEM a mátrix-generátorból származnak — egyedi mechanikájuk vagy védekező szerepük miatt
+kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
+
+### Védekező (hárító) fegyverek — nem támadnak
+- **Alkarvédő** — csak `≤1` pengés fegyver ellen hárít; támadásra nem.
+- **Tonfa** — hárító, csak `≤1` pengés ellen.
+- **Csatakesztyű** — hárító (kardvívó kéz).
+- **Köpeny** — hárító, legfeljebb `1` penge hosszú fegyver ellen; nem sebez.
+
+### Pusztakezes / ököl-kiegészítők
+- **Puszta kéz** — FP-sebzés (minden `5.` FP → `1` ÉP); belharcban jobb értékek.
+- **Vasököl / páncélkesztyű** — ökölharc-erősítő, kis zúzó.
+- **Markolatgomb** — a kard gombjával ütés; Vasököl-értékek.
+- **Tőr, ököl** — tenyérbe rejtett ököltőr, szúró.
+
+### Orv- és beakadó fegyverek
+- **Garott** — fojtóhurok; Orvtámadás után belharc, `+8` SP az `1.` körben, utána `+4`/kör.
+- **Méregfog** — sebzéskor a tárolt mérget befecskendezi.
+- **Béltépő** — beakad a testbe (páncélosnál mindig, páncéltalannál `K6` 1–2); `+5` SP, ha `≥11` a sebzés.
+
+### Lovas szálfegyver
+- **Kopja, harci** — csak lovon; roham `+10` SP; Erőbónusz `0` (a ló lendülete már beépítve).
+- **Kopja, torna** — puhafa, lovagi tornákra (alacsony SP).
+
+### Generált, de egyedi szabállyal (a [fegyverlistában](STUDY.fegyvergenerator_v2_fegyverlista) `(spec)` jelöléssel)
+- **Kriszkés** — páncéltalan szúrásnál `+3` SP; páncélszúrásra nem jó.
+- **Tőr, páncélszúró** — belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
+- **Meneth** — íves extrák; SFÉ duplán számít ellene.
+- **Csatacsákány** — páncéltörő; ~`50%` esély, hogy beragad és nem húzható ki harc közben.
+- **Ostorkard (Urumi)** — hajlékony; Mesterfegyver-fok nélkül önsebzés-kockázat.
+- **Pugoss / Ramiera** — KF: a különleges fogások ismerete nélkül sima tőr-értékek.
