@@ -31,11 +31,10 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 - **Paraméter: Átütés — miből származzon?** → **három forrásból, NEM a puszta fegyverméretből:** (1) **Aktor** (pl. lándzsahegy-keskeny `+4`, buzogányfej-szöges `+2`, pengehegy-kard `+1`); (2) **nehéz/súlyos súly** választható `+Átütés` módja (`+1`/`+2` az SP helyett); (3) **alapanyag** (álomfém `+2`). Az Átütés tudatos konstrukciós döntés.
 
-- **Fegyverelőny (reach) meghatározása** → **egységesített, a fegyverhossz-kategóriák különbségére kulcsolt szabály** (Márk kérése), Bálint `MIN 2` gondolatával összhangban:
-  - különbség `1–2`: a hosszabb fegyveres az első összecsapásban Kezdeményezés-előnyt kap (`+2`)
-  - különbség `3–4`: első körben `+2` TÉ, és az ellenfél nem támadhat, amíg egy mozgásakcióval "be nem lép"
-  - különbség `5+`: ostrom jellegű fölény (pl. lándzsa vs tőr) — több kör is kell a táv bezárásához
-  - **Fonák:** a hosszú fegyver a **Beszorított** állapotban (kat. 7 és 9 tag) hátrányba kerül — ha az ellenfél bejut, romlik a Sebesség és a TÉ. A reach kétélű.
+- **Fegyverelőny (reach) meghatározása** → **nincs új szabály — a meglévő, folytonos mechanika kezeli.**\
+  A reach-et a **pengeméret-különbség alapú VÉ-csökkentés** adja (`ADR.ve.csokkentes`): a hosszabb fegyver többet csökkent az ellenfél VÉ-jén, tehát az előny a védekezés gyorsabb leépülésében jelentkezik — nem kell ad-hoc kivétel (nincs KÉ-előny, első körös +TÉ vagy „be nem lép" gate).
+  **Fonák:** a hosszú fegyver a **Beszorított** állapotban (kat. 7 és 9 tag) hátrányba kerül — ha az ellenfél bejut, romlik a Sebesség/TÉ. Így a reach a meglévő karokkal kétélű, új szabály nélkül.
+  (Ez feloldja a Bálint `MIN 2` / Márk „egységesítés" vitát is: a küszöbök helyett a folytonos VÉ-csökkentés a válasz.)
 
 - **Több Ideás fegyverek tárolása** → **bázis-sablon + példány-szintű Idea mező.** A fegyver a bázisparamétereivel tárolódik (Idea nélkül); az Idea szint a karakter konkrét példányán van, a generátor abból számol. Nem kell 4 sor a Slan kardhoz — 1 sablon + a példány Idea-ja. A névvariáns (slan / slan-mesteri…) csak megjelenítési címke. Illeszkedik a webapp fegyver-property modelljéhez.
 
