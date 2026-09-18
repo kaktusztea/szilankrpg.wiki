@@ -69,26 +69,22 @@ Olyan rontás után, ami végzetes lenne, lehetne mentődobást tenni.
 
 ### Terv
 
-- Vállalás (1,2,3) értékébe beforgatható X Tulajdonság. Ennyi pont-rontás semlegesítődik.
-  - Lásd lenn a Mászás példával. De ezt tegyük általánossá.
+- Vállalás (1,2,3) értékébe beforgathatóak egy konkrét Tulajdonság pontjai. Ennyi vállalás-kritikus-rontás pont semlegesítődik. Nem kötelező az összeset.
 - KM mondja meg, hogy melyik Tulajdonság.
 - Az alapos pihenésig a "bevetett" Tulajdonság stabilan lecsökken.
+
+### Példa mentődobásra: Mászás képzettség
+
+Rontott mászás képzettségpróba, jön a mentődobás.
+- Dobásmódosító: `-3` (rontás miatt)
+- Vállalás: a játékos beveti egészen a maximumig: `+3` → ekkor `1,2,3` lenne a végzetes hiba a végén, a Vállalás-dobáson
+- Erő: `+2`  → beveti mind a `2` pontot, **Erő** értéke ez után: `+0`-ra csökken.
+- Képzettségdobás jön
+- Vállalás dobás jön (függetlenül a k.dobás eredményétől): csak az`1`-es vállalás-dobás-érték esetén van végzetes hiba (a bevetett `2` Erő pont mérséklése miatt).
 
 ### Kérdés
 
 Csak fizikaiak,, vagy szellemi Tulajdonságok is beforgathatóak legyenek?
-
-### Példa mentődobásra: Mászás képzettség
-
-Vállalás módosítón keresztül lehessen bevetni az Erőt?
-- Erő-nyi Vállalás pont-rontás semlegesítődik.
-- A jeleneten belül el is fogy.
-
-Pl: rontott mászás, mentés próba jön (új dobás)
-- Erő: `+2`
-- `-3` a rontás miatt
-- Vállalás: `+3` → `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` vállalás-dobás-érték esetén van végzetes hiba.
-- Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
 
 <br />
 
