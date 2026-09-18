@@ -38,11 +38,11 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 - **Több Ideás fegyverek tárolása** → **bázis-sablon + példány-szintű Idea mező.** A fegyver a bázisparamétereivel tárolódik (Idea nélkül); az Idea szint a karakter konkrét példányán van, a generátor abból számol. Nem kell 4 sor a Slan kardhoz → 1 sablon + a példány Idea-ja. A névvariáns (slan / slan-mesteri…) csak megjelenítési címke. Illeszkedik a webapp fegyver-property modelljéhez.
 
-- **Szúró TÉ bónusz (a régi `⭕+X TÉ`)** → **NEM adunk flat TÉ bónuszt a szúró típusnak.** A szúró pontosságát a `pontos` paraméter (`+2` Pontra támadás, csak pengehegy) és az Aktor Átütés fejezi ki. A szúró módok már jó SP-t kapnak könnyű vért ellen (`+2/+3`, lásd típus×páncél mátrix); egy plusz flat TÉ átfedne a `pontos`-sal és felülerősítené a szúrást (a balansz teszt ezt igazolta).
+- **Szúró TÉ bónusz (a régi `⭕+X TÉ`)** → **NEM adunk flat TÉ bónuszt a szúró típusnak.** A szúró pontosságát a `pontos` paraméter (`+2` Pontra támadás, csak pengehegy) és az Aktor Átütés fejezi ki. A szúró módok már jó SP-t kapnak könnyű vért ellen (`+2/+3`, lásd sebzésjelleg×páncél mátrix); egy plusz flat TÉ átfedne a `pontos`-sal és felülerősítené a szúrást (a balansz teszt ezt igazolta).
 
 - **Alabárd ne legyen "ultimate fegyver"** → **igazolva, hogy nem az.** A 3 mód (vágó-íves-nagy / lándzsahegy-szúró / buzogányfej-zúzó) látszólag mindent tud, DE a tempó-teszt szerint az **egyik legalacsonyabb throughput** (lassú: Sebesség `12–13`), és minden dedikált fegyver megveri a saját terepén. Fonák-csomag: lassú + nehéz (Erő-követelmény) + fanyelű (Fegyvertörés `+2` ellene) + akadály `1` + **mód-váltás tempó-költség** (egy összecsapásban gyakorlatilag 1 módot használsz). A sokoldalúság **stratégiai** (ellenfélhez mód-választás), nem **taktikai** (nem spammelhető). Értékei maradnak.
 
-- **buzogányfej-szöges sebzéstípusa** → **Zúzó** (a szöges kialakítás a páncélba nyomódik, mint a tollas buzogány), SP `+1`, Átütés `2`, VÉ `-3`.
+- **buzogányfej-szöges sebzésjellege** → **Zúzó** (a szöges kialakítás a páncélba nyomódik, mint a tollas buzogány), SP `+1`, Átütés `2`, VÉ `-3`.
 
 - **Forgatás a "fegyvermód set"-ben** → **igen**, a Forgatás a fegyvermód set része (megszorító elem: adott Aktor csak adott forgatással).
 
@@ -69,7 +69,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ---
 ## SP Alap számítása
 
-Sebzéstípusok (4) szekció alatt találhatóak a képletek ↓
+Sebzésjellegek (4) szekció alatt találhatóak a képletek ↓
 
 <br />
 
@@ -100,6 +100,22 @@ Példa: Hosszúkard
    • vágóél-egyenes-átlagos
 ```
 
+### Elsődleges vs. másodlagos aktor
+
+Egy fegyver Aktor-listája **rangsorolt** — ez képződik le az éles **Sebzéstípus** mechanikára
+(`064_02_05_fegyver_sebzes_jellege_tipusa`):
+
+- **Elsődleges aktor** = a lista **első** eleme → a fegyver alap sebzésmódja. Ha a karakter nem
+  jelent be mást, mindig ezt használjuk. **Nincs** büntetés.
+- **Másodlagos aktor(ok)** = a lista **többi** eleme (**lehet több is**) → támadás előtt
+  bejelenthető, ekkor a Sebzésdobás `Hátrány-1` módosítót kap.
+- **Alkalmatlan** = amire a fegyvernek **nincs** aktora (se nem elsődleges, se nem másodlagos) →
+  nem generált mód; ha a KM engedi, `Hátrány-2` a Sebzésdobásra.
+
+Ez a rang **nem** flat SP-büntetés (a másodlagos mód bázisértékei ugyanúgy számítódnak), hanem a
+Sebzésdobás szituációs Hátránya. A generátor minden Aktor-módhoz kiírja a `Sebzéstípus`-t
+(elsődleges / másodlagos), a `Jelleg` oszlop pedig a sebzés jellegét (szúró / vágó / zúzó) adja.
+
 ## 🗡️ Fegyver Harcértékek (végső)
 
 Ezek az egyes fegyverek végleges értékei, amiket a játékban használunk majd. Mindegyik a lejjebb található **Fegyverparaméterekből** származik le. A korábbi "Pengehossz" kifejezés helyett "Fegyverhossz" lesz és a jelentése is kicsit eltér.
@@ -112,16 +128,16 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
   VÉ
   Aktor (vágóél-egyenes-átlagos; pengehegy...)
   SP
-  Sebzéstípus
+  Sebzésjelleg
   Átütés
   Sebesség
   Forgatás (1k, mk, kk)
 
   Példa:
    • 1.Hosszúkard (vágóél-egyenes-átlagos)  → elsődleges támadási forma
-      TÉ: 9, VÉ:10, SP:+3, Sebzéstípus: vágó-egyenes, Átütés:0, Sebesség:x, Forgatás: egykezes
+      TÉ: 9, VÉ:10, SP:+3, Sebzésjelleg: vágó-egyenes, Átütés:0, Sebesség:x, Forgatás: egykezes
    • 2.Hosszúkard (pengehegy)       → másodlagos támadási forma
-      TÉ: 10, VÉ:12, SP:+4, Sebzéstípus: szúró, Átütés:1, Sebesség        ⭕dummy értékek!⭕
+      TÉ: 10, VÉ:12, SP:+4, Sebzésjelleg: szúró, Átütés:1, Sebesség        ⭕dummy értékek!⭕
 
 2. Fegyverhossz (n)
 
@@ -140,20 +156,20 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 
 ---
 ---
-## Sebzéstípusok (4)
+## Sebzésjellegek (4)
 
 - A Szúró típusnál nem számít az erőkar, mert nem csapást végzünk.
 - Így Szúró sebzésnél **NEM** számít a "Súly" paraméter SP deltája‼️
 - Például egy kisebb, "egykezes", **DE NEHÉZ** csatabárdnak lehet nagy sebzése.
 
-### Típus × páncél mátrix (a szituációs balansz LELKE)
+### Sebzésjelleg × páncél mátrix (a szituációs balansz LELKE)
 
-A sebzéstípus a páncél **fajtájától** függően kap bónuszt VAGY büntetést (flat SP delta, az
+A sebzésjelleg a páncél **fajtájától** függően kap bónuszt VAGY büntetést (flat SP delta, az
 SFÉ-levonás mellett). Így minden fegyver szituáció-függően jó → nincs "mindent vivő".
 Páncélosztályok: csupasz | puha (posztó/kabát) | bőr | fém-hajlékony (lánc/sodrony) |
 fém-merev (pikkely/lemez).
 
-| Sebzéstípus | csupasz | puha | bőr | lánc | pikkely/lemez | Jellem |
+| Sebzésjelleg | csupasz | puha | bőr | lánc | pikkely/lemez | Jellem |
 |---|---|---|---|---|---|---|
 | **Zúzó** | `0` | `0` | `+1` | `+3` | `+3` | Páncéltörő; húson gyenge |
 | **Szúró** | `+2` | `+3` | `+1` | `0` | `-3` | Réseket talál; merev vérten lecsúszik |
@@ -167,7 +183,7 @@ csökkenti az effektív SFÉ-t.
 
 > **Tudatos eltérés az éles rendszertől + kognitív teher.** Az éles rendszer (`069_02_SFE`,
 > `ADR.pancel.struktura.kutatas`) szándékosan **egyetlen Fizikai SFÉ**-re egyszerűsödött, és a
-> sebzéstípus-hatás ott **csak bónusz** (büntetés nélkül) → a cél a gyorsaság volt az asztalnál.
+> sebzésjelleg-hatás ott **csak bónusz** (büntetés nélkül) → a cél a gyorsaság volt az asztalnál.
 > Ez a mátrix visszahoz büntetéseket, de a teher minimális marad, mert:
 > - A módosító a **támadó SP-oldalán** van, **nem a védő SFÉ-jén** → a védő továbbra is **egyetlen
 >   fix SFÉ**-t von le, a k10 pillanatában, a típus bejelentésére várás nélkül (az éles egyszerűsítés
@@ -184,7 +200,7 @@ Közös SP-képlet minden típusnál:
 SP = Fegyverhossz SP + Aktor SP + Alapanyag SP + Idea SP + Erőbónusz
      (+ Súly SP delta → DE szúrásnál NEM!)
      (+ pengés +1, láncos +1, ha van)
-     + Típus×páncél módosító (fenti mátrix)
+     + Sebzésjelleg × páncél módosító (fenti mátrix)
 ```
 
 ### 💥Szúró
@@ -232,7 +248,7 @@ SP = Fegyverhossz SP + Aktor SP + Alapanyag SP + Idea SP + Erőbónusz
 | Pikkely      | `15`     | `13–17`                                   |
 | Lemez        | `20`     | `15–23`                                   |
 
-#### Sebzéstípus × páncél (lásd a mérvadó mátrixot a Sebzéstípusok szekcióban)
+#### Sebzésjelleg × páncél (lásd a mérvadó mátrixot a Sebzésjellegek szekcióban)
 
 ```
               csupasz  puha  bőr  lánc  pikkely/lemez
@@ -276,7 +292,7 @@ Az Aktor SP delta azt fejezi ki, hogy mennyire hatékony sebzőfelület az adott
 |---|---|---|---|---|---|---|
 | botvég | `+0` | `0` | `0` | `0` | `0` | Alap referencia. Tompa, kerek vég, minimális sebzőhatás. A bot sebzése a fegyverhosszból és súlyból jön. |
 | buzogányfej-tompa | `+2` | `0` | `0` | `-2` | `0` | Koncentrált tömeg, nagyobb roncsolás. A VÉ:`-2` a fejnehézség miatti nehezebb hárítást modellezi. |
-| buzogányfej-szöges | `+1` | `2` | `0` | `-3` | `0` | Sebzéstípus: Zúzó. A szögek nem szúrnak, hanem betörik/benyomják a páncélt. Kisebb felületi roncsolás, de az Átütés kompenzál páncélosok ellen. |
+| buzogányfej-szöges | `+1` | `2` | `0` | `-3` | `0` | Sebzésjelleg: Zúzó. A szögek nem szúrnak, hanem betörik/benyomják a páncélt. Kisebb felületi roncsolás, de az Átütés kompenzál páncélosok ellen. |
 
 ### 💥 Szúró Aktorok (pengehegyek)
 
@@ -327,7 +343,7 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 
 ### Összefoglaló tábla (mérvadó)
 
-| Aktor | Sebzéstípus | SP delta | Átütés | TÉ delta | VÉ delta | Sebesség delta | Megjegyzés |
+| Aktor | Sebzésjelleg | SP delta | Átütés | TÉ delta | VÉ delta | Sebesség delta | Megjegyzés |
 |---|---|---|---|---|---|---|---|
 | botvég | Zúzó | `+0` | `0` | `0` | `0` | `0` | Referencia |
 | buzogányfej-tompa | Zúzó | `+2` | `0` | `0` | `-2` | `0` | Fejnehéz → nehezebb hárítás |
@@ -358,7 +374,7 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 
 1. Az Aktor SP delta tartománya szűk: `0–6`. A nagy SP különbségeket a fegyverhossz (`+0`…`+5`), a súly (`+0`…`+2`), az alapanyag (`-5`…`+2`) és az Erőbónusz (`+0`…`+5`) adják. Az Aktor a "finomhangolás".
 2. Szúró Aktorok SP deltája kicsit magasabb, mert a Súly SP delta nem számít szúrásnál – ez kompenzálja azt a hiányt.
-3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (ahogy a sebzéstípusoknál is jelezve: "TÉ/VÉ:`+2` alkotáskor"), mert az egyenes él jobb hárításra és pontosabb csapásra.
+3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (ahogy a sebzésjellegeknél is jelezve: "TÉ/VÉ:`+2` alkotáskor"), mert az egyenes él jobb hárításra és pontosabb csapásra.
 4. Vágó-íves Aktorok SP-ben erősebbek, de a Sebesség hátrány (`+1` az átlagos és nagy méretűeknél) és a TÉ/VÉ bónusz hiánya kiegyensúlyozza őket. Ez a trade-off: íves = több sebzés, de lassabb és pontatlanabb.
 5. Buzogányfejek VÉ:`-2` hátrányt kapnak – a fejnehéz fegyverekkel nehezebb hárítani, cserébe erősebb a sebzés vagy az Átütés. A VÉ hátrány kumulálódik a harc során, így érezhetőbb fonák, mint egy TÉ levonás lenne.
 6. Háromszintű vágóélek (rövid/átlagos/nagy): a méret növekedésével az SP delta nő (`+0`/`+1`/`+2` egyenesnél, `+1`/`+2`/`+3` ívesnél), de a TÉ/VÉ bónusz plafonál (`+2`-nél), mert a fegyverhossz paraméter már amúgy is ad TÉ/VÉ-t a nagyobb fegyvereknél.
@@ -387,84 +403,84 @@ fegyverhossz kategória
 
 aktorok 🔁   (⚠️ mérvadó értékek: lásd "Aktorok → SP értékek" szekció)
   • botvég
-    • sebzéstípus: zúzó
+    • sebzésjelleg: zúzó
     • SP: +0
   ━━━━━━━━
   • buzogányfej-tompa
-    • sebzéstípus: zúzó
+    • sebzésjelleg: zúzó
     • SP: +2
     • VÉ: -2
   • buzogányfej-szöges
-    • sebzéstípus: zúzó
+    • sebzésjelleg: zúzó
     • SP: +1
     • átütés: 2
     • VÉ: -3
   ━━━━━━━━
   • pengehegy-apró
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +0
   • pengehegy-tőr
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +1
   • pengehegy-kard
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +2
     • átütés: 1
   ━━━━━━━━
   • vágóél-egyenes-rövid
-    • sebzéstípus: vágó-egyenes
+    • sebzésjelleg: vágó-egyenes
     • SP: +0
     • TÉ/VÉ: +1
   • vágóél-íves-rövid
-    • sebzéstípus: vágó-íves
+    • sebzésjelleg: vágó-íves
     • SP: +1
 
   • vágóél-egyenes-átlagos
-    • sebzéstípus: vágó-egyenes
+    • sebzésjelleg: vágó-egyenes
     • SP: +1
     • TÉ/VÉ: +2
   • vágóél-íves-átlagos
-    • sebzéstípus: vágó-íves
+    • sebzésjelleg: vágó-íves
     • SP: +2
     • +1 sebesség (lassabb a vágóív miatt)
 
   • vágóél-egyenes-nagy
-    • sebzéstípus: vágó-egyenes
+    • sebzésjelleg: vágó-egyenes
     • SP: +2
     • TÉ/VÉ: +2
   • vágóél-íves-nagy
-    • sebzéstípus: vágó-íves
+    • sebzésjelleg: vágó-íves
     • SP: +3
     • +1 sebesség (lassabb a vágóív miatt)
   ━━━━━━━━
   • lándzsahegy-rövid-átlagos
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +3
     • átütés: 2
   • lándzsahegy-rövid-széles
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +4
     • átütés: 0
   • lándzsahegy-rövid-keskeny
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +2
     • átütés: 4
   • lándzsahegy-tőrhossz
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +4
     • átütés: 0
   • lándzsahegy-rövidkardhossz
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +5
     • átütés: 0
   • lándzsahegy-hosszúkardhossz
-    • sebzéstípus: szúró
+    • sebzésjelleg: szúró
     • SP: +6
     • átütés: 0
     • +1 sebesség (lassabb a nagy fej miatt)
   ━━━━━━━━
   • kampós-vég
-    • sebzéstípus: nincs
+    • sebzésjelleg: nincs
     • SP: +0
     • Lábkirántás Manőverre: +2    🔗fegyverhossz: 9+
 
@@ -686,7 +702,7 @@ X. Speciális kategória
 ## Validáció
 
 > **Nem cél a régi éles fegyvertáblához igazodni** → ez új rendszer, a mérce a balansz és a
-> szituáció-függő egyediség. A példák a végleges modellel (típus×páncél mátrix) készültek;
+> szituáció-függő egyediség. A példák a végleges modellel (sebzésjelleg×páncél mátrix) készültek;
 > a teljes gépi számítás: `szilank.code/code/fegyvergenerator_balansz.py` (regresszió: MIND OK).
 
 ### Hosszúkard (Erő=2) → a két mód szituáció-függő
@@ -769,9 +785,9 @@ buzogány veri. Nincs mindent vivő fegyver.
 > A szkript **reprodukálja** a lenti Konkrét fegyverek GAME értékeit (regresszió: MIND OK),
 > a könnyű=`-1` SP döntés két értéket állít (Kés vágó `+2`→`+1`, Kő `-1`→`-2`).
 
-**Módszer.** Effektív sebzés = `k20_átlag(10,5) + SP_flat + Erő + típus×páncél-módosító − (SFÉ − Átütés)`,
-sebesülés-kategóriában (`ÉP/4 ≈ 9`). A típus×páncél-módosító a mátrixból jön (bónusz ÉS büntetés →
-lásd Sebzéstípusok szekció). Tempó-súlyozás: `kategória / Sebesség` (magasabb = jobb throughput,
+**Módszer.** Effektív sebzés = `k20_átlag(10,5) + SP_flat + Erő + sebzésjelleg×páncél-módosító − (SFÉ − Átütés)`,
+sebesülés-kategóriában (`ÉP/4 ≈ 9`). A sebzésjelleg×páncél-módosító a mátrixból jön (bónusz ÉS büntetés →
+lásd Sebzésjellegek szekció). Tempó-súlyozás: `kategória / Sebesség` (magasabb = jobb throughput,
 mert a gyorsabb fegyver többször támad).
 
 **Eredmény → mundán fegyverek (Idea 0, acél), tempó-győztes páncélonként:**
@@ -790,7 +806,7 @@ de mindkét szélen kikap (tőr a páncéltalannál, buzogány a lemeznél).
 - **Alabárd** a 3 módja ellenére a **legalacsonyabb** tempó-throughput (Sebesség `12–13`) → a
   sokoldalúság stratégiai, nem taktikai. NEM ultimate.
 - **Idea/legendás fegyverek** (Slan kard, Mara-Sequor) a hús és a könnyű vért ellen vezetnek →
-  ez a szándékolt, ár- és narratív-gate-elt "pénz/ritkaság vesz erőt" tengely. DE a típus×páncél
+  ez a szándékolt, ár- és narratív-gate-elt "pénz/ritkaság vesz erőt" tengely. DE a sebzésjelleg×páncél
   büntetés miatt **fém vért ellen nem dominálnak**: a Mara-Sequor (vágó-íves) lemez ellen `0.00`
   effektív kategória, míg egy olcsó Kétkezes buzogány `0.50` → a páncélos ellenfél válasza a zúzó,
   nem a legendás penge. Így egy legendás fegyver is szituáció-függő.
@@ -831,7 +847,7 @@ MAGAS+lemez HK=12  3   3   2   2   2   2   2   2   1   1
 egy sávon belülre esik (nulla hatás), ritkán viszont egy egész támadást levág (szikla). Ezért a
 Sebesség NEM finomhangoló: csak akkor használjuk, ha egy fegyvert szándékosan egy lassabb
 attack-sávba akarunk tenni, és ilyenkor a fenti táblával ellenőrizzük a küszöböt. A **finomhangolás
-a folytonos karokon** történjen: SP, VÉ, típus×páncél mátrix, Átütés, Erő-követelmény.
+a folytonos karokon** történjen: SP, VÉ, sebzésjelleg×páncél mátrix, Átütés, Erő-követelmény.
 
 > **Caveat a fenti tempó-teszthez:** a "kat / Sebesség" throughput-metrika a Sebesség-et folytonosnak
 > kezeli, ezért **túlbecsüli** a kis Sebesség-különbségek hatását. A valós játék egész támadásszámmal
@@ -869,8 +885,8 @@ kapcsolódások és tudatos eltérések:
   `+1 Felszerelés pont` és az övön hordható paraméterek ebbe illeszkednek.
 
 **Tudatos eltérések (az új rendszer célja szerint):**
-- **Típus×páncél mátrix (bónusz + büntetés)** → az éles `csak bónusz` + egyetlen SFÉ modellhez képest.
-  Indoklás és kognitív-teher elemzés: lásd a Sebzéstípusok → mátrix szekció keretes megjegyzését.
+- **Sebzésjelleg × páncél mátrix (bónusz + büntetés)** → az éles `csak bónusz` + egyetlen SFÉ modellhez képest.
+  Indoklás és kognitív-teher elemzés: lásd a Sebzésjellegek → mátrix szekció keretes megjegyzését.
 - **Agóra VÉ csökkentés** (`0/1/2 + k20T`) → lefelé hangolt javaslat a döntött `ADR.ve.csokkentes`
   alaphoz (`1/2/2/3 + k20T`) képest, hogy az apró-fegyveres "varrógépek" ne csökkentsenek túl sok VÉ-t.
 - **könnyű = −1 SP, szúró nincs flat TÉ, legendás anyagok** → mind az új balansz-logikából, nem az
