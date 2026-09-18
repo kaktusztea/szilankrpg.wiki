@@ -30,7 +30,7 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 ### Közelharci
 
 | Fegyver          | Mód (Aktor)          | Típus        |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás |  Fh | Megj.                        |
-| ---------------- | -------------------- | ------------ | --: | --: | --: | -----: | ---: | -------- | --: | ---------------------------- |
+| ---------------- | -------------------- | ------------ | ---:| ---:| ---:| ------:| ----:| -------- | ---:| ---------------------------- |
 | Kés              | vágóél-íves-rövid    | vágó-íves    |   1 |   1 |  +1 |      0 |    5 | egykezes |   0 |                              |
 |                  | pengehegy-apró       | szúró        |   1 |   1 |  +1 |      0 |    5 | egykezes |   0 |                              |
 | Tőr              | vágóél-egyenes-rövid | vágó-egyenes |   3 |   3 |  +2 |      0 |    6 | egykezes |   1 |                              |
@@ -54,7 +54,7 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 ### Kardvívó
 
 | Fegyver                   | Mód (Aktor)            | Típus        |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás               |  Fh | Megj.              |
-| ------------------------- | ---------------------- | ------------ | --: | --: | --: | -----: | ---: | ---------------------- | --: | ------------------ |
+| ------------------------- | ---------------------- | ------------ | ---:| ---:| ---:| ------:| ----:| ---------------------- | ---:| ------------------ |
 | Kard, rövid               | vágóél-egyenes-rövid   | vágó-egyenes |   4 |   4 |  +3 |      0 |    6 | egykezes               |   2 |                    |
 |                           | pengehegy-tőr          | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                    |
 | Kard, hosszú              | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                    |
@@ -109,24 +109,24 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 
 ### Lándzsavívó
 
-| Fegyver | Mód (Aktor) | Típus | TÉ | VÉ | SP | Átütés | Seb. | Forgatás | Fh | Megj. |
-|---|---|---|--:|--:|--:|--:|--:|---|--:|---|
-| Lándzsa, átlagos | lándzsahegy-rövid-átlagos | szúró | 10 | 10 | +9 | 2 | 9 | kétkezes | 9 |  ⚠️párbaj:VÉ0 |
-| Lándzsa, keskeny hegyű | lándzsahegy-rövid-keskeny | szúró | 10 | 10 | +8 | 4 | 9 | kétkezes | 9 | páncéltörő ⚠️párbaj:VÉ0 |
-| Lándzsa, széles hegyű | lándzsahegy-rövid-széles | szúró | 10 | 10 | +10 | 0 | 9 | kétkezes | 9 |  ⚠️párbaj:VÉ0 |
-| Pika, keskeny hegyű | lándzsahegy-rövid-keskeny | szúró | 13 | 13 | +8 | 4 | 10 | kétkezes | 12 | páncéltörő ⚠️párbaj:VÉ0 |
-| Pika, széles hegyű | lándzsahegy-rövid-széles | szúró | 13 | 13 | +10 | 0 | 10 | kétkezes | 12 |  ⚠️párbaj:VÉ0 |
-| Szigony, egykezes | lándzsahegy-tőrhossz | szúró | 5 | 5 | +8 | 0 | 6 | másfélkezes | 5 |  |
-| Szigony, kétkezes | lándzsahegy-rövid-átlagos | szúró | 9 | 9 | +8 | 2 | 8 | kétkezes | 9 |  |
-| Alabárd | vágóél-íves-nagy | vágó-íves | 6 | 10 | +10 | 0 | 13 | kétkezes | 9 | 3 mód: V/S/Z ⚠️párbaj:VÉ0 |
-|  | lándzsahegy-rövid-átlagos | szúró | 6 | 10 | +9 | 2 | 12 | kétkezes | 9 |  ⚠️párbaj:VÉ0 |
-|  | buzogányfej-tompa | zúzó | 6 | 8 | +9 | 0 | 12 | kétkezes | 9 |  ⚠️párbaj:VÉ0 |
-| Bot, hosszú | botvég | zúzó | 7 | 7 | +5 | 0 | 7 | kétkezes | 7 | Z |
+| Fegyver                | Mód (Aktor)               | Típus     |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás    |  Fh | Megj.                     |
+| ---------------------- | ------------------------- | --------- | ---:| ---:| ---:| ------:| ----:| ----------- | ---:| ------------------------- |
+| Lándzsa, átlagos       | lándzsahegy-rövid-átlagos | szúró     |  10 |  10 |  +9 |      2 |    9 | kétkezes    |   9 | ⚠️párbaj:VÉ0              |
+| Lándzsa, keskeny hegyű | lándzsahegy-rövid-keskeny | szúró     |  10 |  10 |  +8 |      4 |    9 | kétkezes    |   9 | páncéltörő ⚠️párbaj:VÉ0   |
+| Lándzsa, széles hegyű  | lándzsahegy-rövid-széles  | szúró     |  10 |  10 | +10 |      0 |    9 | kétkezes    |   9 | ⚠️párbaj:VÉ0              |
+| Pika, keskeny hegyű    | lándzsahegy-rövid-keskeny | szúró     |  13 |  13 |  +8 |      4 |   10 | kétkezes    |  12 | páncéltörő ⚠️párbaj:VÉ0   |
+| Pika, széles hegyű     | lándzsahegy-rövid-széles  | szúró     |  13 |  13 | +10 |      0 |   10 | kétkezes    |  12 | ⚠️párbaj:VÉ0              |
+| Szigony, egykezes      | lándzsahegy-tőrhossz      | szúró     |   5 |   5 |  +8 |      0 |    6 | másfélkezes |   5 |                           |
+| Szigony, kétkezes      | lándzsahegy-rövid-átlagos | szúró     |   9 |   9 |  +8 |      2 |    8 | kétkezes    |   9 |                           |
+| Alabárd                | vágóél-íves-nagy          | vágó-íves |   6 |  10 | +10 |      0 |   13 | kétkezes    |   9 | 3 mód: V/S/Z ⚠️párbaj:VÉ0 |
+|                        | lándzsahegy-rövid-átlagos | szúró     |   6 |  10 |  +9 |      2 |   12 | kétkezes    |   9 | ⚠️párbaj:VÉ0              |
+|                        | buzogányfej-tompa         | zúzó      |   6 |   8 |  +9 |      0 |   12 | kétkezes    |   9 | ⚠️párbaj:VÉ0              |
+| Bot, hosszú            | botvég                    | zúzó      |   7 |   7 |  +5 |      0 |    7 | kétkezes    |   7 | Z                         |
 
 ### Romboló
 
 | Fegyver             | Mód (Aktor)               | Típus     |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás    |  Fh | Megj.                         |
-| ------------------- | ------------------------- | --------- | --: | --: | --: | -----: | ---: | ----------- | --: | ----------------------------- |
+| ------------------- | ------------------------- | --------- | ---:| ---:| ---:| ------:| ----:| ----------- | ---:| ----------------------------- |
 | Balta               | vágóél-íves-rövid         | vágó-íves |   2 |   2 |  +4 |      0 |    7 | egykezes    |   2 | íves (bárd)                   |
 | Bot, rövid          | botvég                    | zúzó      |   2 |   2 |  +1 |      0 |    4 | egykezes    |   2 | Z                             |
 | Bot, furkós         | botvég                    | zúzó      |   3 |   3 |  +3 |      0 |    6 | egykezes    |   3 | Z                             |
@@ -142,8 +142,8 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 
 ### Ostorharc
 
-| Fegyver | Mód (Aktor) | Típus | TÉ | VÉ | SP | Átütés | Seb. | Forgatás | Fh | Megj. |
-|---|---|---|--:|--:|--:|--:|--:|---|--:|---|
-| Korbács | botvég | zúzó | 3 | 1 | +3 | 0 | 7 | egykezes | 3 | hajlékony |
-| Ostor | botvég | zúzó | 9 | 7 | +5 | 0 | 9 | kétkezes | 9 | hajlékony |
-| Ostorkard (Urumi) | vágóél-íves-átlagos | vágó-íves | 9 | 7 | +7 | 0 | 10 | kétkezes | 9 | hajlékony; önsebzés kockázat (spec) |
+| Fegyver           | Mód (Aktor)         | Típus     |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás |  Fh | Megj.                               |
+| ----------------- | ------------------- | --------- | ---:| ---:| ---:| ------:| ----:| -------- | ---:| ----------------------------------- |
+| Korbács           | botvég              | zúzó      |   3 |   1 |  +3 |      0 |    7 | egykezes |   3 | hajlékony                           |
+| Ostor             | botvég              | zúzó      |   9 |   7 |  +5 |      0 |    9 | kétkezes |   9 | hajlékony                           |
+| Ostorkard (Urumi) | vágóél-íves-átlagos | vágó-íves |   9 |   7 |  +7 |      0 |   10 | kétkezes |   9 | hajlékony; önsebzés kockázat (spec) |
