@@ -96,7 +96,7 @@ Szitu: Rontott Mászás képzettségpróba a szikla felénél. Ciki a helyzet, j
 
 ### Kérdés
 
-Csak fizikaiak,, vagy szellemi Tulajdonságok is beforgathatóak legyenek?
+⭕ Csak fizikaiak,, vagy szellemi Tulajdonságok is beforgathatóak legyenek?
 
 <br />
 
