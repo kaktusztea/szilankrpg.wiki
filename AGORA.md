@@ -12,13 +12,26 @@ Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 érték
 
 🟢Bálint: legyen újradobás
 
+🟡Márk: ??
+
+🟣Freevo: ??
+
 <br />
 
 ---
 ## [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
 
-- Primer fortély legyen?  Igen/Nem   (🟢Bálint: igen, mert ÉP bónuszt ad)
-- Adjon `VÉ` csökkentés extrát is? 🟢Bálint: `+1 VÉ csökkentés / fok`
+Primer fortély legyen?  Igen/Nem
+
+- 🟢Bálint: igen, mert ÉP bónuszt ad
+- 🟡Márk: ??
+- 🟣Freevo: ??
+
+Adjon `VÉ` csökkentés extrát is?
+
+- 🟢Bálint: `+1 VÉ csökkentés / fok`
+- 🟡Márk: ??
+- 🟣Freevo: ??
 
 <br />
 
@@ -29,10 +42,22 @@ Hogy legyen?
 
 Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
 
+Figyeljünk rá, hogy magas szinten magában a t.p. nem lesz elég védelem, tehát a kizárás nem lesz jó.
+
+🟢Bálint: kiegészíteni lehessen páncél-darabokkal a természetes páncélt. Így a páncélos SFÉ ugyanannyi lesz, mint egy sima puszta bőrű embernél. Kivéve, hogy a "réseken beszúrás" esetén ÉS vért bélkül is lenne SFÉ-je.
+
+🟡Márk: ??
+
+🟣Freevo: ??
+
 <br />
 
 ----
 ## Képzettségpróba mentődobás
+
+🟡Márk: ??
+
+🟣Freevo: ??
 
 Olyan rontás után, ami végzetes lenne, lehetne mentődobást tenni.
 
