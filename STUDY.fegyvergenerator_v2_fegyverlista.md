@@ -1,14 +1,14 @@
-# Fegyvergenerátor — v2 mainstream fegyverlista
+# Fegyvergenerátor → v2 mainstream fegyverlista
 
 Az éles `068_0x` közelharci fegyvertáblák **mainstream** fegyverei a jelenlegi (v2, balanszolt)
 generátorral leszármaztatva, **harcmodoronként külön táblázatban** (mint az éles doksiban).
 Forrás: [STUDY.fegyvergenerator_v2_balanced](STUDY.fegyvergenerator_v2_balanced).
 
 - **Generátor:** `szilank.code/code/fegyvergenerator_fegyverlista.py` (a `szilank.code/code/fegyvergenerator_balansz.py`
-  modelljét használja) — a táblák **reprodukálhatók**, újrafuttathatók.
+  modelljét használja) → a táblák **reprodukálhatók**, újrafuttathatók.
 - **Értékek:** Erő=0 bázis (a játékban az Erőbónusz hozzáadódik az SP-hez). A típus×páncél módosító
   NEM ezekben van, hanem harc közben a páncél fajtájától függ (lásd a v2 mátrixot).
-- **Nem cél a régi éles fegyvertábla reprodukálása** — a generátor a mérvadó, az értékek eltérhetnek.
+- **Nem cél a régi éles fegyvertábla reprodukálása** → a generátor a mérvadó, az értékek eltérhetnek.
 
 ## Hogyan olvasd
 
@@ -16,7 +16,7 @@ Forrás: [STUDY.fegyvergenerator_v2_balanced](STUDY.fegyvergenerator_v2_balanced
 - **Több mód:** a többféle sebzésű fegyverek (pl. kard `V/S`) több sorban szerepelnek, Aktoronként.
   Az első az **elsődleges**, a többi **másodlagos** (éles: `Hátrány-1 Sebzésdobásra`).
 - **Fh** = Fegyverhossz kategória. **Seb.** = Sebesség (magasabb = lassabb).
-- **⚠️párbaj:VÉ0** = kat. 9+ pengés csatafegyver — párbajban (1v1, fürge ellen) a VÉ szituációsan 0.
+- **⚠️párbaj:VÉ0** = kat. 9+ pengés csatafegyver → párbajban (1v1, fürge ellen) a VÉ szituációsan 0.
 - **(spec)** = egyedi mechanika, amit a generátor nem modellez (szöveges szabály az éles anyagban).
 
 ## Scope

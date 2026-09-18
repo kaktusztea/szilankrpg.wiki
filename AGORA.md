@@ -62,7 +62,7 @@ Vállalás módosítón keresztül lehessen bevetni az Erőt?
 Pl: rontott mászás, mentés próba jön (új dobás)
 - Erő: `+2`
 - `-3` a rontás miatt
-- Vállalás: `+3` —- `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` vállalás-dobás-érték esetén van végzetes hiba.
+- Vállalás: `+3` → `1,2,3` lenne a végzetes hiba, de beveted a `+2` Erőt, így csak `1` vállalás-dobás-érték esetén van végzetes hiba.
 - Ha ezt is elrontja, akkor már nem tud plusz Erőt bevetni.
 
 <br />

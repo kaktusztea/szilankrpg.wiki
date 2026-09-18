@@ -24,21 +24,21 @@ Ide gyűjtve a három forrásdoksiban szétszórt `⭕` jelölések és megvála
 ### Rendszerszintű
 
 - **Súly és Fegyverhossz paraméterek átfedése.** Nem választhatóak el teljesen. Pl. a nagyon rövid fegyverek szinte mindig "Könnyű" kategóriába kerülnek, és ezáltal rögtön kapnak Sebesség bónuszt, miközben már amúgy is a legjobb Sebesség kategóriában vannak.
-- **Paraméter: Átütés — miből származzon?** Aktor (kell egy új Aktor, ami nagyon keskeny, de merev hegy)? Fegyverméret számít?
+- **Paraméter: Átütés → miből származzon?** Aktor (kell egy új Aktor, ami nagyon keskeny, de merev hegy)? Fegyverméret számít?
 - **Fegyverelőnyt hogy határozzunk meg?**
   - 🟢 Bálint: `MIN 2` érték legyen a fegyverhossz kategóriák között
   - 🟡 Márk: Jó, de valahogy egységesítsük.
-- **Több Ideás fegyverek** — hogy tároljuk le ezeket a fegyvertáblázatban? Pl. a 4 féle Ideájú Slan kard.
-- **Rúnázás, mágikus felszerelések** — kidolgozni. Lásd: [STUDY: Varázstárgyak](STUDY.varazstargyak).
-- **Legyen fonákja is egyes paramétereknek** — kitalálni őket.
-- **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** — fejezeteit teljesen újra kell írni.
+- **Több Ideás fegyverek** → hogy tároljuk le ezeket a fegyvertáblázatban? Pl. a 4 féle Ideájú Slan kard.
+- **Rúnázás, mágikus felszerelések** → kidolgozni. Lásd: [STUDY: Varázstárgyak](STUDY.varazstargyak).
+- **Legyen fonákja is egyes paramétereknek** → kitalálni őket.
+- **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** → fejezeteit teljesen újra kell írni.
 
 ### Aktor / Sebesség
 
 - **Módosítsanak a Sebesség értéken egyes paraméterek?** Jelenleg `1 db` Aktor módosít Sebesség paramétert:
   → "vágóél-íves-átlagos+": `+1` Sebesség (lassabb a vágóív miatt).
   Legyen máshol is, vagy szűntessük ezt meg? Mivel úgy is minden Aktornak külön sora lesz, meghagyhatjuk, "nem kér kenyeret" :)
-- **buzogányfej-szöges sebzéstípusa** — Zúzó legyen (a szöges kialakítás itt nem szúrást jelent, hanem a páncélba való benyomódást, mint a tollas buzogány). Ha mégis szúrónak akarnánk: SP: `+2`, Átütés: `3`, de ez átfed a csatacsákánnyal.
+- **buzogányfej-szöges sebzéstípusa** → Zúzó legyen (a szöges kialakítás itt nem szúrást jelent, hanem a páncélba való benyomódást, mint a tollas buzogány). Ha mégis szúrónak akarnánk: SP: `+2`, Átütés: `3`, de ez átfed a csatacsákánnyal.
 
 ### Fegyver Harcértékek szerkezet
 
@@ -46,9 +46,9 @@ Ide gyűjtve a három forrásdoksiban szétszórt `⭕` jelölések és megvála
 
 ### Konkrét fegyverek
 
-- **Alabárd** — fontos, hogy ne "ultimate fegyver" legyen, akkor se, ha ez a valósághűség rovására megy. Most 2 fajta van: Alabárd `S+V`, Alabárd `Z` (ehelyett `Z/S`??).
-- **Lándzsa pajzzsal** — a "Kétkezes" miatt `SP:-4`. Vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg a Felszerelés MGT-vel? Nagy pajzsot szekéren lehet csak szállítani. Agóra javaslat: külön "Lándzsa + kis/közepes/nagy pajzs" fegyverek, egyre alacsonyabb harcértékkel és SP-vel, a nagy pajzsnál logisztikai megkötéssel.
-- **Súly SP delta könnyű fegyvereknél** — a Kés/Tőr könnyű súly `-1` SP deltája vitatott (lásd validáció). Eldöntendő, hogy a "könnyű" ad-e SP levonást.
+- **Alabárd** → fontos, hogy ne "ultimate fegyver" legyen, akkor se, ha ez a valósághűség rovására megy. Most 2 fajta van: Alabárd `S+V`, Alabárd `Z` (ehelyett `Z/S`??).
+- **Lándzsa pajzzsal** → a "Kétkezes" miatt `SP:-4`. Vissza kéne fogni, hogy a "Lándzsa + Nagy pajzs" kombó ne legyen mindent verő. Esetleg a Felszerelés MGT-vel? Nagy pajzsot szekéren lehet csak szállítani. Agóra javaslat: külön "Lándzsa + kis/közepes/nagy pajzs" fegyverek, egyre alacsonyabb harcértékkel és SP-vel, a nagy pajzsnál logisztikai megkötéssel.
+- **Súly SP delta könnyű fegyvereknél** → a Kés/Tőr könnyű súly `-1` SP deltája vitatott (lásd validáció). Eldöntendő, hogy a "könnyű" ad-e SP levonást.
 
 <br />
 
@@ -216,7 +216,7 @@ SP =
 
 ---
 ---
-## Aktorok — SP értékek (mérvadó)
+## Aktorok → SP értékek (mérvadó)
 
 > Ez a szekció a `STUDY.fegyvergenerator_aktor_sp` doksiból származik, és **ez a mérvadó** az Aktorok minden értékére (SP delta, Átütés, TÉ/VÉ delta, Sebesség delta). A [Fegyverparaméterek](#fegyverparaméterek-14-db) szekció `aktorok` blokkja ezzel konzisztens, de eltérés esetén az itteni összefoglaló tábla az irányadó.
 
@@ -389,7 +389,7 @@ fegyverhossz kategória
     → csatafegyver, példa: Csatakard (zweihandler)
   12:  TÉ/VÉ:12, SP:+5, ⭕Sebesség:+9  🔗 forgatás: kétkezes
 
-aktorok 🔁   (⚠️ mérvadó értékek: lásd "Aktorok — SP értékek" szekció)
+aktorok 🔁   (⚠️ mérvadó értékek: lásd "Aktorok → SP értékek" szekció)
   • botvég
     • sebzéstípus: zúzó
     • SP: +0
@@ -1054,7 +1054,7 @@ Alabárd (buzogányfej-tompa, zúzó)
   Forgatás: kétkezes, Fegyverhossz: 9
 ```
 
-*(Nyitott kérdés: ne legyen "ultimate fegyver" — lásd Nyitott kérdések szekció.)*
+*(Nyitott kérdés: ne legyen "ultimate fegyver" → lásd Nyitott kérdések szekció.)*
 
 ### Lándzsa
 
@@ -1076,7 +1076,7 @@ Lándzsa (lándzsahegy-rövid-átlagos, szúró)
 
 ### ⭕ Lándzsa pajzzsal
 
-*(Lásd Nyitott kérdések szekció — a "Kétkezes" miatt `SP:-4`, és a "Lándzsa + Nagy pajzs" kombó visszafogása.)*
+*(Lásd Nyitott kérdések szekció → a "Kétkezes" miatt `SP:-4`, és a "Lándzsa + Nagy pajzs" kombó visszafogása.)*
 
 ### Wakizashi
 
