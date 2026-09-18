@@ -61,7 +61,9 @@ Figyeljünk rá, hogy magas szinten magában a t.p. nem lesz elég védelem, teh
 
 Olyan rontás után, ami végzetes lenne, lehetne mentődobást tenni.
 
-### Aktuális (most csak Mászásnál)
+### Aktuális
+
+Eddig nem volt mentdobás, csak egy speciális eset a Mászás képzettség leírásában, ami full kilógott:
 
 ```
 -3 büntivel újradobás
@@ -69,18 +71,22 @@ Olyan rontás után, ami végzetes lenne, lehetne mentődobást tenni.
 
 ### Terv
 
-- Vállalás (1,2,3) értékébe beforgathatóak egy konkrét Tulajdonság pontjai. Ennyi vállalás-kritikus-rontás pont semlegesítődik. Nem kötelező az összeset.
+- Olyan rontott képzettségpróba esetén lehetne mentődobást tenni, ami végzetes hatásokkal járna (pl. rontott Mászás a szikla felénél)
+- Vállalás (`1/2/3`) értékébe beforgathatóak lennének egy konkrét **Tulajdonság** pontjai - `0` feletti rész. Ennyi vállalás-kritikus-rontás pont semlegesítődik.
+- Nem kötelező az összes pontot felhasználni.
 - KM mondja meg, hogy melyik Tulajdonság.
 - Az alapos pihenésig a "bevetett" Tulajdonság stabilan lecsökken.
 
 ### Példa mentődobásra: Mászás képzettség
 
-Rontott mászás képzettségpróba, jön a mentődobás.
-- Dobásmódosító: `-3` (rontás miatt)
-- Vállalás: a játékos beveti egészen a maximumig: `+3` → ekkor `1,2,3` lenne a végzetes hiba a végén, a Vállalás-dobáson
-- Erő: `+2`  → beveti mind a `2` pontot, **Erő** értéke ez után: `+0`-ra csökken.
+Szitu: Rontott Mászás képzettségpróba a szikla felénél. Ciki a helyzet, jön a mentődobás.
+- Dobásmódosító: `-3` (az első próba rontása miatt)
+- Vállalás: a játékos beveti egészen a maximumig: `+3` → ekkor `1,2,3` értékek okoznának végzetes hibát a Vállalás-dobáson
+- Erő: `+2`  → a játékos beveti mind a `2` pontot, az **Erő** értéke ez után: `+0`-ra csökken - pihenésig.
 - Képzettségdobás jön
-- Vállalás dobás jön (függetlenül a k.dobás eredményétől): csak az`1`-es vállalás-dobás-érték esetén van végzetes hiba (a bevetett `2` Erő pont mérséklése miatt).
+- Vállalás dobás jön
+  - független a képzettség dobás eredményétől
+  - Csak az`1`-es vállalás-dobás-érték esetén van végzetes hiba - a bevetett `2` Erő pont mérséklése miatt.
 
 ### Kérdés
 
