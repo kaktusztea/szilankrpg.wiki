@@ -380,8 +380,9 @@ fegyverhossz kategória
    5:  TÉ/VÉ: 5, SP:+4, Sebesség:6   🔗 forgatás: másfélkezes
    7:  TÉ/VÉ: 7, SP:+5, Sebesség:7   🔗 forgatás: kétkezes, Beszorított(2)
    9:  TÉ/VÉ: 9, SP:+5, Sebesség:8   🔗 forgatás: kétkezes, Beszorított(2)
-    → ha pengés IS: párbajban (1v1, fürge ellen) VÉ:0 → SZITUÁCIÓS, nem a bázis VÉ
-    → csatafegyver, példa: Csatakard (zweihandler)
+    → Beszorított(2) esetén: ha pengés IS, akkor párbajban (1v1, fürge ellen) VÉ:0 → SZITUÁCIÓS, nem a bázis VÉ
+    → csatafegyver
+    → példa: Csatakard (zweihandler)
   12:  TÉ/VÉ:12, SP:+5, Sebesség:9  🔗 forgatás: kétkezes
 
 aktorok 🔁   (⚠️ mérvadó értékek: lásd "Aktorok → SP értékek" szekció)
@@ -601,7 +602,7 @@ szálfegyver nyél
 
 ```
  fegyverhossz ──→ forgatás          (kat. 0-3: egykezes, 5: másfélkezes, 7+: kétkezes)
-               ──→ fegyverhossz+pengés ──→ VÉ:0 szabály  (kat. 9 + pengés → párbajra alkalmatlan)
+               ──→ Beszorított(2)+pengés ──→ párbaj VÉ:0  (kat. 7 és 9 + pengés; kat. 12 NEM)
 
   pengés ────────→ fejdarab          (+1 növelés)
 

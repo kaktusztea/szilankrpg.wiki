@@ -16,7 +16,7 @@ Forrás: [STUDY.fegyvergenerator_v2_balanced](STUDY.fegyvergenerator_v2_balanced
 - **Több mód:** a többféle sebzésű fegyverek (pl. kard `V/S`) több sorban szerepelnek, Aktoronként.
   Az első az **elsődleges**, a többi **másodlagos** (éles: `Hátrány-1 Sebzésdobásra`).
 - **Fh** = Fegyverhossz kategória. **Seb.** = Sebesség (magasabb = lassabb).
-- **⚠️párbaj:VÉ0** = kat. 9+ pengés csatafegyver → párbajban (1v1, fürge ellen) a VÉ szituációsan 0.
+- **⚠️párbaj:VÉ0** = Beszorított(2) tag (kat. 7 és 9) + pengés csatafegyver → párbajban (1v1, fürge ellen) a VÉ szituációsan 0. (Kat. 12 NEM: nincs Beszorított(2).)
 - **(spec)** = egyedi mechanika, amit a generátor nem modellez (szöveges szabály az éles anyagban).
 
 ## Scope
@@ -90,7 +90,7 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 |                           | pengehegy-kard         | szúró        |   6 |   6 |  +7 |      1 |    8 | másfélkezes            |   5 |                    |
 | Kard, mesterkard (1K)     | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +5 |      0 |    8 | másfélkezes (1 kézzel) |   5 | 1 kézzel           |
 |                           | pengehegy-kard         | szúró        |   6 |   6 |  +5 |      1 |    8 | másfélkezes (1 kézzel) |   5 |                    |
-| Kard, kétkezes            | vágóél-egyenes-nagy    | vágó-egyenes |  10 |  10 |  +9 |      0 |    9 | kétkezes               |   7 |                    |
+| Kard, kétkezes            | vágóél-egyenes-nagy    | vágó-egyenes |  10 |  10 |  +9 |      0 |    9 | kétkezes               |   7 | ⚠️párbaj:VÉ0       |
 |                           | pengehegy-kard         | szúró        |   8 |   8 |  +8 |      1 |    9 | kétkezes               |   7 |                    |
 | Meneth                    | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 | SFÉ duplán (spec)  |
 | Sequor                    | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                    |
@@ -102,7 +102,7 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 |                           | pengehegy-kard         | szúró        |   7 |   7 |  +8 |      1 |    6 | másfélkezes (1 kézzel) |   5 |                    |
 | Kard, Slan (2K)           | vágóél-íves-átlagos    | vágó-íves    |   7 |   7 | +10 |      0 |    7 | másfélkezes            |   5 | Idea:3             |
 |                           | pengehegy-kard         | szúró        |   7 |   7 | +10 |      1 |    6 | másfélkezes            |   5 |                    |
-| Kard, Slan csatakard      | vágóél-íves-nagy       | vágó-íves    |  10 |  10 | +13 |      0 |    8 | kétkezes               |   7 | Idea:4             |
+| Kard, Slan csatakard      | vágóél-íves-nagy       | vágó-íves    |  10 |  10 | +13 |      0 |    8 | kétkezes               |   7 | Idea:4 ⚠️párbaj:VÉ0 |
 |                           | pengehegy-kard         | szúró        |  10 |  10 | +12 |      1 |    7 | kétkezes               |   7 |                    |
 | Mara-sequor (1K)          | vágóél-íves-átlagos    | vágó-íves    |   8 |   8 |  +9 |      0 |    7 | másfélkezes (1 kézzel) |   5 | Idea:3, feketeacél |
 | Mara-sequor (2K)          | vágóél-íves-átlagos    | vágó-íves    |   8 |   8 | +11 |      0 |    7 | másfélkezes            |   5 | Idea:3, feketeacél |
@@ -114,8 +114,8 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 | Lándzsa, átlagos       | lándzsahegy-rövid-átlagos | szúró     |  10 |  10 |  +9 |      2 |    9 | kétkezes    |   9 | ⚠️párbaj:VÉ0              |
 | Lándzsa, keskeny hegyű | lándzsahegy-rövid-keskeny | szúró     |  10 |  10 |  +8 |      4 |    9 | kétkezes    |   9 | páncéltörő ⚠️párbaj:VÉ0   |
 | Lándzsa, széles hegyű  | lándzsahegy-rövid-széles  | szúró     |  10 |  10 | +10 |      0 |    9 | kétkezes    |   9 | ⚠️párbaj:VÉ0              |
-| Pika, keskeny hegyű    | lándzsahegy-rövid-keskeny | szúró     |  13 |  13 |  +8 |      4 |   10 | kétkezes    |  12 | páncéltörő ⚠️párbaj:VÉ0   |
-| Pika, széles hegyű     | lándzsahegy-rövid-széles  | szúró     |  13 |  13 | +10 |      0 |   10 | kétkezes    |  12 | ⚠️párbaj:VÉ0              |
+| Pika, keskeny hegyű    | lándzsahegy-rövid-keskeny | szúró     |  13 |  13 |  +8 |      4 |   10 | kétkezes    |  12 | páncéltörő               |
+| Pika, széles hegyű     | lándzsahegy-rövid-széles  | szúró     |  13 |  13 | +10 |      0 |   10 | kétkezes    |  12 |                          |
 | Szigony, egykezes      | lándzsahegy-tőrhossz      | szúró     |   5 |   5 |  +8 |      0 |    6 | másfélkezes |   5 |                           |
 | Szigony, kétkezes      | lándzsahegy-rövid-átlagos | szúró     |   9 |   9 |  +8 |      2 |    8 | kétkezes    |   9 |                           |
 | Alabárd                | vágóél-íves-nagy          | vágó-íves |   6 |  10 | +10 |      0 |   13 | kétkezes    |   9 | 3 mód: V/S/Z ⚠️párbaj:VÉ0 |
