@@ -1273,6 +1273,6 @@ kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
 - **Meneth** → íves extrák; SFÉ duplán számít ellene.
 - **Csatacsákány** → páncéltörő; ~`50%` esély, hogy beragad és nem húzható ki harc közben.
 - **Ostorkard (Urumi)** → hajlékony; Mesterfegyver-fok nélkül önsebzés-kockázat.
-- **Pugoss / Ramiera** → KF: a különleges fogások ismerete nélkül sima tőr-értékek.
+- **Pugoss / Ramiera** → **Követelmény:** Mesterfegyver fortély `2`. fok (a régi „KF" szabály általánosítva `{név, típus, érték}` alakra); e nélkül a különleges fogások nem elérhetők, a harcértékek sima tőréi.
 
 ---

@@ -32,27 +32,27 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 
 ### Közelharci
 
-| Fegyver          | Mód (Aktor)          | Jelleg       | Sebzéstípus | TÉ | VÉ | SP | Átütés | Seb. | Forgatás | Fh | Megj.                        |
-| ---------------- | -------------------- | ------------ | ----------- | -: | -: | -: | -----: | ---: | -------- | -: | ---------------------------- |
-| Kés              | vágóél-íves-rövid    | vágó-íves    | elsődleges  |  1 |  1 | +1 |      0 |    5 | egykezes |  0 |                              |
-|                  | pengehegy-apró       | szúró        | másodlagos  |  1 |  1 | +1 |      0 |    5 | egykezes |  0 |                              |
-| Tőr              | vágóél-egyenes-rövid | vágó-egyenes | elsődleges  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                              |
-|                  | pengehegy-tőr        | szúró        | másodlagos  |  2 |  2 | +3 |      0 |    6 | egykezes |  1 |                              |
-| Dzsambia         | vágóél-íves-rövid    | vágó-íves    | elsődleges  |  2 |  2 | +2 |      0 |    5 | egykezes |  1 |                              |
-|                  | pengehegy-apró       | szúró        | másodlagos  |  2 |  2 | +2 |      0 |    5 | egykezes |  1 |                              |
-| Kriszkés         | pengehegy-apró       | szúró        | elsődleges  |  2 |  2 | +2 |      0 |    6 | egykezes |  1 | páncéltalan szúrás +3 (spec) |
-|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                              |
-| Levéltőr         | pengehegy-apró       | szúró        | elsődleges  |  2 |  2 | +2 |      0 |    6 | egykezes |  1 |                              |
-|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                              |
-| Pugoss           | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |      0 |    6 | egykezes |  2 |                              |
-|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  4 |  4 | +3 |      0 |    6 | egykezes |  2 |                              |
-| Ramiera          | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |      0 |    6 | egykezes |  2 |                              |
-|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  4 |  4 | +3 |      0 |    6 | egykezes |  2 |                              |
-| Tőr, kígyó       | pengehegy-apró       | szúró        | elsődleges  |  2 |  2 | +2 |      0 |    6 | egykezes |  1 |                              |
-|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                              |
-| Tőr, páncélszúró | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |      0 |    6 | egykezes |  2 | belharcban SFÉ:0 (spec)      |
-| Tőr, Slan        | pengehegy-tőr        | szúró        | elsődleges  |  4 |  4 | +6 |      0 |    6 | egykezes |  2 |                              |
-|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  5 |  5 | +5 |      0 |    6 | egykezes |  2 |                              |
+| Fegyver          | Mód (Aktor)          | Jelleg       | Sebzéstípus | TÉ | VÉ | SP | Átütés | Seb. | Forgatás | Fh | Megj.                         |
+| ---------------- | -------------------- | ------------ | ----------- | -: | -: | -: | -----: | ---: | -------- | -: | ----------------------------- |
+| Kés              | vágóél-íves-rövid    | vágó-íves    | elsődleges  |  1 |  1 | +1 |      0 |    5 | egykezes |  0 |                               |
+|                  | pengehegy-apró       | szúró        | másodlagos  |  1 |  1 | +1 |      0 |    5 | egykezes |  0 |                               |
+| Tőr              | vágóél-egyenes-rövid | vágó-egyenes | elsődleges  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                               |
+|                  | pengehegy-tőr        | szúró        | másodlagos  |  2 |  2 | +3 |      0 |    6 | egykezes |  1 |                               |
+| Dzsambia         | vágóél-íves-rövid    | vágó-íves    | elsődleges  |  2 |  2 | +2 |      0 |    5 | egykezes |  1 |                               |
+|                  | pengehegy-apró       | szúró        | másodlagos  |  2 |  2 | +2 |      0 |    5 | egykezes |  1 |                               |
+| Kriszkés         | pengehegy-apró       | szúró        | elsődleges  |  2 |  2 | +2 |      0 |    6 | egykezes |  1 | páncéltalan szúrás +3 (spec)  |
+|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                               |
+| Levéltőr         | pengehegy-apró       | szúró        | elsődleges  |  2 |  2 | +2 |      0 |    6 | egykezes |  1 |                               |
+|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                               |
+| Pugoss           | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |      0 |    6 | egykezes |  2 | Köv.: Mesterfegyver fortély 2 |
+|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  4 |  4 | +3 |      0 |    6 | egykezes |  2 |                               |
+| Ramiera          | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |      0 |    6 | egykezes |  2 | Köv.: Mesterfegyver fortély 2 |
+|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  4 |  4 | +3 |      0 |    6 | egykezes |  2 |                               |
+| Tőr, kígyó       | pengehegy-apró       | szúró        | elsődleges  |  2 |  2 | +2 |      0 |    6 | egykezes |  1 |                               |
+|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  3 |  3 | +2 |      0 |    6 | egykezes |  1 |                               |
+| Tőr, páncélszúró | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |      0 |    6 | egykezes |  2 | belharcban SFÉ:0 (spec)       |
+| Tőr, Slan        | pengehegy-tőr        | szúró        | elsődleges  |  4 |  4 | +6 |      0 |    6 | egykezes |  2 |                               |
+|                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  5 |  5 | +5 |      0 |    6 | egykezes |  2 |                               |
 
 ### Kardvívó
 
