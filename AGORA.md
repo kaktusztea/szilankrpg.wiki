@@ -71,10 +71,16 @@ Eddig nem volt mentdobás, csak egy speciális eset a Mászás képzettség leí
 
 ### Terv
 
-- Olyan rontott képzettségpróba esetén lehetne mentődobást tenni, ami végzetes hatásokkal járna (pl. rontott Mászás a szikla felénél)
-- Vállalás (`1/2/3`) értékébe beforgathatóak lennének egy konkrét **Tulajdonság** pontjai - `0` feletti rész. Ennyi vállalás-kritikus-rontás pont semlegesítődik.
+Olyan rontott képzettségpróba esetén lehetne mentődobást tenni, ami végzetes hatásokkal járna (pl. rontott Mászás a szikla felénél).
+
+```
+Dobásmódosító: -3
+```
+
+Tulajdonság bevetése:
+- [Vállalás](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#v%C3%A1llal%C3%A1s-%C3%A9s-kritikus-hiba) (`1/2/3`) értékébe beforgathatóak lenne egy konkrét **Tulajdonság** pontjainak `0` feletti része. Minden pont `1` vállalás-kritikus-rontás pontot semlegesít.
 - Nem kötelező az összes pontot felhasználni.
-- KM mondja meg, hogy melyik Tulajdonság.
+- KM mondja meg, hogy melyik Tulajdonság használható.
 - Az alapos pihenésig a "bevetett" Tulajdonság stabilan lecsökken.
 
 ### Példa mentődobásra: Mászás képzettség
@@ -83,10 +89,10 @@ Szitu: Rontott Mászás képzettségpróba a szikla felénél. Ciki a helyzet, j
 - Dobásmódosító: `-3` (az első próba rontása miatt)
 - Vállalás: a játékos beveti egészen a maximumig: `+3` → ekkor `1,2,3` értékek okoznának végzetes hibát a Vállalás-dobáson
 - Erő: `+2`  → a játékos beveti mind a `2` pontot, az **Erő** értéke ez után: `+0`-ra csökken - pihenésig.
-- Képzettségdobás jön
-- Vállalás dobás jön
+- Képzettségdobás jön. Siker: hurrá; Sikertelen: végzetes hiba.
+- Vállalás dobás jön (`k6`)
   - független a képzettség dobás eredményétől
-  - Csak az`1`-es vállalás-dobás-érték esetén van végzetes hiba - a bevetett `2` Erő pont mérséklése miatt.
+  - `1`: végzetes hiba - csak itt, a bevetett `2` Erő pont mérséklése miatt.
 
 ### Kérdés
 
