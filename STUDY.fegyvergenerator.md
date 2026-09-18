@@ -54,23 +54,6 @@ Ide gyűjtve a három forrásdoksiban szétszórt `⭕` jelölések és megvála
 
 ---
 ---
-## 🔵Agóra
-
-<br />
-
-### VÉ csökkentés változtatás
-
-```
-0 + k20T: Pengehátrány ⭕ÚJ
-1 + K20T: Alappenge
-2 + k20T: Pengeelőny
-```
-
-Ez azért kell, hogy az apró fegyveres sok-támadásos "varrógépek" ne csökkentsenek több VÉ-t, mint mondjuk egy kardos.
-
-<br />
-
----
 ## SP Alap számítása
 
 Sebzéstípusok (4) szekció alatt találhatóak a képletek ↓

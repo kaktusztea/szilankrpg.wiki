@@ -67,26 +67,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 ---
 ---
-## 🔵Agóra
-
-<br />
-
-### VÉ csökkentés ✅ DÖNTÖTT
-
-```
-0 + k20T: Pengehátrány
-1 + k20T: Alappenge (azonos pengeméret)
-2 + k20T: Pengeelőny
-```
-
-Ez azért kell, hogy az apró fegyveres sok-támadásos "varrógépek" ne csökkentsenek több VÉ-t,
-mint mondjuk egy kardos. Ez a `0/1/2 + k20T` a **döntött modell** → felváltja az
-`ADR.ve.csokkentes` korábbi `1/2/2/3 + k20T` alapját. (A reach előnye is ezen a folytonos
-VÉ-csökkentésen keresztül jelentkezik → lásd Megoldott döntések → Fegyverelőny.)
-
-<br />
-
----
 ## SP Alap számítása
 
 Sebzéstípusok (4) szekció alatt találhatóak a képletek ↓
@@ -522,13 +502,13 @@ súly   (önálló tengely; a fegyverhossz+alapanyag adta "természetes" súlyt�
   súlyos   → példa: kétkezes buzogány, csatabárd 2K, nagy csatafegyverek
    • +2 SP VAGY +2 Átütés  (alkotáskor választott)
    • +2 Sebesség  (lassabb)
-   • Erő-követelmény: 3
+   • Erő-követelmény: +3
 
   Erő-követelmény mechanika:
    Ha a viselő Erő-je < a fegyver követelménye, akkor hiányzó pontonként:
-     • TÉ: -2,  Sebesség: +1
-     • az Erőbónusz az SP-hez a követelmény szintjén maxolódik
-   → a nehéz/súlyos magas SP-je NEM cheese-elhető gyenge karakterrel;
+     • TÉ: -2,  Sebesség: +1  ⭕Ezt átgondolni
+     • az Erőbónusz az SP-hez a követelmény szintjén maxolódik ⭕Ezt átgondolni
+   → a nehéz/súlyos magas SP-je NEM vihető gyenge karakterrel;
      az "Erőbónusz duplikátum" aggály így megszűnik (a gate maga a balansz).
 
 idea: [-5; +5]   (mágikus minőség = "pénz/ritkaság vesz erőt" tengely; a +4/+5 NARRATÍV-gate-elt)
@@ -563,19 +543,18 @@ alapanyag   (a köznapi fémek fölött a legendás anyagok RITKASÁG/ÁR-gate-e
       Identitás: könnyű ÉS éles. Fonák: a súly:-1 miatt vágásnál kevesebb súly-SP.
  • lunír            → TÉ/VÉ/CÉ:+1; +0 SP delta;  🔗súly:-2         Ár: ~8x
       Identitás: "holdfém", a leggyorsabb (súly:-2 → jóval gyorsabb Sebesség).
-      Fonák: nem tart nagy sebzést (SP:0), zúzó/nehéz szerepre alkalmatlan → finesse-fém.
+      Fonák: nem tart nagy sebzést (SP:0), zúzó/nehéz szerepre alkalmatlan.
  • álomfém          → TÉ/VÉ/CÉ:+1; +1 SP delta;  Átütés:+2         Ár: ~7–10x
-      Identitás: részben átfázik a páncélon (Átütés).
+      Identitás: részben áthalad a páncélon (Átütés).
       Fonák: Mana-holt / mágiamentes zónában ELVESZTI minden bónuszát ÉS az Átütését
              (sima acélként viselkedik).
  • 1-2. kori ősfém  → TÉ/VÉ/CÉ:+2; +2 SP delta                     Ár: narratív (csak lelet)
       Identitás: szellem-, árny- és élőholt lényeket is sebzi (megkerüli a nem-fizikai
                  ellenállást → lásd "Élőholtak sebződése" hivatkozás a lap tetején).
       Fonák: nem megmunkálható újra (fix forma, nem Ideázható felül), rendkívül ritka.
- • Élő ereklye      → TÉ/VÉ/CÉ:+2; +3 SP delta; törhetetlen        Ár: egyedi/narratív
+ • Élő ereklye      → egyedi harcérték bónuszok; törhetetlen        Ár: egyedi/narratív
       Identitás: él; Fegyvertörés-immunis.
-      Fonák: EGY viselőhöz kötődik (ráhangolódás); idegen kézben -3 minden értékre és
-             FP-t szív; gondozást igényel.
+      Fonák: EGY viselőhöz kötődik (ráhangolódás)
 
 forgatás
   • egykezes
@@ -723,6 +702,31 @@ Pengehegy-kard (szúró): SP_flat = hossz(3)+aktor(2)+pengés(1)+Erő(2) = +8   
 ```
 → Ugyanaz a kard: **vágj a páncéltalanra, szúrj a láncingesre, plate ellen válts fegyvert.**
 
+### Kés (könnyű, Erő=2) → gyors, de csak húson
+
+```
+Vágóél-íves-rövid (vágó-íves): SP_flat = hossz(0)+aktor(1)+pengés(1)+könnyű(-1)+Erő(2) = +3
+  • csupasz (+3 típus):        10,5 +3 +3       = ~16,5 → ~1,8 kat  ✅ veszélyes páncéltalanra
+  • lánc    (-2 típus, SFÉ10): 10,5 +3 -2 -10   < 0     → 0 kat        a láncon semmi
+
+Pengehegy-apró (szúró): SP_flat = hossz(0)+aktor(0)+pengés(1)+Erő(2) = +3   (Súly nem számít)
+  • lánc    (0 típus, SFÉ10):  10,5 +3 -10      = ~3,5  → ~0,4 kat      szúrva is alig
+```
+→ A könnyű `-1` SP miatt gyors, de kis sebzésű: páncéltalanra jó, vért ellen nem.
+
+### Tőr (Erő=2) → a szúrás rést talál
+
+```
+Vágóél-egyenes-rövid (vágó-egyenes): SP_flat = hossz(1)+aktor(0)+pengés(1)+Erő(2) = +4
+  • csupasz (+1 típus):        10,5 +4 +1       = ~15,5 → ~1,7 kat
+  • lánc    (-2 típus, SFÉ10): 10,5 +4 -2 -10   = ~2,5  → ~0,3 kat
+
+Pengehegy-tőr (szúró): SP_flat = hossz(1)+aktor(1)+pengés(1)+Erő(2) = +5   (Súly nem számít)
+  • lánc    (0 típus, SFÉ10):  10,5 +5 -10      = ~5,5  → ~0,6 kat  ✅ szúrás átmegy láncon (rést talál)
+  • lemez   (-3 típus, SFÉ20): 10,5 +5 -3 -20   < 0     → 0 kat        plate ellen semmi
+```
+→ Szúrómódban a tőr láncon is sebez (rést talál), vágva kevésbé — a szúró/vágó választás számít.
+
 ### Kétkezes buzogány (súlyos, Erő=4) → a páncélos ellenfél válasza
 
 ```
@@ -731,6 +735,19 @@ SP_flat = hossz(5)+aktor(2)+súly(2)+Erő(4) = +13   (zúzó)
   • lánc    (+3 típus, SFÉ10): 10,5 +13 +3 -10   = ~16,5 → ~1,8 kat  ✅
   • lemez   (+3 típus, SFÉ20): 10,5 +13 +3 -20   = ~6,5  → ~0,7 kat  ✅ egyedül a zúzó dönt a plate-en
 ```
+
+### Dzsenn szablya (íves kard, Erő=2) → húson pusztító, fémen gyenge
+
+```
+Vágóél-íves-átlagos (vágó-íves; Seb +1 lassabb): SP_flat = hossz(3)+aktor(2)+pengés(1)+Erő(2) = +8
+  • csupasz (+3 típus):        10,5 +8 +3       = ~21,5 → ~2,4 kat  ✅ íves kard pusztító húson
+  • lánc    (-2 típus, SFÉ10): 10,5 +8 -2 -10   = ~6,5  → ~0,7 kat
+  • lemez   (-4 típus, SFÉ20): 10,5 +8 -4 -20   < 0     → 0 kat        fémen a legrosszabb
+
+Pengehegy-kard (szúró): SP_flat = hossz(3)+aktor(2)+pengés(1)+Erő(2) = +8   (Súly nem számít)
+  • lánc    (0 típus, SFÉ10):  10,5 +8 -10      = ~8,5  → ~0,9 kat  ✅ szúrva jobb a láncon
+```
+→ Az íves él a hús királya, de fémen a legnagyobb büntetést kapja — a szúrómód menti a lánc ellen.
 
 ### Legendás vs olcsó, lemez ellen (a lényeg)
 
@@ -1069,9 +1086,9 @@ idea: 2,3,4,5
 GAME (Idea:2 példa):
 ```
 Slan kard (vágóél-íves-átlagos, vágó-íves) → elsődleges
-  TÉ:6, VÉ:6, SP:+9, Átütés:0, Sebesség:8
+  TÉ:7, VÉ:7, SP:+9, Átütés:0, Sebesség:8
 Slan kard (pengehegy-kard, szúró) → másodlagos
-  TÉ:6, VÉ:6, SP:+9, Átütés:1, Sebesség:7
+  TÉ:7, VÉ:7, SP:+9, Átütés:1, Sebesség:7
   Forgatás: másfélkezes (1 kézzel: SP:-2), Fegyverhossz: 5
 ```
 
@@ -1091,7 +1108,7 @@ Idea variánsok: mesteri(+3), nagymesteri(+4)
 GAME (Idea:3 példa):
 ```
 Mara-Sequor (vágóél-íves-átlagos, vágó-íves)
-  TÉ:7, VÉ:7, SP:+11, Átütés:0, Sebesség:7
+  TÉ:8, VÉ:8, SP:+11, Átütés:0, Sebesség:7
   Forgatás: másfélkezes (1 kézzel: SP:-2), Fegyverhossz: 5
 ```
 
@@ -1240,3 +1257,5 @@ kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
 - **Csatacsákány** → páncéltörő; ~`50%` esély, hogy beragad és nem húzható ki harc közben.
 - **Ostorkard (Urumi)** → hajlékony; Mesterfegyver-fok nélkül önsebzés-kockázat.
 - **Pugoss / Ramiera** → KF: a különleges fogások ismerete nélkül sima tőr-értékek.
+
+---

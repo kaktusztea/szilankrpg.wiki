@@ -29,83 +29,83 @@ Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 
 ### Közelharci
 
-| Fegyver | Mód (Aktor) | Típus | TÉ | VÉ | SP | Átütés | Seb. | Forgatás | Fh | Megj. |
-|---|---|---|--:|--:|--:|--:|--:|---|--:|---|
-| Kés | vágóél-íves-rövid | vágó-íves | 1 | 1 | +1 | 0 | 5 | egykezes | 0 |  |
-|  | pengehegy-apró | szúró | 1 | 1 | +1 | 0 | 5 | egykezes | 0 |  |
-| Tőr | vágóél-egyenes-rövid | vágó-egyenes | 3 | 3 | +2 | 0 | 6 | egykezes | 1 |  |
-|  | pengehegy-tőr | szúró | 2 | 2 | +3 | 0 | 6 | egykezes | 1 |  |
-| Dzsambia | vágóél-íves-rövid | vágó-íves | 2 | 2 | +2 | 0 | 5 | egykezes | 1 | íves |
-|  | pengehegy-apró | szúró | 2 | 2 | +2 | 0 | 5 | egykezes | 1 |  |
-| Kriszkés | pengehegy-apró | szúró | 2 | 2 | +2 | 0 | 6 | egykezes | 1 | páncéltalan szúrás +3 (spec) |
-|  | vágóél-egyenes-rövid | vágó-egyenes | 3 | 3 | +2 | 0 | 6 | egykezes | 1 |  |
-| Levéltőr | pengehegy-apró | szúró | 2 | 2 | +2 | 0 | 6 | egykezes | 1 |  |
-|  | vágóél-egyenes-rövid | vágó-egyenes | 3 | 3 | +2 | 0 | 6 | egykezes | 1 |  |
-| Pugoss | pengehegy-tőr | szúró | 3 | 3 | +4 | 0 | 6 | egykezes | 2 | KF |
-|  | vágóél-egyenes-rövid | vágó-egyenes | 4 | 4 | +3 | 0 | 6 | egykezes | 2 |  |
-| Ramiera | pengehegy-tőr | szúró | 3 | 3 | +4 | 0 | 6 | egykezes | 2 | KF |
-|  | vágóél-egyenes-rövid | vágó-egyenes | 4 | 4 | +3 | 0 | 6 | egykezes | 2 |  |
-| Tőr, kígyó | pengehegy-apró | szúró | 2 | 2 | +2 | 0 | 6 | egykezes | 1 |  |
-|  | vágóél-egyenes-rövid | vágó-egyenes | 3 | 3 | +2 | 0 | 6 | egykezes | 1 |  |
-| Tőr, páncélszúró | pengehegy-tőr | szúró | 3 | 3 | +4 | 0 | 6 | egykezes | 2 | belharcban SFÉ:0 (spec) |
-| Tőr, Slan | pengehegy-tőr | szúró | 4 | 4 | +6 | 0 | 6 | egykezes | 2 | Idea:2 |
-|  | vágóél-egyenes-rövid | vágó-egyenes | 5 | 5 | +5 | 0 | 6 | egykezes | 2 |  |
+| Fegyver          | Mód (Aktor)          | Típus        |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás |  Fh | Megj.                        |
+| ---------------- | -------------------- | ------------ | --: | --: | --: | -----: | ---: | -------- | --: | ---------------------------- |
+| Kés              | vágóél-íves-rövid    | vágó-íves    |   1 |   1 |  +1 |      0 |    5 | egykezes |   0 |                              |
+|                  | pengehegy-apró       | szúró        |   1 |   1 |  +1 |      0 |    5 | egykezes |   0 |                              |
+| Tőr              | vágóél-egyenes-rövid | vágó-egyenes |   3 |   3 |  +2 |      0 |    6 | egykezes |   1 |                              |
+|                  | pengehegy-tőr        | szúró        |   2 |   2 |  +3 |      0 |    6 | egykezes |   1 |                              |
+| Dzsambia         | vágóél-íves-rövid    | vágó-íves    |   2 |   2 |  +2 |      0 |    5 | egykezes |   1 |                              |
+|                  | pengehegy-apró       | szúró        |   2 |   2 |  +2 |      0 |    5 | egykezes |   1 |                              |
+| Kriszkés         | pengehegy-apró       | szúró        |   2 |   2 |  +2 |      0 |    6 | egykezes |   1 | páncéltalan szúrás +3 (spec) |
+|                  | vágóél-egyenes-rövid | vágó-egyenes |   3 |   3 |  +2 |      0 |    6 | egykezes |   1 |                              |
+| Levéltőr         | pengehegy-apró       | szúró        |   2 |   2 |  +2 |      0 |    6 | egykezes |   1 |                              |
+|                  | vágóél-egyenes-rövid | vágó-egyenes |   3 |   3 |  +2 |      0 |    6 | egykezes |   1 |                              |
+| Pugoss           | pengehegy-tőr        | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes |   2 |                              |
+|                  | vágóél-egyenes-rövid | vágó-egyenes |   4 |   4 |  +3 |      0 |    6 | egykezes |   2 |                              |
+| Ramiera          | pengehegy-tőr        | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes |   2 |                              |
+|                  | vágóél-egyenes-rövid | vágó-egyenes |   4 |   4 |  +3 |      0 |    6 | egykezes |   2 |                              |
+| Tőr, kígyó       | pengehegy-apró       | szúró        |   2 |   2 |  +2 |      0 |    6 | egykezes |   1 |                              |
+|                  | vágóél-egyenes-rövid | vágó-egyenes |   3 |   3 |  +2 |      0 |    6 | egykezes |   1 |                              |
+| Tőr, páncélszúró | pengehegy-tőr        | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes |   2 | belharcban SFÉ:0 (spec)      |
+| Tőr, Slan        | pengehegy-tőr        | szúró        |   4 |   4 |  +6 |      0 |    6 | egykezes |   2 | Idea:2                       |
+|                  | vágóél-egyenes-rövid | vágó-egyenes |   5 |   5 |  +5 |      0 |    6 | egykezes |   2 |                              |
 
 ### Kardvívó
 
-| Fegyver                   | Mód (Aktor)            | Típus        |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás               |  Fh | Megj.                   |
-| ------------------------- | ---------------------- | ------------ | --: | --: | --: | -----: | ---: | ---------------------- | --: | ----------------------- |
-| Kard, rövid               | vágóél-egyenes-rövid   | vágó-egyenes |   4 |   4 |  +3 |      0 |    6 | egykezes               |   2 |                         |
-|                           | pengehegy-tőr          | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                         |
-| Kard, hosszú              | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                         |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-| Kard, szablya             | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +6 |      0 |    8 | egykezes               |   3 | íves                    |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-| Kard, dzsenn szablya      | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +6 |      0 |    8 | egykezes               |   3 | íves                    |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-| Kard, handzsár            | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +7 |      0 |    9 | egykezes               |   3 | íves, nehéz             |
-| Kard, jatagán             | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 | íves                    |
-|                           | pengehegy-tőr          | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                         |
-| Kard, kígyó               | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +6 |      0 |    8 | egykezes               |   3 | íves                    |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-| Kard, emrelin             | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 | elf                     |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-| Kard, khossas             | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 | elf                     |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-| Kard, hiequar             | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 | elf                     |
-|                           | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                         |
-| Kard, predoci egyeneskard | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                         |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-| Kard, lovag               | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +6 |      0 |    8 | egykezes               |   3 | nehéz                   |
-|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    8 | egykezes               |   3 |                         |
-| Kard, rapír               | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-|                           | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                         |
-| Tőrkard                   | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                         |
-|                           | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                         |
-| Kard, másfélkezes (2K)    | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +6 |      0 |    7 | másfélkezes            |   5 |                         |
-|                           | pengehegy-kard         | szúró        |   6 |   6 |  +7 |      1 |    7 | másfélkezes            |   5 |                         |
-| Kard, másfélkezes (1K)    | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +4 |      0 |    7 | másfélkezes (1 kézzel) |   5 | 1 kézzel                |
-|                           | pengehegy-kard         | szúró        |   6 |   6 |  +5 |      1 |    7 | másfélkezes (1 kézzel) |   5 |                         |
-| Kard, mesterkard (2K)     | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +7 |      0 |    8 | másfélkezes            |   5 | nehéz                   |
-|                           | pengehegy-kard         | szúró        |   6 |   6 |  +7 |      1 |    8 | másfélkezes            |   5 |                         |
-| Kard, mesterkard (1K)     | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +5 |      0 |    8 | másfélkezes (1 kézzel) |   5 | nehéz, 1 kézzel         |
-|                           | pengehegy-kard         | szúró        |   6 |   6 |  +5 |      1 |    8 | másfélkezes (1 kézzel) |   5 |                         |
-| Kard, kétkezes            | vágóél-egyenes-nagy    | vágó-egyenes |  10 |  10 |  +9 |      0 |    9 | kétkezes               |   7 |                         |
-|                           | pengehegy-kard         | szúró        |   8 |   8 |  +8 |      1 |    9 | kétkezes               |   7 |                         |
-| Meneth                    | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 | íves; SFÉ duplán (spec) |
-| Sequor                    | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 | íves                    |
-|                           | pengehegy-tőr          | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                         |
-| Vívóbot (fa gyakorló)     | botvég                 | zúzó         |   3 |   3 |  -1 |      0 |    6 | egykezes               |   3 | fa, Z                   |
-| Kard, Slan rövid          | vágóél-íves-rövid      | vágó-íves    |   4 |   4 |  +6 |      0 |    6 | egykezes               |   2 | Idea:2                  |
-|                           | pengehegy-tőr          | szúró        |   4 |   4 |  +6 |      0 |    6 | egykezes               |   2 |                         |
-| Kard, Slan (1K)           | vágóél-íves-átlagos    | vágó-íves    |   7 |   7 |  +8 |      0 |    7 | másfélkezes (1 kézzel) |   5 | Idea:3, 1 kézzel        |
-|                           | pengehegy-kard         | szúró        |   7 |   7 |  +8 |      1 |    6 | másfélkezes (1 kézzel) |   5 |                         |
-| Kard, Slan (2K)           | vágóél-íves-átlagos    | vágó-íves    |   7 |   7 | +10 |      0 |    7 | másfélkezes            |   5 | Idea:3                  |
-|                           | pengehegy-kard         | szúró        |   7 |   7 | +10 |      1 |    6 | másfélkezes            |   5 |                         |
-| Kard, Slan csatakard      | vágóél-íves-nagy       | vágó-íves    |  10 |  10 | +13 |      0 |    8 | kétkezes               |   7 | Idea:4                  |
-|                           | pengehegy-kard         | szúró        |  10 |  10 | +12 |      1 |    7 | kétkezes               |   7 |                         |
-| Mara-sequor (1K)          | vágóél-íves-átlagos    | vágó-íves    |   8 |   8 |  +9 |      0 |    7 | másfélkezes (1 kézzel) |   5 | Idea:3, feketeacél      |
-| Mara-sequor (2K)          | vágóél-íves-átlagos    | vágó-íves    |   8 |   8 | +11 |      0 |    7 | másfélkezes            |   5 | Idea:3, feketeacél      |
+| Fegyver                   | Mód (Aktor)            | Típus        |  TÉ |  VÉ |  SP | Átütés | Seb. | Forgatás               |  Fh | Megj.              |
+| ------------------------- | ---------------------- | ------------ | --: | --: | --: | -----: | ---: | ---------------------- | --: | ------------------ |
+| Kard, rövid               | vágóél-egyenes-rövid   | vágó-egyenes |   4 |   4 |  +3 |      0 |    6 | egykezes               |   2 |                    |
+|                           | pengehegy-tőr          | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                    |
+| Kard, hosszú              | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                    |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+| Kard, szablya             | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +6 |      0 |    8 | egykezes               |   3 |                    |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+| Kard, dzsenn szablya      | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +6 |      0 |    8 | egykezes               |   3 |                    |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+| Kard, handzsár            | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +7 |      0 |    9 | egykezes               |   3 |                    |
+| Kard, jatagán             | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                    |
+|                           | pengehegy-tőr          | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                    |
+| Kard, kígyó               | vágóél-íves-átlagos    | vágó-íves    |   4 |   4 |  +6 |      0 |    8 | egykezes               |   3 |                    |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+| Kard, emrelin             | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 | elf                |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+| Kard, khossas             | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 | elf                |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+| Kard, hiequar             | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 | elf                |
+|                           | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                    |
+| Kard, predoci egyeneskard | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                    |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+| Kard, lovag               | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +6 |      0 |    8 | egykezes               |   3 |                    |
+|                           | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    8 | egykezes               |   3 |                    |
+| Kard, rapír               | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+|                           | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                    |
+| Tőrkard                   | pengehegy-kard         | szúró        |   4 |   4 |  +6 |      1 |    7 | egykezes               |   3 |                    |
+|                           | vágóél-egyenes-átlagos | vágó-egyenes |   6 |   6 |  +5 |      0 |    7 | egykezes               |   3 |                    |
+| Kard, másfélkezes (2K)    | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +6 |      0 |    7 | másfélkezes            |   5 |                    |
+|                           | pengehegy-kard         | szúró        |   6 |   6 |  +7 |      1 |    7 | másfélkezes            |   5 |                    |
+| Kard, másfélkezes (1K)    | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +4 |      0 |    7 | másfélkezes (1 kézzel) |   5 | 1 kézzel           |
+|                           | pengehegy-kard         | szúró        |   6 |   6 |  +5 |      1 |    7 | másfélkezes (1 kézzel) |   5 |                    |
+| Kard, mesterkard (2K)     | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +7 |      0 |    8 | másfélkezes            |   5 |                    |
+|                           | pengehegy-kard         | szúró        |   6 |   6 |  +7 |      1 |    8 | másfélkezes            |   5 |                    |
+| Kard, mesterkard (1K)     | vágóél-egyenes-átlagos | vágó-egyenes |   8 |   8 |  +5 |      0 |    8 | másfélkezes (1 kézzel) |   5 | 1 kézzel           |
+|                           | pengehegy-kard         | szúró        |   6 |   6 |  +5 |      1 |    8 | másfélkezes (1 kézzel) |   5 |                    |
+| Kard, kétkezes            | vágóél-egyenes-nagy    | vágó-egyenes |  10 |  10 |  +9 |      0 |    9 | kétkezes               |   7 |                    |
+|                           | pengehegy-kard         | szúró        |   8 |   8 |  +8 |      1 |    9 | kétkezes               |   7 |                    |
+| Meneth                    | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 | SFÉ duplán (spec)  |
+| Sequor                    | vágóél-íves-rövid      | vágó-íves    |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                    |
+|                           | pengehegy-tőr          | szúró        |   3 |   3 |  +4 |      0 |    6 | egykezes               |   2 |                    |
+| Vívóbot (fa gyakorló)     | botvég                 | zúzó         |   3 |   3 |  -1 |      0 |    6 | egykezes               |   3 | fa                 |
+| Kard, Slan rövid          | vágóél-íves-rövid      | vágó-íves    |   4 |   4 |  +6 |      0 |    6 | egykezes               |   2 | Idea:2             |
+|                           | pengehegy-tőr          | szúró        |   4 |   4 |  +6 |      0 |    6 | egykezes               |   2 |                    |
+| Kard, Slan (1K)           | vágóél-íves-átlagos    | vágó-íves    |   7 |   7 |  +8 |      0 |    7 | másfélkezes (1 kézzel) |   5 | Idea:3, 1 kézzel   |
+|                           | pengehegy-kard         | szúró        |   7 |   7 |  +8 |      1 |    6 | másfélkezes (1 kézzel) |   5 |                    |
+| Kard, Slan (2K)           | vágóél-íves-átlagos    | vágó-íves    |   7 |   7 | +10 |      0 |    7 | másfélkezes            |   5 | Idea:3             |
+|                           | pengehegy-kard         | szúró        |   7 |   7 | +10 |      1 |    6 | másfélkezes            |   5 |                    |
+| Kard, Slan csatakard      | vágóél-íves-nagy       | vágó-íves    |  10 |  10 | +13 |      0 |    8 | kétkezes               |   7 | Idea:4             |
+|                           | pengehegy-kard         | szúró        |  10 |  10 | +12 |      1 |    7 | kétkezes               |   7 |                    |
+| Mara-sequor (1K)          | vágóél-íves-átlagos    | vágó-íves    |   8 |   8 |  +9 |      0 |    7 | másfélkezes (1 kézzel) |   5 | Idea:3, feketeacél |
+| Mara-sequor (2K)          | vágóél-íves-átlagos    | vágó-íves    |   8 |   8 | +11 |      0 |    7 | másfélkezes            |   5 | Idea:3, feketeacél |
 
 ### Lándzsavívó
 
