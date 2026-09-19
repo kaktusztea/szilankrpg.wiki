@@ -2,10 +2,10 @@
 
 <br />
 
-## [Fegyvergenerátor](STUDY.fegyvergenerator)
+## Fegyvergenerátor
 
-- [v1: unified alap - balanszolás előtt](STUDY.fegyvergenerator)
-- [v2: balanced](STUDY.fegyvergenerator_v2_balanced) • [Fegyverlista - fél adag, generated](STUDY.fegyvergenerator_v2_fegyverlista)
+- [v1: auto balansz előtt](STUDY.fegyvergenerator_v1)
+- [v2: auto balansz után](STUDY.fegyvergenerator_v2)
 
 ### Fegyverek
 
@@ -29,7 +29,7 @@
 
 - Doksiban
 - Webappban: kattintás a fegyver nevén?
-- Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem) (lásd [v2: balanced](STUDY.fegyvergenerator_v2_balanced)), akkor foglalkozzunk ezzel 🕓
+- Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem) (lásd [v2: balanced](STUDY.fegyvergenerator_v2.md)), akkor foglalkozzunk ezzel 🕓
 
 ### Webapp
 
