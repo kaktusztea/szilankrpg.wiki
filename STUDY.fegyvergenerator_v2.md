@@ -2,7 +2,7 @@
 
 Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a páncélgenerátornál, így a harcértékeik konzisztensek lesznek.
 
- **Megjegyzés:** Az Aktor SP/TÉ/VÉ/Sebesség/Átütés értékeknél az [Aktorok -- SP értékek](#aktorok--sp-értékek-mérvadó) szekció összefoglaló táblája a mérvadó.
+**AI megjegyzés**: ez a dokumentum - kivételesen - tartalmaz kb. 25% AI generált tartalmat. A tartalom a blanaszolást és automata fegyvergenerálást érinti. A Paraméterek és a mechanika meghatározása mind egyénileg, emberek által történt.
 
 ## Kapcsolódik
 
@@ -19,32 +19,46 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ---
 ## Nyitott kérdések / megoldott döntések
 
-> A korábban `⭕` jelöléssel szétszórt kérdések nagy részét kidolgoztuk és balanszra
-> teszteltük (lásd [Balansz teszt](#balansz-teszt) szekció + `szilank.code/code/fegyvergenerator_balansz.py`).
-> Alább a **meghozott döntések**, majd a **még nyitott** elemek.
-
 ### ✅ Megoldott döntések
 
 - **Súly SP delta könnyű fegyvereknél** → **könnyű = `-1` SP ÉS `-1` Sebesség.** A vita lezárva: a könnyű fegyver gyorsabb, de kevesebbet sebez (tiszta trade-off). Ez a Kés vágó-módját `+2`-ről `+1`-re, a Kő SP-jét `-1`-ről `-2`-re állítja (közelebb az éles anyaghoz is). Megakadályozza a "gyors ÉS ütős" apró fegyvert.
 
 - **Súly és Fegyverhossz átfedése** → **a súly önálló tengely, a fegyverhossz+alapanyag adta "természetes" súlytól legfeljebb `1` kategóriával térhet el** (narratív indok: üreges vagy tömör kialakítás). Így nem minden rövid fegyver kényszerül "könnyű"-be (egy tömör kis buzogány lehet átlagos/nehéz). A dupla-sebesség aggály megszűnik, mert a könnyű már `-1` SP-t fizet érte.
 
-- **Paraméter: Átütés → miből származzon?** → **három forrásból, NEM a puszta fegyverméretből:** (1) **Aktor** (pl. lándzsahegy-keskeny `+4`, buzogányfej-szöges `+2`, pengehegy-kard `+1`); (2) **nehéz/súlyos súly** választható `+Átütés` módja (`+1`/`+2` az SP helyett); (3) **alapanyag** (álomfém `+2`). Az Átütés tudatos konstrukciós döntés.
+- **Paraméter: Átütés → miből származzon?** → **három forrásból, NEM a puszta fegyverméretből:**
+  - (1) **Aktor** (pl. lándzsahegy-keskeny `+4`, buzogányfej-szöges `+2`, pengehegy-kard `+1`)
+  - (2) **nehéz/súlyos súly** választható `+Átütés` módja (`+1`/`+2` az SP helyett)
+  - (3) **alapanyag** (álomfém `+2`). Az Átütés tudatos konstrukciós döntés.
 
-- **Fegyverelőny (reach) meghatározása** → **nincs új szabály → a meglévő, folytonos mechanika kezeli.**\
-  A reach-et a **pengeméret-különbség alapú VÉ-csökkentés** adja (`ADR.ve.csokkentes`): a hosszabb fegyver többet csökkent az ellenfél VÉ-jén, tehát az előny a védekezés gyorsabb leépülésében jelentkezik → nem kell ad-hoc kivétel (nincs KÉ-előny, első körös +TÉ vagy „be nem lép" gate).
-  **Fonák:** a hosszú fegyver a **Beszorított** állapotban (kat. 7 és 9 tag) hátrányba kerül → ha az ellenfél bejut, romlik a Sebesség/TÉ. Így a reach a meglévő karokkal kétélű, új szabály nélkül.
-  (Ez feloldja a Bálint `MIN 2` / Márk „egységesítés" vitát is: a küszöbök helyett a folytonos VÉ-csökkentés a válasz.)
+- **Fegyverelőny (reach) meghatározása**
+  - régi neve: "Pengeelőny" - md/065_01_04_fegyver_harci_helyzetek.md
+  - Mikor van Fegyverelőny? Ha `MIN 2 db` fegyverméret kategória van közöttük (pl. `1 vs 3`)
+
+- **Beszorított** állapotban (kat. 7 és 9 tag): hátrányba kerül → ha az ellenfél bejut
+  - `TÉ: 0`
+  - `VÉ: 0`
 
 - **Több Ideás fegyverek tárolása** → **bázis-sablon + példány-szintű Idea mező.** A fegyver a bázisparamétereivel tárolódik (Idea nélkül); az Idea szint a karakter konkrét példányán van, a generátor abból számol. Nem kell 4 sor a Slan kardhoz → 1 sablon + a példány Idea-ja. A névvariáns (slan / slan-mesteri…) csak megjelenítési címke. Illeszkedik a webapp fegyver-property modelljéhez.
 
-- **Szúró TÉ bónusz (a régi `⭕+X TÉ`)** → **NEM adunk flat TÉ bónuszt a szúró típusnak.** A szúró pontosságát a `pontos` paraméter (`+2` Pontra támadás, csak pengehegy) és az Aktor Átütés fejezi ki. A szúró módok már jó SP-t kapnak könnyű vért ellen (`+2/+3`, lásd sebzésjelleg×páncél mátrix); egy plusz flat TÉ átfedne a `pontos`-sal és felülerősítené a szúrást (a balansz teszt ezt igazolta).
+- **Szúró TÉ bónusz**
+  - a régi `⭕+X TÉ`** → **NEM adunk flat TÉ bónuszt a szúró típusnak.**
+  - A szúró pontosságát a `pontos` paraméter (`+2` Pontra támadás, csak pengehegy) és az Aktor Átütés fejezi ki.
+  - A szúró módok már jó SP-t kapnak könnyű vért ellen (`+2/+3`, lásd sebzésjelleg×páncél mátrix)
+  - egy plusz flat TÉ átfedne a `pontos`-sal és felülerősítené a szúrást (a balansz teszt ezt igazolta).
 
-- **Alabárd ne legyen "ultimate fegyver"** → **igazolva, hogy nem az.** A 3 mód (vágó-íves-nagy / lándzsahegy-szúró / buzogányfej-zúzó) látszólag mindent tud, DE a tempó-teszt szerint az **egyik legalacsonyabb throughput** (lassú: Sebesség `12–13`), és minden dedikált fegyver megveri a saját terepén. Fonák-csomag: lassú + nehéz (Erő-követelmény) + fanyelű (Fegyvertörés `+2` ellene) + akadály `1` + **mód-váltás tempó-költség** (egy összecsapásban gyakorlatilag 1 módot használsz). A sokoldalúság **stratégiai** (ellenfélhez mód-választás), nem **taktikai** (nem spammelhető). Értékei maradnak.
+- **Alabárd ne legyen "ultimate fegyver"**
+  - igazolva, hogy nem az.
+  - A 3 mód (vágó-íves-nagy / lándzsahegy-szúró / buzogányfej-zúzó) látszólag mindent tud, DE a tempó-teszt szerint az **egyik legalacsonyabb throughput** (lassú: Sebesség `12–13`), és minden dedikált fegyver megveri a saját terepén. Fonák-csomag: lassú + nehéz (Erő-követelmény) + fanyelű (Fegyvertörés `+2` ellene) + akadály `1` + **mód-váltás tempó-költség** (egy összecsapásban gyakorlatilag 1 módot használsz). A sokoldalúság **stratégiai** (ellenfélhez mód-választás), nem **taktikai** (nem spammelhető). Értékei maradnak.
 
-- **buzogányfej-szöges sebzésjellege** → **Zúzó** (a szöges kialakítás a páncélba nyomódik, mint a tollas buzogány), SP `+1`, Átütés `2`, VÉ `-3`.
+- **buzogányfej-szöges sebzésjellege**
+  - **Zúzó** (a szöges kialakítás a páncélba nyomódik, mint a tollas buzogány)
+  - `SP: +1`
+  - `Átütés: 2`
+  - `VÉ: -3`
 
-- **Forgatás a "fegyvermód set"-ben** → **igen**, a Forgatás a fegyvermód set része (megszorító elem: adott Aktor csak adott forgatással).
+- **Forgatás a "fegyvermód set" alatt?**
+  - **igen**, a Forgatás a fegyvermód set része
+  - megszorító elem: adott Aktor csak adott forgatással
 
 ### ✅ Scope-döntések (lezárva)
 
@@ -62,14 +76,6 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
   hárítófegyverek, Puszta kéz) → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel? Döntendő.
 - **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** → az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás; integráció).
 - **További fonákok** → finomhangolás játékteszt után.
-
-<br />
-
----
----
-## SP Alap számítása
-
-Sebzésjellegek (4) szekció alatt találhatóak a képletek ↓
 
 <br />
 
@@ -228,7 +234,6 @@ SP = Fegyverhossz SP + Aktor SP + Alapanyag SP + Idea SP + Erőbónusz
 ---
 ---
 ## Aktorok → SP értékek (mérvadó)
-
 
 ### Kiindulási keretszámok az éles anyagból
 
@@ -645,8 +650,7 @@ szálfegyver nyél
 ---
 ## Példafegyverek Fegyverhossz paraméterre
 
-> Ez illusztratív kategória-besorolás → az alábbi példák mind
-> **kiszámíthatók a generátorból** (a korábbi ⭕ jelölések feloldva).
+Ez illusztratív kategória-besorolás → az alábbi példák mind kiszámíthatók a generátorból.
 
 ```
 0.kategória: TÉ/VÉ=0, SP:+0
@@ -702,7 +706,7 @@ X. Speciális kategória
 
 > **Nem cél a régi éles fegyvertáblához igazodni** → ez új rendszer, a mérce a balansz és a
 > szituáció-függő egyediség. A példák a végleges modellel (sebzésjelleg×páncél mátrix) készültek;
-> a teljes gépi számítás: `szilank.code/code/fegyvergenerator_balansz.py` (regresszió: MIND OK).
+> a teljes gépi számítás: `szilank.code/code/fegyvergenerator_balansz.py`.
 
 ### Hosszúkard (Erő=2) → a két mód szituáció-függő
 
