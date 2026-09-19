@@ -10,9 +10,6 @@
 ### Fegyverek
 
 - Fogalmi átnevezés lesz: "Pengeméret" helyett: Fegyverhossz: `X`
-- Különleges fegyver (KF)
-  - megszűnnek. Igazából magas Ideájú (nagyon jó minőségű) fegyverek
-  - Slan, Fejvadász, Amund és Dzsenn KF jelölők eltávolítása a [Kardvívó fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_03_kardvivo_fegyverek.md) oldalon. A3, D6, stb.
 - Végső fegyver adatlapon: aktor mapping: egyszerűsített név
 
 ```
@@ -29,7 +26,7 @@
 
 - Doksiban
 - Webappban: kattintás a fegyver nevén?
-- Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem) (lásd [v2: balanced](STUDY.fegyvergenerator_v2.md)), akkor foglalkozzunk ezzel 🕓
+- Ha döntünk, hogy az SFÉ modellt átalakítjuk (vagy nem) (lásd [v2: balanced](STUDY.fegyvergenerator_v2)), akkor foglalkozzunk ezzel 🕓
 
 ### Webapp
 
