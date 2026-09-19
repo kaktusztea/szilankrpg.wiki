@@ -645,8 +645,7 @@ szálfegyver nyél
 ---
 ## Példafegyverek Fegyverhossz paraméterre
 
-> Ez illusztratív kategória-besorolás. A **mérvadó, generált harcértékek** a
-> [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) doksiban vannak → az alábbi példák mind
+> Ez illusztratív kategória-besorolás → az alábbi példák mind
 > **kiszámíthatók a generátorból** (a korábbi ⭕ jelölések feloldva).
 
 ```
@@ -1267,7 +1266,7 @@ kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
 - **Kopja, harci** → csak lovon; roham `+10` SP; Erőbónusz `0` (a ló lendülete már beépítve).
 - **Kopja, torna** → puhafa, lovagi tornákra (alacsony SP).
 
-### Generált, de egyedi szabállyal (a [fegyverlistában](STUDY.fegyvergenerator_v2_fegyverlista) `(spec)` jelöléssel)
+### Generált, de egyedi szabállyal `(spec)` jelöléssel)
 - **Kriszkés** → páncéltalan szúrásnál `+3` SP; páncélszúrásra nem jó.
 - **Tőr, páncélszúró** → belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
 - **Meneth** → íves extrák; SFÉ duplán számít ellene.
