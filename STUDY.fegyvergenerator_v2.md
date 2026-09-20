@@ -16,7 +16,29 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 <br />
 
 ---
+
+## Adatréteg, generátor és validáció
+
+A generátor determinisztikus, és **minden érték adatból (YAML) származik** — a szkriptekben nincs beégetett adat.
+
+**Adatfájlok** (`szilank.code/data/fegyvergenerator/`):
+- `konstansok.yaml` — fegyverhossz, aktorok, súly, idea, alapanyag, fejdarab, sebzésjelleg-TÉ/VÉ, páncélok, balansz-konstansok.
+- `sebzesjelleg_pancel_matrix.yaml` — a sebzésjelleg×páncél mátrix (a szituációs balansz motorja).
+- `extrak.yaml` — feltételes extrák katalógusa (lásd lent).
+- `fegyverek.yaml` — a fegyverek WORK paraméterei (egy fegyver = egy rekord); sémája: `fegyverek.schema.yaml`.
+
+**Extrák** (`extrak.yaml`) — feltételes `{feltétel → hatás}` bejegyzések, **id-vel hivatkozva**:
+- Hivatkozás két helyről: a fegyveren (`extrak: [id]`, egyedi) ÉS a fegyverhossz-kategórián (`konstansok.yaml`, öröklődik minden ilyen hosszú fegyverre — így pl. a Beszorított nincs per-fegyver duplikálva).
+- `csoport`: `felkészítés` (kiképzett, opt-in — pl. **KF**) vagy `harci_helyzet` (szituációs — pl. **Beszorított**, Páncéltalan szúrás).
+- A tábla-értékek a **felkészítetlen/alap** állapotot mutatják; az extrák szituációsan jönnek rá (a futásidejű kiértékelés a reactive engine feladata).
+
+**Szkriptek** (`szilank.code/code/balance/`):
+- `fegyvergenerator_balansz.py` — a modell + balansz self-test (regresszió, sebzés-mátrix, tempó); induláskor validál.
+- `fegyvergenerator_fegyverlista.py` — a mainstream fegyverlistát emittálja md-be (a wiki [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) oldal ebből **generált**).
+- `fegyverek_validator.py` — a `fegyverek.yaml`-t a sémához méri (kötelező/ismeretlen mezők, típusok, enumok, katalógus-hivatkozások), bekötve a balansz.py-ba.
+
 ---
+
 ## Nyitott kérdések / megoldott döntések
 
 ### ✅ Megoldott döntések
@@ -390,7 +412,7 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 
 ---
 ---
-## Fegyverparaméterek (14 db)
+## Fegyverparaméterek (a generátor bemenetei — mérvadó: `fegyverek.schema.yaml`)
 
 ```
 fegyverhossz kategória
@@ -401,7 +423,7 @@ fegyverhossz kategória
    5:  TÉ/VÉ: 5, SP:+4, Sebesség:6   🔗 forgatás: másfélkezes
    7:  TÉ/VÉ: 7, SP:+5, Sebesség:7   🔗 forgatás: kétkezes, Beszorított(2)
    9:  TÉ/VÉ: 9, SP:+5, Sebesség:8   🔗 forgatás: kétkezes, Beszorított(2)
-    → Beszorított(2) esetén: ha pengés IS, akkor párbajban (1v1, fürge ellen) VÉ:0 → SZITUÁCIÓS, nem a bázis VÉ
+    → Beszorított(2): ha az ellenfél bejut, TÉ:0 ÉS VÉ:0 → SZITUÁCIÓS harci helyzet, nem a bázisérték (pengétől független)
     → csatafegyver
     → példa: Csatakard (zweihandler)
   12:  TÉ/VÉ:12, SP:+5, Sebesség:9  🔗 forgatás: kétkezes
@@ -546,12 +568,6 @@ idea: [-5; +5]   (mágikus minőség = "pénz/ritkaság vesz erőt" tengely; a +
   +4:  TÉ,CÉ,VÉ:+2, SP:+4; Sebesség:-1, -1 Súly delta, Ár:10x
   +5:  TÉ,CÉ,VÉ:+3, SP:+5; Sebesség:-2, -2 Súly delta, Ár:13x
 
-puha
-  0
-  1
-    • FP sebzést okoz
-    • minden 5.FP: 1 ÉP
-
 alapanyag   (a köznapi fémek fölött a legendás anyagok RITKASÁG/ÁR-gate-eltek → lásd fonák)
  • test (ököl, láb) → TÉ/VÉ:-3; -5 SP delta   🔗puha:1 🔗fegyverhossz:0
  • krumpli,fagyrépa → TÉ/VÉ:-3; -5 SP delta   🔗puha:1 🔗fegyverhossz:0
@@ -578,11 +594,6 @@ alapanyag   (a köznapi fémek fölött a legendás anyagok RITKASÁG/ÁR-gate-e
       Identitás: él; Fegyvertörés-immunis.
       Fonák: EGY viselőhöz kötődik (ráhangolódás)
 
-forgatás
-  • egykezes
-  • másfélkezes: SP:-2 ha 1 kézzel van forgatva
-  • kétkezes:    SP:-4 ha 1 kézzel van forgatva
-
 hajlékony   (ostor/korbács jellegű → a TELJES fegyver hajlik; vö. láncos = csuklós fej)
   0: Nem
   1: Igen
@@ -592,29 +603,24 @@ hajlékony   (ostor/korbács jellegű → a TELJES fegyver hajlik; vö. láncos 
     • Fegyvertörés-immunis (nem merev)
     • alacsony SP-plafon (nincs nagy erőkar)
 
-pontos
-  0
-  1
-    • Pontra támadás manőverre: +2
-    • aktor:    "pengehegy" lehet csak (szúró) kizárólag
-    • forgatás: "egykezes" lehet csak
-    • Ár: +20x
-
-szálfegyver nyél
-  • 0
+szálfegyver nyél   (a súly/SP hatás a modellben; lásd konstansok.yaml → szalfegyver_nyel)
+  • sima (alap)
   • fanyelű: ellene Fegyvertörés manővernél: +2 Ellenpróbánál
   • vasaltszárú: súly:+1 kategória
   • tömörszárú
     • SP:+1
     • súly:+2 kategória
     • +1 Felszerelés pontot foglal (nehéz cipelni)
-
-övön hordható
-  0: kézben/háton kell vinni → utazásnál akadályozó lehet, előrántás lassabb,
-     cipeléskor egy kezet/hátat foglal
-  1: övön hordható → gyorsan előrántható (nincs előhúzás-büntetés), utazásnál nem foglal kezet
-     🔗 irányelv: fegyverhossz ≤ 3 és nem szálfegyver → lehet övön hordható
 ```
+
+### Nem önálló generátor-paraméter (levezetett / extra / logisztika)
+
+A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csak a harcértékeket számolja) — máshol kezeljük őket:
+
+- **forgatás** — SZÁRMAZTATOTT a `fegyverhossz`-ból (`egykezes`/`másfélkezes`/`kétkezes`); az 1-kezes SP-büntetést (`-2`/`-4`) az `egykezes_kenyszer` paraméter adja.
+- **puha** — a TÉ/VÉ/SP hatását az `alapanyag` nyeli el (test/krumpli/csont); saját hatása (FP-sebzés ÉP helyett, minden 5. FP = 1 ÉP) futásidejű sebzés-típus, nem bázisérték.
+- **övön hordható** — logisztika/Felszerelés (előrántás, cipelés), nem harcérték; levezethető: `fegyverhossz ≤ 3 és nem szálfegyver`.
+- **pontos** — futásidejű manőver-bónusz (Pontra támadás `+2`, csak pengehegy + egykezes), NEM bázisérték → **extra**: `pontos` az `extrak.yaml`-ban.
 
 <br />
 
@@ -623,7 +629,7 @@ szálfegyver nyél
 
 ```
  fegyverhossz ──→ forgatás          (kat. 0-3: egykezes, 5: másfélkezes, 7+: kétkezes)
-               ──→ Beszorított(2)+pengés ──→ párbaj VÉ:0  (kat. 7 és 9 + pengés; kat. 12 NEM)
+               ──→ Beszorított(2) ──→ TÉ:0/VÉ:0 ha bejut  (kat. 7 és 9; kat. 12 NEM)
 
   pengés ────────→ fejdarab          (+1 növelés)
 
@@ -1270,12 +1276,17 @@ kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
 - **Kopja, harci** → csak lovon; roham `+10` SP; Erőbónusz `0` (a ló lendülete már beépítve).
 - **Kopja, torna** → puhafa, lovagi tornákra (alacsony SP).
 
-### Generált, de egyedi szabállyal `(spec)` jelöléssel)
-- **Kriszkés** → páncéltalan szúrásnál `+3` SP; páncélszúrásra nem jó.
-- **Tőr, páncélszúró** → belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
-- **Meneth** → íves extrák; SFÉ duplán számít ellene.
+### Egyedi szabályú fegyverek
+
+**Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
+- **Kriszkés** → `panceltalan_szuras`: vértelen célon `+3` SP; páncélszúrásra nem jó.
+- **Tőr, páncélszúró** → `belharc_sfe0`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
+- **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
+- **Meneth** → `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
+- **Pugoss / Ramiera / Slan / Mara** → `kulonleges_felkeszites` (**KF**): iskola + Mesterfegyver fortély nélkül a **felkészítetlen** bázis-értékek érvényesek; felkészítve a Mesterfegyver e fegyverre adott bónusza **megduplázódik**. (A Slan/Mara emellett `Idea`-val is bír — inherens minőség, ami mindig benne van a bázisban.)
+
+**Prózás mechanika** (`(spec)`, nem stat-módosító — szöveges szabály az éles anyagban):
 - **Csatacsákány** → páncéltörő; ~`50%` esély, hogy beragad és nem húzható ki harc közben.
 - **Ostorkard (Urumi)** → hajlékony; Mesterfegyver-fok nélkül önsebzés-kockázat.
-- **Pugoss / Ramiera** → **Követelmény:** Mesterfegyver fortély `2`. fok (a régi „KF" szabály általánosítva `{név, típus, érték}` alakra); e nélkül a különleges fogások nem elérhetők, a harcértékek sima tőréi.
 
 ---
