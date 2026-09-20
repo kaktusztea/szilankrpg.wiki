@@ -1279,14 +1279,14 @@ kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
 ### Egyedi szabályú fegyverek
 
 **Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
-- **Kriszkés** → `panceltalan_szuras`: vértelen célon `+3` SP; páncélszúrásra nem jó.
+- **Kriszkés** → `panceltalan_roncsolasa`: vértelen célon `+3` SP; páncélszúrásra nem jó.
 - **Tőr, páncélszúró** → `belharc_sfe0`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
 - **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
 - **Meneth** → `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
+- **Csatacsákány** → `beakadas_kockazat` (`szöveges`): páncéltörő; találat után ~`50%` beakad, harc közben nem húzható ki (KM).
+- **Ostorkard (Urumi)** → `onsebzes_kockazat` (`szöveges`): hajlékony penge; Mesterfegyver-fok nélkül önsebzés-kockázat (KM).
 - **Pugoss / Ramiera / Slan / Mara** → `kulonleges_felkeszites` (**KF**): iskola + Mesterfegyver fortély nélkül a **felkészítetlen** bázis-értékek érvényesek; felkészítve a Mesterfegyver e fegyverre adott bónusza **megduplázódik**. (A Slan/Mara emellett `Idea`-val is bír — inherens minőség, ami mindig benne van a bázisban.)
 
-**Prózás mechanika** (`(spec)`, nem stat-módosító — szöveges szabály az éles anyagban):
-- **Csatacsákány** → páncéltörő; ~`50%` esély, hogy beragad és nem húzható ki harc közben.
-- **Ostorkard (Urumi)** → hajlékony; Mesterfegyver-fok nélkül önsebzés-kockázat.
+Minden egyedi fegyver-mechanika strukturált extra (`extrak.yaml`); a `szöveges` mód a nem-numerikus, KM-döntéses hatásokat jelöli (nincs külön prózás lista).
 
 ---
