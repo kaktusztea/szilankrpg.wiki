@@ -938,10 +938,7 @@ A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 
 WORK:
 ```
-fegyverhossz: 0 | fejdarab: 1 (zúzófej) | pengés: 0 | láncos: 0
-súly: könnyű | idea: 0 | puha: 0 | alapanyag: kő
-forgatás: egykezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 0 | fejdarab_alap: 1 | súly: könnyű | alapanyag: kő
 aktorok: buzogányfej-tompa
 ```
 
@@ -956,10 +953,7 @@ Kő (buzogányfej-tompa, zúzó)
 
 WORK:
 ```
-fegyverhossz: 0 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: könnyű | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: egykezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 0 | pengés: 1 | súly: könnyű | erőbónusz_limit: 2
 aktorok: vágóél-íves-rövid, pengehegy-apró
 ```
 
@@ -976,10 +970,7 @@ Kés (pengehegy-apró, szúró) → másodlagos
 
 WORK:
 ```
-fegyverhossz: 1 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: egykezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 1 | pengés: 1
 aktorok: vágóél-egyenes-rövid, pengehegy-tőr
 ```
 
@@ -996,10 +987,7 @@ Tőr (pengehegy-tőr, szúró) → másodlagos
 
 WORK:
 ```
-fegyverhossz: 2 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: egykezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 2 | pengés: 1 | erőbónusz_limit: 2
 aktorok: vágóél-egyenes-rövid, pengehegy-tőr
 ```
 
@@ -1012,32 +1000,27 @@ Kard, rövid (pengehegy-tőr, szúró) → másodlagos
   Forgatás: egykezes, Fegyverhossz: 2
 ```
 
-### Furkósbot
+### Bot, furkós
 
 WORK:
 ```
-fegyverhossz: 1 | fejdarab: 0 | pengés: 0 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: egykezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 3 | alapanyag: fa | szálfegyver_nyélanyag: fanyelű | erőbónusz_limit: 2
 aktorok: botvég
 ```
 
 GAME:
 ```
-Furkósbot (botvég, zúzó)
-  TÉ:1, VÉ:1, SP:+1, Átütés:0, Sebesség:5
-  Forgatás: egykezes, Fegyverhossz: 1
+Bot, furkós (botvég, zúzó)
+  TÉ:3, VÉ:3, SP:+3, Átütés:0, Erőlimit:2, Sebesség:6
+  Forgatás: egykezes, Fegyverhossz: 3
+  Extrák: Fanyél fegyvertörése könnyebb
 ```
 
 ### Hosszú kard
 
 WORK:
 ```
-fegyverhossz: 3 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: egykezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 3 | pengés: 1
 aktorok: vágóél-egyenes-átlagos, pengehegy-kard
 ```
 
@@ -1054,10 +1037,7 @@ Hosszú kard (pengehegy-kard, szúró) → másodlagos
 
 WORK:
 ```
-fegyverhossz: 5 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: másfélkezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 5 | pengés: 1
 aktorok: vágóél-egyenes-átlagos, pengehegy-kard
 ```
 
@@ -1080,10 +1060,7 @@ GAME:
 
 WORK:
 ```
-fegyverhossz: 7 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: nehéz | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: kétkezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 7 | pengés: 1 | súly: nehéz
 aktorok: vágóél-egyenes-nagy, pengehegy-kard
 ```
 
@@ -1100,10 +1077,7 @@ Kard, kétkezes (pengehegy-kard, szúró) → másodlagos
 
 WORK:
 ```
-fegyverhossz: 3 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: egykezes | hajlékony: 0 | pontos: 1
-szálfegyver nyélanyag: 0 | övön hordható: 1
+fegyverhossz: 3 | pengés: 1 | erőbónusz_limit: 3
 aktorok: pengehegy-kard, vágóél-egyenes-átlagos
 ```
 
@@ -1114,19 +1088,16 @@ Rapír (pengehegy-kard, szúró) → elsődleges
 Rapír (vágóél-egyenes-átlagos, vágó-egyenes) → másodlagos
   TÉ:6, VÉ:6, SP:+5, Átütés:0, Sebesség:7
   Forgatás: egykezes, Fegyverhossz: 3
-  Pontra támadás manőverre: +2
 ```
 
 ### Slan kard
 
 WORK:
 ```
-fegyverhossz: 5 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | puha: 0 | alapanyag: acél
-forgatás: másfélkezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 5 | pengés: 1
 aktorok: vágóél-íves-átlagos, pengehegy-kard
-idea: 2,3,4,5
+extrák: kulonleges_felkeszites
+idea (példány-szintű variánsok):
   - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
   - slan,mesteri     : Idea:3  - mesterré váláskor
   - slan,nagymesteri : Idea:4  - kalandért meg lehet kapni, hatalmas hőstett
@@ -1152,13 +1123,10 @@ GAME (Idea:2 példa):
 
 WORK:
 ```
-fegyverhossz: 5 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 3 (mesteri) | puha: 0 | alapanyag: feketeacél
-forgatás: másfélkezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 5 | pengés: 1 | idea: 3 | alapanyag: feketeacél
 aktorok: vágóél-íves-átlagos
-Speciális: Chi-harcban törhetetlen
-Idea variánsok: mesteri(+3), nagymesteri(+4)
+extrák: kulonleges_felkeszites
+Speciális: Chi-harcban törhetetlen (feketeacél). Idea variánsok: mesteri(+3), nagymesteri(+4)
 ```
 
 GAME (Idea:3 példa):
@@ -1176,10 +1144,7 @@ GAME (Idea:3 példa):
 
 WORK:
 ```
-fegyverhossz: 9 | fejdarab: 3 | pengés: 1 | láncos: 0
-súly: nehéz | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: kétkezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: fanyelű | övön hordható: 0 | akadály: 1
+fegyverhossz: 9 | fejdarab_alap: 2 | pengés: 1 | súly: nehéz | szálfegyver_nyélanyag: fanyelű
 aktorok: vágóél-íves-nagy, lándzsahegy-rövid-átlagos, buzogányfej-tompa
 ```
 
@@ -1203,10 +1168,7 @@ nem taktikai. Lásd Nyitott kérdések → Megoldott döntések.)*
 
 WORK:
 ```
-fegyverhossz: 9 | fejdarab: 1 | pengés: 1 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: kétkezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: fanyelű | övön hordható: 0 | akadály: 1
+fegyverhossz: 9 | pengés: 1 | szálfegyver_nyélanyag: fanyelű
 aktorok: lándzsahegy-rövid-átlagos
 ```
 
@@ -1249,10 +1211,7 @@ sebezhetőség (kat. 9 tag): ha az ellenfél bejut, a lándzsa hátrányba kerü
 
 WORK:
 ```
-fegyverhossz: 2 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 0 | puha: 0 | alapanyag: acél
-forgatás: kétkezes ❗ | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: 0 | övön hordható: 0
+fegyverhossz: 2 | pengés: 1
 aktorok: vágóél-íves-rövid
 ```
 
@@ -1260,17 +1219,14 @@ GAME:
 ```
 Wakizashi (vágóél-íves-rövid, vágó-íves)
   TÉ:3, VÉ:3, SP:+4, Átütés:0, Sebesség:6
-  Forgatás: kétkezes, Fegyverhossz: 2
+  Forgatás: egykezes, Fegyverhossz: 2
 ```
 
 ### Naginata
 
 WORK:
 ```
-fegyverhossz: 12 | fejdarab: 1 (pengés +1) | pengés: 1 | láncos: 0
-súly: átlagos | idea: 2 | puha: 0 | alapanyag: acél
-forgatás: kétkezes | hajlékony: 0 | pontos: 0
-szálfegyver nyélanyag: fanyelű | övön hordható: 0 | akadály: 1
+fegyverhossz: 12 | pengés: 1 | idea: 2 | szálfegyver_nyélanyag: fanyelű
 aktorok: vágóél-íves-nagy
 ```
 
