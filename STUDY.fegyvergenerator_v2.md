@@ -571,9 +571,8 @@ idea: [-5; +5]   (mágikus minőség = "pénz/ritkaság vesz erőt" tengely; a +
   +5:  TÉ,CÉ,VÉ:+3, SP:+5; Sebesség:-2, -2 Súly delta, Ár:13x
 
 alapanyag   (a köznapi fémek fölött a legendás anyagok RITKASÁG/ÁR-gate-eltek → lásd fonák)
- • test (ököl, láb) → TÉ/VÉ:-3; -5 SP delta   🔗puha:1 🔗fegyverhossz:0
- • krumpli,fagyrépa → TÉ/VÉ:-3; -5 SP delta   🔗puha:1 🔗fegyverhossz:0
- • csont/szaru/fa   → -4 SP delta   🔗puha:0  (természetes anyagok)
+ • csont/szaru      → -4 SP delta   (természetes, törékeny anyagok)
+ • fa               → 0 SP delta    (semleges; a gyengeség a botvég aktorban, törhetőség a fanyelű nyélben) 🔗botvég
  • kő               → -3 SP delta   🔗fegyverhossz:0
  • bronz            → -2 SP delta
  • acél / vas       → Alap SP (0)
@@ -631,9 +630,11 @@ A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csa
     - SP változatlan.
     - **kétkezes** fegyver 1 kézzel (kiesett kéz / pajzs) szituáció (TÉ:-4, VÉ:-4, Átütés→0, erőbónusz_limit→0), nem fegyver-input.
     - Levonás-értékek: `konstansok.yaml → forgatás_levonás`. (A régi `MK`/`MK_pár` + `(1K)`/`(2K)` duplikátumok megszűntek — egy rekord, a generátor adja mindkét fogást.)
-- **puha**
-  - `TÉ/VÉ/SP` hatását az `alapanyag` nyeli el (test/krumpli/csont)
-  - saját hatása (FP-sebzés ÉP helyett, minden 5. FP = 1 ÉP) futásidejű sebzés-típus, nem bázisérték.
+- **puha** — PER-AKTOR flag (`konstansok.yaml` aktor `puha: true`), NEM az egész fegyver anyaga
+  - a puha ütőfelület (pl. `ököl`) FP-sebzést okoz ÉP helyett; az `alapanyag` továbbra is a MINŐSÉG (SP/TÉ/VÉ) — külön tengely
+  - SFÉ az FP-t is csökkenti (a sebzésjelleg×páncél mátrix + SFÉ az FP-mennyiségre is hat)
+  - a sebzésből minden 5. pont ÉP, a többi FP (…FP FP FP FP ÉP…) — futásidejű (webapp); az SP (mennyiség) változatlan
+  - első fegyver: **Puszta kéz** (`ököl` aktor).
 - **övön hordható**
   - logisztika/Felszerelés (előrántás, cipelés), nem harcérték
   - levezethető: `fegyverhossz ≤ 3 és nem szálfegyver`.

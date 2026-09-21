@@ -19,6 +19,7 @@ Forrás/terv: [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2).
 - **Harcmodoronként külön tábla:** Közelharci, Kardvívó, Lándzsavívó, Romboló, Ostorharc.
 - **Több mód:** a többféle sebzésű fegyverek (pl. kard `V/S`) több sorban szerepelnek, Aktoronként.
 - **Jelleg / Sebzéstípus:** a `Jelleg` a sebzés jellege (szúró / vágó / zúzó); a `Sebzéstípus` a rang: `elsődleges` = alap sebzésmód (nincs büntetés), `másodlagos` = bejelentés után `Hátrány-1 Sebzésdobásra` (lehet több is). Az `alkalmatlan` nincs a táblában (KM: `Hátrány-2`). Éles: `064_02_05`.
+- **· FP** (a `Jelleg` mellett): puha ütőfelület (pl. ököl) — FP-sebzést okoz ÉP helyett. SFÉ az FP-t is csökkenti; a sebzésből minden 5. pont ÉP, a többi FP.
 - **Fh** = Fegyverhossz kategória. **Seb.** = Sebesség (magasabb = lassabb).
 - **Erőlimit** = Erőbónusz limit: a sebzésbe (SP) fordítható Erő felső plafonja; `99` = nincs plafon (egyedi per-fegyver érték, `064_02_06`).
 - **Beszorítható** = Beszorított(2) tag (kat. 7 és 9, hosszú fegyver): ha az ellenfél bejut, `TÉ:0` ÉS `VÉ:0` (szituációs harci helyzet, nem a bázisérték). Kat. 12 NEM.
@@ -29,7 +30,7 @@ Forrás/terv: [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2).
 ## Scope
 
 Tartalmazza: közelharci (tőr-osztály), kardvívó, lándzsavívó, romboló, ostorharc mainstream fegyverek.
-Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Puszta kéz, Garott, Méregfog, Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
+Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Garott, Méregfog, Béltépő, Kopja (lovas), pajzsok, hajító- és lőfegyverek.
 
 ---
 
@@ -48,6 +49,7 @@ Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Puszta kéz, 
 |                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  3 |  3 | +2 |        2 |      0 |    6 | egykezes |  1 |                              |       |
 | Pugoss           | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |        3 |      0 |    6 | egykezes |  2 | Különleges felkészítés       |       |
 |                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  4 |  4 | +3 |        3 |      0 |    6 | egykezes |  2 |                              |       |
+| Puszta kéz       | ököl                 | zúzó · FP    | elsődleges  |  0 |  0 | +0 |       99 |      0 |    5 | egykezes |  0 |                              |       |
 | Ramiera          | pengehegy-tőr        | szúró        | elsődleges  |  3 |  3 | +4 |        3 |      0 |    6 | egykezes |  2 | Különleges felkészítés       |       |
 |                  | vágóél-egyenes-rövid | vágó-egyenes | másodlagos  |  4 |  4 | +3 |        3 |      0 |    6 | egykezes |  2 |                              |       |
 | Tőr              | vágóél-egyenes-rövid | vágó-egyenes | elsődleges  |  3 |  3 | +2 |       99 |      0 |    6 | egykezes |  1 |                              |       |
@@ -112,7 +114,7 @@ Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Puszta kéz, 
 |                           | pengehegy-tőr          | szúró        | másodlagos  |  3 |  3 |  +4 |        3 |      0 |    6 | egykezes            |  2 |                                                        |       |
 | Tőrkard                   | pengehegy-kard         | szúró        | elsődleges  |  4 |  4 |  +6 |        1 |      1 |    7 | egykezes            |  3 | Pontos; Lefegyverezhetőbb; Zúzó fegyver ellen rosszabb |       |
 |                           | vágóél-egyenes-átlagos | vágó-egyenes | másodlagos  |  6 |  6 |  +5 |        1 |      0 |    7 | egykezes            |  3 |                                                        |       |
-| Vívóbot                   | botvég                 | zúzó         | elsődleges  |  3 |  3 |  -1 |        1 |      0 |    6 | egykezes            |  3 | Fanyél fegyvertörése könnyebb                          |       |
+| Vívóbot                   | botvég                 | zúzó         | elsődleges  |  3 |  3 |  +3 |        1 |      0 |    6 | egykezes            |  3 | Fanyél fegyvertörése könnyebb                          |       |
 
 ### Lándzsavívó
 
