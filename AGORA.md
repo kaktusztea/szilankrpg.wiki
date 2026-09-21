@@ -12,7 +12,7 @@ Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 érték
 
 🟢Bálint: legyen újradobás
 
-🟡Márk: mem támogatom az újradobást
+🟡Márk: nem támogatom az újradobást
 
 🟣Freevo: ??
 
