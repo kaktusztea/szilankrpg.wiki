@@ -919,8 +919,10 @@ A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 
 ---
 ---
-## 🗡️ Konkrét fegyverek
+## 🗡️ Konkrét fegyverek (kidolgozott példák)
 
+> **Ezek NEM különleges fegyverek** — csak minta/példa gyanánt kiemelt, teljesen hétköznapi fegyverek, amelyeken a generátor WORK→GAME leszármaztatása lépésről lépésre bemutatható. A helyük a többi fegyver KÖZÖTT van (a generált fegyverlistában is ott szerepelnek, saját kategóriájukban) — itt csak illusztrációként vannak kiemelve.
+>
 > A `WORK:` blokk a fegyver paraméterei (generátor input), a `GAME:` blokk a leszármaztatott játékbeli harcértékek (fegyvermódonként).
 
 ### Kő
@@ -1287,7 +1289,7 @@ kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
 
 **Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
 - **Kriszkés** → `panceltalan_roncsolasa`: vérttelen célon `+3` SP; páncélszúrásra nem jó.
-- **Tőr, páncélszúró** → `belharc_sfe0`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
+- **Tőr, páncélszúró** → `páncélszúrás_belharcban`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
 - **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
 - **Meneth** → `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
 - **Csatacsákány** → `beakadas_kockazat` (`szöveges`): páncéltörő; találat után ~`50%` beakad, harc közben nem húzható ki (KM).
