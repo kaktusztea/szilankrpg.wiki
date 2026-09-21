@@ -12,7 +12,7 @@ Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 érték
 
 🟢Bálint: legyen újradobás
 
-🟡Márk: ??
+🟡Márk: mem támogatom az újradobást
 
 🟣Freevo: ??
 
@@ -24,13 +24,13 @@ Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát 0 érték
 Primer fortély legyen?  Igen/Nem
 
 - 🟢Bálint: igen, mert ÉP bónuszt ad
-- 🟡Márk: ??
+- 🟡Márk: Bestiárium témakörébe tartozó kérdés, a bestia fortélyokon egyben dolgozzunk. Addig az óriások nem játszható fajba tartoznak
 - 🟣Freevo: ??
 
 Adjon `VÉ` csökkentés extrát is?
 
 - 🟢Bálint: `+1 VÉ csökkentés / fok`
-- 🟡Márk: ??
+- 🟡Márk: nagyobb témakör, alaposabb átgondolást igényelnek a bestiák
 - 🟣Freevo: ??
 
 <br />
@@ -46,7 +46,7 @@ Figyeljünk rá, hogy magas szinten magában a t.p. nem lesz elég védelem, teh
 
 🟢Bálint: kiegészíteni lehessen páncél-darabokkal a természetes páncélt. Így a páncélos SFÉ ugyanannyi lesz, mint egy sima puszta bőrű embernél. Kivéve, hogy a "réseken beszúrás" esetén ÉS vért bélkül is lenne SFÉ-je.
 
-🟡Márk: ??
+🟡Márk: az idea az Aranyharanggal kapcsolatban merült fel. Itt nagyon erőltetett és visszatetsző lenne a használata. Egyszerűen összeadódik a természetes páncél a vérttel. Igen, ez egy erős kombó, de játszható fajoknál nem olyan erős a természetes páncél, hogy game breaker legyen. A krokodilok hátbőre is maxiumum egy erős bőrvértnek felel meg, az ennél erősebb lények már Bestiáriumba valók.
 
 🟣Freevo: ??
 
