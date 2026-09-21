@@ -165,9 +165,9 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 
   Példa:
    • 1.Hosszúkard (vágóél-egyenes-átlagos)  → elsődleges támadási forma
-      TÉ: 9, VÉ:10, SP:+3, Sebzésjelleg: vágó-egyenes, Átütés:0, Sebesség:x, Forgatás: egykezes
-   • 2.Hosszúkard (pengehegy)       → másodlagos támadási forma
-      TÉ: 10, VÉ:12, SP:+4, Sebzésjelleg: szúró, Átütés:1, Sebesség        ⭕dummy értékek!⭕
+      TÉ: 6, VÉ:6, SP:+5, Sebzésjelleg: vágó-egyenes, Átütés:0, Sebesség:7, Forgatás: egykezes
+   • 2.Hosszúkard (pengehegy-kard)          → másodlagos támadási forma
+      TÉ: 4, VÉ:4, SP:+6, Sebzésjelleg: szúró, Átütés:1, Sebesség:7, Forgatás: egykezes
 
 2. Fegyverhossz (n)
 
@@ -808,8 +808,7 @@ buzogány veri. Nincs mindent vivő fegyver.
 
 > Determinisztikus szimuláció: `szilank.code/code/fegyvergenerator_balansz.py` → a paramétertáblákból
 > generálja minden fegyver harcértékeit, és tempóval súlyozott sebzést számol páncélonként.
-> A szkript **reprodukálja** a lenti Konkrét fegyverek GAME értékeit (regresszió: MIND OK),
-> a könnyű=`-1` SP döntés két értéket állít (Kés vágó `+2`→`+1`, Kő `-1`→`-2`).
+> A szkript **reprodukálja** a lenti Konkrét fegyverek GAME értékeit (regresszió: MIND OK).
 
 **Módszer.** Effektív sebzés = `k20_átlag(10,5) + SP_flat + Erő + sebzésjelleg×páncél-módosító − (SFÉ − Átütés)`,
 sebesülés-kategóriában (`ÉP/4 ≈ 9`). A sebzésjelleg×páncél-módosító a mátrixból jön (bónusz ÉS büntetés →
