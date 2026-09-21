@@ -43,6 +43,8 @@ A generátor determinisztikus, és **minden érték adatból (YAML) származik**
 
 ### ✅ Megoldott döntések
 
+- **Meneth `erőbónusz_limit`** → **`99` (nincs plafon).** A régi táblában a Meneth `99/0`-t kapott, de a `/0` részt egyetlen szabály sem magyarázza (a Speciális mező csak az „SFÉ duplán számít ellene"-t említi). Az új, egy-aktoros modellben a `99` a mérvadó; ha a `/0` később valós mechanikának bizonyul, külön szabály + aktormód nyithatja újra.
+
 - **Súly SP delta könnyű fegyvereknél** → **könnyű = `-1` SP ÉS `-1` Sebesség.** A vita lezárva: a könnyű fegyver gyorsabb, de kevesebbet sebez (tiszta trade-off). Ez a Kés vágó-módját `+2`-ről `+1`-re, a Kő SP-jét `-1`-ről `-2`-re állítja (közelebb az éles anyaghoz is). Megakadályozza a "gyors ÉS ütős" apró fegyvert.
 
 - **Súly és Fegyverhossz átfedése** → **a súly önálló tengely, a fegyverhossz+alapanyag adta "természetes" súlytól legfeljebb `1` kategóriával térhet el** (narratív indok: üreges vagy tömör kialakítás). Így nem minden rövid fegyver kényszerül "könnyű"-be (egy tömör kis buzogány lehet átlagos/nehéz). A dupla-sebesség aggály megszűnik, mert a könnyű már `-1` SP-t fizet érte.
@@ -611,6 +613,11 @@ szálfegyver nyél   (a súly/SP hatás a modellben; lásd konstansok.yaml → s
     • SP:+1
     • súly:+2 kategória
     • +1 Felszerelés pontot foglal (nehéz cipelni)
+
+erőbónusz_limit   (az SP-re alkalmazható Erőbónusz felső plafonja; EGYEDI per-fegyver érték — nem levezetett)
+  • 99 = nincs plafon (default; a legtöbb fegyver)
+  • 0–5 = a fegyver plafonozza (pl. tőrök, könnyű/finesse pengék, egykezes buzogány/csatabárd)
+  • az Erő=0 bázist NEM érinti → 1:1 áthalad a generált rekordba; a fegyverlistában külön "Erőlimit" oszlop
 ```
 
 ### Nem önálló generátor-paraméter (levezetett / extra / logisztika)
@@ -1279,7 +1286,7 @@ kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
 ### Egyedi szabályú fegyverek
 
 **Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
-- **Kriszkés** → `panceltalan_roncsolasa`: vértelen célon `+3` SP; páncélszúrásra nem jó.
+- **Kriszkés** → `panceltalan_roncsolasa`: vérttelen célon `+3` SP; páncélszúrásra nem jó.
 - **Tőr, páncélszúró** → `belharc_sfe0`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
 - **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
 - **Meneth** → `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
