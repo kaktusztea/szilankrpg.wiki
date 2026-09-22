@@ -281,14 +281,6 @@ SP = Fegyverhossz SP + Aktor SP + Alapanyag SP + Idea SP + Erőbónusz
 
 #### Sebzésjelleg × páncél (lásd a mérvadó mátrixot a Sebzésjellegek szekcióban)
 
-```
-              csupasz  puha  bőr  lánc  pikkely/lemez
-Zúzó:            0      0    +1   +3    +3     (páncéltörő)
-Szúró:          +2     +3    +1    0    -3     (rést talál; merev vérten lecsúszik)
-Vágó-egyenes:   +1     +1     0   -2    -4
-Vágó-íves:      +3     +2     0   -2    -4     (húson a legjobb, fémen a legrosszabb)
-```
-
 #### Jelenlegi éles fegyver SP tartomány (referencia)
 
 | Fegyver | SP | Tipikus teljes SP (k20 + SP + Erő) |
