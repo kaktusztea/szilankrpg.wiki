@@ -173,13 +173,12 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 
 3. Manőver bónuszok (lista)
 
-4. Akadály (utazásnál)
-   0: nem akadályoz
-   1: lándzsa-kétfejű
-   2
-     → ostromfegyverek (pika, stb)
-     → teljes vért
-     → nagy pajzs
+4. Akadály (utazásnál; NINCS harcérték-hatás, csak leíró/logisztikai; fegyver bemenő paraméter,
+   enum: 0/1/2, default: 0 — opcionális, csak akkor írjuk ki, ha akadályoz)
+   0: nem akadályoz (alap eset, a legtöbb fegyver)
+   1: lándzsa-kétfejű jellegű (pl. Alabárd, Lándzsák, Naginata, Szigony kétkezes)
+   2: ostromfegyver-jellegű (pl. Pika-k) / teljes vért / nagy pajzs — csak szekéren szállítható
+   Megvalósítva: fegyverek.schema.yaml → akadály (EGYEDI per-fegyver érték, nem levezetett)
 ```
 
 <br />
@@ -191,6 +190,9 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 - A Szúró típusnál nem számít az erőkar, mert nem csapást végzünk.
 - Így Szúró sebzésnél **NEM** számít a "Súly" paraméter SP deltája‼️
 - Például egy kisebb, "egykezes", **DE NEHÉZ** csatabárdnak lehet nagy sebzése.
+- Megvalósítva: `konstansok.yaml → sebzésjelleg_alapérték` (jelleg → TÉ/VÉ + `súly_számít`).
+  Jelenleg minden jelleg TÉ/VÉ:`0` — a vágó-egyenes TÉ/VÉ bónusz NEM itt, hanem méret-függően
+  az `aktor:` paraméterben él (lásd lent, Aktor tervezési elvek 3. pont).
 
 ### Sebzésjelleg × páncél mátrix (a szituációs balansz LELKE)
 
@@ -403,7 +405,7 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 
 1. Az Aktor SP delta tartománya szűk: `0–6`. A nagy SP különbségeket a fegyverhossz (`+0`…`+5`), a súly (`+0`…`+2`), az alapanyag (`-5`…`+2`) és az Erőbónusz (`+0`…`+5`) adják. Az Aktor a "finomhangolás".
 2. Szúró Aktorok SP deltája kicsit magasabb, mert a Súly SP delta nem számít szúrásnál – ez kompenzálja azt a hiányt.
-3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (ahogy a sebzésjellegeknél is jelezve: "TÉ/VÉ:`+2` alkotáskor"), mert az egyenes él jobb hárításra és pontosabb csapásra.
+3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (`konstansok.yaml → aktor`, per-aktor beírva — NEM a `sebzésjelleg_alapérték` táblából öröklődik, mert a bónusz mérettől is függ, lásd 6. pont), mert az egyenes él jobb hárításra és pontosabb csapásra.
 4. Vágó-íves Aktorok SP-ben erősebbek, de a Sebesség hátrány (`+1` az átlagos és nagy méretűeknél) és a TÉ/VÉ bónusz hiánya kiegyensúlyozza őket. Ez a trade-off: íves = több sebzés, de lassabb és pontatlanabb.
 5. Buzogányfejek VÉ:`-2` hátrányt kapnak – a fejnehéz fegyverekkel nehezebb hárítani, cserébe erősebb a sebzés vagy az Átütés. A VÉ hátrány kumulálódik a harc során, így érezhetőbb fonák, mint egy TÉ levonás lenne.
 6. Háromszintű vágóélek (rövid/átlagos/nagy): a méret növekedésével az SP delta nő (`+0`/`+1`/`+2` egyenesnél, `+1`/`+2`/`+3` ívesnél), de a TÉ/VÉ bónusz plafonál (`+2`-nél), mert a fegyverhossz paraméter már amúgy is ad TÉ/VÉ-t a nagyobb fegyvereknél.
@@ -547,11 +549,11 @@ súly   (önálló tengely; a fegyverhossz+alapanyag adta "természetes" súlyt�
   átlagos  → példa: rövid kard – hosszú kard, rapír, szablya
    • +0 SP, +0 Sebesség
   nehéz    → példa: másfél/kétkezes kard, csatabárd 1K, alabárd, buzogány 1K
-   • +1 SP VAGY +1 Átütés  (alkotáskor választott)
+   • +1 SP VAGY +1 Átütés  (alkotáskor választott — lásd súly_delta_cél lent)
    • +1 Sebesség  (lassabb)
    • Erő-követelmény: 2
   súlyos   → példa: kétkezes buzogány, csatabárd 2K, nagy csatafegyverek
-   • +2 SP VAGY +2 Átütés  (alkotáskor választott)
+   • +2 SP VAGY +2 Átütés  (alkotáskor választott — lásd súly_delta_cél lent)
    • +2 Sebesség  (lassabb)
    • Erő-követelmény: +3
 
@@ -561,6 +563,13 @@ súly   (önálló tengely; a fegyverhossz+alapanyag adta "természetes" súlyt�
      • az Erőbónusz az SP-hez a követelmény szintjén maxolódik ⭕Ezt átgondolni
    → a nehéz/súlyos magas SP-je NEM vihető gyenge karakterrel;
      az "Erőbónusz duplikátum" aggály így megszűnik (a gate maga a balansz).
+
+súly_delta_cél   (önálló bemenő paraméter, FÜGGETLEN a súlytól; enum: sp/átütés; default: sp)
+   Csak akkor releváns, ha a súly (nehéz/súlyos) egyáltalán ad deltát — de a mező maga
+   nem a súly al-mezője, top-level fegyverparaméter. Melyik harcérték-mezőbe menjen a delta:
+   SP-be (alap eset) VAGY Átütésbe (pl. Csatabárd — a nyers sebzés helyett a páncélt töri jobban).
+   A konkrét delta-érték magából a súly táblából jön (fent), ez a mező csak a CÉL-mezőt választja.
+   Megvalósítva: konstansok.yaml → súly_delta_cél (metaadat/leírás, a séma enum-ja a forrás).
 
 idea: [-5; +5]   (mágikus minőség = "pénz/ritkaság vesz erőt" tengely; a +4/+5 NARRATÍV-gate-elt)
   -5:  TÉ,CÉ,VÉ:-3, SP:-5; Sebesség:+2, Ár:1/13 x
@@ -642,7 +651,8 @@ A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csa
   - első fegyver: **Puszta kéz** (`ököl` aktor).
 - **övön hordható**
   - logisztika/Felszerelés (előrántás, cipelés), nem harcérték
-  - levezethető: `fegyverhossz ≤ 3 és nem szálfegyver`.
+  - Megvalósítva: `konstansok.yaml → fegyverhossz[n].övön_hordható` (kat. 0/1/2 sorban `true`,
+    a hosszabbaknál hiányzik/`false`) — a kód puszta lookup, nincs benne küszöb-összehasonlítás.
 
 <br />
 
@@ -652,26 +662,33 @@ A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csa
 ```
  fegyverhossz ──→ forgatás          (kat. 0-3: egykezes, 5: másfélkezes, 7+: kétkezes)
                ──→ Beszorított(2) ──→ TÉ:0/VÉ:0 ha bejut  (kat. 7 és 9; kat. 12 NEM)
+               ──→ övön hordható    (kat. 0/1/2: hordható; 3+: NEM)
+               Megvalósítva: konstansok.yaml → fegyverhossz[n].forgatás / .extrak / .övön_hordható
 
   pengés ────────→ fejdarab          (+1 növelés)
-
-  alapanyag ─────→ súly              (csont/szaru/fa → könnyű; mithrill → súly:-1; lunír → súly:-2)
-             ────→ puha              (test, krumpli → puha:1)
-             ────→ fegyverhossz      (test, krumpli, kő → fegyverhossz:0)
+               Megvalósítva: konstansok.yaml → pengés[1] (TÉ/VÉ/SP/fejdarab teljes hatás-tábla)
 
   idea ──────────→ súly              (+4: -1 súly delta; +5: -2 súly delta)
+               Megvalósítva: konstansok.yaml → idea[n].súly
 
-  súly ──────────→ alapanyag         (könnyű 🔗 csont/szaru/fa és alatta)
+  alapanyag ─────→ súly              (mithrill → súly:-1; lunír → súly:-2)
+               Megvalósítva: konstansok.yaml → alapanyag[x].súly
 
   szálfegyver nyélanyag
     vasaltszárú ─→ súly              (+1 kategória)
     tömörszárú ──→ súly              (+2 kategória)
+               Megvalósítva: konstansok.yaml → szálfegyver_nyélanyag[x].súly
 
   pontos ────────→ aktorok           (csak "pengehegy" lehet)
          ────────→ forgatás          (csak "egykezes" lehet)
+               Megvalósítva: extrak.yaml → extrak[pontos].feltétel (aktor: pengehegy, forgatás: egykezes).
+               A feltétel RUNTIME kiértékelendő (nincs build-idejű validátor-kikényszerítés);
+               jelenleg csak a Tőrkard rekord használja (extrak: [pontos]).
 
   kampós-vég ────→ fegyverhossz      (🔗 fegyverhossz: 9+)
+               Jelenleg NINCS fegyver, ami a kampós-vég aktort használja (dead reference, fenntartva jövőbeli fegyverhez).
 ```
+
 
 <br />
 
