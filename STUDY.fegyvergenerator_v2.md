@@ -520,6 +520,11 @@ fejdarab
   2: +2 Sebesség, TÉ:-2
   3: +3 Sebesség, TÉ:-4
 
+  INVARIÁNS: fejdarab (a fegyver bemenő paramétere) = 0 CSAK botvég/ököl aktornál
+  (nincs "rátett fej"). Minden más aktornál (buzogányfej-*, lándzsahegy-*, vágóél-*,
+  pengehegy-*, …) a végleges index (fejdarab + pengés) legyen ≥1 — a "rátett fej"
+  magának a fejdarab-hatásnak a forrása, függetlenül attól, hogy a fegyver egyébként "pengés"-e.
+
 pengés   (kard jellegű)
   0
   1
@@ -938,7 +943,7 @@ A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 
 WORK:
 ```
-fegyverhossz: 0 | fejdarab_alap: 1 | súly: könnyű | alapanyag: kő
+fegyverhossz: 0 | fejdarab: 1 | súly: könnyű | alapanyag: kő
 aktorok: buzogányfej-tompa
 ```
 
@@ -1144,7 +1149,7 @@ GAME (Idea:3 példa):
 
 WORK:
 ```
-fegyverhossz: 9 | fejdarab_alap: 2 | pengés: 1 | súly: nehéz | szálfegyver_nyélanyag: fanyelű
+fegyverhossz: 9 | fejdarab: 2 | pengés: 1 | súly: nehéz | szálfegyver_nyélanyag: fanyelű
 aktorok: vágóél-íves-nagy, lándzsahegy-rövid-átlagos, buzogányfej-tompa
 ```
 

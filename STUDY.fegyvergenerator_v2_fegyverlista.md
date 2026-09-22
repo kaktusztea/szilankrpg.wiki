@@ -1,8 +1,12 @@
 > ⚠️ **AUTOMATIKUSAN GENERÁLT OLDAL — kézzel NE szerkeszd.**
 >
-> Generálva: `2026-09-21` · Forrás: `data/fegyvergenerator/*.yaml`
->
-> Előállító parancs (a `szilank.code` repóból, a kimenetet ebbe a fájlba irányítva): `python3 code/balance/fegyvergenerator_fegyverlista.py > STUDY.fegyvergenerator_v2_fegyverlista.md`
+> Generálva: `2026-09-22` · Forrás: `data/fegyvergenerator/*.yaml`
+
+Előállító parancs (`szilank.code` repóból):
+
+```
+python3 code/balance/fegyvergenerator_fegyverlista.py > STUDY.fegyvergenerator_v2_fegyverlista.md
+```
 
 # Fegyvergenerátor → v2 mainstream fegyverlista
 
@@ -66,7 +70,7 @@ Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Garott, Mére
 | ------------------------- | ---------------------- | ------------ | ----------- | -: | -: | --: | -------: | -----: | ---: | ------------------- | -: | ------------------------------------------------------ | ----- |
 | Kard, dzsenn szablya      | vágóél-íves-átlagos    | vágó-íves    | elsődleges  |  4 |  4 |  +6 |       99 |      0 |    8 | egykezes            |  3 |                                                        |       |
 |                           | pengehegy-kard         | szúró        | másodlagos  |  4 |  4 |  +6 |       99 |      1 |    7 | egykezes            |  3 |                                                        |       |
-| Kard, emrelin             | vágóél-egyenes-átlagos | vágó-egyenes | elsődleges  |  6 |  6 |  +5 |       99 |      0 |    7 | egykezes            |  3 |                                                        | elf   |
+| Kard, emrelin             | vágóél-egyenes-átlagos | vágó-egyenes | elsődleges  |  6 |  6 |  +5 |       99 |      0 |    7 | egykezes            |  3 |                                                        |       |
 |                           | pengehegy-kard         | szúró        | másodlagos  |  4 |  4 |  +6 |       99 |      1 |    7 | egykezes            |  3 |                                                        |       |
 | Kard, handzsár            | vágóél-íves-átlagos    | vágó-íves    | elsődleges  |  4 |  4 |  +7 |       99 |      0 |    9 | egykezes            |  3 |                                                        |       |
 | Kard, hiequar             | pengehegy-kard         | szúró        | elsődleges  |  4 |  4 |  +6 |        3 |      1 |    7 | egykezes            |  3 |                                                        | elf   |
@@ -129,9 +133,9 @@ Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Garott, Mére
 | Lándzsa, széles hegyű  | lándzsahegy-rövid-széles  | szúró     | elsődleges  | 10 | 10 | +10 |       99 |      0 |    9 | kétkezes            |  9 | Beszorítható; Fanyél fegyvertörése könnyebb |       |
 | Pika, keskeny hegyű    | lándzsahegy-rövid-keskeny | szúró     | elsődleges  | 13 | 13 |  +8 |        3 |      4 |   10 | kétkezes            | 12 | Fanyél fegyvertörése könnyebb               |       |
 | Pika, széles hegyű     | lándzsahegy-rövid-széles  | szúró     | elsődleges  | 13 | 13 | +10 |        3 |      0 |   10 | kétkezes            | 12 | Fanyél fegyvertörése könnyebb               |       |
-| Szigony, egykezes      | lándzsahegy-tőrhossz      | szúró     | elsődleges  |  5 |  5 |  +8 |        3 |      0 |    6 | másfélkezes         |  5 | Fanyél fegyvertörése könnyebb               |       |
-|                        | lándzsahegy-tőrhossz      | szúró     | elsődleges  |  3 |  3 |  +8 |        2 |      0 |    6 | másfélkezes · 1 kéz |  5 |                                             |       |
-| Szigony, kétkezes      | lándzsahegy-rövid-átlagos | szúró     | elsődleges  |  9 |  9 |  +8 |       99 |      2 |    8 | kétkezes            |  9 | Beszorítható; Fanyél fegyvertörése könnyebb |       |
+| Szigony, egykezes      | lándzsahegy-tőrhossz      | szúró     | elsődleges  |  5 |  5 |  +8 |        3 |      0 |    7 | másfélkezes         |  5 | Fanyél fegyvertörése könnyebb               |       |
+|                        | lándzsahegy-tőrhossz      | szúró     | elsődleges  |  3 |  3 |  +8 |        2 |      0 |    7 | másfélkezes · 1 kéz |  5 |                                             |       |
+| Szigony, kétkezes      | lándzsahegy-rövid-átlagos | szúró     | elsődleges  |  9 |  9 |  +8 |       99 |      2 |    9 | kétkezes            |  9 | Beszorítható; Fanyél fegyvertörése könnyebb |       |
 
 ### Romboló
 
@@ -140,16 +144,16 @@ Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Garott, Mére
 | Balta               | vágóél-íves-rövid         | vágó-íves | elsődleges  |  2 |  2 | +4 |       99 |      0 |    7 | egykezes            |  2 |                               |       |
 | Bot, furkós         | botvég                    | zúzó      | elsődleges  |  3 |  3 | +3 |        2 |      0 |    6 | egykezes            |  3 | Fanyél fegyvertörése könnyebb |       |
 | Bot, rövid          | botvég                    | zúzó      | elsődleges  |  2 |  2 | +1 |        0 |      0 |    4 | egykezes            |  2 | Fanyél fegyvertörése könnyebb |       |
-| Buzogány, egykezes  | buzogányfej-tompa         | zúzó      | elsődleges  |  3 |  1 | +6 |        4 |      0 |    7 | egykezes            |  3 |                               |       |
-| Buzogány, kétkezes  | buzogányfej-tompa         | zúzó      | elsődleges  |  7 |  5 | +9 |       99 |      0 |    9 | kétkezes            |  7 | Beszorítható                  |       |
-| Buzogány, láncos    | buzogányfej-tompa         | zúzó      | elsődleges  |  3 |  1 | +6 |       99 |      0 |    7 | egykezes            |  3 | Láncos: pajzs VÉ felezés      |       |
-| Buzogány, shadleki  | buzogányfej-szöges        | zúzó      | elsődleges  |  3 |  0 | +5 |       99 |      2 |    7 | egykezes            |  3 |                               |       |
-| Buzogány, tollas    | buzogányfej-szöges        | zúzó      | elsődleges  |  2 | -1 | +3 |        4 |      2 |    5 | egykezes            |  2 |                               |       |
+| Buzogány, egykezes  | buzogányfej-tompa         | zúzó      | elsődleges  |  3 |  1 | +6 |        4 |      0 |    8 | egykezes            |  3 |                               |       |
+| Buzogány, kétkezes  | buzogányfej-tompa         | zúzó      | elsődleges  |  7 |  5 | +9 |       99 |      0 |   10 | kétkezes            |  7 | Beszorítható                  |       |
+| Buzogány, láncos    | buzogányfej-tompa         | zúzó      | elsődleges  |  3 |  1 | +6 |       99 |      0 |    8 | egykezes            |  3 | Láncos: pajzs VÉ felezés      |       |
+| Buzogány, shadleki  | buzogányfej-szöges        | zúzó      | elsődleges  |  3 |  0 | +5 |       99 |      2 |    8 | egykezes            |  3 |                               |       |
+| Buzogány, tollas    | buzogányfej-szöges        | zúzó      | elsődleges  |  2 | -1 | +3 |        4 |      2 |    6 | egykezes            |  2 |                               |       |
 | Csatabárd, egykezes | vágóél-íves-átlagos       | vágó-íves | elsődleges  |  2 |  2 | +4 |        4 |      1 |    8 | egykezes            |  2 |                               |       |
 | Csatabárd, kétkezes | vágóél-íves-nagy          | vágó-íves | elsődleges  |  5 |  5 | +7 |       99 |      2 |   10 | másfélkezes         |  5 |                               |       |
 |                     | vágóél-íves-nagy          | vágó-íves | elsődleges  |  3 |  3 | +7 |        2 |      0 |   10 | másfélkezes · 1 kéz |  5 |                               |       |
-| Csatacsákány        | lándzsahegy-rövid-keskeny | szúró     | elsődleges  |  3 |  3 | +5 |       99 |      4 |    6 | egykezes            |  3 | Beakad (~50%)                 |       |
-| Harci kalapács      | buzogányfej-tompa         | zúzó      | elsődleges  |  7 |  5 | +9 |       99 |      0 |    9 | kétkezes            |  7 | Beszorítható                  |       |
+| Csatacsákány        | lándzsahegy-rövid-keskeny | szúró     | elsődleges  |  3 |  3 | +5 |       99 |      4 |    7 | egykezes            |  3 | Beakad (~50%)                 |       |
+| Harci kalapács      | buzogányfej-tompa         | zúzó      | elsődleges  |  7 |  5 | +9 |       99 |      0 |   10 | kétkezes            |  7 | Beszorítható                  |       |
 
 ### Ostorharc
 
@@ -157,4 +161,4 @@ Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Garott, Mére
 | ----------------- | ------------------- | --------- | ----------- | -: | -: | -: | -------: | -----: | ---: | -------- | -: | ------------------------------------------------------------------------ | ----- |
 | Korbács           | botvég              | zúzó      | elsődleges  |  3 |  1 | +3 |        2 |      0 |    7 | egykezes |  3 | Pajzs megkerülése; Fegyvertörés-immunis                                  |       |
 | Ostor             | botvég              | zúzó      | elsődleges  |  9 |  7 | +5 |        3 |      0 |    9 | kétkezes |  9 | Beszorítható; Pajzs megkerülése; Fegyvertörés-immunis                    |       |
-| Ostorkard (Urumi) | vágóél-íves-átlagos | vágó-íves | elsődleges  |  9 |  7 | +7 |       99 |      0 |   10 | kétkezes |  9 | Önsebzés-kockázat; Beszorítható; Pajzs megkerülése; Fegyvertörés-immunis |       |
+| Ostorkard (Urumi) | vágóél-íves-átlagos | vágó-íves | elsődleges  |  9 |  7 | +7 |       99 |      0 |   11 | kétkezes |  9 | Önsebzés-kockázat; Beszorítható; Pajzs megkerülése; Fegyvertörés-immunis |       |
