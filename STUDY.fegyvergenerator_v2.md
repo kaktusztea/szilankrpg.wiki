@@ -54,6 +54,32 @@ Futtatás:  python3 code/balance/fegyvergenerator_json.py > data/fegyvergenerato
 - **Ellenőrzés**: cherry-pick összevetés a generált markdown fegyverlistával (Kő, Alabárd, Kard·Slan, Ostorkard·Urumi, Puszta kéz, Mara-sequor, Szigony·egykezes) — minden TÉ/VÉ/SP/Átütés/Sebesség/Forgatás/Erőlimit/extra érték pontosan egyezik; a markdown "Extrák" cellája helyesen szétválik a JSON `extrák` tömbjére (csak `extrak.yaml`-id-k) és a `övön_hordható`/`akadály` top-level mezőkre (nem `extrak.yaml`-hatások, logisztikai adat).
 - **FIGYELEM**: jelenleg **nem** része a `generate_tables.py` build pipeline-nak, és a webapp **nem olvassa** ezt a fájlt — ez a fegyver-JSON forma véglegesítésének első lépése. A pipeline-bekötés és a webapp `fegyver-calc.ts`/`types.ts`/`ketkezes.ts` átírása a nested (egy fegyver → több mód) modellre külön, későbbi lépés.
 
+### Fixed (kézzel írt) JSON réteg (`fegyverek_fixed.json`)
+
+- **Cél**: azok a fegyverek, amik **nem illenek a generátor WORK-paraméter modelljébe** (pl. a
+  `hossz`-hoz kötött forgatás-derivációba, vagy kör-függő/nem-statikus SP-be), de mégis szeretnénk
+  őket **ugyanabban a végső JSON formában** kezelni, mint a generált fegyvereket — mert a webapp
+  egyszer majd egységesen fogja összefésülni a két forrást.
+- **"Generálás"**: ezt a fájlt **mi írjuk kézzel**, a `fegyvergenerator_json.py` kimeneti struktúráját
+  másolva (fegyver mezők + `módok: []` tömb) — nincs Python szkript, ami előállítja, de a formátum
+  szigorúan ugyanaz, mint a `fegyverek.generated.json`-é.
+- **`aktor: "kivétel"`** — dedikált jelzőérték (NEM valós `konstansok.yaml` aktor-kulcs), ami
+  explicit kommunikálja, hogy ennek a módnak nincs valódi aktor-tábla mögötte, a TÉ/VÉ/SP/stb.
+  értékek kézzel lettek megállapítva.
+- **`fegyverhossz: -1`** — a régi `068_02` tábla "-1 = speciális" jelölése, nem valódi WORK-hossz
+  (a `fegyverek_fixed.json`-ban szabadon írható, nem kell a generátor `FEGYVERHOSSZ` enumjához
+  igazodnia).
+- **`SP`/`Sebesség`**: ahol a valós érték kör-függő vagy N/A, a mező kap egy legjobb egyszeri
+  közelítést (pl. Garott `SP:8` = az 1. kör értéke) VAGY `null`-t, és a pontos szabály a
+  `megjegyzés` mezőbe kerül.
+- **Első bejegyzés**: **Garott** (fojtóhurok) — `TÉ:0, VÉ:0, SP:8 (1. kör, lásd megjegyzés a
+  +4/kör folytatásról), Forgatás:kétkezes, Erőlimit:5, aktor:"kivétel"`. A `megjegyzés` mezőben a
+  teljes narratív szabály: Orvtámadás → Belharci helyzet trigger, Leforgatás/Irányítás manőverrel
+  terelhető, Belharcból kibontakozás (Nehézség:9) a szabadulás, a használó is Helyhez kötve.
+- **Hatókör**: később más, hasonlóan generátor-modellbe nem illő fegyver is bekerülhet ide (pl. a
+  még "teljesen generátoron kívüli" listán maradt Alkarvédő, Tonfa, Csatakesztyű, Köpeny,
+  Kopja·harci, Kopja·torna — eseti mérlegeléssel, nem automatikusan).
+
 ---
 ---
 ## ⚙️ Mechanika (fegyveralkotás)
@@ -977,20 +1003,30 @@ Naginata (vágóél-íves-nagy, vágó-íves)
 - **Csatakesztyű** → hárító (kardvívó kéz).
 - **Köpeny** → hárító, legfeljebb `1` penge hosszú fegyver ellen; nem sebez.
 
-### Ököl-kiegészítők
+### Ököl-kiegészítők *(MÁR MIND A HÁROM A GENERÁTORBAN VAN)*
 
-- **Tőr, ököl** → *(teljesen generátoron kívüli)* tenyérbe rejtett ököltőr, szúró.
+Mindhárom fegyver `fegyverek.yaml`, `Közelharci` kategóriában él, a "teljesen generátoron kívüli"
+lista alól kikerültek:
 
-> A **Vasököl / páncélkesztyű** és a **Markolatgomb** **MÁR A GENERÁTORBAN VANNAK** (`fegyverek.yaml`,
-> `Közelharci`, új `vasököl` aktor: `TÉ:-1, VÉ:-2, SP:0, erőbónusz_limit:5` — fém ütőfelület, ÉP-sebzés,
-> nem `puha`, a Puszta kéznél kevésbé büntetett). A Markolatgomb ugyanazt a `vasököl` aktort használja
-> (explicit "ugyanazok az értékei, mint a Vasökölnek" — a régi `068_02` táblából), csak `megjegyzés`
-> mezőben jelezve, hogy fizikailag egy kard gombja, nem önálló tárgy — lásd lent, "Egyedi szabályú
-> fegyverek" NEM, mert nincs strukturált extrája, csak leíró szöveg.
+- **Vasököl / páncélkesztyű** + **Markolatgomb** → új `vasököl` aktor: `TÉ:-1, VÉ:-2, SP:0,
+  erőbónusz_limit:5` — fém ütőfelület, ÉP-sebzés, nem `puha`, a Puszta kéznél kevésbé büntetett. A
+  Markolatgomb ugyanazt a `vasököl` aktort használja (explicit "ugyanazok az értékei, mint a
+  Vasökölnek" — a régi `068_02` táblából), csak `megjegyzés` mezőben jelezve, hogy fizikailag egy
+  kard gombja, nem önálló tárgy.
+- **Tőr, ököl** → tenyérbe rejtett ököltőr. Új `pengehegy-rejtett` aktor: `TÉ:0, VÉ:-3, SP:0,
+  erőbónusz_limit:2` — tisztán szúró, egyaktoros, nincs kompenzáló másodlagos mód (a `pengehegy-apró`
+  aktort más fegyverek, pl. Dzsambia/Kés/Kriszkés/Levéltőr/Tőr·kígyó másodlagos szúró módként
+  használják, ott a vágóél kompenzálja a hárítást; a Tőr·ököl-nél nincs ilyen kompenzáció, ezért
+  külön aktor a natív VÉ-büntetésre). **Jelenleg egyedi eset** (nincs más fegyver, ami natívan illő
+  lenne rá) — tudatosan elfogadva, hogy az aktor-tábla emiatt nő; ha a jövőben más "rejtett/kis
+  tüske" fegyver is felmerül, ugyanezt az aktort újrahasználhatja.
+- Semelyiküknek nincs strukturált `extrak.yaml` hatása — lásd lent, "Egyedi szabályú fegyverek" NEM
+  tartalmazza őket.
 
-### Orv- és beakadó fegyverek *(teljesen generátoron kívüli)*
+### Orv- és beakadó fegyverek
 
-- **Garott** → fojtóhurok; Orvtámadás után belharc, `+8` SP az `1.` körben, utána `+4`/kör.
+> A **Garott** **MÁR NEM "teljesen generátoron kívüli"** — bekerült a `fegyverek_fixed.json`
+> rétegbe (lásd fent, "JSON export" szekció utáni "Fixed (kézzel írt) JSON réteg" alszekció).
 
 > A **Méregfog** (mindenben azonos a "Tőr" fegyverrel, csak sebzéskor a tárolt mérget
 > befecskendezi) **MÁR A GENERÁTORBAN VAN** (`fegyverek.yaml`, `Közelharci`, azonos WORK-paraméterek
@@ -1294,10 +1330,11 @@ kapcsolódások és tudatos eltérések:
   Sebzésdobás popup (`SebzesPopup.tsx`) és az Előny/Hátrány rendszer jelenleg **nem kap ehhez inputot**
   a fegyveradatból (nincs állapot arra, melyik aktort/módot választotta a karakter egy több-módú fegyvernél).
 - **Hárítófegyverek + valóban generátoron kívüli fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny,
-  Garott, Kopja·harci, Kopja·torna, Tőr·ököl) — **nincsenek**
+  Kopja·harci, Kopja·torna) — **nincsenek**
   a `fegyverek.yaml` katalógusban, nincs `fegyver:` WORK paraméterük (`Speciális fegyverek (generátoron
   kívül)` szekció). Ha a generátor lesz a mérvadó, ezeknek **külön, kézzel karbantartott réteg** kell
-  maradjon — vegyes forrású katalógus, amit a build pipeline-nak össze kell fésülnie.
+  maradjon — vegyes forrású katalógus, amit a build pipeline-nak össze kell fésülnie. *(A Garott már
+  megoldott — lásd `fegyverek_fixed.json`, "Fixed (kézzel írt) JSON réteg" szekció.)*
   *(Megkülönböztetendő a Csatacsákány/Ostorkard·Urumi/Pugoss/Ramiera/Slan/Mara-tól — ÖK a generátorban
   vannak, csak az extra mechanikájuk nem numerikus/szituációs, lásd v2.md "Egyedi szabályú fegyverek".)*
 - **Kategória-eltérés.** A generátor kategóriái (`Közelharci, Kardvívó, Lándzsavívó, Romboló, Ostorharc`)
@@ -1434,11 +1471,11 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — 
   szintjén maxolódik — **ezt még át kell gondolni** (a konkrét levonás-értékek és a maxolás pontos
   szabálya nincs balansz-tesztelve). Lásd "Fegyverparaméterek" → `súly` blokk.
 - **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
-- **Speciális fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny, Garott, Kopja,
-  Tőr·ököl — a teljesen generátoron kívüliek, lásd "Speciális fegyverek
-  (generátoron kívül)" szekció) → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel?
-  Döntendő. *(A Puszta kéz, Csatacsákány, Ostorkard·Urumi, Méregfog, Béltépő, Vasököl/páncélkesztyű
-  és Markolatgomb már MEGOLDOTT — ők a generátorban vannak, `ököl`/`ököl-belharc`/`vasököl` aktor /
+- **Speciális fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny, Kopja — a teljesen
+  generátoron kívüliek, lásd "Speciális fegyverek (generátoron kívül)" szekció) → best-effort
+  alapérték + szöveges hatás, vagy kézzel írt kivétel? Döntendő. *(A Puszta kéz, Csatacsákány,
+  Ostorkard·Urumi, Méregfog, Béltépő, Vasököl/páncélkesztyű, Markolatgomb és Tőr·ököl már
+  MEGOLDOTT — ők a generátorban vannak, `ököl`/`ököl-belharc`/`vasököl`/`pengehegy-rejtett` aktor /
   strukturált `extrak.yaml` hatás / azonos WORK-paraméterek mint a Tőr + szöveges megjegyzés, lásd
   "Egyedi szabályú fegyverek" / "Ököl-kiegészítők".)*
 - **`cél_páncél` feltétel-kiértékelés hiánya** (Meneth, Béltépő) → a `panceltalant_jobban_sebez` és
