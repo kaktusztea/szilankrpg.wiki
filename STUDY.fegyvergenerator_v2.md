@@ -977,11 +977,16 @@ Naginata (vágóél-íves-nagy, vágó-íves)
 - **Csatakesztyű** → hárító (kardvívó kéz).
 - **Köpeny** → hárító, legfeljebb `1` penge hosszú fegyver ellen; nem sebez.
 
-### Ököl-kiegészítők *(teljesen generátoron kívüli)*
+### Ököl-kiegészítők
 
-- **Vasököl / páncélkesztyű** → ökölharc-erősítő, kis zúzó.
-- **Markolatgomb** → a kard gombjával ütés; Vasököl-értékek.
-- **Tőr, ököl** → tenyérbe rejtett ököltőr, szúró.
+- **Tőr, ököl** → *(teljesen generátoron kívüli)* tenyérbe rejtett ököltőr, szúró.
+
+> A **Vasököl / páncélkesztyű** és a **Markolatgomb** **MÁR A GENERÁTORBAN VANNAK** (`fegyverek.yaml`,
+> `Közelharci`, új `vasököl` aktor: `TÉ:-1, VÉ:-2, SP:0, erőbónusz_limit:5` — fém ütőfelület, ÉP-sebzés,
+> nem `puha`, a Puszta kéznél kevésbé büntetett). A Markolatgomb ugyanazt a `vasököl` aktort használja
+> (explicit "ugyanazok az értékei, mint a Vasökölnek" — a régi `068_02` táblából), csak `megjegyzés`
+> mezőben jelezve, hogy fizikailag egy kard gombja, nem önálló tárgy — lásd lent, "Egyedi szabályú
+> fegyverek" NEM, mert nincs strukturált extrája, csak leíró szöveg.
 
 ### Orv- és beakadó fegyverek *(teljesen generátoron kívüli)*
 
@@ -1289,7 +1294,7 @@ kapcsolódások és tudatos eltérések:
   Sebzésdobás popup (`SebzesPopup.tsx`) és az Előny/Hátrány rendszer jelenleg **nem kap ehhez inputot**
   a fegyveradatból (nincs állapot arra, melyik aktort/módot választotta a karakter egy több-módú fegyvernél).
 - **Hárítófegyverek + valóban generátoron kívüli fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny,
-  Garott, Méregfog, Béltépő, Kopja·harci, Kopja·torna, Vasököl, Markolatgomb, Tőr·ököl) — **nincsenek**
+  Garott, Kopja·harci, Kopja·torna, Tőr·ököl) — **nincsenek**
   a `fegyverek.yaml` katalógusban, nincs `fegyver:` WORK paraméterük (`Speciális fegyverek (generátoron
   kívül)` szekció). Ha a generátor lesz a mérvadó, ezeknek **külön, kézzel karbantartott réteg** kell
   maradjon — vegyes forrású katalógus, amit a build pipeline-nak össze kell fésülnie.
@@ -1430,11 +1435,12 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — 
   szabálya nincs balansz-tesztelve). Lásd "Fegyverparaméterek" → `súly` blokk.
 - **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
 - **Speciális fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny, Garott, Kopja,
-  Vasököl, Markolatgomb, Tőr·ököl — a teljesen generátoron kívüliek, lásd "Speciális fegyverek
+  Tőr·ököl — a teljesen generátoron kívüliek, lásd "Speciális fegyverek
   (generátoron kívül)" szekció) → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel?
-  Döntendő. *(A Puszta kéz, Csatacsákány, Ostorkard·Urumi, Méregfog és Béltépő már MEGOLDOTT — ők a
-  generátorban vannak, `ököl`/`ököl-belharc` aktor / strukturált `extrak.yaml` hatás / azonos
-  WORK-paraméterek mint a Tőr + szöveges megjegyzés, lásd "Egyedi szabályú fegyverek".)*
+  Döntendő. *(A Puszta kéz, Csatacsákány, Ostorkard·Urumi, Méregfog, Béltépő, Vasököl/páncélkesztyű
+  és Markolatgomb már MEGOLDOTT — ők a generátorban vannak, `ököl`/`ököl-belharc`/`vasököl` aktor /
+  strukturált `extrak.yaml` hatás / azonos WORK-paraméterek mint a Tőr + szöveges megjegyzés, lásd
+  "Egyedi szabályú fegyverek" / "Ököl-kiegészítők".)*
 - **`cél_páncél` feltétel-kiértékelés hiánya** (Meneth, Béltépő) → a `panceltalant_jobban_sebez` és
   `pocsek_vedekezo_pancelos_ellen` extrák CSAK deklarálva vannak, futásidőben SEHOL nincs
   kiértékelve (nincs "ellenfél páncélja" kontextus-adat sem a generátor Python szkriptjeiben, sem a
