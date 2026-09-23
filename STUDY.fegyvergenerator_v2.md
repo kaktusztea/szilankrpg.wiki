@@ -76,9 +76,28 @@ Futtatás:  python3 code/balance/fegyvergenerator_json.py > data/fegyvergenerato
   +4/kör folytatásról), Forgatás:kétkezes, Erőlimit:5, aktor:"kivétel"`. A `megjegyzés` mezőben a
   teljes narratív szabály: Orvtámadás → Belharci helyzet trigger, Leforgatás/Irányítás manőverrel
   terelhető, Belharcból kibontakozás (Nehézség:9) a szabadulás, a használó is Helyhez kötve.
-- **Hatókör**: később más, hasonlóan generátor-modellbe nem illő fegyver is bekerülhet ide (pl. a
-  még "teljesen generátoron kívüli" listán maradt Alkarvédő, Tonfa, Csatakesztyű, Köpeny,
-  Kopja·harci, Kopja·torna — eseti mérlegeléssel, nem automatikusan).
+- **Második bejegyzés**: **Hárító: Csatakesztyű** (`Kardvívó`) — `TÉ:0, VÉ:2, SP:0,
+  Forgatás:egykezes, Erőlimit:99, aktor:"kivétel"`. Az első **tisztán hárító** (nincs támadó mód)
+  fegyver a rétegben — a `módok:` egyetlen eleme csak a passzív VÉ-bónuszt jelzi, a `megjegyzés`
+  rögzíti, hogy nem támadható vele, csak a gyengébb kézben forgatható a Hárítófegyver használat
+  fortéllyal, és két hárítófegyver együtt sem összeadódó bónuszt.
+- **Harmadik–ötödik bejegyzés**: **Hárító: Alkarvédő** / **Hárító: Tonfa** (`Közelharci`) és
+  **Hárító: Köpeny** (`Kardvívó`) — a többi hárítófegyvertől eltérően **negatív SP**-vel
+  (Alkarvédő `VÉ:2, SP:-10`, Tonfa `VÉ:2, SP:-3`, Köpeny `VÉ:3, SP:-20`) — ez a régi `068_02`/
+  `068_03` tábla szerint NEM a hárítás értéke, hanem a nem-rendeltetésszerű (támadásra próbált)
+  használat büntetése, a `megjegyzés` mezőben jelezve. Az Alkarvédő/Tonfa "csak ≤1 pengés fegyver
+  ellen", a Köpeny "csak ≤1 penge hosszú fegyver ellen" feltétele is csak megjegyzés (nincs
+  kiértékelve).
+- **Hatodik–hetedik bejegyzés**: **Kopja, harci** / **Kopja, torna** (`Lándzsavívó`) — `TÉ:13,
+  VÉ:13` (a `hossz:12` + `lándzsahegy-rövid-keskeny` aktor generátor-kombináció ezt pontosan
+  reprodukálná, de az `SP`/`Átütés` nem esik ki egyezően, ezért fixed), `Erőlimit:0` ("a ló
+  lendülete már beszámításra került a Sebzésbe, a személyes Erőbónusz nem számít" — a régi
+  `068_04` indoklása). Harci kopja `SP:10, Átütés:5`, torna kopja `SP:-3, Átütés:0` (puhafa). A
+  **Lovas roham taktika `+10 SP` bónusza** mindkettőnél csak a `megjegyzés`-ben él — az egy külön
+  rendszerből (taktikák) jövő, szituációs bónusz, amit a generátor/fixed réteg egyaránt nem tud
+  reprezentálni.
+- **Hatókör**: később más, hasonlóan generátor-modellbe nem illő fegyver is bekerülhet ide —
+  eseti mérlegeléssel, nem automatikusan.
 
 ---
 ---
@@ -996,12 +1015,15 @@ Naginata (vágóél-íves-nagy, vágó-íves)
 >   `extrak.yaml`-hivatkozott extra viselkedésük (pl. beakadás, önsebzés-kockázat) nem numerikus/
 >   szituációs jellegű, ezért itt is dokumentáljuk (nem duplikáció, kereszthivatkozás).
 
-### Védekező (hárító) fegyverek → nem támadnak *(teljesen generátoron kívüli)*
+### Védekező (hárító) fegyverek → nem támadnak *(MÁR MIND A NÉGY A `fegyverek_fixed.json`-BAN VAN)*
 
-- **Alkarvédő** → csak `≤1` pengés fegyver ellen hárít; támadásra nem.
-- **Tonfa** → hárító, csak `≤1` pengés ellen.
-- **Csatakesztyű** → hárító (kardvívó kéz).
-- **Köpeny** → hárító, legfeljebb `1` penge hosszú fegyver ellen; nem sebez.
+Alkarvédő, Tonfa, Köpeny, Csatakesztyű — mind bekerültek a `fegyverek_fixed.json` rétegbe (lásd
+"Fixed (kézzel írt) JSON réteg" szekció). Mindegyik `aktor:"kivétel"`, `TÉ:0`, pozitív `VÉ`-bónusz,
+és a régi tábla szerinti **negatív SP** (ami a nem-rendeltetésszerű, támadásra próbált használat
+büntetése, NEM a hárítás értéke) — Alkarvédő `VÉ:2, SP:-10`, Tonfa `VÉ:2, SP:-3`, Köpeny `VÉ:3,
+SP:-20`, Csatakesztyű `VÉ:2, SP:0`. Az Alkarvédő/Tonfa "csak ≤1 pengés fegyver ellen", a Köpeny
+"csak ≤1 penge hosszú fegyver ellen" feltétele a `megjegyzés` mezőben él (nincs kiértékelve, mint
+minden más feltétel jelenleg).
 
 ### Ököl-kiegészítők *(MÁR MIND A HÁROM A GENERÁTORBAN VAN)*
 
@@ -1040,10 +1062,10 @@ lista alól kikerültek:
 > nem-numerikus mechanikával bír, DE **ők is a generátorban vannak** — lásd lent, "Egyedi szabályú
 > fegyverek". NE ide sorold be őket, ha módosítod ezt a listát.
 
-### Lovas szálfegyver *(teljesen generátoron kívüli)*
+### Lovas szálfegyver
 
-- **Kopja, harci** → csak lovon; roham `+10` SP; Erőbónusz `0` (a ló lendülete már beépítve).
-- **Kopja, torna** → puhafa, lovagi tornákra (alacsony SP).
+> A **Kopja, harci** és **Kopja, torna** **MÁR NEM "teljesen generátoron kívüli"** — bekerültek a
+> `fegyverek_fixed.json` rétegbe (lásd fent, "Fixed (kézzel írt) JSON réteg" szekció).
 
 ### Egyedi szabályú fegyverek *(A GENERÁTORBAN BENNE VANNAK — csak az extra mechanikájuk nem numerikus/szituációs)*
 
@@ -1329,12 +1351,11 @@ kapcsolódások és tudatos eltérések:
 - **Sebzéstípus (elsődleges/másodlagos) `Hátrány-1`** — a generátor kiszámolja és megjelöli, de a
   Sebzésdobás popup (`SebzesPopup.tsx`) és az Előny/Hátrány rendszer jelenleg **nem kap ehhez inputot**
   a fegyveradatból (nincs állapot arra, melyik aktort/módot választotta a karakter egy több-módú fegyvernél).
-- **Hárítófegyverek + valóban generátoron kívüli fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny,
-  Kopja·harci, Kopja·torna) — **nincsenek**
-  a `fegyverek.yaml` katalógusban, nincs `fegyver:` WORK paraméterük (`Speciális fegyverek (generátoron
-  kívül)` szekció). Ha a generátor lesz a mérvadó, ezeknek **külön, kézzel karbantartott réteg** kell
-  maradjon — vegyes forrású katalógus, amit a build pipeline-nak össze kell fésülnie. *(A Garott már
-  megoldott — lásd `fegyverek_fixed.json`, "Fixed (kézzel írt) JSON réteg" szekció.)*
+- **A "vegyes forrású katalógus" kérdés MEGOLDOTT** a `fegyverek_fixed.json` réteggel (lásd "Fixed
+  (kézzel írt) JSON réteg" szekció) — Garott, a 4 hárítófegyver (Csatakesztyű, Alkarvédő, Tonfa,
+  Köpeny) és a 2 Kopja (harci, torna) mind ide kerültek, ugyanabban a JSON formátumban, mint a
+  generált fegyverek. A build pipeline-nak a jövőben ezt a fájlt is össze kell fésülnie a
+  `fegyverek.generated.json`-nal (még nem történt meg — lásd "Javasolt blokkoló sorrend").
   *(Megkülönböztetendő a Csatacsákány/Ostorkard·Urumi/Pugoss/Ramiera/Slan/Mara-tól — ÖK a generátorban
   vannak, csak az extra mechanikájuk nem numerikus/szituációs, lásd v2.md "Egyedi szabályú fegyverek".)*
 - **Kategória-eltérés.** A generátor kategóriái (`Közelharci, Kardvívó, Lándzsavívó, Romboló, Ostorharc`)
@@ -1471,13 +1492,16 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — 
   szintjén maxolódik — **ezt még át kell gondolni** (a konkrét levonás-értékek és a maxolás pontos
   szabálya nincs balansz-tesztelve). Lásd "Fegyverparaméterek" → `súly` blokk.
 - **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
-- **Speciális fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny, Kopja — a teljesen
-  generátoron kívüliek, lásd "Speciális fegyverek (generátoron kívül)" szekció) → best-effort
-  alapérték + szöveges hatás, vagy kézzel írt kivétel? Döntendő. *(A Puszta kéz, Csatacsákány,
-  Ostorkard·Urumi, Méregfog, Béltépő, Vasököl/páncélkesztyű, Markolatgomb és Tőr·ököl már
-  MEGOLDOTT — ők a generátorban vannak, `ököl`/`ököl-belharc`/`vasököl`/`pengehegy-rejtett` aktor /
+- **Speciális fegyverek** *(a "Speciális fegyverek (generátoron kívül)" szekcióban maradt tételek,
+  ha vannak — jelen állapotban minden korábban listázott fegyver MEGOLDOTT: a generátorban van,
+  vagy a `fegyverek_fixed.json` rétegben)* → best-effort alapérték + szöveges hatás, vagy kézzel
+  írt kivétel a jövőbeli, még fel nem merült esetekre? Döntendő elvi kérdésként marad. *(A Puszta
+  kéz, Csatacsákány, Ostorkard·Urumi, Méregfog, Béltépő, Vasököl/páncélkesztyű, Markolatgomb és
+  Tőr·ököl a generátorban vannak, `ököl`/`ököl-belharc`/`vasököl`/`pengehegy-rejtett` aktor /
   strukturált `extrak.yaml` hatás / azonos WORK-paraméterek mint a Tőr + szöveges megjegyzés, lásd
-  "Egyedi szabályú fegyverek" / "Ököl-kiegészítők".)*
+  "Egyedi szabályú fegyverek" / "Ököl-kiegészítők". A Garott, a 4 hárítófegyver (Csatakesztyű,
+  Alkarvédő, Tonfa, Köpeny) és a 2 Kopja (harci, torna) is MEGOLDOTT, de MÁS
+  úton — `fegyverek_fixed.json`, "Fixed (kézzel írt) JSON réteg", nem a generátor WORK-paraméterei.)*
 - **`cél_páncél` feltétel-kiértékelés hiánya** (Meneth, Béltépő) → a `panceltalant_jobban_sebez` és
   `pocsek_vedekezo_pancelos_ellen` extrák CSAK deklarálva vannak, futásidőben SEHOL nincs
   kiértékelve (nincs "ellenfél páncélja" kontextus-adat sem a generátor Python szkriptjeiben, sem a
