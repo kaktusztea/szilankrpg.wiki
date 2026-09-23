@@ -152,12 +152,12 @@ SFÉ-levonás mellett). Így minden fegyver szituáció-függően jó → nincs 
 Páncélosztályok: csupasz | puha (posztó/kabát) | bőr | fém-hajlékony (lánc/sodrony) |
 fém-merev (pikkely/lemez).
 
-| Sebzésjelleg | csupasz | puha | bőr | lánc | pikkely/lemez | Jellem |
-|---|---|---|---|---|---|---|
-| **Zúzó** | `0` | `0` | `+1` | `+3` | `+3` | Páncéltörő; húson gyenge |
-| **Szúró** | `+2` | `+3` | `+1` | `0` | `-3` | Réseket talál; merev vérten lecsúszik |
-| **Vágó-egyenes** | `+1` | `+1` | `0` | `-2` | `-4` | Húson jó, fémen rossz; cserébe TÉ/VÉ |
-| **Vágó-íves** | `+3` | `+2` | `0` | `-2` | `-4` | Húson a legjobb, fémen a legrosszabb |
+| Sebzésjelleg     | csupasz | puha | bőr  | lánc | pikkely/lemez | Jellem                                |
+| ---------------- | ------- | ---- | ---- | ---- | ------------- | ------------------------------------- |
+| **Zúzó**         | `0`     | `0`  | `+1` | `+3` | `+3`          | Páncéltörő; húson gyenge              |
+| **Szúró**        | `+2`    | `+3` | `+1` | `0`  | `-3`          | Réseket talál; merev vérten lecsúszik |
+| **Vágó-egyenes** | `+1`    | `+1` | `0`  | `-2` | `-4`          | Húson jó, fémen rossz; cserébe TÉ/VÉ  |
+| **Vágó-íves**    | `+3`    | `+2` | `0`  | `-2` | `-4`          | Húson a legjobb, fémen a legrosszabb  |
 
 Következmény: a **zúzó** a páncélos ellenfél válasza (egy olcsó buzogány veri a legendás
 kardot lemez ellen), a **vágó-íves** a páncéltalan mészárlás királya, a **szúró** a rugalmas
@@ -532,7 +532,18 @@ A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csa
   - a puha ütőfelület (pl. `ököl`) FP-sebzést okoz ÉP helyett; az `alapanyag` továbbra is a MINŐSÉG (SP/TÉ/VÉ) — külön tengely
   - SFÉ az FP-t is csökkenti (a sebzésjelleg×páncél mátrix + SFÉ az FP-mennyiségre is hat)
   - a sebzésből minden 5. pont ÉP, a többi FP (…FP FP FP FP ÉP…) — futásidejű (webapp); az SP (mennyiség) változatlan
-  - első fegyver: **Puszta kéz** (`ököl` aktor).
+  - első fegyver: **Puszta kéz** (`ököl` aktor, `TÉ:-3,VÉ:-3,SP:-5` — a fegyvertelen alap-büntetés, `068_02`).
+  - **Puszta kéz, belharcban** (`ököl-belharc` aktor, `TÉ:0,VÉ:0,SP:0`) — külön fegyver-rekord, mert a
+    Belharci helyzetben (`065_01_02`) a fegyvertelen büntetés nullázódik. NEM futásidejű override a
+    generátorban (a webapp `harci_helyzetek.yaml` jelenlegi `fegyver_override`-ja a MÁSIK irányba
+    dolgozik: hosszú fegyvert büntet Belharcban, nem a Puszta kezet emeli) — két statikus rekord,
+    ugyanaz a minta, mint a másfélkezes fegyverek `· 1 kéz` variánsa.
+  - **Jövőbeli terv (NEM extra, NEM most megvalósítandó)**: egy leendő Harcművész fortély/tradíció
+    (Slan?) `TÉ:+3,VÉ:+3,SP:+5` deltát adna (ez `extrak.yaml`-ba illő minta, ha eljön az ideje) ÉS
+    a `puha`/`FP` jelleget felülírná ÉP-sebzésre — DE ez a `puha`-felülírás **runtime, webapp-oldali
+    döntés** (a generátor csak a bázis-flaget adja build-time, nem ismeri a fortélyt) — a séma
+    jelenleg nem is támogatja aktor-tulajdonság futásidejű felülírását célként, ezért ez nyitott
+    kérdés, lásd "Nyitott kérdések → Még nyitott".
 - **övön hordható**
   - logisztika/Felszerelés (előrántás, cipelés), nem harcérték
   - Megvalósítva: `konstansok.yaml → fegyverhossz[n].övön_hordható` (kat. 0/1/2 sorban `true`,
@@ -621,7 +632,7 @@ Ez illusztratív kategória-besorolás → az alábbi példák mind kiszámítha
 X. Speciális kategória
 
 # Fegyverek
-- Puszta kéz: TÉ/VÉ:0 (implementálva: `fegyverek.yaml` → `ököl` aktor, `hossz:0`; ÉP helyett FP-sebzés, lásd `puha`)
+- Puszta kéz: TÉ/VÉ:-3, SP:-5 (implementálva: `fegyverek.yaml` → `ököl` aktor, `hossz:0`; ÉP helyett FP-sebzés, lásd `puha`); Belharcban nullázódik (`ököl-belharc` aktor, külön rekord: `Puszta kéz, belharcban`)
 - Kopja
 - Ostromfegyverek (pika, stb)
 ```
@@ -975,12 +986,18 @@ Naginata (vágóél-íves-nagy, vágó-íves)
 ### Orv- és beakadó fegyverek *(teljesen generátoron kívüli)*
 
 - **Garott** → fojtóhurok; Orvtámadás után belharc, `+8` SP az `1.` körben, utána `+4`/kör.
-- **Méregfog** → sebzéskor a tárolt mérget befecskendezi.
-- **Béltépő** → beakad a testbe (páncélosnál mindig, páncéltalannál `K6` 1–2); `+5` SP, ha `≥11` a sebzés.
 
-> A **Csatacsákány** (beakadás-kockázat) és az **Ostorkard (Urumi)** (önsebzés-kockázat) HASONLÓ
-> jellegű, nem-numerikus mechanikával bír, DE **ők a generátorban vannak** — lásd lent, "Egyedi
-> szabályú fegyverek". NE ide sorold be őket, ha módosítod ezt a listát.
+> A **Méregfog** (mindenben azonos a "Tőr" fegyverrel, csak sebzéskor a tárolt mérget
+> befecskendezi) **MÁR A GENERÁTORBAN VAN** (`fegyverek.yaml`, `Közelharci`, azonos WORK-paraméterek
+> a Tőrrel: `hossz:1, aktorok:[vágóél-egyenes-rövid, pengehegy-tőr], pengés:1`) — a méreg-extra és a
+> várt `5x` ár-szorzó jelenleg a `megjegyzés` mezőben él (nincs még strukturált `extrak.yaml`-hatás
+> vagy ár-mechanika). A **Béltépő** (karambit-jellegű, ívelt penge — `vágóél-íves-rövid` aktor) is
+> **MÁR A GENERÁTORBAN VAN** (`panceltalant_jobban_sebez` + `pocsek_vedekezo_pancelos_ellen` +
+> `beakadas_kockazat` extrák; a régi `≥11 SP → +5 SP` threshold-bónusz és a pontos beakadás-eloszlás
+> — páncélos: mindig, páncéltalan: `K6` 1–2 — egyszerűsítve/elhagyva, lásd lent). A **Csatacsákány**
+> (beakadás-kockázat) és az **Ostorkard (Urumi)** (önsebzés-kockázat) is HASONLó jellegű,
+> nem-numerikus mechanikával bír, DE **ők is a generátorban vannak** — lásd lent, "Egyedi szabályú
+> fegyverek". NE ide sorold be őket, ha módosítod ezt a listát.
 
 ### Lovas szálfegyver *(teljesen generátoron kívüli)*
 
@@ -990,10 +1007,21 @@ Naginata (vágóél-íves-nagy, vágó-íves)
 ### Egyedi szabályú fegyverek *(A GENERÁTORBAN BENNE VANNAK — csak az extra mechanikájuk nem numerikus/szituációs)*
 
 **Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
-- **Kriszkés** → `panceltalan_roncsolasa`: vérttelen célon `+3` SP; páncélszúrásra nem jó.
+- **Béltépő** → karambit-jellegű, ívelt penge (`vágóél-íves-rövid` aktor, `erőbónusz_limit:0`);
+  `panceltalant_jobban_sebez` (vérttelen célon `+3` SP) + `pocsek_vedekezo_pancelos_ellen`
+  (páncélos ellenfél ellen VÉ override `0`, feltétele `cél_páncél: páncélos`; páncéltalan ellen a
+  kontakt-fenyegetés miatt a bázis VÉ marad) + `beakadas_kockazat` (`szöveges`, ~`50%`, mint a
+  Csatacsákány — a régi, pontosabb "páncélos: mindig / páncéltalan: `K6` 1–2" eloszlás és a
+  `≥11 SP → +5 SP` threshold-bónusz EGYSZERŰSÍTVE/ELHAGYVA, mert a séma jelenleg nem tud saját
+  sebzés-eredménytől függő feltételes bónuszt kifejezni). **FIGYELEM**: a `cél_páncél` feltétel-típus
+  (Meneth-nél is használt) jelenleg CSAK deklarált, futásidőben SEHOL nincs kiértékelve — sem a
+  generátor Python szkriptjeiben, sem a webapp reactive engine-jében (nincs "ellenfél páncélja"
+  kontextus-adat). Ez akkor oldódik fel, ha a Sebzés popup-ba bekerül a tervezett "Ellenfél páncél"
+  választó (`csupasz/puha/bőr/lánc/pikkely-lemez`) — a `cél_páncél: páncélos` durva kategória ekkor a
+  4 nem-csupasz osztályra fog leképződni. Lásd "webapp-integráció akadályai" munkanapló.
 - **Tőr, páncélszúró** → `pancelszuras_belharcban`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
 - **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
-- **Meneth** → `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
+- **Meneth** → `panceltalant_jobban_sebez` (vérttelen célon `+3` SP) + `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
 - **Csatacsákány** → `beakadas_kockazat` (`szöveges`): páncéltörő; találat után ~`50%` beakad, harc közben nem húzható ki (KM).
 - **Ostorkard (Urumi)** → `onsebzes_kockazat` (`szöveges`): hajlékony penge; Mesterfegyver-fok nélkül önsebzés-kockázat (KM).
 - **Pugoss / Ramiera / Slan / Mara** → `kulonleges_felkeszites` (**KF**): iskola + Mesterfegyver fortély nélkül a **felkészítetlen** bázis-értékek érvényesek; felkészítve a Mesterfegyver e fegyverre adott bónusza **megduplázódik**. (A Slan/Mara emellett `Idea`-val is bír — inherens minőség, ami mindig benne van a bázisban.)
@@ -1231,6 +1259,15 @@ kapcsolódások és tudatos eltérések:
   átveszi, az **engine_spec § módosítás** (új rule-ok a páncélosztály-lookuphoz), nem csak adatcsere.
   Design-döntés: vagy a webapp is átveszi a bónusz+büntetés modellt, vagy a mátrix csak a generátor
   tervezési fázisában marad referencia, és az éles values-ok kézzel, bónusz-only formában lesznek átvezetve.
+- **`cél_páncél` feltétel-kiértékelés hiánya** (érinti: Meneth `sfe_duplazodik` + `panceltalant_jobban_sebez`,
+  Béltépő `panceltalant_jobban_sebez` + `pocsek_vedekezo_pancelos_ellen`) — ezek az extrák CSAK
+  deklarálva vannak az `extrak.yaml`-ban, futásidőben SEHOL nincs kiértékelve (nincs "ellenfél
+  páncélja" kontextus-adat, ellentétben a saját `páncél_van`-nal, ami MÁS irányú kérdés). **Tervezett
+  feloldás** (user-jelzés): a Sebzés popup-ba bekerül egy "Ellenfél páncél" választó
+  (`csupasz/puha/bőr/lánc/pikkely-lemez` — pontosan a sebzésjelleg×páncél mátrix 5 osztálya), ami a
+  `cél_páncél: vérttelen/páncélos` durva feltételt is ki fogja tudni elégíteni (`csupasz`→`vérttelen`,
+  a többi 4→`páncélos`). Ez a választó egyben a Sebzésjelleg×páncél mátrix lookupjának is
+  adatforrása lenne — a két hiányzó feature (mátrix + `cél_páncél` extrák) egy közös UI-elemmel oldódik fel.
 - **Új per-fegyver paraméterek** (`súly_delta_cél`, `szálfegyver_nyélanyag`, `akadály`,
   `erőbónusz_limit` egyedi értékkel) — a régiben csak az `Erőbónusz limit` létezik hasonló formában,
   a többinek nincs megfelelője; migráláskor minden mezőt le kell képezni vagy be kell vezetni az engine-be.
@@ -1392,10 +1429,24 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — 
   szintjén maxolódik — **ezt még át kell gondolni** (a konkrét levonás-értékek és a maxolás pontos
   szabálya nincs balansz-tesztelve). Lásd "Fegyverparaméterek" → `súly` blokk.
 - **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
-- **Speciális fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny, Garott, Méregfog, Béltépő, Kopja,
+- **Speciális fegyverek** (Alkarvédő, Tonfa, Csatakesztyű, Köpeny, Garott, Kopja,
   Vasököl, Markolatgomb, Tőr·ököl — a teljesen generátoron kívüliek, lásd "Speciális fegyverek
   (generátoron kívül)" szekció) → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel?
-  Döntendő. *(A Puszta kéz, Csatacsákány és Ostorkard·Urumi már MEGOLDOTT — ők a generátorban vannak,
-  `ököl` aktor / strukturált `extrak.yaml` hatás, lásd "Egyedi szabályú fegyverek".)*
+  Döntendő. *(A Puszta kéz, Csatacsákány, Ostorkard·Urumi, Méregfog és Béltépő már MEGOLDOTT — ők a
+  generátorban vannak, `ököl`/`ököl-belharc` aktor / strukturált `extrak.yaml` hatás / azonos
+  WORK-paraméterek mint a Tőr + szöveges megjegyzés, lásd "Egyedi szabályú fegyverek".)*
+- **`cél_páncél` feltétel-kiértékelés hiánya** (Meneth, Béltépő) → a `panceltalant_jobban_sebez` és
+  `pocsek_vedekezo_pancelos_ellen` extrák CSAK deklarálva vannak, futásidőben SEHOL nincs
+  kiértékelve (nincs "ellenfél páncélja" kontextus-adat sem a generátor Python szkriptjeiben, sem a
+  webapp reactive engine-jében). Feloldás terve: Sebzés popup "Ellenfél páncél" választó
+  (`csupasz/puha/bőr/lánc/pikkely-lemez`) — akkor a durva `vérttelen`/`páncélos` kategória a
+  `csupasz`/`{többi 4}` leképezésre esne. Lásd "webapp-integráció akadályai" munkanapló.
 - **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** → az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás; integráció).
+- **Harcművész fortély/tradíció (Slan?) — Puszta kéz felturbózása.** Terv: `TÉ:+3,VÉ:+3,SP:+5` delta
+  (ez maga `extrak.yaml`-illő minta, ha a fortély/tradíció megvan) ÉS a `puha`/`FP` jelleg felülírása
+  ÉP-sebzésre. A delta-rész most is megvalósítható extraként, DE a `puha`-felülírás **NEM extra**
+  (a séma `hatás.cél` jelenleg nem támogat aktor-tulajdonság futásidejű felülírást célként) — ez
+  **runtime, webapp-oldali döntés** lenne (a generátor csak a bázis `FP` flaget adja build-time).
+  Fortély/tradíció még nem létezik, nem sürgős — csak jelezve, hogy a `puha` mező jövőbeli felülírása
+  itt fog felmerülni, ha a fortély megszületik.
 - **További fonákok** → finomhangolás játékteszt után.
