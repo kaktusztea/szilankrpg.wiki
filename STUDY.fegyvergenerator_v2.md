@@ -116,7 +116,12 @@ A fegyverparamétereknek lehetőleg legyen fonákja is!
 
 ## Aktor fogalma
 
-Sebzési "felületek" listája, amellyel egy fegyver rendelkezik és ami NEM azonos a fejdarabokkal, VISZONT van hogy több Aktor eléréséhez növelni szükséges a "fejdarab" paraméter értékét.
+Sebzési "felületek" listája, amellyel egy fegyver rendelkezik és ami **NEM azonos a fejdarabokkal**,
+VISZONT van, hogy több Aktor eléréséhez növelni szükséges a `fejdarab` paraméter értékét.
+
+Tehát van, hogy **1 fejdarabon több Aktor is van**. Pl. az Alabárdnál egy "fejdarabon" van a szúró
+(lándzsahegy) és a vágóél — ez `fejdarab:1`-nek számít, NEM `fejdarab:2`-nek, mert a fejdarab a
+**fizikailag külön darabok** számát méri, nem az Aktorok (funkciók) számát.
 
 ```
 Példa: Hosszúkard
@@ -124,6 +129,17 @@ Példa: Hosszúkard
  • 2 db Aktor van rajta:
    • pengehegy
    • vágóél-egyenes-átlagos
+ • fejdarab NEM nő — a pengehegy+vágóél EGY fizikai penge két funkciója.
+
+Példa: Alabárd
+ • A fej 2 db fizikai darabból áll, 3 funkcióval:
+   • 1. darab (pengevas): vágóél + lándzsahegy (szúró) — EGY fizikai darabon KÉT funkció
+   • 2. darab: buzogányfej (zúzógömb, a fejvas hátán)
+ • fejdarab: 2 — a fizikai darabszámot tükrözi (nem a 3 funkciót/Aktort).
+ • DE a `pengés:1` (van éle) automatikusan +1-et ad a fejdarab-indexhez
+   (`konstansok.yaml → pengés[1].fejdarab: 1`) → végleges `fejdarab_idx = 2+1 = 3`.
+   Ez MINDEN pengés fegyvernél így megy (nem Alabárd-specifikus), csak itt esik egybe
+   a már magas explicit `fejdarab:2`-vel, ezért kerül a legmagasabb (`3`-as) sávba.
 ```
 
 ### Elsődleges vs. másodlagos aktor
