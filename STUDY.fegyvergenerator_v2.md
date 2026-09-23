@@ -38,72 +38,6 @@ A generátor determinisztikus, és **minden érték adatból (YAML) származik**
 - `fegyverek_validator.py` — a `fegyverek.yaml`-t a sémához méri (kötelező/ismeretlen mezők, típusok, enumok, katalógus-hivatkozások), bekötve a balansz.py-ba.
 
 ---
-
-## Nyitott kérdések / megoldott döntések
-
-### ✅ Megoldott döntések
-
-- **Meneth `erőbónusz_limit`** → **`99` (nincs plafon).** A régi táblában a Meneth `99/0`-t kapott, de a `/0` részt egyetlen szabály sem magyarázza (a Speciális mező csak az „SFÉ duplán számít ellene"-t említi). Az új, egy-aktoros modellben a `99` a mérvadó; ha a `/0` később valós mechanikának bizonyul, külön szabály + aktormód nyithatja újra.
-
-- **Súly SP delta könnyű fegyvereknél** → **könnyű = `-1` SP ÉS `-1` Sebesség.** A vita lezárva: a könnyű fegyver gyorsabb, de kevesebbet sebez (tiszta trade-off). Ez a Kés vágó-módját `+2`-ről `+1`-re, a Kő SP-jét `-1`-ről `-2`-re állítja (közelebb az éles anyaghoz is). Megakadályozza a "gyors ÉS ütős" apró fegyvert.
-
-- **Súly és Fegyverhossz átfedése** → **a súly önálló tengely, a fegyverhossz+alapanyag adta "természetes" súlytól legfeljebb `1` kategóriával térhet el** (narratív indok: üreges vagy tömör kialakítás). Így nem minden rövid fegyver kényszerül "könnyű"-be (egy tömör kis buzogány lehet átlagos/nehéz). A dupla-sebesség aggály megszűnik, mert a könnyű már `-1` SP-t fizet érte.
-
-- **Paraméter: Átütés → miből származzon?** → **három forrásból, NEM a puszta fegyverméretből:**
-  - (1) **Aktor** (pl. lándzsahegy-keskeny `+4`, buzogányfej-szöges `+2`, pengehegy-kard `+1`)
-  - (2) **nehéz/súlyos súly** választható `+Átütés` módja (`+1`/`+2` az SP helyett)
-  - (3) **alapanyag** (álomfém `+2`). Az Átütés tudatos konstrukciós döntés.
-
-- **Fegyverelőny (reach) meghatározása**
-  - régi neve: "Pengeelőny" - md/065_01_04_fegyver_harci_helyzetek.md
-  - Mikor van Fegyverelőny? Ha `MIN 2 db` fegyverméret kategória van közöttük (pl. `1 vs 3`)
-
-- **Beszorított** állapotban (kat. 7 és 9 tag): hátrányba kerül → ha az ellenfél bejut
-  - `TÉ: 0`
-  - `VÉ: 0`
-
-- **Több Ideás fegyverek tárolása** → **bázis-sablon + példány-szintű Idea mező.** A fegyver a bázisparamétereivel tárolódik (Idea nélkül); az Idea szint a karakter konkrét példányán van, a generátor abból számol. Nem kell 4 sor a Slan kardhoz → 1 sablon + a példány Idea-ja. A névvariáns (slan / slan-mesteri…) csak megjelenítési címke. Illeszkedik a webapp fegyver-property modelljéhez.
-
-- **Szúró TÉ bónusz**
-  - a régi `⭕+X TÉ`** → **NEM adunk flat TÉ bónuszt a szúró típusnak.**
-  - A szúró pontosságát a `pontos` paraméter (`+2` Pontra támadás, csak pengehegy) és az Aktor Átütés fejezi ki.
-  - A szúró módok már jó SP-t kapnak könnyű vért ellen (`+2/+3`, lásd sebzésjelleg×páncél mátrix)
-  - egy plusz flat TÉ átfedne a `pontos`-sal és felülerősítené a szúrást (a balansz teszt ezt igazolta).
-
-- **Alabárd ne legyen "ultimate fegyver"**
-  - igazolva, hogy nem az.
-  - A 3 mód (vágó-íves-nagy / lándzsahegy-szúró / buzogányfej-zúzó) látszólag mindent tud, DE a tempó-teszt szerint az **egyik legalacsonyabb throughput** (lassú: Sebesség `12–13`), és minden dedikált fegyver megveri a saját terepén. Fonák-csomag: lassú + nehéz (Erő-követelmény) + fanyelű (Fegyvertörés `+2` ellene) + akadály `1` + **mód-váltás tempó-költség** (egy összecsapásban gyakorlatilag 1 módot használsz). A sokoldalúság **stratégiai** (ellenfélhez mód-választás), nem **taktikai** (nem spammelhető). Értékei maradnak.
-
-- **buzogányfej-szöges sebzésjellege**
-  - **Zúzó** (a szöges kialakítás a páncélba nyomódik, mint a tollas buzogány)
-  - `SP: +1`
-  - `Átütés: 2`
-  - `VÉ: -3`
-
-- **Forgatás a "fegyvermód set" alatt?**
-  - **igen**, a Forgatás a fegyvermód set része
-  - megszorító elem: adott Aktor csak adott forgatással
-
-### ✅ Scope-döntések (lezárva)
-
-- **Rúnázás, mágikus felszerelések** → **külön kezelve**, nem része ennek a generátornak
-  (lásd [STUDY: Varázstárgyak](STUDY.varazstargyak)). A generátor scope-ja: **nem-mágikus közelharci fegyverek**.
-- **Távfegyverek (hajító / lő)** → **kizárva** ebből a generátorból (külön távharc alrendszer).
-- **Pajzsok** → külön alrendszer (nem ez a generátor).
-- **Sebesség-módosító Aktorok** → **nem bővítjük**: a Sebesség lépcsős, nem finomhangoló eszköz
-  (lásd Balansz teszt → szintfüggő támadásszám). Marad a jelenlegi (íves + hosszúkardhossz lándzsahegy `+1`).
-
-### ⭕ Még nyitott
-
-- **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
-- **Speciális fegyverek** (Garott, Méregfog, Béltépő, Csatacsákány-beakadás, Kopja, Urumi,
-  hárítófegyverek, Puszta kéz) → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel? Döntendő.
-- **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** → az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás; integráció).
-- **További fonákok** → finomhangolás játékteszt után.
-
-<br />
-
----
 ---
 ## ⚙️ Mechanika (fegyveralkotás)
 
@@ -261,54 +195,6 @@ SP = Fegyverhossz SP + Aktor SP + Alapanyag SP + Idea SP + Erőbónusz
 ---
 ## Aktorok → SP értékek (mérvadó)
 
-### Kiindulási keretszámok az éles anyagból
-
-#### ÉP tartomány
-- Átlagos karakter: `ÉP = 28 + (Edzettség × 4)`, tehát `24–48` ÉP (Edzettség: `-1` … `+5`)
-- Tipikus kalandozó: `32–40` ÉP (Edzettség: `+1` … `+3`)
-- Sebesülés kategóriánként: `ÉP/4`, tehát tipikusan `8–10` ÉP/kategória
-- Cél: egy jó találat (nem kritikus) páncéltalan ellen S1-be vigyen (~`8–10` ÉP), egy kiváló találat S2-be (~`16–20` ÉP). Páncélos ellen legyen érezhető, de ne legyen triviális az ölés.
-
-#### SFÉ tartomány (Fizikai)
-| Páncél       | Alap SFÉ | Tipikus tartomány (Ideával, alapanyaggal) |
-| ------------ | -------- | ----------------------------------------- |
-| Posztó/Bunda | `2`      | `2`                                       |
-| Fegyverkabát | `3`      | `3`                                       |
-| Bőrpáncél    | `7`      | `6–8`                                     |
-| Lánc/Sodrony | `10`     | `9–11`                                    |
-| Pikkely      | `15`     | `13–17`                                   |
-| Lemez        | `20`     | `15–23`                                   |
-
-#### Sebzésjelleg × páncél (lásd a mérvadó mátrixot a Sebzésjellegek szekcióban)
-
-#### Jelenlegi éles fegyver SP tartomány (referencia)
-
-| Fegyver | SP | Tipikus teljes SP (k20 + SP + Erő) |
-|---|---|---|
-| Kés | `+0` | k20 + 0–2 ≈ `11–12` átlag |
-| Tőr | `+1` | k20 + 1–3 ≈ `12–14` átlag |
-| Rövid kard | `+2` | k20 + 2–4 ≈ `13–15` átlag |
-| Hosszú kard | `+4` | k20 + 4–6 ≈ `15–17` átlag |
-| Másfélkezes kard (2K) | `+5` | k20 + 5–7 ≈ `16–18` átlag |
-| Kétkezes kard | `+8` | k20 + 8–10 ≈ `19–21` átlag |
-| Buzogány, egykezes | `+4` | k20 + 4–8 ≈ `15–19` átlag |
-| Buzogány, kétkezes | `+8` | k20 + 8–12 ≈ `19–23` átlag |
-| Csatabárd, egykezes | `+4` | k20 + 4–8 ≈ `15–19` átlag |
-| Csatabárd, kétkezes | `+8` | k20 + 8–12 ≈ `19–23` átlag |
-| Lándzsa, széles hegyű | `+4` | k20 + 4–6 ≈ `15–17` átlag |
-
-#### Erő tartomány
-
-- Tipikus kalandozó: Erő `+1` … `+3`
-- Erős harcos: Erő `+3` … `+5`
-- Az Erő `1:1` hozzáadódik az SP-hez (Erőbónusz limit fegyverenként eltérő)
-
-### Elv
-
-Az Aktor SP delta az a szám, amit az adott sebzési felület ad hozzá az SP-hez. Ez NEM tartalmazza a fegyverhossz SP deltáját, a súly SP deltáját, az alapanyag SP deltáját, az Idea SP deltáját, a pengés SP deltáját és az Erőbónuszt – azok külön jönnek a képletből.
-
-Az Aktor SP delta azt fejezi ki, hogy mennyire hatékony sebzőfelület az adott Aktor önmagában. A fegyverhossz (erőkar) és a súly (lendület) külön paraméterek, tehát az Aktor delta legyen viszonylag kicsi – a "finom hangolás" szerepét töltse be.
-
 ### 💥 Zúzó Aktorok
 
 | Aktor | SP delta | Átütés | TÉ delta | VÉ delta | Sebesség delta | Indoklás |
@@ -392,17 +278,6 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 | lándzsahegy-hosszúkardhossz | Szúró | `+6` | `0` | `0` | `0` | `+1` | Alabárd-penge (lassabb) |
 | | | | | | | | |
 | kampós-vég | – | `+0` | `0` | `0` | `0` | `0` | Manőver Aktor |
-
-### Tervezési elvek
-
-1. Az Aktor SP delta tartománya szűk: `0–6`. A nagy SP különbségeket a fegyverhossz (`+0`…`+5`), a súly (`+0`…`+2`), az alapanyag (`-5`…`+2`) és az Erőbónusz (`+0`…`+5`) adják. Az Aktor a "finomhangolás".
-2. Szúró Aktorok SP deltája kicsit magasabb, mert a Súly SP delta nem számít szúrásnál – ez kompenzálja azt a hiányt.
-3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (`konstansok.yaml → aktor`, per-aktor beírva — NEM a `sebzésjelleg_alapérték` táblából öröklődik, mert a bónusz mérettől is függ, lásd 6. pont), mert az egyenes él jobb hárításra és pontosabb csapásra.
-4. Vágó-íves Aktorok SP-ben erősebbek, de a Sebesség hátrány (`+1` az átlagos és nagy méretűeknél) és a TÉ/VÉ bónusz hiánya kiegyensúlyozza őket. Ez a trade-off: íves = több sebzés, de lassabb és pontatlanabb.
-5. Buzogányfejek VÉ:`-2` hátrányt kapnak – a fejnehéz fegyverekkel nehezebb hárítani, cserébe erősebb a sebzés vagy az Átütés. A VÉ hátrány kumulálódik a harc során, így érezhetőbb fonák, mint egy TÉ levonás lenne.
-6. Háromszintű vágóélek (rövid/átlagos/nagy): a méret növekedésével az SP delta nő (`+0`/`+1`/`+2` egyenesnél, `+1`/`+2`/`+3` ívesnél), de a TÉ/VÉ bónusz plafonál (`+2`-nél), mert a fegyverhossz paraméter már amúgy is ad TÉ/VÉ-t a nagyobb fegyvereknél.
-7. A lándzsahegy-hosszúkardhossz a legerősebb Aktor (SP:`+6`), de Sebesség:`+1` hátrány jár hozzá – ez az alabárd/naginata penge, ami hatalmas, de lassú.
-8. Validáció az éles anyag ellen: a javasolt értékek a fegyvergenerátor képleteivel összerakva az éles fegyvertáblázatok SP tartományait reprodukálják (±`1–2` SP eltéréssel), ami azt jelzi, hogy konzisztensek. A kis eltérések abból adódnak, hogy az éles anyag nem a generátorral készült.
 
 <br />
 
@@ -635,7 +510,7 @@ A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csa
     - KONTROLL-levonás (TÉ:-2, VÉ:-2, Átütés→0, erőbónusz_limit→2)
     - SP változatlan.
     - **kétkezes** fegyver 1 kézzel (kiesett kéz / pajzs) szituáció (TÉ:-4, VÉ:-4, Átütés→0, erőbónusz_limit→0), nem fegyver-input.
-    - Levonás-értékek: `konstansok.yaml → forgatás_levonás`. (A régi `MK`/`MK_pár` + `(1K)`/`(2K)` duplikátumok megszűntek — egy rekord, a generátor adja mindkét fogást.)
+    - Levonás-értékek: `konstansok.yaml → egykezes_forgatás` (a `másfélkezes` sor `mindig_emittált: true`, a `kétkezes` `mindig_emittált: false` — csak szituációs). (A régi `MK`/`MK_pár` + `(1K)`/`(2K)` duplikátumok megszűntek — egy rekord, a generátor adja mindkét fogást.)
 - **puha** — PER-AKTOR flag (`konstansok.yaml` aktor `puha: true`), NEM az egész fegyver anyaga
   - a puha ütőfelület (pl. `ököl`) FP-sebzést okoz ÉP helyett; az `alapanyag` továbbra is a MINŐSÉG (SP/TÉ/VÉ) — külön tengely
   - SFÉ az FP-t is csökkenti (a sebzésjelleg×páncél mátrix + SFÉ az FP-mennyiségre is hat)
@@ -680,7 +555,6 @@ A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csa
   kampós-vég ────→ fegyverhossz      (🔗 fegyverhossz: 9+)
                Jelenleg NINCS fegyver, ami a kampós-vég aktort használja (dead reference, fenntartva jövőbeli fegyverhez).
 ```
-
 
 <br />
 
@@ -730,10 +604,378 @@ Ez illusztratív kategória-besorolás → az alábbi példák mind kiszámítha
 X. Speciális kategória
 
 # Fegyverek
-- Puszta kéz: TÉ/VÉ: -3
+- Puszta kéz: TÉ/VÉ:0 (implementálva: `fegyverek.yaml` → `ököl` aktor, `hossz:0`; ÉP helyett FP-sebzés, lásd `puha`)
 - Kopja
 - Ostromfegyverek (pika, stb)
 ```
+
+<br />
+
+---
+---
+## Ár
+
+A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
+
+<br />
+
+---
+---
+## 🗡️ Konkrét fegyverek (kidolgozott példák)
+
+> **Ezek NEM különleges fegyverek** — csak minta/példa gyanánt kiemelt, teljesen hétköznapi fegyverek, amelyeken a generátor WORK→GAME leszármaztatása lépésről lépésre bemutatható. A helyük a többi fegyver KÖZÖTT van (a generált fegyverlistában is ott szerepelnek, saját kategóriájukban) — itt csak illusztrációként vannak kiemelve.
+>
+> A `WORK:` blokk a fegyver paraméterei (generátor input), a `GAME:` blokk a leszármaztatott játékbeli harcértékek (fegyvermódonként).
+
+### Kő
+
+WORK:
+```
+fegyverhossz: 0 | fejdarab: 1 | súly: könnyű | alapanyag: kő
+aktorok: buzogányfej-tompa
+```
+
+GAME:
+```
+Kő (buzogányfej-tompa, zúzó)
+  TÉ:0, VÉ:-2, SP:-2, Átütés:0, Sebesség:5
+  Forgatás: egykezes, Fegyverhossz: 0
+```
+
+### Kés
+
+WORK:
+```
+fegyverhossz: 0 | pengés: 1 | súly: könnyű | erőbónusz_limit: 2
+aktorok: vágóél-íves-rövid, pengehegy-apró
+```
+
+GAME:
+```
+Kés (vágóél-íves-rövid, vágó-íves) → elsődleges
+  TÉ:1, VÉ:1, SP:+1, Átütés:0, Sebesség:5
+Kés (pengehegy-apró, szúró) → másodlagos
+  TÉ:1, VÉ:1, SP:+1, Átütés:0, Sebesség:5
+  Forgatás: egykezes, Fegyverhossz: 0
+```
+
+### Tőr
+
+WORK:
+```
+fegyverhossz: 1 | pengés: 1
+aktorok: vágóél-egyenes-rövid, pengehegy-tőr
+```
+
+GAME:
+```
+Tőr (vágóél-egyenes-rövid, vágó-egyenes) → elsődleges
+  TÉ:3, VÉ:3, SP:+2, Átütés:0, Sebesség:6
+Tőr (pengehegy-tőr, szúró) → másodlagos
+  TÉ:2, VÉ:2, SP:+3, Átütés:0, Sebesség:6
+  Forgatás: egykezes, Fegyverhossz: 1
+```
+
+### Kard, rövid
+
+WORK:
+```
+fegyverhossz: 2 | pengés: 1 | erőbónusz_limit: 2
+aktorok: vágóél-egyenes-rövid, pengehegy-tőr
+```
+
+GAME:
+```
+Kard, rövid (vágóél-egyenes-rövid, vágó-egyenes) → elsődleges
+  TÉ:4, VÉ:4, SP:+3, Átütés:0, Sebesség:6
+Kard, rövid (pengehegy-tőr, szúró) → másodlagos
+  TÉ:3, VÉ:3, SP:+4, Átütés:0, Sebesség:6
+  Forgatás: egykezes, Fegyverhossz: 2
+```
+
+### Bot, furkós
+
+WORK:
+```
+fegyverhossz: 3 | alapanyag: fa | szálfegyver_nyélanyag: fanyelű | erőbónusz_limit: 2
+aktorok: botvég
+```
+
+GAME:
+```
+Bot, furkós (botvég, zúzó)
+  TÉ:3, VÉ:3, SP:+3, Átütés:0, Erőlimit:2, Sebesség:6
+  Forgatás: egykezes, Fegyverhossz: 3
+  Extrák: Fanyél fegyvertörése könnyebb
+```
+
+### Hosszú kard
+
+WORK:
+```
+fegyverhossz: 3 | pengés: 1
+aktorok: vágóél-egyenes-átlagos, pengehegy-kard
+```
+
+GAME:
+```
+Hosszú kard (vágóél-egyenes-átlagos, vágó-egyenes) → elsődleges
+  TÉ:6, VÉ:6, SP:+5, Átütés:0, Sebesség:7
+Hosszú kard (pengehegy-kard, szúró) → másodlagos
+  TÉ:4, VÉ:4, SP:+6, Átütés:1, Sebesség:7
+  Forgatás: egykezes, Fegyverhossz: 3
+```
+
+### Kard, másfélkezes
+
+WORK:
+```
+fegyverhossz: 5 | pengés: 1
+aktorok: vágóél-egyenes-átlagos, pengehegy-kard
+```
+
+GAME:
+```
+2 kéz:
+  Kard, másfélkezes (vágóél-egyenes-átlagos, vágó-egyenes) → elsődleges
+    TÉ:8, VÉ:8, SP:+6, Átütés:0, Erőlimit:99, Sebesség:7
+  Kard, másfélkezes (pengehegy-kard, szúró) → másodlagos
+    TÉ:6, VÉ:6, SP:+7, Átütés:1, Erőlimit:99, Sebesség:7
+1 kéz (MK — kontroll-levonás, a sebzés/SP változatlan):
+  Kard, másfélkezes (vágóél-egyenes-átlagos, vágó-egyenes) → elsődleges
+    TÉ:6, VÉ:6, SP:+6, Átütés:0, Erőlimit:2, Sebesség:7
+  Kard, másfélkezes (pengehegy-kard, szúró) → másodlagos
+    TÉ:4, VÉ:4, SP:+7, Átütés:0, Erőlimit:2, Sebesség:7
+  Fegyverhossz: 5
+```
+
+### Kard, kétkezes
+
+WORK:
+```
+fegyverhossz: 7 | pengés: 1 | súly: nehéz
+aktorok: vágóél-egyenes-nagy, pengehegy-kard
+```
+
+GAME:
+```
+Kard, kétkezes (vágóél-egyenes-nagy, vágó-egyenes) → elsődleges
+  TÉ:10, VÉ:10, SP:+9, Átütés:0, Sebesség:9
+Kard, kétkezes (pengehegy-kard, szúró) → másodlagos
+  TÉ:8, VÉ:8, SP:+8, Átütés:1, Sebesség:9
+  Forgatás: kétkezes, Fegyverhossz: 7
+```
+
+### Rapír
+
+WORK:
+```
+fegyverhossz: 3 | pengés: 1 | erőbónusz_limit: 3
+aktorok: pengehegy-kard, vágóél-egyenes-átlagos
+```
+
+GAME:
+```
+Rapír (pengehegy-kard, szúró) → elsődleges
+  TÉ:4, VÉ:4, SP:+6, Átütés:1, Sebesség:7
+Rapír (vágóél-egyenes-átlagos, vágó-egyenes) → másodlagos
+  TÉ:6, VÉ:6, SP:+5, Átütés:0, Sebesség:7
+  Forgatás: egykezes, Fegyverhossz: 3
+```
+
+### Kard, Slan
+
+WORK:
+```
+fegyverhossz: 5 | pengés: 1
+aktorok: vágóél-íves-átlagos, pengehegy-kard
+extrák: kulonleges_felkeszites
+idea (példány-szintű variánsok — a katalógus-alap `idea:3`, "mesteri"):
+  - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
+  - slan,mesteri     : Idea:3  - mesterré váláskor
+  - slan,nagymesteri : Idea:4  - kalandért meg lehet kapni, hatalmas hőstett
+  - slan,legendás    : Idea:5  - Hattori Hanzo. Narratív követelmény.
+```
+
+GAME (Idea:2 példa — a "kezdő" variáns, bemutató célból):
+```
+2 kéz:
+  Kard, Slan (vágóél-íves-átlagos, vágó-íves) → elsődleges
+    TÉ:7, VÉ:7, SP:+9, Átütés:0, Erőlimit:99, Sebesség:8
+  Kard, Slan (pengehegy-kard, szúró) → másodlagos
+    TÉ:7, VÉ:7, SP:+9, Átütés:1, Erőlimit:99, Sebesség:7
+1 kéz (MK — kontroll-levonás, SP változatlan):
+  Kard, Slan (vágóél-íves-átlagos, vágó-íves) → elsődleges
+    TÉ:5, VÉ:5, SP:+9, Átütés:0, Erőlimit:2, Sebesség:8
+  Kard, Slan (pengehegy-kard, szúró) → másodlagos
+    TÉ:5, VÉ:5, SP:+9, Átütés:0, Erőlimit:2, Sebesség:7
+  Fegyverhossz: 5
+```
+
+### Mara-Sequor
+
+WORK:
+```
+fegyverhossz: 5 | pengés: 1 | idea: 3 | alapanyag: feketeacél
+aktorok: vágóél-íves-átlagos
+extrák: kulonleges_felkeszites
+Speciális: Chi-harcban törhetetlen (feketeacél). Idea variánsok: mesteri(+3), nagymesteri(+4)
+```
+
+GAME (Idea:3 példa):
+```
+2 kéz:
+  Mara-Sequor (vágóél-íves-átlagos, vágó-íves)
+    TÉ:8, VÉ:8, SP:+11, Átütés:0, Erőlimit:99, Sebesség:7
+1 kéz (MK — kontroll-levonás, SP változatlan):
+  Mara-Sequor (vágóél-íves-átlagos, vágó-íves)
+    TÉ:6, VÉ:6, SP:+11, Átütés:0, Erőlimit:2, Sebesség:7
+  Fegyverhossz: 5
+```
+
+### Alabárd
+
+WORK:
+```
+fegyverhossz: 9 | fejdarab: 2 | pengés: 1 | súly: nehéz | szálfegyver_nyélanyag: fanyelű
+aktorok: vágóél-íves-nagy, lándzsahegy-rövid-átlagos, buzogányfej-tompa
+```
+
+GAME:
+```
+Alabárd (vágóél-íves-nagy, vágó-íves) → elsődleges
+  TÉ:6, VÉ:10, SP:+10, Átütés:0, Sebesség:13
+Alabárd (lándzsahegy-rövid-átlagos, szúró)
+  TÉ:6, VÉ:10, SP:+9, Átütés:2, Sebesség:12
+Alabárd (buzogányfej-tompa, zúzó)
+  TÉ:6, VÉ:8, SP:+9, Átütés:0, Sebesség:12
+  Forgatás: kétkezes, Fegyverhossz: 9
+```
+
+*(Nem "ultimate fegyver" → igazolva a balansz teszttel: a 3 mód ellenére az egyik
+legalacsonyabb throughput a lassúság miatt. Fonák: lassú + Erő-követelmény + fanyelű
+(Fegyvertörés +2 ellene) + akadály + mód-váltás tempó-költség. A sokoldalúság stratégiai,
+nem taktikai. Lásd Nyitott kérdések → Megoldott döntések.)*
+
+### Lándzsa
+
+WORK:
+```
+fegyverhossz: 9 | pengés: 1 | szálfegyver_nyélanyag: fanyelű
+aktorok: lándzsahegy-rövid-átlagos
+```
+
+GAME:
+```
+Lándzsa (lándzsahegy-rövid-átlagos, szúró)
+  TÉ:10, VÉ:10, SP:+9, Átütés:2, Sebesség:9
+  Forgatás: kétkezes, Fegyverhossz: 9
+```
+
+### Lándzsa pajzzsal
+
+A lándzsa alapból **kétkezes** (TÉ:10, VÉ:10, SP:+9, Átütés:2, Sebesség:9). Pajzzsal (vagy kiesett kézzel)
+1 kézzel kell fogni → **kétkezes fegyver 1 kézzel (szituáció): TÉ:-4, VÉ:-4, Átütés→0, erőbónusz_limit→0**
+— a sebzés (SP) VÁLTOZATLAN, cserébe a pajzs VÉ-t ad. Három variáns (a pajzs pontos VÉ-je a Pajzs táblából, §13):
+
+```
+Lándzsa + kis pajzs
+  Lándzsa (lándzsahegy-rövid-átlagos, szúró)
+    TÉ:6, VÉ:6 + kis pajzs VÉ, SP:+9, Átütés:0, erőbónusz_limit:0, Sebesség:9
+    akadály: 0  (mozgékony)
+
+Lándzsa + közepes pajzs
+  Lándzsa (lándzsahegy-rövid-átlagos, szúró)
+    TÉ:6, VÉ:6 + közepes pajzs VÉ, SP:+9, Átütés:0, erőbónusz_limit:0, Sebesség:10
+    akadály: 1
+
+Lándzsa + nagy pajzs
+  Lándzsa (lándzsahegy-rövid-átlagos, szúró)
+    TÉ:6, VÉ:6 + nagy pajzs VÉ (legmagasabb), SP:+9, Átütés:0, erőbónusz_limit:0, Sebesség:11
+    akadály: 2  (csak szekéren szállítható) → falanx / védekező alakzat
+```
+
+**Balansz:** a "reach + magas VÉ" fölényt ellensúlyozza az egykezes-kényszer levonása (TÉ/VÉ:-4,
+Átütés→0, nincs erőbónusz), a lassuló Sebesség, a nagy pajzs logisztikája (szekér), és a **Beszorított**
+sebezhetőség (kat. 9 tag): ha az ellenfél bejut, a lándzsa hátrányba kerül. Erős védekező alakzatban
+(falanx), de lassú, egy kézzel esetlen és beszorítva kiszolgáltatott → nem "mindent verő".
+
+### Wakizashi
+
+WORK:
+```
+fegyverhossz: 2 | pengés: 1
+aktorok: vágóél-íves-rövid
+```
+
+GAME:
+```
+Wakizashi (vágóél-íves-rövid, vágó-íves)
+  TÉ:3, VÉ:3, SP:+4, Átütés:0, Sebesség:6
+  Forgatás: egykezes, Fegyverhossz: 2
+```
+
+### Naginata
+
+WORK:
+```
+fegyverhossz: 12 | pengés: 1 | idea: 2 | szálfegyver_nyélanyag: fanyelű
+aktorok: vágóél-íves-nagy
+```
+
+GAME (Idea:2):
+```
+Naginata (vágóél-íves-nagy, vágó-íves)
+  TÉ:14, VÉ:14, SP:+11, Átütés:0, Sebesség:11
+  Forgatás: kétkezes, Fegyverhossz: 12
+```
+
+<br />
+
+---
+## Speciális fegyverek (generátoron kívül)
+
+Ezek NEM a mátrix-generátorból származnak → egyedi mechanikájuk vagy védekező szerepük miatt
+kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
+
+### Védekező (hárító) fegyverek → nem támadnak
+- **Alkarvédő** → csak `≤1` pengés fegyver ellen hárít; támadásra nem.
+- **Tonfa** → hárító, csak `≤1` pengés ellen.
+- **Csatakesztyű** → hárító (kardvívó kéz).
+- **Köpeny** → hárító, legfeljebb `1` penge hosszú fegyver ellen; nem sebez.
+
+### Pusztakezes / ököl-kiegészítők
+- **Puszta kéz** → FP-sebzés (minden `5.` FP → `1` ÉP); belharcban jobb értékek.
+- **Vasököl / páncélkesztyű** → ökölharc-erősítő, kis zúzó.
+- **Markolatgomb** → a kard gombjával ütés; Vasököl-értékek.
+- **Tőr, ököl** → tenyérbe rejtett ököltőr, szúró.
+
+### Orv- és beakadó fegyverek
+- **Garott** → fojtóhurok; Orvtámadás után belharc, `+8` SP az `1.` körben, utána `+4`/kör.
+- **Méregfog** → sebzéskor a tárolt mérget befecskendezi.
+- **Béltépő** → beakad a testbe (páncélosnál mindig, páncéltalannál `K6` 1–2); `+5` SP, ha `≥11` a sebzés.
+
+### Lovas szálfegyver
+- **Kopja, harci** → csak lovon; roham `+10` SP; Erőbónusz `0` (a ló lendülete már beépítve).
+- **Kopja, torna** → puhafa, lovagi tornákra (alacsony SP).
+
+### Egyedi szabályú fegyverek
+
+**Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
+- **Kriszkés** → `panceltalan_roncsolasa`: vérttelen célon `+3` SP; páncélszúrásra nem jó.
+- **Tőr, páncélszúró** → `pancelszuras_belharcban`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
+- **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
+- **Meneth** → `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
+- **Csatacsákány** → `beakadas_kockazat` (`szöveges`): páncéltörő; találat után ~`50%` beakad, harc közben nem húzható ki (KM).
+- **Ostorkard (Urumi)** → `onsebzes_kockazat` (`szöveges`): hajlékony penge; Mesterfegyver-fok nélkül önsebzés-kockázat (KM).
+- **Pugoss / Ramiera / Slan / Mara** → `kulonleges_felkeszites` (**KF**): iskola + Mesterfegyver fortély nélkül a **felkészítetlen** bázis-értékek érvényesek; felkészítve a Mesterfegyver e fegyverre adott bónusza **megduplázódik**. (A Slan/Mara emellett `Idea`-val is bír — inherens minőség, ami mindig benne van a bázisban.)
+
+Minden egyedi fegyver-mechanika strukturált extra (`extrak.yaml`); a `szöveges` mód a nem-numerikus, KM-döntéses hatásokat jelöli (nincs külön prózás lista).
+
+**Örökölt (paraméter-alapú) extrák** — nem per-fegyver hozzárendelt, hanem a paraméter/kategória örökíti (mint a fegyverhossz → `beszorithato`):
+- **fegyverhossz** kat. 7/9 → `beszorithato` (Beszorítható).
+- **hajlékony** (ostor/korbács) → `pajzs_megkerules` (a pajzs-VÉ megkerülése) + `fegyvertores_immunis`.
+- **szálfegyver nyélanyag = fanyelű** → `fanyel_fegyvertores_konnyebb` (Fegyvertörés-ellenpróba `-2`, könnyebb eltörni).
 
 <br />
 
@@ -934,368 +1176,121 @@ kapcsolódások és tudatos eltérések:
 <br />
 
 ---
-## Ár
+## Kiindulási keretszámok az éles anyagból (referencia)
 
-A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
+Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — nem a generátor kimenete.
 
-<br />
+#### ÉP tartomány
+- Átlagos karakter: `ÉP = 28 + (Edzettség × 4)`, tehát `24–48` ÉP (Edzettség: `-1` … `+5`)
+- Tipikus kalandozó: `32–40` ÉP (Edzettség: `+1` … `+3`)
+- Sebesülés kategóriánként: `ÉP/4`, tehát tipikusan `8–10` ÉP/kategória
+- Cél: egy jó találat (nem kritikus) páncéltalan ellen S1-be vigyen (~`8–10` ÉP), egy kiváló találat S2-be (~`16–20` ÉP). Páncélos ellen legyen érezhető, de ne legyen triviális az ölés.
 
----
----
-## 🗡️ Konkrét fegyverek (kidolgozott példák)
+#### SFÉ tartomány (Fizikai)
+| Páncél       | Alap SFÉ | Tipikus tartomány (Ideával, alapanyaggal) |
+| ------------ | -------- | ----------------------------------------- |
+| Posztó/Bunda | `2`      | `2`                                       |
+| Fegyverkabát | `3`      | `3`                                       |
+| Bőrpáncél    | `7`      | `6–8`                                     |
+| Lánc/Sodrony | `10`     | `9–11`                                    |
+| Pikkely      | `15`     | `13–17`                                   |
+| Lemez        | `20`     | `15–23`                                   |
 
-> **Ezek NEM különleges fegyverek** — csak minta/példa gyanánt kiemelt, teljesen hétköznapi fegyverek, amelyeken a generátor WORK→GAME leszármaztatása lépésről lépésre bemutatható. A helyük a többi fegyver KÖZÖTT van (a generált fegyverlistában is ott szerepelnek, saját kategóriájukban) — itt csak illusztrációként vannak kiemelve.
->
-> A `WORK:` blokk a fegyver paraméterei (generátor input), a `GAME:` blokk a leszármaztatott játékbeli harcértékek (fegyvermódonként).
+#### Jelenlegi éles fegyver SP tartomány (referencia)
 
-### Kő
+| Fegyver | SP | Tipikus teljes SP (k20 + SP + Erő) |
+|---|---|---|
+| Kés | `+0` | k20 + 0–2 ≈ `11–12` átlag |
+| Tőr | `+1` | k20 + 1–3 ≈ `12–14` átlag |
+| Rövid kard | `+2` | k20 + 2–4 ≈ `13–15` átlag |
+| Hosszú kard | `+4` | k20 + 4–6 ≈ `15–17` átlag |
+| Másfélkezes kard (2K) | `+5` | k20 + 5–7 ≈ `16–18` átlag |
+| Kétkezes kard | `+8` | k20 + 8–10 ≈ `19–21` átlag |
+| Buzogány, egykezes | `+4` | k20 + 4–8 ≈ `15–19` átlag |
+| Buzogány, kétkezes | `+8` | k20 + 8–12 ≈ `19–23` átlag |
+| Csatabárd, egykezes | `+4` | k20 + 4–8 ≈ `15–19` átlag |
+| Csatabárd, kétkezes | `+8` | k20 + 8–12 ≈ `19–23` átlag |
+| Lándzsa, széles hegyű | `+4` | k20 + 4–6 ≈ `15–17` átlag |
 
-WORK:
-```
-fegyverhossz: 0 | fejdarab: 1 | súly: könnyű | alapanyag: kő
-aktorok: buzogányfej-tompa
-```
+#### Erő tartomány
 
-GAME:
-```
-Kő (buzogányfej-tompa, zúzó)
-  TÉ:0, VÉ:-2, SP:-2, Átütés:0, Sebesség:5
-  Forgatás: egykezes, Fegyverhossz: 0
-```
+- Tipikus kalandozó: Erő `+1` … `+3`
+- Erős harcos: Erő `+3` … `+5`
+- Az Erő `1:1` hozzáadódik az SP-hez (Erőbónusz limit fegyverenként eltérő)
 
-### Kés
+### Aktor tervezési elvek
 
-WORK:
-```
-fegyverhossz: 0 | pengés: 1 | súly: könnyű | erőbónusz_limit: 2
-aktorok: vágóél-íves-rövid, pengehegy-apró
-```
-
-GAME:
-```
-Kés (vágóél-íves-rövid, vágó-íves) → elsődleges
-  TÉ:1, VÉ:1, SP:+1, Átütés:0, Sebesség:5
-Kés (pengehegy-apró, szúró) → másodlagos
-  TÉ:1, VÉ:1, SP:+1, Átütés:0, Sebesség:5
-  Forgatás: egykezes, Fegyverhossz: 0
-```
-
-### Tőr
-
-WORK:
-```
-fegyverhossz: 1 | pengés: 1
-aktorok: vágóél-egyenes-rövid, pengehegy-tőr
-```
-
-GAME:
-```
-Tőr (vágóél-egyenes-rövid, vágó-egyenes) → elsődleges
-  TÉ:3, VÉ:3, SP:+2, Átütés:0, Sebesség:6
-Tőr (pengehegy-tőr, szúró) → másodlagos
-  TÉ:2, VÉ:2, SP:+3, Átütés:0, Sebesség:6
-  Forgatás: egykezes, Fegyverhossz: 1
-```
-
-### Kard, rövid
-
-WORK:
-```
-fegyverhossz: 2 | pengés: 1 | erőbónusz_limit: 2
-aktorok: vágóél-egyenes-rövid, pengehegy-tőr
-```
-
-GAME:
-```
-Kard, rövid (vágóél-egyenes-rövid, vágó-egyenes) → elsődleges
-  TÉ:4, VÉ:4, SP:+3, Átütés:0, Sebesség:6
-Kard, rövid (pengehegy-tőr, szúró) → másodlagos
-  TÉ:3, VÉ:3, SP:+4, Átütés:0, Sebesség:6
-  Forgatás: egykezes, Fegyverhossz: 2
-```
-
-### Bot, furkós
-
-WORK:
-```
-fegyverhossz: 3 | alapanyag: fa | szálfegyver_nyélanyag: fanyelű | erőbónusz_limit: 2
-aktorok: botvég
-```
-
-GAME:
-```
-Bot, furkós (botvég, zúzó)
-  TÉ:3, VÉ:3, SP:+3, Átütés:0, Erőlimit:2, Sebesség:6
-  Forgatás: egykezes, Fegyverhossz: 3
-  Extrák: Fanyél fegyvertörése könnyebb
-```
-
-### Hosszú kard
-
-WORK:
-```
-fegyverhossz: 3 | pengés: 1
-aktorok: vágóél-egyenes-átlagos, pengehegy-kard
-```
-
-GAME:
-```
-Hosszú kard (vágóél-egyenes-átlagos, vágó-egyenes) → elsődleges
-  TÉ:6, VÉ:6, SP:+5, Átütés:0, Sebesség:7
-Hosszú kard (pengehegy-kard, szúró) → másodlagos
-  TÉ:4, VÉ:4, SP:+6, Átütés:1, Sebesség:7
-  Forgatás: egykezes, Fegyverhossz: 3
-```
-
-### Kard, másfélkezes
-
-WORK:
-```
-fegyverhossz: 5 | pengés: 1
-aktorok: vágóél-egyenes-átlagos, pengehegy-kard
-```
-
-GAME:
-```
-2 kéz:
-  Kard, másfélkezes (vágóél-egyenes-átlagos, vágó-egyenes) → elsődleges
-    TÉ:8, VÉ:8, SP:+6, Átütés:0, Erőlimit:99, Sebesség:7
-  Kard, másfélkezes (pengehegy-kard, szúró) → másodlagos
-    TÉ:6, VÉ:6, SP:+7, Átütés:1, Erőlimit:99, Sebesség:7
-1 kéz (MK — kontroll-levonás, a sebzés/SP változatlan):
-  Kard, másfélkezes (vágóél-egyenes-átlagos, vágó-egyenes) → elsődleges
-    TÉ:6, VÉ:6, SP:+6, Átütés:0, Erőlimit:2, Sebesség:7
-  Kard, másfélkezes (pengehegy-kard, szúró) → másodlagos
-    TÉ:4, VÉ:4, SP:+7, Átütés:0, Erőlimit:2, Sebesség:7
-  Fegyverhossz: 5
-```
-
-### Kard, kétkezes
-
-WORK:
-```
-fegyverhossz: 7 | pengés: 1 | súly: nehéz
-aktorok: vágóél-egyenes-nagy, pengehegy-kard
-```
-
-GAME:
-```
-Kard, kétkezes (vágóél-egyenes-nagy, vágó-egyenes) → elsődleges
-  TÉ:10, VÉ:10, SP:+9, Átütés:0, Sebesség:9
-Kard, kétkezes (pengehegy-kard, szúró) → másodlagos
-  TÉ:8, VÉ:8, SP:+8, Átütés:1, Sebesség:9
-  Forgatás: kétkezes, Fegyverhossz: 7
-```
-
-### Rapír
-
-WORK:
-```
-fegyverhossz: 3 | pengés: 1 | erőbónusz_limit: 3
-aktorok: pengehegy-kard, vágóél-egyenes-átlagos
-```
-
-GAME:
-```
-Rapír (pengehegy-kard, szúró) → elsődleges
-  TÉ:4, VÉ:4, SP:+6, Átütés:1, Sebesség:7
-Rapír (vágóél-egyenes-átlagos, vágó-egyenes) → másodlagos
-  TÉ:6, VÉ:6, SP:+5, Átütés:0, Sebesség:7
-  Forgatás: egykezes, Fegyverhossz: 3
-```
-
-### Slan kard
-
-WORK:
-```
-fegyverhossz: 5 | pengés: 1
-aktorok: vágóél-íves-átlagos, pengehegy-kard
-extrák: kulonleges_felkeszites
-idea (példány-szintű variánsok):
-  - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
-  - slan,mesteri     : Idea:3  - mesterré váláskor
-  - slan,nagymesteri : Idea:4  - kalandért meg lehet kapni, hatalmas hőstett
-  - slan,legendás    : Idea:5  - Hattori Hanzo. Narratív követelmény.
-```
-
-GAME (Idea:2 példa):
-```
-2 kéz:
-  Slan kard (vágóél-íves-átlagos, vágó-íves) → elsődleges
-    TÉ:7, VÉ:7, SP:+9, Átütés:0, Erőlimit:99, Sebesség:8
-  Slan kard (pengehegy-kard, szúró) → másodlagos
-    TÉ:7, VÉ:7, SP:+9, Átütés:1, Erőlimit:99, Sebesség:7
-1 kéz (MK — kontroll-levonás, SP változatlan):
-  Slan kard (vágóél-íves-átlagos, vágó-íves) → elsődleges
-    TÉ:5, VÉ:5, SP:+9, Átütés:0, Erőlimit:2, Sebesség:8
-  Slan kard (pengehegy-kard, szúró) → másodlagos
-    TÉ:5, VÉ:5, SP:+9, Átütés:0, Erőlimit:2, Sebesség:7
-  Fegyverhossz: 5
-```
-
-### Mara-Sequor
-
-WORK:
-```
-fegyverhossz: 5 | pengés: 1 | idea: 3 | alapanyag: feketeacél
-aktorok: vágóél-íves-átlagos
-extrák: kulonleges_felkeszites
-Speciális: Chi-harcban törhetetlen (feketeacél). Idea variánsok: mesteri(+3), nagymesteri(+4)
-```
-
-GAME (Idea:3 példa):
-```
-2 kéz:
-  Mara-Sequor (vágóél-íves-átlagos, vágó-íves)
-    TÉ:8, VÉ:8, SP:+11, Átütés:0, Erőlimit:99, Sebesség:7
-1 kéz (MK — kontroll-levonás, SP változatlan):
-  Mara-Sequor (vágóél-íves-átlagos, vágó-íves)
-    TÉ:6, VÉ:6, SP:+11, Átütés:0, Erőlimit:2, Sebesség:7
-  Fegyverhossz: 5
-```
-
-### Alabárd
-
-WORK:
-```
-fegyverhossz: 9 | fejdarab: 2 | pengés: 1 | súly: nehéz | szálfegyver_nyélanyag: fanyelű
-aktorok: vágóél-íves-nagy, lándzsahegy-rövid-átlagos, buzogányfej-tompa
-```
-
-GAME:
-```
-Alabárd (vágóél-íves-nagy, vágó-íves) → elsődleges
-  TÉ:6, VÉ:10, SP:+10, Átütés:0, Sebesség:13
-Alabárd (lándzsahegy-rövid-átlagos, szúró)
-  TÉ:6, VÉ:10, SP:+9, Átütés:2, Sebesség:12
-Alabárd (buzogányfej-tompa, zúzó)
-  TÉ:6, VÉ:8, SP:+9, Átütés:0, Sebesség:12
-  Forgatás: kétkezes, Fegyverhossz: 9
-```
-
-*(Nem "ultimate fegyver" → igazolva a balansz teszttel: a 3 mód ellenére az egyik
-legalacsonyabb throughput a lassúság miatt. Fonák: lassú + Erő-követelmény + fanyelű
-(Fegyvertörés +2 ellene) + akadály + mód-váltás tempó-költség. A sokoldalúság stratégiai,
-nem taktikai. Lásd Nyitott kérdések → Megoldott döntések.)*
-
-### Lándzsa
-
-WORK:
-```
-fegyverhossz: 9 | pengés: 1 | szálfegyver_nyélanyag: fanyelű
-aktorok: lándzsahegy-rövid-átlagos
-```
-
-GAME:
-```
-Lándzsa (lándzsahegy-rövid-átlagos, szúró)
-  TÉ:10, VÉ:10, SP:+9, Átütés:2, Sebesség:9
-  Forgatás: kétkezes, Fegyverhossz: 9
-```
-
-### Lándzsa pajzzsal
-
-A lándzsa alapból **kétkezes** (TÉ:10, VÉ:10, SP:+9, Átütés:2, Sebesség:9). Pajzzsal (vagy kiesett kézzel)
-1 kézzel kell fogni → **kétkezes fegyver 1 kézzel (szituáció): TÉ:-4, VÉ:-4, Átütés→0, erőbónusz_limit→0**
-— a sebzés (SP) VÁLTOZATLAN, cserébe a pajzs VÉ-t ad. Három variáns (a pajzs pontos VÉ-je a Pajzs táblából, §13):
-
-```
-Lándzsa + kis pajzs
-  Lándzsa (lándzsahegy-rövid-átlagos, szúró)
-    TÉ:6, VÉ:6 + kis pajzs VÉ, SP:+9, Átütés:0, erőbónusz_limit:0, Sebesség:9
-    akadály: 0  (mozgékony)
-
-Lándzsa + közepes pajzs
-  Lándzsa (lándzsahegy-rövid-átlagos, szúró)
-    TÉ:6, VÉ:6 + közepes pajzs VÉ, SP:+9, Átütés:0, erőbónusz_limit:0, Sebesség:10
-    akadály: 1
-
-Lándzsa + nagy pajzs
-  Lándzsa (lándzsahegy-rövid-átlagos, szúró)
-    TÉ:6, VÉ:6 + nagy pajzs VÉ (legmagasabb), SP:+9, Átütés:0, erőbónusz_limit:0, Sebesség:11
-    akadály: 2  (csak szekéren szállítható) → falanx / védekező alakzat
-```
-
-**Balansz:** a "reach + magas VÉ" fölényt ellensúlyozza az egykezes-kényszer levonása (TÉ/VÉ:-4,
-Átütés→0, nincs erőbónusz), a lassuló Sebesség, a nagy pajzs logisztikája (szekér), és a **Beszorított**
-sebezhetőség (kat. 9 tag): ha az ellenfél bejut, a lándzsa hátrányba kerül. Erős védekező alakzatban
-(falanx), de lassú, egy kézzel esetlen és beszorítva kiszolgáltatott → nem "mindent verő".
-
-### Wakizashi
-
-WORK:
-```
-fegyverhossz: 2 | pengés: 1
-aktorok: vágóél-íves-rövid
-```
-
-GAME:
-```
-Wakizashi (vágóél-íves-rövid, vágó-íves)
-  TÉ:3, VÉ:3, SP:+4, Átütés:0, Sebesség:6
-  Forgatás: egykezes, Fegyverhossz: 2
-```
-
-### Naginata
-
-WORK:
-```
-fegyverhossz: 12 | pengés: 1 | idea: 2 | szálfegyver_nyélanyag: fanyelű
-aktorok: vágóél-íves-nagy
-```
-
-GAME (Idea:2):
-```
-Naginata (vágóél-íves-nagy, vágó-íves)
-  TÉ:14, VÉ:14, SP:+11, Átütés:0, Sebesség:11
-  Forgatás: kétkezes, Fegyverhossz: 12
-```
+1. Az Aktor SP delta tartománya szűk: `0–6`. A nagy SP különbségeket a fegyverhossz (`+0`…`+5`), a súly (`+0`…`+2`), az alapanyag (`-5`…`+2`) és az Erőbónusz (`+0`…`+5`) adják. Az Aktor a "finomhangolás".
+2. Szúró Aktorok SP deltája kicsit magasabb, mert a Súly SP delta nem számít szúrásnál – ez kompenzálja azt a hiányt.
+3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (`konstansok.yaml → aktor`, per-aktor beírva — NEM a `sebzésjelleg_alapérték` táblából öröklődik, mert a bónusz mérettől is függ, lásd 6. pont), mert az egyenes él jobb hárításra és pontosabb csapásra.
+4. Vágó-íves Aktorok SP-ben erősebbek, de a Sebesség hátrány (`+1` az átlagos és nagy méretűeknél) és a TÉ/VÉ bónusz hiánya kiegyensúlyozza őket. Ez a trade-off: íves = több sebzés, de lassabb és pontatlanabb.
+5. Buzogányfejek VÉ:`-2` hátrányt kapnak – a fejnehéz fegyverekkel nehezebb hárítani, cserébe erősebb a sebzés vagy az Átütés. A VÉ hátrány kumulálódik a harc során, így érezhetőbb fonák, mint egy TÉ levonás lenne.
+6. Háromszintű vágóélek (rövid/átlagos/nagy): a méret növekedésével az SP delta nő (`+0`/`+1`/`+2` egyenesnél, `+1`/`+2`/`+3` ívesnél), de a TÉ/VÉ bónusz plafonál (`+2`-nél), mert a fegyverhossz paraméter már amúgy is ad TÉ/VÉ-t a nagyobb fegyvereknél.
+7. A lándzsahegy-hosszúkardhossz a legerősebb Aktor (SP:`+6`), de Sebesség:`+1` hátrány jár hozzá – ez az alabárd/naginata penge, ami hatalmas, de lassú.
+8. Validáció az éles anyag ellen: a javasolt értékek a fegyvergenerátor képleteivel összerakva az éles fegyvertáblázatok SP tartományait reprodukálják (±`1–2` SP eltéréssel), ami azt jelzi, hogy konzisztensek. A kis eltérések abból adódnak, hogy az éles anyag nem a generátorral készült.
 
 <br />
 
 ---
-## Speciális fegyverek (generátoron kívül)
-
-Ezek NEM a mátrix-generátorból származnak → egyedi mechanikájuk vagy védekező szerepük miatt
-kézzel kezeljük őket. Egyszerű felsorolás a lényegi egyedi hatással.
-
-### Védekező (hárító) fegyverek → nem támadnak
-- **Alkarvédő** → csak `≤1` pengés fegyver ellen hárít; támadásra nem.
-- **Tonfa** → hárító, csak `≤1` pengés ellen.
-- **Csatakesztyű** → hárító (kardvívó kéz).
-- **Köpeny** → hárító, legfeljebb `1` penge hosszú fegyver ellen; nem sebez.
-
-### Pusztakezes / ököl-kiegészítők
-- **Puszta kéz** → FP-sebzés (minden `5.` FP → `1` ÉP); belharcban jobb értékek.
-- **Vasököl / páncélkesztyű** → ökölharc-erősítő, kis zúzó.
-- **Markolatgomb** → a kard gombjával ütés; Vasököl-értékek.
-- **Tőr, ököl** → tenyérbe rejtett ököltőr, szúró.
-
-### Orv- és beakadó fegyverek
-- **Garott** → fojtóhurok; Orvtámadás után belharc, `+8` SP az `1.` körben, utána `+4`/kör.
-- **Méregfog** → sebzéskor a tárolt mérget befecskendezi.
-- **Béltépő** → beakad a testbe (páncélosnál mindig, páncéltalannál `K6` 1–2); `+5` SP, ha `≥11` a sebzés.
-
-### Lovas szálfegyver
-- **Kopja, harci** → csak lovon; roham `+10` SP; Erőbónusz `0` (a ló lendülete már beépítve).
-- **Kopja, torna** → puhafa, lovagi tornákra (alacsony SP).
-
-### Egyedi szabályú fegyverek
-
-**Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
-- **Kriszkés** → `panceltalan_roncsolasa`: vérttelen célon `+3` SP; páncélszúrásra nem jó.
-- **Tőr, páncélszúró** → `pancelszuras_belharcban`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
-- **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
-- **Meneth** → `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
-- **Csatacsákány** → `beakadas_kockazat` (`szöveges`): páncéltörő; találat után ~`50%` beakad, harc közben nem húzható ki (KM).
-- **Ostorkard (Urumi)** → `onsebzes_kockazat` (`szöveges`): hajlékony penge; Mesterfegyver-fok nélkül önsebzés-kockázat (KM).
-- **Pugoss / Ramiera / Slan / Mara** → `kulonleges_felkeszites` (**KF**): iskola + Mesterfegyver fortély nélkül a **felkészítetlen** bázis-értékek érvényesek; felkészítve a Mesterfegyver e fegyverre adott bónusza **megduplázódik**. (A Slan/Mara emellett `Idea`-val is bír — inherens minőség, ami mindig benne van a bázisban.)
-
-Minden egyedi fegyver-mechanika strukturált extra (`extrak.yaml`); a `szöveges` mód a nem-numerikus, KM-döntéses hatásokat jelöli (nincs külön prózás lista).
-
-**Örökölt (paraméter-alapú) extrák** — nem per-fegyver hozzárendelt, hanem a paraméter/kategória örökíti (mint a fegyverhossz → `beszorithato`):
-- **fegyverhossz** kat. 7/9 → `beszorithato` (Beszorítható).
-- **hajlékony** (ostor/korbács) → `pajzs_megkerules` (a pajzs-VÉ megkerülése) + `fegyvertores_immunis`.
-- **szálfegyver nyélanyag = fanyelű** → `fanyel_fegyvertores_konnyebb` (Fegyvertörés-ellenpróba `-2`, könnyebb eltörni).
-
 ---
+## Nyitott kérdések / megoldott döntések
+
+### ✅ Megoldott döntések
+
+- **Meneth `erőbónusz_limit`** → **`99` (nincs plafon).** A régi táblában a Meneth `99/0`-t kapott, de a `/0` részt egyetlen szabály sem magyarázza (a Speciális mező csak az „SFÉ duplán számít ellene"-t említi). Az új, egy-aktoros modellben a `99` a mérvadó; ha a `/0` később valós mechanikának bizonyul, külön szabály + aktormód nyithatja újra.
+
+- **Súly SP delta könnyű fegyvereknél** → **könnyű = `-1` SP ÉS `-1` Sebesség.** A vita lezárva: a könnyű fegyver gyorsabb, de kevesebbet sebez (tiszta trade-off). Ez a Kés vágó-módját `+2`-ről `+1`-re, a Kő SP-jét `-1`-ről `-2`-re állítja (közelebb az éles anyaghoz is). Megakadályozza a "gyors ÉS ütős" apró fegyvert.
+
+- **Súly és Fegyverhossz átfedése** → **a súly önálló tengely, a fegyverhossz+alapanyag adta "természetes" súlytól legfeljebb `1` kategóriával térhet el** (narratív indok: üreges vagy tömör kialakítás). Így nem minden rövid fegyver kényszerül "könnyű"-be (egy tömör kis buzogány lehet átlagos/nehéz). A dupla-sebesség aggály megszűnik, mert a könnyű már `-1` SP-t fizet érte.
+
+- **Paraméter: Átütés → miből származzon?** → **három forrásból, NEM a puszta fegyverméretből:**
+  - (1) **Aktor** (pl. lándzsahegy-keskeny `+4`, buzogányfej-szöges `+2`, pengehegy-kard `+1`)
+  - (2) **nehéz/súlyos súly** választható `+Átütés` módja (`+1`/`+2` az SP helyett)
+  - (3) **alapanyag** (álomfém `+2`). Az Átütés tudatos konstrukciós döntés.
+
+- **Fegyverelőny (reach) meghatározása**
+  - régi neve: "Pengeelőny" - md/065_01_04_fegyver_harci_helyzetek.md
+  - Mikor van Fegyverelőny? Ha `MIN 2 db` fegyverméret kategória van közöttük (pl. `1 vs 3`)
+
+- **Beszorított** állapotban (kat. 7 és 9 tag): hátrányba kerül → ha az ellenfél bejut
+  - `TÉ: 0`
+  - `VÉ: 0`
+
+- **Több Ideás fegyverek tárolása** → **bázis-sablon + példány-szintű Idea mező.** A fegyver a bázisparamétereivel tárolódik (Idea nélkül); az Idea szint a karakter konkrét példányán van, a generátor abból számol. Nem kell 4 sor a Slan kardhoz → 1 sablon + a példány Idea-ja. A névvariáns (slan / slan-mesteri…) csak megjelenítési címke. Illeszkedik a webapp fegyver-property modelljéhez.
+
+- **Szúró TÉ bónusz**
+  - a régi `⭕+X TÉ`** → **NEM adunk flat TÉ bónuszt a szúró típusnak.**
+  - A szúró pontosságát a `pontos` paraméter (`+2` Pontra támadás, csak pengehegy) és az Aktor Átütés fejezi ki.
+  - A szúró módok már jó SP-t kapnak könnyű vért ellen (`+2/+3`, lásd sebzésjelleg×páncél mátrix)
+  - egy plusz flat TÉ átfedne a `pontos`-sal és felülerősítené a szúrást (a balansz teszt ezt igazolta).
+
+- **Alabárd ne legyen "ultimate fegyver"**
+  - igazolva, hogy nem az.
+  - A 3 mód (vágó-íves-nagy / lándzsahegy-szúró / buzogányfej-zúzó) látszólag mindent tud, DE a tempó-teszt szerint az **egyik legalacsonyabb throughput** (lassú: Sebesség `12–13`), és minden dedikált fegyver megveri a saját terepén. Fonák-csomag: lassú + nehéz (Erő-követelmény) + fanyelű (Fegyvertörés `+2` ellene) + akadály `1` + **mód-váltás tempó-költség** (egy összecsapásban gyakorlatilag 1 módot használsz). A sokoldalúság **stratégiai** (ellenfélhez mód-választás), nem **taktikai** (nem spammelhető). Értékei maradnak.
+
+- **buzogányfej-szöges sebzésjellege**
+  - **Zúzó** (a szöges kialakítás a páncélba nyomódik, mint a tollas buzogány)
+  - `SP: +1`
+  - `Átütés: 2`
+  - `VÉ: -3`
+
+- **Forgatás a "fegyvermód set" alatt?**
+  - **igen**, a Forgatás a fegyvermód set része
+  - megszorító elem: adott Aktor csak adott forgatással
+
+### ✅ Scope-döntések (lezárva)
+
+- **Rúnázás, mágikus felszerelések** → **külön kezelve**, nem része ennek a generátornak
+  (lásd [STUDY: Varázstárgyak](STUDY.varazstargyak)). A generátor scope-ja: **nem-mágikus közelharci fegyverek**.
+- **Távfegyverek (hajító / lő)** → **kizárva** ebből a generátorból (külön távharc alrendszer).
+- **Pajzsok** → külön alrendszer (nem ez a generátor).
+- **Sebesség-módosító Aktorok** → **nem bővítjük**: a Sebesség lépcsős, nem finomhangoló eszköz
+  (lásd Balansz teszt → szintfüggő támadásszám). Marad a jelenlegi (íves + hosszúkardhossz lándzsahegy `+1`).
+
+### ⭕ Még nyitott
+
+- **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
+- **Speciális fegyverek** (Garott, Méregfog, Béltépő, Csatacsákány-beakadás, Kopja, Urumi,
+  hárítófegyverek, Puszta kéz) → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel? Döntendő.
+- **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** → az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás; integráció).
+- **További fonákok** → finomhangolás játékteszt után.
