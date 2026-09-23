@@ -35,7 +35,24 @@ A generátor determinisztikus, és **minden érték adatból (YAML) származik**
 **Szkriptek** (`szilank.code/code/balance/`):
 - `fegyvergenerator_balansz.py` — a modell + balansz self-test (regresszió, sebzés-mátrix, tempó); induláskor validál.
 - `fegyvergenerator_fegyverlista.py` — a mainstream fegyverlistát emittálja md-be (a wiki [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) oldal ebből **generált**).
+- `fegyvergenerator_json.py` — a mainstream fegyverlistát JSON-ba emittálja (`data/fegyvergenerator/fegyverek.generated.json`); **a jövőbeli webapp adatforrás első lépése** (lásd lent, "JSON export" alszekció).
 - `fegyverek_validator.py` — a `fegyverek.yaml`-t a sémához méri (kötelező/ismeretlen mezők, típusok, enumok, katalógus-hivatkozások), bekötve a balansz.py-ba.
+- `extrak_validator.py` — a `extrak.yaml`-t az `extrak.schema.yaml` egységes effekt-modell vokabulárjához méri, bekötve a balansz.py-ba.
+
+### JSON export (`fegyvergenerator_json.py`)
+
+```
+Futtatás:  python3 code/balance/fegyvergenerator_json.py > data/fegyvergenerator/fegyverek.generated.json
+```
+
+- **Scope**: a mainstream fegyverek (`fegyverek.yaml` → a `kategória` mezővel bíró rekordok) — ugyanaz a szűrés, mint a `fegyvergenerator_fegyverlista.py`-ban.
+- **Struktúra**: **egy JSON-elem = egy fegyver**, benne egy `módok: []` tömb (fegyvermódonként — Aktoronként egy elem). NEM lapított/kompatibilis a régi `data/tables/fegyverek.json` formátumával (nincs `MK_pár`/`Alapnév` név-konkatenálás) — a régi rendszert a cserénél több szabály is felváltja majd, a cél a generátor natural (nested) modellje, nem a visszafelé kompatibilitás.
+- **Mezők** (fegyver szintjén): `név`, `kategória`, `megjegyzés`, `fegyverhossz`, `akadály`, `övön_hordható`, `extrák` (`[{id, név}]` — saját + öröklött, ugyanaz a leszármaztatás mint a markdown "Extrák" oszlopa), `módok`.
+- **Mezők** (mód szintjén): `aktor`, `jelleg` (sebzésjelleg), `sebzéstípus` (elsődleges/másodlagos), `TÉ`, `VÉ`, `SP`, `Átütés`, `Sebesség`, `Forgatás` (a másfélkezes fegyvereknél két mód-készlet: `"másfélkezes"` és `"másfélkezes · 1 kéz"`), `Erőlimit`, `FP` (bool — puha ütőfelület, ÉP helyett FP-sebzés).
+- **Erő=0 bázisérték** (mint a markdown fegyverlista) — a játékban az Erőbónusz hozzáadódik az SP-hez.
+- **Validálva**: a szkript a JSON-írás előtt lefuttatja `extrak_validator` + `fegyverek_validator`-t (a print-jeik stderr-re mennek, hogy a stdout tiszta JSON maradjon).
+- **Ellenőrzés**: cherry-pick összevetés a generált markdown fegyverlistával (Kő, Alabárd, Kard·Slan, Ostorkard·Urumi, Puszta kéz, Mara-sequor, Szigony·egykezes) — minden TÉ/VÉ/SP/Átütés/Sebesség/Forgatás/Erőlimit/extra érték pontosan egyezik; a markdown "Extrák" cellája helyesen szétválik a JSON `extrák` tömbjére (csak `extrak.yaml`-id-k) és a `övön_hordható`/`akadály` top-level mezőkre (nem `extrak.yaml`-hatások, logisztikai adat).
+- **FIGYELEM**: jelenleg **nem** része a `generate_tables.py` build pipeline-nak, és a webapp **nem olvassa** ezt a fájlt — ez a fegyver-JSON forma véglegesítésének első lépése. A pipeline-bekötés és a webapp `fegyver-calc.ts`/`types.ts`/`ketkezes.ts` átírása a nested (egy fegyver → több mód) modellre külön, későbbi lépés.
 
 ---
 ---
