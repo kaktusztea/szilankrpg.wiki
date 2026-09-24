@@ -273,12 +273,6 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 | lándzsahegy-rövidkardhossz | `+5` | `0` | `0` | `0` | `0` | Naginata-szerű. Jelentős szúró/vágó felület a szálon. |
 | lándzsahegy-hosszúkardhossz | `+6` | `0` | `0` | `0` | `+1` (lassabb) | Alabárd-penge méretű. Hatalmas roncsolás, de a nagy fej lassít. |
 
-### 💥 Egyéb Aktor
-
-| Aktor | SP delta | Átütés | TÉ delta | VÉ delta | Sebesség delta | Indoklás |
-|---|---|---|---|---|---|---|
-| kampós-vég | `+0` | `0` | `0` | `0` | `0` | Nem sebző, hanem manőver-Aktor. Lábkirántás manőverre: `+2` (fegyverhossz `9+`). |
-
 ### Összefoglaló tábla (mérvadó)
 
 | Aktor | Sebzésjelleg | SP delta | Átütés | TÉ delta | VÉ delta | Sebesség delta | Megjegyzés |
@@ -305,8 +299,6 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 | lándzsahegy-tőrhossz | Szúró | `+4` | `0` | `0` | `0` | `0` | Tőrméretű lándzsahegy |
 | lándzsahegy-rövidkardhossz | Szúró | `+5` | `0` | `0` | `0` | `0` | Naginata-szerű |
 | lándzsahegy-hosszúkardhossz | Szúró | `+6` | `0` | `0` | `0` | `+1` | Alabárd-penge (lassabb) |
-| | | | | | | | |
-| kampós-vég | – | `+0` | `0` | `0` | `0` | `0` | Manőver Aktor |
 
 <br />
 
@@ -405,11 +397,6 @@ aktorok 🔁   (⚠️ mérvadó értékek: lásd "Aktorok → SP értékek" sze
     • SP: +6
     • átütés: 0
     • +1 sebesség (lassabb a nagy fej miatt)
-  ━━━━━━━━
-  • kampós-vég
-    • sebzésjelleg: nincs
-    • SP: +0
-    • Lábkirántás Manőverre: +2    🔗fegyverhossz: 9+
 
 
 fejdarab   (a fegyver saját, explicit paramétere — minden aktoros fegyvernél ≥1)
@@ -570,9 +557,6 @@ puha   (per-aktor flag: konstansok.yaml aktor puha:true, NEM az egész fegyver a
   pontos ────────→ aktorok           (csak "pengehegy" lehet)
          ────────→ forgatás          (csak "egykezes" lehet)
                Megvalósítva: extrak.yaml → extrak[pontos].feltétel (aktor: pengehegy, forgatás: egykezes). A feltétel runtime kiértékelendő (nincs build-idejű validátor-kikényszerítés); jelenleg csak a Tőrkard rekord használja (extrak: [pontos]).
-
-  kampós-vég ────→ fegyverhossz      (🔗 fegyverhossz: 9+)
-               Dead reference: jelenleg nincs fegyver, ami a kampós-vég aktort használja (fenntartva jövőbeli fegyverhez).
 ```
 
 <br />
@@ -1043,6 +1027,11 @@ Strukturált extrák (extrak.yaml, a generátor id-vel hivatkozza):
   Slan/Mara                                         felkészítetlen bázis-érték érvényes;
                                                      felkészítve a Mesterfegyver-bónusz
                                                      megduplázódik (Slan/Mara: + Idea)
+
+  (jelenleg nincs   kampos_veg_labkirantas         Lábkirántás manőver Ellenpróbájára +2
+   fegyver, ami                                     (a kampós vég korábban aktor volt,
+   hivatkozná)                                       de szituáció-függő, manőverre ható
+                                                      hatás → helyesen extra, nem aktor)
 
   A `szöveges` mód a nem-numerikus, KM-döntéses hatásokat jelöli.
 
