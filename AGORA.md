@@ -96,6 +96,7 @@ Dobásmódosító: -3
 Szitu: Rontott Mászás képzettségpróba a szikla felénél (végzetes lenne). Ciki a helyzet, jön a Mentődobás.
 - Dobásmódosító: `-3` (az első próba rontása miatt)
 - Vállalás: a játékos bevállalja egészen a lehetséges Vállalás-maximumig: `+3`
+  - Ez "kinullázza" a `-3` alap büntetést
   - ekkor `1,2,3` értékek okoznának végzetes hibát a Vállalás-dobáson
 - Erő: `+2`  → a játékos beveti mind a `2` pontot
   - **Erő** értéke ez után: `+0`-ra csökken - pihenésig.
@@ -105,7 +106,7 @@ Szitu: Rontott Mászás képzettségpróba a szikla felénél (végzetes lenne).
 - Vállalás dobás jön (`k6`)
   - független a képzettség dobás eredményétől
   - `1`: végzetes hiba
-  - `2,3`: a bevetett `2` Erő pont mérséklése miatt ezeknél nincs végzetes hiba (amúgy igen)
+  - `2,3`: a bevetett `2` Erő pont mérséklése miatt ezeknél nincs végzetes hiba (amúgy lenne)
 
 ### Kérdés
 
