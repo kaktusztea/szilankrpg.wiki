@@ -19,25 +19,25 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 
 ## Adatréteg, generátor és validáció
 
-A generátor determinisztikus, és **minden érték adatból (YAML) származik** — a szkriptekben nincs beégetett adat.
+A generátor determinisztikus, és **minden érték adatból (YAML) származik** → a szkriptekben nincs beégetett adat.
 
 **Adatfájlok** (`szilank.code/data/fegyvergenerator/`):
-- `konstansok.yaml` — fegyverhossz, aktorok, súly, idea, alapanyag, fejdarab, sebzésjelleg-TÉ/VÉ, páncélok, balansz-konstansok.
-- `sebzesjelleg_pancel_matrix.yaml` — a sebzésjelleg×páncél mátrix (a szituációs balansz motorja).
-- `extrak.yaml` — feltételes extrák katalógusa (lásd lent).
-- `fegyverek.yaml` — a fegyverek WORK paraméterei (egy fegyver = egy rekord); sémája: `fegyverek.schema.yaml`.
+- `konstansok.yaml` → fegyverhossz, aktorok, súly, idea, alapanyag, fejdarab, sebzésjelleg-TÉ/VÉ, páncélok, balansz-konstansok.
+- `sebzesjelleg_pancel_matrix.yaml` → a sebzésjelleg×páncél mátrix (a szituációs balansz motorja).
+- `extrak.yaml` → feltételes extrák katalógusa (lásd lent).
+- `fegyverek.yaml` → a fegyverek WORK paraméterei (egy fegyver = egy rekord); sémája: `fegyverek.schema.yaml`.
 
-**Extrák** (`extrak.yaml`) — feltételes `{feltétel → hatás}` bejegyzések, **id-vel hivatkozva**:
-- Hivatkozás két helyről: a fegyveren (`extrak: [id]`, egyedi) ÉS a fegyverhossz-kategórián (`konstansok.yaml`, öröklődik minden ilyen hosszú fegyverre — így pl. a Beszorított nincs per-fegyver duplikálva).
-- `csoport`: `felkészítés` (kiképzett, opt-in — pl. **KF**) vagy `harci_helyzet` (szituációs — pl. **Beszorított**, Páncéltalan szúrás).
+**Extrák** (`extrak.yaml`) → feltételes `{feltétel → hatás}` bejegyzések, **id-vel hivatkozva**:
+- Hivatkozás két helyről: a fegyveren (`extrak: [id]`, egyedi) ÉS a fegyverhossz-kategórián (`konstansok.yaml`, öröklődik minden ilyen hosszú fegyverre → így pl. a Beszorított nincs per-fegyver duplikálva).
+- `csoport`: `felkészítés` (kiképzett, opt-in → pl. **KF**) vagy `harci_helyzet` (szituációs → pl. **Beszorított**, Páncéltalan szúrás).
 - A tábla-értékek a **felkészítetlen/alap** állapotot mutatják; az extrák szituációsan jönnek rá (a futásidejű kiértékelés a reactive engine feladata).
 
 **Szkriptek** (`szilank.code/code/balance/`):
-- `fegyvergenerator_balansz.py` — a modell + balansz self-test (regresszió, sebzés-mátrix, tempó); induláskor validál.
-- `fegyvergenerator_fegyverlista.py` — a mainstream fegyverlistát emittálja md-be (a wiki [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) oldal ebből **generált**).
-- `fegyvergenerator_json.py` — a mainstream fegyverlistát JSON-ba emittálja (`data/fegyvergenerator/fegyverek.generated.json`); **a jövőbeli webapp adatforrás első lépése** (lásd lent, "JSON export" alszekció).
-- `fegyverek_validator.py` — a `fegyverek.yaml`-t a sémához méri (kötelező/ismeretlen mezők, típusok, enumok, katalógus-hivatkozások), bekötve a balansz.py-ba.
-- `extrak_validator.py` — a `extrak.yaml`-t az `extrak.schema.yaml` egységes effekt-modell vokabulárjához méri, bekötve a balansz.py-ba.
+- `fegyvergenerator_balansz.py` → a modell + balansz self-test (regresszió, sebzés-mátrix, tempó); induláskor validál.
+- `fegyvergenerator_fegyverlista.py` → a mainstream fegyverlistát emittálja md-be (a wiki [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) oldal ebből **generált**).
+- `fegyvergenerator_json.py` → a mainstream fegyverlistát JSON-ba emittálja (`data/fegyvergenerator/fegyverek.generated.json`); **a jövőbeli webapp adatforrás első lépése** (lásd lent, "JSON export" alszekció).
+- `fegyverek_validator.py` → a `fegyverek.yaml`-t a sémához méri (kötelező/ismeretlen mezők, típusok, enumok, katalógus-hivatkozások), bekötve a balansz.py-ba.
+- `extrak_validator.py` → a `extrak.yaml`-t az `extrak.schema.yaml` egységes effekt-modell vokabulárjához méri, bekötve a balansz.py-ba.
 
 ### JSON export (`fegyvergenerator_json.py`)
 
@@ -45,58 +45,58 @@ A generátor determinisztikus, és **minden érték adatból (YAML) származik**
 Futtatás:  python3 code/balance/fegyvergenerator_json.py > data/fegyvergenerator/fegyverek.generated.json
 ```
 
-- **Scope**: a mainstream fegyverek (`fegyverek.yaml` → a `kategória` mezővel bíró rekordok) — ugyanaz a szűrés, mint a `fegyvergenerator_fegyverlista.py`-ban.
-- **Struktúra**: **egy JSON-elem = egy fegyver**, benne egy `módok: []` tömb (fegyvermódonként — Aktoronként egy elem). NEM lapított/kompatibilis a régi `data/tables/fegyverek.json` formátumával (nincs `MK_pár`/`Alapnév` név-konkatenálás) — a régi rendszert a cserénél több szabály is felváltja majd, a cél a generátor natural (nested) modellje, nem a visszafelé kompatibilitás.
-- **Mezők** (fegyver szintjén): `név`, `kategória`, `megjegyzés`, `fegyverhossz`, `akadály`, `övön_hordható`, `ár` (jelenleg **placeholder** `null` — kalkulált érték lesz később, lásd az "Ár" szekció szorzó-koncepcióját), `extrák` (`[{id, név}]` — saját + öröklött, ugyanaz a leszármaztatás mint a markdown "Extrák" oszlopa), `módok`.
-- **Mezők** (mód szintjén): `aktor`, `jelleg` (sebzésjelleg), `sebzéstípus` (elsődleges/másodlagos), `TÉ`, `VÉ`, `SP`, `Átütés`, `Sebesség`, `Forgatás` (a másfélkezes fegyvereknél két mód-készlet: `"másfélkezes"` és `"másfélkezes · 1 kéz"`), `Erőlimit`, `FP` (bool — puha ütőfelület, ÉP helyett FP-sebzés).
-- **Erő=0 bázisérték** (mint a markdown fegyverlista) — a játékban az Erőbónusz hozzáadódik az SP-hez.
+- **Scope**: a mainstream fegyverek (`fegyverek.yaml` → a `kategória` mezővel bíró rekordok) → ugyanaz a szűrés, mint a `fegyvergenerator_fegyverlista.py`-ban.
+- **Struktúra**: **egy JSON-elem = egy fegyver**, benne egy `módok: []` tömb (fegyvermódonként → Aktoronként egy elem). NEM lapított/kompatibilis a régi `data/tables/fegyverek.json` formátumával (nincs `MK_pár`/`Alapnév` név-konkatenálás) → a régi rendszert a cserénél több szabály is felváltja majd, a cél a generátor natural (nested) modellje, nem a visszafelé kompatibilitás.
+- **Mezők** (fegyver szintjén): `név`, `kategória`, `megjegyzés`, `fegyverhossz`, `akadály`, `övön_hordható`, `ár` (jelenleg **placeholder** `null` → kalkulált érték lesz később, lásd az "Ár" szekció szorzó-koncepcióját), `extrák` (`[{id, név}]` → saját + öröklött, ugyanaz a leszármaztatás mint a markdown "Extrák" oszlopa), `módok`.
+- **Mezők** (mód szintjén): `aktor`, `jelleg` (sebzésjelleg), `sebzéstípus` (elsődleges/másodlagos), `TÉ`, `VÉ`, `SP`, `Átütés`, `Sebesség`, `Forgatás` (a másfélkezes fegyvereknél két mód-készlet: `"másfélkezes"` és `"másfélkezes · 1 kéz"`), `Erőlimit`, `FP` (bool → puha ütőfelület, ÉP helyett FP-sebzés).
+- **Erő=0 bázisérték** (mint a markdown fegyverlista) → a játékban az Erőbónusz hozzáadódik az SP-hez.
 - **Validálva**: a szkript a JSON-írás előtt lefuttatja `extrak_validator` + `fegyverek_validator`-t (a print-jeik stderr-re mennek, hogy a stdout tiszta JSON maradjon).
-- **Ellenőrzés**: cherry-pick összevetés a generált markdown fegyverlistával (Kő, Alabárd, Kard·Slan, Ostorkard, Puszta kéz, Mara-sequor, Szigony·egykezes) — minden TÉ/VÉ/SP/Átütés/Sebesség/Forgatás/Erőlimit/extra érték pontosan egyezik; a markdown "Extrák" cellája helyesen szétválik a JSON `extrák` tömbjére (csak `extrak.yaml`-id-k) és a `övön_hordható`/`akadály` top-level mezőkre (nem `extrak.yaml`-hatások, logisztikai adat).
-- **FIGYELEM**: jelenleg **nem** része a `generate_tables.py` build pipeline-nak, és a webapp **nem olvassa** ezt a fájlt — ez a fegyver-JSON forma véglegesítésének első lépése. A pipeline-bekötés és a webapp `fegyver-calc.ts`/`types.ts`/`ketkezes.ts` átírása a nested (egy fegyver → több mód) modellre külön, későbbi lépés.
+- **Ellenőrzés**: cherry-pick összevetés a generált markdown fegyverlistával (Kő, Alabárd, Kard·Slan, Ostorkard, Puszta kéz, Mara-sequor, Szigony·egykezes) → minden TÉ/VÉ/SP/Átütés/Sebesség/Forgatás/Erőlimit/extra érték pontosan egyezik; a markdown "Extrák" cellája helyesen szétválik a JSON `extrák` tömbjére (csak `extrak.yaml`-id-k) és a `övön_hordható`/`akadály` top-level mezőkre (nem `extrak.yaml`-hatások, logisztikai adat).
+- **FIGYELEM**: jelenleg **nem** része a `generate_tables.py` build pipeline-nak, és a webapp **nem olvassa** ezt a fájlt → ez a fegyver-JSON forma véglegesítésének első lépése. A pipeline-bekötés és a webapp `fegyver-calc.ts`/`types.ts`/`ketkezes.ts` átírása a nested (egy fegyver → több mód) modellre külön, későbbi lépés.
 
 ### Fixed (kézzel írt) JSON réteg (`fegyverek_fixed.json`)
 
 - **Cél**: azok a fegyverek, amik **nem illenek a generátor WORK-paraméter modelljébe** (pl. a
   `hossz`-hoz kötött forgatás-derivációba, vagy kör-függő/nem-statikus SP-be), de mégis szeretnénk
-  őket **ugyanabban a végső JSON formában** kezelni, mint a generált fegyvereket — mert a webapp
+  őket **ugyanabban a végső JSON formában** kezelni, mint a generált fegyvereket → mert a webapp
   egyszer majd egységesen fogja összefésülni a két forrást.
 - **"Generálás"**: ezt a fájlt **mi írjuk kézzel**, a `fegyvergenerator_json.py` kimeneti struktúráját
-  másolva (fegyver mezők + `módok: []` tömb) — nincs Python szkript, ami előállítja, de a formátum
+  másolva (fegyver mezők + `módok: []` tömb) → nincs Python szkript, ami előállítja, de a formátum
   szigorúan ugyanaz, mint a `fegyverek.generated.json`-é.
-- **`aktor: "kivétel"`** — dedikált jelzőérték (NEM valós `konstansok.yaml` aktor-kulcs), ami
+- **`aktor: "kivétel"`** → dedikált jelzőérték (NEM valós `konstansok.yaml` aktor-kulcs), ami
   explicit kommunikálja, hogy ennek a módnak nincs valódi aktor-tábla mögötte, a TÉ/VÉ/SP/stb.
   értékek kézzel lettek megállapítva.
-- **`fegyverhossz: -1`** — a régi `068_02` tábla "-1 = speciális" jelölése, nem valódi WORK-hossz
+- **`fegyverhossz: -1`** → a régi `068_02` tábla "-1 = speciális" jelölése, nem valódi WORK-hossz
   (a `fegyverek_fixed.json`-ban szabadon írható, nem kell a generátor `FEGYVERHOSSZ` enumjához
   igazodnia).
 - **`SP`/`Sebesség`**: ahol a valós érték kör-függő vagy N/A, a mező kap egy legjobb egyszeri
   közelítést (pl. Garott `SP:8` = az 1. kör értéke) VAGY `null`-t, és a pontos szabály a
   `megjegyzés` mezőbe kerül.
-- **Első bejegyzés**: **Garott** (fojtóhurok) — `TÉ:0, VÉ:0, SP:8 (1. kör, lásd megjegyzés a
+- **Első bejegyzés**: **Garott** (fojtóhurok) → `TÉ:0, VÉ:0, SP:8 (1. kör, lásd megjegyzés a
   +4/kör folytatásról), Forgatás:kétkezes, Erőlimit:5, aktor:"kivétel"`. A `megjegyzés` mezőben a
   teljes narratív szabály: Orvtámadás → Belharci helyzet trigger, Leforgatás/Irányítás manőverrel
   terelhető, Belharcból kibontakozás (Nehézség:9) a szabadulás, a használó is Helyhez kötve.
-- **Második bejegyzés**: **Hárító: Csatakesztyű** (`kardvívó`) — `TÉ:0, VÉ:2, SP:0,
+- **Második bejegyzés**: **Hárító: Csatakesztyű** (`kardvívó`) → `TÉ:0, VÉ:2, SP:0,
   Forgatás:egykezes, Erőlimit:99, aktor:"kivétel"`. Az első **tisztán hárító** (nincs támadó mód)
-  fegyver a rétegben — a `módok:` egyetlen eleme csak a passzív VÉ-bónuszt jelzi, a `megjegyzés`
+  fegyver a rétegben → a `módok:` egyetlen eleme csak a passzív VÉ-bónuszt jelzi, a `megjegyzés`
   rögzíti, hogy nem támadható vele, csak a gyengébb kézben forgatható a Hárítófegyver használat
   fortéllyal, és két hárítófegyver együtt sem összeadódó bónuszt.
 - **Harmadik–ötödik bejegyzés**: **Hárító: Alkarvédő** / **Hárító: Tonfa** (`közelharci`) és
-  **Hárító: Köpeny** (`kardvívó`) — a többi hárítófegyvertől eltérően **negatív SP**-vel
-  (Alkarvédő `VÉ:2, SP:-10`, Tonfa `VÉ:2, SP:-3`, Köpeny `VÉ:3, SP:-20`) — ez a régi `068_02`/
+  **Hárító: Köpeny** (`kardvívó`) → a többi hárítófegyvertől eltérően **negatív SP**-vel
+  (Alkarvédő `VÉ:2, SP:-10`, Tonfa `VÉ:2, SP:-3`, Köpeny `VÉ:3, SP:-20`) → ez a régi `068_02`/
   `068_03` tábla szerint NEM a hárítás értéke, hanem a nem-rendeltetésszerű (támadásra próbált)
   használat büntetése, a `megjegyzés` mezőben jelezve. Az Alkarvédő/Tonfa "csak ≤1 pengés fegyver
   ellen", a Köpeny "csak ≤1 penge hosszú fegyver ellen" feltétele is csak megjegyzés (nincs
   kiértékelve).
-- **Hatodik–hetedik bejegyzés**: **Kopja, harci** / **Kopja, torna** (`lándzsavívó`) — `TÉ:13,
+- **Hatodik–hetedik bejegyzés**: **Kopja, harci** / **Kopja, torna** (`lándzsavívó`) → `TÉ:13,
   VÉ:13` (a `hossz:12` + `lándzsahegy-rövid-keskeny` aktor generátor-kombináció ezt pontosan
   reprodukálná, de az `SP`/`Átütés` nem esik ki egyezően, ezért fixed), `Erőlimit:0` ("a ló
-  lendülete már beszámításra került a Sebzésbe, a személyes Erőbónusz nem számít" — a régi
+  lendülete már beszámításra került a Sebzésbe, a személyes Erőbónusz nem számít" → a régi
   `068_04` indoklása). Harci kopja `SP:10, Átütés:5`, torna kopja `SP:-3, Átütés:0` (puhafa). A
-  **Lovas roham taktika `+10 SP` bónusza** mindkettőnél csak a `megjegyzés`-ben él — az egy külön
+  **Lovas roham taktika `+10 SP` bónusza** mindkettőnél csak a `megjegyzés`-ben él → az egy külön
   rendszerből (taktikák) jövő, szituációs bónusz, amit a generátor/fixed réteg egyaránt nem tud
   reprezentálni.
-- **Hatókör**: később más, hasonlóan generátor-modellbe nem illő fegyver is bekerülhet ide —
+- **Hatókör**: később más, hasonlóan generátor-modellbe nem illő fegyver is bekerülhet ide →
   eseti mérlegeléssel, nem automatikusan.
 
 ---
@@ -120,7 +120,7 @@ Sebzési "felületek" listája, amellyel egy fegyver rendelkezik és ami **NEM a
 VISZONT van, hogy több Aktor eléréséhez növelni szükséges a `fejdarab` paraméter értékét.
 
 Tehát van, hogy **1 fejdarabon több Aktor is van**. Pl. az Alabárdnál egy "fejdarabon" van a szúró
-(lándzsahegy) és a vágóél — ez `fejdarab:1`-nek számít, NEM `fejdarab:2`-nek, mert a fejdarab a
+(lándzsahegy) és a vágóél → ez `fejdarab:1`-nek számít, NEM `fejdarab:2`-nek, mert a fejdarab a
 **fizikailag külön darabok** számát méri, nem az Aktorok (funkciók) számát.
 
 ```
@@ -129,13 +129,13 @@ Példa: Hosszúkard
  • 2 db Aktor van rajta:
    • pengehegy
    • vágóél-egyenes-átlagos
- • fejdarab NEM nő — a pengehegy+vágóél EGY fizikai penge két funkciója.
+ • fejdarab NEM nő → a pengehegy+vágóél EGY fizikai penge két funkciója.
 
 Példa: Alabárd
  • A fej 2 db fizikai darabból áll, 3 funkcióval:
-   • 1. darab (pengevas): vágóél + lándzsahegy (szúró) — EGY fizikai darabon KÉT funkció
+   • 1. darab (pengevas): vágóél + lándzsahegy (szúró) → EGY fizikai darabon KÉT funkció
    • 2. darab: buzogányfej (zúzógömb, a fejvas hátán)
- • fejdarab: 2 — a fizikai darabszámot tükrözi (nem a 3 funkciót/Aktort).
+ • fejdarab: 2 → a fizikai darabszámot tükrözi (nem a 3 funkciót/Aktort).
  • DE a `pengés:1` (van éle) automatikusan +1-et ad a fejdarab-indexhez
    (`konstansok.yaml → pengés[1].fejdarab: 1`) → végleges `fejdarab_idx = 2+1 = 3`.
    Ez MINDEN pengés fegyvernél így megy (nem Alabárd-specifikus), csak itt esik egybe
@@ -144,7 +144,7 @@ Példa: Alabárd
 
 ### Elsődleges vs. másodlagos aktor
 
-Egy fegyver Aktor-listája **rangsorolt** — ez képződik le az éles **Sebzéstípus** mechanikára
+Egy fegyver Aktor-listája **rangsorolt** → ez képződik le az éles **Sebzéstípus** mechanikára
 (`064_02_05_fegyver_sebzes_jellege_tipusa`):
 
 - **Elsődleges aktor** = a lista **első** eleme → a fegyver alap sebzésmódja. Ha a karakter nem
@@ -186,10 +186,10 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 3. Manőver bónuszok (lista)
 
 4. Akadály (utazásnál; NINCS harcérték-hatás, csak leíró/logisztikai; fegyver bemenő paraméter,
-   enum: 0/1/2, default: 0 — opcionális, csak akkor írjuk ki, ha akadályoz)
+   enum: 0/1/2, default: 0 → opcionális, csak akkor írjuk ki, ha akadályoz)
    0: nem akadályoz (alap eset, a legtöbb fegyver)
    1: lándzsa-kétfejű jellegű (pl. Alabárd, Lándzsák, Naginata, Szigony kétkezes)
-   2: ostromfegyver-jellegű (pl. Pika-k) / teljes vért / nagy pajzs — csak szekéren szállítható
+   2: ostromfegyver-jellegű (pl. Pika-k) / teljes vért / nagy pajzs → csak szekéren szállítható
    Megvalósítva: fegyverek.schema.yaml → akadály (EGYEDI per-fegyver érték, nem levezetett)
 ```
 
@@ -203,7 +203,7 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 - Így Szúró sebzésnél **NEM** számít a "Súly" paraméter SP deltája‼️
 - Például egy kisebb, "egykezes", **DE NEHÉZ** csatabárdnak lehet nagy sebzése.
 - Megvalósítva: `konstansok.yaml → sebzésjelleg_alapérték` (jelleg → TÉ/VÉ + `súly_számít`).
-  Jelenleg minden jelleg TÉ/VÉ:`0` — a vágó-egyenes TÉ/VÉ bónusz NEM itt, hanem méret-függően
+  Jelenleg minden jelleg TÉ/VÉ:`0` → a vágó-egyenes TÉ/VÉ bónusz NEM itt, hanem méret-függően
   az `aktor:` paraméterben él (lásd lent, Aktor tervezési elvek 3. pont).
 
 ### Sebzésjelleg × páncél mátrix (a szituációs balansz LELKE)
@@ -362,7 +362,7 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 
 ---
 ---
-## Fegyverparaméterek (a generátor bemenetei — mérvadó: `fegyverek.schema.yaml`)
+## Fegyverparaméterek (a generátor bemenetei → mérvadó: `fegyverek.schema.yaml`)
 
 ```
 fegyverhossz kategória
@@ -470,7 +470,7 @@ fejdarab
 
   INVARIÁNS: fejdarab (a fegyver bemenő paramétere) = 0 CSAK botvég/ököl aktornál
   (nincs "rátett fej"). Minden más aktornál (buzogányfej-*, lándzsahegy-*, vágóél-*,
-  pengehegy-*, …) a végleges index (fejdarab + pengés) legyen ≥1 — a "rátett fej"
+  pengehegy-*, …) a végleges index (fejdarab + pengés) legyen ≥1 → a "rátett fej"
   magának a fejdarab-hatásnak a forrása, függetlenül attól, hogy a fegyver egyébként "pengés"-e.
 
 pengés   (kard jellegű)
@@ -495,11 +495,11 @@ súly   (önálló tengely; a fegyverhossz+alapanyag adta "természetes" súlyt�
   átlagos  → példa: rövid kard – hosszú kard, rapír, szablya
    • +0 SP, +0 Sebesség
   nehéz    → példa: másfél/kétkezes kard, csatabárd 1K, alabárd, buzogány 1K
-   • +1 SP VAGY +1 Átütés  (alkotáskor választott — lásd súly_delta_cél lent)
+   • +1 SP VAGY +1 Átütés  (alkotáskor választott → lásd súly_delta_cél lent)
    • +1 Sebesség  (lassabb)
    • Erő-követelmény: 2
   súlyos   → példa: kétkezes buzogány, csatabárd 2K, nagy csatafegyverek
-   • +2 SP VAGY +2 Átütés  (alkotáskor választott — lásd súly_delta_cél lent)
+   • +2 SP VAGY +2 Átütés  (alkotáskor választott → lásd súly_delta_cél lent)
    • +2 Sebesség  (lassabb)
    • Erő-követelmény: +3
 
@@ -511,9 +511,9 @@ súly   (önálló tengely; a fegyverhossz+alapanyag adta "természetes" súlyt�
      az "Erőbónusz duplikátum" aggály így megszűnik (a gate maga a balansz).
 
 súly_delta_cél   (önálló bemenő paraméter, FÜGGETLEN a súlytól; enum: sp/átütés; default: sp)
-   Csak akkor releváns, ha a súly (nehéz/súlyos) egyáltalán ad deltát — de a mező maga
+   Csak akkor releváns, ha a súly (nehéz/súlyos) egyáltalán ad deltát → de a mező maga
    nem a súly al-mezője, top-level fegyverparaméter. Melyik harcérték-mezőbe menjen a delta:
-   SP-be (alap eset) VAGY Átütésbe (pl. Csatabárd — a nyers sebzés helyett a páncélt töri jobban).
+   SP-be (alap eset) VAGY Átütésbe (pl. Csatabárd → a nyers sebzés helyett a páncélt töri jobban).
    A konkrét delta-érték magából a súly táblából jön (fent), ez a mező csak a CÉL-mezőt választja.
    Megvalósítva: konstansok.yaml → súly_delta_cél (metaadat/leírás, a séma enum-ja a forrás).
 
@@ -562,7 +562,7 @@ hajlékony   (ostor/korbács jellegű → a TELJES fegyver hajlik; vö. láncos 
     • +1 Sebesség   (nehéz kontrollálni)    ← BÁZIS
     • megkerüli a pajzsot   → **extra** (örökölt): `pajzs_megkerules` (a pajzs-VÉ NEM számít ellene)
     • Fegyvertörés-immunis  → **extra** (örökölt): `fegyvertores_immunis` (nem merev)
-    • alacsony SP-plafon (nincs nagy erőkar) — jelenleg leíró, nem modellezett
+    • alacsony SP-plafon (nincs nagy erőkar) → jelenleg leíró, nem modellezett
 
 szálfegyver nyélanyag   (a súly/SP hatás a modellben; lásd konstansok.yaml → szálfegyver_nyélanyag)
   • sima (alap)
@@ -573,7 +573,7 @@ szálfegyver nyélanyag   (a súly/SP hatás a modellben; lásd konstansok.yaml 
     • súly:+2 kategória
     • +1 Felszerelés pontot foglal (nehéz cipelni)
 
-erőbónusz_limit   (az SP-re alkalmazható Erőbónusz felső plafonja; EGYEDI per-fegyver érték — nem levezetett)
+erőbónusz_limit   (az SP-re alkalmazható Erőbónusz felső plafonja; EGYEDI per-fegyver érték → nem levezetett)
   • 99 = nincs plafon (default; a legtöbb fegyver)
   • 0–5 = a fegyver plafonozza (pl. tőrök, könnyű/finesse pengék, egykezes buzogány/csatabárd)
   • az Erő=0 bázist NEM érinti → 1:1 áthalad a generált rekordba; a fegyverlistában külön "Erőlimit" oszlop
@@ -581,7 +581,7 @@ erőbónusz_limit   (az SP-re alkalmazható Erőbónusz felső plafonja; EGYEDI 
 
 ### Nem önálló generátor-paraméter (levezetett / extra / logisztika)
 
-A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csak a harcértékeket számolja) — máshol kezeljük őket:
+A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csak a harcértékeket számolja) → máshol kezeljük őket:
 
 - **forgatás**
   - származtatott `fegyverhossz`-ból (`egykezes`/`másfélkezes`/`kétkezes`).
@@ -589,27 +589,27 @@ A fenti listából az alábbiak **nem** a generátor bemenetei (a generátor csa
     - KONTROLL-levonás (TÉ:-2, VÉ:-2, Átütés→0, erőbónusz_limit→2)
     - SP változatlan.
     - **kétkezes** fegyver 1 kézzel (kiesett kéz / pajzs) szituáció (TÉ:-4, VÉ:-4, Átütés→0, erőbónusz_limit→0), nem fegyver-input.
-    - Levonás-értékek: `konstansok.yaml → egykezes_forgatás` (a `másfélkezes` sor `mindig_emittált: true`, a `kétkezes` `mindig_emittált: false` — csak szituációs). (A régi `MK`/`MK_pár` + `(1K)`/`(2K)` duplikátumok megszűntek — egy rekord, a generátor adja mindkét fogást.)
-- **puha** — PER-AKTOR flag (`konstansok.yaml` aktor `puha: true`), NEM az egész fegyver anyaga
-  - a puha ütőfelület (pl. `ököl`) FP-sebzést okoz ÉP helyett; az `alapanyag` továbbra is a MINŐSÉG (SP/TÉ/VÉ) — külön tengely
+    - Levonás-értékek: `konstansok.yaml → egykezes_forgatás` (a `másfélkezes` sor `mindig_emittált: true`, a `kétkezes` `mindig_emittált: false` → csak szituációs). (A régi `MK`/`MK_pár` + `(1K)`/`(2K)` duplikátumok megszűntek → egy rekord, a generátor adja mindkét fogást.)
+- **puha** → PER-AKTOR flag (`konstansok.yaml` aktor `puha: true`), NEM az egész fegyver anyaga
+  - a puha ütőfelület (pl. `ököl`) FP-sebzést okoz ÉP helyett; az `alapanyag` továbbra is a MINŐSÉG (SP/TÉ/VÉ) → külön tengely
   - SFÉ az FP-t is csökkenti (a sebzésjelleg×páncél mátrix + SFÉ az FP-mennyiségre is hat)
-  - a sebzésből minden 5. pont ÉP, a többi FP (…FP FP FP FP ÉP…) — futásidejű (webapp); az SP (mennyiség) változatlan
-  - első fegyver: **Puszta kéz** (`ököl` aktor, `TÉ:-3,VÉ:-3,SP:-5` — a fegyvertelen alap-büntetés, `068_02`).
-  - **Puszta kéz, belharcban** (`ököl-belharc` aktor, `TÉ:0,VÉ:0,SP:0`) — külön fegyver-rekord, mert a
+  - a sebzésből minden 5. pont ÉP, a többi FP (…FP FP FP FP ÉP…) → futásidejű (webapp); az SP (mennyiség) változatlan
+  - első fegyver: **Puszta kéz** (`ököl` aktor, `TÉ:-3,VÉ:-3,SP:-5` → a fegyvertelen alap-büntetés, `068_02`).
+  - **Puszta kéz, belharcban** (`ököl-belharc` aktor, `TÉ:0,VÉ:0,SP:0`) → külön fegyver-rekord, mert a
     Belharci helyzetben (`065_01_02`) a fegyvertelen büntetés nullázódik. NEM futásidejű override a
     generátorban (a webapp `harci_helyzetek.yaml` jelenlegi `fegyver_override`-ja a MÁSIK irányba
-    dolgozik: hosszú fegyvert büntet Belharcban, nem a Puszta kezet emeli) — két statikus rekord,
+    dolgozik: hosszú fegyvert büntet Belharcban, nem a Puszta kezet emeli) → két statikus rekord,
     ugyanaz a minta, mint a másfélkezes fegyverek `· 1 kéz` variánsa.
   - **Jövőbeli terv (NEM extra, NEM most megvalósítandó)**: egy leendő Harcművész fortély/tradíció
     (Slan?) `TÉ:+3,VÉ:+3,SP:+5` deltát adna (ez `extrak.yaml`-ba illő minta, ha eljön az ideje) ÉS
-    a `puha`/`FP` jelleget felülírná ÉP-sebzésre — DE ez a `puha`-felülírás **runtime, webapp-oldali
-    döntés** (a generátor csak a bázis-flaget adja build-time, nem ismeri a fortélyt) — a séma
+    a `puha`/`FP` jelleget felülírná ÉP-sebzésre → DE ez a `puha`-felülírás **runtime, webapp-oldali
+    döntés** (a generátor csak a bázis-flaget adja build-time, nem ismeri a fortélyt) → a séma
     jelenleg nem is támogatja aktor-tulajdonság futásidejű felülírását célként, ezért ez nyitott
     kérdés, lásd "Nyitott kérdések → Még nyitott".
 - **övön hordható**
   - logisztika/Felszerelés (előrántás, cipelés), nem harcérték
   - Megvalósítva: `konstansok.yaml → fegyverhossz[n].övön_hordható` (kat. 0/1/2 sorban `true`,
-    a hosszabbaknál hiányzik/`false`) — a kód puszta lookup, nincs benne küszöb-összehasonlítás.
+    a hosszabbaknál hiányzik/`false`) → a kód puszta lookup, nincs benne küszöb-összehasonlítás.
 
 <br />
 
@@ -713,7 +713,7 @@ A Lándzsa a default fegyver (`1x` ár). A kard **ehhez képes** drága.
 ---
 ## 🗡️ Konkrét fegyverek (kidolgozott példák)
 
-> **Ezek NEM különleges fegyverek** — csak minta/példa gyanánt kiemelt, teljesen hétköznapi fegyverek, amelyeken a generátor WORK→GAME leszármaztatása lépésről lépésre bemutatható. A helyük a többi fegyver KÖZÖTT van (a generált fegyverlistában is ott szerepelnek, saját kategóriájukban) — itt csak illusztrációként vannak kiemelve.
+> **Ezek NEM különleges fegyverek** → csak minta/példa gyanánt kiemelt, teljesen hétköznapi fegyverek, amelyeken a generátor WORK→GAME leszármaztatása lépésről lépésre bemutatható. A helyük a többi fegyver KÖZÖTT van (a generált fegyverlistában is ott szerepelnek, saját kategóriájukban) → itt csak illusztrációként vannak kiemelve.
 >
 > A `WORK:` blokk a fegyver paraméterei (generátor input), a `GAME:` blokk a leszármaztatott játékbeli harcértékek (fegyvermódonként).
 
@@ -831,7 +831,7 @@ GAME:
     TÉ:8, VÉ:8, SP:+6, Átütés:0, Erőlimit:99, Sebesség:7
   Kard, másfélkezes (pengehegy-kard, szúró) → másodlagos
     TÉ:6, VÉ:6, SP:+7, Átütés:1, Erőlimit:99, Sebesség:7
-1 kéz (MK — kontroll-levonás, a sebzés/SP változatlan):
+1 kéz (MK → kontroll-levonás, a sebzés/SP változatlan):
   Kard, másfélkezes (vágóél-egyenes-átlagos, vágó-egyenes) → elsődleges
     TÉ:6, VÉ:6, SP:+6, Átütés:0, Erőlimit:2, Sebesség:7
   Kard, másfélkezes (pengehegy-kard, szúró) → másodlagos
@@ -880,21 +880,21 @@ WORK:
 fegyverhossz: 5 | pengés: 1
 aktorok: vágóél-íves-átlagos, pengehegy-kard
 extrák: kulonleges_felkeszites
-idea (példány-szintű variánsok — a katalógus-alap `idea:3`, "mesteri"):
+idea (példány-szintű variánsok → a katalógus-alap `idea:3`, "mesteri"):
   - slan             : Idea:2  - kezdő kalandozó (Mester készíti lelkiismeretesen)
   - slan,mesteri     : Idea:3  - mesterré váláskor
   - slan,nagymesteri : Idea:4  - kalandért meg lehet kapni, hatalmas hőstett
   - slan,legendás    : Idea:5  - Hattori Hanzo. Narratív követelmény.
 ```
 
-GAME (Idea:2 példa — a "kezdő" variáns, bemutató célból):
+GAME (Idea:2 példa → a "kezdő" variáns, bemutató célból):
 ```
 2 kéz:
   Kard, Slan (vágóél-íves-átlagos, vágó-íves) → elsődleges
     TÉ:7, VÉ:7, SP:+9, Átütés:0, Erőlimit:99, Sebesség:8
   Kard, Slan (pengehegy-kard, szúró) → másodlagos
     TÉ:7, VÉ:7, SP:+9, Átütés:1, Erőlimit:99, Sebesség:7
-1 kéz (MK — kontroll-levonás, SP változatlan):
+1 kéz (MK → kontroll-levonás, SP változatlan):
   Kard, Slan (vágóél-íves-átlagos, vágó-íves) → elsődleges
     TÉ:5, VÉ:5, SP:+9, Átütés:0, Erőlimit:2, Sebesség:8
   Kard, Slan (pengehegy-kard, szúró) → másodlagos
@@ -917,7 +917,7 @@ GAME (Idea:3 példa):
 2 kéz:
   Mara-Sequor (vágóél-íves-átlagos, vágó-íves)
     TÉ:8, VÉ:8, SP:+11, Átütés:0, Erőlimit:99, Sebesség:7
-1 kéz (MK — kontroll-levonás, SP változatlan):
+1 kéz (MK → kontroll-levonás, SP változatlan):
   Mara-Sequor (vágóél-íves-átlagos, vágó-íves)
     TÉ:6, VÉ:6, SP:+11, Átütés:0, Erőlimit:2, Sebesség:7
   Fegyverhossz: 5
@@ -942,7 +942,7 @@ Alabárd (buzogányfej-tompa, zúzó)
   Forgatás: kétkezes, Fegyverhossz: 9
 ```
 
-*(Nem "ultimate fegyver" — lásd Nyitott kérdések → Megoldott döntések + Balansz teszt szekció.)*
+*(Nem "ultimate fegyver" → lásd Nyitott kérdések → Megoldott döntések + Balansz teszt szekció.)*
 
 ### Lándzsa
 
@@ -963,7 +963,7 @@ Lándzsa (lándzsahegy-rövid-átlagos, szúró)
 
 A lándzsa alapból **kétkezes** (TÉ:10, VÉ:10, SP:+9, Átütés:2, Sebesség:9). Pajzzsal (vagy kiesett kézzel)
 1 kézzel kell fogni → **kétkezes fegyver 1 kézzel (szituáció): TÉ:-4, VÉ:-4, Átütés→0, erőbónusz_limit→0**
-— a sebzés (SP) VÁLTOZATLAN, cserébe a pajzs VÉ-t ad. Három variáns (a pajzs pontos VÉ-je a Pajzs táblából, §13):
+→ a sebzés (SP) VÁLTOZATLAN, cserébe a pajzs VÉ-t ad. Három variáns (a pajzs pontos VÉ-je a Pajzs táblából, §13):
 
 ```
 Lándzsa + kis pajzs
@@ -1023,21 +1023,21 @@ Naginata (vágóél-íves-nagy, vágó-íves)
 ## Speciális fegyverek (generátoron kívül)
 
 > **Két csoport, NE keverd össze:**
-> - **Teljesen generátoron kívüliek** (ez a szekció) — NINCSENEK a `fegyverek.yaml` katalógusban,
+> - **Teljesen generátoron kívüliek** (ez a szekció) → NINCSENEK a `fegyverek.yaml` katalógusban,
 >   nincs `fegyver:` WORK paraméterük, egyedi mechanikájuk/védekező szerepük miatt kézzel kezeljük
 >   őket. Egyszerű felsorolás a lényegi egyedi hatással.
 > - **A generátorBAN benne vannak, csak extra mechanikájuk van** (lásd lentebb, "Egyedi szabályú
->   fegyverek" alszekció) — ezek szerepelnek a `fegyverek.yaml`-ban, a mainstream fegyverlistában
+>   fegyverek" alszekció) → ezek szerepelnek a `fegyverek.yaml`-ban, a mainstream fegyverlistában
 >   és a JSON exportban (`fegyvergenerator_json.py`), a harcértékeik a generátorból jönnek, CSAK a
 >   `extrak.yaml`-hivatkozott extra viselkedésük (pl. beakadás, önsebzés-kockázat) nem numerikus/
 >   szituációs jellegű, ezért itt is dokumentáljuk (nem duplikáció, kereszthivatkozás).
 
 ### Védekező (hárító) fegyverek → nem támadnak *(MÁR MIND A NÉGY A `fegyverek_fixed.json`-BAN VAN)*
 
-Alkarvédő, Tonfa, Köpeny, Csatakesztyű — mind bekerültek a `fegyverek_fixed.json` rétegbe (lásd
+Alkarvédő, Tonfa, Köpeny, Csatakesztyű → mind bekerültek a `fegyverek_fixed.json` rétegbe (lásd
 "Fixed (kézzel írt) JSON réteg" szekció). Mindegyik `aktor:"kivétel"`, `TÉ:0`, pozitív `VÉ`-bónusz,
 és a régi tábla szerinti **negatív SP** (ami a nem-rendeltetésszerű, támadásra próbált használat
-büntetése, NEM a hárítás értéke) — Alkarvédő `VÉ:2, SP:-10`, Tonfa `VÉ:2, SP:-3`, Köpeny `VÉ:3,
+büntetése, NEM a hárítás értéke) → Alkarvédő `VÉ:2, SP:-10`, Tonfa `VÉ:2, SP:-3`, Köpeny `VÉ:3,
 SP:-20`, Csatakesztyű `VÉ:2, SP:0`. Az Alkarvédő/Tonfa "csak ≤1 pengés fegyver ellen", a Köpeny
 "csak ≤1 penge hosszú fegyver ellen" feltétele a `megjegyzés` mezőben él (nincs kiértékelve, mint
 minden más feltétel jelenleg).
@@ -1048,67 +1048,67 @@ Mindhárom fegyver `fegyverek.yaml`, `közelharci` kategóriában él, a "teljes
 lista alól kikerültek:
 
 - **Vasököl / páncélkesztyű** + **Markolatgomb** → új `vasököl` aktor: `TÉ:-1, VÉ:-2, SP:0,
-  erőbónusz_limit:5` — fém ütőfelület, ÉP-sebzés, nem `puha`, a Puszta kéznél kevésbé büntetett. A
+  erőbónusz_limit:5` → fém ütőfelület, ÉP-sebzés, nem `puha`, a Puszta kéznél kevésbé büntetett. A
   Markolatgomb ugyanazt a `vasököl` aktort használja (explicit "ugyanazok az értékei, mint a
-  Vasökölnek" — a régi `068_02` táblából), csak `megjegyzés` mezőben jelezve, hogy fizikailag egy
+  Vasökölnek" → a régi `068_02` táblából), csak `megjegyzés` mezőben jelezve, hogy fizikailag egy
   kard gombja, nem önálló tárgy.
 - **Tőr, ököl** → tenyérbe rejtett ököltőr. Új `pengehegy-rejtett` aktor: `TÉ:0, VÉ:-3, SP:0,
-  erőbónusz_limit:2` — tisztán szúró, egyaktoros, nincs kompenzáló másodlagos mód (a `pengehegy-apró`
+  erőbónusz_limit:2` → tisztán szúró, egyaktoros, nincs kompenzáló másodlagos mód (a `pengehegy-apró`
   aktort más fegyverek, pl. Dzsambia/Kés/Kriszkés/Levéltőr/Tőr·kígyó másodlagos szúró módként
   használják, ott a vágóél kompenzálja a hárítást; a Tőr·ököl-nél nincs ilyen kompenzáció, ezért
   külön aktor a natív VÉ-büntetésre). **Jelenleg egyedi eset** (nincs más fegyver, ami natívan illő
-  lenne rá) — tudatosan elfogadva, hogy az aktor-tábla emiatt nő; ha a jövőben más "rejtett/kis
+  lenne rá) → tudatosan elfogadva, hogy az aktor-tábla emiatt nő; ha a jövőben más "rejtett/kis
   tüske" fegyver is felmerül, ugyanezt az aktort újrahasználhatja.
-- Semelyiküknek nincs strukturált `extrak.yaml` hatása — lásd lent, "Egyedi szabályú fegyverek" NEM
+- Semelyiküknek nincs strukturált `extrak.yaml` hatása → lásd lent, "Egyedi szabályú fegyverek" NEM
   tartalmazza őket.
 
 ### Orv- és beakadó fegyverek
 
-> A **Garott** **MÁR NEM "teljesen generátoron kívüli"** — bekerült a `fegyverek_fixed.json`
+> A **Garott** **MÁR NEM "teljesen generátoron kívüli"** → bekerült a `fegyverek_fixed.json`
 > rétegbe (lásd fent, "JSON export" szekció utáni "Fixed (kézzel írt) JSON réteg" alszekció).
 
 > A **Méregfog** (mindenben azonos a "Tőr" fegyverrel, csak sebzéskor a tárolt mérget
 > befecskendezi) **MÁR A GENERÁTORBAN VAN** (`fegyverek.yaml`, `közelharci`, azonos WORK-paraméterek
-> a Tőrrel: `hossz:1, aktorok:[vágóél-egyenes-rövid, pengehegy-tőr], pengés:1`) — a méreg-extra és a
+> a Tőrrel: `hossz:1, aktorok:[vágóél-egyenes-rövid, pengehegy-tőr], pengés:1`) → a méreg-extra és a
 > várt `5x` ár-szorzó jelenleg a `megjegyzés` mezőben él (nincs még strukturált `extrak.yaml`-hatás
-> vagy ár-mechanika). A **Béltépő** (karambit-jellegű, ívelt penge — `vágóél-íves-rövid` aktor) is
+> vagy ár-mechanika). A **Béltépő** (karambit-jellegű, ívelt penge → `vágóél-íves-rövid` aktor) is
 > **MÁR A GENERÁTORBAN VAN** (`panceltalant_jobban_sebez` + `pocsek_vedekezo_pancelos_ellen` +
 > `beakadas_kockazat` extrák; a régi `≥11 SP → +5 SP` threshold-bónusz és a pontos beakadás-eloszlás
-> — páncélos: mindig, páncéltalan: `K6` 1–2 — egyszerűsítve/elhagyva, lásd lent). A **Csatacsákány**
+> → páncélos: mindig, páncéltalan: `K6` 1–2 → egyszerűsítve/elhagyva, lásd lent). A **Csatacsákány**
 > (beakadás-kockázat) és az **Ostorkard** ("Urumi" néven is ismert; önsebzés-kockázat) is HASONLó jellegű,
-> nem-numerikus mechanikával bír, DE **ők is a generátorban vannak** — lásd lent, "Egyedi szabályú
+> nem-numerikus mechanikával bír, DE **ők is a generátorban vannak** → lásd lent, "Egyedi szabályú
 > fegyverek". NE ide sorold be őket, ha módosítod ezt a listát.
 
 ### Lovas szálfegyver
 
-> A **Kopja, harci** és **Kopja, torna** **MÁR NEM "teljesen generátoron kívüli"** — bekerültek a
+> A **Kopja, harci** és **Kopja, torna** **MÁR NEM "teljesen generátoron kívüli"** → bekerültek a
 > `fegyverek_fixed.json` rétegbe (lásd fent, "Fixed (kézzel írt) JSON réteg" szekció).
 
-### Egyedi szabályú fegyverek *(A GENERÁTORBAN BENNE VANNAK — csak az extra mechanikájuk nem numerikus/szituációs)*
+### Egyedi szabályú fegyverek *(A GENERÁTORBAN BENNE VANNAK → csak az extra mechanikájuk nem numerikus/szituációs)*
 
 **Strukturált extrák** (`extrak.yaml`, a generátor id-vel hivatkozza):
 - **Béltépő** → karambit-jellegű, ívelt penge (`vágóél-íves-rövid` aktor, `erőbónusz_limit:0`);
   `panceltalant_jobban_sebez` (vérttelen célon `+3` SP) + `pocsek_vedekezo_pancelos_ellen`
   (páncélos ellenfél ellen VÉ override `0`, feltétele `cél_páncél: páncélos`; páncéltalan ellen a
   kontakt-fenyegetés miatt a bázis VÉ marad) + `beakadas_kockazat` (`szöveges`, ~`50%`, mint a
-  Csatacsákány — a régi, pontosabb "páncélos: mindig / páncéltalan: `K6` 1–2" eloszlás és a
+  Csatacsákány → a régi, pontosabb "páncélos: mindig / páncéltalan: `K6` 1–2" eloszlás és a
   `≥11 SP → +5 SP` threshold-bónusz EGYSZERŰSÍTVE/ELHAGYVA, mert a séma jelenleg nem tud saját
   sebzés-eredménytől függő feltételes bónuszt kifejezni). **FIGYELEM**: a `cél_páncél` feltétel-típus
-  (Meneth-nél is használt) jelenleg CSAK deklarált, futásidőben SEHOL nincs kiértékelve — sem a
+  (Meneth-nél is használt) jelenleg CSAK deklarált, futásidőben SEHOL nincs kiértékelve → sem a
   generátor Python szkriptjeiben, sem a webapp reactive engine-jében (nincs "ellenfél páncélja"
   kontextus-adat). Ez akkor oldódik fel, ha a Sebzés popup-ba bekerül a tervezett "Ellenfél páncél"
-  választó (`csupasz/puha/bőr/lánc/pikkely-lemez`) — a `cél_páncél: páncélos` durva kategória ekkor a
+  választó (`csupasz/puha/bőr/lánc/pikkely-lemez`) → a `cél_páncél: páncélos` durva kategória ekkor a
   4 nem-csupasz osztályra fog leképződni. Lásd "webapp-integráció akadályai" munkanapló.
 - **Tőr, páncélszúró** → `pancelszuras_belharcban`: belharcban földön lévő ellen SFÉ:`0` (rések közt szúr).
 - **Buzogány, láncos** → `pajzs_ve_felezes`: a láncos fej megkerüli a pajzsot → a pajzs VÉ-je feleződik.
 - **Meneth** → `panceltalant_jobban_sebez` (vérttelen célon `+3` SP) + `sfe_duplazodik`: íves rövid penge; a cél páncél SFÉ-je duplán számít (fémen különösen gyenge).
 - **Csatacsákány** → `beakadas_kockazat` (`szöveges`): páncéltörő; találat után ~`50%` beakad, harc közben nem húzható ki (KM).
 - **Ostorkard** (Urumi néven is ismert) → `onsebzes_kockazat` (`szöveges`): hajlékony penge; Mesterfegyver-fok nélkül önsebzés-kockázat (KM).
-- **Pugoss / Ramiera / Slan / Mara** → `kulonleges_felkeszites` (**KF**): iskola + Mesterfegyver fortély nélkül a **felkészítetlen** bázis-értékek érvényesek; felkészítve a Mesterfegyver e fegyverre adott bónusza **megduplázódik**. (A Slan/Mara emellett `Idea`-val is bír — inherens minőség, ami mindig benne van a bázisban.)
+- **Pugoss / Ramiera / Slan / Mara** → `kulonleges_felkeszites` (**KF**): iskola + Mesterfegyver fortély nélkül a **felkészítetlen** bázis-értékek érvényesek; felkészítve a Mesterfegyver e fegyverre adott bónusza **megduplázódik**. (A Slan/Mara emellett `Idea`-val is bír → inherens minőség, ami mindig benne van a bázisban.)
 
 Minden egyedi fegyver-mechanika strukturált extra (`extrak.yaml`); a `szöveges` mód a nem-numerikus, KM-döntéses hatásokat jelöli (nincs külön prózás lista).
 
-**Örökölt (paraméter-alapú) extrák** — nem per-fegyver hozzárendelt, hanem a paraméter/kategória örökíti (mint a fegyverhossz → `beszorithato`):
+**Örökölt (paraméter-alapú) extrák** → nem per-fegyver hozzárendelt, hanem a paraméter/kategória örökíti (mint a fegyverhossz → `beszorithato`):
 - **fegyverhossz** kat. 7/9 → `beszorithato` (Beszorítható).
 - **hajlékony** (ostor/korbács) → `pajzs_megkerules` (a pajzs-VÉ megkerülése) + `fegyvertores_immunis`.
 - **szálfegyver nyélanyag = fanyelű** → `fanyel_fegyvertores_konnyebb` (Fegyvertörés-ellenpróba `-2`, könnyebb eltörni).
@@ -1160,7 +1160,7 @@ Pengehegy-tőr (szúró): SP_flat = hossz(1)+aktor(1)+pengés(1)+Erő(2) = +5   
   • lánc    (0 típus, SFÉ10):  10,5 +5 -10      = ~5,5  → ~0,6 kat  ✅ szúrás átmegy láncon (rést talál)
   • lemez   (-3 típus, SFÉ20): 10,5 +5 -3 -20   < 0     → 0 kat        plate ellen semmi
 ```
-→ Szúrómódban a tőr láncon is sebez (rést talál), vágva kevésbé — a szúró/vágó választás számít.
+→ Szúrómódban a tőr láncon is sebez (rést talál), vágva kevésbé → a szúró/vágó választás számít.
 
 ### Kétkezes buzogány (súlyos, Erő=4) → a páncélos ellenfél válasza
 
@@ -1182,7 +1182,7 @@ Vágóél-íves-átlagos (vágó-íves; Seb +1 lassabb): SP_flat = hossz(3)+akto
 Pengehegy-kard (szúró): SP_flat = hossz(3)+aktor(2)+pengés(1)+Erő(2) = +8   (Súly nem számít)
   • lánc    (0 típus, SFÉ10):  10,5 +8 -10      = ~8,5  → ~0,9 kat  ✅ szúrva jobb a láncon
 ```
-→ Az íves él a hús királya, de fémen a legnagyobb büntetést kapja — a szúrómód menti a lánc ellen.
+→ Az íves él a hús királya, de fémen a legnagyobb büntetést kapja → a szúrómód menti a lánc ellen.
 
 ### Legendás vs olcsó, lemez ellen (a lényeg)
 
@@ -1315,75 +1315,75 @@ kapcsolódások és tudatos eltérések:
 ## A régi fegyverrendszer lecserélésének akadályai (webapp-integráció előtti állapot)
 
 > A generátor (data layer + doksi) önmagában konzisztens és validált (self-test, naming-lint zöld).
-> A webapp jelenleg **egyáltalán nem** ezt a rendszert használja — a lecserélés több, egymásra épülő
+> A webapp jelenleg **egyáltalán nem** ezt a rendszert használja → a lecserélés több, egymásra épülő
 > akadályt igényel. Ez a szekció a felmért állapotot rögzíti (nem terv, státusz-pillanatkép).
 
 **A jelenlegi (régi) pipeline**, amit a generátor kiváltana: `md/068_0x_*.md` fegyvertáblák →
 `process_fegyverek.py` (`MdToJsonConverter`) → `data/tables/fegyverek.json` → webapp
 (`fegyver-calc.ts`, `ketkezes.ts`, `types.ts`). A generátor (`data/fegyvergenerator/`) jelenleg
-**kimarad** a `generate_tables.py` build pipeline-ból — tisztán tervezői eszköz (`code/balance/`).
+**kimarad** a `generate_tables.py` build pipeline-ból → tisztán tervezői eszköz (`code/balance/`).
 
 **Data layer oldali akadályok:**
 - **Séma-váltás, nem átnevezés.** A régi `fegyverek.json` **egy sor = egy fegyver-mód** (pl.
   `"Alabárd S+V"`, `"Alabárd Z"` külön rekordok, `MK_pár`/`Alapnév` mezőkkel összefűzve). A generátor
   **egy fegyver = egy rekord, N aktor-móddal** (`aktorok` lista + WORK paraméterek), amit a `modok()`
-  bont ki futásidejűleg. Ez a `fegyvergenerator_json.py` JSON exporttal már megoldott (lásd fent) —
+  bont ki futásidejűleg. Ez a `fegyvergenerator_json.py` JSON exporttal már megoldott (lásd fent) →
   de a webapp oldalnak ehhez a nested formához kell igazodnia, nem fordítva.
 - **Idea mező holt kód.** A DEVSTATE.md TODO szerint `fegyverek[].idea` `[-5;+5]` **létezik és
   szerializálódik, de EGYETLEN kalkuláció sem használja** a webappban (`md/068_01_14`). A generátor
   Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható a játékban, ha ez a
-  reactive engine-ben (`rules.json`) implementálódik — ez a generátortól függetlenül is hiányzó feature.
+  reactive engine-ben (`rules.json`) implementálódik → ez a generátortól függetlenül is hiányzó feature.
 - **Sebzésjelleg × páncél mátrix nincs a webappban.** Az éles rendszer (`069_02_SFE`) szándékosan
   **egyetlen Fizikai SFÉ**-t használ, bónusz-only sebzésjelleg-hatással. A generátor tudatosan eltér
-  (bónusz **és** büntetés, lásd a Sebzésjellegek szekció keretes megjegyzését) — ha ezt a webapp is
+  (bónusz **és** büntetés, lásd a Sebzésjellegek szekció keretes megjegyzését) → ha ezt a webapp is
   átveszi, az **engine_spec § módosítás** (új rule-ok a páncélosztály-lookuphoz), nem csak adatcsere.
   Design-döntés: vagy a webapp is átveszi a bónusz+büntetés modellt, vagy a mátrix csak a generátor
   tervezési fázisában marad referencia, és az éles values-ok kézzel, bónusz-only formában lesznek átvezetve.
 - **`cél_páncél` feltétel-kiértékelés hiánya** (érinti: Meneth `sfe_duplazodik` + `panceltalant_jobban_sebez`,
-  Béltépő `panceltalant_jobban_sebez` + `pocsek_vedekezo_pancelos_ellen`) — ezek az extrák CSAK
+  Béltépő `panceltalant_jobban_sebez` + `pocsek_vedekezo_pancelos_ellen`) → ezek az extrák CSAK
   deklarálva vannak az `extrak.yaml`-ban, futásidőben SEHOL nincs kiértékelve (nincs "ellenfél
   páncélja" kontextus-adat, ellentétben a saját `páncél_van`-nal, ami MÁS irányú kérdés). **Tervezett
   feloldás** (user-jelzés): a Sebzés popup-ba bekerül egy "Ellenfél páncél" választó
-  (`csupasz/puha/bőr/lánc/pikkely-lemez` — pontosan a sebzésjelleg×páncél mátrix 5 osztálya), ami a
+  (`csupasz/puha/bőr/lánc/pikkely-lemez` → pontosan a sebzésjelleg×páncél mátrix 5 osztálya), ami a
   `cél_páncél: vérttelen/páncélos` durva feltételt is ki fogja tudni elégíteni (`csupasz`→`vérttelen`,
   a többi 4→`páncélos`). Ez a választó egyben a Sebzésjelleg×páncél mátrix lookupjának is
-  adatforrása lenne — a két hiányzó feature (mátrix + `cél_páncél` extrák) egy közös UI-elemmel oldódik fel.
+  adatforrása lenne → a két hiányzó feature (mátrix + `cél_páncél` extrák) egy közös UI-elemmel oldódik fel.
 - **Új per-fegyver paraméterek** (`súly_delta_cél`, `szálfegyver_nyélanyag`, `akadály`,
-  `erőbónusz_limit` egyedi értékkel) — a régiben csak az `Erőbónusz limit` létezik hasonló formában,
+  `erőbónusz_limit` egyedi értékkel) → a régiben csak az `Erőbónusz limit` létezik hasonló formában,
   a többinek nincs megfelelője; migráláskor minden mezőt le kell képezni vagy be kell vezetni az engine-be.
 - **Extrák (`extrak.yaml`) még csak 1. fázisban.** Az "egységes effekt-modell" (`engine_spec.md §42`)
   a DEVSTATE.md szerint: *"1. fázis kész (szabvány + extrak.yaml pilot); 2. adat-migráció opportunista;
-  3. kód-összeolvasztás a reactive runtime effekt-fázisnál"* — a reactive engine **még nem tudja**
+  3. kód-összeolvasztás a reactive runtime effekt-fázisnál"* → a reactive engine **még nem tudja**
   futásidőben kiértékelni ezt a feltétel→hatás formátumot.
 
 **Webapp/engine oldali akadályok:**
 - **MK-pár mechanika belegyökerezve.** A `fegyver-calc.ts` (`buildFegyverRows`), a `ketkezes.ts` és a
   `types.ts` (`MK_pár`, `Alapnév`, `MK` mező) mind az **1K/2K két-sor + páros-lookup** modellre épülnek.
-  A generátor ezt egyetlen rekord + a `modok()` runtime két fogás-variánsával helyettesíti — ez a
+  A generátor ezt egyetlen rekord + a `modok()` runtime két fogás-variánsával helyettesíti → ez a
   `buildFegyverRows` logika átírását igényli, nem csak az adatforrás cseréjét.
-- **`SP_override` fortély-hack** (`Természetes fegyver → Puszta kéz`, `calcSpOverride`) — ad-hoc
+- **`SP_override` fortély-hack** (`Természetes fegyver → Puszta kéz`, `calcSpOverride`) → ad-hoc
   speciális eset a régi rendszerben. A generátor Puszta kéz kezelése (`ököl` aktor, `puha: true`,
-  FP-sebzés — ÉP helyett, minden 5. pont ÉP) **más mechanika**, amit a webapp jelenleg egyáltalán
+  FP-sebzés → ÉP helyett, minden 5. pont ÉP) **más mechanika**, amit a webapp jelenleg egyáltalán
   nem implementál (nincs FP-sebzés fogalom a `rules.json`-ban).
-- **Sebzéstípus (elsődleges/másodlagos) `Hátrány-1`** — a generátor kiszámolja és megjelöli, de a
+- **Sebzéstípus (elsődleges/másodlagos) `Hátrány-1`** → a generátor kiszámolja és megjelöli, de a
   Sebzésdobás popup (`SebzesPopup.tsx`) és az Előny/Hátrány rendszer jelenleg **nem kap ehhez inputot**
   a fegyveradatból (nincs állapot arra, melyik aktort/módot választotta a karakter egy több-módú fegyvernél).
 - **A "vegyes forrású katalógus" kérdés MEGOLDOTT** a `fegyverek_fixed.json` réteggel (lásd "Fixed
-  (kézzel írt) JSON réteg" szekció) — Garott, a 4 hárítófegyver (Csatakesztyű, Alkarvédő, Tonfa,
+  (kézzel írt) JSON réteg" szekció) → Garott, a 4 hárítófegyver (Csatakesztyű, Alkarvédő, Tonfa,
   Köpeny) és a 2 Kopja (harci, torna) mind ide kerültek, ugyanabban a JSON formátumban, mint a
   generált fegyverek. A build pipeline-nak a jövőben ezt a fájlt is össze kell fésülnie a
-  `fegyverek.generated.json`-nal (még nem történt meg — lásd "Javasolt blokkoló sorrend").
-  *(Megkülönböztetendő a Csatacsákány/Ostorkard/Pugoss/Ramiera/Slan/Mara-tól — ÖK a generátorban
+  `fegyverek.generated.json`-nal (még nem történt meg → lásd "Javasolt blokkoló sorrend").
+  *(Megkülönböztetendő a Csatacsákány/Ostorkard/Pugoss/Ramiera/Slan/Mara-tól → ÖK a generátorban
   vannak, csak az extra mechanikájuk nem numerikus/szituációs, lásd v2.md "Egyedi szabályú fegyverek".)*
 - **Kategória-eltérés.** A generátor kategóriái (`közelharci, kardvívó, lándzsavívó, romboló, ostorharc`
-  — kisbetűs, mint minden data layer enum-érték) **MOST MÁR EGYEZNEK** a webapp
+  → kisbetűs, mint minden data layer enum-érték) **MOST MÁR EGYEZNEK** a webapp
   `konstansok.yaml → fegyver_kategória_harcmodor` kulcsaival (`közelharci, kardvívó, romboló,
-  lándzsavívó, ostorharc, pajzs`) — csak a `pajzs` kulcs hiányzik a generátorból (nem fegyver). A
+  lándzsavívó, ostorharc, pajzs`) → csak a `pajzs` kulcs hiányzik a generátorból (nem fegyver). A
   felosztás is egyezik (nincs eltérő csoportosítás). A `fegyver_kategória_harcmodor` VÉGSŐ,
-  megjelenítendő értéke ("Közelharc", "Kardvívás", stb.) marad Nagy kezdőbetűs — az egy MÁS szintű
+  megjelenítendő értéke ("Közelharc", "Kardvívás", stb.) marad Nagy kezdőbetűs → az egy MÁS szintű
   mező (harcmodor-név, nem kategória-azonosító).
 - **Pajzs-hozzáfűzés** a `process_fegyverek.py`-ban közvetlenül a `fegyverek.json` végére van varrva
-  (`pajzsok.json` merge) — ezt a generátor-alapú pipeline-nak is reprodukálnia kell, vagy külön kell tartani.
+  (`pajzsok.json` merge) → ezt a generátor-alapú pipeline-nak is reprodukálnia kell, vagy külön kell tartani.
 
 **Javasolt blokkoló sorrend** (a lecserélés megindításához):
 1. Idea-mechanika bevezetése a reactive engine-be (ez már most is hiányzó feature, függetlenül a váltástól).
@@ -1397,7 +1397,7 @@ kapcsolódások és tudatos eltérések:
 ---
 ## Kiindulási keretszámok az éles anyagból (referencia)
 
-Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — nem a generátor kimenete.
+Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk → nem a generátor kimenete.
 
 #### ÉP tartomány
 - Átlagos karakter: `ÉP = 28 + (Edzettség × 4)`, tehát `24–48` ÉP (Edzettség: `-1` … `+5`)
@@ -1441,7 +1441,7 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — 
 
 1. Az Aktor SP delta tartománya szűk: `0–6`. A nagy SP különbségeket a fegyverhossz (`+0`…`+5`), a súly (`+0`…`+2`), az alapanyag (`-5`…`+2`) és az Erőbónusz (`+0`…`+5`) adják. Az Aktor a "finomhangolás".
 2. Szúró Aktorok SP deltája kicsit magasabb, mert a Súly SP delta nem számít szúrásnál – ez kompenzálja azt a hiányt.
-3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (`konstansok.yaml → aktor`, per-aktor beírva — NEM a `sebzésjelleg_alapérték` táblából öröklődik, mert a bónusz mérettől is függ, lásd 6. pont), mert az egyenes él jobb hárításra és pontosabb csapásra.
+3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (`konstansok.yaml → aktor`, per-aktor beírva → NEM a `sebzésjelleg_alapérték` táblából öröklődik, mert a bónusz mérettől is függ, lásd 6. pont), mert az egyenes él jobb hárításra és pontosabb csapásra.
 4. Vágó-íves Aktorok SP-ben erősebbek, de a Sebesség hátrány (`+1` az átlagos és nagy méretűeknél) és a TÉ/VÉ bónusz hiánya kiegyensúlyozza őket. Ez a trade-off: íves = több sebzés, de lassabb és pontatlanabb.
 5. Buzogányfejek VÉ:`-2` hátrányt kapnak – a fejnehéz fegyverekkel nehezebb hárítani, cserébe erősebb a sebzés vagy az Átütés. A VÉ hátrány kumulálódik a harc során, így érezhetőbb fonák, mint egy TÉ levonás lenne.
 6. Háromszintű vágóélek (rövid/átlagos/nagy): a méret növekedésével az SP delta nő (`+0`/`+1`/`+2` egyenesnél, `+1`/`+2`/`+3` ívesnél), de a TÉ/VÉ bónusz plafonál (`+2`-nél), mert a fegyverhossz paraméter már amúgy is ad TÉ/VÉ-t a nagyobb fegyvereknél.
@@ -1510,11 +1510,11 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — 
 
 - **Erő-követelmény mechanika** (súly paraméter, nehéz/súlyos) → ha a viselő Erő-je < a fegyver
   követelménye, hiányzó pontonként `TÉ:-2, Sebesség:+1` ÉS az Erőbónusz az SP-hez a követelmény
-  szintjén maxolódik — **ezt még át kell gondolni** (a konkrét levonás-értékek és a maxolás pontos
+  szintjén maxolódik → **ezt még át kell gondolni** (a konkrét levonás-értékek és a maxolás pontos
   szabálya nincs balansz-tesztelve). Lásd "Fegyverparaméterek" → `súly` blokk.
 - **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
 - **Speciális fegyverek** *(a "Speciális fegyverek (generátoron kívül)" szekcióban maradt tételek,
-  ha vannak — jelen állapotban minden korábban listázott fegyver MEGOLDOTT: a generátorban van,
+  ha vannak → jelen állapotban minden korábban listázott fegyver MEGOLDOTT: a generátorban van,
   vagy a `fegyverek_fixed.json` rétegben)* → best-effort alapérték + szöveges hatás, vagy kézzel
   írt kivétel a jövőbeli, még fel nem merült esetekre? Döntendő elvi kérdésként marad. *(A Puszta
   kéz, Csatacsákány, Ostorkard, Méregfog, Béltépő, Vasököl/páncélkesztyű, Markolatgomb és
@@ -1522,19 +1522,19 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk — 
   strukturált `extrak.yaml` hatás / azonos WORK-paraméterek mint a Tőr + szöveges megjegyzés, lásd
   "Egyedi szabályú fegyverek" / "Ököl-kiegészítők". A Garott, a 4 hárítófegyver (Csatakesztyű,
   Alkarvédő, Tonfa, Köpeny) és a 2 Kopja (harci, torna) is MEGOLDOTT, de MÁS
-  úton — `fegyverek_fixed.json`, "Fixed (kézzel írt) JSON réteg", nem a generátor WORK-paraméterei.)*
+  úton → `fegyverek_fixed.json`, "Fixed (kézzel írt) JSON réteg", nem a generátor WORK-paraméterei.)*
 - **`cél_páncél` feltétel-kiértékelés hiánya** (Meneth, Béltépő) → a `panceltalant_jobban_sebez` és
   `pocsek_vedekezo_pancelos_ellen` extrák CSAK deklarálva vannak, futásidőben SEHOL nincs
   kiértékelve (nincs "ellenfél páncélja" kontextus-adat sem a generátor Python szkriptjeiben, sem a
   webapp reactive engine-jében). Feloldás terve: Sebzés popup "Ellenfél páncél" választó
-  (`csupasz/puha/bőr/lánc/pikkely-lemez`) — akkor a durva `vérttelen`/`páncélos` kategória a
+  (`csupasz/puha/bőr/lánc/pikkely-lemez`) → akkor a durva `vérttelen`/`páncélos` kategória a
   `csupasz`/`{többi 4}` leképezésre esne. Lásd "webapp-integráció akadályai" munkanapló.
 - **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** → az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás; integráció).
-- **Harcművész fortély/tradíció (Slan?) — Puszta kéz felturbózása.** Terv: `TÉ:+3,VÉ:+3,SP:+5` delta
+- **Harcművész fortély/tradíció (Slan?) → Puszta kéz felturbózása.** Terv: `TÉ:+3,VÉ:+3,SP:+5` delta
   (ez maga `extrak.yaml`-illő minta, ha a fortély/tradíció megvan) ÉS a `puha`/`FP` jelleg felülírása
   ÉP-sebzésre. A delta-rész most is megvalósítható extraként, DE a `puha`-felülírás **NEM extra**
-  (a séma `hatás.cél` jelenleg nem támogat aktor-tulajdonság futásidejű felülírást célként) — ez
+  (a séma `hatás.cél` jelenleg nem támogat aktor-tulajdonság futásidejű felülírást célként) → ez
   **runtime, webapp-oldali döntés** lenne (a generátor csak a bázis `FP` flaget adja build-time).
-  Fortély/tradíció még nem létezik, nem sürgős — csak jelezve, hogy a `puha` mező jövőbeli felülírása
+  Fortély/tradíció még nem létezik, nem sürgős → csak jelezve, hogy a `puha` mező jövőbeli felülírása
   itt fog felmerülni, ha a fortély megszületik.
 - **További fonákok** → finomhangolás játékteszt után.
