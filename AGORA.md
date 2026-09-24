@@ -85,7 +85,7 @@ Dobásmódosító: -3
 
 #### Vállalásba a Tulajdonság pontok bevethetőek Mentődobásnál
 
-- [Vállalás](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#v%C3%A1llal%C3%A1s-%C3%A9s-kritikus-hiba) (`1/2/3`) értékébe beforgathatóak lenne egy konkrét **Tulajdonság** pontjainak `0` feletti része.
+- [Vállalás](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#v%C3%A1llal%C3%A1s-%C3%A9s-kritikus-hiba) (`1/2/3`) értékébe beforgatható lenne egy konkrét **Tulajdonság** pontjainak `0` feletti része.
   - Minden pont `1` vállalás-kritikus-rontás pontot semlegesít.
 - Nem kötelező az összes pontot felhasználni.
 - KM mondja meg, hogy melyik Tulajdonság használható.
