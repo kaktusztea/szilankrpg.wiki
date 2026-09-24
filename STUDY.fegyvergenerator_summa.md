@@ -21,13 +21,14 @@ Egy fegyver a `fegyverek.yaml`-ban egy sor. Nézzük a **Tőrkardot**, mert van 
 ```yaml
 - {név: "Tőrkard", kategória: kardvívó, megjegyzés: "",
    extrak: [pontos, lefegyverezhetobb, zuzo_ellen_rosszabb],
-   fegyver: {hossz: 3, aktorok: [pengehegy-kard, vágóél-egyenes-átlagos], pengés: 1, erőbónusz_limit: 1}}
+   fegyver: {hossz: 3, aktorok: [pengehegy-kard, vágóél-egyenes-átlagos], fejdarab: 1, pengés: 1, erőbónusz_limit: 1}}
 ```
 
 Ez a rekord mindössze ennyit mond:
 
 - fegyverhossz: `3`
 - két Aktora van: egy pengehegy és egy vágóél
+- fejdarab: `1` → a penge egyetlen fizikai darab (ahogy egy buzogánynak is 1 fejdarabja van)
 - van éle (`pengés:1`)
 - az Erőbónusz csak `+1`-ig hasznosul rá (`erőbónusz_limit:1`)
 - 3 egyedi extra képessége van
@@ -47,15 +48,19 @@ aktorok:
   pengehegy-kard:         {sebzésjelleg: szúró,        SP: 2, átütés: 1, TÉ: 0, VÉ: 0, sebesség: 0}
   vágóél-egyenes-átlagos: {sebzésjelleg: vágó-egyenes,  SP: 1, átütés: 0, TÉ: 2, VÉ: 2, sebesség: 0}
 
+fejdarab:
+  1: {sebesség: 1, TÉ: 0}
+
 pengés:
-  1: {TÉ: 1, VÉ: 1, SP: 1, fejdarab: 1}
+  1: {TÉ: 1, VÉ: 1, SP: 1}
 ```
 
-A `pengés: 1` nem csak sima `TÉ/VÉ/SP:+1` bónuszt ad:
+A `fejdarab` és a `pengés` két FÜGGETLEN paraméter:
 
-- van **tranzitív hatása** is: automatikusan `+1`-et ad a `fejdarab`-indexre
-- ez a Tőrkardnál nem számít, mert nincs `fejdarab` bemenő mezője
-- de pl. az Alabárdnál ez a mechanizmus okozza a kontroll-büntetés egy részét (lásd a teljes doksiban)
+- `fejdarab` = a fegyver fizikai darabszáma a fején (kontroll/Sebesség büntetést ad, minél több darab, annál nagyobbat)
+- `pengés` = van-e éle (harcérték-bónuszt ad: `TÉ/VÉ/SP:+1`)
+- minden fegyver saját, explicit `fejdarab` értéket kap — egy pengés fegyvernek (kard, tőr) is `fejdarab:1` kell, ugyanúgy, mint egy buzogánynak
+- ha ez a kettő összeér egy fegyveren (pl. Alabárd: `fejdarab:2` + `pengés:1`), nincs köztük extra kölcsönhatás — egyszerűen mindkét hatás önmagában adódik hozzá
 
 A fegyvernek két Aktora van, ez két külön sebzési *mód*ot eredményez:
 
@@ -81,7 +86,7 @@ vágóél-egyenes-átlagos mód:
   VÉ = 3 + aktor.VÉ(2) + pengés.VÉ(1)  = 6
   SP = 3 + aktor.SP(1) + pengés.SP(1)  = 5  (Erő=0-nál)
   Átütés = 0
-  Sebesség = 7
+  Sebesség = fegyverhossz.sebesség(6) + aktor.sebesség(0) + fejdarab(1) = 7
   Erőlimit = 1
 ```
 

@@ -1,6 +1,6 @@
 > ⚠️ **AUTOMATIKUSAN GENERÁLT OLDAL — kézzel NE szerkeszd.**
 >
-> Generálva: `2026-09-23` · Forrás: `data/fegyvergenerator/*.yaml`
+> Generálva: `2026-09-24` · Forrás: `data/fegyvergenerator/*.yaml`
 
 Előállító parancs (`szilank.code` repóból):
 
@@ -131,9 +131,9 @@ Kihagyva (más alrendszer / egyedi mechanika): hárítófegyverek, Garott, Mére
 
 | Fegyver                | Mód (Aktor)               | Jelleg    | Sebzéstípus | TÉ | VÉ |  SP | Erőlimit | Átütés | Seb. | Forgatás            | Fh | Extrák                                                              | Megj. |
 | ---------------------- | ------------------------- | --------- | ----------- | -: | -: | --: | -------: | -----: | ---: | ------------------- | -: | ------------------------------------------------------------------- | ----- |
-| Alabárd                | vágóél-íves-nagy          | vágó-íves | elsődleges  |  6 | 10 | +10 |       99 |      0 |   13 | kétkezes            |  9 | Beszorítható; Fanyél fegyvertörése könnyebb; Akadály (utazásnál): 2 |       |
-|                        | lándzsahegy-rövid-átlagos | szúró     | másodlagos  |  6 | 10 |  +9 |       99 |      2 |   12 | kétkezes            |  9 |                                                                     |       |
-|                        | buzogányfej-tompa         | zúzó      | másodlagos  |  6 |  8 |  +9 |       99 |      0 |   12 | kétkezes            |  9 |                                                                     |       |
+| Alabárd                | vágóél-íves-nagy          | vágó-íves | elsődleges  |  8 | 10 | +10 |       99 |      0 |   12 | kétkezes            |  9 | Beszorítható; Fanyél fegyvertörése könnyebb; Akadály (utazásnál): 2 |       |
+|                        | lándzsahegy-rövid-átlagos | szúró     | másodlagos  |  8 | 10 |  +9 |       99 |      2 |   11 | kétkezes            |  9 |                                                                     |       |
+|                        | buzogányfej-tompa         | zúzó      | másodlagos  |  8 |  8 |  +9 |       99 |      0 |   11 | kétkezes            |  9 |                                                                     |       |
 | Bot, hosszú            | botvég                    | zúzó      | elsődleges  |  7 |  7 |  +5 |        2 |      0 |    7 | kétkezes            |  7 | Beszorítható; Fanyél fegyvertörése könnyebb; Akadály (utazásnál): 1 |       |
 | Lándzsa, átlagos       | lándzsahegy-rövid-átlagos | szúró     | elsődleges  | 10 | 10 |  +9 |       99 |      2 |    9 | kétkezes            |  9 | Beszorítható; Fanyél fegyvertörése könnyebb; Akadály (utazásnál): 1 |       |
 | Lándzsa, keskeny hegyű | lándzsahegy-rövid-keskeny | szúró     | elsődleges  | 10 | 10 |  +8 |       99 |      4 |    9 | kétkezes            |  9 | Beszorítható; Fanyél fegyvertörése könnyebb; Akadály (utazásnál): 1 |       |
