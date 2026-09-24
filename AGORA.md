@@ -70,7 +70,7 @@ Eddig nem volt mentdobás, csak egy speciális eset a Mászás képzettség leí
    rontás esetén (ami végzetes leesést okozna)
 ```
 
-### Terv
+### Terv Mentődobásra
 
 Olyan rontott képzettségpróba esetén lehetne mentődobást tenni, ami végzetes hatásokkal járna (pl. rontott Mászás a szikla felénél).
 
@@ -78,22 +78,29 @@ Olyan rontott képzettségpróba esetén lehetne mentődobást tenni, ami végze
 Dobásmódosító: -3
 ```
 
-Tulajdonság bevetése:
-- [Vállalás](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#v%C3%A1llal%C3%A1s-%C3%A9s-kritikus-hiba) (`1/2/3`) értékébe beforgathatóak lenne egy konkrét **Tulajdonság** pontjainak `0` feletti része. Minden pont `1` vállalás-kritikus-rontás pontot semlegesít.
+#### Vállalásba a Tulajdonság pontok bevethetőek Mentődobásnál
+
+- [Vállalás](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#v%C3%A1llal%C3%A1s-%C3%A9s-kritikus-hiba) (`1/2/3`) értékébe beforgathatóak lenne egy konkrét **Tulajdonság** pontjainak `0` feletti része.
+  - Minden pont `1` vállalás-kritikus-rontás pontot semlegesít.
 - Nem kötelező az összes pontot felhasználni.
 - KM mondja meg, hogy melyik Tulajdonság használható.
 - Az alapos pihenésig a "bevetett" Tulajdonság stabilan lecsökken.
 
 ### Példa mentődobásra: Mászás képzettség
 
-Szitu: Rontott Mászás képzettségpróba a szikla felénél. Ciki a helyzet, jön a mentődobás.
+Szitu: Rontott Mászás képzettségpróba a szikla felénél (végzetes lenne). Ciki a helyzet, jön a Mentődobás.
 - Dobásmódosító: `-3` (az első próba rontása miatt)
-- Vállalás: a játékos beveti egészen a maximumig: `+3` → ekkor `1,2,3` értékek okoznának végzetes hibát a Vállalás-dobáson
-- Erő: `+2`  → a játékos beveti mind a `2` pontot, az **Erő** értéke ez után: `+0`-ra csökken - pihenésig.
-- Képzettségdobás jön. Siker: hurrá; Sikertelen: végzetes hiba.
+- Vállalás: a játékos bevállalja egészen a lehetséges Vállalás-maximumig: `+3`
+  - ekkor `1,2,3` értékek okoznának végzetes hibát a Vállalás-dobáson
+- Erő: `+2`  → a játékos beveti mind a `2` pontot
+  - **Erő** értéke ez után: `+0`-ra csökken - pihenésig.
+- Mentő Képzettségdobás jön
+  - Siker: esetén hurrá
+  - Sikertelen esetén: most már valóságos végzetes hiba.
 - Vállalás dobás jön (`k6`)
   - független a képzettség dobás eredményétől
-  - `1`: végzetes hiba - csak itt, a bevetett `2` Erő pont mérséklése miatt.
+  - `1`: végzetes hiba
+  - `2,3`: a bevetett `2` Erő pont mérséklése miatt ezeknél nincs végzetes hiba (amúgy igen)
 
 ### Kérdés
 
