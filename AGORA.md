@@ -10,11 +10,26 @@
 ÚJRA kelljen dobni, tehát NE a támadó dobás `k20` értéke számítson, mert az eltorzítja az esélyeket.\
 Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát `0` értéket ad.
 
+- `1.` "Közös kocka" verzió: ugyanazt a k20-at nézzük, amit már eldobtunk a támadáshoz.
+- `2.` "Független kocka" verzió: dobunk egy külön k20-at csak erre a célra.
+
 🟢Bálint: legyen újradobás
 
 🟡Márk: nem támogatom az újradobást
 
 🟣Freevo: ??
+
+#### Csúnya mellékhatása a "közös kocka" verziónak
+
+Ha a védekező VÉ-je nem sokkal magasabb, mint a támadó TÉ-je (mondjuk a különbség 10 alatt van) — tehát a támadó amúgy is gyakran talál —, akkor minden olyan dobás, ami elhibázik, automatikusan alacsony szám kell legyen (mert ha magas számot dobott volna, az már találat lett volna, nem tévesztés). Alacsony szám → a k20T tízes-osztóértéke mindig 0. Tehát ilyenkor a "milyen közel volt" bónusz soha nem jelenik meg — pontosan akkor esik ki, amikor a harc a legfeszesebb, a védekező már bajban van, a VÉ már leesett.
+
+#### Ennek két gyakorlati következménye van
+
+`1.` A kifárasztás lelassul, épp amikor a legjobban kellene. A doksi szándéka az, hogy "a csökkenő VÉ gyorsítja a harc végét" — de a közös kocka verzióval ez épp az ellenkezőjét csinálja: minél lejjebb van a VÉ, annál kevésbé kap extra fáradást a tévesztésekből.
+
+`2.` A harc statisztikailag kicsit tovább tart, és a VÉ-erózió kiszámíthatóbb, mert a k20T gyakorlatilag megszűnik ott, ahol a legjobban számítana.
+
+Torzíthatja az eredményt: minden olyan fegyver-párosítás, ahol nagy a VÉ-különbség (pl. egy nagyon jó VÉ-jű, nehéz páncélos "tank" ellen), más eredményt fog adni a két olvasattal.
 
 <br />
 
