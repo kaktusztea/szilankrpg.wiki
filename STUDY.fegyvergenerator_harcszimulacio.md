@@ -15,6 +15,24 @@ Az első verzió és a `harcszimulacio.spec.md` szisztematikus összevetése 4 v
 
 A 4. javítás jelentősen megnövelte a "merev páncél" szituáció harchosszát (5,25 → 11,54 kör), ami várt és helyes: két, valóban lemez/pikkely páncélt viselő fél között a magas MGT/SFÉ miatt a harckeret és az áthatoló sebzés is lecsökken.
 
+## Architektúra-váltás: adatvezérelt Taktikák / Harci helyzetek / Manőverek
+
+A Taktikák és Harci helyzetek eredetileg KÉZZEL írt Python dict-ekben éltek (`TAKTIKAK`, `HARCI_HELYZETEK`), ami csak egy szűk részletét fedte le a valós adatnak — hiányzott pl. Csúszós talaj, Elvesztett egyensúly, Közrefogás, Orvtámadás, Kezdeményező, Kiváró, Plusz támadás, Tettetés, és a `megkötések[]`/`kombó_mód` validáció sosem futott.
+
+Új modul: **`code/balance/fegyvergenerator_data_adapter.py`** — közvetlenül a webapp forrásait tölti be (`data/tables/taktikak.json`, `harci_helyzetek.json`, `manoverek.json`, `statuszok.json`, generálva a `data/sources/*.yaml`-ból), és egy generikus hatás-kiértékelőt ad (`hatasok_kiertekelese()`) a `hatas_operatorok.yaml` + `engine_spec.md §22.2` szemantikája szerint:
+
+```
+előny / hátrány   → kocka reroll szint (netÉH taghoz, [-2,+2] clamp)
+arányos / duplázás → szorzó (0.5 = felez, 2 = duplázódik)
+letilt             → boolean (képesség/próba elvesztése)
+max_limit          → felső korlát
+szöveges           → nem kumulálható, informatív (kihagyva/logolva)
+```
+
+A `fegyvergenerator_harcszimulator.py` `Harcos` osztálya mostantól ezt az adaptert hívja (`taktika_mod()`, `taktika_hatas()`, `helyzet_hatas()`, `statusz_hatas()`) — nincs több duplikált/hiányos adat. A taktika/helyzet mezők értéke most a JSON valós `id`-je (pl. `"roham"`, `"támadó"`, `"belharci_helyzet"`, `"ellenfél_beszorított"`), nem a korábbi kézzel ASCII-sított kulcsok (`"tamado"`, `"belharc"`).
+
+Az önteszt és a forgatókönyvek eredménye **nagyrészt változatlan** maradt az átírás után (l. lentebb) — ez megerősíti, hogy a korábbi kézzel írt dict-ek a lefedett esetekben helyesen tükrözték az adatot, csak nem voltak teljesek/karbantarthatók.
+
 ## Cél
 
 A `fegyvergenerator_balansz.py` statikus metrikái (egy csapás sebzése páncélonként, tempó-arány) nem mutatják meg, hogy egy fegyver **valódi, kör-alapú harcban** hogyan teljesít — a harckeret, a támadásszám, a VÉ-erózió és a túlerő-dinamika csak kör-motorban látszik. Ez a szkript a `harcszimulacio.spec.md` §3-§6 formuláit implementálja a fegyvergenerátor fegyvereire.
@@ -48,7 +66,7 @@ A `fegyvergenerator_balansz.py` statikus metrikái (egy csapás sebzése páncé
 | Tőr, Kés, Dzsambia | 0–5% | rövid, egykezes, kis SP |
 | Kő, Puszta kéz, Vasököl | 0% | leggyengébb csoport, várt |
 
-**⚠ Balansz-figyelmeztetés**: a Pika/Lándzsa/kétkezes-kard csoport 95–100%-os dominanciája **gyanúsan magas** — a statikus tempó-teszt (`fegyvergenerator_balansz.py`) ezt nem mutatta ilyen élesen, mert az csak az "egy csapás/Sebesség" arányt nézi, nem a `harckeret`/támadásszám és a VÉ-erózió teljes interakcióját. **Ez az első hangolási kör konkrét teendője**: a hosszú fegyverek TÉ/VÉ bázisértéke (`fegyverhossz` tábla) vagy Sebesség-büntetése valószínűleg finomhangolást igényel, mielőtt a generátor mérvadóvá válik. (A javítási kör — Merevvértviselet VÉ+3, konzisztens páncél-mezők — nem változtatta meg ezt a mintát, csak a "Kard, lovag" sorát mozdította feljebb, 50%→57%-ra, a Mesterfegyver+Merevvértviselet kombináció miatt.)
+**Kontextus (frissítve, l. Taktikai döntési AI szekció)**: a Pika/Lándzsa/kétkezes-kard csoport 95–100%-os dominanciája nyílt terepen **szándékolt** — a Szilánk rendszer taktikai/szituációs, szemtől szemben egy pikás simán győz. A hosszú fegyverek ellensúlya nem a `fegyverhossz` tábla hangolásában van, hanem a rendszer más pillérein (Belharcba kerülés manőver, Mögékerülés, Közrefogás) — ezek hatását a "Taktikai döntési AI" szekció méri: egy rövid, belharcos fegyver a Belharcba kerülés manőverrel 0%-ról 65-77%-ra tudja fordítani az esélyt Pika ellen.
 
 ### Túlerő: Hős ("Kard, hosszú") N gyengébb (pribék) ellen — bőr páncél
 
@@ -88,7 +106,7 @@ A törés 3→5 pribék között éles, de ez **nem hiba** — a szabálykönyv 
 | Merev páncél (pikkely) | 50% | **11,5 kör** | magas MGT/SFÉ → lassú harckeret, nagy kopás, hosszú harc |
 | A-nak Hátulról támadás | 77% | 4,6 kör | Előny+1 TÉ, pajzs-VÉ kiiktatva — erős, de nem túlzó bónusz |
 | A-nak Beszorított ellenfél | 79% | 4,7 kör | Előny+1 TÉ — hasonló erejű, mint a Hátulról támadás |
-| A Roham taktikával | 57% | 4,9 kör | 1 csere után lejár (§13.5, javítva) — trade-off, nem dominál |
+| A Roham taktikával | 49% | 4,6 kör | 1 csere után lejár (§13.5, javítva); most adatvezérelt (`taktikak.json`) — trade-off, nem dominál |
 | A Támadó(2) taktikával | 39% | 4,7 kör | a VÉ−4 büntetés ebben a modellben nagyobb súlyú, mint a TÉ+2 haszna |
 | A Teljes Védekezés taktikával | 0% (18,2 kör) | | passzív taktika — sosem sebez, csak húzza az időt; 1:1 duel-re nem alkalmas, ahogy elvárt |
 
@@ -100,9 +118,65 @@ A törés 3→5 pribék között éles, de ez **nem hiba** — a szabálykönyv 
 - A pengeviszony (§5.2) számításához a fegyvergenerátor `fegyverhossz` kategória-indexét (0-12) egy **becsült** "Pengehossz" skálára (0/0.5/1/1.5/2/3/4/5) képezzük le — ennek nincs kanonikus 1:1 megfeleltetése, csak az elő/hátrány IRÁNYÁT adja helyesen, ne kezeld pontos fizikai mértékként.
 - Pajzs, hárítófegyver, kétkezes harc jelenleg **nincs** modellezve (a Profil nem tartalmaz ilyen mezőket) — minden teszt egyfegyveres fogással megy.
 
+## Taktikai döntési AI — a hosszú fegyverek szituációs ellensúlya
+
+> Script: `code/balance/fegyvergenerator_taktikai_ai.py` · Futtatás: `python3 code/balance/fegyvergenerator_taktikai_ai.py`
+
+A fenti 1:1 mátrix nyílt terepen, szituáció/manőver nélkül méri a fegyvereket — ott a hosszú fegyverek (Pika/Lándzsa/Alabárd) dominanciája **szándékolt**: a Szilánk rendszer taktikai/szituációs, szemtől szemben egy pikás simán győz. A kérdés az, mennyire tudja ezt megfordítani egy rövidebb fegyveres, aki él a rendszer taktikai eszközeivel (Harci taktikák, Harci helyzetek, Manőverek).
+
+Ehhez a `fegyvergenerator_harcszimulator.py` alap motorját egy **körönkénti döntési réteggel** bővítettük:
+
+- minden élő harcos minden kör elején felméri a helyzetet (saját/ellenfél fegyverhossz-különbség, VÉ/ÉP állapot, létszámarány)
+- súlyozott véletlennel választ: taktikaváltás VAGY manőver-próba (Belharcba kerülés, Mögékerülés) — a súlyok relatívak, nem fix %, könnyen hangolható táblában (`dontesi_szabalyok()`)
+- a manőver-ellenpróba: `manőver_alap(támadó) + MP_támadó(≤4) + k10 >= manőver_alap(ellenfél) + nehézség + MP_ellenfél(≤2) (+ helyzetfüggő_mód)` (`md/066_04_manover_vegbevitele.md` + `md/066_02_manover_pontok.md` "Ellenfelhasználás" szerint — l. lejjebb a "Javítás" bekezdést)
+- a **célpont** is dönt: súlyozott véletlennel befektethet max 2 "counter" MP-t a Nehézség növelésére (`ellenfel_mp_counter_dontes()`) — a döntés a manőver rá nézve vett veszélyességétől függ (pl. a hosszú fegyveresnek katasztrofális, ha belharcba kerül, ezért nagyobb eséllyel véd ellene)
+- siker esetén a **Belharci helyzet mindkét félre** átvezetődik (megosztott, fizikai szituáció) — ez volt az egyik implementációs hiba, amit a fejlesztés közben találtunk és javítottunk (kezdetben csak a próbálkozó félre állt be, a célpont "kint maradt" a helyzetből, ezért a hosszú fegyver override sosem aktiválódott)
+
+A `harcszimulacio.spec.md` §8 táblájából hiányzó `Belharci helyzet` fegyver-override mechanikát is pótoltuk a motorban: Belharci helyzetben a hosszú fegyver (pengehossz > 0) `TÉ/VÉ` override `0`-ra esik, a rövid/belharcos fegyver (pengehossz ≤ 0) a Belharcos fortély 1.fok bónuszát kapja (`TÉ/VÉ:+2`, egyszerűsítés — a döntési AI-hoz kötött karakter feltételezetten birtokolja).
+
+### Eredmény: Belharcba kerülés ellensúly-hatása (Pika, keskeny hegyű ellen, lánc páncél)
+
+600 futás/fegyver, összevetve az alap (helyzet-mentes) motorral. A Pika (célpont) aktívan véd counter-MP-vel.
+
+| Fegyver | Alap győz | AI-val győz | Javulás |
+|---|---|---|---|
+| Tőr, kígyó / Béltépő / Kés / Tőr | 0% | 42–44% | **+42–44 pp** |
+| Levéltőr / Méregfog / Dzsambia / Vasököl | 0% | 40–41% | +40–41 pp |
+| Kriszkés / Markolatgomb | 0% | 38–39% | +38–39 pp |
+| Kő / Puszta kéz (belharcban is) / Tőr, ököl / Puszta kéz | 0% | 34–37% | +34–37 pp |
+| Tőr, Slan / Tőr, páncélszúró / Ramiera / Pugoss | 0% | 7–9% | +7–9 pp |
+
+**A minta megerősíti a felvetést**: a rövid, "közelharci" kategóriájú fegyverek (Tőr, Kés, Dzsambia, stb.), amik jogosultak a `Belharcba kerülés` manőverre (a manőver saját követelménye: "Belharcos fegyver és Közelharc harcmodor"), 0%-ról ~35-44%-ra tudják fordítani az esélyt egy Pika ellen, még úgy is, hogy a Pika (mint a manőver célpontja) aktívan próbál védekezni counter-MP-vel. A Pugoss/Tőr·páncélszúró/Tőr·Slan/Ramiera csoport gyengébb javulása (7-9 pp) abból ered, hogy ezek `pengehossz:0,5` kategóriájúak (a Tőr/Kés `pengehossz:0`) — hosszabb "rövid" fegyverrel valamivel nehezebb a szoros testi közelséget elérni.
+
+A tükör-teszt (két Pikás egymás ellen, senki se jogosult a Belharcba kerülésre) ~50%-on maradt AI-val is — ez igazolja, hogy a döntési réteg nem visz be torzítást olyan esetben, ahol a manőver eleve nem elérhető.
+
+**Javítás (2026-09-24)**: a manőver-ellenpróba kezdeti formulája hiányos volt (`manőver_alap(támadó) + MP + k10 >= nehézség`) — a `md/066_04_manover_vegbevitele.md` szerint a Célszámhoz az **ellenfél Manőver Alapja is hozzáadódik**: `manőver_alap(támadó) + MP + k10 >= manőver_alap(ellenfél) + nehézség`. A javítás után a Belharcba kerülés valamivel nehezebb (a Pikás jó HM_TÉ/HM_VÉ-je miatt), a rövid fegyverek javulása 65-77 pp-ről ~45-54 pp-re csökkent — ez reálisabb, mert korábban az ellenfél harcképzettségét egyáltalán nem vette figyelembe a próba.
+
+**Helyzetfüggő módosítók (`data/sources/manoverek.yaml`)**: a Célszámot a manőver saját, konkrét szituációs sorai is módosítják. Csak a szimulátorban számszerűsíthető kategóriák vannak bekötve — a tisztán narratív, KM-döntéses sorok (pl. "Ellenfél háttal áll", "Ellenfél pajzsa") kimaradnak, mert a Profil/Harcos modell nem tartalmaz pajzsot vagy hátrafordultság-állapotot:
+
+- **Belharcba kerülés → "Belharc körülmények"**: Erő-különbség áll a "Testméret/páncél/Erő előny/hátrány" (`-3`/`+3`) helyébe — ha a próbálkozó erősebb, könnyebb a Célszám, ha gyengébb, nehezebb.
+- **Mögékerülés → "Túlerő"**: a helyszínen lévő létszám-arány (`1:2 → 0`, `1:3 → -2`, `1:4+ → -4`) — minél nagyobb a létszámkülönbség (bármelyik irányban), annál könnyebb elvegyülni/hátba kerülni.
+
+A jelenlegi teszt-profilok (`_profil_referencia`) azonos Erővel (3) indulnak mindkét oldalon, ezért a Belharc-módosító a fenti táblákban `0`-t ad — a hatás konkrét Erő-eltérésű forgatókönyvben mérhető (l. Nyitott teendők).
+
+**Ellenfelhasználás — a célpont "counter" MP-je (`md/066_02_manover_pontok.md`)**: a manőver célpontja is befektethet max 2 MP-t a Nehézség növelésére, a dobás előtt. Ezt a döntést is súlyozott véletlen hozza (`ellenfel_mp_counter_dontes()`): minél veszélyesebb a célpontra a manőver sikere, annál nagyobb eséllyel véd ellene maximális MP-vel — pl. a Belharcba kerülés a hosszú fegyveresnek (mint a Pika) katasztrofális (a `TÉ/VÉ` override miatt), ezért 80% eséllyel próbál védekezni. Ennek beépítése után a Belharcba kerülés ellensúly-hatása a korábbi ~45-54 pp-ről ~35-44 pp-re csökkent (l. a friss táblázat fent) — ez egy realisztikusabb, "két résen táncoló" egyensúlyt ad, mint egy passzív célpont feltételezése.
+
+### Nyitott pontok a döntési AI-ban
+
+- A `Mögékerülés` manőver jelenleg csak túlerő-szituációban próbálkozik, konkrét forgatókönyv még nem méri a hatását (a `Nyitott teendők` 3. pontja).
+- A `manőver_pont` becslés egyszerűsített (nincs explicit harcmodor-összeg a Profilban, a `TÉ // 3` egy közelítés) — pontosabb Profil-mező hozzáadásával finomítható. A `manőver_alap` formula (mindkét oldalra) már a szabálykönyv szerint pontos.
+- A döntési szabályok súlyai (`dontesi_szabalyok()`) kézzel becsültek, nem hangolt értékek — ha a taktikai réteg mélyebb vizsgálatot kap, ezeket érdemes szisztematikusan tesztelni (pl. mennyire érzékeny az eredmény a súlyok arányára).
+- A "Belharc körülmények (KM)" és "Túlerő" módosítókon kívüli sorok (Ellenfél háttal áll, Ellenfél pajzsa) nincsenek bekötve — pajzs/hátrafordultság-állapot hiányzik a Profilból (l. Nyitott teendők).
+
 ## Nyitott teendők (második hangolási kör)
 
-1. **Lándzsás/kétkezes fegyverek dominanciájának vizsgálata** — a fentebb jelzett 95-100%-os győzelmi arány valószínűleg a `fegyverhossz` tábla TÉ/VÉ bónuszainak (vagy a Sebesség-büntetés hiányának) hangolást igényel.
+1. **Lándzsás/kétkezes fegyverek dominanciájának hangolása MÁR NEM feladat nyílt-terepi 1:1-ben** — ez a rendszer szándékolt viselkedése (l. Taktikai döntési AI szekció). Ha marad hangolási igény, azt a taktikai ellensúlyok (Belharcba kerülés, Mögékerülés) hatékonyságán keresztül kell mérni, nem a nyílt-terepi TÉ/VÉ bázisértéken.
 2. **k20T érzékenységi vizsgálat** — futtatni a teljes 1:1 mátrixot `K20T_FUGGETLEN = True`-val is, és összevetni, változik-e a fegyverek relatív sorrendje.
-3. **Pajzs/kétkezes harc bevonása** a Profil/Harcos modellbe, ha a védekező fegyverek (Alkarvédő, Tonfa, stb.) balanszát is vizsgálni akarjuk.
-4. **Konkrét manőverek** opt-in bekötése (pl. Precíz támadás a `pontos` extrával rendelkező fegyvereknél, Lefegyverzés a `lefegyverezhetobb` extránál) — jelenleg csak a taktika/helyzet tengelyt fedtük le, ahogy kérted.
+3. **Mögékerülés hatásának konkrét mérése** — jelenleg csak a döntési szabályok közt él, dedikált forgatókönyv (mint a Belharcba kerülésnél) még nincs rá.
+4. **Pajzs/kétkezes harc bevonása** a Profil/Harcos modellbe, ha a védekező fegyverek (Alkarvédő, Tonfa, stb.) balanszát is vizsgálni akarjuk.
+5. **További manőverek** opt-in bekötése (pl. Precíz támadás a `pontos` extrával rendelkező fegyvereknél, Lefegyverzés a `lefegyverezhetobb` extránál) — jelenleg a Belharcba kerülés és a Mögékerülés van bekötve a döntési AI-ba.
+6. **Döntési szabályok súlyainak hangolása** — a `dontesi_szabalyok()` táblában lévő relatív súlyok kézzel becsültek, érzékenységi vizsgálat még nincs rájuk.
+7. **Több Harci helyzet bevonása a döntési AI-ba** — az adatvezérelt refaktor (`fegyvergenerator_data_adapter.py`) most már ELÉRHETŐVÉ tesz minden helyzetet (Csúszós talaj, Elvesztett egyensúly, Közrefogás, Orvtámadás, Vakharc, stb.), de a döntési szabályok (`dontesi_szabalyok()`) még csak a Belharcba kerülést/Mögékerülést/alap taktikákat ismerik.
+8. **Több Taktika bevonása** — Kezdeményező, Kiváró, Plusz támadás, Tettetés, Támadás erőből most elérhető adatból, de nincs döntési szabály rájuk.
+9. **`megkötések[]`/`kombó_mód` validáció** — a taktikák kombinálhatósági szabályai (pl. Fárasztás tiltott Pengehátrányból) most betölthetők az adapterből, de a döntési AI még nem ellenőrzi őket választás előtt (jelenleg csak egy taktika lehet aktív egyszerre, ez részben fedezi a problémát).
+7. **Ellenpróba további módosítói** (Belharc fortély fok, testméret/páncél különbség, Megakasztás/Végrehajtás fázisok) — jelenleg egyszerűsített, csak a Manőver Alap (mindkét oldal) + MP + k10 vs Nehézség él.
