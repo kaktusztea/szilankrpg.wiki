@@ -149,9 +149,7 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 
 2. Fegyverhossz (n)
 
-3. Manőver bónuszok (lista)
-
-4. Akadály (utazásnál; NINCS harcérték-hatás, csak leíró/logisztikai; fegyver bemenő paraméter,
+3. Akadály (utazásnál; NINCS harcérték-hatás, csak leíró/logisztikai; fegyver bemenő paraméter,
    enum: 0/1/2, default: 0 → opcionális, csak akkor írjuk ki, ha akadályoz)
    0: nem akadályoz (alap eset, a legtöbb fegyver)
    1: lándzsa-kétfejű jellegű (pl. Alabárd, Lándzsák, Naginata, Szigony kétkezes)
