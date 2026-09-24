@@ -38,11 +38,16 @@ Adjon `VÉ` csökkentés extrát is?
 ---
 ## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély + sima páncél kombó
 
-Hogy legyen?
+Hogy legyen? Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt. Figyeljünk rá, hogy magas szinten magában a t.p. nem lesz elég védelem, tehát a kizárás nem lesz jó.
 
-Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
+```
+Aktuális (dummy) értékek - hangolni őket
+1.fok: ⭕+3 SFÉ (Faj Háttér: sáskaharcos)
+2.fok: ⭕+6 SFÉ
+3.fok: ⭕+9 SFÉ (Faj Háttér: gyíklény)
+```
 
-Figyeljünk rá, hogy magas szinten magában a t.p. nem lesz elég védelem, tehát a kizárás nem lesz jó.
+Összevetésként: [Páncél struktúra SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAra-sf%C3%A9)
 
 🟢Bálint: kiegészíteni lehessen páncél-darabokkal a természetes páncélt. Így a páncélos SFÉ ugyanannyi lesz, mint egy sima puszta bőrű embernél. Annyi a bónusz így, hogy **páncél nélkül** is lenne SFÉ-je, meg "réseken beszúrás" esetén is.
 
