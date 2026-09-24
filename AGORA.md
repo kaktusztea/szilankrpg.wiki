@@ -44,7 +44,7 @@ Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél min
 
 Figyeljünk rá, hogy magas szinten magában a t.p. nem lesz elég védelem, tehát a kizárás nem lesz jó.
 
-🟢Bálint: kiegészíteni lehessen páncél-darabokkal a természetes páncélt. Így a páncélos SFÉ ugyanannyi lesz, mint egy sima puszta bőrű embernél. Kivéve, hogy a "réseken beszúrás" esetén ÉS vért bélkül is lenne SFÉ-je.
+🟢Bálint: kiegészíteni lehessen páncél-darabokkal a természetes páncélt. Így a páncélos SFÉ ugyanannyi lesz, mint egy sima puszta bőrű embernél. Annyi a bónusz így, hogy **páncél nélkül** is lenne SFÉ-je, meg "réseken beszúrás" esetén is.
 
 🟡Márk: az idea az Aranyharanggal kapcsolatban merült fel. Itt nagyon erőltetett és visszatetsző lenne a használata. Egyszerűen összeadódik a természetes páncél a vérttel. Igen, ez egy erős kombó, de játszható fajoknál nem olyan erős a természetes páncél, hogy game breaker legyen. A krokodilok hátbőre is maxiumum egy erős bőrvértnek felel meg, az ennél erősebb lények már Bestiáriumba valók.
 
