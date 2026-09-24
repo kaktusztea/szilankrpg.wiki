@@ -67,6 +67,7 @@ Eddig nem volt mentdobás, csak egy speciális eset a Mászás képzettség leí
 
 ```
 -3 büntivel újradobás
+   rontás esetén (ami végzetes leesést okozna)
 ```
 
 ### Terv
