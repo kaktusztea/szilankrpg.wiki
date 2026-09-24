@@ -47,21 +47,6 @@ __
 <br />
 
 ---
-## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély 🕓
-
-SFÉ értékek beálítása, balanszolása.
-
-Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt.
-
-| Vért kategória  | Fizikai SFÉ | Energia SFÉ | Típus (Bónuszokhoz)     |
-| --------------- | :---------: | :---------: | ----------------------- |
-| Természetes I   |     ⭕2      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes II  |     ⭕6      |      ⭕      | Lánc alatti, Bőr alatti |
-| Természetes III |     ⭕9      |      ⭕      | Lánc alatti             |
-
-<br />
-
----
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
