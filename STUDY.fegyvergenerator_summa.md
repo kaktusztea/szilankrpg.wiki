@@ -16,7 +16,7 @@ Jelenleg tervezői eszköz, **nincs bekötve a webapp build pipeline-jába** —
 ---
 ## 1. lépés: a bemenő adat (`fegyverek.yaml`)
 
-Egy fegyver a `fegyverek.yaml`-ban egy sor. Nézzük a **Tőrkardot**, mert van 2 sebzési módja és 3 extra képessége is — jó közepes komplexitású minta:
+Egy fegyver a `fegyverek.yaml`-ban egy sor. Minta: **Tőrkard** (2 sebzési mód + 3 extra képesség).
 
 ```yaml
 - {név: "Tőrkard", kategória: kardvívó, megjegyzés: "",
@@ -24,7 +24,7 @@ Egy fegyver a `fegyverek.yaml`-ban egy sor. Nézzük a **Tőrkardot**, mert van 
    fegyver: {hossz: 3, aktorok: [pengehegy-kard, vágóél-egyenes-átlagos], fejdarab: 1, pengés: 1, erőbónusz_limit: 1}}
 ```
 
-Ez a rekord mindössze ennyit mond:
+A rekord tartalma:
 
 - fegyverhossz: `3`
 - két Aktora van: egy pengehegy és egy vágóél
@@ -32,8 +32,7 @@ Ez a rekord mindössze ennyit mond:
 - van éle (`pengés:1`)
 - az Erőbónusz csak `+1`-ig hasznosul rá (`erőbónusz_limit:1`)
 - 3 egyedi extra képessége van
-
-Minden számérték (TÉ/VÉ/SP/stb.) *innen származik le* — a rekordban egy darab harcérték sincs beírva.
+- egy darab harcérték sincs beírva — minden szám (TÉ/VÉ/SP/stb.) a `konstansok.yaml`-ból származik le
 
 ---
 ## 2. lépés: a bemenő paraméterek feloldása (`konstansok.yaml`)
@@ -55,12 +54,18 @@ pengés:
   1: {TÉ: 1, VÉ: 1, SP: 1}
 ```
 
-A `fejdarab` és a `pengés` két FÜGGETLEN paraméter:
+A `fejdarab` és a `pengés` a fegyver két külön, saját bemenő paramétere:
 
-- `fejdarab` = a fegyver fizikai darabszáma a fején (kontroll/Sebesség büntetést ad, minél több darab, annál nagyobbat)
-- `pengés` = van-e éle (harcérték-bónuszt ad: `TÉ/VÉ/SP:+1`)
-- minden fegyver saját, explicit `fejdarab` értéket kap — egy pengés fegyvernek (kard, tőr) is `fejdarab:1` kell, ugyanúgy, mint egy buzogánynak
-- ha ez a kettő összeér egy fegyveren (pl. Alabárd: `fejdarab:2` + `pengés:1`), nincs köztük extra kölcsönhatás — egyszerűen mindkét hatás önmagában adódik hozzá
+```
+fejdarab   fizikai darabszám a fegyver fején (kontroll/Sebesség büntetés, minél több
+           darab, annál nagyobb) — minden aktoros fegyver saját, explicit értéket kap
+           (egy pengés fegyvernek, pl. kard/tőr, is fejdarab:1 kell, mint a buzogánynak)
+
+pengés     van-e éle → harcérték-bónusz: TÉ/VÉ/SP:+1
+
+Egy fegyveren mindkét hatás önmagában adódik hozzá:
+  Alabárd: fejdarab:2, pengés:1
+```
 
 A fegyvernek két Aktora van, ez két külön sebzési *mód*ot eredményez:
 
@@ -95,7 +100,7 @@ vágóél-egyenes-átlagos mód:
 ---
 ## 4. lépés: az extrák — feltételes, szituációs hatások (`extrak.yaml`)
 
-A Tőrkard 3 extrája **nem** módosítja a fenti bázisértékeket — mindegyik egy `{feltétel → hatás}` pár, ami csak bizonyos helyzetben él:
+A Tőrkard 3 extrája a bázisértékektől független, szituációs `{feltétel → hatás}` pár:
 
 ```yaml
 - id: pontos
@@ -127,7 +132,7 @@ A fegyver "fonákja":
 - de gyengébb a fegyverkontroll-harcban (könnyebben elveszik/eltörik)
 - és gyengébb a zúzó fegyverek ellen (dupla VÉ-veszteség)
 
-**Fontos**: ezek a hatások jelenleg csak dokumentáció szinten léteznek — a `modok()` nem értékeli ki őket, a futásidejű kiértékelés a reactive engine jövőbeli feladata.
+**Jelenlegi állapot**: ezek a hatások dokumentáció szinten léteznek; a futásidejű kiértékelés a reactive engine jövőbeli feladata.
 
 ---
 ## 5. lépés: a kész eredmény (JSON export)

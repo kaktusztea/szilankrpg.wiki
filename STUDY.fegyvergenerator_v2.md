@@ -7,6 +7,7 @@ Minden fegyvert ezzel generálunk, ebből származnak le az értékeik - mint a 
 ## Kapcsolódik
 
 - [Példa doksi: Tőrkard generálása](STUDY.fegyvergenerator_summa)
+- [Kör-alapú harci szimuláció (hangolás)](STUDY.fegyvergenerator_harcszimulacio)
 - Agóra mágia: [Rúnázás, mágikus felszerelések](AGORA.magia#m%C3%A1gikus-felszerel%C3%A9sek---er%C5%91ss%C3%A9g-szerint)
 - Éles anyag:
   - [Varázstárgyak: Rúnamágiával felruházott tárgyak](https://github.com/kaktusztea/szilankrpg/blob/master/md/120_varazstargyak.md#r%C3%BAnam%C3%A1gi%C3%A1val-felruh%C3%A1zott-t%C3%A1rgyak)
