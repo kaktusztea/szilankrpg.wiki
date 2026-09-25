@@ -1520,3 +1520,33 @@ Ha egy KM/játékos a Fegyvergenerátorral egyedi fegyvert alkot, azt a karakter
 6. **Karakter-adatmodell hatás dokumentálása (3c)** — release-jegyzet a mentett karakterek fegyver-hivatkozásainak érvénytelenedéséről, nem blokkoló kódmódosítás.
 7. Fegyvergenerátor opcionális fejezet megírása (4. pont) — nem blokkoló, bármikor megírható a fenti lépésektől függetlenül.
 8. **Karakter-séma bővítése custom fegyverekre (4a)** — a `fegyverek[].custom` mező és a hozzá tartozó build-time/runtime kiértékelési döntés; érdemben a 4. és 5. pont UTÁN következik, mert a `custom` fegyverek kiértékelése ugyanazt a reactive engine context-építést használja, amit az 5. pont már migrált.
+
+## Fegyvergenerátor — Fegyverértékek, fegyvercsoportok értékeinek hangolása
+
+A balansz-hangolás (l. [Kör-alapú harci szimuláció](STUDY.fegyvergenerator_harcszimulacio)) **nem csak az egyes fegyverek egyedi paramétereinek módosításával** történhet — a generátor rétegzett felépítése miatt egy-egy paraméter-csoport módosítása **egyszerre sok fegyverre** hat, ami hatékonyabb (kevesebb hely, ahol hangolni kell), de kockázatosabb is (egy csoport-módosítás sok fegyvert mozgat egyszerre, nagyobb az elhibázás/mellékhatás kockázata). A hangolásnak érdemes tudatosan választania a lenti szintek közül.
+
+### Hangolási szintek (a hatókör szerint, szűktől tágig)
+
+1. **Egyedi fegyver, egyedi mező** (`data/fegyvergenerator/fegyverek.yaml`) — egy adott fegyver egy konkrét paramétere (pl. csak a "Kard, Slan" `idea` értéke). Legszűkebb hatókör, legkisebb kockázat, de 66+ fegyvernél sok apró módosítást igényelhet, ha a probléma egy egész kategóriát érint.
+2. **Fegyver-csoport, közös séma-paraméter érték** (`data/fegyvergenerator/konstansok.yaml`) — az alábbi táblák bármelyike egyszerre hat MINDEN fegyverre, ami az adott értéket használja:
+   - `fegyverhossz` — a hossz-kategória (0,1,2,3,5,7,9,12) TÉ/VÉ/SP/sebesség alapértéke. Minden fegyver, ami egy adott hossz-kategóriát használ, EGYSZERRE mozog.
+   - `aktor` — a sebzési felület (pl. `vágóél-egyenes-átlagos`, `lándzsahegy-rövid-keskeny`) saját SP/Átütés/TÉ/VÉ/Sebesség értéke. Minden fegyver, ami ugyanazt az aktort használja (pl. minden egyenes vágóélű kard), egyszerre mozog.
+   - `fejdarab` — a fejdarab-szám (0-3) Sebesség/TÉ hatása.
+   - `pengés` / `láncos` / `hajlékony` — bináris (0/1) flag-ek TÉ/VÉ/SP/Sebesség hatása.
+   - `súly` — könnyű/átlagos/nehéz/súlyos SP-vagy-Átütés + Sebesség + erő-követelmény.
+   - `idea` — a `-5..+5` minőségi szint teljes TÉ/VÉ/SP/Sebesség/súly-delta táblája.
+   - `alapanyag` — csont/kő/bronz/fa/acél/abbitacél/mithrill/lunír/feketeacél/ősfém/élőereklye/álomfém TÉ/VÉ/SP/súly/átütés/mágikus.
+   - **`sebzésjelleg_alapérték`** — zúzó/szúró/vágó-egyenes/vágó-íves/nincs saját, a páncéltól FÜGGETLEN TÉ/VÉ alapértéke (additív az Aktor bónuszához). **Jelenleg minden eleme `{TÉ: 0, VÉ: 0}`** — ez egy még KIHASZNÁLATLAN hangolási csavar: ha egy teljes sebzésjelleg (pl. az összes zúzófegyver) szisztematikusan túl gyenge/erős lenne a mátrix-elemzés szerint, itt egyetlen érték-módosítással az összes érintett fegyver egyszerre hangolható, anélkül hogy az Aktor-táblát (ami az adott jelleg minden egyedi alkategóriáját, pl. buzogányfej-tompa vs buzogányfej-szöges, egyenként tartja) érinteni kellene.
+   - `egykezes_forgatás` — a másfélkezes/kétkezes fegyverek 1-kezes (pajzs mellett) forgatási büntetése.
+   - `szálfegyver_nyélanyag` — sima/fanyelű/vasaltszárú/tömörszárú SP/súly-delta.
+   - `sebzéstípus_hátrány` — elsődleges/másodlagos/alkalmatlan sebzésmód Sebzésdobás Előny/Hátrány szintje.
+3. **Séma-szintű invariáns** (`data/fegyvergenerator/fegyverek.schema.yaml`) — a mezők megengedett tartománya/enumja (pl. `idea: -5..5`, `fejdarab: 0..3`). Ha egy hangolási ötlet a jelenlegi tartományon TÚLI értéket igényelne (pl. `idea: +6`), ez a réteg bővítendő ELŐSZÖR, különben a validátor (`fegyverek_validator.py`) elutasítja.
+4. **Motor-szintű konstans** (`fegyvergenerator_harcszimulator.py`/`_taktikai_ai.py`, pl. `K20T_FUGGETLEN`, a döntési súlyok `dontesi_szabalyok()`-ban) — ez már NEM a fegyver-adatot, hanem a HARCI MOTOR viselkedését hangolja; minden fegyverre egyformán hat, a legszélesebb, legkockázatosabb hatókör.
+
+### Munkafolyamat egy hangoláshoz
+
+1. A `fegyvergenerator_balansz_elemzes.py` mátrix-elemzésével (vagy annak bővített, jövőbeli verziójával, l. "Terv (v2)" fejezet) azonosítani, MELYIK szinten él a probléma — egy fegyver egyedi kilengése (1. szint) vagy egy egész kategória szisztematikus eltérése (2-3. szint)?
+2. A megfelelő szinten módosítani — **minél tágabb a hatókör, annál inkább kötelező a teljes mátrix újrafuttatása** utána (egy `aktor`- vagy `sebzésjelleg_alapérték`-módosítás könnyen 10+ fegyvert mozgat egyszerre, ellenőrizetlenül).
+3. A `fegyverek_validator.py` + a balansz/harcszimulátor self-testek (`fegyvergenerator_balansz.py`, `fegyvergenerator_harcszimulator.py`, `fegyvergenerator_taktikai_ai.py`) mind zöldek maradjanak a módosítás után.
+4. A konklúziót (mit, miért, milyen hatással) a STUDY.* riportba vagy a `fegyverek.yaml` érintett rekordjainak `megjegyzés` mezőjébe rögzíteni — ne csak a git history-ban éljen.
+

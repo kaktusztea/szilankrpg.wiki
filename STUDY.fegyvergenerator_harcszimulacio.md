@@ -174,9 +174,43 @@ A jelenlegi teszt-profilok (`_profil_referencia`) azonos Erővel (3) indulnak mi
 2. **k20T érzékenységi vizsgálat** — futtatni a teljes 1:1 mátrixot `K20T_FUGGETLEN = True`-val is, és összevetni, változik-e a fegyverek relatív sorrendje.
 3. **Mögékerülés hatásának konkrét mérése** — jelenleg csak a döntési szabályok közt él, dedikált forgatókönyv (mint a Belharcba kerülésnél) még nincs rá.
 4. **Pajzs/kétkezes harc bevonása** a Profil/Harcos modellbe, ha a védekező fegyverek (Alkarvédő, Tonfa, stb.) balanszát is vizsgálni akarjuk.
-5. **További manőverek** opt-in bekötése (pl. Precíz támadás a `pontos` extrával rendelkező fegyvereknél, Lefegyverzés a `lefegyverezhetobb` extránál) — jelenleg a Belharcba kerülés és a Mögékerülés van bekötve a döntési AI-ba.
-6. **Döntési szabályok súlyainak hangolása** — a `dontesi_szabalyok()` táblában lévő relatív súlyok kézzel becsültek, érzékenységi vizsgálat még nincs rájuk.
-7. **Több Harci helyzet bevonása a döntési AI-ba** — az adatvezérelt refaktor (`fegyvergenerator_data_adapter.py`) most már ELÉRHETŐVÉ tesz minden helyzetet (Csúszós talaj, Elvesztett egyensúly, Közrefogás, Orvtámadás, Vakharc, stb.), de a döntési szabályok (`dontesi_szabalyok()`) még csak a Belharcba kerülést/Mögékerülést/alap taktikákat ismerik.
-8. **Több Taktika bevonása** — Kezdeményező, Kiváró, Plusz támadás, Tettetés, Támadás erőből most elérhető adatból, de nincs döntési szabály rájuk.
+5. ✅ **Több manőver opt-in bekötése** — 2026-09-25: a döntési AI (`fegyvergenerator_taktikai_ai.py`) most a Belharcba kerülésen/Mögékerülésen felül a Belharcból kibontakozást, Felállás földről, Földrevitel, Gáncsolás, Átdobás, Pajzzsal felöklelés, Lábkirántás szálfegyverrel és Rávetődés hátulról manővereket is ismeri (mind a `Harcos.helyzet` mezőre leképezhető hatással). A maradék ~28 manőver (Fegyvertörés, Csonkolás, Feszítés/Leszorítás, stb.) állapot-mutáló hatásokat igényelne (fegyver/végtag elvesztése, azonnali halál), amit a `Harcos` modell jelenleg nem támogat — továbbra is kimaradnak, dokumentáltan.
+6. **Döntési szabályok súlyainak hangolása** — a `dontesi_szabalyok()` táblában lévő relatív súlyok kézzel becsültek, érzékenységi vizsgálat még nincs rájuk. 2026-09-25: a bővített manőver-/taktika-katalógus miatt a Tőr-vs-Pika self-test küszöbét `+30pp`→`+15pp`-re csökkentettük (mindkét oldal kapja a bővített AI-t, a Pikás is él a Lábkirántással) — ez jelzi, hogy a súlyok finomhangolása még nyitott, csak a durva arányok validáltak.
+7. ✅ **Több Harci helyzet bevonása a döntési AI-ba** — 2026-09-25: a `belharci_helyzet`, `hátulról`, `földön_fekve` helyzetek most a döntési AI manőver-eredményeként is beállíthatók (nem csak kézzel/teszt-forgatókönyvben). A többi, tisztán környezeti/passzív helyzet (Csúszós talaj, Vakharc, Tűz ruhán, stb.) még nincs bekötve — ezekhez helyszín-koncepció kellene (l. lejjebb, "Eltérő helyszínek" fejezet).
+8. ✅ **Több Taktika bevonása** — 2026-09-25: mind a 13 közelharci taktika (1 támadás, Érintő, Fárasztás, Kezdeményező, Kiváró, Öngyilkos roham, Plusz támadás, Roham, Támadás erőből, Támadó, Védő, Teljes Védekezés, Visszafogott, Tettetés) bekötve a `dontesi_szabalyok()`-ba, állapotfüggő heurisztikákkal (ÉP-arány, pengeviszony, roham-elérhetőség).
 9. **`megkötések[]`/`kombó_mód` validáció** — a taktikák kombinálhatósági szabályai (pl. Fárasztás tiltott Pengehátrányból) most betölthetők az adapterből, de a döntési AI még nem ellenőrzi őket választás előtt (jelenleg csak egy taktika lehet aktív egyszerre, ez részben fedezi a problémát).
-7. **Ellenpróba további módosítói** (Belharc fortély fok, testméret/páncél különbség, Megakasztás/Végrehajtás fázisok) — jelenleg egyszerűsített, csak a Manőver Alap (mindkét oldal) + MP + k10 vs Nehézség él.
+10. **Ellenpróba további módosítói** (Belharc fortély fok, testméret/páncél különbség, Megakasztás/Végrehajtás fázisok) — jelenleg egyszerűsített, csak a Manőver Alap (mindkét oldal) + MP + k10 vs Nehézség él.
+
+## Terv (v2) — Kiterjedt, sokváltozós balansz-felmérés és helyszín-alapú harci helyzetek
+
+> **Állapot: távoli terv, még nem kezdődött el.** Rögzítve 2026-09-25, hogy a jövőbeni munka ne vesszen el — a lenti pontok közül semelyik nincs megvalósítva.
+
+### Cél
+
+A jelenlegi (2026-09-25-i) fegyverbalansz-elemzés (`fegyvergenerator_balansz_elemzes.py`, l. `STUDY.fegyvergenerator_osszahasonlitas`) egyetlen mátrixot futtatott (66 fegyver × 5 páncélosztály × AI be/ki × tükör-harc + 1:3 túlerő). A cél egy **minél szélesebb, minél változatosabb** szimuláció-sorozat, ami messzebbre megy ennél:
+
+- **Minél több és változatosabb harcszimuláció**, minél több fegyverrel, minél több körülmény-kombinációban — nem csak a jelenlegi 2 dimenzió (páncél × AI), hanem bővítve létszámaránnyal (1:1, 1:2, 1:3, 1:5, N:N), harci helyzet-kombinációkkal, és a lenti helyszín-dimenzióval.
+- **Konklúzió**: a bővített adatból megválaszolni:
+  - Milyen a fegyverek balansza (átfogóbb, több körülményre kiterjedő kép, mint a jelenlegi)?
+  - Van olyan fegyver, ami **minden** körülmény között (túl) erős?
+  - Van olyan, ami **mindig** gyenge, függetlenül a körülménytől?
+  - Hogyan érdemes hangolni őket (konkrét TÉ/VÉ/SP javaslatok, nem csak "gyanús" jelzés)?
+
+### Eltérő helyszínek — harci helyzeteket kiváltó környezet
+
+A jelenlegi döntési AI (`fegyvergenerator_taktikai_ai.py`) csak azokat a Harci helyzeteket tudja előidézni, amik egy harcos **aktív döntéséből** (taktika/manőver) következnek (Belharci helyzet, Hátulról, Földön fekve). A `harci_helyzetek.json`-ban van viszont sok **környezeti/passzív** helyzet, amit eddig szándékosan kihagytunk (2026-09-25, korábbi döntés ebben a session-ben): Csúszós talaj, Elvesztett egyensúly, Takarásban harcolás, Vakharc (félhomály/sötét), Tűz ruhán, stb.
+
+Terv: egy **helyszín-katalógus**, ami minden helyszínhez megadja:
+
+- **kötelező kezdő helyzet** (pl. "kisváros, szűk utcákkal" → mindenki `belharci_helyzet`-ben kezd, vagy nagy eséllyel oda kerül)
+- **elérhető/gyakori helyzetek egy pool-ból, valószínűségi súllyal** (pl. "erdő, magas fűvel" → `takarásban_harcolás`, `csúszós_talaj` eséllyel felmerülhet körönként)
+- **tiltott helyzetek** (pl. "dungeon, szűk folyosó" → `lovas_harc` fizikailag kizárt)
+
+Példa helyszín-ötletek (nem véglegesített lista): "erdő, magas fűvel (lopakodás)", "kisváros, szűk utcákkal", "dungeon, szűk folyosó", "nagyváros tetői", "nyílt mező", "éjszakai csatatér (sötétség)".
+
+### Miért van elhalasztva
+
+- A helyszín-koncepció egy **új absztrakciós réteg** a `Harcos`/`kuzdelem_ai()` motor fölött (nem csak egy paraméter) — hatással van a célválasztásra, a döntési súlyokra, és valószínűleg a kör-motor kör-eleji fázisára is (mikor "dobja" a helyszín az új helyzetet).
+- A kiterjedt mátrix-futtatás (több helyszín × több létszámarány × 66 fegyver) számítási ideje minden hozzáadott dimenzióval szorzódik — a jelenlegi 1 mátrix ~2 perc, egy 5-6 helyszínt is bevonó verzió könnyen 15-20+ percre nőhet, ezt a futtatási stratégiát (gyors smoke-teszt + teljes futás elkülönítve) már a jelenlegi script is alkalmazza (`--gyors`/`--n=` kapcsolók), de bővítve kell tartani.
+- Nincs még eldöntve, hogy a helyszín-hatás **determinisztikus** (mindig ugyanaz a helyzet-készlet egy adott helyszínen) vagy **véletlenszerű pool**-ból húzott legyen — ez érdemi metodológiai döntés, amit a munka megkezdése előtt tisztázni kell (hasonlóan a §12.1 klón-csapdához: ha determinisztikus, a mátrix minden sora ugyanazt a torzítást hordozza, ami elfedheti a valós varianciát).
+
