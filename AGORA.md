@@ -7,6 +7,17 @@
 ---
 ## VÉ csökkentés K20T dobás
 
+🟡Márk II: 🟢Bálint: OK
+
+```
+k20
+- páratlan: 0
+- páros:    1
+- 10,20:    2
+```
+
+
+---
 ÚJRA kelljen dobni, tehát NE a támadó dobás `k20` értéke számítson, mert az eltorzítja az esélyeket.\
 Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát `0` értéket ad.
 
@@ -17,7 +28,8 @@ Azonos ellenfeleknél a nem-találtnál szinte mindig alacsony, tehát `0` ért�
 
 🟡Márk: nem támogatom az újradobást
 
-🟣Freevo: ??
+🟣Freevo: OK
+
 
 #### Csúnya mellékhatása a "közös kocka" verziónak
 
@@ -36,6 +48,8 @@ Torzíthatja az eredményt: minden olyan fegyver-párosítás, ahol nagy a VÉ-k
 ---
 ## [Nagy méretű lény](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.kiemelt/nagy_meretu_leny.md) fortély
 
+🔵 Agóra: várjunk a Bestagenerátorra
+
 Primer fortély legyen?  Igen/Nem
 
 - 🟢Bálint: igen, mert ÉP bónuszt ad
@@ -53,13 +67,14 @@ Adjon `VÉ` csökkentés extrát is?
 ---
 ## [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély + sima páncél kombó
 
-Hogy legyen? Valami olyan volt, hogy egyszerre nem lehet természetes páncél + páncél mint tárgy az Idea/Aura valami miatt. Figyeljünk rá, hogy magas szinten magában a t.p. nem lesz elég védelem, tehát a kizárás nem lesz jó.
+🔵 Agóra:
+- Páncél hozzáadódik.
 
 ```
-Aktuális (dummy) értékek - hangolni őket
-1.fok: ⭕+3 SFÉ (Faj Háttér: sáskaharcos)
-2.fok: ⭕+6 SFÉ
-3.fok: ⭕+9 SFÉ (Faj Háttér: gyíklény)
+Fizikai/Energia
+1.fok: +2 SFÉ (Faj Háttér: sáskaharcos)
+2.fok: +4 SFÉ
+3.fok: +6 SFÉ (Faj Háttér: gyíklény)
 ```
 
 Összevetésként: [Páncél struktúra SFÉ](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_02_SFE.md#1-p%C3%A1nc%C3%A9l-strukt%C3%BAra-sf%C3%A9)
@@ -106,6 +121,13 @@ Dobásmódosító: -3
 - KM mondja meg, hogy melyik Tulajdonság használható.
 - Az alapos pihenésig a "bevetett" Tulajdonság stabilan lecsökken.
 
+
+🔵Agóra: OK.
+- Vállalás választható (1-3)
+- Ki kell maxolni a 0 feletti részt. Pl. Vállalás: +3, Erő:+4
+  - Ekkor 0-ra csökken a Vállalás kockázat
+  - ÉS Erő: 0-ra csökken. Igen, a 3 feletti rész "pocsékba megy
+
 ### Példa mentődobásra: Mászás képzettség
 
 Szitu: Rontott Mászás képzettségpróba a szikla felénél (végzetes lenne). Ciki a helyzet, jön a Mentődobás.
@@ -127,12 +149,14 @@ Szitu: Rontott Mászás képzettségpróba a szikla felénél (végzetes lenne).
 
 ⭕ Csak fizikaiak,, vagy szellemi Tulajdonságok is beforgathatóak legyenek?
 
+🔵Agóra: Szellemit is
+
 <br />
 
 ---
 ## 🟢Bálint: Vértek hatása [Felszerelésre](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md)
 
-🔵Agóra: ezt még kidolgozni közösen.
+🔵Agóra: OK.
 
 Már megvan az `MGT` hatása harcértékre (Harckeret, TÉ(merevvértnél)), ez e mellé jönne.
 
