@@ -108,6 +108,7 @@ Ezt a hármas szintezést valahogy befűzni.
 
 - [Faj misztérium: Ember(Slan)](STUDY.faj.miszterium.ember.slan)
 - [Faj varázslatok: Ember(Slan)](STUDY.faj.varazslatok.ember.slan)
+- [Diszciplínák](STUDY.pszi.diszciplinak)
 
 <br />
 
