@@ -1,6 +1,6 @@
 # Agóra
 
-🟡Márk 🟣Freevo 🟢Bálint
+🟡Márk 🟣Freevo 🟢Bálint 🔵Agóra-döntés
 
 <br />
 
