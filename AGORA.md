@@ -4,7 +4,10 @@
 
 <br />
 
-##  [Méregrendszer TODO](TODO.meregrendszer)
+## Méregrendszer
+
+- [Éles anyag](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md)
+- [TODO](TODO.meregrendszer)
 
 Most `85 %` körül van, a kérdéses részeit befejezni.
 
