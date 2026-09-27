@@ -1,6 +1,6 @@
 > ⚠️ **AUTOMATIKUSAN GENERÁLT OLDAL — kézzel NE szerkeszd.**
 >
-> Generálva: `2026-09-27` · Forrás: `data/fegyvergenerator/*.yaml`
+> Generálva: `2026-09-27` · Forrás: `data/sources/fegyverek/*.yaml`
 
 Előállító parancs (`szilank.code` repóból):
 

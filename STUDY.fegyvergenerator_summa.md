@@ -1,7 +1,7 @@
 # Fegyvergenerátor összefoglaló
 
 - Teljes tervezési doksi: [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2)
-- Adatfájlok [itt találhatóak](https://github.com/kaktusztea/szilankrpg/tree/master/data/fegyvergenerator)
+- Adatfájlok [itt találhatóak](https://github.com/kaktusztea/szilankrpg/tree/master/data/sources/fegyverek)
 
 ## Mi ez?
 

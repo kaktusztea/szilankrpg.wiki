@@ -1,42 +1,9 @@
-# STUDY — Fegyvergenerátor: régi vs v2 fegyverkészlet összehasonlítás
+# Fegyverek — régi vs v2 generátor összehasonlítás
 
-Forrás: `data/tables/fegyverek.json` (régi, webapp runtime) vs
-`data/fegyvergenerator/fegyverek.generated.json` (v2 generátor, elsődleges mód).
-
-Generáló szkript: `code/balance/fegyverek_regi_uj_osszehasonlitas.py` (az éles repóban,
-`szilank.code`) — futtatható, újragenerálja ezt az adatot, ha a fegyverkészlet változik.
+Forrás: `data/tables/fegyverek.json` (régi, webapp runtime) vs `data/tables/fegyverek_v2.json` (v2 generátor, elsődleges mód).
 
 A Δ oszlopok az **új − régi** különbséget mutatják (pozitív = az új verzióban nagyobb).
 
-## Konklúzió
-
-A v2 generátor nem egyszerű "mindent feljebb vett" hangolás, hanem egy **strukturális
-áthelyezés a TÉ/VÉ-ről az SP-re**, különösen a lándzsás/szálfegyvereknél:
-
-- **Lándzsavívó**: TÉ átlag **-0.8**, VÉ átlag **-1.4**, SP átlag **+5.6** — a Pika/Lándzsa
-  kategóriában mindkét harcérték lejjebb ment, miközben az SP hatalmasat nőtt (pl. Pika
-  SP 2-4 → 8-10). A régi verzióban a hosszú fegyverek ereje a magas TÉ/VÉ-ben ült
-  (16/16 a Pikánál), az új verzióban inkább a sebzésben.
-- **Kardvívó**: TÉ átlag +0.8, VÉ átlag **+1.9**, SP átlag +2.3 — a kardok összességében
-  erősödtek minden dimenzióban, nagy szórással (Kard Slan-variánsok +4-5, Vívóbot +8 SP).
-- **Ostorharc**: mindhárom dimenzióban jelentősen erősödött (Ostor TÉ+4/VÉ+5/SP+4).
-- **Romboló**: TÉ átlag **-1.2**, VÉ +0.4, SP +1.2 — enyhén TÉ-gyengült, részben
-  kompenzálva VÉ/SP-vel.
-- **Közelharci**: viszonylag stabil (+0.3/+0.8/+1.2), a legkisebb elmozdulás.
-
-**Kiugró egyedi esetek**:
-- **Kard, mesterkard (1K)**: VÉ 2→8 (+6) — a legnagyobb VÉ-ugrás.
-- **Vívóbot**: SP -5→3 (+8) — teljesen más karakterű fegyver lett (negatív SP-s "gyenge,
-  gyors" helyett normál sebző).
-- **Buzogány, shadleki**: TÉ-3, VÉ-3, SP±0 — tisztán gyengült minden fronton, nincs
-  kompenzáció.
-- **Csatacsákány**: Átütés -6 — a legnagyobb átütés-csökkenés.
-- **Alabárd**: Átütés -5 (Z mód), miközben SP +6 — az Átütés-vesztést az SP-növekedés
-  valószínűleg túlkompenzálja páncélozott célok ellen is.
-
-Ha a v2 fegyverkészletet a harcszimulátorba is bevezetjük, a korábbi tükör-harc/túlerő
-elemzést újra kell futtatni vele — a Pika/Lándzsa dominanciája várhatóan más jellegű lesz
-(kevesebb tévesztés-alapú VÉ-erózió, több nyers SP-alapú kimenet).
 
 ## Kardvívó (29 db)
 
@@ -154,5 +121,15 @@ elemzést újra kell futtatni vele — a Pika/Lándzsa dominanciája várhatóan
 
 ## Új fegyvereknek nincs régi megfelelője
 
+- Garott
+- Hárító: Alkarvédő
+- Hárító: Csatakesztyű
+- Hárító: Köpeny
+- Hárító: Tonfa
+- Kis Pajzs
+- Kopja, harci
+- Kopja, torna
+- Közepes Pajzs
 - Kő
 - Lándzsa, átlagos
+- Nagy Pajzs
