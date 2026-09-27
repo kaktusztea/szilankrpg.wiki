@@ -2,6 +2,17 @@
 
 <br />
 
+## Fegyvergenerátor v2 migráció lépései
+
+`1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
+
+`2.` Harcszimulátor fejlesztése
+
+`3.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
+
+<br />
+
+---
 ## Penge → Fegyver(hossz)
 
   Két általános teendő a lentiekhez:
@@ -46,10 +57,7 @@
     - „nincs pengekorlát" → „nincs fegyverméret-korlát"
     - (a data forrás harci_akrobatika.yaml prózáját már átírtam „1 kategória"-ra → a md-t ehhez kell igazítani a konzisztenciáért)
 
----
-## Fegyvergenerátor v2 bevezetése (doksi, webapp)
-
-### Migrációs vonzatok
+## Migrációs vonzatok
 
 - "Extrák" fejezet bevezetése a szabálykönyvben -- ide gyűjteni minden extrát
 - 068_01_05_ives_fegyver.md: ez egy sima Extra lesz
@@ -58,15 +66,6 @@
 - Távharc fegyverek még a markdown to json scriptekkel generálódnak! Ezeket kell egyáltalán migrálni?
 - Pajzsok "megjegyzés" mezőjét adaptálni, frissíteni: "Legfeljebb 0.5 penge hosszú fegyver lehet a másik kézben. Minden plusz 0.5 penge TÉ:-3 büntetést ad"
 
-### Migráció lépései
-
-`1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
-
-`2.` Harcszimulátor fejlesztése
-
-`3.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
-
----
 ## Kétkezes harc konstansok
 
 A migráció után újra kell gondolni.
@@ -91,10 +90,9 @@ Hangsúlyozni, hogy ez nem a játék része. Path, hogy hol lehet belepiszkálni
 <br />
 
 ---
-## Fegyvergenerátor egyedi fegyverre?
+## Webapp: Fegyvergenerátor egyedi fegyverre
 
-
-- rejtett webapp screen?
+Rejtett screen, ami a Szilánk menüből érhető el.
 
 <br />
 
