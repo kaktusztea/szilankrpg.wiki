@@ -168,12 +168,16 @@ Mindegyik Aktorral fel kell venni a fegyvertáblázatban az adott fegyvert (elt�
 
 2. Fegyverhossz (n)
 
-3. Akadály (utazásnál; NINCS harcérték-hatás, csak leíró/logisztikai; fegyver bemenő paraméter,
-   enum: 0/1/2, default: 0 → opcionális, csak akkor írjuk ki, ha akadályoz)
+3. Akadály (hosszútávú viselet/hurcolás; NINCS harci hatás, csak logisztikai; fegyver bemenő
+   paraméter, enum: 0/1/2, default: 0 → opcionális, csak akkor írjuk ki, ha akadályoz)
    0: nem akadályoz (alap eset, a legtöbb fegyver)
-   1: lándzsa-kétfejű jellegű (pl. Alabárd, Lándzsák, Naginata, Szigony kétkezes)
-   2: ostromfegyver-jellegű (pl. Pika-k) / teljes vért / nagy pajzs → csak szekéren szállítható
+   1: lándzsa-kétfejű jellegű (pl. Lándzsák, Naginata, Szigony kétkezes)
+   2: ostromfegyver-jellegű (pl. Alabárd, Pika-k) / teljes vért / nagy pajzs → csak szekéren szállítható
+   2 felett: a karakter nem képes tartósan haladni, legfeljebb pár 10-100 métert (md/069_03)
    Megvalósítva: fegyverek.schema.yaml → akadály (EGYEDI per-fegyver érték, nem levezetett)
+   Éles fejezet (2026-09-27-i bővítés, l. commit 661539fe): md/069_03_pancel_MGT.md
+   → "Páncél MGT, Akadály" — a fogalom páncélra/pajzsra is kiterjed (nem csak fegyverre),
+   1 nap tartós viselet után Fizikai(1)/Fizikai(2) státuszt és 1/2-1/4 napi haladást okoz.
 ```
 
 <br />
@@ -326,17 +330,23 @@ Megjegyzés: Az íves Aktorok SP-ben erősebbek, mint az egyenes társaik, cser�
 
 ```
 fegyverhossz kategória
-   0:  TÉ/VÉ: 0, SP:+0, Sebesség:5   🔗 forgatás: egykezes
-   1:  TÉ/VÉ: 1, SP:+1, Sebesség:5   🔗 forgatás: egykezes
-   2:  TÉ/VÉ: 2, SP:+2, Sebesség:5   🔗 forgatás: egykezes
-   3:  TÉ/VÉ: 3, SP:+3, Sebesség:6   🔗 forgatás: egykezes
-   5:  TÉ/VÉ: 5, SP:+4, Sebesség:6   🔗 forgatás: másfélkezes
-   7:  TÉ/VÉ: 7, SP:+5, Sebesség:7   🔗 forgatás: kétkezes, Beszorított(2)
-   9:  TÉ/VÉ: 9, SP:+5, Sebesség:8   🔗 forgatás: kétkezes, Beszorított(2)
+   0:  TÉ/VÉ: 0, SP:+0, Sebesség:5   🔗 forgatás: egykezes,    Felszerelés pont: 0
+   1:  TÉ/VÉ: 1, SP:+1, Sebesség:5   🔗 forgatás: egykezes,    Felszerelés pont: 0
+   2:  TÉ/VÉ: 2, SP:+2, Sebesség:5   🔗 forgatás: egykezes,    Felszerelés pont: 0
+   3:  TÉ/VÉ: 3, SP:+3, Sebesség:6   🔗 forgatás: egykezes,    Felszerelés pont: 0
+   5:  TÉ/VÉ: 5, SP:+4, Sebesség:6   🔗 forgatás: másfélkezes, Felszerelés pont: 1
+   7:  TÉ/VÉ: 7, SP:+5, Sebesség:7   🔗 forgatás: kétkezes,    Felszerelés pont: 2, Beszorított(2)
+   9:  TÉ/VÉ: 9, SP:+5, Sebesség:8   🔗 forgatás: kétkezes,    Felszerelés pont: 2, Beszorított(2)
     → Beszorított(2): ha az ellenfél bejut, TÉ:0 ÉS VÉ:0 → SZITUÁCIÓS harci helyzet (minden pengeméretre azonos, nem a bázisérték)
     → csatafegyver
     → példa: Csatakard (zweihandler)
-  12:  TÉ/VÉ:12, SP:+5, Sebesség:9  🔗 forgatás: kétkezes
+  12:  TÉ/VÉ:12, SP:+5, Sebesség:9  🔗 forgatás: kétkezes,    Felszerelés pont: 2
+
+  → Felszerelés pont (md/010_03_06, md/068_01_13): KIZÁRÓLAG a forgatás-kategóriától függ
+    (egykezes:0 / másfélkezes:1 / kétkezes:2) — a "súly" tengely NEM számít bele. A
+    Felszerelés keret (2 + Erő) fölötti túlcsordulás pontonként 1 Felszerelés MGT
+    (-1 TÉ, -1 Harckeret). Éles szabályrendszerbe MÉG NINCS bevezetve (csak a v2
+    fegyvergenerátorban él, l. konstansok.yaml → fegyverhossz → felszerelés_pont).
 
 aktorok 🔁   (⚠️ mérvadó értékek: lásd "Aktorok → SP értékek" szekció)
   • botvég
@@ -505,7 +515,6 @@ szálfegyver nyélanyag   (a súly/SP hatás a modellben; lásd konstansok.yaml 
   • tömörszárú
     • SP:+1
     • súly:+2 kategória
-    • +1 Felszerelés pontot foglal (nehéz cipelni)
 
 erőbónusz_limit   (az SP-re alkalmazható Erőbónusz felső plafonja; EGYEDI per-fegyver érték → nem levezetett)
   • 99 = nincs plafon (default; a legtöbb fegyver)
@@ -1242,7 +1251,7 @@ kapcsolódások és tudatos eltérések:
 - **Lándzsa + nagy pajzs ↔ Alakzatharc** (`ADR.alakzatharc`): a falanx-erő a külön Alakzatharc alrendszerből jön (képzettség-gate, pengeméret VÉ-csökkentés sávok), nem a fegyverből. Ez erősíti a balanszot: az egyéni fegyver gyenge (`SP−4`), az erő csak alakzatban, gate mögött bomlik ki.
 - **'pontos' paraméter ↔ Pontra támadás** (`ADR.sebzes.bonusz.erzekeny.pontokra`): a Harci anatómia fortély ad `+2 SP/fok`-ot (csak vértmentes ponton). Ez alátámasztja, hogy a szúró ne kapjon flat TÉ-t → az átfedést az ADR is kerüli.
 - **Feketeacél "Chi-harcban törhetetlen" ↔ `ADR.slan.chi.harc`** (Mara-Sequor anyaga).
-- **Felszerelés pont** (`ADR.felszereles`): keret `2 + Erő`, közepes 1 / nagy 2 pont. A tömörszárú `+1 Felszerelés pont` és az övön hordható paraméterek ebbe illeszkednek.
+- **Felszerelés pont** (`ADR.felszereles`): keret `2 + Erő`, közepes 1 / nagy 2 pont. A generátorban a `fegyverhossz` kategória forgatásából levezetett (egykezes 0 / másfélkezes 1 / kétkezes 2, l. "Fegyverparaméterek" szekció) — a `tömörszárú` szálfegyver-nyélanyag már a `súly:+2 kategória` deltán át hat, nem önálló Felszerelés-forrás.
 
 **Tudatos eltérések (az új rendszer célja szerint):**
 - **Sebzésjelleg × páncél mátrix (bónusz + büntetés)** → az éles `csak bónusz` + egyetlen SFÉ modellhez képest. Indoklás és kognitív-teher elemzés: lásd a Sebzésjellegek → mátrix szekció keretes megjegyzését.
@@ -1378,7 +1387,7 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk → 
 
 - **Alabárd ne legyen "ultimate fegyver"**
   - igazolva, hogy nem az.
-  - A 3 mód (vágó-íves-nagy / lándzsahegy-szúró / buzogányfej-zúzó) látszólag mindent tud, DE a tempó-teszt szerint az **egyik legalacsonyabb throughput** (lassú: Sebesség `12–13`), és minden dedikált fegyver megveri a saját terepén. Fonák-csomag: lassú + nehéz (Erő-követelmény) + fanyelű (Fegyvertörés `+2` ellene) + akadály `1` + **mód-váltás tempó-költség** (egy összecsapásban gyakorlatilag 1 módot használsz). A sokoldalúság **stratégiai** (ellenfélhez mód-választás), nem **taktikai** (nem spammelhető). Értékei maradnak.
+  - A 3 mód (vágó-íves-nagy / lándzsahegy-szúró / buzogányfej-zúzó) látszólag mindent tud, DE a tempó-teszt szerint az **egyik legalacsonyabb throughput** (lassú: Sebesség `12–13`), és minden dedikált fegyver megveri a saját terepén. Fonák-csomag: lassú + nehéz (Erő-követelmény) + fanyelű (Fegyvertörés `+2` ellene) + akadály `2` + **mód-váltás tempó-költség** (egy összecsapásban gyakorlatilag 1 módot használsz). A sokoldalúság **stratégiai** (ellenfélhez mód-választás), nem **taktikai** (nem spammelhető). Értékei maradnak.
 
 - **buzogányfej-szöges sebzésjellege**
   - **Zúzó** (a szöges kialakítás a páncélba nyomódik, mint a tollas buzogány)
