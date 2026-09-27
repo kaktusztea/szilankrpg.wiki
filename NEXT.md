@@ -2,10 +2,21 @@
 
 <br />
 
-## Fegyvergenerátor bevezetése (doksi, webapp)
+## Fegyvergenerátor v2 bevezetése (doksi, webapp)
 
 - [v1: auto balansz előtt](STUDY.fegyvergenerator_v1)
 - [v2: auto balansz után](STUDY.fegyvergenerator_v2)
+
+`1.` data/docs/harcszimulacio.spec.md: mik a "nyitott kérdések"
+
+`2.` Fegyvergenerátor migráció végrehajtása feat/fegyver_v2 branch alatt
+
+`3.` Ár: származtatott. A standard fanyelű lándzsa az 1x.
+Paraméterek adjanak szorzót.
+
+`4.` Harcszimulátor fejlesztése
+
+`5.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
 
 ### Webapp
 
@@ -27,6 +38,14 @@
 - "Szilánk elemzés: Láncolt tápolás" doksit átnézni
 - Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
 - Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat és egyszerűsíteni őket
+
+<br />
+
+---
+## Szilánk elemzések átnézése
+
+- Szilánk elemzés: fortély táp
+- Szilánk elemzés: képzettség táp
 
 <br />
 
