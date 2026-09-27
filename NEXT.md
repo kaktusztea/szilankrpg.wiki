@@ -7,16 +7,14 @@
 - [v1: auto balansz előtt](STUDY.fegyvergenerator_v1)
 - [v2: auto balansz után](STUDY.fegyvergenerator_v2)
 
-`1.` data/docs/harcszimulacio.spec.md: mik a "nyitott kérdések"
+`1.` Fegyvergenerátor migráció végrehajtása feat/fegyver_v2 branch alatt
 
-`2.` Fegyvergenerátor migráció végrehajtása feat/fegyver_v2 branch alatt
-
-`3.` Ár: származtatott. A standard fanyelű lándzsa az 1x.
+`2.` Ár: származtatott. A standard fanyelű lándzsa az 1x.
 Paraméterek adjanak szorzót.
 
-`4.` Harcszimulátor fejlesztése
+`3.` Harcszimulátor fejlesztése
 
-`5.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
+`4.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
 
 ### Webapp
 
