@@ -10,7 +10,14 @@
 ### Webapp
 
 - migrálni v2-re
-- kattintás a fegyver nevén: minden adata, megjegyzések megjelennek.
+- Fegyverek táblázatban rányomok a fegyver nevére, részletes adatokat ad:
+  - aktorok
+  - melyik elsődleges/másodlagos
+- Sebződobásnál
+  - "másodlagos" gombnál a játékos ki tudja választani, melyik aktorral támad épp
+  - választhatja az ellen páncéltípust -- auto kalkuláció
+  - a teljes sebzésmód vs páncél mátrix táblázat is legyen látható valahol
+
 
 <br />
 
