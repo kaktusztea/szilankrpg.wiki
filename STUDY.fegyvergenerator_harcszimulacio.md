@@ -1,6 +1,6 @@
 # Fegyvergenerátor — Kör-alapú harci szimuláció (első hangolási kör)
 
-> Kapcsolódik: [Fegyvergenerátor](STUDY.fegyvergenerator_v2) · [Fegyvergenerátor — Tőrkard példa](STUDY.fegyvergenerator_summa)
+> Kapcsolódik: [Fegyvergenerátor](STUDY.fegyvergenerator_v2) · [Fegyvergenerátor — Tőrkard példa](STUDY.fegyvergenerator_pelda)
 >
 > Script: `code/balance/fegyvergenerator_harcszimulator.py` · Futtatás: `python3 code/balance/fegyvergenerator_harcszimulator.py`
 
