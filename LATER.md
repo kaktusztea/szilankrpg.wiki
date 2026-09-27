@@ -9,6 +9,13 @@ Pótolni a hiányzó részeket.
 <br />
 
 ---
+## ### Fegyergenerátor implementáció webapp alatt
+
+Külön fülre tegyük benne a generátort.
+
+<br />
+
+---
 ## [webapp data layer egyszerüsítések](ADR.webapp.datalayer.egyszerusitesek)
 
 Átnézni. Óvatosan, mert sok helyen elvészhet a mechanika alkalmazási lánc!
