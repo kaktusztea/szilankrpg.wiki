@@ -1,11 +1,10 @@
 # Agóra
 
-🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+🟡Márk 🟣Freevo 🟢Bálint
 
 <br />
 
----
-##  [Méregrendszer](TODO.meregrendszer)
+##  [Méregrendszer TODO](TODO.meregrendszer)
 
 Most `85 %` körül van, a kérdéses részeit befejezni.
 

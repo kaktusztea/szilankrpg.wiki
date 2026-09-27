@@ -1,6 +1,6 @@
 # Agóra - Mágia
 
-🟡Márk 🟣Freevo 🔵Miki 🔴Attila ⚫Dávid 🟢Bálint
+🟡Márk 🟣Freevo 🟢Bálint
 
 <br />
 
@@ -221,8 +221,9 @@ Példa:
 ---
 ## Plusz Mágia akarat ÉP-ből
 
+Beveted az életerődet. Csak bizonyos Tradícióknál
 
-
+<br />
 
 ---
 ## Távoli nagy `E` kitörés: lassabban jön létre @🟣Freevo

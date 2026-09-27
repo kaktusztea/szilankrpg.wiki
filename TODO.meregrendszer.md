@@ -1,6 +1,5 @@
 # Méregrendszer
 
-
 ### Éles anyagok és hiányosságaik
 
 - [Méregrendszer, mérgek főoldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
@@ -8,6 +7,7 @@
   - [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_meregerzekeles.md): Méregkeverés próba alap célszám
 - [Meregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md): Megjegyzések bekezdés alatti részek konszolidálása
 
+<br />
 
 ---
 ## Külső RPG anyagok feldolgozása a témában
