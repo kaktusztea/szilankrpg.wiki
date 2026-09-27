@@ -6,14 +6,15 @@ Mennyivel, milyen kockával, módosítóval csökkentsen a támadó Védő Ért�
 ---
 ## Megoldási modellek
 
-- ✅ `MODELL-B`: k20 tízes része: jó, mert gyors, egyszerű
+- ✅ `MODELL-B`: k20 egyes része páros/páratlan/nullás: jó, mert gyors, egyszerű
+- ❌ `MODELL-B`: k20 tízes része: jó, mert gyors, egyszerű, de eltorzítja az azonos erejű karakterek harcának végét (nem talált -> mindig 0)
 - ❌ `MODELL-C`: Nagykocka / Kiskocka
   - Rossz, mert több ellenfél talán túl gyorsan veri le a VÉ-t
 - ❌ `MODELL-D`: kiskocka+1 / kiskocka-1
 
 <br />
 
-## ⚜️`MODELL-A`: k20 páros/páratlan/nullás
+## ⚜️`MODELL-A`: k20 egyes része páros/páratlan/nullás
 
 ```
 k20P == k20 egyes része páratlan/páros/nullás
