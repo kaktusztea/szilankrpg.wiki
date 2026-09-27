@@ -6,14 +6,47 @@ Mennyivel, milyen kockával, módosítóval csökkentsen a támadó Védő Ért�
 ---
 ## Megoldási modellek
 
-- ✅ `MODELL-A`: k20 tízes része: jó, mert gyors, egyszerű
-- ❌ `MODELL-B`: Nagykocka / Kiskocka
+- ✅ `MODELL-B`: k20 tízes része: jó, mert gyors, egyszerű
+- ❌ `MODELL-C`: Nagykocka / Kiskocka
   - Rossz, mert több ellenfél talán túl gyorsan veri le a VÉ-t
-- ❌ `MODELL-C`: kiskocka+1 / kiskocka-1
+- ❌ `MODELL-D`: kiskocka+1 / kiskocka-1
 
 <br />
 
-## ⚜️`MODELL-A`: k20 tízes része
+## ⚜️`MODELL-A`: k20 páros/páratlan/nullás
+
+```
+k20P == k20 egyes része páratlan/páros/nullás
+
+0: 1,3,5,7,9,11,13,15,17,19
+1: 2,4,6,8,12,14,16,18
+2: 10,20
+```
+
+### Fegyverméret - pengehátrány
+
+```
+VÉ csökkentés
+  k20P
+```
+
+### Fegyverméret - Azonos
+
+```
+Mindkét fél csökkentése
+  1 + k20P
+```
+
+### Fegyverméret - 1 pengés előny
+
+```
+VÉ csökkentés
+  2 + k20P
+```
+
+<br />
+
+## ⚜️`MODELL-B: k20 tízes része
 
 ```
 "k20T" rövidítés == k20 tízes része
@@ -48,7 +81,7 @@ VÉ csökkentés
 <br />
 
 ---
-## ⚜️`MODELL-B`: Nagykocka / Kiskocka
+## ⚜️`MODELL-C`: Nagykocka / Kiskocka
 
 Az **Előnyös** helyzetű támadó k100 dobásának 2 kockájából a nagyobbik értékűvel csökkenti ellenfele Védő Értékét (`59 → 9`).
 
@@ -62,7 +95,7 @@ Az **Hátrányos** helyzetű támadó k100 dobásának 2 kockájából a kisebbi
 <br />
 
 ---
-## ⚜️`MODELL-C`: kiskocka+1 / kiskocka-1
+## ⚜️`MODELL-D`: kiskocka+1 / kiskocka-1
 
 Legalább `1` penge fegyverméret különbségnél:
   - Előnyös helyzetű támadó: (`kiskocka+1`)-el csökkent (`k100`)
