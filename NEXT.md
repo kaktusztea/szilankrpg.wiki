@@ -21,17 +21,6 @@
 
   Ezek nem egyszerű szócserék → a régi 0–5 „penge" méret-skála konkrét értékeit (0.5, 1 penge) át kell képezni az új fegyverhossz-kategóriára (0–12), és a hangolt konstansokhoz.
 
-  - md/065_04_04_ketkezes_harc.md → teljes szabály-újraírás (a legnagyobb tétel)
-    - „SUM Pengeméretek" → fegyverhossz-összeg fogalomra
-    - a levonási képlet: 0.5-ös osztó → hangolt 2 (a data/sources/konstansok.yaml kétkezes_harc_fegyverlevonás_osztó: 2 szerint)
-    - a limit: „Max 2 × 1 penge" → hangolt 6 (kétkezes_harc_max_fegyverméret: 6)
-    - a két teljes példaszámítás (-0 = 0 / 0.5, -3 = 1.5 / 0.5) újraszámolása az új skálán és osztóval
-
-  - md/064_03_peldaharc.md → a példaharc fegyver-méretei
-    - „Hosszú kard (1 penge)" → a Hosszú kard tényleges fegyverhossz-kategóriája
-    - „Rövidkard (0.5 penge)" → a Rövidkard tényleges fegyverhossz-kategóriája
-    - (a méretek a data/tables/fegyverek_v2.json-ból veendők, hogy a példa a valós adathoz igazodjon)
-
   - md/066_05_altalanos_manoverek.md → manőver-követelmények méret-értékei
     - „±2 (1 penge különbségenként)" → fegyverhossz-kategória különbség egységre
     - „Minimum 0.5 penge nagyságú fegyver ellen" → fegyverhossz-kategóriára
