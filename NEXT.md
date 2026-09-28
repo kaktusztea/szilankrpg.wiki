@@ -2,15 +2,6 @@
 
 <br />
 
-## Fegyvergenerátor v2 migráció lépései
-
-`1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
-
-`2.` Harcszimulátor fejlesztése
-
-`3.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
-
-<br />
 
 ---
 ## Migrációs vonzatok
@@ -21,19 +12,13 @@
 - 068_02_kozelharci_fegyverek.md: Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
 - Távharc fegyverek még a markdown to json scriptekkel generálódnak! Ezeket kell egyáltalán migrálni?
 
-## Kétkezes harc konstansok
+## Fegyverek
 
-A migráció után újra kell gondolni.
+`1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
 
-```
-SUM Pengeméret
-  korábban: 2
-  work érték: 6
+`2.` Harcszimulátor fejlesztése
 
-Fegyverhossz levonás
-  korábban:   0.5
-  work érték: 2
-```
+`3.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
 
 <br />
 
@@ -56,16 +41,9 @@ Fegyver v2-ben van:
 <br />
 
 ---
-## Szabálykönyv-fejezet a FG leírásáról
+## Szabálykönyv-fejezet a Fegyvergenerátorról
 
 Hangsúlyozni, hogy ez nem a játék része. Path, hogy hol lehet belepiszkálni.
-
-<br />
-
----
-## Webapp: Fegyvergenerátor egyedi fegyverre
-
-Rejtett screen, ami a Szilánk menüből érhető el.
 
 <br />
 
@@ -101,6 +79,13 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 
 - Történelemismeret
 - Humán ismeret próbák
+
+<br />
+
+---
+## Webapp: Fegyvergenerátor egyedi fegyverre
+
+Rejtett screen, ami a Szilánk menüből érhető el.
 
 <br />
 
