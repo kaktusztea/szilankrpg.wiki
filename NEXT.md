@@ -29,6 +29,27 @@ A régi process_fegyverek.py-ról a fegyverek_v2.json-ra. Ez egy architekturáli
 
 A pajzs jelenleg kerülő-utas: fegyverek_fixed.json → generált 068_09 md → régi process_fegyverek.py visszaolvassa → pajzsok.json → webapp. A régi pajzs_pattern.json ág még él. A tiszta megoldás: a webapp a fegyverek_v2.json-ra álljon át a pajzsokhoz is, és a régi pajzs-ág kivezetése.
 
+### Fegyvertáblázat szabálykönyv oldalainak tetejére
+
+Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
+
+<br />
+
+---
+### Erő-követelmény mechanika
+A súly fegyverparaméternél definiálva:
+  - nehéz súly → Erő-követelmény: 2
+  - súlyos súly → Erő-követelmény: +3
+
+### Fárasztás érték
+
+data layerbe
+
+### Refaktor
+
+- egész v2-re
+- konstansok kimozgatása konstansok.yaml alá
+
 <br />
 
 ---
@@ -36,11 +57,13 @@ A pajzs jelenleg kerülő-utas: fegyverek_fixed.json → generált 068_09 md →
 
 `1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
 
-`2.` `feat/fegyver_v2` merge
+`2.` Segédlet PDF frissítése v2-re
 
-`3.` Harcszimulátor fejlesztése
+`3.` `feat/fegyver_v2` merge
 
-`4.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
+`4.` Harcszimulátor fejlesztése
+
+`5.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
 
 <br />
 
