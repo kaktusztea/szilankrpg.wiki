@@ -13,9 +13,11 @@
 
 `1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
 
-`2.` Harcszimulátor fejlesztése
+`2.` `feat/fegyver_v2` merge
 
-`3.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
+`3.` Harcszimulátor fejlesztése
+
+`4.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
 
 <br />
 
