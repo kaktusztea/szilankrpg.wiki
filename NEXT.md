@@ -4,7 +4,30 @@
 
 ## Migrációs vonzatok
 
-068_02_kozelharci_fegyverek.md: Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
+### 068_02_kozelharci_fegyverek.md
+
+Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
+
+### cél_páncél VÉ/SFÉ-hatású extrák
+
+(Meneth sfe_duplazodik, Béltépő, pocsek_vedekezo_pancelos_ellen)
+
+Koncepcionális kérdés: a statikus fegyver-VÉ/SFÉ nem függhet dobásonként változó ellenfél-páncéltól. Tervezési döntést igényel (külön "feltételezett ellenfél páncél" state, vagy reactive context). Ez a te döntésed.
+
+### Fegyver Idea implementáció - holt mező → rules.json
+
+A fegyverek[].idea [-5;+5] mező létezik és szerializálódik, de egyetlen kalkuláció sem használja a webappban.
+A generátor Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható, ha a rules.json-ban implementálódik. A napló ezt a migráció 1. blokkoló lépésének is jelöli.
+
+### Egységes effekt-modell (§42 - 2-3. fázis)
+
+A reactive engine általános feltétel→hatás kiértékelése az extrak.yaml-hez.
+
+### Pajzs pipeline kivezetése
+
+A régi process_fegyverek.py-ról a fegyverek_v2.json-ra. Ez egy architekturális tisztítás.
+
+A pajzs jelenleg kerülő-utas: fegyverek_fixed.json → generált 068_09 md → régi process_fegyverek.py visszaolvassa → pajzsok.json → webapp. A régi pajzs_pattern.json ág még él. A tiszta megoldás: a webapp a fegyverek_v2.json-ra álljon át a pajzsokhoz is, és a régi pajzs-ág kivezetése.
 
 <br />
 
