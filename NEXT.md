@@ -2,16 +2,13 @@
 
 <br />
 
-
----
 ## Migrációs vonzatok
 
-- fegyverek.yaml kivezetése, az összehasonlítást majd git branch-ekkel megoldjuk
-- "Extrák" fejezet bevezetése a szabálykönyvben -- ide gyűjteni minden extrát
-- 068_01_05_ives_fegyver.md: ez egy sima Extra lesz
-- 068_02_kozelharci_fegyverek.md: Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
-- Távharc fegyverek még a markdown to json scriptekkel generálódnak! Ezeket kell egyáltalán migrálni?
+068_02_kozelharci_fegyverek.md: Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
 
+<br />
+
+---
 ## Fegyverek
 
 `1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
@@ -71,6 +68,13 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 
 - Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
 - Túlbonyolított, gördülékenységet, sebességet blokkoló részek egyszerűsítése.
+
+<br />
+
+---
+## Távharc fegyverek - data layer
+
+Még a markdown to json scriptekkel generálódnak. Ezeket kell majd migrálni?
 
 <br />
 

@@ -1,6 +1,6 @@
-# Fegyverek — régi vs v2 generátor összehasonlítás
+# Fegyverek - régi vs v2 generátor összehasonlítás
 
-Forrás: `data/tables/fegyverek.json` (régi, webapp runtime) vs `data/tables/fegyverek_v2.json` (v2 generátor, elsődleges mód).
+Forrás: `archive/data_fegyverek_v1/fegyverek.json` (kivezetett v1) vs `data/tables/fegyverek_v2.json` (v2 generátor, elsődleges mód).
 
 A Δ oszlopok az **új − régi** különbséget mutatják (pozitív = az új verzióban nagyobb).
 
