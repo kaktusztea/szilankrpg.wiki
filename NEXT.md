@@ -13,47 +13,13 @@
 <br />
 
 ---
-## Penge → Fegyver(hossz)
-
-  Két általános teendő a lentiekhez:
-  - Méret-érték forrás: a konkrét fegyverhossz-kategóriák a data/tables/fegyverek_v2.json-ból, a kétkezes osztó/max a data/sources/konstansok.yaml-ból veendők → hogy az éles szöveg a valós adathoz igazodjon.
-  - Generált táblázatok (068_03, 068_09): a megjegyzés-mezőket a data/sources/fegyverek/ forrásban kell módosítani, nem a generált md-ben, különben a sync_fegyvertablazatok.py felülírja.
-
-  Ezek nem egyszerű szócserék → a régi 0–5 „penge" méret-skála konkrét értékeit (0.5, 1 penge) át kell képezni az új fegyverhossz-kategóriára (0–12), és a hangolt konstansokhoz.
-
-  - md/066_05_altalanos_manoverek.md → manőver-követelmények méret-értékei
-    - „±2 (1 penge különbségenként)" → fegyverhossz-kategória különbség egységre
-    - „Minimum 0.5 penge nagyságú fegyver ellen" → fegyverhossz-kategóriára
-    - „legfeljebb 1 penge hosszú hegyes szúrófegyver" → fegyverhossz-kategóriára
-
-  - md/067_01_lovas_harc_szabalyai.md → lovas fegyverméret-bónusz
-    - „Fegyverméretre +1 penge bónusz" → „+1 kategória" (a data fegyverhossz +1 mod szerint)
-    - „Minimum pengeméret: 1" → „Minimum fegyverméret: 1 kategória"
-
-  - md/065_01_02_semleges_helyzetek.md → közelharci méret-korlát
-    - „Max 0 penge hosszú fegyver" → „Max 0 fegyverhossz-kategória" (a 0 érték érvényes, csak az egység-megfogalmazás cserélendő)
-
-  - md/068_03_kardvivo_fegyverek.md → fegyvertáblázat megjegyzés
-    - Hárító: Köpeny sor „legfeljebb 1 penge hosszú fegyver ellen hárít" → fegyverhossz-kategóriára
-    - (megjegyzés: ez generált táblázat → a forrás data/sources/fegyverek/-ben módosítandó, nem közvetlenül a md-ben, hogy a következő generálás ne írja felül)
-
-  - md/068_09_pajzs_fegyverek.md → pajzs-fegyvertáblázat megjegyzés
-    - Nagy Pajzs sor „Legfeljebb 0.5 penge... Minden plusz 0.5 penge TÉ:-3" → fegyverhossz-kategóriára
-    - (szintén ellenőrizni, hogy generált-e → a forrásban módosítandó)
-
-  - md/fortelyok.harci/harci_akrobatika.md → fortély méret-korlát
-    - „össz pengehossza nem lehet nagyobb, mint 1 penge" → fegyverhossz-összeg + kategória
-    - „nincs pengekorlát" → „nincs fegyverméret-korlát"
-    - (a data forrás harci_akrobatika.yaml prózáját már átírtam „1 kategória"-ra → a md-t ehhez kell igazítani a konzisztenciáért)
-
 ## Migrációs vonzatok
 
+- fegyverek.yaml kivezetése, az összehasonlítást majd git branch-ekkel megoldjuk
 - "Extrák" fejezet bevezetése a szabálykönyvben -- ide gyűjteni minden extrát
 - 068_01_05_ives_fegyver.md: ez egy sima Extra lesz
 - 068_02_kozelharci_fegyverek.md: Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
-- 068_03,4,5,6: az alsó speciális leírásokat hozzáigazítani
 - Távharc fegyverek még a markdown to json scriptekkel generálódnak! Ezeket kell egyáltalán migrálni?
-- Pajzsok "megjegyzés" mezőjét adaptálni, frissíteni: "Legfeljebb 0.5 penge hosszú fegyver lehet a másik kézben. Minden plusz 0.5 penge TÉ:-3 büntetést ad"
 
 ## Kétkezes harc konstansok
 
@@ -68,6 +34,24 @@ Fegyverhossz levonás
   korábban:   0.5
   work érték: 2
 ```
+
+<br />
+
+---
+## Felszerelés és Akadály
+
+Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
+
+- 068_01_11_fegyver_mozgasgatlo_hatasa.md
+- 069_03_pancel_MGT.md
+    - Akadály: 0,1,2
+- 082_statuszok.md -- Fegyver/Pajzs akadályoztatása (1, 2)
+- 010_03_06_felszereles.md
+
+Fegyver v2-ben van:
+- súly: nehéz
+- akadály: 0,1,2
+- Extrák: övön_hordható
 
 <br />
 
