@@ -8,12 +8,6 @@
 
 Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
 
-### Pajzs pipeline kivezetése
-
-A régi process_fegyverek.py-ról a fegyverek_v2.json-ra. Ez egy architekturális tisztítás.
-
-A pajzs jelenleg kerülő-utas: fegyverek_fixed.json → generált 068_09 md → régi process_fegyverek.py visszaolvassa → pajzsok.json → webapp. A régi pajzs_pattern.json ág még él. A tiszta megoldás: a webapp a fegyverek_v2.json-ra álljon át a pajzsokhoz is, és a régi pajzs-ág kivezetése.
-
 ### Fegyver Idea implementáció - holt mező → rules.json
 
 A fegyverek[].idea [-5;+5] mező létezik és szerializálódik, de egyetlen kalkuláció sem használja a webappban.
