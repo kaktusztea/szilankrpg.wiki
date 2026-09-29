@@ -4,14 +4,6 @@
 
 ## Migrációs vonzatok
 
-### csekkolni, hogy a fegyver harcértékek
-
-Jól megjelennek-e a táblázatban a migráció után
-
-### 068_02_kozelharci_fegyverek.md
-
-Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
-
 ### cél_páncél VÉ/SFÉ-hatású extrák
 
 - Meneth: sfe_duplazodik extra
