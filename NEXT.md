@@ -13,6 +13,7 @@ Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hang
 A fegyverek[].idea [-5;+5] mező létezik és szerializálódik, de egyetlen kalkuláció sem használja a webappban.
 A generátor Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható, ha a rules.json-ban implementálódik. A napló ezt a migráció 1. blokkoló lépésének is jelöli.
 
+---
 ### webapp fegyver infók
 
 Fegyverek táblázatban rányomok a fegyver nevére, részletes adatokat ad:
