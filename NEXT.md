@@ -4,23 +4,9 @@
 
 ## Migrációs vonzatok
 
-### cél_páncél VÉ/SFÉ-hatású extrák
+### Fegyvertáblázat szabálykönyv oldalainak tetejére
 
-- Meneth: sfe_duplazodik extra
-- Béltépő, pocsek_vedekezo_pancelos_ellen extra
-
-Ezek statikus fegyver-VÉ/SFÉ-t módosítanának, ami koncepcionálisan nem illik a dobásonként változó, popup-szintű ellenfél-páncél adathoz; külön tervezési döntést igényel.
-
-Koncepcionális kérdés: a statikus fegyver-VÉ/SFÉ nem függhet dobásonként változó ellenfél-páncéltól. Tervezési döntést igényel (külön "feltételezett ellenfél páncél" state, vagy reactive context). Ez a te döntésed.
-
-### Fegyver Idea implementáció - holt mező → rules.json
-
-A fegyverek[].idea [-5;+5] mező létezik és szerializálódik, de egyetlen kalkuláció sem használja a webappban.
-A generátor Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható, ha a rules.json-ban implementálódik. A napló ezt a migráció 1. blokkoló lépésének is jelöli.
-
-### Egységes effekt-modell (§42 - 2-3. fázis)
-
-A reactive engine általános feltétel→hatás kiértékelése az extrak.yaml-hez.
+Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
 
 ### Pajzs pipeline kivezetése
 
@@ -28,19 +14,10 @@ A régi process_fegyverek.py-ról a fegyverek_v2.json-ra. Ez egy architekturáli
 
 A pajzs jelenleg kerülő-utas: fegyverek_fixed.json → generált 068_09 md → régi process_fegyverek.py visszaolvassa → pajzsok.json → webapp. A régi pajzs_pattern.json ág még él. A tiszta megoldás: a webapp a fegyverek_v2.json-ra álljon át a pajzsokhoz is, és a régi pajzs-ág kivezetése.
 
-### Fegyvertáblázat szabálykönyv oldalainak tetejére
+### Fegyver Idea implementáció - holt mező → rules.json
 
-Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
-
-### Extrák
-
-- 🗡️ gomb a Támadó dobás és Sebzés dobás ablakban. VAGY info körte. Rányomva mutatja a fegyver extrákat
-Az `extrak.yaml` most `data/tables/fegyver_extrak.json`-ként generálódik (id → teljes feltétel/hatás def), a webapp betölti (`GameData.fegyverExtrák`).
-
-   A Sebzés popup "Ellenfél páncél" választója kiértékeli az **SP-hatású** `cél_páncél` extrát:
-   - `panceltalant_jobban_sebez` (+3 SP `vérttelen`=csupasz célon),
-   - `célPáncélSpDelta` pure fn, `csupasz`→`vérttelen` / többi 4→`páncélos` leképezés.
-
+A fegyverek[].idea [-5;+5] mező létezik és szerializálódik, de egyetlen kalkuláció sem használja a webappban.
+A generátor Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható, ha a rules.json-ban implementálódik. A napló ezt a migráció 1. blokkoló lépésének is jelöli.
 
 ### webapp fegyver infók
 
@@ -70,17 +47,23 @@ data layerbe
 <br />
 
 ---
-## Fegyverek
+## Fegyver Ár
 
-`1.` Ár: származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
+Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
 
-`2.` Segédlet PDF frissítése v2-re
+<br />
 
-`3.` `feat/fegyver_v2` merge
+---
+## Segédlet PDF frissítése
 
-`4.` Harcszimulátor fejlesztése
+fegyver v2-re
 
-`5.` Fegyvergenerátor: fegyver értékek hangolása ❗Összehasonlítás a régi értékekkel.
+<br />
+
+---
+## `feat/fegyver_v2` merge
+
+Into master
 
 <br />
 
@@ -121,6 +104,20 @@ Hangsúlyozni, hogy ez nem a játék része. Path, hogy hol lehet belepiszkálni
 - "Szilánk elemzés: Láncolt tápolás" doksit átnézni
 - Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
 - Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat és egyszerűsíteni őket
+
+<br />
+
+---
+## Harcszimulátor fejlesztése
+
+Hogy minél több szituációt le tudjunk fedni. Lehet, hogy nekem kéne konkrét helyzeteket leírni.
+
+<br />
+
+---
+## Fegyver értékek hangolása
+
+❗Összehasonlítás a régi értékekkel.
 
 <br />
 
