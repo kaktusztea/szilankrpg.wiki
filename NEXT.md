@@ -4,13 +4,20 @@
 
 ## Migrációs vonzatok
 
+### csekkolni, hogy a fegyver harcértékek
+
+Jól megjelennek-e a táblázatban a migráció után
+
 ### 068_02_kozelharci_fegyverek.md
 
 Garottos támadás, Közelharci hárítófegyverek -- a felső és alsó speciális leírásokat hozzáigazítani
 
 ### cél_páncél VÉ/SFÉ-hatású extrák
 
-(Meneth sfe_duplazodik, Béltépő, pocsek_vedekezo_pancelos_ellen)
+- Meneth: sfe_duplazodik extra
+- Béltépő, pocsek_vedekezo_pancelos_ellen extra
+
+Ezek statikus fegyver-VÉ/SFÉ-t módosítanának, ami koncepcionálisan nem illik a dobásonként változó, popup-szintű ellenfél-páncél adathoz; külön tervezési döntést igényel.
 
 Koncepcionális kérdés: a statikus fegyver-VÉ/SFÉ nem függhet dobásonként változó ellenfél-páncéltól. Tervezési döntést igényel (külön "feltételezett ellenfél páncél" state, vagy reactive context). Ez a te döntésed.
 
@@ -33,13 +40,31 @@ A pajzs jelenleg kerülő-utas: fegyverek_fixed.json → generált 068_09 md →
 
 Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
 
+### Extrák
+
+- 🗡️ gomb a Támadó dobás és Sebzés dobás ablakban. VAGY info körte. Rányomva mutatja a fegyver extrákat
+Az `extrak.yaml` most `data/tables/fegyver_extrak.json`-ként generálódik (id → teljes feltétel/hatás def), a webapp betölti (`GameData.fegyverExtrák`).
+
+   A Sebzés popup "Ellenfél páncél" választója kiértékeli az **SP-hatású** `cél_páncél` extrát:
+   - `panceltalant_jobban_sebez` (+3 SP `vérttelen`=csupasz célon),
+   - `célPáncélSpDelta` pure fn, `csupasz`→`vérttelen` / többi 4→`páncélos` leképezés.
+
+
+### webapp fegyver infók
+
+Fegyverek táblázatban rányomok a fegyver nevére, részletes adatokat ad:
+- harcértékek aktoronként
+- melyik elsődleges/másodlagos
+- extrák
+
 <br />
 
 ---
 ### Erő-követelmény mechanika
+
 A súly fegyverparaméternél definiálva:
-  - nehéz súly → Erő-követelmény: 2
-  - súlyos súly → Erő-követelmény: +3
+- nehéz súly → Erő-követelmény: 2
+- súlyos súly → Erő-követelmény: +3
 
 ### Fárasztás érték
 
@@ -82,6 +107,12 @@ Fegyver v2-ben van:
 - súly: nehéz
 - akadály: 0,1,2
 - Extrák: övön_hordható
+
+#### webapp
+
+Felszerelés-pont és annak MGT hatásának bekötése - funkcionális hiány. A felszerelés_terhelés context-változó három élő helyen (useHarcComputed.ts, kp-calc.ts + 2 golden teszt) hardcode-olt 0.
+
+A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 / kétkezes 2) megvan a generátorban, de a webapp MGT-számításába nincs bekötve. Emiatt a kétkezes fegyverek felszerelés-terhelése jelenleg egyáltalán nem érvényesül a harckeretben. Ez valódi számítási hiány, nem csak kozmetika.
 
 <br />
 
@@ -138,6 +169,10 @@ Még a markdown to json scriptekkel generálódnak. Ezeket kell majd migrálni?
 ## Webapp: Fegyvergenerátor egyedi fegyverre
 
 Rejtett screen, ami a Szilánk menüből érhető el.
+
+Karakter-adatmodell (nagyobb, önálló feature):
+
+Karakter-séma custom fegyver támogatás. A karakter.yaml fegyverek[].alap még mindig csak katalógus-lookup kulcs (# lookup kulcs → fegyverek.json - a komment is elavult, fegyverek_v2.json-ra kéne). Nincs custom mező, tehát a Fegyvergenerátorral gyártott egyedi fegyvert a karakter nem tud tárolni. Nyitott tervezési kérdés is tartozik hozzá (build-time vs runtime kiszámítás).
 
 <br />
 
