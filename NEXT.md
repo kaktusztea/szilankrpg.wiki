@@ -8,13 +8,18 @@
 
 Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
 
-### Fegyver Idea implementáció - holt mező → rules.json
+### Fegyver Idea bekötése
 
-A fegyverek[].idea [-5;+5] mező létezik és szerializálódik, de egyetlen kalkuláció sem használja a webappban.
+rules.json?
+
+A fegyverek[].idea [-5;+5] mező létezik és szerializálódik.
+
+Ha van a fegyvernek Idea értéke, az alulról limitálja a
+
 A generátor Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható, ha a rules.json-ban implementálódik. A napló ezt a migráció 1. blokkoló lépésének is jelöli.
 
 ---
-### webapp fegyver infók
+## webapp fegyver infók
 
 Fegyverek táblázatban rányomok a fegyver nevére, részletes adatokat ad:
 - harcértékek aktoronként
@@ -24,27 +29,26 @@ Fegyverek táblázatban rányomok a fegyver nevére, részletes adatokat ad:
 <br />
 
 ---
-### Erő-követelmény mechanika
+## Erő-követelmény mechanika
 
 A súly fegyverparaméternél definiálva:
 - nehéz súly → Erő-követelmény: 2
 - súlyos súly → Erő-követelmény: +3
 
-### Fárasztás érték
+<br />
 
-data layerbe
+---
+## Fárasztás érték
 
-### Refaktor
-
-- egész v2-re
-- konstansok kimozgatása konstansok.yaml alá
+data layerbe (??) -- Ha Fárasztó taktika be van kapcsolva.
 
 <br />
 
 ---
-## Fegyver Ár
+## Refaktor
 
-Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
+- egész v2-re
+- konstansok kimozgatása konstansok.yaml alá
 
 <br />
 
@@ -59,6 +63,15 @@ fegyver v2-re
 ## `feat/fegyver_v2` merge
 
 Into master
+
+<br />
+
+---
+## Manőverek helyzetfüggő módosítók
+
+Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
+
+Átgondolni.
 
 <br />
 
@@ -87,9 +100,9 @@ A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 /
 <br />
 
 ---
-## Szabálykönyv-fejezet a Fegyvergenerátorról
+## Fegyver Ár
 
-Hangsúlyozni, hogy ez nem a játék része. Path, hogy hol lehet belepiszkálni.
+Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
 
 <br />
 
@@ -103,16 +116,59 @@ Hangsúlyozni, hogy ez nem a játék része. Path, hogy hol lehet belepiszkálni
 <br />
 
 ---
-## Harcszimulátor fejlesztése
+## Távharc fegyverek - data layer
 
-Hogy minél több szituációt le tudjunk fedni. Lehet, hogy nekem kéne konkrét helyzeteket leírni.
+Még a markdown to json scriptekkel generálódnak. Ezeket kell majd migrálni?
 
 <br />
 
 ---
+## Webapp top domain url
+
+Változóba kitenni.
+
+<br />
+
+---
+## Új Szabálykönyv-fejezet a Fegyvergenerátorról
+
+Hangsúlyozni, hogy ez nem a játék része. Path a sources/fegyverek/ alá, hogy ott lehet belepiszkálni.
+
+<br /><br />
+
+---
+---
+## Szöveggondozás és "Nyesegetés"
+
+Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
+
+- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
+- Túlbonyolított, gördülékenységet, sebességet blokkoló részek egyszerűsítése.
+
+<br />
+
+---
+## Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása
+
+- Történelemismeret
+- Humán ismeret próbák
+
+<br /><br />
+
+---
+---
+# Hangolások
+
 ## Fegyver értékek hangolása
 
 ❗Összehasonlítás a régi értékekkel.
+
+<br />
+
+---
+## Harcszimulátor fejlesztése
+
+Hogy minél több szituációt le tudjunk fedni. Lehet, hogy nekem kéne konkrét helyzeteket leírni.
 
 <br />
 
@@ -125,51 +181,10 @@ Hogy minél több szituációt le tudjunk fedni. Lehet, hogy nekem kéne konkré
 <br />
 
 ---
-## Szöveggondozás és "Nyesegetés"
+## [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
 
-Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
-
-- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-- Túlbonyolított, gördülékenységet, sebességet blokkoló részek egyszerűsítése.
-
-<br />
-
----
-## Távharc fegyverek - data layer
-
-Még a markdown to json scriptekkel generálódnak. Ezeket kell majd migrálni?
+- Kellően gyors harcban?
+- Mennyire molyolós?
+- Mi van ha több Státusz egyszerre súlyt valakit?
 
 <br />
-
----
-## Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása
-
-- Történelemismeret
-- Humán ismeret próbák
-
-<br />
-
----
-## Webapp: Fegyvergenerátor egyedi fegyverre
-
-Rejtett screen, ami a Szilánk menüből érhető el.
-
-Karakter-adatmodell (nagyobb, önálló feature):
-
-Karakter-séma custom fegyver támogatás. A karakter.yaml fegyverek[].alap még mindig csak katalógus-lookup kulcs (# lookup kulcs → fegyverek.json - a komment is elavult, fegyverek_v2.json-ra kéne). Nincs custom mező, tehát a Fegyvergenerátorral gyártott egyedi fegyvert a karakter nem tud tárolni. Nyitott tervezési kérdés is tartozik hozzá (build-time vs runtime kiszámítás).
-
-<br />
-
----
-## [Feature tesztek](feature.teszt)
-
-Elvégezni.
-
-<br />
-
----
-## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
-
-Elkészíteni.
-
----

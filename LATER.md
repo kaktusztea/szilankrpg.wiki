@@ -2,6 +2,12 @@
 
 <br />
 
+## [Feature tesztek](feature.teszt)
+
+Elvégezni.
+
+<br />
+
 ## [STUDY.szabalykonyv_todo_audit](STUDY.szabalykonyv_todo_audit)
 
 Pótolni a hiányzó részeket.
@@ -9,9 +15,19 @@ Pótolni a hiányzó részeket.
 <br />
 
 ---
-## ### Fegyergenerátor implementáció webapp alatt
+## Webapp: Fegyvergenerátor egyedi fegyverre
 
-Külön fülre tegyük benne a generátort.
+Rejtett screen, ami a Szilánk menüből érhető el.
+
+Karakter-adatmodell (nagyobb, önálló feature):
+
+Karakter-séma custom fegyver támogatás. A karakter.yaml fegyverek[].alap még mindig csak katalógus-lookup kulcs (# lookup kulcs → fegyverek.json - a komment is elavult, fegyverek_v2.json-ra kéne). Nincs custom mező, tehát a Fegyvergenerátorral gyártott egyedi fegyvert a karakter nem tud tárolni. Nyitott tervezési kérdés is tartozik hozzá (build-time vs runtime kiszámítás).
+
+<br />
+
+## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
+
+Elkészíteni.
 
 <br />
 

@@ -4,14 +4,6 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 <br />
 
----
-## [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
-
-- Kellően gyors harcban?
-- Mennyire molyolós?
-- Mi van ha több Státusz egyszerre súlyt valakit?
-
-<br />
 
 ---
 ## Átlagemberek, városőrök harcértékei
