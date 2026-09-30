@@ -101,6 +101,13 @@ A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 /
 <br />
 
 ---
+## Nagyon alap bestia páncél jellegek
+
+Elég néhány belőle. Megfeleltetni a humán páncéloknak.
+
+<br />
+
+---
 ## Fegyver Ár
 
 Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
