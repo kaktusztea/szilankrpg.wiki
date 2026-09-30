@@ -4,13 +4,6 @@
 
 ## Migrációs vonzatok
 
-### Fegyvertáblázat szabálykönyv oldalainak tetejére
-
-Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
-
-<br />
-
----
 ### Fegyver Idea bekötése
 
 rules.json?
