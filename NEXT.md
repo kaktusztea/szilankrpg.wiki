@@ -55,7 +55,8 @@ data layerbe (??) -- Ha Fárasztó taktika be van kapcsolva.
 ---
 ## Segédlet PDF frissítése
 
-fegyver v2-re
+- fegyver v2-re
+- one file txt generátor input file lista még jó? Sok átnevezés vilt
 
 <br />
 
