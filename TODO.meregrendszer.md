@@ -88,9 +88,7 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 
 Inspirálódni a fenti külső oldalakról is.
 
-
 <br />
-
 
 ---
 ## Plusz új Szituációk
