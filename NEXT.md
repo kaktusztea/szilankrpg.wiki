@@ -56,14 +56,14 @@ data layerbe (??) -- Ha Fárasztó taktika be van kapcsolva.
 ## Segédlet PDF frissítése
 
 - fegyver v2-re
-- one file txt generátor input file lista még jó? Sok átnevezés volt
 
 <br />
 
 ---
 ## `feat/fegyver_v2` merge
 
-Into master
+- Into master
+- one file txt generátor input file lista még jó? Sok átnevezés volt
 
 <br />
 
