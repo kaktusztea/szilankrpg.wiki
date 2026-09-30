@@ -124,3 +124,106 @@ cd web/karakter && npm run build
 - Tervet SOHA ne hajts végre automatikusan - mutasd be, kérj jóváhagyást (AGENTS.md workflow).
 - Nagy/kockázatos lépés előtt kérdezz. A 355 fájl miatt a fázisos, commit-onkénti haladás a biztonságos.
 - A refaktor VISELKEDÉS-MEGŐRZŐ: a build (496 teszt jelenleg) végig zöld maradjon.
+
+---
+
+## 9. Felmérés eredménye (2026-09-30, sub-agentekkel)
+
+> Módszer: a `0c39772c..feat/fegyver_v2` diff (355 fájl, ebből 121 TS/TSX kód + 27 py + 26 yaml)
+> 4 párhuzamos, olvasás-only sub-agenten átvizsgálva (a fő context védelme, STUDY 4/1). Kategóriánként
+> egy agent: konstans / duplikáció / holtkód / modularizáció. MÓDOSÍTÁS NEM történt. A találatok
+> fázisonkénti végrehajtásra várnak (jóváhagyás után).
+>
+> Fontos módszertani lelet: a naplók halott-export detektora `grep -w`-t használ, ami az ÉKEZETES
+> magyar azonosítókat rosszul kezeli → HAMIS "EXPORT-ONLY" találatok. A duplikáció-agent ezt
+> ékezet-biztos `grep -F`-fel újramérte. A jövőbeli detektor-futtatásnál erre figyelni kell.
+
+### 9.1 Konstans-kimozgatás (2. fázis) - kevés valódi találat
+
+A `konstansok.json` már 54 kulcsú; a branch keveset égetett be. A valódi (nem-fallback) jelöltek:
+
+| Rang | Hely | Érték | Teendő |
+|---|---|---|---|
+| MAGAS | `harc/fegyver-calc.ts:28` | `return 1` (Természetes fegyver SP override) | `konstansok.yaml` VAGY a fortély effekt-adatába (`override 1`, §42-konform) |
+| KÖZEPES | `harc/fegyver-calc.ts:80,91` + `ketkezes.ts` | `Sebesség ?? 6` (alap fegyver-sebesség, DUPLIKÁLT) | `fegyver_alap_sebesség: 6` - a dedup is indokolja |
+| KÖZEPES | `tavharc/helpers.ts:17` | `fok >= 2 ? 2 : 1` (Alkalmi tárgy hajítás Osztó-váltás) | fortély effekt-adatba vagy konstansba |
+| KÖZEPES | `tavharc/helpers.ts:210-217` | Osztó→lövéskitérés kategória switch (`1..4,>=5`) | `osztó_lövéskitérés_kategória` map a `lövéskitérés` blokk mellé (megj.: e sorok nem a diffben változtak) |
+| ALACSONY | `dice.ts:38` | `EH_SZINT_MAX = 2` | opcionális; kocka-motor invariáns, elfogadható a kódban |
+| ZAJ | `harc-reszletek-calc.ts:162` `?? 99`, `tavharc/helpers.ts:223` `-99` | Erőlimit-fallback / SP-sentinel | NEM mozgatni (védő fallback / adat-sentinel) |
+
+Konklúzió: a konstans-fázis KIS terjedelmű - lényegében 1 MAGAS + 3 KÖZEPES. A "Sebesség ?? 6" a
+legjobb, mert egyszerre old duplikációt (fegyver-calc + ketkezes) és hardcode-ot.
+
+### 9.2 Duplikáció (a legnagyobb ROI) - közös lookup-helperek hiányoznak
+
+| Rang | Minta | Előfordulás | Javasolt közös helyszín |
+|---|---|---|---|
+| MAGAS | `képzettségek.find(k => k.név === X)?.szint ?? 0` | **18×, 12+ fájl** | `engine/`-be `képzettségSzint(karakter, név): number` (a `lookupFegyver` mintájára) |
+| MAGAS | `fortélyok.find(f => f.név === X)?.fok ?? 0` | **10×** | `fortélyFok(karakter, név): number` (pl. `Kétkezes harc` fok szó szerint dup: `harc-reszletek-calc.ts:54` = `ketkezes.ts:42`) |
+| KÖZEPES | harcmodor-összeg reduce (a fenti fölé épül) | 4× | `harcmodorÖsszeg(...)` a B1 helperre építve |
+| KÖZEPES | kézi `Math.max(a, Math.min(b, x))` | 5× (eltérő határok) | `engine/utils.ts` → `clamp(x,min,max)`, a `clampEHSzint` erre épüljön |
+| ALACSONY | `${v>=0?'+':''}${v}` előjel-formázás | 3× | `előjellel(n): string` |
+| ALACSONY | generikus `.find(d => d.név === X)` def-lookup | ~90× (eltérő kollekciók/típusok) | `byNév<T>(arr, név)` - gyenge ROI, sok call-site |
+
+Un-exportálás: 2 MEGBÍZHATÓ value-jelölt (`hatásBadgeLabel` HatasokInfo.tsx, `rollElőnyHátrányDie`
+dice.ts - utóbbi viszont a MAP.md-ben dokumentált publikus API, óvatosan). 12 típus BIZONYTALAN
+(TS4023-kockázat - exportált szignatúra hivatkozza) → csak `tsc --noEmit` után. Test-only exportok:
+elfogadhatók (tesztelhetőség).
+
+Konklúzió: a `képzettségSzint` + `fortélyFok` (+ `harcmodorÖsszeg`) helper-hármas a refaktor
+LEGNAGYOBB egyszeri megtérülése - 30+ call-site egységesítése.
+
+### 9.3 Holtkód - a Python-pipeline maradványai a fő terep, TS tiszta
+
+- **TS: NINCS holtkód.** A detektor 0 valódi találat; a 20 "kívülről nem hivatkozott" export mind
+  modul-belső vagy `engine/types.ts` adatmodell-típus (a naplók 7. csapdája: ezek élők). Orphan-fájl: 0.
+- **Python - VALÓSZÍNŰ halott, együtt kivezethető** (zárt lánc, üres input, nem hívott, kimenet kivezetve):
+  `code/process_fegyverek.py` + `code/lib/MdToJsonConverter.py` + `code/lib/util.py`.
+- **Python - ÓVATOS, MEGTARTANDÓ**: `code/lib/JinjaHandler.py` + `code/generate.markdown.py` - KÜLÖN
+  (Jinja) fogyasztói ág, NEM esik a fentivel (fontos pontosítás: a `generate.markdown.py` csak a
+  `JinjaHandler`-t importálja, a `MdToJsonConverter`/`util`-t NEM → a `code/lib/` nem monolit).
+- **Adat - BIZTOS HALOTT**: `archive/data_fegyverek_v1/{pajzsok.json, tavfegyver_pattern.json,
+  pajzs_pattern.json}` + üres `data/patterns/` ág + üres `data/gen/tables/` placeholder.
+- **Adat - NEM halott**: `archive/data_fegyverek_v1/fegyverek.json` - a `code/balance/` v1↔v2
+  összehasonlítás AKTÍVAN olvassa (`harcszimulacio_selftest.py`, `fegyverek_regi_uj_osszehasonlitas.py`).
+- **Külön hiba (nem holtkód, de érdemes jelezni)**: `.github/workflows/update_fegyvertablazat.yml`
+  egy NEM létező scriptet hív (`sync_fegyvertablazat_kozelharci.py`); a valódi név `sync_fegyvertablazatok.py`.
+  Eltört CI-hivatkozás.
+
+Biztonságos kivezetési sorrend: előbb `process_fegyverek.py` + `lib/MdToJsonConverter.py` +
+`lib/util.py` (+ archív pattern JSON-ok, üres `data/patterns/`); a `JinjaHandler.py`/`generate.markdown.py`
+és az `archive/.../fegyverek.json` MARAD.
+
+### 9.4 Modularizáció - a v2 a pure logikát jellemzően helyesen `*-calc.ts`-be tette
+
+- **JÓ JELÖLT (pure kiemelhető, render-teszt NEM kell): 3**
+  1. `tavharc/helpers.ts` (263) - kitchen-sink 19 fn → `mesterfegyver-calc.ts` + `tavfegyver-resolve.ts`
+     + `loveskiteres-calc.ts`; a CÉ/VÉ/szorzó mag maradhat.
+  2. `aktiv/taktika-helpers.ts` (181) - 3 külön felelősség → `taktika-megkotes.ts` (isTaktikaAllowed)
+     + `taktika-format.ts`; `interpolateFokDef` generikus util → `engine/`/`shared`.
+  3. `tavharc/TavharcLoveskiteres.tsx` (157) - `buildOpciók` pure lista-építő → `loveskiteres-calc.ts`.
+- **ÓVATOS (JSX-monolit, @testing-library kell - NEM jóváhagyott függőség, naplókban tudatosan hagyva)**:
+  `KepzettsegProbaPopup.tsx` (518), `ManoverDobasPopup.tsx` (453), `TulajdonsagProbaPopup.tsx` (308),
+  `SebzesPopup.tsx` (295, kis `sebzes-popup-calc.ts` kiemelhető), `TamadoDobasPopup.tsx` (228).
+- **RENDBEN (nagy de kohézív)**: `HarcScreen.tsx` (kompozíciós gyökér), `TavharcScreen.tsx`,
+  `engine/types.ts`, `engine/data-types.ts`, a `*-calc.ts` pure modulok. `data/gen/validators.py`
+  (162, `validate_aktiv_ful` figyelendő, ha tovább nő → al-fn-ek).
+
+Konklúzió: a modularizáció szűk és kockázatmentes - a 3 JÓ JELÖLT mind pure (tesztelhető render nélkül),
+és mind a fegyver v2 által hízlalt/kevert modul.
+
+### 9.5 Javasolt végrehajtási sorrend (a naplók bevált sorrendje: holtkód → data/dedup → modul)
+
+A naplók sorrendje (halott kód → típus/data → duplikáció → monolit bontás), a jelen felmérésre szabva:
+
+1. **Holtkód-kivezetés** (9.3): Python zárt lánc + archív pattern JSON-ok + üres dir-ek. Külön a
+   `code/lib` óvatosság miatt. (Mellé: a CI-workflow eltört scriptnév javítása - kicsi, önálló.)
+2. **Duplikáció + konstans EGYÜTT** (9.2 + 9.1): a `képzettségSzint`/`fortélyFok`/`harmodorÖsszeg`
+   helperek + a `Sebesség ?? 6` konstans-kimozgatás egy menetben (a `clamp` util opcionálisan).
+   Ez a legnagyobb ROI, viselkedés-megőrző, tesztelhető.
+3. **Modularizáció** (9.4): a 3 JÓ JELÖLT (tavharc/helpers, taktika-helpers, TavharcLoveskiteres).
+   A MAP.md felelősség-térkép frissítendő, ahogy bontunk.
+
+Minden fázis végén: `npm run build` (496 teszt) zöld + git-commit + refactorlog-bejegyzés.
+A "MAGAS" konstans (`Természetes fegyver SP`) és a `?? 99`/`-99` sentinelek a §42 effekt-modell
+irányába mutatnak - ha oda kerülnek, az a 2. fázis része, nem külön effekt-motor.
