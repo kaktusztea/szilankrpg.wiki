@@ -2,32 +2,9 @@
 
 <br />
 
-## Refaktor
+## Segédlet PDF frissítése
 
-- konstansok kimozgatása konstansok.yaml alá
-- teljes, átfogó refaktor. commit range: 0c39772c..feat/fegyver_v2
-    - tehát a teljes feat/fegyver_v2 branch a kiágazás óta
-    - erős modularizáció, clean code, dead code eltávolítás
-    - olvasd be a korábbi refaktor logokat tanulságként
-
-<br />
-
----
-## SP:-99
-
-`SP:-99`  → ezt kezelje a Sebzés ablak, tudja, hogy ez azt jelenti, hogy **nincs** sebzés.
-
-<br />
-
----
-## webapp fegyver infók
-
-Fegyverek táblázatban rányomok a fegyver nevére (első oszlop), akkor overlay popup infó ablak, ami részletes adatokat ad:
-- harcértékek aktoronként (azt is, hogy melyik elsődleges/másodlagos aktor) - csak fegyver harcértékek
-- extrák neve
-- anyag
-- Idea
-- harcmodor: x.szint
+- fegyver v2-re
 
 <br />
 
@@ -44,13 +21,6 @@ A súly fegyverparaméternél definiálva:
 ## Fárasztás érték
 
 data layerbe (??) -- Ha Fárasztó taktika be van kapcsolva.
-
-<br />
-
----
-## Segédlet PDF frissítése
-
-- fegyver v2-re
 
 <br />
 

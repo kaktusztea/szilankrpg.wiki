@@ -1,8 +1,8 @@
 # STUDY: feat/fegyver_v2 branch átfogó refaktor (belépő-doksi)
 
-> Státusz: **TERV** (2026-09-30). Ez egy BELÉPŐ-doksi egy FRISS session számára: olvasd be
-> ELŐSZÖR, majd a `web/karakter/refactorlog/*.md` naplókat (tanulságok, csapdák), és csak utána
-> kezdj. AGENTS.md: nagy refaktor / halott kód / data layer előtt a refactorlog KÖTELEZŐ olvasmány.
+> Státusz: **VÉGREHAJTVA** (2026-09-30). A felmérés + a 3 fázis (holtkód / dedup / modularizáció)
+> elkészült - l. §10 és a `web/karakter/refactorlog/2026-09-30.md` (2. menet). Ez a doksi maradt a
+> BELÉPŐ-doksi: olvasd be ELŐSZÖR, majd a refactorlog naplókat.
 
 ---
 
@@ -227,3 +227,26 @@ A naplók sorrendje (halott kód → típus/data → duplikáció → monolit bo
 Minden fázis végén: `npm run build` (496 teszt) zöld + git-commit + refactorlog-bejegyzés.
 A "MAGAS" konstans (`Természetes fegyver SP`) és a `?? 99`/`-99` sentinelek a §42 effekt-modell
 irányába mutatnak - ha oda kerülnek, az a 2. fázis része, nem külön effekt-motor.
+
+---
+
+## 10. Végrehajtás eredménye (2026-09-30)
+
+A 9.5 sorrend szerint, 3 commit, mindegyik `npm run build` zöld. Részletes napló:
+`web/karakter/refactorlog/2026-09-30.md` (2. menet).
+
+| Fázis | Commit | Eredmény |
+|---|---|---|
+| 1. Holtkód | `c9bbc579` (+ utólagos revert) | Régi md→json pipeline kivezetve a `code/`-ból. **User-döntés**: a Python-lánc NEM törölve, hanem `archive/data_fegyverek_v1/` alá mozgatva; az `archive/` alatti pattern JSON-ok is maradnak. Üres dir-ek törölve. `archive/` mostantól érinthetetlen (AGENTS.md). |
+| 2. Dedup + helper | `d24910b3` | `engine/utils.ts`: `képzettségSzint`/`fortélyFok`/`harcmodorÖsszeg`/`clamp`. ~20 call-site egységesítve. +6 teszt. |
+| 3. Modularizáció | `25ae906d` | `tavharc/mesterfegyver-calc.ts` + `loveskiteres-calc.ts` (+buildOpciók) + `aktiv/taktika-megkotes.ts`. MAP.md frissítve. +3 teszt. |
+
+Teszt: 496 → **505**, végig zöld, viselkedés-megőrző.
+
+### Szándékosan kihagyva (indokkal - l. refactorlog csapdák)
+- **Konstans-kimozgatás (9.1)**: nincs biztonságos, in-scope célpont. A `?? 6` (Sebesség) latens védő
+  default (0 hiányzó a 117 módból), a `Természetes fegyver SP (1)` §42-függő. A `clamp` az egyetlen
+  általánosan hasznos kimenet.
+- **B4 kézi clamp dedup**: 9 eltérő-határú call-site, gyenge ROI; a `clamp` helper elérhető jövőre.
+- **JSX-monolitok**: render-teszt (nem jóváhagyott `@testing-library`) nélkül nem bonthatók.
+- **12 bizonytalan un-exportálás (TS4023)**: külön, célzott `tsc`-ellenőrzéssel.
