@@ -89,13 +89,6 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 <br />
 
 ---
-## Távharc fegyverek - data layer
-
-Még a markdown to json scriptekkel generálódnak. Ezeket kell majd migrálni?
-
-<br />
-
----
 ## Webapp top domain url
 
 Változóba kitenni.
@@ -103,7 +96,7 @@ Változóba kitenni.
 <br />
 
 ---
-## Új Szabálykönyv-fejezet a Fegyvergenerátorról
+## [Fegyvergenerátor fejezet](https://github.com/kaktusztea/szilankrpg/blob/feat/fegyver_v2/md/068_10_fegyvergenerator.md) kitöltése
 
 Hangsúlyozni, hogy ez nem a játék része. Path a sources/fegyverek/ alá, hogy ott lehet belepiszkálni.
 
