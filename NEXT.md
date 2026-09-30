@@ -8,6 +8,9 @@
 
 Egy link a fegyvergen yaml file-ok Github path-ra magyarázattal (itt lehet hangolni)
 
+<br />
+
+---
 ### Fegyver Idea bekötése
 
 rules.json?
@@ -17,6 +20,8 @@ A fegyverek[].idea [-5;+5] mező létezik és szerializálódik.
 Ha van a fegyvernek Idea értéke, az alulról limitálja a
 
 A generátor Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható, ha a rules.json-ban implementálódik. A napló ezt a migráció 1. blokkoló lépésének is jelöli.
+
+<br />
 
 ---
 ## webapp fegyver infók
@@ -194,5 +199,3 @@ Hogy minél több szituációt le tudjunk fedni. Lehet, hogy nekem kéne konkré
 - Kellően gyors harcban?
 - Mennyire molyolós?
 - Mi van ha több Státusz egyszerre súlyt valakit?
-
-<br />
