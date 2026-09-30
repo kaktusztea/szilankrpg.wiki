@@ -4,19 +4,6 @@
 
 ## Migrációs vonzatok
 
-### Fegyver Idea bekötése
-
-rules.json?
-
-A fegyverek[].idea [-5;+5] mező létezik és szerializálódik.
-
-Ha van a fegyvernek Idea értéke, az alulról limitálja a
-
-A generátor Idea-mechanikája (TÉ/CÉ/VÉ/SP/Sebesség módosító) csak akkor lesz látható, ha a rules.json-ban implementálódik. A napló ezt a migráció 1. blokkoló lépésének is jelöli.
-
-<br />
-
----
 ## webapp fegyver infók
 
 Fegyverek táblázatban rányomok a fegyver nevére, részletes adatokat ad:
