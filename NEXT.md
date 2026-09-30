@@ -4,7 +4,7 @@
 
 ## Segédlet PDF frissítése
 
-- fegyver v2-re
+`4.` oldalnál folytatni.
 
 <br />
 
