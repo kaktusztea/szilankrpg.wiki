@@ -2,18 +2,9 @@
 
 <br />
 
-## Erő-követelmény mechanika
+## Taktikák
 
-A súly fegyverparaméternél definiálva:
-- nehéz súly → Erő-követelmény: 2
-- súlyos súly → Erő-követelmény: +3
-
-<br />
-
----
-## Fárasztás érték
-
-data layerbe (??) -- Ha Fárasztó taktika be van kapcsolva.
+Nézzük át a taktikak.yaml fájl. Van már hasonló text hatású takitka, ami átalakítható lenne hasonló módon?
 
 <br />
 
@@ -22,6 +13,14 @@ data layerbe (??) -- Ha Fárasztó taktika be van kapcsolva.
 
 - Into master
 - one file txt generátor input file lista még jó? Sok átnevezés volt
+
+<br />
+
+
+---
+## Szabálykönyv: fegyverek fejezet
+
+Elmagyarázni a fegyver mezőket.
 
 <br />
 

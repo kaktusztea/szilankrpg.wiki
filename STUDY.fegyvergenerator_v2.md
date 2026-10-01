@@ -465,12 +465,12 @@ súly   (önálló tengely; a fegyverhossz+alapanyag adta "természetes" súlyt�
    • +2 Sebesség  (lassabb)
    • Erő-követelmény: +3
 
-  Erő-követelmény mechanika: (⭕ nyitott kérdés, lásd "Nyitott kérdések → Még nyitott")
-   Ha a viselő Erő-je < a fegyver követelménye, akkor hiányzó pontonként:
-     • TÉ: -2,  Sebesség: +1
-     • az Erőbónusz az SP-hez a követelmény szintjén maxolódik
-   → gyenge karakter a nehéz/súlyos magas SP-jét nem tudja kihasználni; az "Erőbónusz
-     duplikátum" aggály így megszűnik (a gate maga a balansz).
+  Erő-követelmény mechanika: ✅ KÉSZ (éles: `md/064_02_06_erobonusz_erolimit.md` → "Fegyverek Erő
+   követelménye"; webapp: `combat-roll-info.ts` `collectDobásInfo`, `fegyverek_v2.json` erő_követelmény mező)
+   Ha a viselő Erő-je < a fegyver súly-kategóriájának követelménye: Hátrány-1 Támadó dobásra.
+   → Egyszerű, nem skálázott (binary) büntetés - nincs pontonkénti TÉ/Sebesség-levonás, nincs
+     Erőbónusz-SP maxolás; a korábbi, itt tervezett skálázott verzió (lásd git history) nem
+     ez lett, az éles szabály a mérvadó.
 
 súly_delta_cél   (önálló bemenő paraméter, top-level fegyverparaméter; enum: sp/átütés; default: sp)
    Melyik harcérték-mezőbe menjen a súly (nehéz/súlyos) deltája: SP-be (alap eset) VAGY Átütésbe (pl. Csatabárd → a nyers sebzés helyett a páncélt töri jobban). A konkrét delta-érték magából a súly táblából jön (fent), ez a mező csak a CÉL-mezőt választja. Megvalósítva: konstansok.yaml → súly_delta_cél (metaadat/leírás, a séma enum-ja a forrás).
@@ -1362,6 +1362,8 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk → 
 
 ### ✅ Megoldott döntések
 
+- **Erő-követelmény mechanika** (súly paraméter, nehéz/súlyos) → **✅ KÉSZ, éles szabály + implementálva** (`md/064_02_06_erobonusz_erolimit.md` → "Fegyverek Erő követelménye"): ha a viselő Erő-je < a fegyver súly-kategóriájának követelménye (nehéz: `2`, súlyos: `3`), **Hátrány-1 Támadó dobásra**. Egyszerű, nem skálázott (binary) büntetés - a korábban itt tervezett skálázott verzió (pontonkénti `TÉ:-2, Sebesség:+1` + Erőbónusz-SP maxolás) NEM ez lett, az éles szabály a mérvadó. Data layer: `fegyvergenerator_balansz.py` `modok()` kiadja az effektív (idea/alapanyag/nyélanyag súly-shift utáni) `erő_követelmény`-t, a `fegyvergenerator_json.py` fegyver-szintű mezőként exportálja (`fegyverek_v2.json`). Webapp: `combat-roll-info.ts` `collectDobásInfo` opcionális `aktívFegyver` paraméterrel kiértékeli (`karakter.tulajdonságok.erő < aktívFegyver.erő_követelmény` → Hátrány-1 a `té_dobás`-ra), bekötve a `HarcScreen.tsx` Támadó dobás popup-jába.
+
 - **Meneth `erőbónusz_limit`** → **`99` (nincs plafon).** A régi táblában a Meneth `99/0`-t kapott, de a `/0` részt egyetlen szabály sem magyarázza (a Speciális mező csak az „SFÉ duplán számít ellene"-t említi). Az új, egy-aktoros modellben a `99` a mérvadó; ha a `/0` később valós mechanikának bizonyul, külön szabály + aktormód nyithatja újra.
 
 - **Súly SP delta könnyű fegyvereknél** → **könnyű = `-1` SP ÉS `-1` Sebesség.** A vita lezárva: a könnyű fegyver gyorsabb, de kevesebbet sebez (tiszta trade-off). Ez a Kés vágó-módját `+2`-ről `+1`-re, a Kő SP-jét `-1`-ről `-2`-re állítja (közelebb az éles anyaghoz is). Megakadályozza a "gyors ÉS ütős" apró fegyvert.
@@ -1414,15 +1416,14 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk → 
 
 **Blokkoló** (a `master`-be mergelés feltétele, l. "Migrációs terv → Sorrend / függőségek"):
 
-1. **Balansz-hangolás lezárása** → a kör-alapú szimulátorral/taktikai AI-val validált, személyesen jóváhagyott fegyverérték-készlet. Jelenleg mind a 68 fegyver `state: raw` (rendesen számított, de még nem személyesen validált), `0 db final`. A `fegyverek.yaml` `state` mezője jelzi a fegyverenkénti hangoltsági állapotot. Lásd [Kör-alapú harci szimuláció](STUDY.fegyvergenerator_harcszimulacio).
+*(jelenleg nincs ilyen tétel - a balansz-hangolás a doksi korábbi szóhasználatában "blokkolóként" szerepelt, de fejlesztői szempontból nem blokkoló, l. lent)*
 
 **Nem blokkoló** (döntés/finomhangolás, a merge-et nem akadályozza):
 
-2. **Erő-követelmény mechanika** (súly paraméter, nehéz/súlyos) → ha a viselő Erő-je < a fegyver követelménye, hiányzó pontonként `TÉ:-2, Sebesség:+1` ÉS az Erőbónusz az SP-hez a követelmény szintjén maxolódik → ezt még át kell gondolni (a konkrét levonás-értékek és a maxolás pontos szabálya nincs balansz-tesztelve). Lásd "Fegyverparaméterek" → `súly` blokk.
-3. **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
-4. **Speciális fegyverek** *(jövőbeli, generátorba nem illő fegyverekre)* → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel (`fegyverek_fixed.json` minta). Minden eddig ismert fegyver megoldott.
-5. **[Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md)** → az éles fejezeteit a generátorhoz kell igazítani (teljes újraírás; integráció).
-6. **Harcművész fortély/tradíció (Slan?) → Puszta kéz felturbózása.** Csak jelezve: ha a fortély/tradíció megszületik, a `puha`/`FP` jelleg futásidejű felülírása itt fog felmerülni (a séma jelenleg nem támogatja). Nem sürgős, máshol lesz kidolgozva.
+1. **Balansz-hangolás lezárása** → a kör-alapú szimulátorral/taktikai AI-val validált, személyesen jóváhagyott fegyverérték-készlet. Jelenleg mind a 68 fegyver `state: raw` (rendesen számított, de még nem személyesen validált), `0 db final`. A `fegyverek.yaml` `state` mezője jelzi a fegyverenkénti hangoltsági állapotot. Lásd [Kör-alapú harci szimuláció](STUDY.fegyvergenerator_harcszimulacio).
+2. **Ár-modell** → paraméter-alapú alapár (fegyverhossz/anyag/Idea szorzókból)? Döntés folyamatban.
+3. **Speciális fegyverek** *(jövőbeli, generátorba nem illő fegyverekre)* → best-effort alapérték + szöveges hatás, vagy kézzel írt kivétel (`fegyverek_fixed.json` minta). Minden eddig ismert fegyver megoldott.
+4. **Harcművész fortély/tradíció (Slan?) → Puszta kéz felturbózása.** Csak jelezve: ha a fortély/tradíció megszületik, a `puha`/`FP` jelleg futásidejű felülírása itt fog felmerülni (a séma jelenleg nem támogatja). Nem sürgős, máshol lesz kidolgozva.
 
 <br />
 
@@ -1548,7 +1549,7 @@ Ha egy KM/játékos a Fegyvergenerátorral egyedi fegyvert alkot, azt a karakter
 - **Technikai sorrend** (a branch-en belül is köti egymást): pl. a 4. pont (data layer csere) valódi előfeltétele az 5. pontnak, mert a TS típusok konkrét JSON-mezőnevekre hivatkoznak — ezt nem lehet megkerülni, függetlenül attól, hogy branch-en vagy master-en dolgozunk.
 - **"Feature complete" feltétel a merge-hez**: a Branch-stratégia bekezdésben leírt záró-kritérium (minden 1-4. szekció pont kész + self-testek zöldek) csak a `master`-be menő PR-t köti, nem a branch-en végzett napi munkát.
 
-1. Balansz-hangolás lezárása (kör-alapú szimulátor, taktikai AI — l. [Kör-alapú harci szimuláció](STUDY.fegyvergenerator_harcszimulacio)) — **a `master`-merge-et blokkolja**, amíg nincs lezárva; a branch-en való munka ettől függetlenül elindulhat. Részhaladás: `harcszimulacio.spec.md` §13 Ambiguitás-regiszter 9 pontjából 8 lezárva (utolsó: §13.9 Teljes Védekezés `1+k20P` normalizáció, 2026-09-27) — a "második hangolási kör" nyitott teendői (l. a linkelt dokumentum) még hátravannak. **Konkrét mérőszám**: a `data/sources/fegyverek/fegyverek.yaml` `state` mezője (`empty/incomplete/dummy/raw/final`) jelzi a fegyverenkénti hangoltsági állapotot — jelen állapotban (2026-09-27) mind a **68 fegyver `raw`** (rendesen számított, de még nem személyesen validált), **0 db `final`**. A `final`-ra váltás a merge előtti záró-kritérium, nem a branch-munka kezdő-feltétele — a típusok/kalkulációs modulok (5. pont) `raw` adatokkal is átírhatók és tesztelhetők, csak a golden referenciaértékek nem tekinthetők véglegesnek, amíg a mögöttes fegyverérték `raw`.
+1. Balansz-hangolás lezárása (kör-alapú szimulátor, taktikai AI — l. [Kör-alapú harci szimuláció](STUDY.fegyvergenerator_harcszimulacio)) — **fejlesztői szempontból NEM blokkolja a `master`-merge-et** (a korábbi tervben blokkolóként szerepelt, user döntés alapján módosítva); a branch-en való munka és a merge is elindulhat `raw` fegyverértékekkel. Részhaladás: `harcszimulacio.spec.md` §13 Ambiguitás-regiszter 9 pontjából 8 lezárva (utolsó: §13.9 Teljes Védekezés `1+k20P` normalizáció, 2026-09-27) — a "második hangolási kör" nyitott teendői (l. a linkelt dokumentum) még hátravannak. **Konkrét mérőszám**: a `data/sources/fegyverek/fegyverek.yaml` `state` mezője (`empty/incomplete/dummy/raw/final`) jelzi a fegyverenkénti hangoltsági állapotot — jelen állapotban mind a **68 fegyver `raw`** (rendesen számított, de még nem személyesen validált), **0 db `final`**. A `final`-ra váltás finomhangolási kérdés, nem technikai előfeltétel - a típusok/kalkulációs modulok (5. pont) `raw` adatokkal is átírhatók és tesztelhetők, csak a golden referenciaértékek nem tekinthetők véglegesnek, amíg a mögöttes fegyverérték `raw`.
 2. Terminológia-váltás átvezetése `md/`-ben (1. pont) és a webapp fogalom-lecserélés (3h) — nagy, egyszeri átírás, nem fokozatos, mert nincs kompatibilitási kényszer.
 3. Fegyvertáblázat-generáló script + workflow bekötése (2. pont) — ettől kezdve a `068_0x_*.md` táblák generált tartalmak, kézzel többé nem szerkesztendők. **✅ Kész (2026-09-27)**: `code/sync_fegyvertablazatok.py` mind az 5 kategóriára (Közelharci, Kardvívó, Lándzsavívó, Romboló, Ostorharc) lefutott, a `068_02`-`068_06_*.md` táblák a generátor formátumára váltottak, `update_fegyvertablazat.yml` workflow bekötve. Következmény: a régi `process_fegyverek.py` pipeline minden mainstream kategóriára törött (l. "Kezelendő következmények").
 4. **Data layer csere (3a)** - a `fegyvergenerator_json.py` bekötése a `generate_tables.py` pipeline-ba, a régi `process_fegyverek.py` fegyver-ága és a `fegyver.yaml` séma kivezetése. **Technikai előfeltétele az 5. pontnak** a branch-en is, mert a TS típusok az új JSON struktúrától függenek - ez a kettő nem cserélhető sorrendbe. **✅ KÉSZ (2026-09-28)**: a bekötés (`data/gen/fegyverek_v2.py` → `data/tables/fegyverek_v2.json`, 73 fegyver) és a régi pipeline-ág kivezetése megtörtént; a `data/schemas/fegyver.yaml` séma **törölve**, a strict-schema elv a `fegyverek.schema.yaml`/`extrak.schema.yaml` build-gate validátorokon teljesül.
