@@ -2,31 +2,6 @@
 
 <br />
 
----
-## Extrák vs Helyzetfüggő módosítók párosítás
-
-- még sok rejtőzhet
-- guessing - mi férhet mége be?
-
-<br />
-
----
-## Egyes fegyverek sorsa
-
-- Kriszkés, Béltépő: töröljük?
-- Karambit?
-
-<br />
-
----
-## Végigmenni a fegyvereken
-
-- felaggatni őket extrákkal
-- új extrák
-
-<br />
-
----
 ## Erő-követelmény mechanika
 
 A súly fegyverparaméternél definiálva:
