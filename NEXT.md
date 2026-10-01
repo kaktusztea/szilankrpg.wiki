@@ -2,12 +2,6 @@
 
 <br />
 
-## Taktikák
-
-Nézzük át a taktikak.yaml fájl. Van már hasonló text hatású takitka, ami átalakítható lenne hasonló módon?
-
-<br />
-
 ---
 ## `feat/fegyver_v2` merge
 
