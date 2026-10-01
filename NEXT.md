@@ -12,6 +12,15 @@
 
 
 ---
+## Roham taktikák
+
+VÉ csökkentés: dupla.
+
+Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
+
+<br />
+
+---
 ## Szabálykönyv: fegyverek fejezet
 
 Elmagyarázni a fegyver mezőket.
