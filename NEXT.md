@@ -2,9 +2,27 @@
 
 <br />
 
-## Segédlet PDF frissítése
+---
+## Extrák vs Helyzetfüggő módosítók párosítás
 
-`4.` oldalnál folytatni.
+- még sok rejtőzhet
+- guessing - mi férhet mége be?
+
+<br />
+
+---
+## Egyes fegyverek sorsa
+
+- Kriszkés, Béltépő: töröljük?
+- Karambit?
+
+<br />
+
+---
+## Végigmenni a fegyvereken
+
+- felaggatni őket extrákkal
+- új extrák
 
 <br />
 
@@ -92,6 +110,13 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 ## Webapp top domain url
 
 Változóba kitenni.
+
+<br />
+
+---
+## Stringek törlése
+
+Yn3v, py4rr0n és társai?
 
 <br />
 
