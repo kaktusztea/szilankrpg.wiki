@@ -3,13 +3,13 @@
 <br />
 
 ---
-## `feat/fegyver_v2` merge
+## `feat/fegyver_v2` merge után
 
-- Into master
-- one file txt generátor input file lista még jó? Sok átnevezés volt
+one file txt generátor input file lista még jó?
+
+Sok átnevezés volt - így lehet, hogy kimaradnak fájlok!!
 
 <br />
-
 
 ---
 ## Roham taktikák
@@ -25,10 +25,12 @@ Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
 
 Elmagyarázni a fegyver mezőket.
 
+A meglevő Fegyverek fejezetek elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
+
 <br />
 
 ---
-## Manőverek helyzetfüggő módosítók
+## Manőverek: Helyzetfüggő módosítók
 
 Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
 
@@ -65,6 +67,8 @@ A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 /
 
 Elég néhány belőle. Megfeleltetni a humán páncéloknak.
 
+Élőholtak bónuszai hogy módosulnak a fegyver v2 sebzés-páncél mátrix után?
+
 <br />
 
 ---
@@ -86,14 +90,7 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 ---
 ## Webapp top domain url
 
-Változóba kitenni.
-
-<br />
-
----
-## Stringek törlése
-
-Yn3v, py4rr0n és társai?
+Változóba kitenni. A share URL és QR code generáláshoz is kell!
 
 <br />
 
