@@ -1,21 +1,13 @@
 # Következő lépések a fejlesztésben
 
 <br />
+
 ---
 ## Roham taktikák
 
 VÉ csökkentés: dupla.
 
 Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
-
-<br />
-
----
-## Szabálykönyv: fegyverek fejezet
-
-Elmagyarázni a fegyver mezőket.
-
-A meglevő Fegyverek fejezetek elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
 
 <br />
 
@@ -78,9 +70,11 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 <br />
 
 ---
-## Webapp top domain url
+## Szabálykönyv: fegyverek fejezet
 
-Változóba kitenni. A share URL és QR code generáláshoz is kell!
+Elmagyarázni a fegyver mezőket.
+
+A meglevő Fegyverek fejezetek elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
 
 <br />
 
