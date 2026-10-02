@@ -67,6 +67,30 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 <br />
 
 ---
+## MGT → Fizikai próba Hátrány
+
+Megvalósítsuk-e automatikusan a webapp-ban?
+
+Szabály (md/082)
+
+```
+Páncél MGT | Hatás Fizikai próbákra
+   0-7     | nincs
+   8-10    | Hátrány-1
+  11-13    | Hátrány-2
+     14+   | automatikus kudarc
+```
+
+- A Merevvértviselet fortély MGT-csökkentése a próbákra is hat (effektív MGT-t használ).
+- Fegyver/Pajzs akadályoztatás: Hátrány-1/-2 (kézben tartott fegyver/pajzs alapján).
+
+Nyitott döntés
+
+A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-MGT-vel összevonva számoljon-e (eltérő forrás: viselt páncél vs kézben tartott fegyver/pajzs).
+
+<br />
+
+---
 ## Szabálykönyv: fegyverek fejezet
 
 Elmagyarázni a fegyver mezőket.
