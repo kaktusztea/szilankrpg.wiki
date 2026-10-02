@@ -84,18 +84,22 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 <br /><br />
 
 ---
-# Webapp
+# ⚜️ Webapp
 
 ## DEVSTATE
 
 ```
+- MGT → próba-Hátrány automatizmus (§33.1)  (lásd lenn)
+- Láthatatlan ellenfél (döntés)
+- Egységes effekt-modell (§42, 3. fázis)
+
 - TODO: Harc alakzatban (§28)
 - TODO: Méreggenerátor (§39)
 - TODO: Belharc rendszer (§21.4)
-- Láthatatlan ellenfél (döntés)
-- MGT → próba-Hátrány automatizmus (§33.1)  (lásd lenn)
-- Egységes effekt-modell (§42, 3. fázis)
+
+- hatasok.yaml - letezik, up-to-date, de nem hasznalja a webapp
 ```
+
 ## Roham taktikák
 
 VÉ csökkentés: dupla.
@@ -145,7 +149,7 @@ A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-
 
 ---
 ---
-# Hangolások
+# ⚜️ Hangolások
 
 ## Fegyver értékek hangolása
 
