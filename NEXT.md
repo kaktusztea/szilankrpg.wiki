@@ -107,6 +107,20 @@ Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
 <br />
 
 ---
+## NJK VÉ érkéke gyorsan látható legyen
+
+```
+KÉ: x
+TÉ: y
+VÉ: z
+```
+
+- Chipen hover: floating window
+- Fix box fejlécben
+
+<br />
+
+---
 ## Manőverek: Helyzetfüggő módosítók
 
 Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
