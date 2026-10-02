@@ -2,7 +2,6 @@
 
 <br />
 
----
 ## Roham taktikák
 
 VÉ csökkentés: dupla.
