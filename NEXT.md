@@ -165,7 +165,11 @@ A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-
 
 ## Fegyver értékek hangolása
 
-❗Összehasonlítás a régi értékekkel.
+- Fegyverek összevonása: 1 manifesztum alatt több név. Pl. "Hosszúkard" alá
+  - hosszúkard
+  - mesterkard
+
+❗Összehasonlítás a régi fegyver v1 értékekkel.
 
 <br />
 
