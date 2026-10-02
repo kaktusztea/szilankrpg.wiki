@@ -1,6 +1,4 @@
-# Következő lépések a fejlesztésben
-
-<br />
+# ⚜️ Fő backlog
 
 ## Felszerelés és Akadály
 
@@ -66,6 +64,8 @@ Hangsúlyozni, hogy ez nem a játék része. Path a sources/fegyverek/ alá, hog
 
 ---
 ---
+# ⚜️ Átfogóbb
+
 ## Szöveggondozás és "Nyesegetés"
 
 Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
