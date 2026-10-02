@@ -1,16 +1,6 @@
 # Következő lépések a fejlesztésben
 
 <br />
-
----
-## `feat/fegyver_v2` merge után
-
-one file txt generátor input file lista még jó?
-
-Sok átnevezés volt - így lehet, hogy kimaradnak fájlok!!
-
-<br />
-
 ---
 ## Roham taktikák
 
