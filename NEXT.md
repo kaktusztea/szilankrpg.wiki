@@ -29,23 +29,6 @@ A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 /
 <br />
 
 ---
-### Élőholtak bónuszai
-
-Hogy módosulnak a fegyver v2 sebzés-páncél mátrix után?
-
-Jelenleg virtuális [SFÉ](069_02_SFE.md)-vel szimuláljuk. Legyen helyette `Hátrány-1,2` és `Előny+1`?
-
-```
-Zúzó:    +0 SP
-Vágó:   -10 SP
-Szúró:  -20 SP
-
-Tűz: +4 SP
-```
-
-<br />
-
----
 ## Fegyver Ár
 
 Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
