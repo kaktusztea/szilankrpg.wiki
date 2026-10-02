@@ -4,19 +4,17 @@
 
 <br />
 
-
----
 ## Nagyon alap bestia páncél jellegek
 
-Elég néhány belőle. Megfeleltetni a humán páncéloknak.
+Elég néhány belőle. Megfeleltetni a humán páncéloknak (lásd táblázat):
 
 ```
 Sebzésmód csupasz  puha  bőr  lánc  merev
 
-zúzó                      0        0      +1     +3      +3
-szúró                  +2       +3     +1       0       -3
-vágó-egyenes   +1       +1       0     -2        -4
-vágó-íves           +3       +2       0     -2        -4
+zúzó          0      0    +1   +3    +3
+szúró        +2     +3    +1    0    -3
+vágó-egyenes +1     +1     0   -2    -4
+vágó-íves    +3     +2     0   -2    -4
 ```
 
 Élőholtak bónuszai hogy módosulnak a fegyver v2 sebzés-páncél mátrix után?

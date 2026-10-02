@@ -2,24 +2,6 @@
 
 <br />
 
-## Roham taktikák
-
-VÉ csökkentés: dupla.
-
-Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
-
-<br />
-
----
-## Manőverek: Helyzetfüggő módosítók
-
-Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
-
-Átgondolni.
-
-<br />
-
----
 ## Felszerelés és Akadály
 
 Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
@@ -67,30 +49,6 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 <br />
 
 ---
-## MGT → Fizikai próba Hátrány
-
-Megvalósítsuk-e automatikusan a webapp-ban?
-
-Szabály (md/082)
-
-```
-Páncél MGT | Hatás Fizikai próbákra
-   0-7     | nincs
-   8-10    | Hátrány-1
-  11-13    | Hátrány-2
-     14+   | automatikus kudarc
-```
-
-- A Merevvértviselet fortély MGT-csökkentése a próbákra is hat (effektív MGT-t használ).
-- Fegyver/Pajzs akadályoztatás: Hátrány-1/-2 (kézben tartott fegyver/pajzs alapján).
-
-Nyitott döntés
-
-A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-MGT-vel összevonva számoljon-e (eltérő forrás: viselt páncél vs kézben tartott fegyver/pajzs).
-
-<br />
-
----
 ## Szabálykönyv: fegyverek fejezet
 
 Elmagyarázni a fegyver mezőket.
@@ -122,6 +80,66 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 
 - Történelemismeret
 - Humán ismeret próbák
+
+<br /><br />
+
+---
+# Webapp
+
+## DEVSTATE
+
+```
+- TODO: Harc alakzatban (§28)
+- TODO: Méreggenerátor (§39)
+- TODO: Belharc rendszer (§21.4)
+- Láthatatlan ellenfél (döntés)
+- MGT → próba-Hátrány automatizmus (§33.1)  (lásd lenn)
+- Egységes effekt-modell (§42, 3. fázis)
+```
+## Roham taktikák
+
+VÉ csökkentés: dupla.
+
+Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
+
+<br />
+
+---
+## Manőverek: Helyzetfüggő módosítók
+
+Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
+
+Átgondolni.
+
+<br />
+
+### Kisebb / adat-jellegű TODO
+
+Láthatatlan ellenfél - taktika vs státusz döntés (tervezési kérdés).
+
+<br />
+
+---
+## MGT → Fizikai próba Hátrány
+
+Megvalósítsuk-e automatikusan a webapp-ban?
+
+Szabály (md/082)
+
+```
+Páncél MGT | Hatás Fizikai próbákra
+   0-7     | nincs
+   8-10    | Hátrány-1
+  11-13    | Hátrány-2
+     14+   | automatikus kudarc
+```
+
+- A Merevvértviselet fortély MGT-csökkentése a próbákra is hat (effektív MGT-t használ).
+- Fegyver/Pajzs akadályoztatás: Hátrány-1/-2 (kézben tartott fegyver/pajzs alapján).
+
+Nyitott döntés
+
+A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-MGT-vel összevonva számoljon-e (eltérő forrás: viselt páncél vs kézben tartott fegyver/pajzs).
 
 <br /><br />
 
