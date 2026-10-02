@@ -8,12 +8,6 @@ Hogyan modellezzük a fajok egyedi képességeit, egyedi jellemzőit?
 <br />
 
 ---
-## Függőségek, TODO
-
-[KF: Különleges fegyver szabály](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_05_kulonleges_fegyver_szabaly.md) hivatkozik faj Tradíciókra.
-
-
----
 # ⚜️`MODELL-A`: Faj Hátterek, mint keret, benne Faj-misztérium ás Faj-arkánum képzettségekkel
 
 ## Faj template: Faj Hátterek
@@ -189,7 +183,7 @@ Pozitív érzelmekkel nem foglalkoznak.
 ### ⭕TODO
 
 - **Fajgenerátor** !
-- [Lények méretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_03_negativ_helyzetek.md#lények-méret-különbsége) is frissíteni
+- [Lények méretét](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_03_negativ_helyzetek.md#lények-méret-különbsége) is frissíteni
 - Hupikék törpikék: kidolgozandó teszt jelleggel, hogy lássuk, bármilyen faj legenerálható
 
 <br />

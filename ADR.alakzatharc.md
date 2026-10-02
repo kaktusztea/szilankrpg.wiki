@@ -1,7 +1,7 @@
 # Tervezésnapló: Alakzatharc
 **2025-02-08**
 
-→ [Harc alakzatban főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
+→ [Harc alakzatban főfejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_04_harc_alakzatban.md)
 
 Hogyan modellezzük a csoportos, alakzatba szerveződött harci erők értékeit, viselkedését?
 

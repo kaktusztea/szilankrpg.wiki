@@ -22,7 +22,7 @@ Hogyan modellezzük a Harci helyzeteket, amelyek ideiglenes módosítókat adnak
 
 A [Hatások, Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) modell szerint építjük fel. Az ottani **Hatásokat** használjuk.
 
-Ez most az [éles rendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_00_harci_helyzetek.md). Az aktuális táblázatot lásd ott.
+Ez most az [éles rendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_00_harci_helyzetek.md). Az aktuális táblázatot lásd ott.
 
 
 <br />

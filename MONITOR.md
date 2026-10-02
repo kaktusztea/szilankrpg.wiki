@@ -31,14 +31,14 @@ Lehet, hogy `50` helyett `60 KP/Szint` kell.
 <br />
 
 ---
-## Harci helyzet: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_01_02_semleges_helyzetek.md#fegyverrántás-váratlanul)
+## Harci helyzet: [Fegyverrántás váratlanul](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_02_semleges_helyzetek.md#fegyverrántás-váratlanul)
 
 Jó így?
 
 <br />
 
 ---
-## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_03_harc_alakzatban.md)
+## [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_04_harc_alakzatban.md)
 
 Jó így?
 
