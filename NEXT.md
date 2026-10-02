@@ -45,11 +45,9 @@ A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 /
 <br />
 
 ---
-## Nagyon alap bestia páncél jellegek
+### Élőholtak bónuszai
 
-Elég néhány belőle. Megfeleltetni a humán páncéloknak.
-
-Élőholtak bónuszai hogy módosulnak a fegyver v2 sebzés-páncél mátrix után?
+Hogy módosulnak a fegyver v2 sebzés-páncél mátrix után?
 
 <br />
 
