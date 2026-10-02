@@ -4,16 +4,21 @@
 
 Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
 
+```
 - 068_01_11_fegyver_mozgasgatlo_hatasa.md
 - 069_03_pancel_MGT.md
     - Akadály: 0,1,2
 - 082_statuszok.md -- Fegyver/Pajzs akadályoztatása (1, 2)
 - 010_03_06_felszereles.md
+```
 
 Fegyver v2-ben van:
+
+```
 - súly: nehéz
 - akadály: 0,1,2
 - Extrák: övön_hordható
+```
 
 #### webapp
 
@@ -33,7 +38,7 @@ Jelenleg virtuális [SFÉ](069_02_SFE.md)-vel szimuláljuk. Legyen helyette `Há
 ```
 Zúzó:    +0 SP
 Vágó:   -10 SP
-Szúró:  -20 SP 
+Szúró:  -20 SP
 
 Tűz: +4 SP
 ```
