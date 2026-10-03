@@ -47,7 +47,8 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 ---
 ## Szabálykönyv: fegyverek fejezet
 
-Elmagyarázni a fegyver mezőket.
+- 068_01_11_fegyver_extrak  -- update!
+- elmagyarázni a fegyver mezőket.
 
 A meglevő Fegyverek fejezetek elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
 
