@@ -65,6 +65,10 @@ Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
 
 A `célszám == a méreg komplexitása`  és ennyi?
 
+Esetleg: `Komplexitás + 3`
+
+Egyszerű, gyors.
+
 <br />
 
 ---
