@@ -85,6 +85,9 @@ Minden ráköltött 1 hónap +1 bónuszt adna a próbához, tehát például egy
 - Mennyi legyen a max?
 - Mi akadályozza meg a JK-t, hogy "kalandon kívül", előtörténetbe ágyazza ezt az időtartamot?
 
+Esetleg az elszálló költségek?
+Valami Ár szorzó kéne.
+
 <br />
 
 ---
