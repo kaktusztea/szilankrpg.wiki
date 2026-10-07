@@ -1,5 +1,42 @@
 # ⚜️ Fő backlog
 
+<br />
+
+## Családos fortély
+
+```
+Kiemelt fortély
+  +6 KP bónuszt ad
+```
+
+Jelentése: **NEM** árva és az előtörténetében van pár mondat minden szülőjéről. Ez ösztönzi a játékost, hogy rendes előtörténete legyen.
+
+ 🔵Agóra: OK (3/3)
+
+<br />
+
+---
+## Élőholtak SP delta
+
+Jó, ahogy van, de ...
+
+```
+Tűz: "+4" helyett "x2"
+```
+
+<br />
+
+---
+## Tulajdonságpróba módosítói
+
+- Helyzetfüggő módosítók (Nehézség módosítók helyett)
+- Ezek a dobást módosítják, nem a Nehézséget
+- Méregrendszer - Méregellenállás -- konvertálni Helyzetfüggő módosítóra (negálás)
+  - Dupla mennyiség, Sűrű, stb
+
+<br />
+
+---
 ## Felszerelés és Akadály
 
 Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
@@ -45,6 +82,15 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 <br />
 
 ---
+## Méregrendszer - Agóra előkészítés
+
+- Hatóidő: "X szegmens". Itt e helyett narratívabb időegység legyen:
+  - kör ??
+  - jelenet ??
+
+<br />
+
+---
 ## Szabálykönyv: fegyverek fejezet
 
 - 068_01_11_fegyver_extrak  -- update!
@@ -58,6 +104,17 @@ A meglevő Fegyverek fejezetek elég kuszák, a legtöbben csak egy "symlink" va
 ## [Fegyvergenerátor fejezet](https://github.com/kaktusztea/szilankrpg/blob/feat/fegyver_v2/md/068_10_fegyvergenerator.md) kitöltése
 
 Hangsúlyozni, hogy ez nem a játék része. Path a sources/fegyverek/ alá, hogy ott lehet belepiszkálni.
+
+<br />
+
+---
+## Manőver Helyzetfüggő módosító <> fegyver extra
+
+Már van: Precíz támadás -- Tőrkard (pontos)
+
+Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
+
+Ha nincs, akkor lehet, hogy érdemes lenne. NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
 
 <br /><br />
 
@@ -99,6 +156,16 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - hatasok.yaml - letezik, up-to-date, de nem hasznalja a webapp
 ```
 
+---
+## BUG: harcértékek -- páncél
+
+Kiválasztok egy lemezpáncélt magas Idea értékkel (`+3`), utána váltok Lánc struktúrára, aminek `-1;+1` az Idea limitje. De az aktuális Idea maradt `+3`.
+
+TODO: struktúra váltásnál: aktuális Idea értékét reset-eljük `0` értékre VAGY az új struktúra default Idea értékére (most még nincs ilyen, de lehetne..?)
+
+<br />
+
+---
 ## Roham taktikák
 
 VÉ csökkentés: dupla.
@@ -166,6 +233,7 @@ A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-
 
 ## Fegyver értékek hangolása
 
+- Sebzés mátrixot balanszolni, mert eléggé egyenlőtlen.
 - Fegyverek összevonása: 1 manifesztum alatt több név. Pl. "Hosszúkard" alá
   - hosszúkard
   - mesterkard

@@ -1,6 +1,12 @@
 # Agóra - Mágia
 
-🟡Márk 🟣Freevo 🟢Bálint
+🟡Márk 🟣Freevo 🟢Bálint 🔵Agóra-döntés
+
+<br />
+
+## Feltételek a mágiában. IF-THEN-ELSE legyen?
+
+🟢Bálint: `1 db` **IF** lehessen egy varázslatban / varázshatásban
 
 <br />
 
