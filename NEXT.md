@@ -7,7 +7,7 @@
 Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
 
 ```
-- 068_01_11_fegyver_mozgasgatlo_hatasa.md
+- 068_01_09_fegyver_mozgasgatlo_hatasa.md
 - 069_03_pancel_MGT.md
     - Akadály: 0,1,2
 - 082_statuszok.md -- Fegyver/Pajzs akadályoztatása (1, 2)
@@ -127,6 +127,14 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 Kiválasztok egy lemezpáncélt magas Idea értékkel (`+3`), utána váltok Lánc struktúrára, aminek `-1;+1` az Idea limitje. De az aktuális Idea maradt `+3`.
 
 TODO: struktúra váltásnál: aktuális Idea értékét reset-eljük `0` értékre VAGY az új struktúra default Idea értékére (most még nincs ilyen, de lehetne..?)
+
+<br />
+
+---
+## Szinkron szabálykönyvvel
+
+- f522788b: Új kiemelt fortély: Családos fortély
+- 271eecd6: Tulajdonságpróba: Helyzetfüggő módosítók bevezetése, meglevő Nehézség módosítók átalakítása erre
 
 <br />
 
