@@ -2,16 +2,6 @@
 
 <br />
 
-## Tulajdonságpróba módosítói
-
-- Helyzetfüggő módosítók (Nehézség módosítók helyett)
-- Ezek a dobást módosítják, nem a Nehézséget
-- Méregrendszer - Méregellenállás -- konvertálni Helyzetfüggő módosítóra (negálás)
-  - Dupla mennyiség, Sűrű, stb
-
-<br />
-
----
 ## Felszerelés és Akadály
 
 Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
