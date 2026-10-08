@@ -2,8 +2,35 @@
 
 <br />
 
-## Felszerelés és Akadály
+## Felszerelés MGT / Akadály / Páncél MGT
 
+- Akadály: hosszútávú hatás
+  - nincs harcérték változás
+  - Státusz: Fizikai (1,2)
+- Páncél MGT (Erő csökkenti!)
+  - Hajlékonyvért: `-1` Harckeret
+  - Merevvért: `-1` Harckeret, `-1 TÉ` -- Merevvértviselet fortély csökkenti (`5/10/15`)
+- Felszerelés MGT: minden túlcsorduló Felszerelés pont
+  - 1 Felszerelés MGT: `-1 TÉ`, `-1` Harckeret
+  - Felszerelés pontokat emészt fel
+    - nagy fegyver
+    - súlyos fegyver ("súly" paraméter)
+    - közepes, nagy pajzs
+    - páncél
+      - Hajlékonyvért 50%+ fedésben
+      - Merevvért 50%+ fedésben
+- Státusz: Páncél akadályoztatása -- Páncél MGT hatása Fizikai Tulajdonságpróbákra és Képzettségpróbákra
+  - 0-7  MGT: nincs büntetés
+  - 8-10 MGT: Hátrány-1 próbákra
+  - 11-13 MGT: Hátrány-2 próbákra
+  - 14+ MGT: Automatikus kudarc
+  - Merevvértviselet fortély MGT csökkentő hatása a próbákra is hatással van!
+    - ⭕ Ez nincs benne a fortély leírásában!!⭕
+- Státusz: Fegyver/Pajzs akadályoztatása (1, 2) -- Méret alapján, KM döntése, nem számszerűsített
+  - Hátrány-1;2 Fizikai Tulajdonságpróbákra
+  - Hátrány-1;2 Fizikai Képzettségpróbákra
+
+---
 Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
 
 ```
@@ -14,7 +41,15 @@ Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
 - 010_03_06_felszereles.md
 ```
 
-Fegyver v2-ben van:
+#### Páncél akadályoztatása
+- számítson, hogy fel van-e véve, vagy "csak" cipelve háton, darabokban?
+- ne, legyen egységes (mindegy)
+
+BUG szabálykönyvben:
+- Páncél MGT -- TÉ büntetést csökkenti: Erő Tulajdonság `1:1`
+- De az Erő már csökkentette magát az MGT értéket is, így 2x hatna! TÖRÖLVE.
+
+#### Fegyver v2-ben van
 
 ```
 - súly: nehéz
