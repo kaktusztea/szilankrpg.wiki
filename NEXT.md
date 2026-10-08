@@ -2,31 +2,6 @@
 
 <br />
 
-## Családos fortély
-
-```
-Kiemelt fortély
-  +6 KP bónuszt ad
-```
-
-Jelentése: **NEM** árva és az előtörténetében van pár mondat minden szülőjéről. Ez ösztönzi a játékost, hogy rendes előtörténete legyen.
-
- 🔵Agóra: OK (3/3)
-
-<br />
-
----
-## Élőholtak SP delta
-
-Jó, ahogy van, de ...
-
-```
-Tűz: "+4" helyett "x2"
-```
-
-<br />
-
----
 ## Tulajdonságpróba módosítói
 
 - Helyzetfüggő módosítók (Nehézség módosítók helyett)
