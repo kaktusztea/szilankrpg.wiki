@@ -31,7 +31,7 @@ Ezen Manőver fortélyok használata maga a Chi harc fogalma.
 - Sárkány ököl (??)
 - Lefegyverzés/Fegyvertörés: "Sárkány ököl"-ben benne van (?). Kézzel megfogja a pengét.
 - Hanzó vágása
-- Lándzsarúgás: az adott támadásra a pengehossz 3
+- Lándzsarúgás: az adott támadásra a fegyverhossz 7
 - Pengén állás. Ideiglenesen lefegyverzés is. Nem tudja kihúzni a lába alól. Csak ha elengedi.
 - Aikidos eldobálja az ellenfelet
 - SZUMÓ legyen benne valahogy (Márk)

@@ -104,7 +104,7 @@ Hatás: plusz átütés értéket kap a kéz/kard
 
 `1.` puszta kéz kard értékét éri el - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
-`2.` puszta kéz "pengehossza" nagyobb mint +0 - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
+`2.` puszta kéz "fegyverhossza" nagyobb mint +0 - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
 
 `3.` meglepetés szitukban dobhasson, hogy nem lepik meg - ✅ Hasznosítva itt: [STUDY.faj.varazslatok.ember.slan](STUDY.faj.varazslatok.ember.slan)
   - ha elrontja az Észlelést akkor erre IS dobhat

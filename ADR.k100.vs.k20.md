@@ -153,9 +153,9 @@ Fájdalomtűrés képzettség: `4.szintjétől` kezdve csökkenti a `TÉ` bünte
 ### VÉ csökkentés (nem talált eset) ✅
 
 **k100 eset - A** (`k20`) ✅
-- pengehátrány: `+1`
-- pengeelőny, vagy azonos: `+2`
-- 2 pengés pengeelőny: `+3`
+- Fegyverhátrány: `+1`
+- Fegyverelőny, vagy azonos: `+2`
+- 2 kategóriás Fegyverelőny: `+3`
 - `k20` dobás tizes értéke (`0;1;2`) hozzáadósik
 
 
@@ -166,7 +166,7 @@ Fájdalomtűrés képzettség: `4.szintjétől` kezdve csökkenti a `TÉ` bünte
 **k100 eset - C** (ez mégnincs leosztva semmivel!)    (nem ez lett)
 - kiskocka: `k6`
 - nagykocka: `k10`
-- `2 penge előny: 2x k10`  és a nagyobb számít
+- `2 kategóriás Fegyverelőny: 2x k10`  és a nagyobb számít
 
 <br />
 
@@ -378,7 +378,7 @@ fortély fokok:
 | Kezdeményező taktika                          | `KÉ:+1 → VÉ:-2`, max `KÉ:+2`                                                                                                                                                                                                                |
 | Sűrű taktika                                  | `-1` támadásért cserébe `1 db` olyan támadásod, ami `TÉ:-4` levonással menne, alap `TÉ`-vel történik.                                                                                                                                       |
 | Kiváró taktika                                | Átengedett `KÉ`, cserébe első visszatámadásra `TÉ:+1`                                                                                                                                                                                       |
-| Fárasztó taktika ⇄                            | • `+1 VÉ` csökkentés <br />• Sebzés helyett: **Nagykockás VÉ csökkentés** + további `+3 VÉ` csökkentés<br />• `00` dobásnál: további `+2 VÉ` csökkentés<br />• **Fegyverméret - pengehátrány** harci helyzetből **NEM** alkalmazható.       |
+| Fárasztó taktika ⇄                            | • `+1 VÉ` csökkentés <br />• Sebzés helyett: **Nagykockás VÉ csökkentés** + további `+3 VÉ` csökkentés<br />• `00` dobásnál: további `+2 VÉ` csökkentés<br />• **Fegyverhátrány** harci helyzetből **NEM** alkalmazható.       |
 | Visszafogott taktika ⇄                        | Kisebb értékű kockával dobhatsz sebzéskor. Lásd a taktika részletes leírását!                                                                                                                                                               |
 | Plusz támadás taktika                         | `+1 támadás`<br />Cserébe **minden** támadásodnál a körben kiskockás VÉ csökkenést szenvedsz el. A kör elején kell eldönteni, kör közben már nem módosítható.                                                                               |
 | Roham taktika                                 | • `TÉ:+4`, `VÉ:-8` (első oda-visszacsapáskor)<br/>• `VÉ` csökkentés:(Nagykocka + 1) első oda-visszacsapásnál , Sebzéshez: `+5 SP` (oda-vissza)                                                                                              |

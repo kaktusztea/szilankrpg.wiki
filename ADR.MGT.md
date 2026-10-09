@@ -107,21 +107,28 @@ Max 6 darab tag
 ---
 ## ⚜️ MODELL-B: MGT Harckeretet csökkent
 
+> 🔄 **Terminológiai frissítés:** a hatályos szabályban „Nem lemez vért" → **Hajlékonyvért**,
+> „Lemezvért/Nehézfém" → **Merevvért**, a fortély neve **Merevvértviselet** (lásd
+> [069_03_MGT.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_03_MGT.md)).
+> A választott MODELL-B (MGT a páncélra, harckeretet csökkent; merevvért +TÉ-büntetés)
+> maga ÉRVÉNYES. Az alábbi Torzó-MGT számértékek a döntéskori illusztrációk, a hangolt
+> éles értékekért lásd `konstansok.yaml` → `páncél_struktúrák` / `merevvértviselet_bónuszok`.
+
 ```
-Nem lemez vértek
+Nem lemez vértek (Hajlékonyvért)
  1 MGT == -1 Harckeret
 
-Lemezvértek
+Lemezvértek (Merevvért)
  1 MGT == -1 Harckeret
           -1 TÉ
 
- Nehézvértviselet fortély
+ Merevvértviselet fortély
    Csökkenti a TÉ büntetést
 ```
 
 
 ```
-MGT: Könnyűvért, nem fém
+MGT: Hajlékonyvért, nem fém
 
 Torzó MGT
  2: Posztó
@@ -136,7 +143,7 @@ Torzó MGT
 
 
 ```
-MGT: Könnyűvért, fém
+MGT: Hajlékonyvért, fém
 
 Torzó MGT
  6: Brigantin

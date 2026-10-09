@@ -215,12 +215,12 @@ A `fegyver-calc.ts` ellenőrzi: "van SP_override a fegyveren? van a fortély? �
   id: "fárasztás"
   fokozatos: false
   módosítók: {}           # üres - nincs TÉ/VÉ/KÉ/SP módosító
-  informatív: "VÉ csökk: 2/kör (+fortély +pengeelőny). Nem támad."
+  informatív: "VÉ csökk: 2/kör (+fortély +Fegyverelőny). Nem támad."
   tiltja_taktikákat: false
   kombó_mód: "whitelist"
   kombó_lista: []         # semmivel nem kombinálható
   megkötések:
-    - { típus: "harci_helyzet", mód: "tiltott", érték: "pengehátrány" }
+    - { típus: "harci_helyzet", mód: "tiltott", érték: "fegyverhátrány" }
     - { típus: "harci_helyzet", mód: "tiltott", érték: "láthatatlanul_hallhatóan" }
     - { típus: "harci_helyzet", mód: "tiltott", érték: "láthatatlanul_csendesen" }
 

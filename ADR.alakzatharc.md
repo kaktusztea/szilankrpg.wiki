@@ -165,26 +165,26 @@ Tipp: ezen hatás ellen használható esetlegesen a **Plusz támadás taktika**.
 <br />
 
 ---
-## VÉ csökkentés és pengeméret különbségek
+## VÉ csökkentés és fegyverhossz-kategória különbségek
 
-Az alakzat jellemző főfegyvere vs egyén pengehosszának különbsége adja a pengeméret különbség megállapítását.
+Az alakzat jellemző főfegyvere vs egyén fegyverhosszának különbsége adja a fegyverhossz-kategória különbség megállapítását.
 
 ### Alakzat VÉ csökkentése (fix értékek)
 
 ```
--2 penge különbség (alakzaté)
+-2 kategória különbség (alakzaté)
   VÉ csökkentés: 3
 
--1 penge különbség (alakzaté)
+-1 kategória különbség (alakzaté)
   VÉ csökkentés: 5
 
-Azonos pengehossznál:
+Azonos fegyverhossznál:
   VÉ csökkentés: 7
 
-+1 penge különbség (alakzaté)
++1 kategória különbség (alakzaté)
   VÉ csökkentés: 10
 
-+2 penge különbség (alakzaté)
++2 kategória különbség (alakzaté)
   VÉ csökkentés: 15
 ```
 
@@ -200,7 +200,7 @@ Tehát az egyén számára legrosszabb esetben minden körben `-17 VÉ csökken�
 
 ### Egyén VÉ csökkentése
 
-Az alakzat ellen harcoló **egyén** ugyanúgy kis/nagykockával csökkent, mint normál harc esetében - pengeméret különbségtől függően.
+Az alakzat ellen harcoló **egyén** ugyanúgy `k20P`-vel csökkent, mint normál harc esetében - a fegyverhossz-kategória különbségtől függően (Fegyverhátrány/Fegyverazonosság/Fegyverelőny).
 
 <br />
 

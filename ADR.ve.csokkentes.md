@@ -6,7 +6,7 @@ Mennyivel, milyen kockával, módosítóval csökkentsen a támadó Védő Ért�
 ---
 ## Megoldási modellek
 
-- ✅ `MODELL-B`: k20 egyes része páros/páratlan/nullás: jó, mert gyors, egyszerű
+- ✅ `MODELL-A`: k20 egyes része páros/páratlan/nullás: jó, mert gyors, egyszerű
 - ❌ `MODELL-B`: k20 tízes része: jó, mert gyors, egyszerű, de eltorzítja az azonos erejű karakterek harcának végét (nem talált -> mindig 0)
 - ❌ `MODELL-C`: Nagykocka / Kiskocka
   - Rossz, mert több ellenfél talán túl gyorsan veri le a VÉ-t
@@ -24,21 +24,21 @@ k20P == k20 egyes része páratlan/páros/nullás
 2: 10,20
 ```
 
-### Fegyverméret - pengehátrány
+### Fegyverhátrány
 
 ```
 VÉ csökkentés
   k20P
 ```
 
-### Fegyverméret - Azonos
+### Fegyverazonosság
 
 ```
 Mindkét fél csökkentése
   1 + k20P
 ```
 
-### Fegyverméret - 1 pengés előny
+### Fegyverelőny
 
 ```
 VÉ csökkentés
@@ -47,7 +47,7 @@ VÉ csökkentés
 
 <br />
 
-## ⚜️`MODELL-B: k20 tízes része
+## ⚜️`MODELL-B`: k20 tízes része
 
 ```
 "k20T" rövidítés == k20 tízes része
@@ -58,21 +58,21 @@ Példák:
 20 → 2
 ```
 
-### Fegyverméret - pengehátrány
+### Fegyverhátrány
 
 ```
 VÉ csökkentés
   k20T
 ```
 
-### Fegyverméret - Azonos
+### Fegyverazonosság
 
 ```
 Mindkét fél csökkentése
   1 + k20T
 ```
 
-### Fegyverméret - 1 pengés előny
+### Fegyverelőny
 
 ```
 VÉ csökkentés
@@ -98,11 +98,11 @@ Az **Hátrányos** helyzetű támadó k100 dobásának 2 kockájából a kisebbi
 ---
 ## ⚜️`MODELL-D`: kiskocka+1 / kiskocka-1
 
-Legalább `1` penge fegyverméret különbségnél:
+Legalább `1` fegyverhossz-kategória különbségnél:
   - Előnyös helyzetű támadó: (`kiskocka+1`)-el csökkent (`k100`)
   - Hátrányos helyzetű támadó: (`kiskocka-1`)-el csökkent (`k100`)
 
-`2` penge, vagy nagyobb méretkülönbségnél:
+`2` kategória, vagy nagyobb méretkülönbségnél:
   - Előnyös helyzetű támadó: (`kiskocka+2`)-vel csökkent (`k100`)
   - Hátrányos helyzetű támadó: (`kiskocka-1`)-el csökkent (`k100`)
 

@@ -22,7 +22,7 @@ Egyelőre 1 modell van.
 Ez az [aktuális modell](https://github.com/kaktusztea/szilankrpg/blob/master/md/063_04_tamadasok_szama_fegyverrel.md).
 
 ```
-Harckeret = 
+Harckeret =
     aktuális Harcmodor szint
   + Gyorsaság tulajdonság
   - 3
@@ -46,11 +46,10 @@ TÉ:-20 a 2. támadástól kezdve
 ### VÉ csökkentés
 
 ```
-- pengehátránynál: kiskocka
-- 1 penge előnynél: nagykocka
-- 2 penge előnynél: nagykocka+1
+Fegyverhátrány:   k20P
+Fegyverazonosság: 1 + k20P
+Fegyverelőny:     2 + k20P
 ```
-
 
 ### 🌀Előny-hátrány
 

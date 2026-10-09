@@ -17,7 +17,7 @@ Hogy modellezzük a Belharc ismeretét? Milyen előnyöket adjon?
 
 ### ⚜️`MODELL-A`: Belharc fortély
 
-Sikeres 🗡️**Belharcba kerülés** manőver esetén 🗡️**Belharci szituációba** kerülsz és harcértékeidre - csak (!) **Közelharc** harcmodor és legfeljebb "rövid" pengehosszú fegyverek használata esetén - a lent leírt pluszok járnak.
+Sikeres 🗡️**Belharcba kerülés** manőver esetén 🗡️**Belharci szituációba** kerülsz és harcértékeidre - csak (!) **Közelharc** harcmodor és legfeljebb "rövid" fegyverhossz-kategóriájú fegyverek használata esetén - a lent leírt pluszok járnak.
 
 **Fokonként**:
 - `KÉ:+2`
