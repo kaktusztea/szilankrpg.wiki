@@ -1,19 +1,10 @@
 # ⚜️ Fő backlog
 
-<br />
-
-## Fegyver Ár
-
-Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
-
-<br />
-
----
 ## Kombó-folyamatok feltérképezése
 
-- "Szilánk elemzés: Láncolt tápolás" doksit átnézni
-- Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
-- Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat és egyszerűsíteni őket
+→ "Szilánk elemzés: Láncolt tápolás" doksit átnézni
+
+Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz. Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat és egyszerűsíteni őket
 
 <br />
 
@@ -23,6 +14,13 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 - Hatóidő: "X szegmens". Itt e helyett narratívabb időegység legyen:
   - kör ??
   - jelenet ??
+
+<br />
+
+---
+## Fegyver Ár
+
+Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
 
 <br />
 
