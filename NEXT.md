@@ -2,70 +2,6 @@
 
 <br />
 
-## Felszerelés MGT / Akadály / Páncél MGT
-
-- Akadály: hosszútávú hatás
-  - nincs harcérték változás
-  - Státusz: Fizikai (1,2)
-- Páncél MGT (Erő csökkenti!)
-  - Hajlékonyvért: `-1` Harckeret
-  - Merevvért: `-1` Harckeret, `-1 TÉ` -- Merevvértviselet fortély csökkenti (`5/10/15`)
-- Felszerelés MGT: minden túlcsorduló Felszerelés pont
-  - 1 Felszerelés MGT: `-1 TÉ`, `-1` Harckeret
-  - Felszerelés pontokat emészt fel
-    - nagy fegyver
-    - súlyos fegyver ("súly" paraméter)
-    - közepes, nagy pajzs
-    - páncél
-      - Hajlékonyvért 50%+ fedésben
-      - Merevvért 50%+ fedésben
-- Státusz: Páncél akadályoztatása -- Páncél MGT hatása Fizikai Tulajdonságpróbákra és Képzettségpróbákra
-  - 0-7  MGT: nincs büntetés
-  - 8-10 MGT: Hátrány-1 próbákra
-  - 11-13 MGT: Hátrány-2 próbákra
-  - 14+ MGT: Automatikus kudarc
-  - Merevvértviselet fortély MGT csökkentő hatása a próbákra is hatással van!
-    - ⭕ Ez nincs benne a fortély leírásában!!⭕
-- Státusz: Fegyver/Pajzs akadályoztatása (1, 2) -- Méret alapján, KM döntése, nem számszerűsített
-  - Hátrány-1;2 Fizikai Tulajdonságpróbákra
-  - Hátrány-1;2 Fizikai Képzettségpróbákra
-
----
-Nagyon összefolynak és az MGT is belekeveredik. Rendet vágni.
-
-```
-- 068_01_09_fegyver_mozgasgatlo_hatasa.md
-- 069_03_pancel_MGT.md
-    - Akadály: 0,1,2
-- 082_statuszok.md -- Fegyver/Pajzs akadályoztatása (1, 2)
-- 010_03_06_felszereles.md
-```
-
-#### Páncél akadályoztatása
-- számítson, hogy fel van-e véve, vagy "csak" cipelve háton, darabokban?
-- ne, legyen egységes (mindegy)
-
-BUG szabálykönyvben:
-- Páncél MGT -- TÉ büntetést csökkenti: Erő Tulajdonság `1:1`
-- De az Erő már csökkentette magát az MGT értéket is, így 2x hatna! TÖRÖLVE.
-
-#### Fegyver v2-ben van
-
-```
-- súly: nehéz
-- akadály: 0,1,2
-- Extrák: övön_hordható
-```
-
-#### webapp
-
-Felszerelés-pont és annak MGT hatásának bekötése - funkcionális hiány. A felszerelés_terhelés context-változó három élő helyen (useHarcComputed.ts, kp-calc.ts + 2 golden teszt) hardcode-olt 0.
-
-A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 / kétkezes 2) megvan a generátorban, de a webapp MGT-számításába nincs bekötve. Emiatt a kétkezes fegyverek felszerelés-terhelése jelenleg egyáltalán nem érvényesül a harckeretben. Ez valódi számítási hiány, nem csak kozmetika.
-
-<br />
-
----
 ## Fegyver Ár
 
 Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
@@ -166,10 +102,49 @@ TODO: struktúra váltásnál: aktuális Idea értékét reset-eljük `0` érté
 <br />
 
 ---
-## Szinkron szabálykönyvvel
+## Szinkronizálni a data layert és webappot a szabálykönyvvel
 
 - f522788b: Új kiemelt fortély: Családos fortély
 - 271eecd6: Tulajdonságpróba: Helyzetfüggő módosítók bevezetése, meglevő Nehézség módosítók átalakítása erre
+- 2ade3ca7 és 9b6e1515: Egyszerűsítések, összevonások gátló tényezők kapcsán
+
+BUG szabálykönyvben javítva, átvezetni:
+- Páncél MGT -- TÉ büntetést csökkenti: Erő Tulajdonság `1:1`
+- De az Erő már csökkentette magát az MGT értéket is, így 2x hatna! Már TÖRÖLVE a szabálykönyvben.
+
+<br />
+
+---
+## Felszerelés-pont és annak hatása
+
+Ez elavult szöveg:
+
+Felszerelés-pont és annak MGT hatásának bekötése - funkcionális hiány. A felszerelés_terhelés context-változó három élő helyen (useHarcComputed.ts, kp-calc.ts + 2 golden teszt) hardcode-olt 0.
+
+A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 / kétkezes 2) megvan a generátorban, de a webapp MGT-számításába nincs bekötve. Emiatt a kétkezes fegyverek felszerelés-terhelése jelenleg egyáltalán nem érvényesül a harckeretben. Ez valódi számítási hiány, nem csak kozmetika.
+
+## MGT → Fizikai próba Hátrány
+
+Ez is elavult!!! Adaptálni az egyszerűsített rendszerhez.
+
+Megvalósítsuk-e automatikusan a webapp-ban?
+
+Szabály (md/082)
+
+```
+Páncél MGT | Hatás Fizikai próbákra
+   0-7     | nincs
+   8-10    | Hátrány-1
+  11-13    | Hátrány-2
+     14+   | automatikus kudarc
+```
+
+- A Merevvértviselet fortély MGT-csökkentése a próbákra is hat (effektív MGT-t használ).
+- Fegyver/Pajzs akadályoztatás: Hátrány-1/-2 (kézben tartott fegyver/pajzs alapján).
+
+Nyitott döntés
+
+A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-MGT-vel összevonva számoljon-e (eltérő forrás: viselt páncél vs kézben tartott fegyver/pajzs).
 
 <br />
 
@@ -183,7 +158,7 @@ Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
 <br />
 
 ---
-## NJK VÉ érkéke gyorsan látható legyen
+## NJK harcértékei gyorsan láthatóak legyenek
 
 ```
 KÉ: x
@@ -208,30 +183,6 @@ Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
 ### Kisebb / adat-jellegű TODO
 
 Láthatatlan ellenfél - taktika vs státusz döntés (tervezési kérdés).
-
-<br />
-
----
-## MGT → Fizikai próba Hátrány
-
-Megvalósítsuk-e automatikusan a webapp-ban?
-
-Szabály (md/082)
-
-```
-Páncél MGT | Hatás Fizikai próbákra
-   0-7     | nincs
-   8-10    | Hátrány-1
-  11-13    | Hátrány-2
-     14+   | automatikus kudarc
-```
-
-- A Merevvértviselet fortély MGT-csökkentése a próbákra is hat (effektív MGT-t használ).
-- Fegyver/Pajzs akadályoztatás: Hátrány-1/-2 (kézben tartott fegyver/pajzs alapján).
-
-Nyitott döntés
-
-A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-MGT-vel összevonva számoljon-e (eltérő forrás: viselt páncél vs kézben tartott fegyver/pajzs).
 
 <br /><br />
 
