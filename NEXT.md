@@ -9,6 +9,22 @@ Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
 <br />
 
 ---
+### Kisebb / adat-jellegű TODO
+
+Láthatatlan ellenfél - taktika vs státusz döntés (tervezési kérdés).
+
+<br />
+
+---
+## Manőverek: Helyzetfüggő módosítók
+
+Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
+
+Átgondolni. Webappon átvezetni.
+
+<br />
+
+---
 ## Méregrendszer - Agóra előkészítés
 
 - Hatóidő: "X szegmens". Itt e helyett narratívabb időegység legyen:
@@ -71,13 +87,6 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - Történelemismeret
 - Humán ismeret próbák
 
-<br />
-
----
-## WORK ADR fájlok frissítése
-
-Megnézni, hogy a választott MODELL-ek szinkronban vannak-e a szabályrendszerrel. 
-
 <br /><br />
 
 ---
@@ -86,7 +95,6 @@ Megnézni, hogy a választott MODELL-ek szinkronban vannak-e a szabályrendszerr
 ## DEVSTATE
 
 ```
-- MGT → próba-Hátrány automatizmus (§33.1)  (lásd lenn)
 - Láthatatlan ellenfél (döntés)
 - Egységes effekt-modell (§42, 3. fázis)
 
@@ -98,58 +106,9 @@ Megnézni, hogy a választott MODELL-ek szinkronban vannak-e a szabályrendszerr
 ```
 
 ---
-## BUG: harcértékek -- páncél
+## Felszerelés funkció bevezetése
 
-Kiválasztok egy lemezpáncélt magas Idea értékkel (`+3`), utána váltok Lánc struktúrára, aminek `-1;+1` az Idea limitje. De az aktuális Idea maradt `+3`.
-
-TODO: struktúra váltásnál: aktuális Idea értékét reset-eljük `0` értékre VAGY az új struktúra default Idea értékére (most még nincs ilyen, de lehetne..?)
-
-<br />
-
----
-## Szinkronizálni a data layert és webappot a szabálykönyvvel
-
-- f522788b: Új kiemelt fortély: Családos fortély
-- 271eecd6: Tulajdonságpróba: Helyzetfüggő módosítók bevezetése, meglevő Nehézség módosítók átalakítása erre
-- 2ade3ca7 és 9b6e1515: Egyszerűsítések, összevonások gátló tényezők kapcsán
-
-BUG szabálykönyvben javítva, átvezetni:
-- Páncél MGT -- TÉ büntetést csökkenti: Erő Tulajdonság `1:1`
-- De az Erő már csökkentette magát az MGT értéket is, így 2x hatna! Már TÖRÖLVE a szabálykönyvben.
-
-<br />
-
----
-## Felszerelés-pont és annak hatása
-
-Ez elavult szöveg:
-
-Felszerelés-pont és annak MGT hatásának bekötése - funkcionális hiány. A felszerelés_terhelés context-változó három élő helyen (useHarcComputed.ts, kp-calc.ts + 2 golden teszt) hardcode-olt 0.
-
-A fegyverhossz → felszerelés_pont leképezés (egykezes 0 / másfélkezes 1 / kétkezes 2) megvan a generátorban, de a webapp MGT-számításába nincs bekötve. Emiatt a kétkezes fegyverek felszerelés-terhelése jelenleg egyáltalán nem érvényesül a harckeretben. Ez valódi számítási hiány, nem csak kozmetika.
-
-## MGT → Fizikai próba Hátrány
-
-Ez is elavult!!! Adaptálni az egyszerűsített rendszerhez.
-
-Megvalósítsuk-e automatikusan a webapp-ban?
-
-Szabály (md/082)
-
-```
-Páncél MGT | Hatás Fizikai próbákra
-   0-7     | nincs
-   8-10    | Hátrány-1
-  11-13    | Hátrány-2
-     14+   | automatikus kudarc
-```
-
-- A Merevvértviselet fortély MGT-csökkentése a próbákra is hat (effektív MGT-t használ).
-- Fegyver/Pajzs akadályoztatás: Hátrány-1/-2 (kézben tartott fegyver/pajzs alapján).
-
-Nyitott döntés
-
-A fegyver/pajzs-akadályoztatás próba-hatása külön sávon, vagy a páncél-MGT-vel összevonva számoljon-e (eltérő forrás: viselt páncél vs kézben tartott fegyver/pajzs).
+Új modell van.
 
 <br />
 
@@ -171,23 +130,8 @@ TÉ: y
 VÉ: z
 ```
 
-- Chipen hover: floating window
+- Chip-en hover egérrel: floating window
 - Fix box fejlécben
-
-<br />
-
----
-## Manőverek: Helyzetfüggő módosítók
-
-Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
-
-Átgondolni.
-
-<br />
-
-### Kisebb / adat-jellegű TODO
-
-Láthatatlan ellenfél - taktika vs státusz döntés (tervezési kérdés).
 
 <br /><br />
 
