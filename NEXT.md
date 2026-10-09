@@ -9,13 +9,6 @@ Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz
 <br />
 
 ---
-### Kisebb / adat-jellegű TODO
-
-Láthatatlan ellenfél - taktika vs státusz döntés (tervezési kérdés).
-
-<br />
-
----
 ## Manőverek: Helyzetfüggő módosítók
 
 Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
@@ -95,43 +88,18 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 ## DEVSTATE
 
 ```
-- Láthatatlan ellenfél (döntés)
 - Egységes effekt-modell (§42, 3. fázis)
-
+- hatasok.yaml - letezik, up-to-date, de nem hasznalja a webapp
+  
 - TODO: Harc alakzatban (§28)
 - TODO: Méreggenerátor (§39)
 - TODO: Belharc rendszer (§21.4)
-
-- hatasok.yaml - letezik, up-to-date, de nem hasznalja a webapp
 ```
 
 ---
 ## Felszerelés funkció bevezetése
 
 Új modell van.
-
-<br />
-
----
-## Roham taktikák
-
-VÉ csökkentés: dupla.
-
-Ez nem-talált esetén is...? Ha igen, azt is ki kéne írni Sebzésnél.
-
-<br />
-
----
-## NJK harcértékei gyorsan láthatóak legyenek
-
-```
-KÉ: x
-TÉ: y
-VÉ: z
-```
-
-- Chip-en hover egérrel: floating window
-- Fix box fejlécben
 
 <br /><br />
 
