@@ -1,19 +1,22 @@
 # ⚜️ Fő backlog
 
+## Manőverek: Helyzetfüggő módosítók
+
+data layer: "helyzetfüggő_módosítók:" alatt vannak, DE jelenleg Nehézséget módosítanak!
+
+A szabálykönyvben is Nehézséget módosítanak.
+
+Nincsenek is bekötve a módosítók a manoverek.yaml fájlból az Ellenpróbába!
+
+
+<br />
+
+---
 ## Kombó-folyamatok feltérképezése
 
 → "Szilánk elemzés: Láncolt tápolás" doksit átnézni
 
 Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz. Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat és egyszerűsíteni őket
-
-<br />
-
----
-## Manőverek: Helyzetfüggő módosítók
-
-Most Nehézséget módosítanak. Legyen dobásmódosító, mint máshol?
-
-Átgondolni. Webappon átvezetni.
 
 <br />
 
@@ -95,11 +98,6 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - TODO: Méreggenerátor (§39)
 - TODO: Belharc rendszer (§21.4)
 ```
-
----
-## Felszerelés funkció bevezetése
-
-Új modell van.
 
 <br /><br />
 
