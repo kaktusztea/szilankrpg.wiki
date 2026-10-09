@@ -71,6 +71,13 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - Történelemismeret
 - Humán ismeret próbák
 
+<br />
+
+---
+## WORK ADR fájlok frissítése
+
+Megnézni, hogy a választott MODELL-ek szinkronban vannak-e a szabályrendszerrel. 
+
 <br /><br />
 
 ---
