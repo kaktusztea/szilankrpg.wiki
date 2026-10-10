@@ -1,10 +1,10 @@
 # ⚜️ Fő backlog
 
-## Kombó-folyamatok feltérképezése
+## Kombó-folyamatok, táp halmozások
 
-→ "Szilánk elemzés: Láncolt tápolás" doksit átnézni
+→ [STUDY.szabalykonyv.elemzes.lancolttap](STUDY.szabalykonyv.elemzes.lancolttap)
 
-Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz. Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat és egyszerűsíteni őket
+Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz.
 
 ### Szorzók halmozása hogy működjön?
 
