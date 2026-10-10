@@ -69,13 +69,20 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 ## DEVSTATE
 
 ```
-- Egységes effekt-modell (§42, 3. fázis)
-- hatasok.yaml - letezik, up-to-date, de nem hasznalja a webapp
-  
 - TODO: Harc alakzatban (§28)
 - TODO: Méreggenerátor (§39)
 - TODO: Belharc rendszer (§21.4)
 ```
+
+<br />
+
+## Effekt modell
+
+⭕Egységes effekt-modell (§42, 3. fázis)
+
+⭕hatasok.yaml - letezik, up-to-date, de nem hasznalja a webapp
+
+<br />
 
 ## Felszerelés: méret - "nincs" helyett
 
