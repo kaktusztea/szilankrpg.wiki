@@ -6,7 +6,7 @@ data layer: "helyzetfüggő_módosítók:" alatt vannak, DE jelenleg Nehézsége
 
 A szabálykönyvben is Nehézséget módosítanak.
 
-⭕ Nincsenek is bekötve a módosítók a manoverek.yaml fájlból az Ellenpróbába!
+⭕ Nincsenek is bekötve a módosítók a manoverek.yaml fájlból az Ellenpróba dobásba!
 
 <br />
 
@@ -28,7 +28,8 @@ Agóra bejegyzés készítése.
 Értintett:
 - VÉ csökkentés
 - SP
-- ??? -- query
+- ??? -- ⭕ query: hol fordul még elő ilyen?
+- Gyűjts össze a lehetséges előfordulás kombókat.
 
 <br />
 
@@ -53,8 +54,7 @@ Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzó
 
 - 068_01_11_fegyver_extrak  -- update!
 - elmagyarázni a fegyver mezőket.
-
-A meglevő Fegyverek fejezetek elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
+-  A meglevő Fegyverek alfejezetei elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
 
 <br />
 
@@ -110,6 +110,17 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - TODO: Méreggenerátor (§39)
 - TODO: Belharc rendszer (§21.4)
 ```
+
+## Felszerelés: méret - "nincs" helyett
+
+Valami értelmesebb kifejezést, ami jelzi, hogy nincs a test-felszerelésben épp benne.
+
+- ÚJ: külső tárolóban (lovon, szekéren)
+- MEGVAN: nincs nála ilyen (pl. fegyver, amihez amúgy ért)
+
+## Akadály megvalósítása
+
+webapp alatt
 
 <br /><br />
 

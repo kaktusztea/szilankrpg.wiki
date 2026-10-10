@@ -6,8 +6,7 @@
 
 ## Nagyon alap bestia páncél jellegek
 
-Elég néhány belőle. Megfeleltetni a humán páncéloknak (lásd táblázat).\
-Élőholtak bónuszai hogy módosulnak a fegyver v2 sebzés-páncél mátrix után?
+Elég néhány belőle. Megfeleltetni a humán páncéloknak (lásd táblázat).
 
 ```
 Sebzésmód csupasz  puha  bőr  lánc  merev
@@ -36,5 +35,3 @@ Most `85 %` körül van, a kérdéses részeit befejezni.
 Képzettségeket közösen végigellenőrizni. Következő:
 - Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/eszleles.md)
 - Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
-
----
