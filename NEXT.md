@@ -1,16 +1,5 @@
 # ⚜️ Fő backlog
 
-## Manőverek: Helyzetfüggő módosítók
-
-data layer: "helyzetfüggő_módosítók:" alatt vannak, DE jelenleg Nehézséget módosítanak!
-
-A szabálykönyvben is Nehézséget módosítanak.
-
-⭕ Nincsenek is bekötve a módosítók a manoverek.yaml fájlból az Ellenpróba dobásba!
-
-<br />
-
----
 ## Kombó-folyamatok feltérképezése
 
 → "Szilánk elemzés: Láncolt tápolás" doksit átnézni
