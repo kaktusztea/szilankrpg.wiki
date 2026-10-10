@@ -20,6 +20,15 @@ vágó-íves    +3     +2     0   -2    -4
 <br />
 
 ---
+## Szorzók kezelése
+
+- a.) Szorzók egymást szorozzák
+- b.) Szorzók összeadódjanak
+- c.) Legnagyobb szorzó számít
+
+<br />
+
+---
 ## Méregrendszer
 
 - [Méregrendszer fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md) • [Méregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md)

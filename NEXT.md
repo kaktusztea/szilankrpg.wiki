@@ -1,33 +1,5 @@
 # ⚜️ Fő backlog
 
-## Kombó-folyamatok, táp halmozások
-
-→ [STUDY.szabalykonyv.elemzes.lancolttap](STUDY.szabalykonyv.elemzes.lancolttap)
-
-Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz.
-
-### Szorzók halmozása hogy működjön?
-
-Agóra bejegyzés készítése.
-
-- Szorzók egymást szorzozzák
-- Szorzók összeadódjanak
-- Legnagyobb szorzó számít
-
-Értintett:
-
-- vé_csökkentés - helyzet + taktika + fortély flat-ben összegződik, cap nincs
-- vé_veszteség - duplázás-stacking
-- vé (direkt VÉ-bónusz) - a Láthatatlanság + takarás eset
-- SP (sebzéspont) - a flat SP-összeg (Orgyilkos + Roham + Támadás erőből fok + fegyver) cap nélkül fut, az Előny/Hátrány
-  sebzés-clamp mellett
-- té_dobás (támadó dobásbónusz) - itt nincs is semmilyen cap
-- támadások_száma - nincs felső korlát
-- kisebb: cé_dobás, mozgás, próbák (képzettség, tulajdonság, érzék)
-
-<br />
-
----
 ## Méregrendszer - Agóra előkészítés
 
 - Hatóidő: "X szegmens". Itt e helyett narratívabb időegység legyen:
