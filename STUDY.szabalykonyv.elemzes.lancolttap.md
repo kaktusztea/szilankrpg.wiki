@@ -24,26 +24,30 @@ Határeset (nem igazi rés): **`vé_csökkentés` flat (taktika)** - a popupban 
 <br />
 
 ---
-## Két konkrét adat-bug (ezek a tényleges javítandók)
+## Konkrét adat-bug: `VÉ` / `vé_csökkentés` helyzet-hatás félre-címkézve
 
-### ⚠ 1. Beszorított-variáns nem zárja ki önmagát
+Tünet: `operátor: előny` címke, de az érték nem E/H-szint:
 
-Két külön helyzet írja le ugyanazt (fegyverhossz szerinti vagy-vagy):
-- `ellenfél_beszorított` - Előny+1 TÉ
-- `ellenfél_beszorított_hosszú_fegyverrel` - Előny+2 TÉ
+```
+Láthatatlan teljesen → vé:            érték 10, operátor "előny"
+Takarásban           → vé:            érték 5,  operátor "előny"
+Láthatatlan teljesen → vé_csökkentés: érték 2,  operátor "előny"
+```
 
-Mindkettő `kizár_helyzetek: []`, így a UI egyszerre engedi aktiválni. Mivel `előny`, a clamp tompítja, de felesleges dupla-forrás. Javítás (data-only): a két helyzet `kizár_helyzetek` listájába kölcsönösen beírni a másik id-ját (mint a Láthatatlan teljes/részleges párnál).
+- Az `előny` kanonikusan [-2;+2] kocka-szint (081), ez a 10/5/2 nem az.
+- A kód a `vé` / `vé_csökkentés` helyzet-hatást nem is dolgozza fel:
+  - `combat-roll-info` célszűrő: csak `té_dobás` / `sebzésdobás`.
+  - a VÉ-csökkentést a játékos kézzel választja a `vé_csökkentés_alap` táblából.
+- Következmény: jelenleg csak infó-szöveg, semmibe nem számít.
 
-### ⚠ 2. `vé` / `vé_csökkentés` helyzet-hatás félre-címkézve
-
-A `vé` (pl. Láthatatlan teljesen `érték: 10`) és a helyzet-oldali `vé_csökkentés` `operátor: előny`-nek van címkézve, de az érték nem E/H-szint (10, 5, 2). A kód a `vé`/`vé_csökkentés` helyzet-hatást **nem is dolgozza fel** (a `combat-roll-info` célszűrője csak `té_dobás`/`sebzésdobás`; a VÉ-csökkentést a játékos a popupban kézzel választja a `vé_csökkentés_alap` táblából). Vagyis ezek jelenleg **csak infó-szövegek**, nem számítanak bele semmibe. Vagy be kell kötni őket (valódi hatás), vagy át kell címkézni (nem `előny`), hogy a data konzisztens legyen.
+Javítási opciók:
+- bekötni valódi hatásként, vagy
+- átcímkézni (`flat`, nem `előny`) a data-konzisztenciáért.
 
 <br />
 
 ---
-## Konkrét példák (engedély-ütközés ellenőrizve)
-
-### ⚜️ `vé_veszteség` duplázás
+## `vé_veszteség` duplázás
 
 Valódi rés, helyzet + státusz keresztben.
 
@@ -61,7 +65,6 @@ Megkötés: helyzet+helyzet NEM lehetséges (Földön fekve kizárja Helyhez kö
 ## Nyitott kérdés / ajánlott fókusz
 
 - **Duplázás kereszt-rétegben**: definiáld a `duplázás` stackelési szabályát a `hatas_operatorok.yaml`-ban (javaslat: nem szorzódik, a legerősebb dominál). Ez az egyetlen valódi mechanikai rés.
-- **Beszorított-variáns**: data-only kizárás-javítás (gyors).
 - **`vé`/`vé_csökkentés` címkézés**: bekötni vagy átcímkézni (konzisztencia).
 
 Számszerűsítés: a `harcszimulacio_selftest.py` keretben fel tudom állítani a duplázás-statblokkot, hogy lásd a tényleges kimenetet.
