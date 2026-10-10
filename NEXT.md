@@ -6,8 +6,7 @@ data layer: "helyzetfüggő_módosítók:" alatt vannak, DE jelenleg Nehézsége
 
 A szabálykönyvben is Nehézséget módosítanak.
 
-Nincsenek is bekötve a módosítók a manoverek.yaml fájlból az Ellenpróbába!
-
+⭕ Nincsenek is bekötve a módosítók a manoverek.yaml fájlból az Ellenpróbába!
 
 <br />
 
@@ -17,6 +16,19 @@ Nincsenek is bekötve a módosítók a manoverek.yaml fájlból az Ellenpróbáb
 → "Szilánk elemzés: Láncolt tápolás" doksit átnézni
 
 Pl. egy manőver kialakít egy helyzetet, amire egy másik bónusz is hozzátesz. Keresni túlbonyolított ÉS/VAGY rejtett táp-halmozásokat lehetővé tévő mechanikákat és egyszerűsíteni őket
+
+### Szorzók halmozása hogy működjön?
+
+Agóra bejegyzés készítése.
+
+- Szorzók egymást szorzozzák
+- Szorzók összeadódjanak
+- Legnagyobb szorzó számít
+
+Értintett:
+- VÉ csökkentés
+- SP
+- ??? -- query
 
 <br />
 
