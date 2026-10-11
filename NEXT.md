@@ -1,14 +1,5 @@
 # ⚜️ Fő backlog
 
-## Méregrendszer - Agóra előkészítés
-
-- Hatóidő: "X szegmens". Itt e helyett narratívabb időegység legyen:
-  - kör ??
-  - jelenet ??
-
-<br />
-
----
 ## Fegyver Ár
 
 Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
