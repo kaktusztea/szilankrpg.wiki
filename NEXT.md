@@ -2,7 +2,9 @@
 
 ## Fegyver Ár
 
-Származtatott. A standard fanyelű lándzsa az 1x. Paraméterek adjanak szorzót.
+Származtatott. A standard fanyelű lándzsa az `1x`. Fegyverparaméterek adjanak szorzót.
+
+Páncélokkal kéne szinkronba hozni. Ott ugye a Bőrvért az `1x`. A kettőt egy rendszerben értelmezzük, tehát egy standard fanyelű lándzsa annyiba kerül, mint egy standard bőrvért.
 
 <br />
 
