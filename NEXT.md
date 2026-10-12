@@ -7,26 +7,29 @@
 
 ### Fegyverek főfejezet
 
+Új fogalom: "fegyvertulajdonság" vagy "fegyverstatisztika" -- a kiszámolt, végleges értéke egy fegyvernek default_idea értékkel.
+
 - Fegyverhossz kategóriák
+  - ez csak 1 a fegyvertulajdonságok közül
 - Fegyverek sebzése
   - Elsődleges
   - Másodlagos
   - Alkalmatlan
 - Másfélkezes és Kétkezes fegyverek egy kézzel forgatva
-- Puszta kéz
+- Puszta kéz  -- előrébb tenni
 - Nyílpuskák
 - Érintő támadás
-  - 1 sor
+  - 1 sor  -- felesleges kiemelni -- ❌ törölhető
 - Erőbónusz limit
   - link: 064_02_06_erobonusz_erolimit.md
 - Átütés
 - Fegyver mozgásgátló hatása (2 sor)
-  - ❌ Fegyverekre **nem** a páncélokra alkalmazott [MGT](069_03_MGT) pontrendszert használjuk.
-  - ✅ Egyes fegyverek a [Felszerelés keretet](010_03_06_felszereles) csökkentik.
+  - ❌  törölhető
 - Fegyverek minősége (Ideája)
   - táblázat
 - Fegyver extrák
   - yaml-nek megfelelő kivonat
+  - Ez is egy a fegyvertulajdonságok közül??
 
 HIÁNY:
 - ⭕ Fegyverek kalkulált értékei
