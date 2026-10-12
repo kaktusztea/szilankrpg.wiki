@@ -77,7 +77,7 @@ Hatás: Sebzés csökkentett
 
 Valami értelmesebb kifejezést, ami jelzi, hogy nincs a test-felszerelésben épp benne.
 
-- ÚJ: külső tárolóban (lovon, szekéren)
+- KÜLSŐ: ÚJ, jelentése: külső tárolóban (lovon, szekéren)
 - MEGVAN: nincs nála ilyen (pl. fegyver, amihez amúgy ért)
 
 ## Akadály megvalósítása
