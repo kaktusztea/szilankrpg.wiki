@@ -2,9 +2,8 @@
 
 ## Szabálykönyv: fegyverek fejezet
 
-- 068_01_11_fegyver_extrak  -- update!
-- elmagyarázni a fegyver mezőket.
--  A meglevő Fegyverek alfejezetei elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
+- Elmagyarázni a fegyver v2 mezőket.
+- A meglevő Fegyverek alfejezetei elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
 
 <br />
 
