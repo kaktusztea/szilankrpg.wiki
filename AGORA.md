@@ -36,7 +36,7 @@ Származtatott. Fegyverparaméterek adjanak szorzót.
 A standard ez legyen
 - a) fanyelű lándzsa az `1x`
 - b) acél hosszú kard az `1x`
-Páncélokkal kéne szinkronba hozni. Ott ugye a Bőrvért az `1x`. A kettőt egy rendszerben értelmezzük, tehát egy standard fanyelű lándzsa annyiba kerül, mint egy standard bőrvért.
+Páncélokkal kéne szinkronba hozni. Ott ugye a Bőrvért az `1x`. A kettőt egy rendszerben értelmezzük, tehát egy standard fanyelű lándzsa VAGY acél hosszúkard annyiba kerül, mint egy standard bőrvért.
 
 Paraméterek
 - hossz
