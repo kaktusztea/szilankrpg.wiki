@@ -5,6 +5,32 @@
 - Elmagyarázni a fegyver v2 mezőket.
 - A meglevő Fegyverek alfejezetei elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
 
+### Fegyverek főfejezet
+
+- Fegyverhossz kategóriák
+- Fegyverek sebzése
+  - Elsődleges
+  - Másodlagos
+  - Alkalmatlan
+- Másfélkezes és Kétkezes fegyverek egy kézzel forgatva
+- Puszta kéz
+- Nyílpuskák
+- Érintő támadás
+  - 1 sor
+- Erőbónusz limit
+  - link: 064_02_06_erobonusz_erolimit.md
+- Átütés
+- Fegyver mozgásgátló hatása (2 sor)
+  - ❌ Fegyverekre **nem** a páncélokra alkalmazott [MGT](069_03_MGT) pontrendszert használjuk.
+  - ✅ Egyes fegyverek a [Felszerelés keretet](010_03_06_felszereles) csökkentik.
+- Fegyverek minősége (Ideája)
+  - táblázat
+- Fegyver extrák
+  - yaml-nek megfelelő kivonat
+
+HIÁNY:
+- ⭕ Fegyverek kalkulált értékei
+
 <br />
 
 ---
