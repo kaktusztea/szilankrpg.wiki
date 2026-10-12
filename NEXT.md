@@ -6,6 +6,44 @@ Származtatott. A standard fanyelű lándzsa az `1x`. Fegyverparaméterek adjana
 
 Páncélokkal kéne szinkronba hozni. Ott ugye a Bőrvért az `1x`. A kettőt egy rendszerben értelmezzük, tehát egy standard fanyelű lándzsa annyiba kerül, mint egy standard bőrvért.
 
+Paraméterek
+- hossz
+- alapanyag (fém) (copy páncél)
+- idea
+
+```
+Hossz
+
+0,5x - 1-3
+  1x - 4-6
+  2x - 7+
+```
+
+```
+Alapanyag
+
+  1x  : Fa
+  5x  : Bronz
+  10x : Acél
+ 100x : Abbitacél
+1000x : Mithrill
+  ∞   : Lunír
+```
+
+```
+Idea       Ár
+ -4        0.1x
+ -3        0.15x
+ -2        0.25x
+ -1        0.5x
+  0        1x
+ +1        2x
+ +2        4x
+ +3        7x
+ +4       10x
+```
+
+
 <br />
 
 ---
@@ -74,6 +112,12 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 ⭕Egységes effekt-modell (§42, 3. fázis)
 
 ⭕hatasok.yaml - letezik, up-to-date, de nem hasznalja a webapp
+
+```
+Hatás: Sebzés csökkentett
+- sehol nem használt
+- van még ilyen Hatás, ami sehol nem használt?
+```
 
 <br />
 
