@@ -29,6 +29,68 @@ vágó-íves    +3     +2     0   -2    -4
 <br />
 
 ---
+## Fegyver Ár
+
+Származtatott. Fegyverparaméterek adjanak szorzót.
+
+A standard ez legyen
+- a) fanyelű lándzsa az `1x`
+- b) acél hosszú kard az `1x`
+Páncélokkal kéne szinkronba hozni. Ott ugye a Bőrvért az `1x`. A kettőt egy rendszerben értelmezzük, tehát egy standard fanyelű lándzsa annyiba kerül, mint egy standard bőrvért.
+
+Paraméterek
+- hossz
+- alapanyag (fém) (copy páncél)
+- idea
+
+```
+Hossz ???
+
+0,5x - 1-3 hossz
+  1x - 4-6 hossz
+  2x - 7+  hossz
+```
+
+```
+Alapanyag  A)
+
+  0.1x : Fa
+  0.5x : Bronz
+    1x: Acél
+   10x: Abbitacél
+  100x: Mithrill
+   ∞  : Lunír
+```
+
+```
+Alapanyag  B)
+
+    1x : Fa
+    5x : Bronz
+   10x: Acél
+  100x: Abbitacél
+ 1000x: Mithrill
+   ∞  : Lunír
+```
+
+```
+Idea   Ár (páncél)    Ár (fegyver)
+ -5        0.05x   ? 1/13 x
+ -4        0.1x    ? 1/10 x
+ -3        0.15x   ?  1/7 x
+ -2        0.25x   ?  1/4 x
+ -1        0.5x    ?  1/2 x
+  0        1x
+ +1        2x
+ +2        4x
+ +3        7x
+ +4       10x
+ +5       13x
+```
+
+<br />
+
+---
 ## Méregrendszer
 
 - [Méregrendszer fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
