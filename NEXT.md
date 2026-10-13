@@ -2,6 +2,16 @@
 
 <br />
 
+## Fegyvergenerátor fejezet alá
+
+Speciális fegyverek - nem generáltak
+- Puszta kéz
+- Kopja
+- Ostromfegyverek (pika, stb.)
+
+<br />
+
+---
 ## Manőver Helyzetfüggő módosító <> fegyver extra
 
 Már van: Precíz támadás -- Tőrkard (pontos)
@@ -9,6 +19,17 @@ Már van: Precíz támadás -- Tőrkard (pontos)
 Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
 
 Ha nincs, akkor lehet, hogy érdemes lenne. NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
+
+<br />
+
+---
+## Méreg tulajdonságok
+
+betenni Méregtendszer alá:
+- Erősség
+- Eláll eddig: x
+- Hatás
+- Másodlagos hatás
 
 <br /><br />
 
@@ -46,6 +67,12 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 
 <br />
 
+## webapp BUG
+
+Fegyverfogás: Kétkezes harc
+- TÉ dobás -- mód választás nem jelenik meg
+
+---
 ## Effekt modell
 
 ⭕Egységes effekt-modell (§42, 3. fázis)
@@ -75,6 +102,13 @@ Valami értelmesebb kifejezést, ami jelzi, hogy nincs a test-felszerelésben é
 ## Akadály megvalósítása
 
 webapp alatt
+
+<br />
+
+---
+## Webapp tesztelése
+
+karakterrel
 
 <br /><br />
 
