@@ -100,6 +100,11 @@ Hatás: Sebzés csökkentett
 - van még ilyen Hatás, ami sehol nem használt?
 ```
 
+Webapp UI: Hatásoknak kéne egy floating, glowing button
+- aggregalva minden HATÁST mutat ami rajtad van
+- Plusz az aktualis fegyver extráit is
+- egyéb??
+
 <br />
 
 ## Felszerelés: méret - "nincs" helyett
