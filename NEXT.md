@@ -69,8 +69,18 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 
 ## webapp BUG
 
-Fegyverfogás: Kétkezes harc
-- TÉ dobás -- mód választás nem jelenik meg
+### Fegyverfogás: Kétkezes harc
+
+TÉ dobás -- mód választás nem jelenik meg
+
+### Manőver - Csonkolás
+
+Screenshot.\
+Pedig a vágó-egyenes a default a Kard-lovagnál.\
+
+Másik folyamánya: Mi van ha csak másodlagos mód a vágás?
+
+<br />
 
 ---
 ## Effekt modell
