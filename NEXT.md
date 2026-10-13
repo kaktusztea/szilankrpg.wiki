@@ -1,12 +1,7 @@
 # ⚜️ Fő backlog
 
-## [Fegyvergenerátor fejezet](https://github.com/kaktusztea/szilankrpg/blob/feat/fegyver_v2/md/068_10_fegyvergenerator.md) kitöltése
-
-Hangsúlyozni, hogy ez nem a játék része. Path a sources/fegyverek/ alá, hogy ott lehet belepiszkálni.
-
 <br />
 
----
 ## Manőver Helyzetfüggő módosító <> fegyver extra
 
 Már van: Precíz támadás -- Tőrkard (pontos)
