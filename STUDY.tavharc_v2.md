@@ -202,7 +202,7 @@ A közelharci `idea_default` delta-modell (Modell 2) a minta:
 | Régi pipeline (kivezetendő) | `data/tables/tavfegyverek.json` ← `data/patterns/tavfegyver_pattern.json` ← `code/process_fegyverek.py` ← `md/068_07`, `md/068_08` |
 | Betöltés | `web/karakter/src/engine/data-loader.ts` (`tavfegyverek` fetch + return) |
 | Spec | `data/docs/engine_spec.md` §17, §17.1b, §17.2, §17.3 |
-| Szabálykönyv | `md/071_tavharc_ce.md`, `md/078_tavharc_fegyverek.md` ("Távolsági fegyverek minősége"), `md/068_01_10_fegyverek_minosege_ideaja.md` |
+| Szabálykönyv | `md/071_tavharc_ce.md`, `md/078_tavharc_fegyverek.md` ("Távolsági fegyverek minősége"), `md/068_01_02_fegyver_idea.md` |
 | **v2 minta (KÉSZ)** | `data/sources/fegyverek/fegyverek_fixed.json` (fixed-minta), `data/gen/fegyverek_v2.py` (`generate_fegyver_idea_tabla` export-minta), `engine/utils.ts` (`lookupFegyver`), `harc/shared.ts` (`ideaDelta`) |
 | Archiválási minta | `archive/data_fegyverek_v1/` (pajzs kivezetés precedens) |
 

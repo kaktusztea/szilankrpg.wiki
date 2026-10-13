@@ -1524,7 +1524,7 @@ A v2 fegyverrendszer bevezetésével a `SebzesPopup.tsx`-be bekerül egy **"Elle
 
 - **Fogalom-lecserélés** a webapp minden rétegében, ahol a régi "penge" nevek élnek: `data/sources/*.yaml` (pl. `harci_helyzetek.yaml` `Pengeelőny`/`Pengehátrány`/`Alappenge` rekordjai — l. Terminológia-váltás szekció), a generált `data/tables/harci_helyzetek.json`, az `engine/`-ben bármely hardcode-olt string-hivatkozás, és a UI szövegek (`components/`).
 - **UI-hatás felmérése**: a harcértékek fülön (`HarcFegyverTable.tsx`, `HarcertekekFegyverekSection.tsx`) minden helyet át kell nézni, ami ma a régi fegyver-mezőket (pl. flat sebzésbónusz, `MK`/`KF`/`Íves` oszlopok) jeleníti meg, és az új mód/aktor/jelleg struktúrára igazítani.
-- **Felszerelés pont bevezetése az éles MGT szabályba** (`ADR.felszereles`, `md/010_03_06_felszereles.md`, `md/068_01_09_fegyver_mozgasgatlo_hatasa.md`) — a generátorban már bevezetve (`konstansok.yaml → fegyverhossz → felszerelés_pont`: egykezes `0` / másfélkezes `1` / kétkezes `2`), de az éles szabályban és a webapp MGT-számításában (`rules.json`, `pancel-calc.ts`) még nincs átvezetve. A migrációkor a fegyver `módok[]` `forgatás` mezőjéből kell levezetni, ugyanúgy, mint a generátorban.
+- **Felszerelés pont bevezetése az éles MGT szabályba** (`ADR.felszereles`, `md/010_03_06_felszereles.md`, `md/068_01_01_fegyverstatisztikak.md`) — a generátorban már bevezetve (`konstansok.yaml → fegyverhossz → felszerelés_pont`: egykezes `0` / másfélkezes `1` / kétkezes `2`), de az éles szabályban és a webapp MGT-számításában (`rules.json`, `pancel-calc.ts`) még nincs átvezetve. A migrációkor a fegyver `módok[]` `forgatás` mezőjéből kell levezetni, ugyanúgy, mint a generátorban.
 
 ### 4. A Fegyvergenerátor mint opcionális KM/játékos eszköz
 
