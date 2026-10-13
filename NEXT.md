@@ -1,42 +1,5 @@
 # ⚜️ Fő backlog
 
-## Szabálykönyv: fegyverek fejezet
-
-- Elmagyarázni a fegyver v2 mezőket.
-- A meglevő Fegyverek alfejezetei elég kuszák, a legtöbben csak egy "symlink" van. Újra kéne struktúrálni.
-
-### Fegyverek főfejezet
-
-Új fogalom: "fegyvertulajdonság" vagy "fegyverstatisztika" -- a kiszámolt, végleges értéke egy fegyvernek default_idea értékkel.
-
-- Fegyverhossz kategóriák
-  - ez csak 1 a fegyvertulajdonságok közül
-- Fegyverek sebzése
-  - Elsődleges
-  - Másodlagos
-  - Alkalmatlan
-- Másfélkezes és Kétkezes fegyverek egy kézzel forgatva
-- Puszta kéz  -- előrébb tenni
-- Nyílpuskák
-- Érintő támadás
-  - 1 sor  -- felesleges kiemelni -- ❌ törölhető
-- Erőbónusz limit
-  - link: 064_02_06_erobonusz_erolimit.md
-- Átütés
-- Fegyver mozgásgátló hatása (2 sor)
-  - ❌  törölhető
-- Fegyverek minősége (Ideája)
-  - táblázat
-- Fegyver extrák
-  - yaml-nek megfelelő kivonat
-  - Ez is egy a fegyvertulajdonságok közül??
-
-HIÁNY:
-- ⭕ Fegyverek kalkulált értékei
-
-<br />
-
----
 ## [Fegyvergenerátor fejezet](https://github.com/kaktusztea/szilankrpg/blob/feat/fegyver_v2/md/068_10_fegyvergenerator.md) kitöltése
 
 Hangsúlyozni, hogy ez nem a játék része. Path a sources/fegyverek/ alá, hogy ott lehet belepiszkálni.

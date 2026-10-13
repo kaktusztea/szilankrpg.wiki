@@ -26,6 +26,8 @@ vágó-íves    +3     +2     0   -2    -4
 - b.) Szorzók összeadódjanak
 - c.) Legnagyobb szorzó számít
 
+DEVSTATE.md -- "Szorzók kezelése 🚧 (megbeszélés alatt)"
+
 <br />
 
 ---
