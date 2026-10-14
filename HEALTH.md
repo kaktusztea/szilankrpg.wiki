@@ -11,14 +11,11 @@ https://github.com/kaktusztea/szilankrpg/blob/master/md/views/note_health.md
 ---
 ## Broken markdown links checks
 
-Jelenleg megtalálja, de filterezni a találatokat. Nyitottam bug ticketet: [linkspector #85](https://github.com/UmbrellaDocs/linkspector/issues/85)
 
 Ezt egy Github Workflow Action ellenőrzi minden `git push` alkalmával: az `md` könyvtár összes ".md" állományát vizsgálja át a [Linkspector](https://github.com/UmbrellaDocs/linkspector) nevű Github project segítségével. Az anchor linkeket is ellenőrzi.
 
-- Action: https://github.com/kaktusztea/szilankrpg/actions/workflows/linkspector.yml
+- Action: https://github.com/kaktusztea/szilankrpg/actions/workflows/linkspector_code.yml
 - Config: https://github.com/kaktusztea/szilankrpg/blob/master/.linkspector.yml
-
-szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue ticketet](https://github.com/UmbrellaDocs/linkspector/issues/68).
 
 <br />
 
@@ -26,14 +23,14 @@ szilankrpg.wiki repót is kéne vizsgálni Linkspectorral. Nyitottam rá [issue 
 ## Helyesírás ellenőrzés v1
 
 Probléma összefoglalása:\
-https://gist.github.com/kaktusztea/04c56ac9d4b98a26115c2a30edb42cda
+`https://gist.github.com/kaktusztea/04c56ac9d4b98a26115c2a30edb42cda`
 
 Libretranslate
-https://libretranslate.com
+`https://libretranslate.com`
 
 ### Github Workflow: Spellcheck
 
-https://github.com/kaktusztea/szilankrpg/actions/workflows/spellcheck.yml
+`https://github.com/kaktusztea/szilankrpg/actions/workflows/spellcheck.yml`
 
 - Letöltjük a latest `hu_HU.dic` és `hu_HU.aff` fájlokat, a `hu_HU.aff` fájl headert kicsit meg kell javítani, hogy rendes `UTF-8` kódolású legyen.
 - `hunspell` telepítése
