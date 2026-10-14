@@ -4,20 +4,24 @@
 
 ## Fegyvergenerátor fejezet alá
 
-Speciális fegyverek - nem generáltak
+`1.` Speciális fegyverek - nem generáltak
 - Puszta kéz
 - Kopja
 - Ostromfegyverek (pika, stb.)
 
+
+`2.` súly: könnyű  -- hány ilyen fegyver van?
+
 <br />
 
 ---
-## TÉ dobás -- mód (melyik aktor)
+## Támadó dobás -- mód (melyik aktor)
 
-Már itt is megjelenjen?
-Meg kéne, mert TÉ,VÉ módosítót is ad, nem csak SP-t.
+Már itt meg kéne jelenjen, mert a Aktorok TÉ,VÉ módosítót is adnak, nem csak SP-t.
 
 Szóval a webappban is át kéne tenni Támadó dobás ablakba a Sebzés ablakból.
+
+<br />
 
 ---
 ## Manőver Helyzetfüggő módosító <> fegyver extra
@@ -27,6 +31,13 @@ Már van: Precíz támadás -- Tőrkard (pontos)
 Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
 
 Ha nincs, akkor lehet, hogy érdemes lenne. NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
+
+<br />
+
+---
+## DEVSTATE: Belharc rendszer
+
+Még vannak nyitott elemek.
 
 <br />
 
