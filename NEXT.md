@@ -2,28 +2,6 @@
 
 <br />
 
-## Fegyvergenerátor fejezet alá
-
-`1.` Speciális fegyverek - nem generáltak
-- Puszta kéz
-- Kopja
-- Ostromfegyverek (pika, stb.)
-
-
-`2.` súly: könnyű  -- hány ilyen fegyver van?
-
-<br />
-
----
-## Támadó dobás -- mód (melyik aktor)
-
-Már itt meg kéne jelenjen, mert a Aktorok TÉ,VÉ módosítót is adnak, nem csak SP-t.
-
-Szóval a webappban is át kéne tenni Támadó dobás ablakba a Sebzés ablakból.
-
-<br />
-
----
 ## Manőver Helyzetfüggő módosító <> fegyver extra
 
 Már van: Precíz támadás -- Tőrkard (pontos)
@@ -37,7 +15,8 @@ Ha nincs, akkor lehet, hogy érdemes lenne. NEM kell mindegyik Manőverhez, néh
 ---
 ## DEVSTATE: Belharc rendszer
 
-Még vannak nyitott elemek.
+- Még vannak nyitott elemek.
+- Fegyvergenerátort ÉS webapp-ot IS érinti.
 
 <br />
 
@@ -79,18 +58,18 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 ## DEVSTATE
 
 ```
+- TODO: Egységes effekt-modell (§42)
+- TODO: Szorzók kezelése
+- TODO: Belharc rendszer (§21.4)
+- TODO: Fegyverek: hangolás és utómunka
+  
 - TODO: Harc alakzatban (§28)
 - TODO: Méreggenerátor (§39)
-- TODO: Belharc rendszer (§21.4)
 ```
 
 <br />
 
 ## webapp BUG
-
-### Fegyverfogás: Kétkezes harc
-
-TÉ dobás -- mód választás nem jelenik meg
 
 ### Manőver - Csonkolás
 
