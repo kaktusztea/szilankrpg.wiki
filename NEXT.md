@@ -2,18 +2,7 @@
 
 <br />
 
-## Manőver Helyzetfüggő módosító <> fegyver extra
-
-Már van: Precíz támadás -- Tőrkard (pontos)
-
-Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
-
-Ha nincs, akkor lehet, hogy érdemes lenne. NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
-
-<br />
-
----
-## DEVSTATE: Belharc rendszer
+## DEVSTATE: Belharc rendszer (§21.4) maradéka
 
 - Még vannak nyitott elemek.
 - Fegyvergenerátort ÉS webapp-ot IS érinti.
@@ -28,6 +17,18 @@ betenni Méregtendszer alá:
 - Eláll eddig: x
 - Hatás
 - Másodlagos hatás
+
+<br />
+
+---
+## Manőver Helyzetfüggő módosító ↔️ fegyver extra
+
+Már van: Precíz támadás -- Tőrkard (pontos)
+
+Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
+
+Ha nincs, akkor lehet, hogy érdemes lenne. NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
+
 
 <br /><br />
 
@@ -58,25 +59,14 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 ## DEVSTATE
 
 ```
+- TODO: Belharc rendszer (§21.4) maradéka
 - TODO: Egységes effekt-modell (§42)
 - TODO: Szorzók kezelése
-- TODO: Belharc rendszer (§21.4)
 - TODO: Fegyverek: hangolás és utómunka
   
 - TODO: Harc alakzatban (§28)
 - TODO: Méreggenerátor (§39)
 ```
-
-<br />
-
-## webapp BUG
-
-### Manőver - Csonkolás
-
-Screenshot.\
-Pedig a vágó-egyenes a default a Kard-lovagnál.\
-
-Másik folyamánya: Mi van ha csak másodlagos mód a vágás?
 
 <br />
 
@@ -99,13 +89,6 @@ Webapp UI: Hatásoknak kéne egy floating, glowing button
 - egyéb??
 
 <br />
-
-## Felszerelés: méret - "nincs" helyett
-
-Valami értelmesebb kifejezést, ami jelzi, hogy nincs a test-felszerelésben épp benne.
-
-- KÜLSŐ: ÚJ, jelentése: külső tárolóban (lovon, szekéren)
-- MEGVAN: nincs nála ilyen (pl. fegyver, amihez amúgy ért)
 
 ## Akadály megvalósítása
 
