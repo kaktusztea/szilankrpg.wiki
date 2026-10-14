@@ -12,6 +12,14 @@ Speciális fegyverek - nem generáltak
 <br />
 
 ---
+## TÉ dobás -- mód (melyik aktor)
+
+Már itt is megjelenjen?
+Meg kéne, mert TÉ,VÉ módosítót is ad, nem csak SP-t.
+
+Szóval a webappban is át kéne tenni Támadó dobás ablakba a Sebzés ablakból.
+
+---
 ## Manőver Helyzetfüggő módosító <> fegyver extra
 
 Már van: Precíz támadás -- Tőrkard (pontos)

@@ -265,7 +265,7 @@ SP = Fegyverhossz SP + Aktor SP + Alapanyag SP + Idea SP + Erőbónusz
 | pengehegy-tőr | `+1` | `0` | `0` | `0` | `0` | Tőr méretű hegy. Hosszabb, célzottabb, mélyebbre hatol. |
 | pengehegy-kard | `+2` | `1` | `0` | `0` | `0` | Hosszúkard-méretű hegy. Jelentős behatolási mélység, enyhe Átütés a koncentrált erő miatt. |
 
-Emlékeztető: Szúró sebzésnél a Súly SP delta NEM számít, tehát a szúró Aktorok SP deltája kicsit magasabb, mint a vágóké – ez kompenzálja a hiányzó Súly deltát.
+Emlékeztető: Szúró sebzésnél a Súly SP delta NEM számít. Ez nem kompenzálódik az Aktor-SP-ben: a pengehegyek SP deltája azonos a vágó-egyenes élekével (`+0`/`+1`/`+2`) és kisebb a vágó-íveseknél; csak a lándzsahegyek magasabbak (`+2`…`+6`). A súly kimaradása kétélű: nehéz/súlyos fegyvernél SP-veszteség (`-1`/`-2` a vágómódhoz képest), könnyűnél nyereség (elmarad a `-1`, pl. Kés szúrómód).
 
 ### 💥 Vágó-egyenes Aktorok (3 méret)
 
@@ -1346,7 +1346,7 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk → 
 ### Aktor tervezési elvek
 
 1. Az Aktor SP delta tartománya szűk: `0–6`. A nagy SP különbségeket a fegyverhossz (`+0`…`+5`), a súly (`+0`…`+2`), az alapanyag (`-5`…`+2`) és az Erőbónusz (`+0`…`+5`) adják. Az Aktor a "finomhangolás".
-2. Szúró Aktorok SP deltája kicsit magasabb, mert a Súly SP delta nem számít szúrásnál – ez kompenzálja azt a hiányt.
+2. Szúrásnál a Súly SP delta nem számít, és ezt az Aktor-SP NEM kompenzálja általánosan: a pengehegyek SP-je az egyenes élekével azonos, az ívesekénél kisebb, csak a lándzsahegyek magasabbak. Nehéz/súlyos fegyvernél a szúrómód így SP-t veszít, könnyűnél nyer (elmarad a `-1`).
 3. Vágó-egyenes Aktorok TÉ/VÉ bónuszt kapnak (`konstansok.yaml → aktor`, per-aktor beírva → NEM a `sebzésjelleg_alapérték` táblából öröklődik, mert a bónusz mérettől is függ, lásd 6. pont), mert az egyenes él jobb hárításra és pontosabb csapásra.
 4. Vágó-íves Aktorok SP-ben erősebbek, de a Sebesség hátrány (`+1` az átlagos és nagy méretűeknél) és a TÉ/VÉ bónusz hiánya kiegyensúlyozza őket. Ez a trade-off: íves = több sebzés, de lassabb és pontatlanabb.
 5. Buzogányfejek VÉ:`-2` hátrányt kapnak – a fejnehéz fegyverekkel nehezebb hárítani, cserébe erősebb a sebzés vagy az Átütés. A VÉ hátrány kumulálódik a harc során, így érezhetőbb fonák, mint egy TÉ levonás lenne.
