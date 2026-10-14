@@ -7,6 +7,38 @@
 - Még vannak nyitott elemek.
 - Fegyvergenerátort ÉS webapp-ot IS érinti.
 
+  Már kész: a Belharci helyzet az Aktív fülön, a hosszú fegyverek TÉ/VÉ nullázása, a Belharcos fortély bónuszai, a belharcos manőverek előfeltétele.
+
+  ### Döntésre vár
+
+  - **Mekkora fegyver fér bele a belharcba?**
+    A szabálykönyv szerint legfeljebb 1-es fegyverhossz, a spec és a webapp szerint csak 0-s.
+    Emiatt most minden tőrféle (Tőr, Dzsambia, Levéltőr, Béltépő, Méregfog, Tőr, kígyó) belharcban 0 TÉ/VÉ-t kap. Ha a szabálykönyv az irányadó, az adatot és a specet kell igazítani.
+
+  - **Tőr, páncélszúró**
+    Kifejezetten belharcra való extrája van ("rések közt beszúr"), de 2-es hossza miatt belharcban használhatatlan. Három lehetőség: hossza legyen 1, kapjon kivételt, vagy maradjon így.
+
+  ### Hibák
+
+  - **A Puszta kéz nem kapja meg a belharci értékeit**
+    Belharcban a puszta kéz értéke TÉ/VÉ/SP = 0 kellene legyen, de az app a sima -3 / -3 / -5 értékeket mutatja. A helyes adat (`Puszta kéz, belharcban`) már létezik, csak az app nem cseréli rá.
+
+  - **Rossz fegyverek nullázódnak belharcban**
+    Az app az *aktív* fegyver hossza alapján nulláz, de *minden* fegyver sorát.
+    - Ha kard van a kézben, a tőr sora is 0 lesz.
+    - Ha tőr van a kézben, a kard sora nem lesz 0.
+    - Két fegyverrel (kétkezes harc, fegyver + hárító) a két hosszt összeadja:
+      két tőr együtt "túl hosszúnak" számít.
+
+    Helyesen minden fegyvert (kétkezesnél kezenként) a saját hossza alapján kellene vizsgálni.
+
+  ### Hiányzó funkció
+
+  - **Figyelmeztetés belharcban**
+    Az aktív Belharci helyzetnél jelezze az app, ha a karakter nem felel meg a feltételeknek:
+    - ⚠ nem Közelharc harcmodorú fegyver van a kézben
+    - ⚠ a fegyver túl hosszú (a határ a fenti döntéstől függ)
+
 <br />
 
 ---
@@ -23,11 +55,17 @@ betenni Méregtendszer alá:
 ---
 ## Manőver Helyzetfüggő módosító ↔️ fegyver extra
 
-Már van: Precíz támadás -- Tőrkard (pontos)
+Óvatosan ezekkel, mert már vannak "Manőverfókusz: xyz" fortélyok - nehogy azzal +1 spéci fegyverrel túltápolható legyen egy-egy manőver.
+Igyekezzünk olyan manővert tápolni fegyver Extrával, amit nem tápol fortély.
+
+Már van:
+- Precíz támadás -- Tőrkard (pontos)
+- passzív manőverekre is van már pár
 
 Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
 
-Ha nincs, akkor lehet, hogy érdemes lenne. NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
+NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb.\
+Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
 
 
 <br /><br />
