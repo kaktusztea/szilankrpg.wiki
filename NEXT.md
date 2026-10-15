@@ -31,7 +31,7 @@ Már kész: a Belharci helyzet az Aktív fülön, a hosszú fegyverek TÉ/VÉ nu
       két tőr együtt "túl hosszúnak" számít.
 
     Helyesen minden fegyvert (kétkezesnél kezenként) a saját hossza alapján kellene vizsgálni.
-    
+
 ### Hiányzó funkció
 
   - **Figyelmeztetés belharcban**
@@ -132,6 +132,13 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 - TODO: Harc alakzatban (§28)
 - TODO: Méreggenerátor (§39)
 ```
+
+<br />
+
+---
+## data layer sync
+
+- 02e27503
 
 <br />
 
