@@ -144,7 +144,7 @@
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok táp-kategóriái](ADR.fortelyok.tap.kategoriai)
-- [Fortélyok és képzettségek követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei.md)
+- [Fortélyok és képzettségek követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
 - [FP (Fáradtság Pont)](ADR.FP)
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
