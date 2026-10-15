@@ -8,7 +8,7 @@
 [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md)
 - Hatás súlyossága kérdéses részeinek kidolgozása
 
-[Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_meregerzekeles.md)
+[Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/144_meregerzekeles.md)
 - Méregkeverés próba alap célszám
 
 [Méregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md)
