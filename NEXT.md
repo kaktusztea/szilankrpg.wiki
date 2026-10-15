@@ -42,20 +42,58 @@
 <br />
 
 ---
-## Manőver Helyzetfüggő módosító ↔️ fegyver extra
+## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
-Óvatosan ezekkel, mert már vannak "Manőverfókusz: xyz" fortélyok - nehogy azzal +1 spéci fegyverrel túltápolható legyen egy-egy manőver.
-Igyekezzünk olyan manővert tápolni fegyver Extrával, amit nem tápol fortély.
+TODOS
+- Szabálykönyvbe is bekötni a Helyzetfüggő módosítók alá a fegyver Extrákat, hogy ne duplikátumok legyenek! (lefegyverezhetobb)
+- extra: lefegyverezhetobb: NE legyen fegyvertörő is
 
-Már van:
-- Precíz támadás -- Tőrkard (pontos)
-- passzív manőverekre is van már pár
+Irányelvek
+- Igyekezzünk olyan manővert tápolni fegyver Extrával, amit nem tápol fortély.
+- Óvatosan az "Aktív" manőver tápokkal
+- Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
+- NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább. Főleg Aktív oldalon.
+- Óvatosan ezekkel, mert már vannak "Manőverfókusz: xyz" fortélyok - nehogy azzal +1 spéci fegyverrel túltápolható legyen egy-egy manőver.
 
-Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
-
-NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb.\
-Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább.
-
+#### Manőverfókusz fortélyok
+- Áttörés
+- Átsiklás
+- Felállás földről
+    - Fegyvertörés
+- Földrevitel
+- Kibontakozás
+    - Lefegyverzés
+- Leütés hátulról
+- Mögékerülés
+- Precíz támadás
+- Terelés
+#### Fegyver Extra - táp - aktív 🔆
+- pontos
+  - Precíz támadás
+  - aktív
+  - táp
+- kampos_veggel_labkirantas
+  - Lábkirántás szálfegyverrel
+  - aktív
+  - táp
+#### Fegyver Extra - táp - passzív
+- fegyvertores_immunis
+  - Fegyvertörés
+  - passzív
+  - táp
+- lefegyverzese_nehezebb
+  - Lefegyverzés
+  - passzív
+  - táp
+#### Fegyver Extra - bünti - passzív
+- lefegyverezhetobb
+  - Lefegyverzés/ Fegyvertörés
+  - passzív
+  - bünti
+- fanyel_fegyvertores_konnyebb
+  - Fegyvertörés
+  - passzív
+  - bünti
 
 <br /><br />
 
