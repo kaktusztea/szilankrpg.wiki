@@ -180,8 +180,8 @@
 
 STUDY - lezárt
 
-- [Fejleszthető személyiségjegy értékek](STUDY.fejlesztheto.szemelyiseg.ertekek.md)
-- [Refaktor - fegyver v2 instrukciók](STUDY.refaktor_fegyver_v2.md)
+- [Fejleszthető személyiségjegy értékek](STUDY.fejlesztheto.szemelyiseg.ertekek)
+- [Refaktor - fegyver v2 instrukciók](STUDY.refaktor_fegyver_v2)
 
 ---
 ### Lezárt Misztikus ADR
