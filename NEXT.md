@@ -7,9 +7,9 @@
 - Még vannak nyitott elemek.
 - Fegyvergenerátort ÉS webapp-ot IS érinti.
 
-  Már kész: a Belharci helyzet az Aktív fülön, a hosszú fegyverek TÉ/VÉ nullázása, a Belharcos fortély bónuszai, a belharcos manőverek előfeltétele.
+Már kész: a Belharci helyzet az Aktív fülön, a hosszú fegyverek TÉ/VÉ nullázása, a Belharcos fortély bónuszai, a belharcos manőverek előfeltétele.
 
-  ### Döntésre vár
+### Döntésre vár
 
   - **Mekkora fegyver fér bele a belharcba?**
     A szabálykönyv szerint legfeljebb 1-es fegyverhossz, a spec és a webapp szerint csak 0-s.
@@ -18,7 +18,7 @@
   - **Tőr, páncélszúró**
     Kifejezetten belharcra való extrája van ("rések közt beszúr"), de 2-es hossza miatt belharcban használhatatlan. Három lehetőség: hossza legyen 1, kapjon kivételt, vagy maradjon így.
 
-  ### Hibák
+### Hibák
 
   - **A Puszta kéz nem kapja meg a belharci értékeit**
     Belharcban a puszta kéz értéke TÉ/VÉ/SP = 0 kellene legyen, de az app a sima -3 / -3 / -5 értékeket mutatja. A helyes adat (`Puszta kéz, belharcban`) már létezik, csak az app nem cseréli rá.
@@ -31,8 +31,8 @@
       két tőr együtt "túl hosszúnak" számít.
 
     Helyesen minden fegyvert (kétkezesnél kezenként) a saját hossza alapján kellene vizsgálni.
-
-  ### Hiányzó funkció
+    
+### Hiányzó funkció
 
   - **Figyelmeztetés belharcban**
     Az aktív Belharci helyzetnél jelezze az app, ha a karakter nem felel meg a feltételeknek:
