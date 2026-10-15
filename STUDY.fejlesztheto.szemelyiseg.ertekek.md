@@ -1,6 +1,8 @@
 # Fejleszthető személyiségjegy értékek
 **2026-01-15**
 
+LEZÁRT, nem valósítjuk meg.
+
 ### 🟡 Márk
 
 Ma találtam egy jó ötletadó dolgot. Személyiségjegyek mint fejleszthető értékek. Ezt úgy tudnám elképzelni, hogy meghatározunk X személyiségjegyet. Középen van az átlag, és ettől lehet eltérni két irányba. Egyrészt megkönnyítené a karakteralkotást, könnyen lehetne színesíteni a karaktert. Másrészt ez egy jó kiinduló pont lenne a mágia változékony természetéhez. Nem csak az asztrális mágiát, hanem az összes többit is befolyásolhatná. Hasra ütök, egy nagyon csökönyös személyiségű karakter könnyebben húz fel egy föld falat, de az illúziókra kevésbé fogékony. A helyszínek is rendelkeznek ezekkel a "személyiség jegyekkel". Így rendkívül dinamikus lenne a mágia olyan szempontból, hogy nem lehet mindig egyféle varázslatot ellőni, igazodni kell a helyszín és a célpont "igényeihez"

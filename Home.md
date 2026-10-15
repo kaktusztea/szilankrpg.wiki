@@ -144,6 +144,7 @@
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
 - [Fortélyok táp-kategóriái](ADR.fortelyok.tap.kategoriai)
+- [Fortélyok és képzettségek követelményei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei.md)
 - [FP (Fáradtság Pont)](ADR.FP)
 - [Gyors kezdeményezés fortély](ADR.gyors.kezdemenyezes.fortely)
 - [Harcérték Módosító (HM) - felvehető maximuma szintenként](ADR.HM)
@@ -176,6 +177,11 @@
 - [VÉ csökkentés](ADR.ve.csokkentes)
 
 <br />
+
+STUDY - lezárt
+
+- [Fejleszthető személyiségjegy értékek](STUDY.fejlesztheto.szemelyiseg.ertekek.md)
+- [Refaktor - fegyver v2 instrukciók](STUDY.refaktor_fegyver_v2.md)
 
 ---
 ### Lezárt Misztikus ADR

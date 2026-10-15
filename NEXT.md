@@ -42,17 +42,6 @@
 <br />
 
 ---
-## Orphan nodes
-
-Bekötni őket, vagy törölni
-
-- [ADR.fortelyok.es.kepzettsegek.kovetelmenyei](ADR.fortelyok.es.kepzettsegek.kovetelmenyei)
-- [STUDY.fejlesztheto.szemelyiseg.ertekek](STUDY.fejlesztheto.szemelyiseg.ertekek)
-- [STUDY.refaktor_fegyver_v2](STUDY.refaktor_fegyver_v2)
-
-<br />
-
----
 ## Méreg tulajdonságok
 
 betenni Méregtendszer alá:
