@@ -42,17 +42,6 @@
 <br />
 
 ---
-## Méreg tulajdonságok
-
-betenni Méregtendszer alá:
-- Erősség
-- Eláll eddig: x
-- Hatás
-- Másodlagos hatás
-
-<br />
-
----
 ## Manőver Helyzetfüggő módosító ↔️ fegyver extra
 
 Óvatosan ezekkel, mert már vannak "Manőverfókusz: xyz" fortélyok - nehogy azzal +1 spéci fegyverrel túltápolható legyen egy-egy manőver.
