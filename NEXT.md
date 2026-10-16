@@ -5,7 +5,7 @@
 ---
 ## Bónuszok alkalmazásának sorrendje, korlátok
 
-Ezt a szabálykönyvbe is beírni külön fejezetbe
+Ezt a szabálykönyvbe is beírni külön fejezetbe.
 
 ```
   1. override   → az alapértéket cseréli (ha több van: az utolsó a forrás-sorrendben)
@@ -19,15 +19,6 @@ Ezt a szabálykönyvbe is beírni külön fejezetbe
 - A bónuszok halmozása is átkerülhet oda a Státuszok alól. Linkelni rá.
 - A ±10-es VÉ plafon
 - Előny-Hátrány korlátok
-
-<br />
-
----
-## "Puszta kéz, belharcban" fegyver
-
-`data/sources/fegyverek/fegyverek.yaml`
-
-Lehet, hogy már fölösleges.
 
 <br />
 
@@ -114,7 +105,6 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 ## DEVSTATE
 
 ```
-- TODO: Egységes effekt-modell (§42)
 - TODO: Fegyverek: hangolás és utómunka
   
 - TODO: Harc alakzatban (§28)
@@ -124,14 +114,9 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 <br />
 
 ---
-## data layer sync
+## Nem létező státusz: beszoritható
 
-- 02e27503
-
-<br />
-
----
-## Nyitott döntés: a beszorithato extra
+Egy fegyver extra hivatkozik rá.
 
 Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem teljesül.\
 Új státusz legyen, vagy a meglévő „Beszorított ellenfél" helyzetre mutasson? Utána bekötöm a build-gate-be is.
@@ -139,12 +124,10 @@ Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem 
 <br />
 
 ---
-## Hatásoknak új,floating, glowing button
+## Hatás: Sebzés csökkentett
 
-- aggregalva minden HATÁST mutat ami rajtad van
-- Plusz az aktualis fegyver extráit is
-- egyéb??
-
+- sehol nem használt
+- van még ilyen Hatás, ami sehol nem használt?
 
 <br />
 
@@ -156,15 +139,12 @@ Lehessen saját nevet adni nekik.
 <br />
 
 ---
-## Effekt modell
+## Hatásoknak új,floating, glowing button
 
-⭕Egységes effekt-modell (§42, 3. fázis)
+- aggregalva minden HATÁST mutat ami rajtad van
+- Plusz az aktualis fegyver extráit is
+- egyéb??
 
-```
-Hatás: Sebzés csökkentett
-- sehol nem használt
-- van még ilyen Hatás, ami sehol nem használt?
-```
 
 <br />
 
