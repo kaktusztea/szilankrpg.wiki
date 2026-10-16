@@ -20,17 +20,6 @@ vágó-íves    +3     +2     0   -2    -4
 <br />
 
 ---
-## Szorzók kezelése
-
-- a.) Szorzók egymást szorozzák
-- b.) Szorzók összeadódjanak
-- c.) Legnagyobb szorzó számít
-
-DEVSTATE.md -- "Szorzók kezelése 🚧 (megbeszélés alatt)"
-
-<br />
-
----
 ## Fegyver Ár
 
 Származtatott. Fegyverparaméterek adjanak szorzót.

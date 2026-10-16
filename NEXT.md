@@ -168,6 +168,16 @@ webapp alatt
 
 <br />
 
+### Szorzók kezelése
+
+- a.) Szorzók egymást szorozzák
+- b.) Szorzók összeadódjanak
+- c.) Legnagyobb szorzó számít - mindkét oldalon ✅
+
+DEVSTATE.md -- "Szorzók kezelése 🚧 (megbeszélés alatt)"
+
+<br />
+
 ---
 ## Webapp tesztelése
 
