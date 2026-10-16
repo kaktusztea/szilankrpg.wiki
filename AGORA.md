@@ -17,6 +17,12 @@ vágó-egyenes +1     +1     0   -2    -4
 vágó-íves    +3     +2     0   -2    -4
 ```
 
+- csupasz: egér
+- puha: bundás állatok
+- bőr: elefánt, bivaly
+- lánc: krokodil
+- merev: teknős, mágikus bestiák
+
 <br />
 
 ---
