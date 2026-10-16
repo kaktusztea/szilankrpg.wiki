@@ -42,6 +42,35 @@ Már kész: a Belharci helyzet az Aktív fülön, a hosszú fegyverek TÉ/VÉ nu
 <br />
 
 ---
+## Bónuszok alkalmazásának sorrendje, korlátok
+
+Ezt a szabálykönyvbe is beírni külön fejezetbe
+
+```
+  1. override   → az alapértéket cseréli (ha több van: az utolsó a forrás-sorrendben)
+  2. flat + scaled
+  3. szorzó     (egy félen belül a legnagyobb)
+  4. max_limit
+  5. előny/hátrány
+  6. letilt
+```
+
+- A bónuszok halmozása is átkerülhet oda a Státuszok alól. Linkelni rá.
+- A ±10-es VÉ plafon
+- Előny-Hátrány korlátok
+
+<br />
+
+---
+## "Puszta kéz, belharcban" fegyver
+
+`data/sources/fegyverek/fegyverek.yaml`
+
+Lehet, hogy már fölösleges.
+
+<br />
+
+---
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
 TODOS
@@ -165,16 +194,6 @@ Webapp UI: Hatásoknak kéne egy floating, glowing button
 ## Akadály megvalósítása
 
 webapp alatt
-
-<br />
-
-### Szorzók kezelése
-
-- a.) Szorzók egymást szorozzák
-- b.) Szorzók összeadódjanak
-- c.) Legnagyobb szorzó számít - mindkét oldalon ✅
-
-DEVSTATE.md -- "Szorzók kezelése 🚧 (megbeszélés alatt)"
 
 <br />
 
