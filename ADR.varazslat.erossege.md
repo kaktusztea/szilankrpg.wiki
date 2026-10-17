@@ -23,7 +23,7 @@ Választás után: `MODELL-A` Fentről csökkenő Erősség pool 1. ✅
 <br />
 
 ---
-## ⚜️ MODELL-A:  Fentről csökkenő Erősség pool 1.
+## ⚜️ MODELL-A:  Fentről csökkenő Erősség pool 1. ✅
 
 ### Max Erősség
 
@@ -68,7 +68,7 @@ Példa: Vulgármágia Tradíció: `7.szint`
 <br />
 
 ---
-## ⚜️ MODELL-B:  Fentről csökkenő Erősség pool 2.
+## ⚜️ MODELL-B:  Fentről csökkenő Erősség pool 2. ❌
 
 ### Max Erősség
 
@@ -174,7 +174,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 <br />
 
 ---
-## ⚜️`MODELL-C`: Márk, Védő Értékhez hasonló, csökkenő érték
+## ⚜️`MODELL-C`: Márk, Védő Értékhez hasonló, csökkenő érték ❌
 
 - Érték Aurából számítva
 - X érték harcon belül, ami folyamatosan fogy, mint a `VÉ`. Harc végén, ahogy a `VÉ` is - visszatér.
@@ -189,7 +189,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 
 
 ---
-## ⚜️`MODELL-D`: Bálint, képzettség Nehézség, ami nő
+## ⚜️`MODELL-D`: Bálint, képzettség Nehézség, ami nő ❌
 
 - Alap Nehézség: 6
 - Minden varázslás növeli ezt a Nehézséget harc közben.
@@ -205,7 +205,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 <br />
 
 ---
-## ⚜️`MODELL-E`: Mágia Erősség kumulatív érték vs threshold
+## ⚜️`MODELL-E`: Mágia Erősség kumulatív érték vs threshold ❌
 
 Írogatjuk minden varázslásnál, hogy mekkora **Erősséget** lőttem el. Összeadjuk egy jelenet alatt. Ha elér egy thresholdot, valami fáradás hatás.
 
@@ -218,7 +218,7 @@ Annyi sort kell kihúzni, amennyit vállalsz. Ez szigorúbb.
 <br />
 
 ---
-## ⚜️`MODELL-F`: `FP` begyűjtése
+## ⚜️`MODELL-F`: `FP` begyűjtése ❌
 
 A mágikus fáradás megjelenhetne `FP` (Fáradság Pont) „begyűjtésével”.
 
@@ -231,7 +231,7 @@ Varázslatra jellemző testi tünetek (pl. tűzvihartól nagy fáradás, test ki
 - Rossz, mert {érv-1}
 
 ---
-## ⚜️ MODELL-G: Varázslás utáni kimerülés - Rizikó varázslatnál
+## ⚜️ MODELL-G: Varázslás utáni kimerülés - Rizikó varázslatnál ❌
 
 Amennyiben a varázsló olyan mágiát használ, aminél nem biztos tudásból varázsol (Rizikó), mind az Erősség, mind a Komplexitás esetén csökken a használt Arkánum szintje - ideiglenesen.
 
@@ -265,7 +265,7 @@ A túlcsúszás mértékével csökkenjen ideiglenesen a **Tradíció képzetté
 A Támadások (Varázslások) száma is bejátszik. A nagyobb Erejű varázslatoknak nagyobb a Varázslás-Sebessége, így ritkábban lehet ellőni ilyen varázslatokat. ezt magyarázhatjuk a Kimerüléssel is.
 
 ---
-## ⚜️ MODELL-H: Mágia Erőssége Erősség-próbával
+## ⚜️ MODELL-H: Mágia Erőssége Erősség-próbával ❌
 
 ```
 Arkánum-1 + Tulajdonság + k10

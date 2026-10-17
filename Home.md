@@ -39,6 +39,9 @@
 ## Mágia mechanika
 
 - [ADR: Varázslás menete](ADR.varazslas.menete)
+  - [ADR: Varázslat Erőssége](ADR.varazslat.erossege)
+  - [ADR: Varázslat Erősség túlvállalásos kimerülés modell](ADR.varazslat.erosseg.tulvallalasos.kimerules.modell)
+  - [ADR: Varázslat komplexitás](ADR.varazslat.komplexitasa)
 - [STUDY: Varázskeret, Rekesz regeneráció](STUDY.varazskeret.rekesz.regeneracio)
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 - [ADR: mágia sebzése](ADR.magia.sebzese)
