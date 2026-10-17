@@ -97,27 +97,6 @@ Irányelvek
 <br /><br />
 
 ---
----
-# ⚜️ Átfogóbb
-
-## Szöveggondozás és "Nyesegetés"
-
-Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
-
-- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-- Túlbonyolított, gördülékenységet, sebességet blokkoló részek egyszerűsítése.
-
-<br />
-
----
-## Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása
-
-- Történelemismeret
-- Humán ismeret próbák
-
-<br /><br />
-
----
 # ⚜️ Webapp
 
 ## DEVSTATE
@@ -131,11 +110,10 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 
 <br />
 
-## Extrák
+## Képzettségpróba és Tulajsonságpróba Extrák
 
+- Vállalás (1,2,3)             --- KIEMELENDŐ
 - Összetett próba
-- Vállalás (1,2,3)
-- Ellenpróba (igen/nem)
 - Helyettesítés: képzettség-picker
 
 <br />
@@ -168,19 +146,18 @@ Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem 
 <br />
 
 ---
+## "Akadály" megvalósítása
+
+webapp alatt, a Felszerelés alatt.
+
+<br />
+
+---
 ## Hatásoknak új,floating, glowing button
 
 - aggregalva minden HATÁST mutat ami rajtad van
 - Plusz az aktualis fegyver extráit is
 - egyéb??
-
-
-<br />
-
----
-## Akadály megvalósítása
-
-webapp alatt
 
 <br />
 
@@ -204,6 +181,27 @@ Szöveges maradók (Kínokozás: használati feltétel; Körkörös harc: körö
 ## Webapp tesztelése
 
 karakterrel
+
+<br /><br />
+
+---
+---
+# ⚜️ Átfogóbb
+
+## Szöveggondozás és "Nyesegetés"
+
+Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
+
+- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
+- Túlbonyolított, gördülékenységet, sebességet blokkoló részek egyszerűsítése.
+
+<br />
+
+---
+## Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása
+
+- Történelemismeret
+- Humán ismeret próbák
 
 <br /><br />
 
