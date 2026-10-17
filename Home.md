@@ -52,19 +52,6 @@
 - [ADR: Mágia kiszámíthatatlansága](ADR.magia.kiszamithatatlansaga)
 
 ---
-## Pszí
-
-- [STUDY: Pszí Diszciplínák](STUDY.pszi.diszciplinak) szétszórása mágia és Aurafejlesztés között
-
-<br/>
-
-## Gyógyítás, gyógyulás
-
-- [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
-- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
-
-<br />
-
 ## Mágiatradíciók és varázslataik
 
 - [Mágia Tradíciók egyedi jellemzői](STUDY.magia.tradiciok.jellemzoi)
@@ -98,7 +85,18 @@
 - Mágikus emitterek
 - Szellem által megszállt tárgyak
 
+## Pszí
+
+- [STUDY: Pszí Diszciplínák](STUDY.pszi.diszciplinak) szétszórása mágia és Aurafejlesztés között
+
 <br/>
+
+## Gyógyítás, gyógyulás
+
+- [Gyógyítás, Gyógyulás](STUDY.gyogyitas.gyogyulas)
+- [Gyógyszerek, varázsitalok, kencék](STUDY.gyogyszerek.varazsitalok.kencek)
+
+<br />
 
 ## [STUDY.Bájitalok](STUDY.bajitalok)
 
