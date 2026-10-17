@@ -23,6 +23,16 @@ Ezt a szabálykönyvbe is beírni külön fejezetbe.
 <br />
 
 ---
+## Manőver - Végrehajtás lépés TÉ fix bónusza
+
+```
+Most: 4
+Emeljük: 5??
+```
+
+<br />
+
+---
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
 TODOS
