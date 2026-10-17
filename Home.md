@@ -23,12 +23,6 @@
 
 ---
 ---
-## Mágiarendszer - RAW
-
-- [RAW mágia ötletek](RAW.magia) 🛠️
-
-<br />
-
 ## Mágikus világkép
 
 - [ADR: Szilánk mágia hangulata](ADR.szilank.magia.hangulata)
@@ -50,6 +44,12 @@
 - [ADR: mágia sebzése](ADR.magia.sebzese)
 - [STUDY: Arkánumok szabályai](STUDY.magia.arkanumok.szabalyai)
 - [ADR: Mágia kiszámíthatatlansága](ADR.magia.kiszamithatatlansaga)
+
+<br />
+
+## Mágiarendszer - RAW
+
+- [RAW mágia ötletek](RAW.magia) 🛠️
 
 ---
 ## Mágiatradíciók és varázslataik
