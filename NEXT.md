@@ -131,6 +131,22 @@ Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/mast
 
 <br />
 
+## Extrák
+
+- Összetett próba
+- Vállalás (1,2,3)
+- Ellenpróba (igen/nem)
+- Helyettesítés: képzettség-picker
+
+<br />
+
+---
+## Tulajdonságpróba vasban
+
+Páncélban megjelenik most a hatása a webapp-ban?
+
+<br />
+
 ---
 ## Nem létező státusz: beszoritható
 
