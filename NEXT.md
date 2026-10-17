@@ -139,6 +139,8 @@ Egy fegyver extra hivatkozik rá.
 Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem teljesül.\
 Új státusz legyen, vagy a meglévő „Beszorított ellenfél" helyzetre mutasson? Utána bekötöm a build-gate-be is.
 
+`beszorithato` extra halott hivatkozás: `státusz: Beszorított (2)`, ilyen státusz nincs → soha nem teljesül. Döntés: új státusz, vagy a `Beszorított ellenfél` helyzetre mutasson? Utána build-gate az extrák státusz-/helyzet-hivatkozásaira (`validate_effekt_hivatkozasok`).
+
 <br />
 
 ---
@@ -163,6 +165,22 @@ Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem 
 ## Akadály megvalósítása
 
 webapp alatt
+
+<br />
+
+---
+## DEVSTATE elem: kocka-hatások a közös gyűjtőre
+
+Nagyobb refaktor. Megvalósítani.
+
+A fegyver Idea ±5 → `konstansok.fegyver_idea_plusz_minusz` (a páncél mintájára); a `páncélLefedettség` / `calcManőverPont` rules.json-tükrök `ponytail:` + drift-őr teszt (`rules-tukor.test.ts`) alá kerültek. A két fortély-hatás-kódolás (Lövéskitérés +2, Alkalmi tárgy Osztó) a „Good to have → Kocka-hatások a közös gyűjtőre" alatt.
+
+<br />
+
+---
+## Fortély-követelmények gépesítése
+
+Szöveges maradók (Kínokozás: használati feltétel; Körkörös harc: körönkénti próba; Éneklés: KM-mérlegelés) - jelölés (pl. `csak_szöveges`) + build-gate: szöveges követelmény gépi pár vagy jelölés nélkül → hiba.
 
 <br />
 
