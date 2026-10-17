@@ -44,6 +44,7 @@
 
 ## Mágia mechanika
 
+- [ADR: Varázslás menete](ADR.varazslas.menete)
 - [STUDY: Varázskeret, Rekesz regeneráció](STUDY.varazskeret.rekesz.regeneracio)
 - [STUDY: Mágikus Hatások, Státuszok](STUDY.magikus.hatasok.statuszok)
 - [ADR: mágia sebzése](ADR.magia.sebzese)

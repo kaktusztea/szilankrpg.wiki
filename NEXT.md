@@ -76,6 +76,14 @@ Irányelvek
   - passzív
   - bünti
 
+<br />
+
+---
+## Manőverek nem lapolódnak át?
+
+- Feszites/Leszoritas
+- Leforgatás/Irányítás
+
 <br /><br />
 
 ---
@@ -135,6 +143,7 @@ Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem 
 ## Fegyvernek egyedi név
 
 Lehessen saját nevet adni nekik.
+A fegyvernévre kattintó info ablakba tegyük.
 
 <br />
 
