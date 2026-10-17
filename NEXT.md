@@ -140,14 +140,6 @@ Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem 
 <br />
 
 ---
-## Fegyvernek egyedi név
-
-Lehessen saját nevet adni nekik.
-A fegyvernévre kattintó info ablakba tegyük.
-
-<br />
-
----
 ## Hatásoknak új,floating, glowing button
 
 - aggregalva minden HATÁST mutat ami rajtad van
