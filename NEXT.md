@@ -110,16 +110,8 @@ Irányelvek
 
 <br />
 
-## Képzettségpróba és Tulajsonságpróba Extrák
-
-- Vállalás (1,2,3)             --- KIEMELENDŐ
-- Összetett próba
-- Helyettesítés: képzettség-picker
-
-<br />
-
 ---
-## Tulajdonságpróba vasban
+## Tulajdonságpróba "vasban"
 
 Páncélban megjelenik most a hatása a webapp-ban?
 
@@ -153,15 +145,6 @@ webapp alatt, a Felszerelés alatt.
 <br />
 
 ---
-## Hatásoknak új,floating, glowing button
-
-- aggregalva minden HATÁST mutat ami rajtad van
-- Plusz az aktualis fegyver extráit is
-- egyéb??
-
-<br />
-
----
 ## DEVSTATE elem: kocka-hatások a közös gyűjtőre
 
 Nagyobb refaktor. Megvalósítani.
@@ -174,6 +157,15 @@ A fegyver Idea ±5 → `konstansok.fegyver_idea_plusz_minusz` (a páncél mintá
 ## Fortély-követelmények gépesítése
 
 Szöveges maradók (Kínokozás: használati feltétel; Körkörös harc: körönkénti próba; Éneklés: KM-mérlegelés) - jelölés (pl. `csak_szöveges`) + build-gate: szöveges követelmény gépi pár vagy jelölés nélkül → hiba.
+
+<br />
+
+---
+## Hatásoknak új,floating, glowing button
+
+- aggregalva minden HATÁST mutat ami rajtad van
+- Plusz az aktualis fegyver extráit is
+- egyéb??
 
 <br />
 
