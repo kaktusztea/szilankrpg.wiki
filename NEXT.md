@@ -258,6 +258,18 @@ webapp alatt, a Felszerelés alatt.
 <br />
 
 ---
+## Méreg kikeverése
+
+- simán integrálhatóak Helyzetfüggő módosítókként képzettségpróba alá
+- kepzettseg sablon alatt a helyzetfuggo modositok csoportjai kozt uj:
+  - kapcsolodas meghatarozasa: bizonyos csoportok egy topikba tartoznak. Így mindegyikbol kell valasztani egyet h ervenyes legyen a dobas. Vagy mindegyikbol vagy egyikbol sem. Hivjuk ezt a csoportot: Tevékenység-nek.
+  - egy tevekenyseg lehet
+    - kizarolagos (mas tev. nem kehet aktiv kozben)
+    - kiegeszitheto: mas tev.vagy modosito is lehet aktiv kozben
+
+<br />
+
+---
 ## Hatásoknak új,floating, glowing button
 
 - aggregalva minden HATÁST mutat ami rajtad van
