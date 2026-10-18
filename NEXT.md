@@ -2,7 +2,6 @@
 
 <br />
 
----
 ## Bónuszok alkalmazásának sorrendje, korlátok
 
 Ezt a szabálykönyvbe is beírni külön fejezetbe.
@@ -200,30 +199,6 @@ Irányelvek
 <br />
 
 ---
-## DEVSTATE TODO frissítése
-
-- Ezt főelembe tenni "Good to have" alól ki: kocka-hatások a közös gyűjtőre
-- ezeket "Good to have alá":
-  - TODO: Harc alakzatban (§28)
-  - TODO: Méreggenerátor (§39)
-
----
-## DEVSTATE elem: kocka-hatások a közös gyűjtőre
-
-Nagyobb refaktor. Megvalósítani.
-
-A fegyver Idea ±5 → `konstansok.fegyver_idea_plusz_minusz` (a páncél mintájára); a `páncélLefedettség` / `calcManőverPont` rules.json-tükrök `ponytail:` + drift-őr teszt (`rules-tukor.test.ts`) alá kerültek. A két fortély-hatás-kódolás (Lövéskitérés +2, Alkalmi tárgy Osztó) a „Good to have → Kocka-hatások a közös gyűjtőre" alatt.
-
-<br />
-
----
-## Fortély-követelmények gépesítése
-
-Szöveges maradók (Kínokozás: használati feltétel; Körkörös harc: körönkénti próba; Éneklés: KM-mérlegelés) - jelölés (pl. `csak_szöveges`) + build-gate: szöveges követelmény gépi pár vagy jelölés nélkül → hiba.
-
-<br />
-
----
 ## Tulajdonságpróba "vasban"
 
 Páncélban megjelenik most a hatása a webapp-ban?
@@ -275,13 +250,6 @@ webapp alatt, a Felszerelés alatt.
 - aggregalva minden HATÁST mutat ami rajtad van
 - Plusz az aktualis fegyver extráit is
 - egyéb??
-
-<br />
-
----
-## Webapp tesztelése
-
-karakterrel
 
 <br /><br />
 
