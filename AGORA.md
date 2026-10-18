@@ -6,7 +6,7 @@
 
 - [Méregrendszer fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 - [Méregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md)
-- [TODO: Kidolgozandók](TODO.meregrendszer)
+- **[TODO: Kidolgozandók](TODO.meregrendszer)**
 
 Most `85 %` körül van, a kérdéses részeit befejezni.
 
