@@ -179,14 +179,6 @@ Irányelvek
 <br />
 
 ---
-## Hatás: Sebzés csökkentett
-
-- sehol nem használt
-- van még ilyen Hatás, ami sehol nem használt?
-
-<br />
-
----
 ## Méreg kikeverése
 
 - simán integrálhatóak Helyzetfüggő módosítókként képzettségpróba alá
