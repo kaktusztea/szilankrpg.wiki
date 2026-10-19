@@ -4,11 +4,13 @@
 
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
-TODOS
+#### TODOS
+
 - Szabálykönyvbe is bekötni a Helyzetfüggő módosítók alá a fegyver Extrákat, hogy ne duplikátumok legyenek! (lefegyverezhetobb)
 - extra: lefegyverezhetobb: NE legyen fegyvertörő is
 
-Irányelvek
+#### Irányelvek
+
 - Igyekezzünk olyan manővert tápolni fegyver Extrával, amit nem tápol fortély.
 - Óvatosan az "Aktív" manőver tápokkal
 - Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
@@ -71,7 +73,6 @@ Irányelvek
 
 <br />
 
----
 ## Méreg kikeverése
 
 - simán integrálhatóak Helyzetfüggő módosítókként képzettségpróba alá
