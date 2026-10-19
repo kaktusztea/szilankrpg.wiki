@@ -2,29 +2,6 @@
 
 <br />
 
-## Nagyon alap bestia páncél jellegek
-
-Elég néhány belőle. Megfeleltetni a humán páncéloknak (lásd táblázat).
-
-```
-Sebzésmód csupasz  puha  bőr  lánc  merev
-
-zúzó          0      0    +1   +3    +3
-szúró        +2     +3    +1    0    -3
-vágó-egyenes +1     +1     0   -2    -4
-vágó-íves    +3     +2     0   -2    -4
-```
-
-🔵Agóra-döntés:
-- csupasz: egér
-- puha: bundás állatok
-- bőr: elefánt, bivaly
-- lánc: krokodil
-- merev: teknős, mágikus bestiák
-
-<br />
-
----
 ## Fegyver Ár
 
 🔵Agóra-döntés: a fegyvereknél határozzuk meg az `1x`-et, a páncélokat igazítsuk hozzájuk. A páncélok mindig drágábbak voltak.
