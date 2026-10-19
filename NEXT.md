@@ -2,26 +2,6 @@
 
 <br />
 
-## Bónuszok alkalmazásának sorrendje, korlátok
-
-Ezt a szabálykönyvbe is beírni külön fejezetbe.
-
-```
-  1. override   → az alapértéket cseréli (ha több van: az utolsó a forrás-sorrendben)
-  2. flat + scaled
-  3. szorzó     (egy félen belül a legnagyobb)
-  4. max_limit
-  5. előny/hátrány
-  6. letilt
-```
-
-- A bónuszok halmozása is átkerülhet oda a Státuszok alól. Linkelni rá.
-- A ±10-es VÉ plafon
-- Előny-Hátrány korlátok
-
-<br />
-
----
 ## Nagyon alap bestia páncél jellegek
 
 Elég néhány belőle. Megfeleltetni a humán páncéloknak (lásd táblázat).
