@@ -5,9 +5,16 @@
 ## Manőver - Végrehajtás lépés TÉ fix bónusza
 
 ```
-Most: 4
-Emeljük: 5??
+4  →  5 ?
 ```
+
+<br />
+
+---
+## Manőverek: ezek nem lapolódnak hatásban?
+
+- Feszítés/Leszoritás
+- Leforgatás/Irányítás
 
 <br />
 
@@ -64,14 +71,6 @@ Irányelvek
   - Fegyvertörés
   - passzív
   - bünti
-
-<br />
-
----
-## Manőverek nem lapolódnak át?
-
-- Feszites/Leszoritas
-- Leforgatás/Irányítás
 
 <br /><br />
 
