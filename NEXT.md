@@ -2,15 +2,6 @@
 
 <br />
 
-## Manőver - Végrehajtás lépés TÉ fix bónusza
-
-```
-4  →  5 ?
-```
-
-<br />
-
----
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
 TODOS
