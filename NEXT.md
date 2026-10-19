@@ -11,14 +11,6 @@
 <br />
 
 ---
-## Manőverek: ezek nem lapolódnak hatásban?
-
-- Feszítés/Leszoritás
-- Leforgatás/Irányítás
-
-<br />
-
----
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
 TODOS
