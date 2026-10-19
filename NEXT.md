@@ -192,16 +192,9 @@ Irányelvek
 ```
 - TODO: Fegyverek: hangolás és utómunka
   
-- TODO: Harc alakzatban (§28)
-- TODO: Méreggenerátor (§39)
+- Good  to have: Harc alakzatban (§28)
+- Good  to have: Méreggenerátor (§39)
 ```
-
-<br />
-
----
-## Tulajdonságpróba "vasban"
-
-Páncélban megjelenik most a hatása a webapp-ban?
 
 <br />
 
@@ -222,13 +215,6 @@ Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem 
 
 - sehol nem használt
 - van még ilyen Hatás, ami sehol nem használt?
-
-<br />
-
----
-## "Akadály" megvalósítása
-
-webapp alatt, a Felszerelés alatt.
 
 <br />
 
