@@ -179,18 +179,6 @@ Irányelvek
 <br />
 
 ---
-## Nem létező státusz: beszoritható
-
-Egy fegyver extra hivatkozik rá.
-
-Ez egy nem létező „Beszorított (2)" státuszra hivatkozik, ezért soha nem teljesül.\
-Új státusz legyen, vagy a meglévő „Beszorított ellenfél" helyzetre mutasson? Utána bekötöm a build-gate-be is.
-
-`beszorithato` extra halott hivatkozás: `státusz: Beszorított (2)`, ilyen státusz nincs → soha nem teljesül. Döntés: új státusz, vagy a `Beszorított ellenfél` helyzetre mutasson? Utána build-gate az extrák státusz-/helyzet-hivatkozásaira (`validate_effekt_hivatkozasok`).
-
-<br />
-
----
 ## Hatás: Sebzés csökkentett
 
 - sehol nem használt
