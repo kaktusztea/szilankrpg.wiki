@@ -81,9 +81,9 @@ Irányelvek
 
 ```
 - TODO: Fegyverek: hangolás és utómunka
-  
-- Good  to have: Harc alakzatban (§28)
-- Good  to have: Méreggenerátor (§39)
+- Good  to have
+  - Harc alakzatban (§28)
+  - Méreggenerátor (§39)
 ```
 
 <br />
