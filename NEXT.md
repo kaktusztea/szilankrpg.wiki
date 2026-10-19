@@ -81,15 +81,6 @@ Irányelvek
     - kizarolagos (mas tev. nem kehet aktiv kozben)
     - kiegeszitheto: mas tev.vagy modosito is lehet aktiv kozben
 
-<br />
-
----
-## Hatásoknak új,floating, glowing button
-
-- Aggregálva minden HATÁST mutat ami rajtad van
-- Plusz az aktuális fegyver extráit is (??)
-- egyéb?
-
 <br /><br />
 
 ---
