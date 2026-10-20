@@ -98,6 +98,13 @@ Szöveggondozás és "Nyesegetés"
 
 ❗Összehasonlítás a régi fegyver v1 értékekkel.
 
+<br />
+
+---
+## [Feature tesztek](feature.teszt)
+
+Elvégezni.
+
 <br /><br />
 
 ---

@@ -2,32 +2,16 @@
 
 <br />
 
-## [Feature tesztek](feature.teszt)
+## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
-Elvégezni.
-
-<br />
-
-## [STUDY.szabalykonyv_todo_audit](STUDY.szabalykonyv_todo_audit)
-
-Pótolni a hiányzó részeket.
+Elkészíteni.
 
 <br />
 
 ---
-## Webapp: Fegyvergenerátor egyedi fegyverre
+## [STUDY.szabalykonyv_todo_audit](STUDY.szabalykonyv_todo_audit)
 
-Rejtett screen, ami a Szilánk menüből érhető el.
-
-Karakter-adatmodell (nagyobb, önálló feature):
-
-Karakter-séma custom fegyver támogatás. A karakter.yaml fegyverek[].alap még mindig csak katalógus-lookup kulcs (# lookup kulcs → fegyverek.json - a komment is elavult, fegyverek_v2.json-ra kéne). Nincs custom mező, tehát a Fegyvergenerátorral gyártott egyedi fegyvert a karakter nem tud tárolni. Nyitott tervezési kérdés is tartozik hozzá (build-time vs runtime kiszámítás).
-
-<br />
-
-## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
-
-Elkészíteni.
+Pótolni a hiányzó részeket.
 
 <br />
 
@@ -39,7 +23,6 @@ Elkészíteni.
 <br />
 
 ---
-
 ## engine_spec.md egyesített md fájlba
 
 A full egyesített 1 file md végére be lehetne illeszteni az engine_spec fajlt?
@@ -78,7 +61,7 @@ Kör, amiből 9 apró szilánk válik ki a kör kerületén
 ---
 ## [Kezdeményezés mobilapp](ADR.kezdemenyezes.gyorsitas.mobilapp)
 
-Implementálni.
+Külön implementálni.
 
 ---
 ## [ADR.jatekstilus](ADR.jatekstilus)
@@ -88,57 +71,9 @@ Megírni, a konklúziókat beírni a doksiba.
 <br />
 
 ---
-## Modellezni, hogy mi lenne, ha csak 7 TSz lenne
-
-Mindent osztunk/szorzunk 3-mal (limitek, Szabad Fortélyok, stb).
-
-Hátrány: az 1.TSz megint túl erős lenne, nehezebb lesz a sima bokorugrókat modellezni.
-
-<br />
-
----
-## Képzettség sablon
-
-- Táblázatlanítással hogy nézne ki?
-- Pl. Kétkezes harc
-
-<br />
-
----
 ## [Bestiárium](STUDY.bestiarium)
 
 Belekezdeni.
-
-<br />
-
----
-## nem encode-olt anchor linkek (in-document)
-
-- python script: [ekezet_encode.py](https://github.com/kaktusztea/szilankrpg/blob/master/code/encode/ekezet_encode.py)
-- regexp még nem jó
-```
-grep -RE '(\#[a-z].+á[a-z].+\))'         á/é/ö/ü/ó/ő/ú/ű
-
-(\#[a-z].+\))
-```
-
-<br />
-
----
-## yaml, react, online karaktergenerálás
-
-Jövőbeli (eltolt) feature
-
-A másik vonal a yaml és json formátumban való tárolás: képzettségek, fortélyok, fegyverek, karaktersablon (csak nem kalkulált értékek).
-Felhasználásuk:
-1. Dinamikus markdown generálás a yaml sablonokból (képzettségek, fortélyok) commit hook-ként localban, vagy manuálisan futtatva.
-2. Flask+Jinja alapú karakteralkotó felület, kalkulált értékekkel együtt exportálható karakterlap formátum.
-
-Képzettség adatlap yaml követelmények: ne tegyünk különbséget a tulajdonságok, fortélyok, stb között, dobjuk be őket 1 nagy "üstbe". Így nem kell követelmény típusokat meghatározni
-
-- Itt tartok: Megvan a fortely.yaml skeleton és a template is, valamint a Jinja konvertáló python script is.\
-Működik a Fortélyok yaml-be konvertálása és generálása, csak nagyon lassú az egyes yaml alapú fortély file-ok elkészítése, folyton sémát is kell módosítani.\
-Jelenleg ennél a fortélynál tartok: `Forgószél támadás`.
 
 <br />
 
