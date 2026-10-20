@@ -2,6 +2,21 @@
 
 <br />
 
+## [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
+
+Szöveggondozás és "Nyesegetés"
+
+<br />
+
+---
+## [Új Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
+
+- Történelemismeret
+- Humán ismeret próbák
+
+<br />
+
+---
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
 #### TODOS
@@ -57,66 +72,14 @@
   - passzív
   - bünti
 
-<br /><br />
-
----
-# ⚜️ Webapp
-
-## DEVSTATE
-
-```
-- TODO: Fegyverek: hangolás és utómunka
-- Good  to have
-  - Harc alakzatban (§28)
-  - Méreggenerátor (§39)
-```
-
-<br /><br />
-
----
----
-# ⚜️ Átfogóbb
-
-## Szöveggondozás és "Nyesegetés"
-
-Next: [Távolsági fegyverek](https://github.com/kaktusztea/szilankrpg/blob/master/md/078_tavharc_fegyverek.md) - Hatótáv
-
-- Átolvasni a kész fejezeteket: fogalmazás, helyesírás, tördelés, formázás.
-- Túlbonyolított, gördülékenységet, sebességet blokkoló részek egyszerűsítése.
-
 <br />
-
----
-## Új [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) meghatározása
-
-- Történelemismeret
-- Humán ismeret próbák
-
-<br /><br />
 
 ---
 ---
 # ⚜️ Hangolások
 
-## Fegyver értékek hangolása
-
-- Sebzés mátrixot balanszolni, mert eléggé egyenlőtlen.
-- Fegyverek összevonása: 1 manifesztum alatt több név. Pl. "Hosszúkard" alá
-  - hosszúkard
-  - mesterkard
-
-❗Összehasonlítás a régi fegyver v1 értékekkel.
-
 <br />
 
----
-## Harcszimulátor fejlesztése
-
-Hogy minél több szituációt le tudjunk fedni. Lehet, hogy nekem kéne konkrét helyzeteket leírni.
-
-<br />
-
----
 ## Szilánk elemzések átnézése
 
 - Szilánk elemzés: fortély táp
@@ -130,3 +93,32 @@ Hogy minél több szituációt le tudjunk fedni. Lehet, hogy nekem kéne konkré
 - Kellően gyors harcban?
 - Mennyire molyolós?
 - Mi van ha több Státusz egyszerre súlyt valakit?
+
+<br />
+
+---
+## Fegyver értékek hangolása
+
+- Sebzés mátrixot balanszolni, mert eléggé egyenlőtlen.
+- Fegyverek összevonása: 1 manifesztum alatt több név. Pl. "Hosszúkard" alá
+  - hosszúkard
+  - mesterkard
+
+❗Összehasonlítás a régi fegyver v1 értékekkel.
+
+<br /><br />
+
+---
+---
+# ⚜️ Webapp DEVSTATE
+
+```
+Good  to have
+ - Harc alakzatban (§28)
+ - Méreggenerátor (§39)
+ - Harcszimulátor fejlesztése
+   - Hogy minél több szituációt le tudjunk fedni.
+   - Lehet, hogy nekem kéne konkrét helyzeteket leírni.
+```
+
+---
