@@ -105,19 +105,4 @@ Szöveggondozás és "Nyesegetés" -- "Távharc szituációk" jön
 
 Elvégezni.
 
-<br /><br />
-
----
----
-# ⚜️ Webapp DEVSTATE
-
-```
-Good  to have
- - Harc alakzatban (§28)
- - Méreggenerátor (§39)
- - Harcszimulátor fejlesztése
-   - Hogy minél több szituációt le tudjunk fedni.
-   - Lehet, hogy nekem kéne konkrét helyzeteket leírni.
-```
-
 ---

@@ -2,6 +2,20 @@
 
 <br />
 
+## ⚜️ Webapp DEVSTATE
+
+```
+Good  to have
+ - Harc alakzatban (§28)
+ - Méreggenerátor (§39)
+ - Harcszimulátor fejlesztése
+   - Hogy minél több szituációt le tudjunk fedni.
+   - Lehet, hogy nekem kéne konkrét helyzeteket leírni.
+```
+
+<br />
+
+---
 ## [Karakteralkotás manual step-by-step](TODO.karakteralkotas.manual)
 
 Elkészíteni.
