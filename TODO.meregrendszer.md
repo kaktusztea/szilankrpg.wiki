@@ -6,7 +6,7 @@
 ## Éles anyagok és hiányosságaik
 
 [Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md)
-- Hatás súlyossága kérdéses részeinek kidolgozása
+- [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) kérdéses részeinek kidolgozása
 
 [Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/144_meregerzekeles.md)
 - Méregkeverés próba alap célszám
@@ -21,7 +21,7 @@
 
 ### ⚜️ Másodlagos hatás
 
-A mérgeknek lehet ún. **Másodlagos hatása**, amely a sikeres próba esetén következik be. Ennek hatása legfeljebb a rendes hatásnál 1-el ⭕(2-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕)). Mi legyen az alap?
+Opcionális, sikeres próba esetén következhet be. Hatása legfeljebb a rendes hatásnál `1`-gyel ⭕(`2`-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕))
 
 ### ⚜️ Hatás időtartama
 
@@ -59,6 +59,8 @@ Emiatt:
 Méreg alapanyagok követelménye:
 
 (Alkimia + Vajákosság) >= (méreg komplexitása / 2)
+
+Biztos tudás szint!
 ```
 
 Például: méreg komplexitása: `16`
@@ -103,9 +105,9 @@ Esetleg az elszálló költségek? Valami Ár szorzó kéne.
 <br />
 
 ---
-## Több példaméreg készítése
+## [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradtsag_pont.md) mint hatás
 
-Inspirálódni a fenti külső oldalakról is.
+Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
 
 <br />
 
@@ -117,16 +119,9 @@ Létrehozni új mérgezés szituációkat a meglevők mellé.
 <br />
 
 ---
-## [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradtsag_pont.md) mint hatás
+## Több példaméreg készítése
 
-Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
-
-<br />
-
----
-## [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) táblázat
-
-Jók az értékek a táblázatban?
+Inspirálódni a lenti külső oldalakról is.
 
 <br />
 
