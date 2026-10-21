@@ -4,7 +4,7 @@
 
 ## [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
-Szöveggondozás és "Nyesegetés" -- "Távharc szituációk" -- "079_02_tavharc_sotetben"
+Szöveggondozás és "Nyesegetés" -- "Szociális szituációk" -- "ismerem_mit_tudhatok_rola"
 
 <br />
 
