@@ -76,6 +76,10 @@ Például: méreg komplexitása: `16`
 
 Ezek segítsenek / követelményt támasszanak méreg kikeverésénél?
 
+- Orvoslás: helyettesítő képzettség
+
+Élettan: fix +2 bónusz
+
 <br />
 
 ---
@@ -87,29 +91,24 @@ A `célszám == a méreg komplexitása`  és ennyi?
 
 Esetleg: `Komplexitás + 3` (egyszerű, gyors szabály).
 
+
+`1.` Beazonosítani
+  - Elrontod: dobás: -3
+`2` `célszám == a méreg komplexitása`
+
 <br />
 
 ---
 ## Elkészítés ideje
 
-Hogy legyen kalkulálva?
+1 jelenet.
 
-## Hosszabb elkészítés bónuszai
-
-Minden ráköltött `+1` hónap `+1` bónuszt adna a próbához, tehát például egy `29`-es (max) nehézségű méreg fél éven át tartó kísérletezéssel `+6` bónusszal dobható és úgy már nagyobb az esély, hogy sikerül.
-- Mennyi legyen a max?
-- Mi akadályozza meg a JK-t, hogy "kalandon kívül", előtörténetbe ágyazza ezt az időtartamot?
-
-Esetleg az elszálló költségek? Valami Ár szorzó kéne.
 
 <br />
 
----
-## [Fáradtság Pont](https://github.com/kaktusztea/szilankrpg/blob/master/md/061_02_faradtsag_pont.md) mint hatás
+## Ár
 
-Sok méregnek `FP` hatása lehet. Ezt is belevenni a modellbe.
-
-<br />
+KM eldönti.
 
 ---
 ## Plusz új Szituációk
