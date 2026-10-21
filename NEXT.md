@@ -4,7 +4,7 @@
 
 ## [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
-Szöveggondozás és "Nyesegetés" -- "Szociális szituációk" -- "ismerem_mit_tudhatok_rola"
+Szöveggondozás és "Nyesegetés" -- "Észlelés, Rejtés, Lopakodás, Lopás szituációk"
 
 <br />
 
