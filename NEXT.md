@@ -4,7 +4,7 @@
 
 ## [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
-Szöveggondozás és "Nyesegetés" -- "Távharc szituációk" jön
+Szöveggondozás és "Nyesegetés" -- "Távharc szituációk" -- "079_02_tavharc_sotetben"
 
 <br />
 
