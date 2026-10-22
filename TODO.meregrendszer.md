@@ -3,20 +3,6 @@
 <br />
 
 ---
-## Éles anyagok és hiányosságaik
-
-[Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md)
-- [Hatás súlyossága](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md#2-hat%C3%A1sa-s%C3%BAlyoss%C3%A1ga) kérdéses részeinek kidolgozása
-
-[Méregérzékelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/144_meregerzekeles.md)
-- Méregkeverés próba alap célszám
-
-[Méregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md)
-- Megjegyzések bekezdés alatti részek konszolidálása
-
-<br />
-
----
 ## Mérgek hatásai
 
 ### ⚜️ Másodlagos hatás
@@ -47,6 +33,8 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 ---
 ### Vajákosság, Alkímia képzettség
 
+🔵Agóra-döntés: OK
+
 Az alábbiak legyenek követelmények? Hogy vonjuk be őket esetleg a méreg keverésébe?
 
 Méreganyagok kivonása
@@ -74,7 +62,9 @@ Például: méreg komplexitása: `16`
 ---
 ## Orvoslás képzettség, Élettan fortély
 
-Ezek segítsenek / követelményt támasszanak méreg kikeverésénél?
+Helyettesítő képzettség: Orvoslás
+
+Élettan: +2 bónusz
 
 - Orvoslás: helyettesítő képzettség
 
