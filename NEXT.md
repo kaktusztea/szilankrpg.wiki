@@ -13,6 +13,7 @@ Szöveggondozás és "Nyesegetés" -- "Észlelés, Rejtés, Lopakodás, Lopás s
 
 - Történelemismeret
 - Humán ismeret próbák
+- Mérgezés (példák már vannak)
 
 <br />
 

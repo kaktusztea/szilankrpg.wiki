@@ -93,31 +93,14 @@ Esetleg: `Komplexitás + 3` (egyszerű, gyors szabály).
 
 1 jelenet.
 
-
-<br />
-
 ## Ár
 
 KM eldönti.
 
 ---
-## Plusz új Szituációk
-
-Létrehozni új mérgezés szituációkat a meglevők mellé.
-
-<br />
-
----
 ## Több példaméreg készítése
 
 Inspirálódni a lenti külső oldalakról is.
-
-<br />
-
----
-## Külső RPG anyagok feldolgozása a témában
-
-A lenti anyagok feldolgozása, elolvasása. Ihletet meríteni.
 
 - [MAGUS Kalandozók Méregkeverés Kalkulátor](https://github.com/nekdolan/meregkeveres)
 - Magyar Gergely méregkeverés írásai
