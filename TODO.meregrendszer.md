@@ -13,7 +13,7 @@ Mindent lefed:
 
 Helyettesítő képzettség: Orvoslás (általánosan)
 
-Élettan: fix +2 bónusz
+Élettan: fix +2 bónusz mindenre
 
 <br />
 
