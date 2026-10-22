@@ -5,10 +5,6 @@
 ---
 ## Mérgek hatásai
 
-### ⚜️ Másodlagos hatás
-
-Opcionális, sikeres próba esetén következhet be. Hatása legfeljebb a rendes hatásnál `1`-gyel ⭕(`2`-vel???)⭕ alacsonyabb kategóriájú lehet. (Pl. Halál→Életveszély(⭕vagy Bódulat⭕))
-
 ### ⚜️ Hatás időtartama
 
 Kitalálni
@@ -35,8 +31,6 @@ Most a legenyhébben van (1), de lehet, hogy nehezebb alvást előidézni, mint 
 
 🔵Agóra-döntés: OK
 
-Az alábbiak legyenek követelmények? Hogy vonjuk be őket esetleg a méreg keverésébe?
-
 Méreganyagok kivonása
 - növényből/állatból: [Vajákosság](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/vajakossag.md) képzettség szükséges.
 - ásványokból: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md) képzettség szükséges.
@@ -56,6 +50,10 @@ Például: méreg komplexitása: `16`
 - ez megvalósulhat így például: Alkimia: `3`, Vajákosság: `5`
 - Ha csak szervetlen alkotóelemet akar a méregkeverő, akkor csak az **Alkímia** tudja az alapanyag követelményt teljesiteni
 - Ha csak állati/növényi alkotóelemet akar a méregkeverő, akkor csak a **Vajákosság** tudja az alapanyag követelményt teljesiteni
+
+VAGY
+
+Bemész a boltba, ahol olyan NJK van, akinek megvannak a szükséges képzettség szint követelményei. Lehet, hogy alacsonyabb van neki - ilyenkor csak addig a komplexitásig terjedő méreg alapanyagokat tudsz beszerezni.
 
 <br />
 
