@@ -2,6 +2,15 @@
 
 <br />
 
+## Méregrendszer
+
+- [Méregrendszer fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
+- [Méregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md)
+- **[TODO: Kidolgozandók](TODO.meregrendszer)**
+
+<br />
+
+---
 ## [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
 Szöveggondozás és "Nyesegetés" -- "Észlelés, Rejtés, Lopakodás, Lopás szituációk"
