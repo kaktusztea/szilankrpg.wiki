@@ -1,6 +1,6 @@
-## Pszeudo kategóriák: Gyógyítás, Vajákosság, Alkímia, Méregkeverés
+## Pszeudo kategóriák: Gyógyítás, Vajákosság, Alkímia, Mérgek
 
-Ezeket osztottuk szét a képzettségek között. DONE ✅ 
+Ezeket osztottuk szét a képzettségek között. DONE ✅
 
 Ez egy munkadokumentum volt.
 

@@ -155,7 +155,7 @@
 - [Hatások, Státuszok](ADR.hatasok.statuszok)
 - [Kalandozók speciális jellemzői](ADR.kalandozok.spec.jellemzoi)
 - [KÉ számítása](ADR.ke.szamitasa)
-- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Méregkeverés](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.meregkeveres) (Konklúzió?)
+- [Képzettségek halmazolása: Gyógyítás, Vajákosság, Alkímia, Mérgek](ADR.kepzettsegek.halmazolasa_gyogyitas.vajakossag.alkimia.mergek.md) (Konklúzió?)
 - [Kiterjesztések: képzettségekre (fortélyok)](ADR.kepzettseg.kiterjesztesek)
 - [Páncélok, páncél struktúrák kutatott anyagai](ADR.pancel.struktura.kutatas)
 - [Pszí modell](ADR.pszi.modell)

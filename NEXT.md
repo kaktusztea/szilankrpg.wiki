@@ -5,8 +5,20 @@
 ## Méregrendszer
 
 - [Méregrendszer fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
-- [Méregkeverés képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/meregkeveres.md)
+- [Mérgek képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md)
 - **[TODO: Kidolgozandók](TODO.meregrendszer)**
+
+Apróbb elemek:
+- Méregrecept: hozzávalók
+- A módosítókat Helyzetfüggő módosító - kategóriákra bontsuk
+- Méregkeverés képzettség yaml frissítése
+
+<br />
+
+---
+## Webapp Képzettségpróba
+
+`domináns_tulajdonságok` mező alapján egyes tulajdonságok hátterének kiemelése
 
 <br />
 
@@ -23,6 +35,17 @@ Szöveggondozás és "Nyesegetés" -- "Észlelés, Rejtés, Lopakodás, Lopás s
 - Történelemismeret
 - Humán ismeret próbák
 - Mérgezés (példák már vannak)
+
+<br />
+
+---
+## [Képzettség review - Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz)
+
+NEXT Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/eszleles.md)
+
+NEXT Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
+
+Ami úgy érződik, hogy készen van, azt bejelölni mint "kész" review.
 
 <br />
 
