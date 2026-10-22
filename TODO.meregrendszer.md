@@ -18,7 +18,7 @@ Helyettesítő képzettség: Orvoslás (általánosan)
 <br />
 
 ---
-### Ellenméreg készítése
+## Ellenméreg készítése
 
 Méregkeverés képzettségpróba
 
