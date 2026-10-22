@@ -35,15 +35,6 @@ Méregkeverés képzettségpróba
 <br />
 
 ---
-### Elkészítés ideje
-
-1 jelenet
-
-### Ár
-
-KM eldönti
-
----
 ## Több példaméreg készítése
 
 Inspirálódni a lenti külső oldalakról is.
