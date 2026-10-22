@@ -20,12 +20,7 @@ Helyettesítő képzettség: Orvoslás (általánosan)
 ---
 ### Ellenméreg készítése
 
-Ugyanazok a képzettségek mint a keverésnél. Ez mit jelent?
-
-A `célszám == a méreg komplexitása`  és ennyi?
-
-Esetleg: `Komplexitás + 3` (egyszerű, gyors szabály).
-
+Méregkeverés képzettségpróba
 
 ```
 1. próba: beazonosítás
