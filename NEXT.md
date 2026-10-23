@@ -9,16 +9,16 @@ Feldolgozni.
 <br />
 
 ---
-## Webapp Képzettségpróba
+## Szöveggondozás és "Nyesegetés"
 
-`domináns_tulajdonságok` mező alapján egyes tulajdonságok hátterének kiemelése
+[Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) - "Esés magasból"
 
 <br />
 
 ---
-## [Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
+## Webapp Képzettségpróba
 
-Szöveggondozás és "Nyesegetés" -- "Észlelés, Rejtés, Lopakodás, Lopás szituációk"
+`domináns_tulajdonságok` mező alapján egyes tulajdonságok hátterének kiemelése
 
 <br />
 
@@ -28,6 +28,7 @@ Szöveggondozás és "Nyesegetés" -- "Észlelés, Rejtés, Lopakodás, Lopás s
 - Történelemismeret
 - Humán ismeret próbák
 - Mérgezés (példák már vannak)
+- Dávid szituációi
 
 <br />
 
