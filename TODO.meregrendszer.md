@@ -1,9 +1,5 @@
 # [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
-[Méreg tulajdonságai oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
-- gatyába rázni
-- Méregkeverés oldal paramétereit kapja gyakorlatilag
-
 Helyzetfüggő módosítók
 - mi kerüljön a [Mérgek](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md) képzettség oldalra?
 - mi kerüljön a [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md) oldalain levőkbe?
@@ -13,7 +9,7 @@ Helyzetfüggő módosítók
 - Hatáskezdet: az időtartamokat általánosabb kifejezésekre cserélni
 - Új: Eltarthatóság
 
-[Méreg tulajdonságai](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
+[Méreg tulajdonságai oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
 - Méregrecept: hozzávalók (?)
 
 [Élettan fortély](https://github.com/kaktusztea/szilankrpg/blob/d952a8b71ca2cade26f5158d6d3230145f2cc8f3/md/fortelyok.altalanos/elettan.md#L4)
