@@ -35,6 +35,15 @@ Méregkeverés képzettségpróba
 <br />
 
 ---
+## Apróbb elemek
+
+- Méregrecept: hozzávalók
+- A módosítókat Helyzetfüggő módosító - kategóriákra bontsuk
+- Méregkeverés képzettség yaml frissítése
+
+<br />
+
+---
 ## Több példaméreg készítése
 
 Inspirálódni a lenti külső oldalakról is.

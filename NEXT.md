@@ -2,16 +2,9 @@
 
 <br />
 
-## Méregrendszer
+## [Méregrendszer TODO](TODO.meregrendszer)
 
-- [Méregrendszer fejezet](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
-- [Mérgek képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md)
-- **[TODO: Kidolgozandók](TODO.meregrendszer)**
-
-Apróbb elemek:
-- Méregrecept: hozzávalók
-- A módosítókat Helyzetfüggő módosító - kategóriákra bontsuk
-- Méregkeverés képzettség yaml frissítése
+Feldolgozni.
 
 <br />
 
