@@ -4,25 +4,25 @@
 
 ## Mérgek képzettség
 
-Mindent lefed:
-- keverés
-- ismerete, felismerése
-- ellenszer készítés
-- mérgezés gyógyításához
+Rendet vágni a fogalmak között
+- Hatás
+- Hatás hossza
+- Hatóidő
 
-Rendet vágni:
-- Hatás, Hatás hossza,, Hatóidő
+Helyzetfüggő módosítók
+- mi kerüljön a Mérgek képzettség oldalra
+- mi kerüljön a Méregrendszer oldalain levőkbe?
+- Mindkét helyen van csomó módosító
 
-Apróságok
-- Méregrecept: hozzávalók
-- A módosítókat Helyzetfüggő módosító - kategóriákra bontsuk
-- Méregkeverés képzettség yaml frissítése
+[Méreg tulajdonságai oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
+- gatyába rázni
+- Méregkeverés oldal paramétereit kapja gyakorlatilag
 
-Helyettesítő képzettség
-- Orvoslás (általánosan)
+Méregrecept: hozzávalók (?)
 
-Élettan
-- fix `+2` bónusz mindenre
+Élettan: ne mindenre adjon bónuszt
+
+Méregkeverés képzettség yaml frissítése
 
 <br />
 
