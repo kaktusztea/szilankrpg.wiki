@@ -2,7 +2,6 @@
 
 <br />
 
----
 ## Képzettség átnevezése erre: Mérgek
 
 Mindent lefed:
