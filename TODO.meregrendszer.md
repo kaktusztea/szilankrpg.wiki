@@ -2,7 +2,7 @@
 
 <br />
 
-## Képzettség átnevezése erre: Mérgek
+## Mérgek képzettség
 
 Mindent lefed:
 - keverés
@@ -10,9 +10,19 @@ Mindent lefed:
 - ellenszer készítés
 - mérgezés gyógyításához
 
-Helyettesítő képzettség: Orvoslás (általánosan)
+Rendet vágni:
+- Hatás, Hatás hossza,, Hatóidő
 
-Élettan: fix +2 bónusz mindenre
+Apróságok
+- Méregrecept: hozzávalók
+- A módosítókat Helyzetfüggő módosító - kategóriákra bontsuk
+- Méregkeverés képzettség yaml frissítése
+
+Helyettesítő képzettség
+- Orvoslás (általánosan)
+
+Élettan
+- fix `+2` bónusz mindenre
 
 <br />
 
@@ -30,15 +40,6 @@ Méregkeverés képzettségpróba
  - Nehézség = Méreg Komplexitása
  - Ha a beazonosítás rontott volt: -3 
 ```
-
-<br />
-
----
-## Apróbb elemek
-
-- Méregrecept: hozzávalók
-- A módosítókat Helyzetfüggő módosító - kategóriákra bontsuk
-- Méregkeverés képzettség yaml frissítése
 
 <br />
 
