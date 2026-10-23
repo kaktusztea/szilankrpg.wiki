@@ -7,13 +7,10 @@
 - Mindkét helyen van csomó módosító
 - [Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml) frissítése
 
+---
 ## Méregkeverés Nehézség értékek
 
 Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
-
-## [Élettan fortély](https://github.com/kaktusztea/szilankrpg/blob/d952a8b71ca2cade26f5158d6d3230145f2cc8f3/md/fortelyok.altalanos/elettan.md#L4)
-
-Ne mindenre adjon bónuszt.
 
 ---
 ## Több példaméreg készítése
