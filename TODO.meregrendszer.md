@@ -1,22 +1,18 @@
 # [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
-<br />
-
-## Mérgek képzettség
-
 Rendet vágni a fogalmak között
 - Hatás
 - Hatás hossza
 - Hatóidő
 
-Helyzetfüggő módosítók
-- mi kerüljön a Mérgek képzettség oldalra
-- mi kerüljön a Méregrendszer oldalain levőkbe?
-- Mindkét helyen van csomó módosító
-
 [Méreg tulajdonságai oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
 - gatyába rázni
 - Méregkeverés oldal paramétereit kapja gyakorlatilag
+
+Helyzetfüggő módosítók
+- mi kerüljön a [Mérgek](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md) képzettség oldalra?
+- mi kerüljön a [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md) oldalain levőkbe?
+- Mindkét helyen van csomó módosító
 
 Méregrecept: hozzávalók (?)
 
