@@ -1,28 +1,23 @@
 # [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
-Helyzetfüggő módosítók
+### Helyzetfüggő módosítók
+
 - mi kerüljön a [Mérgek](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md) képzettség oldalra?
 - mi kerüljön a [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md) oldalain levőkbe?
 - Mindkét helyen van csomó módosító
 
-[Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md)
-- Hatáskezdet: az időtartamokat általánosabb kifejezésekre cserélni
-- Új: Eltarthatóság
+### [Élettan fortély](https://github.com/kaktusztea/szilankrpg/blob/d952a8b71ca2cade26f5158d6d3230145f2cc8f3/md/fortelyok.altalanos/elettan.md#L4)
 
-[Méreg tulajdonságai oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
-- Méregrecept: hozzávalók (?)
+Ne mindenre adjon bónuszt.
 
-[Élettan fortély](https://github.com/kaktusztea/szilankrpg/blob/d952a8b71ca2cade26f5158d6d3230145f2cc8f3/md/fortelyok.altalanos/elettan.md#L4)
-- ne mindenre adjon bónuszt
+### [Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml)
 
-[Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml)
-- data layer
-- frissítés
+data layer frissítése
 
 <br />
 
 ---
-## Ellenméreg készítése
+## Új fejezet: Ellenméreg készítése
 
 Méregkeverés képzettségpróba
 
@@ -31,7 +26,7 @@ Méregkeverés képzettségpróba
  - 146_meregazonositas
  - Nehézség: 9 + módosítók
 
-1. próba: ellenméreg készítése
+2. próba: ellenméreg készítése
  - Nehézség = Méreg Komplexitása
  - Ha a beazonosítás rontott volt: -3 
 ```
