@@ -1,10 +1,5 @@
 # [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)
 
-Rendet vágni a fogalmak között
-- Hatás
-- Hatás hossza
-- Hatóidő
-
 [Méreg tulajdonságai oldal](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
 - gatyába rázni
 - Méregkeverés oldal paramétereit kapja gyakorlatilag
@@ -14,11 +9,19 @@ Helyzetfüggő módosítók
 - mi kerüljön a [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md) oldalain levőkbe?
 - Mindkét helyen van csomó módosító
 
-Méregrecept: hozzávalók (?)
+[Méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_meregkeveres_szabalyai.md)
+- Hatáskezdet: az időtartamokat általánosabb kifejezésekre cserélni
+- Új: Eltarthatóság
 
-Élettan: ne mindenre adjon bónuszt
+[Méreg tulajdonságai](https://github.com/kaktusztea/szilankrpg/blob/master/md/143_mereg_tulajdonsagai.md)
+- Méregrecept: hozzávalók (?)
 
-Méregkeverés képzettség yaml frissítése
+[Élettan fortély](https://github.com/kaktusztea/szilankrpg/blob/d952a8b71ca2cade26f5158d6d3230145f2cc8f3/md/fortelyok.altalanos/elettan.md#L4)
+- ne mindenre adjon bónuszt
+
+[Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml)
+- data layer
+- frissítés
 
 <br />
 
