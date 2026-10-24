@@ -86,26 +86,6 @@
   - passzív
   - bünti
 
----
-## Képzettség review
-
-[Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz)
-
-**Primer képzettségek**
-- Nyomozás 🚧
-- Lopakodás/rejtőzés
-
-**Szekunder képzettségek**
-- Csapdaállítás
-- Kvantikum
-- Lexikum
-- Természetjárás
-- Vajákosság
-- Városi jártasság
-- Zárnyitás
-
-A többi saját review elemet még `1x` átfutni.
-
 <br /> <br />
 
 ---

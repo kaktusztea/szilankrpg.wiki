@@ -1,11 +1,20 @@
 # Agóra
 
-🟡Márk 🟣Freevo 🟢Bálint 🔵Agóra-döntés
+🟡Márk 🟣Freevo 🟢Bálint
 
-## [Képzettség review - Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz)
+### Primer képzettség review
 
-NEXT Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/eszleles.md)
+- [Nyomozás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/nyomozas.md) 🚧
+- Lopakodás/rejtőzés
 
-NEXT Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
+### Szekunder képzettség review
+
+- Csapdaállítás
+- Kvantikum
+- Lexikum
+- Természetjárás
+- Vajákosság
+- Városi jártasság
+- Zárnyitás
 
 ---
