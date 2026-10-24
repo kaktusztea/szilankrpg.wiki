@@ -26,13 +26,6 @@
 <br />
 
 ---
-## Szöveggondozás és "Nyesegetés"
-
-[Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) - "Menekülés, Üldözés, Futás" jön
-
-<br />
-
----
 ## Webapp Képzettségpróba
 
 `domináns_tulajdonságok` mező alapján egyes tulajdonságok hátterének kiemelése
