@@ -15,9 +15,13 @@
 <br />
 
 ---
-## Több példaméreg készítése
+## Mérgek készítése
 
-Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`
+→ [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md)
+
+→ Új mérgek készítése
+
+→ Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`
 
 <br />
 
@@ -38,10 +42,10 @@ Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mer
 ---
 ## [Új Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
+- [Dávid szituációi](TODO.szituaciok.david)
 - Történelemismeret
 - Humán ismeret próbák
 - Mérgezés (példák már vannak)
-- Dávid szituációi
 
 <br />
 
