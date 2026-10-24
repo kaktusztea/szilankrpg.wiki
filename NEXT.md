@@ -2,7 +2,7 @@
 
 <br />
 
-## [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md)Helyzetfüggő módosítók
+## [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md): Helyzetfüggő módosítók
 
 - mi kerüljön a [Mérgek](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md) képzettség oldalra?
 - mi kerüljön a [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md) oldalain levőkbe?
