@@ -28,7 +28,7 @@
 ---
 ## Szöveggondozás és "Nyesegetés"
 
-[Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) - "Esés magasból"
+[Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md) - "Hátasról leesés" jön
 
 <br />
 
