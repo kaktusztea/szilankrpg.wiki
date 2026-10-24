@@ -4,6 +4,7 @@
 
 ## Webapp
 
+- data layer sync: commit e67d9d89
 - Képzettségpróba ablak: `domináns_tulajdonságok` mező alapján tulajdonság-hátterének kiemelése
 - [Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml) frissítése
 
@@ -33,18 +34,18 @@
 ---
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
+Lehetséges mappelhető manővetek listája:
+- Áttörés
+  - van Manővefókusz rá már
+- Csonkolás
+- Lovas, léglovas megakasztása
+- Mesterjel  (Extra: "Pontos")
+- Pajzsrongálás
+- Távoltartás
+
 #### TODOS
 
 - Szabálykönyvbe is bekötni a Helyzetfüggő módosítók alá a fegyver Extrákat, hogy ne duplikátumok legyenek! (lefegyverezhetobb)
-- extra: lefegyverezhetobb: NE legyen fegyvertörő is
-
-#### Irányelvek
-
-- Igyekezzünk olyan manővert tápolni fegyver Extrával, amit nem tápol fortély.
-- Óvatosan az "Aktív" manőver tápokkal
-- Nézzük meg, hogy van-e még több ilyen "extra", ami manőverhez ad Helyzetfüggő módosítót.
-- NEM kell mindegyik Manőverhez, néhány kiemeltnek kéne adni, ami NEM a legtáposabb. Pl. Lefegyverzés/Fegyvertörést NE tápoljuk tovább. Főleg Aktív oldalon.
-- Óvatosan ezekkel, mert már vannak "Manőverfókusz: xyz" fortélyok - nehogy azzal +1 spéci fegyverrel túltápolható legyen egy-egy manőver.
 
 #### Manőverfókusz fortélyok
 - Áttörés
