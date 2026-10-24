@@ -2,8 +2,7 @@
 
 ## Szociális/általános (8)
 
-Állapot felmérés: másik elfszabású/ állat
-- szándékának felmérése (full éber a városőr, vagy félig alszik)
+Állapot felmérés: másik elfszabású/ állat szándékának felmérése (full éber a városőr, vagy félig alszik)
 
 Támad a felém rohanó kutya, vagy játszani akar, vagy van mögöttem egy macska, és afelé rohan?
 
@@ -20,7 +19,7 @@ KÉSZ méreg, oda nem illő íz észrevevése ételben, italban
 Kártya/hamiskártya (akár csak a játékos csal, akár az ellenfele, akár mindketten - a lényeg, hogy a játékosnak a dobálásból ne legyen egyértelmű, hogy csal-e a másik)
 
 
----------
+---
 ## Tudás (3)
 
 Pénz, egyszerű tárgyak valódiságának ellenőrzése (beleharapok az aranypénzbe, szóval bőven a művészetismeret alatt)
@@ -30,23 +29,22 @@ Rokon nyelv értelmezése (tudok toroniul, csak értek valamit ebből a kyr mond
 Képzetlen heraldika (országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak fellismerése)
 
 
-----------
+---
 ## Fizikai (10)
 
-Mászás kötéllel segítve (felmászik vki előre, és ledob egy kötelet)
-kötél/csáklya feldobása a fal mellett
+Mászás kötéllel segítve (felmászik vki előre, és ledob egy kötelet) kötél/csáklya feldobása a fal mellett
 
-rossz mászó, úszó segítése (az ork harcos és az elf íjász segít átmászni a túlsúlyos törp varázslónak a kétméteres falon)
+Rossz mászó, úszó segítése (az ork harcos és az elf íjász segít átmászni a túlsúlyos törp varázslónak a kétméteres falon)
 
-mászás rozzant létrán, átkelés rozzant hídon
+Mászás rozzant létrán, átkelés rozzant hídon
 
-vékony jégen/üvegen járás, mászás
+Vékony jégen/üvegen járás, mászás
 
-lóról, kocsiról lerántás
+Lóról, kocsiról lerántás
 
-kocsiból kiesés, kiugrás
+Kocsiból kiesés, kiugrás
 
-mozgó ló/kocsi között átugrás
+Mozgó ló/kocsi között átugrás
 
 A szakadékba zuhanó társam után vetődöm, hogy elkapjam
 
@@ -55,17 +53,17 @@ Imbolygó csónakba beugrás, nem kiesés, akár harc benne
 Tűz eloltása, égő házból kirohanás/átrohanás
 
 
------------
+---
 ## Lovaglás alesetei (3)
 
 Lovaglás ismeretlen lovon, vadlovon, nem lovaglásra idomított lovon;
 
-harc nem harcra idomított lovon (az sztem nagyon nehéz, mert megijed és elmenekül)
+Harc nem harcra idomított lovon (az sztem nagyon nehéz, mert megijed és elmenekül)
 
-megijedt ló megnyugtatása, ha rajta ülsz/a földről, lovaglás ismeretlen állaton
+Megijedt ló megnyugtatása, ha rajta ülsz/a földről, lovaglás ismeretlen állaton
 
 
------------
+---
 ## Harc (9)
 
 megfélemlítés fegyverbemutatóval
