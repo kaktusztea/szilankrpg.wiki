@@ -38,10 +38,16 @@ Lehetséges mappelhető manővetek listája:
 - Áttörés
   - van Manővefókusz rá már
 - Csonkolás
+  - új: "csonkoló" extra (aktív)
 - Lovas, léglovas megakasztása
-- Mesterjel  (Extra: "Pontos")
+  - új: "lóakasztó" extra (aktív)
+  - Pika?
+- Mesterjel
+  - Extra: "Pontos" további tápja lehetne (aktív)
 - Pajzsrongálás
 - Távoltartás
+  - új: "távoltartó" extra (aktív)
+  - Pika?
 
 #### TODOS
 
