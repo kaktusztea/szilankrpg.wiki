@@ -47,6 +47,8 @@
 
 Review fülön amiket közösen kéne átnézni.
 
+A többi saját review elemet még `1x` átfutni.
+
 <br />
 
 ---
