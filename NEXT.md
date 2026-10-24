@@ -2,31 +2,19 @@
 
 <br />
 
-## Méregrendszer: Helyzetfüggő módosítók
+## Webapp
 
-- mi kerüljön a [Mérgek](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md) képzettség oldalra?
-- mi kerüljön a [Méregrendszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/140_meregrendszer.md) oldalain levőkbe?
-  - 145_meregerzekeles.md
-  - 146_meregazonositas.md
-  - 147_ellenmereg_keverese.md
-- Mindkét helyen van csomó módosító
+- Képzettségpróba ablak: `domináns_tulajdonságok` mező alapján tulajdonság-hátterének kiemelése
 - [Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml) frissítése
-
-<br />
-
----
-## Webapp Képzettségpróba
-
-`domináns_tulajdonságok` mező alapján egyes tulajdonságok hátterének kiemelése
 
 <br />
 
 ---
 ## Mérgek készítése
 
-→ [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md)
+→ [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md) (auto)
 
-→ Új mérgek készítése
+→ Új mérgek készítése (auto)
 
 → Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`
 
@@ -39,28 +27,6 @@
 - Történelemismeret
 - Humán ismeret próbák
 - Mérgezés (példák már vannak)
-
-<br />
-
----
-## Képzettség review
-
-[Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz)
-
-**Primer képzettségek**
-- Nyomozás 🚧
-- Lopakodás/rejtőzés
-
-**Szekunder képzettségek**
-- Csapdaállítás
-- Kvantikum
-- Lexikum
-- Természetjárás
-- Vajákosság
-- Városi jártasság
-- Zárnyitás
-
-A többi saját review elemet még `1x` átfutni.
 
 <br />
 
@@ -119,6 +85,26 @@ A többi saját review elemet még `1x` átfutni.
   - Fegyvertörés
   - passzív
   - bünti
+
+---
+## Képzettség review
+
+[Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz)
+
+**Primer képzettségek**
+- Nyomozás 🚧
+- Lopakodás/rejtőzés
+
+**Szekunder képzettségek**
+- Csapdaállítás
+- Kvantikum
+- Lexikum
+- Természetjárás
+- Vajákosság
+- Városi jártasság
+- Zárnyitás
+
+A többi saját review elemet még `1x` átfutni.
 
 <br /> <br />
 
