@@ -15,6 +15,13 @@
 <br />
 
 ---
+## Webapp Képzettségpróba
+
+`domináns_tulajdonságok` mező alapján egyes tulajdonságok hátterének kiemelése
+
+<br />
+
+---
 ## Mérgek készítése
 
 → [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md)
@@ -22,13 +29,6 @@
 → Új mérgek készítése
 
 → Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`
-
-<br />
-
----
-## Webapp Képzettségpróba
-
-`domináns_tulajdonságok` mező alapján egyes tulajdonságok hátterének kiemelése
 
 <br />
 
@@ -45,11 +45,7 @@
 ---
 ## [Képzettség review - Proton Sheets táblázat](https://drive.proton.me/urls/482GP9KW3M#qUAqJDjQ7Ckz)
 
-NEXT Primer: [Észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/eszleles.md)
-
-NEXT Szekunder: [Alkímia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/alkimia.md)
-
-Ami úgy érződik, hogy készen van, azt bejelölni mint "kész" review.
+Review fülön amiket közösen kéne átnézni.
 
 <br />
 
@@ -109,7 +105,7 @@ Ami úgy érződik, hogy készen van, azt bejelölni mint "kész" review.
   - passzív
   - bünti
 
-<br />
+<br /> <br />
 
 ---
 ---
