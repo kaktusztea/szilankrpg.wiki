@@ -25,7 +25,10 @@ Kapcsoljuk ki alapból a hatását! Legyen egy "úton" on/off gomb.
 ## Fegyverek, amik megkapják fegyver-extraként
 
 - fegyver_extra: pajzsrongáló (kézi)
-  - romboló fegyverek
+  - romboló fegyverek (kivéve fa botok)
+  - kard, kétkezes
+  - Kard, Slan csatakard
+  - Mara-sequor
 
 - fegyver_extra: : pajzsrongáló (hajító)
   - Bárd, hajító
@@ -72,7 +75,7 @@ Lehetséges mappelhető manővetek listája:
 - Precíz támadás
 - Terelés
 #### Fegyver Extra - táp - aktív 🔆
-- pontos
+- pontos  --- átnevezni: manőver_precíz_támadás_alkalmas
   - Precíz támadás
   - aktív
   - táp
@@ -104,38 +107,24 @@ Lehetséges mappelhető manővetek listája:
 ---
 ## Random esemény harc közben (`k20`: `1`)
 
-- fegyver random beakad a pajzsba
-- fegyver random beakad a páncélba
+- fegyver beakadhat a pajzsba
+- fegyver beakadhat a páncélba
 
 <br />
 
 ---
 ## Lóról hajítás/lövés módosító
 
-A mozgás 2x-be olvasztani.
+A mozgás `2x`-be olvasztani. Beírni mellé.
 
 <br />
 
 ---
-## páncél vs fizikai Tulajdonságpróba bünti
+## Páncél vs fizikai Tulajdonságpróba bünti
 
 Mennyi legyen?
 - Könnyűvért: `Hátrány-1`
 - Merevvért: `Hátrány-2`
-
-<br />
-
----
-## Csonkolás manőver
-
-beletartozik a megnyomorított végtag is
-
-<br />
-
----
-## Attila: szalfegyvernek is lehet átütése
-
-Ellenőrízni.
 
 <br />
 
@@ -145,6 +134,9 @@ Ellenőrízni.
 → Méreggenerátor oldallá alakítani a Méregkeverés oldalt
 
 → Új példamérgek oldal
+
+→  Méregkeverés Nehézség értékek\
+Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
 
 → [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md) (auto)
 
@@ -170,12 +162,6 @@ Ellenőrízni.
 ---
 ---
 # ⚜️ Hangolások
-
-## Méregkeverés Nehézség értékek
-
-Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
-
-<br />
 
 ## [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
 
