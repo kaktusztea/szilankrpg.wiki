@@ -188,6 +188,7 @@ Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
 ---
 ## Fegyver értékek hangolása
 
+- fegyver extrákat kiosztani több fegyverre - ha indokoltx
 - Sebzés mátrixot balanszolni, mert eléggé egyenlőtlen.
 - Fegyverek összevonása: 1 manifesztum alatt több név. Pl. "Hosszúkard" alá
   - hosszúkard
