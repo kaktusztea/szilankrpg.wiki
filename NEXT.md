@@ -13,6 +13,10 @@
 ---
 ## Mérgek készítése
 
+→ Méreggenerátor oldallá alakítani a Méregkeverés oldalt
+
+→ Új példamérgek oldal
+
 → [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md) (auto)
 
 → Új mérgek készítése (auto)
@@ -37,6 +41,7 @@
 Lehetséges mappelhető manővetek listája:
 - Áttörés
   - van Manővefókusz rá már
+  - pajzsok
 - Csonkolás
   - új: "csonkoló" extra (aktív)
 - Lovas, léglovas megakasztása
