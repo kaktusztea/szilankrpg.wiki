@@ -6,7 +6,7 @@
 
 - data layer sync: commit e67d9d89
 - pajzs VÉ rongálódás modellezése
-  - data layer sync: commit: e9fd7397, 88e67d22
+  - data layer sync: commit: e9fd7397, 88e67d22, 6a298b81
 - Képzettségpróba ablak: `domináns_tulajdonságok` mező alapján tulajdonság-hátterének kiemelése
 - [Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml) frissítése
 
