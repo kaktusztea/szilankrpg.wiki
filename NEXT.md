@@ -2,29 +2,6 @@
 
 <br />
 
-## Web UI
-
-Manőver dobás -- Ellenpróba -- "Helyzetfüggő módosítók →" kattintható chip:
-ha már kiválasztottam bármilyen értéket, akkor ne így nézzen ki mint most:
-|Helyzetfüggő módosítók →      +2|
-
-hanem így:
-| Helyzetfüggő módosítók: +2 |
-
-Tehát a nyíl tűnjön el és a szám rögtön a kettőspont után jöjjön (1 space után).
-
-<br />
-
-----
-## Fegyver választó
-
-webapp -- Harc fül -- Ügyesebb kéz picker
-
-Itt is a fegyver Becenév legyen inkább a fegyver standard neve helyett
-
-<br />
-
----
 ## Random esemény harc közben (`k20`: `1`)
 
 - fegyver beakadhat a pajzsba
@@ -36,6 +13,8 @@ Itt is a fegyver Becenév legyen inkább a fegyver standard neve helyett
 ## Lóról hajítás/lövés módosító
 
 A mozgás `2x`-be olvasztani. Beírni mellé.
+
+data layer sync
 
 <br />
 
@@ -53,14 +32,12 @@ Mennyi legyen?
 
 → Méreggenerátor oldallá alakítani a Méregkeverés oldalt
 
-→ Új példamérgek oldal
-
-→  Méregkeverés Nehézség értékek\
+→ Méregkeverés Nehézség értékek\
 Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
 
 → [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md) (auto)
 
-→ Új mérgek készítése (auto)
+→ Új mérgek készítése példamérgek oldal alá (auto)
 
 → Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`
 
