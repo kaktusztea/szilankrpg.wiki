@@ -4,12 +4,9 @@
 
 ## Mérgek készítése
 
-→ [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md) (auto)
-
 → Méreggenerátor oldallá alakítani a Méregkeverés oldalt
 
-→ Méregkeverés Nehézség értékek\
-Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
+→ Méregkeverés fázis értékeket hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve. Most a "Múló évszakok" 41 Komplexitású.
 
 → Új mérgek készítése példamérgek oldal alá (auto)
 
