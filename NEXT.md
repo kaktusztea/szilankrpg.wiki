@@ -2,69 +2,25 @@
 
 <br />
 
-## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
+## Web UI
 
-- pontos: átnevezni: manőver_precíz_támadás_alkalmas
+Manőver dobás -- Ellenpróba -- "Helyzetfüggő módosítók →" kattintható chip:
+ha már kiválasztottam bármilyen értéket, akkor ne így nézzen ki mint most:
+|Helyzetfüggő módosítók →      +2|
 
+hanem így:
+| Helyzetfüggő módosítók: +2 |
 
-Lehetséges mappelhető manővetek listája:
-- Áttörés
-  - van Manővefókusz fortély rá már
-  - TODO: közepes és nagy pajzs kaphat ilyent (új fegyver-extra: manőver_áttörés_alkalmas) (aktív) --- +2 Ellenpróbánál
-- Csonkolás
-  - TODO: új fegyver-extra: "manőver_csonkolás_alkalmas" (aktív) --- +2 Ellenpróbánál
-- Lovas, léglovas megakasztása
-  - új: "lóakasztó" extra (aktív)
-  - Pika?
-- Mesterjel
-  - Új fegyver-extra: "manőver_mesterjel_alkalmas" (aktív)
-- Távoltartás
-  - új fegyver-extra:: "manőver_távoltartó_alkalmas" extra (aktív)
-  - Pika?
+Tehát a nyíl tűnjön el és a szám rögtön a kettőspont után jöjjön (1 space után).
 
-#### TODOS
+<br />
 
-- Szabálykönyvbe is bekötni a Helyzetfüggő módosítók alá a fegyver Extrákat, hogy ne duplikátumok legyenek! (lefegyverezhetobb)
+----
+## Fegyver választó
 
-#### Manőverfókusz fortélyok
-- Áttörés
-- Átsiklás
-- Felállás földről
-    - Fegyvertörés
-- Földrevitel
-- Kibontakozás
-    - Lefegyverzés
-- Leütés hátulról
-- Mögékerülés
-- Precíz támadás
-- Terelés
-#### Fegyver Extra - táp - aktív 🔆
-- pontos  --- átnevezni: manőver_precíz_támadás_alkalmas
-  - Precíz támadás
-  - aktív
-  - táp
-- kampos_veggel_labkirantas
-  - Lábkirántás szálfegyverrel
-  - aktív
-  - táp
-#### Fegyver Extra - táp - passzív
-- fegyvertores_immunis
-  - Fegyvertörés
-  - passzív
-  - táp
-- lefegyverzese_nehezebb
-  - Lefegyverzés
-  - passzív
-  - táp
-#### Fegyver Extra - bünti - passzív
-- lefegyverezhetobb
-  - Lefegyverzés/ Fegyvertörés
-  - passzív
-  - bünti
-- fanyel_fegyvertores_konnyebb
-  - Fegyvertörés
-  - passzív
-  - bünti
+webapp -- Harc fül -- Ügyesebb kéz picker
+
+Itt is a fegyver Becenév legyen inkább a fegyver standard neve helyett
 
 <br />
 
@@ -138,13 +94,42 @@ Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
 ---
 ## Fegyver értékek hangolása
 
-- fegyver extrákat kiosztani több fegyverre - ha indokoltx
-- Sebzés mátrixot balanszolni, mert eléggé egyenlőtlen.
-- Fegyverek összevonása: 1 manifesztum alatt több név. Pl. "Hosszúkard" alá
+### Fegyver extrákat kiosztani több fegyverre - ha indokolt
+
+- Manőver Áttörés alkalmas
+  - Megkapják fegyverek
+    - közepes pajzs
+    - nagy pajzs
+    - ⭕ És még?
+- Manőver Csonkolás alkalmas
+  - Megkapják fegyverek:
+    - ⭕ ???
+- - név: Manőver Lovas megakasztása
+  - Megkapják fegyverek:
+    - Pika
+    - ⭕ ???
+- Manőver Mesterjel alkalmas
+  - Megkapják fegyverek:
+    - Tőrkard
+    - ⭕ ???
+- Manőver Távoltartás alkalmas
+  - Megkapják fegyverek:
+    - Pika
+    - ⭕ ???
+
+### Sebzés mátrixot balanszolni
+
+Mert eléggé egyenlőtlen
+
+### Fegyverek összevonása
+
+`1` manifesztum alatt több név. Pl. "Hosszúkard" alá
   - hosszúkard
   - mesterkard
 
-❗Összehasonlítás a régi fegyver v1 értékekkel.
+### ❗Összehasonlítás
+
+ A régi fegyver v1 értékekkel.
 
 <br />
 

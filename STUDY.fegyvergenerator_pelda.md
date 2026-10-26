@@ -73,7 +73,7 @@ A fegyvernek két Aktora van, ez két külön sebzési *mód*ot eredményez:
 - **vágóél** → vágás, másodlagos (Sebzésdobáson Hátrány-1, ha ezt választja a karakter)
 
 ---
-## 3. lépés: a modell összeadja (`fegyvergenerator_balansz.py` → `modok()`)
+## 3. lépés: a modell összeadja (`modell.py` → `modok()`)
 
 A `Fegyver.modok()` metódus fegyvermódonként (Aktoronként) összeadja a bázisokat:
 
@@ -137,7 +137,7 @@ A fegyver "fonákja":
 ---
 ## 5. lépés: a kész eredmény (JSON export)
 
-A `fegyvergenerator_json.py` mindent összefésül egy fegyver = egy JSON objektumba:
+A `json_export.py` mindent összefésül egy fegyver = egy JSON objektumba:
 
 ```json
 {

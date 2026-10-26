@@ -185,9 +185,9 @@ LEGNAGYOBB egyszeri megtérülése - 30+ call-site egységesítése.
 - **Adat - BIZTOS HALOTT**: `archive/data_fegyverek_v1/{pajzsok.json, tavfegyver_pattern.json,
   pajzs_pattern.json}` + üres `data/patterns/` ág + üres `data/gen/tables/` placeholder.
 - **Adat - NEM halott**: `archive/data_fegyverek_v1/fegyverek.json` - a `code/balance/` v1↔v2
-  összehasonlítás AKTÍVAN olvassa (`harcszimulacio_selftest.py`, `fegyverek_regi_uj_osszehasonlitas.py`).
+  összehasonlítás AKTÍVAN olvassa (`harcszimulacio_selftest.py`, `v1_v2_osszehasonlitas.py`).
 - **Külön hiba (nem holtkód, de érdemes jelezni)**: `.github/workflows/update_fegyvertablazat.yml`
-  egy NEM létező scriptet hív (`sync_fegyvertablazat_kozelharci.py`); a valódi név `sync_fegyvertablazatok.py`.
+  egy NEM létező scriptet hív (`sync_fegyvertablazat_kozelharci.py`); a valódi név `md_fegyvertablak_sync.py`.
   Eltört CI-hivatkozás.
 
 Biztonságos kivezetési sorrend: előbb `process_fegyverek.py` + `lib/MdToJsonConverter.py` +

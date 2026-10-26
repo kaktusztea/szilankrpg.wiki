@@ -2,7 +2,7 @@
 
 > Kapcsolódik: [Fegyvergenerátor](STUDY.fegyvergenerator_v2) · [Fegyvergenerátor — Tőrkard példa](STUDY.fegyvergenerator_pelda)
 >
-> Script: `code/balance/fegyvergenerator_harcszimulator.py` · Futtatás: `python3 code/balance/fegyvergenerator_harcszimulator.py`
+> Script: `code/fegyvergenerator/harcszimulator.py` · Futtatás: `python3 code/fegyvergenerator/harcszimulator.py`
 
 ## Javítási kör (2026-09-24, a script-doksi konzisztencia-ellenőrzése után)
 
@@ -19,7 +19,7 @@ A 4. javítás jelentősen megnövelte a "merev páncél" szituáció harchossz�
 
 A Taktikák és Harci helyzetek eredetileg KÉZZEL írt Python dict-ekben éltek (`TAKTIKAK`, `HARCI_HELYZETEK`), ami csak egy szűk részletét fedte le a valós adatnak — hiányzott pl. Csúszós talaj, Elvesztett egyensúly, Közrefogás, Orvtámadás, Kezdeményező, Kiváró, Plusz támadás, Tettetés, és a `megkötések[]`/`kombó_mód` validáció sosem futott.
 
-Új modul: **`code/balance/fegyvergenerator_data_adapter.py`** — közvetlenül a webapp forrásait tölti be (`data/tables/taktikak.json`, `harci_helyzetek.json`, `manoverek.json`, `statuszok.json`, generálva a `data/sources/*.yaml`-ból), és egy generikus hatás-kiértékelőt ad (`hatasok_kiertekelese()`) a `hatas_operatorok.yaml` + `engine_spec.md §22.2` szemantikája szerint:
+Új modul: **`code/fegyvergenerator/data_adapter.py`** — közvetlenül a webapp forrásait tölti be (`data/tables/taktikak.json`, `harci_helyzetek.json`, `manoverek.json`, `statuszok.json`, generálva a `data/sources/*.yaml`-ból), és egy generikus hatás-kiértékelőt ad (`hatasok_kiertekelese()`) a `hatas_operatorok.yaml` + `engine_spec.md §22.2` szemantikája szerint:
 
 ```
 előny / hátrány   → kocka reroll szint (netÉH taghoz, [-2,+2] clamp)
@@ -29,13 +29,13 @@ max_limit          → felső korlát
 szöveges           → nem kumulálható, informatív (kihagyva/logolva)
 ```
 
-A `fegyvergenerator_harcszimulator.py` `Harcos` osztálya mostantól ezt az adaptert hívja (`taktika_mod()`, `taktika_hatas()`, `helyzet_hatas()`, `statusz_hatas()`) — nincs több duplikált/hiányos adat. A taktika/helyzet mezők értéke most a JSON valós `id`-je (pl. `"roham"`, `"támadó"`, `"belharci_helyzet"`, `"ellenfél_beszorított"`), nem a korábbi kézzel ASCII-sított kulcsok (`"tamado"`, `"belharc"`).
+A `harcszimulator.py` `Harcos` osztálya mostantól ezt az adaptert hívja (`taktika_mod()`, `taktika_hatas()`, `helyzet_hatas()`, `statusz_hatas()`) — nincs több duplikált/hiányos adat. A taktika/helyzet mezők értéke most a JSON valós `id`-je (pl. `"roham"`, `"támadó"`, `"belharci_helyzet"`, `"ellenfél_beszorított"`), nem a korábbi kézzel ASCII-sított kulcsok (`"tamado"`, `"belharc"`).
 
 Az önteszt és a forgatókönyvek eredménye **nagyrészt változatlan** maradt az átírás után (l. lentebb) — ez megerősíti, hogy a korábbi kézzel írt dict-ek a lefedett esetekben helyesen tükrözték az adatot, csak nem voltak teljesek/karbantarthatók.
 
 ## Cél
 
-A `fegyvergenerator_balansz.py` statikus metrikái (egy csapás sebzése páncélonként, tempó-arány) nem mutatják meg, hogy egy fegyver **valódi, kör-alapú harcban** hogyan teljesít — a harckeret, a támadásszám, a VÉ-erózió és a túlerő-dinamika csak kör-motorban látszik. Ez a szkript a `harcszimulacio.spec.md` §3-§6 formuláit implementálja a fegyvergenerátor fegyvereire.
+A `modell.py` statikus metrikái (egy csapás sebzése páncélonként, tempó-arány) nem mutatják meg, hogy egy fegyver **valódi, kör-alapú harcban** hogyan teljesít — a harckeret, a támadásszám, a VÉ-erózió és a túlerő-dinamika csak kör-motorban látszik. Ez a szkript a `harcszimulacio.spec.md` §3-§6 formuláit implementálja a fegyvergenerátor fegyvereire.
 
 ## Metodológia
 
@@ -120,11 +120,11 @@ A törés 3→5 pribék között éles, de ez **nem hiba** — a szabálykönyv 
 
 ## Taktikai döntési AI — a hosszú fegyverek szituációs ellensúlya
 
-> Script: `code/balance/fegyvergenerator_taktikai_ai.py` · Futtatás: `python3 code/balance/fegyvergenerator_taktikai_ai.py`
+> Script: `code/fegyvergenerator/taktikai_ai.py` · Futtatás: `python3 code/fegyvergenerator/taktikai_ai.py`
 
 A fenti 1:1 mátrix nyílt terepen, szituáció/manőver nélkül méri a fegyvereket — ott a hosszú fegyverek (Pika/Lándzsa/Alabárd) dominanciája **szándékolt**: a Szilánk rendszer taktikai/szituációs, szemtől szemben egy pikás simán győz. A kérdés az, mennyire tudja ezt megfordítani egy rövidebb fegyveres, aki él a rendszer taktikai eszközeivel (Harci taktikák, Harci helyzetek, Manőverek).
 
-Ehhez a `fegyvergenerator_harcszimulator.py` alap motorját egy **körönkénti döntési réteggel** bővítettük:
+Ehhez a `harcszimulator.py` alap motorját egy **körönkénti döntési réteggel** bővítettük:
 
 - minden élő harcos minden kör elején felméri a helyzetet (saját/ellenfél fegyverhossz-különbség, VÉ/ÉP állapot, létszámarány)
 - súlyozott véletlennel választ: taktikaváltás VAGY manőver-próba (Belharcba kerülés, Mögékerülés) — a súlyok relatívak, nem fix %, könnyen hangolható táblában (`dontesi_szabalyok()`)
@@ -174,7 +174,7 @@ A jelenlegi teszt-profilok (`_profil_referencia`) azonos Erővel (3) indulnak mi
 2. **k20T érzékenységi vizsgálat** — futtatni a teljes 1:1 mátrixot `K20T_FUGGETLEN = True`-val is, és összevetni, változik-e a fegyverek relatív sorrendje.
 3. **Mögékerülés hatásának konkrét mérése** — jelenleg csak a döntési szabályok közt él, dedikált forgatókönyv (mint a Belharcba kerülésnél) még nincs rá.
 4. **Pajzs/kétkezes harc bevonása** a Profil/Harcos modellbe, ha a védekező fegyverek (Alkarvédő, Tonfa, stb.) balanszát is vizsgálni akarjuk.
-5. ✅ **Több manőver opt-in bekötése** — 2026-09-25: a döntési AI (`fegyvergenerator_taktikai_ai.py`) most a Belharcba kerülésen/Mögékerülésen felül a Belharcból kibontakozást, Felállás földről, Földrevitel, Gáncsolás, Átdobás, Pajzzsal felöklelés, Lábkirántás szálfegyverrel és Rávetődés hátulról manővereket is ismeri (mind a `Harcos.helyzet` mezőre leképezhető hatással). A maradék ~28 manőver (Fegyvertörés, Csonkolás, Feszítés/Leszorítás, stb.) állapot-mutáló hatásokat igényelne (fegyver/végtag elvesztése, azonnali halál), amit a `Harcos` modell jelenleg nem támogat — továbbra is kimaradnak, dokumentáltan.
+5. ✅ **Több manőver opt-in bekötése** — 2026-09-25: a döntési AI (`taktikai_ai.py`) most a Belharcba kerülésen/Mögékerülésen felül a Belharcból kibontakozást, Felállás földről, Földrevitel, Gáncsolás, Átdobás, Pajzzsal felöklelés, Lábkirántás szálfegyverrel és Rávetődés hátulról manővereket is ismeri (mind a `Harcos.helyzet` mezőre leképezhető hatással). A maradék ~28 manőver (Fegyvertörés, Csonkolás, Feszítés/Leszorítás, stb.) állapot-mutáló hatásokat igényelne (fegyver/végtag elvesztése, azonnali halál), amit a `Harcos` modell jelenleg nem támogat — továbbra is kimaradnak, dokumentáltan.
 6. **Döntési szabályok súlyainak hangolása** — a `dontesi_szabalyok()` táblában lévő relatív súlyok kézzel becsültek, érzékenységi vizsgálat még nincs rájuk. 2026-09-25: a bővített manőver-/taktika-katalógus miatt a Tőr-vs-Pika self-test küszöbét `+30pp`→`+15pp`-re csökkentettük (mindkét oldal kapja a bővített AI-t, a Pikás is él a Lábkirántással) — ez jelzi, hogy a súlyok finomhangolása még nyitott, csak a durva arányok validáltak.
 7. ✅ **Több Harci helyzet bevonása a döntési AI-ba** — 2026-09-25: a `belharci_helyzet`, `hátulról`, `földön_fekve` helyzetek most a döntési AI manőver-eredményeként is beállíthatók (nem csak kézzel/teszt-forgatókönyvben). A többi, tisztán környezeti/passzív helyzet (Csúszós talaj, Vakharc, Tűz ruhán, stb.) még nincs bekötve — ezekhez helyszín-koncepció kellene (l. lejjebb, "Eltérő helyszínek" fejezet).
 8. ✅ **Több Taktika bevonása** — 2026-09-25: mind a 13 közelharci taktika (1 támadás, Érintő, Fárasztás, Kezdeményező, Kiváró, Öngyilkos roham, Plusz támadás, Roham, Támadás erőből, Támadó, Védő, Teljes Védekezés, Visszafogott, Tettetés) bekötve a `dontesi_szabalyok()`-ba, állapotfüggő heurisztikákkal (ÉP-arány, pengeviszony, roham-elérhetőség).
@@ -187,7 +187,7 @@ A jelenlegi teszt-profilok (`_profil_referencia`) azonos Erővel (3) indulnak mi
 
 ### Cél
 
-A jelenlegi (2026-09-25-i) fegyverbalansz-elemzés (`fegyvergenerator_balansz_elemzes.py`, l. `STUDY.fegyvergenerator_osszahasonlitas`) egyetlen mátrixot futtatott (66 fegyver × 5 páncélosztály × AI be/ki × tükör-harc + 1:3 túlerő). A cél egy **minél szélesebb, minél változatosabb** szimuláció-sorozat, ami messzebbre megy ennél:
+A jelenlegi (2026-09-25-i) fegyverbalansz-elemzés (`balansz_elemzes.py`, l. `STUDY.fegyvergenerator_osszahasonlitas`) egyetlen mátrixot futtatott (66 fegyver × 5 páncélosztály × AI be/ki × tükör-harc + 1:3 túlerő). A cél egy **minél szélesebb, minél változatosabb** szimuláció-sorozat, ami messzebbre megy ennél:
 
 - **Minél több és változatosabb harcszimuláció**, minél több fegyverrel, minél több körülmény-kombinációban — nem csak a jelenlegi 2 dimenzió (páncél × AI), hanem bővítve létszámaránnyal (1:1, 1:2, 1:3, 1:5, N:N), harci helyzet-kombinációkkal, és a lenti helyszín-dimenzióval.
 - **Konklúzió**: a bővített adatból megválaszolni:
@@ -198,7 +198,7 @@ A jelenlegi (2026-09-25-i) fegyverbalansz-elemzés (`fegyvergenerator_balansz_el
 
 ### Eltérő helyszínek — harci helyzeteket kiváltó környezet
 
-A jelenlegi döntési AI (`fegyvergenerator_taktikai_ai.py`) csak azokat a Harci helyzeteket tudja előidézni, amik egy harcos **aktív döntéséből** (taktika/manőver) következnek (Belharci helyzet, Hátulról, Földön fekve). A `harci_helyzetek.json`-ban van viszont sok **környezeti/passzív** helyzet, amit eddig szándékosan kihagytunk (2026-09-25, korábbi döntés ebben a session-ben): Csúszós talaj, Elvesztett egyensúly, Takarásban harcolás, Vakharc (félhomály/sötét), Tűz ruhán, stb.
+A jelenlegi döntési AI (`taktikai_ai.py`) csak azokat a Harci helyzeteket tudja előidézni, amik egy harcos **aktív döntéséből** (taktika/manőver) következnek (Belharci helyzet, Hátulról, Földön fekve). A `harci_helyzetek.json`-ban van viszont sok **környezeti/passzív** helyzet, amit eddig szándékosan kihagytunk (2026-09-25, korábbi döntés ebben a session-ben): Csúszós talaj, Elvesztett egyensúly, Takarásban harcolás, Vakharc (félhomály/sötét), Tűz ruhán, stb.
 
 Terv: egy **helyszín-katalógus**, ami minden helyszínhez megadja:
 
