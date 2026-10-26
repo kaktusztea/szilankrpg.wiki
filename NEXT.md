@@ -2,39 +2,6 @@
 
 <br />
 
-## Webapp
-
-- pajzs VÉ rongálódás modellezése
-  - data layer sync: commit: e9fd7397, 88e67d22, 6a298b81
-- Képzettségpróba ablak: `domináns_tulajdonságok` mező alapján tulajdonság-hátterének kiemelése
-- [Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml) frissítése
-
-
-### Webapp: Akadály warning
-
-✏️ menü -- Akadály
-Fontos, hogy a  szabály szerint a büntetései CSAK 1 nap után hatnak!
-Tehát kapcsoljuk ki az automatikus hatását! Legyen az Akadály menüben a "Forrás" felett egy "Úton vagy: igen/nem" on/off gomb. Ha "igen", akkor érvényesüljön a hátrány (a warning is csak ekkor jelenjen meg). Ha "nem", akkor ne.
-
-<br />
-
----
-## Fegyverek, amik megkapják fegyver-extraként
-
-- fegyver_extra: pajzsrongáló (kézi)
-  - romboló fegyverek (kivéve fa botok)
-  - kard, kétkezes
-  - Kard, Slan csatakard
-  - Mara-sequor
-
-- fegyver_extra: : pajzsrongáló (hajító)
-  - Bárd, hajító
-  - Dárda*
-  - dobóháló
-
-<br />
-
----
 ## Manőver Helyzetfüggő módosító ↔️ Fegyver Extra
 
 - pontos: átnevezni: manőver_precíz_támadás_alkalmas
@@ -42,10 +9,10 @@ Tehát kapcsoljuk ki az automatikus hatását! Legyen az Akadály menüben a "Fo
 
 Lehetséges mappelhető manővetek listája:
 - Áttörés
-  - van Manővefókusz rá már
-  - pajzsok kaphatnak ilyen (új fegyver-extra: manőver_áttörés_alkalmas) (aktív)
+  - van Manővefókusz fortély rá már
+  - TODO: közepes és nagy pajzs kaphat ilyent (új fegyver-extra: manőver_áttörés_alkalmas) (aktív) --- +2 Ellenpróbánál
 - Csonkolás
-  - új fegyver-extra: "manőver_csonkolás_alkalmas" (aktív)
+  - TODO: új fegyver-extra: "manőver_csonkolás_alkalmas" (aktív) --- +2 Ellenpróbánál
 - Lovas, léglovas megakasztása
   - új: "lóakasztó" extra (aktív)
   - Pika?
