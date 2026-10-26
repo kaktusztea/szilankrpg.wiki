@@ -4,12 +4,12 @@
 
 ## Mérgek készítése
 
+→ [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md) (auto)
+
 → Méreggenerátor oldallá alakítani a Méregkeverés oldalt
 
 → Méregkeverés Nehézség értékek\
 Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
-
-→ [Meglevő példamérgek frissítése](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md) (auto)
 
 → Új mérgek készítése példamérgek oldal alá (auto)
 
@@ -23,7 +23,7 @@ Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
 - Új: Pajzs ártalmatlanítása: leírni, hivatkozni
   - beledobálás (dárda, dobófejsze)
   - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
-- [Dávid szituációi](TODO.szituaciok.david)
+- [Dávid szituációi](TODO.szituaciok.david): mik azok, amik már meg lettek valósítva valahol és mik azok, amik talán túl specifikusak és nem is kell rájuk saját Szituáció?
 - Történelemismeret
 - Humán ismeret próbák
 - Mérgezés (példák már vannak)
