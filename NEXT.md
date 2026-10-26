@@ -4,20 +4,17 @@
 
 ## Webapp
 
-- data layer sync: commit e67d9d89
 - pajzs VÉ rongálódás modellezése
   - data layer sync: commit: e9fd7397, 88e67d22, 6a298b81
 - Képzettségpróba ablak: `domináns_tulajdonságok` mező alapján tulajdonság-hátterének kiemelése
 - [Méregkeverés képzettség yaml](https://github.com/kaktusztea/szilankrpg/blob/master/data/sources/kepzettsegek/primer/altalanos/mergek.yaml) frissítése
 
-### Webapp mobil bug
 
-kocka menü nyit: Emlékezet auto ki van jelölve mert ott volt a koppintás a mobilon
+### Webapp: Akadály warning
 
-### Webapp: akadály warning
-
-Ez CSAK 1 nap után hat!!!\
-Kapcsoljuk ki alapból a hatását! Legyen egy "úton" on/off gomb.
+✏️ menü -- Akadály
+Fontos, hogy a  szabály szerint a büntetései CSAK 1 nap után hatnak!
+Tehát kapcsoljuk ki az automatikus hatását! Legyen az Akadály menüben a "Forrás" felett egy "Úton vagy: igen/nem" on/off gomb. Ha "igen", akkor érvényesüljön a hátrány (a warning is csak ekkor jelenjen meg). Ha "nem", akkor ne.
 
 <br />
 
