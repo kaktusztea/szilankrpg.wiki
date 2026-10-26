@@ -2,32 +2,6 @@
 
 <br />
 
-## Random esemény harc közben (`k20`: `1`)
-
-- fegyver beakadhat a pajzsba
-- fegyver beakadhat a páncélba
-
-<br />
-
----
-## Lóról hajítás/lövés módosító
-
-A mozgás `2x`-be olvasztani. Beírni mellé.
-
-data layer sync
-
-<br />
-
----
-## Páncél vs fizikai Tulajdonságpróba bünti
-
-Mennyi legyen?
-- Könnyűvért: `Hátrány-1`
-- Merevvért: `Hátrány-2`
-
-<br />
-
----
 ## Mérgek készítése
 
 → Méreggenerátor oldallá alakítani a Méregkeverés oldalt
@@ -65,6 +39,23 @@ Hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve.
 - Kellően gyors harcban?
 - Mennyire molyolós?
 - Mi van ha több Státusz egyszerre súlyt valakit?
+
+<br />
+
+---
+## [Felszerelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md) képlet
+
+Szigorítsuk? Ha szigorítjuk, akkor hamarabb eljön az, hogy mondjuk vértben már korlátozottan tudsz fizikai próbákat csinálni.
+
+Ekkor viszont meg kell emelni a "nem tudsz harcolni" szintet.
+
+Példa:
+
+```
+Felszerelés keret = Erő
+
+-4 érték alatt nem tudsz harcolni
+```
 
 <br />
 
