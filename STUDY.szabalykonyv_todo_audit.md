@@ -1,8 +1,8 @@
 # Szabálykönyv TODO / ⭕ audit (nem-misztikus)
 
 - 010_12_peldakarakter_megalkotasa.md
-- 141_meregkeveres_szabalyai.md
-- 143_meregerzekeles.md
+- 141_mereggenerator.md
+- 145_meregerzekeles.md
 - 160_pelda_karakterek.md
 - fortelyok.harci/termeszetes_pancel.md
 - fortelyok.szabad/tajtipus_barlangi.md
@@ -11,8 +11,8 @@
 | Fájl                                    | Kontextus                 | Jelölés / teendő                                                                                              |
 | --------------------------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | `010_12_peldakarakter_megalkotasa.md`   | Példakarakter megalkotása | ⭕TODO⭕ (teljes tartalom hiányzik)                                                                             |
-| `141_meregkeveres_szabalyai.md`         | (2) Hatása súlyossága     | ⭕ súlyossági fokozatok (1–5) véglegesítése ⭕ 1 vagy 2 kategóriával alacsonyabb? Halál→Életveszély/Bódulat?    |
-| `143_meregerzekeles.md`                 | Méregkeverés próba        | Alap célszám `xy` ⭕TODO: egyéb módosítók⭕                                                                     |
+| `141_mereggenerator.md`                 | (2) Hatása súlyossága     | ⭕ súlyossági fokozatok (1–5) véglegesítése ⭕ 1 vagy 2 kategóriával alacsonyabb? Halál→Életveszély/Bódulat?    |
+| `145_meregerzekeles.md`                 | Méregérzékelés próba      | Alap célszám `xy` ⭕TODO: egyéb módosítók⭕                                                                     |
 | `160_pelda_karakterek.md`               | Példa karakterek          | ⭕ bevezető                                                                                                    |
 | `fortelyok.harci/termeszetes_pancel.md` | 1. fok                    | ⭕ faj-háttér példa + `SFÉ +3` megerősítés;   faj-háttér példa (`xy`) + `SFÉ +6`;⭕ faj-háttér példa + `SFÉ +9` |
 

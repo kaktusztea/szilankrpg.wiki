@@ -4,12 +4,9 @@
 
 ## Mérgek készítése
 
-→ Méreggenerátor oldallá alakítani a Méregkeverés oldalt
-
 → Méregkeverés fázis értékeket hangolni, hogy képzettségpróba limitekkel jól össze legyen lőve. Most a "Múló évszakok" 41 Komplexitású.
 
-→ Új mérgek készítése példamérgek oldal alá (auto)
-
+Új mérgek készítése példamérgek oldal alá (auto)\
 → Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`
 
 <br />
