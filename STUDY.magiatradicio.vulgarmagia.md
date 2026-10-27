@@ -45,6 +45,10 @@ Hatalom italából is sok fajta van.
 
 - Természetes anyagok mágiája
   - Méregmágia
+    - bónuszokat ad a Méregkeverés képzettségpróbára
+    - metódus: "HA" (esetleg "Feltétel", bár az már sok helyen használt szó)
+      - Feltételt tehetsz a méreg hatása elé. Pl. csak az Atavis család vérszerinti leszármazottjára hat.
+      - A feltétel Komplexitás értéke: érzésre határozzuk meg. Minél konkrétabb, földhöz ragadtabb a feltétel, annál alacsonyabb a Komplexitás. Minél "elszálltabb" annál magasabb.
   - Anyagpusztítás, stb...
 - Természeti jelenségek
   - Villámmágia
