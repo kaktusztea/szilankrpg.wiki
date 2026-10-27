@@ -2,41 +2,52 @@
 
 ## Szociális/általános (8)
 
-Állapot felmérés: másik elfszabású/ állat szándékának felmérése (full éber a városőr, vagy félig alszik)
+Állapot felmérés: másik elfszabású/ állat szándékának felmérése
+- full éber a városőr, vagy félig alszik
 
-Támad a felém rohanó kutya, vagy játszani akar, vagy van mögöttem egy macska, és afelé rohan?
+Felém rohanó kutya
+- Támad vagy játszani akar, vagy van mögöttem egy macska, és afelé rohan?
 
-Különösen finom étel készítése
-
-Fogyasztásra alkalmas étel készítése minimális alapanyagokból
+Étel
+- Különösen finom étel készítése
+- Fogyasztásra alkalmas étel készítése minimális alapanyagokból
 
 Ivóverseny, egymás asztal alá ivása
 
-Pia bírása hányás nélkül (nesércsmeg)
+Pia bírása hányás nélkül
+- nesércsmeg
 
-KÉSZ méreg, oda nem illő íz észrevevése ételben, italban
+KÉSZ méreg
+- oda nem illő íz észrevevése ételben, italban
 
-Kártya/hamiskártya (akár csak a játékos csal, akár az ellenfele, akár mindketten - a lényeg, hogy a játékosnak a dobálásból ne legyen egyértelmű, hogy csal-e a másik)
+Kártya/hamiskártya
+- akár csak a játékos csal, akár az ellenfele, akár mindketten - a lényeg, hogy a játékosnak a dobálásból ne legyen egyértelmű, hogy csal-e a másik
 
 <br />
 
 ---
 ## Tudás (3)
 
-Pénz, egyszerű tárgyak valódiságának ellenőrzése (beleharapok az aranypénzbe, szóval bőven a művészetismeret alatt)
+Pénz, egyszerű tárgyak valódiságának ellenőrzése
+- beleharapok az aranypénzbe, szóval bőven a művészetismeret alatt
 
-Rokon nyelv értelmezése (tudok toroniul, csak értek valamit ebből a kyr mondatból)
+Rokon nyelv értelmezése
+- tudok toroniul, csak értek valamit ebből a kyr mondatból
 
-Képzetlen heraldika (országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak fellismerése)
+Képzetlen heraldika
+- országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak fellismerése
 
 <br />
 
 ---
 ## Fizikai (10)
 
-Mászás kötéllel segítve (felmászik vki előre, és ledob egy kötelet) kötél/csáklya feldobása a fal mellett
+Mászás kötéllel segítve
+- felmászik vki előre, és ledob egy kötelet
+- kötél/csáklya feldobása a fal mellett
 
-Rossz mászó, úszó segítése (az ork harcos és az elf íjász segít átmászni a túlsúlyos törp varázslónak a kétméteres falon)
+Rossz mászó, úszó segítése
+- az ork harcos és az elf íjász segít átmászni a túlsúlyos törp varázslónak a kétméteres falon
 
 Mászás rozzant létrán, átkelés rozzant hídon
 
@@ -59,11 +70,14 @@ Tűz eloltása, égő házból kirohanás/átrohanás
 ---
 ## Lovaglás alesetei (3)
 
-Lovaglás ismeretlen lovon, vadlovon, nem lovaglásra idomított lovon;
+Lovaglás ismeretlen lovon, vadlovon, nem lovaglásra idomított lovon
 
-Harc nem harcra idomított lovon (az sztem nagyon nehéz, mert megijed és elmenekül)
+Harc nem harcra idomított lovon
+- az sztem nagyon nehéz, mert megijed és elmenekül
 
-Megijedt ló megnyugtatása, ha rajta ülsz/a földről, lovaglás ismeretlen állaton
+Megijedt ló megnyugtatása
+- ha rajta ülsz
+- a földről, lovaglás ismeretlen állaton
 
 <br />
 
@@ -82,7 +96,9 @@ harcoló felek felismerése
 Fedező tűz biztosítása
 - nem tudom, hogy a félautomata fegyverek előtt volt-e ilyen, de el tudom képzelni. szóval íjjal gyorsan, nem jól célozva lövöldözök, hogy a másik ne bújjon ki a fedezékből
 
-Terelés lőfegyverrel/közelharcban
+Terelés
+- lőfegyverrel
+- közelharcban
 
 Ablakon kidobás
 - felökleléssel/akár többen felkapjuk az ellenfelet, és kidobjuk az ablakon
@@ -94,17 +110,23 @@ Fegyverrántás alesete
 - elrejtett fegyver előrántása/gyors elővétele
 - már maga a fegyver elrejtése (a ruhám alá, a hátamra kötöm a tőrt) is lehet egy szituáció
 
-Vízben fojtogatás, illetve amikor 2 karakter víz alatt harcol, és próbálják megfojtani egymást
+Vízben
+- fojtogatás
+- 2 karakter víz alatt harcol, és próbálják megfojtani egymást
 
 <br />
 
 ---
 ## Észlelés/lopózás/rejtőzés (3)
 
-Lélegzet, hang visszatartása (elbújtam a szekrénybe, a másik oldalt valaki nagyon fülel)
+Lélegzet, hang visszatartása
+- elbújtam a szekrénybe, a másik oldalt valaki nagyon fülel
 
-Hirtelen elrejtőzés (futnak a városőrök a tolvaj után, befordulnak a sarkon, de mintha a föld nyelte volna el)
+Hirtelen elrejtőzés
+- futnak a városőrök a tolvaj után, befordulnak a sarkon, de mintha a föld nyelte volna el
 
-Sérülés tűrése (ninja a zabos zsákba van bújva, a szamuráj a biztonság kedvéért beleszúr karddal, vagy görögök a lóban)
+Sérülés tűrése
+- ninja a zabos zsákba van bújva, a szamuráj a biztonság kedvéért beleszúr karddal
+- görögök a lóban
 
 ---
