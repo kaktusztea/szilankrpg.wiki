@@ -58,3 +58,5 @@ Végül ez volt a kiindulópont és ezt hangoltuk tovább.
   - Fegyvermérgek
 - virtual képzettséget szolgáltat:\
 `szint = (Vajákosság + Élettan + Alkímia) / 3`
+
+példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`

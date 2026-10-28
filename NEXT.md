@@ -2,15 +2,6 @@
 
 <br />
 
-## Új mérgek készítése
-
-Példamérgek oldal alá (auto)
-
-Inspiráció - példamérgek pdf:  `https://www.kalandozok.hu/magus/magusrpg/mergek/mergekgyujtemenye(urakilnakryd)magusrpg.pdf`
-
-<br />
-
----
 ## [Új Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
 - Új: Pajzs ártalmatlanítása: leírni, hivatkozni
