@@ -28,12 +28,9 @@ Felém rohanó kutya
 - ~~Fogyasztásra alkalmas étel készítése minimális alapanyagokból~~
 
 
-Ivóverseny, egymás asztal alá ivása
-- **[B] Túl specifikus.** Edzettség (vagy Önuralom) ellenpróba, nincs mögötte képzettség-rendszer. KM-döntés.
+Ivóverseny, egymás asztal alá ivása: 🔆 Edzettség ellenpróba
 
-Pia bírása hányás nélkül
-- nesércsmeg
-- **[B] Túl specifikus.** Egyszeri Edzettség/Önuralom próba. Ugyanaz a tő, mint az ivóverseny. Nem kell elem.
+Pia bírása hányás nélkül: 🔆 Edzettség próba emelkedő Nehézséggel
 
 KÉSZ méreg
 - oda nem illő íz észrevevése ételben, italban
