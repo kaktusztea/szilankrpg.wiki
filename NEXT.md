@@ -12,6 +12,8 @@
 - Humán ismeret próbák
 - Mérgezés (példák már vannak)
 
+data layer: képzettségek kapcsolódó Szituációk -- link lista update
+
 <br /> <br />
 
 ---
@@ -20,6 +22,10 @@
 
 ## [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
 
+- webapp
+  - tartalmi konzisztencia check md vs data-layer vs code
+  - webapp működés stressz teszt -- edge case hibák felfedezése
+  - Playwright végignyomogatás
 - Kellően gyors harcban?
 - Mennyire molyolós?
 - Mi van ha több Státusz egyszerre súlyt valakit?
