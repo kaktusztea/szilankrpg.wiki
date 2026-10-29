@@ -11,58 +11,49 @@
 
 ## Szociális/általános (8)
 
-Állapot felmérés: másik elfszabású/ állat szándékának felmérése
+- ✅ [Étel](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/etelt_kesziteni.md)
+- ✅ [Piálás](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/pialas.md)
+
+
+Állapot felmérés: másik elfszabású
 - full éber a városőr, vagy félig alszik
-- **[D] Új Szituáció érdemes.** Ez a legértékesebb új elem: Emberismeret + Észlelés ellenpróba,
-  élőlény-típus szerint (elfszabású / állat / bestia). Javasolt név: "Szándék és állapot felmérése".
-  Vonjuk össze ide a "Felém rohanó kutya" és a Harc-blokk "harcoló felek felismerése" eseteit is
-  (egy Szituáció, több példával). A kézben tartott fegyver / harci felkészültség felmérése marad a
-  meglévő `harci_jartassag_felmerese.md`-ben; ez az általánosabb, nem-harci testvére.
+- keménykedni/verekedni akar az asztaltársaság
 
-Felém rohanó kutya
-- Támad vagy játszani akar, vagy van mögöttem egy macska, és afelé rohan?
-- **[D→összevonás]** A fenti "Szándék és állapot felmérése" Szituáció egyik példája. Önállóan nem kell.
+Állat szándékának felmérése
+- Felém rohanó kutya támad vagy játszani akar, vagy van mögöttem egy macska, és afelé rohan?
+- Medve a csak bóklászik, vagy a kicsinyeit védi
 
-Étel
-- ~~Különösen finom étel készítése  🔆 Kézművesség képzettség + "Kézműves: Szakács" fortély kiegészítéssel~~
-- ~~Fogyasztásra alkalmas étel készítése minimális alapanyagokból~~
-
-
-Ivóverseny, egymás asztal alá ivása: 🔆 Edzettség ellenpróba
-
-Pia bírása hányás nélkül: 🔆 Edzettség próba emelkedő Nehézséggel
-
-KÉSZ méreg
-- oda nem illő íz észrevevése ételben, italban
-- **[C] Képzettség-bővítés.** A `mérgek` képzettség leírása már tartalmazza a "mérgek felismerése"-t.
-  A passzív íz-/szag-észrevétel ide tartozik (esetleg Észlelés/Érzékenység helyettesítéssel). Max 1 módosító
-  vagy dobás_komment sor a `mergek.yaml`-ba. Nem kell Szituáció.
+Méreg felismerése
+- hivatkozni a [Méregérzékelés oldalra](https://github.com/kaktusztea/szilankrpg/blob/master/md/145_meregerzekeles.md)
 
 Kártya/hamiskártya
 - akár csak a játékos csal, akár az ellenfele, akár mindketten - a lényeg, hogy a játékosnak a dobálásból ne legyen egyértelmű, hogy csal-e a másik
-- **[C] Képzettség-bővítés.** A `szerencsejáték` képzettség leírása már említi a csalást. A "nem egyértelmű,
-  csal-e a másik" mechanikához elég egy `dobás_komment` megjegyzés: a csalás-észlelés rejtett ellenpróba, a KM
-  dob a játékos helyett. Nem kell Szituáció.
+- [Szerencsejáték képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/szerencsejatek.md) bővítése: csalás-észlelés rejtett ellenpróba, a KM dob a játékos helyett.
+- ❌ Nem kell Szituáció, elég a képzettség
 
 <br />
 
 ---
 ## Tudás (3)
 
-Pénz, egyszerű tárgyak valódiságának ellenőrzése
-- beleharapok az aranypénzbe, szóval bőven a művészetismeret alatt
-- **[C] Képzettség-bővítés.** Ez az `értékbecslés` köre (nem Művészetismeret). A nyers "valódi-e" ellenőrzés
-  alacsony nehézségű értékbecslés-próba, képzetlenül helyettesítő tulajdonságpróbával. Max 1 módosító. Nem Szituáció.
+Pénz, egyszerű tárgyak valódiságának ellenőrzése: beleharapok az aranypénzbe
+- Értékbecslés képzettség + Intelligencia
+  - "valódi-e" ellenőrzés: alacsony Nehézségű próba
+  - Ha nincs, akkor [próba képzetlenül](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#pr%C3%B3ba-k%C3%A9pzetlen%C3%BCl)
 
 Rokon nyelv értelmezése
 - tudok toroniul, csak értek valamit ebből a kyr mondatból
-- **[C] Képzettség-bővítés.** A `nyelvtanulás` köre: rokon nyelv = részleges értés. Egy `dobás_komment` sor
-  (rokon nyelvnél -X módosítóval dobható részleges megértés) elég. Nem kell Szituáció.
+- Képzettség-bővítés: Nyelvtanulás
+  - Helyzetfüggő módosító: "rokon nyelv"
+    - részleges értés
+    - módosító: `-6`
+- ❌ NEM kell Szituáció, elég a képzettség
 
-Képzetlen heraldika
-- országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak fellismerése
-- **[C] Képzettség-bővítés.** A `lexikum` köre (földrajz/társadalom). Képzetlenül = helyettesítő Emlékezet/Intelligencia
-  tulajdonságpróba alacsony nehézségen. A képzetlen-próba szabály általános, nem igényel új elemet.
+
+
+Képzetlen heraldika: országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak felismerése
+- [próba képzetlenül](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#pr%C3%B3ba-k%C3%A9pzetlen%C3%BCl)
+- ❌ NEM kell Szituáció, elég a képzettség
 
 <br />
 
