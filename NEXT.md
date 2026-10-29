@@ -27,23 +27,6 @@
 <br />
 
 ---
-## [Felszerelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md) képlet
-
-Szigorítsuk? Ha szigorítjuk, akkor hamarabb eljön az, hogy mondjuk vértben már korlátozottan tudsz fizikai próbákat csinálni.
-
-Ekkor viszont meg kell emelni a "nem tudsz harcolni" szintet.
-
-Példa:
-
-```
-Felszerelés keret = Erő
-
--4 érték alatt nem tudsz harcolni
-```
-
-<br />
-
----
 ## Fegyver értékek hangolása
 
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
@@ -89,5 +72,12 @@ Mert eléggé egyenlőtlen
 ## [Feature tesztek](feature.teszt)
 
 Elvégezni.
+
+<br />
+
+---
+## Példamérgek
+
+Létrehozni őket.
 
 ---
