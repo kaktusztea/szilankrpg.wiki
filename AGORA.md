@@ -4,7 +4,6 @@
 
 ### Primer képzettség review
 
-- [Nyomozás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/nyomozas.md) 🚧
 - Lopakodás/rejtőzés
 
 ### Szekunder képzettség review
@@ -15,6 +14,6 @@
 - Természetjárás
 - Vajákosság
 - Városi jártasság
-- Zárnyitás
+- [Zárnyitás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/zarnyitas.md) 🚧
 
 ---
