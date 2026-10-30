@@ -28,7 +28,7 @@ Társ segítése próbában: egy karakter végzi a próbát, egy másik segít n
   - "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél (opt-in).
   - Csak ott kerül be, ahol a segítség értelmes (lásd lent).
 
-### Hol van értelme (opt-in) - KAP assist-sort
+### Hol van értelme
 
 Fizikai / manuális, ahol a társ tart, húz, fedez, világít:
 - Akrobatika, Mászás, Lopakodás/rejtőzés
@@ -39,7 +39,9 @@ Műhely / labor / asszisztencia:
 - Hajózás, Lovaglás, Léglovaglás, Természetjárás
 - Értékbecslés
 
-Elhatárolás a csoportos próbától: ahol a képzettségnek van csoportos (Vezető fortélyos) formája is (pl. Mászás, Lopakodás, Orvoslás, Lovaglás), ott a két mechanika MÁS szituáció - csoportos = mindenki csinálja; assist = egy csinálja, más segíti. A leírásban el kell határolni.
+Elhatárolás a csoportos próbától: ahol a képzettségnek van csoportos (Vezető fortélyos) formája is (pl. Mászás, Lopakodás, Orvoslás, Lovaglás), ott a két mechanika MÁS szituáció. A leírásban el kell határolni.
+- csoportos = mindenki csinálja
+- assist = egy csinálja, más segíti.
 
 ### Kihagyva (a csoportos szellemi próba MAX már fedi - dupla-fedés lenne)
 
