@@ -1,19 +1,29 @@
 # Dávid - Szituációk (36)
 
-> Előzetes elemzés annotációk (Kiro, 2026-10-28). Besorolás minden elemhez:
-> - **[A] Megvalósítva** - már létezik Szituációként / manőverként / képzettségben
-> - **[B] Túl specifikus** - nem kell saját Szituáció, egyszeri ad-hoc KM-próba
-> - **[C] Képzettség-bővítés** - egy meglévő képzettség leírása / Helyzetfüggő módosítója fedi (vagy 1 sorral fedné), NEM új Szituáció
-> - **[D] Új Szituáció érdemes** - valódi többelemű, visszatérő helyzet, sorvezető kell
->
-> Összegzés: **[D] mindössze 2 db** (Szándék/állapot felmérése; Hirtelen elrejtőzés). A többi vagy kész, vagy
-> túl specifikus, vagy egy képzettség 1 módosító sorával / leírás-bővítésével megoldható. Keep it simple.
+Előzetes elemzés annotációk (Kiro, 2026-10-28). Besorolás minden elemhez:
+- **[A] Megvalósítva** - már létezik Szituációként / manőverként / képzettségben
+- **[B] Túl specifikus** - nem kell saját Szituáció, egyszeri ad-hoc KM-próba
+- **[C] Képzettség-bővítés** - egy meglévő képzettség leírása / Helyzetfüggő módosítója fedi (vagy 1 sorral fedné), NEM új Szituáció
+- **[D] Új Szituáció érdemes** - valódi többelemű, visszatérő helyzet, sorvezető kell
+
+**Csoportosítás (`###` fejlécek):** a hasonló tövű rekordok beszédes csoport-cím alá kerültek, hogy a 150-es Szituáció-oldalon egy-egy link egyértelmű legyen a kereső számára:
+- **Szándék és állapot felmérése** (új Szituáció) - személy/állat/harcoló felek szándéka. [D]
+- **Mozgó vagy ingatag felületen mozgás és egyensúly** - csónak/kocsi/létra/jég/ló. Közös Akrobatika-módosító. [B/C]
+- **Tárgy, jelkép valódiságának és eredetének felismerése** - pénz/heraldika, képzetlen próba. [C]
+- **Megfélemlítés tettel és felszereléssel** → meglévő `befolyasolas_modszerei.md`. [C]
+- **Rejtve maradás és hirtelen eltűnés** → meglévő `lopakodas_rejtozes_es_eszlelese.md`. [C/D]
 
 ## Szociális/általános (8)
 
 - ✅ [Étel](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/etelt_kesziteni.md)
 - ✅ [Piálás](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/pialas.md)
 
+
+### Csoport: Szándék és állapot felmérése
+
+> **[D] Új Szituáció érdemes.** Beszédes cím a 150-es oldalra: **Szándék és állapot felmérése**.
+> Közös mechanika: Észlelés + Emberismeret/Állatismeret - személy, állat vagy harcoló felek szándékának,
+> állapotának beazonosítása. Ide tartozik a Harc szekció "Harcoló felek felismerése" rekordja is.
 
 #### Állapot felmérés: másik elfszabású
 
@@ -41,12 +51,24 @@
 ---
 ## Tudás (3)
 
+### Csoport: Tárgy, jelkép valódiságának és eredetének felismerése
+
+**[C] Meglévő képzettség + próba képzetlenül, NEM új Szituáció.** Beszédes cím a 150-es oldalra:\
+**Tárgy, jelkép valódiságának és eredetének felismerése**. Közös tő: a megfelelő szaktudás-képzettség (Értékbecslés, Heraldika, stb.) alacsony Nehézségű próbája, képzetlenül is megkísérelhető. Rokon a meglévő `hamisitas_es_felismerese.md` Szituációval. Az alábbiak ugyanazt variálják - nem új Szituáció.
+
 #### Pénz, egyszerű tárgyak valódiságának ellenőrzése
 
 - beleharapok az aranypénzbe
 - Értékbecslés képzettség + Intelligencia
   - "valódi-e" ellenőrzés: alacsony Nehézségű próba
   - Ha nincs, akkor [próba képzetlenül](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#pr%C3%B3ba-k%C3%A9pzetlen%C3%BCl)
+
+#### Képzetlen heraldika
+
+- országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak felismerése
+- Lexikum + Emlékezet -- Heraldika fortély kiterjesztéssel
+- [próba képzetlenül](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#pr%C3%B3ba-k%C3%A9pzetlen%C3%BCl)
+- ❌ NEM kell Szituáció, elég a képzettség
 
 #### Rokon nyelv értelmezése
 
@@ -57,25 +79,19 @@
     - módosító: `-6`
 - ❌ NEM kell Szituáció, elég a képzettség
 
-
-
-#### Képzetlen heraldika
-
-- országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak felismerése
-- [próba képzetlenül](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#pr%C3%B3ba-k%C3%A9pzetlen%C3%BCl)
-- ❌ NEM kell Szituáció, elég a képzettség
-
 <br />
 
 ---
 ## Fizikai (10)
 
-#### Mászás kötéllel segítve
+#### Mászás kötéllel segítve ❌
 
-- felmászik vki előre, és ledob egy kötelet
-- kötél/csáklya feldobása a fal mellett
-- **[A] Megvalósítva.** A `mászás` képzettség Helyzetfüggő módosítói már tartalmazzák: "Lengő kötél +3",
-  "Stabil kötél +6", "Mászókampók +3". Kész, nem kell semmi.
+felmászik vki előre, és ledob egy kötelet\
+❌ NEM kell Szituáció, elég a képzettség
+
+#### Kötél/csáklya feldobása a fal mellett
+
+- ⭕ ???
 
 #### Rossz mászó, úszó segítése
 
@@ -90,33 +106,40 @@
 - **[B/C] Túl specifikus.** Mászás vagy Akrobatika egy "rozzant/instabil felület -X" módosítóval. Rokon a
   "Vékony jégen járás"-sal. Nem kell saját Szituáció.
 
-#### Vékony jégen/üvegen járás, mászás
-
-- **[B/C] Túl specifikus.** Akrobatika/egyensúly egy "instabil/törékeny felület" módosítóval (rokon a Kötéltánccal).
-  Nem kell saját Szituáció.
-
 #### Lóról, kocsiról lerántás
 
 - **[A] Megvalósítva.** Harci oldalról: `lóhátról_lerántás` manőver (gyalogos lovas ellen). Esés-oldalról:
   `hatasrol_leeses.md` Szituáció (Akrobatika/Lovaglás). Kész.
 
-#### Kocsiból kiesés, kiugrás
-
-- **[B] Túl specifikus.** Akrobatika egy módosítóval. Nem kell külön Szituáció (lásd alább a mozgó jármű-csokrot).
-
-#### Mozgó ló/kocsi között átugrás
-
-- **[B] Túl specifikus.** Akrobatika egy módosítóval. A "kocsiból kiesés / csónakba beugrás / jármű közt átugrás"
-  mind ugyanaz a tő: mozgó/instabil felületen Akrobatika. Egy általános módosító-kategória fedi, nem 3-4 Szituáció.
-
 #### A szakadékba zuhanó társam után vetődöm, hogy elkapjam
 
 - **[B] Túl specifikus.** Drámai, de egyszeri Akrobatika/Gyorsaság + Erő próba. KM-döntés. Nem kell elem.
 
+### Csoport: Mozgó vagy ingatag felületen mozgás és egyensúly
+
+> **[B/C] Közös módosító-kategória, NEM új Szituáció.** Beszédes cím a 150-es oldalra:
+> **Mozgó vagy ingatag felületen mozgás és egyensúly**. Közös tő: Akrobatika/egyensúly próba egy
+> "instabil/törékeny/mozgó felület" módosítóval (rokon a Kötéltánccal). Az alábbi rekordok mind ezt a
+> tövet variálják - egy módosító-kategória fedi mindet, nem 4-5 külön Szituáció.
+
+#### Vékony jégen/üvegen járás, mászás
+
+- **[B/C] Túl specifikus.** Akrobatika/egyensúly egy "instabil/törékeny felület" módosítóval (rokon a Kötéltánccal).
+  Nem kell saját Szituáció.
+
+#### Kocsiból kiesés, kiugrás
+
+- **[B] Túl specifikus.** Akrobatika egy módosítóval. Nem kell külön Szituáció.
+
+#### Mozgó ló/kocsi között átugrás
+
+- **[B] Túl specifikus.** Akrobatika egy módosítóval. A "kocsiból kiesés / csónakba beugrás / jármű közt átugrás"
+  mind ugyanaz a tő: mozgó/instabil felületen Akrobatika.
+
 #### Imbolygó csónakba beugrás, nem kiesés, akár harc benne
 
 - **[B] Túl specifikus.** Akrobatika (be/nem kiesés) + a benti harc a meglévő harci helyzet-módosítókkal
-  (instabil talaj). Nem kell saját Szituáció - lásd a mozgó jármű-csokrot.
+  (instabil talaj). Nem kell saját Szituáció.
 
 #### Tűz eloltása, égő házból kirohanás/átrohanás
 
@@ -151,6 +174,12 @@
 ---
 ## Harc (9)
 
+### Csoport: Megfélemlítés tettel és felszereléssel → meglévő Szituáció
+
+> **[C] Meglévő Szituáció alá sorolható.** A `befolyasolas_modszerei.md` (150-es oldalon: "Befolyásolás
+> módszerei: Megfélemlítés, Csábítás, Átverés, hazudozás") már tárgyalja a Megfélemlítést. Az alábbiak
+> színező szituációs bónuszok ugyanahhoz - nem új Szituáció, legfeljebb 1-1 módosító-sor ott.
+
 #### Megfélemlítés fegyverbemutatóval
 
 - fél kézzel pörgetem a háromkezes pallosom
@@ -166,8 +195,8 @@
 #### Harcoló felek felismerése
 
 - benyitok a kocsmába, megy a bunyó. mit látok? random emberek verekszenek/van két harcoló csapat/a piros sapkás matrózok verekszenek a helyi tímárcéh tagjaival, és látom azt is, hogy kik a vezetőik
-- **[D→összevonás]** A "Szándék és állapot felmérése" új Szituáció egyik példája (Észlelés + Emberismeret:
-  felek, csapatok, vezérek beazonosítása). Nem külön elem.
+- **[D→összevonás]** A Szociális szekció "Csoport: Szándék és állapot felmérése" új Szituáció egyik példája
+  (Észlelés + Emberismeret: felek, csapatok, vezérek beazonosítása). Oda tartozik, nem külön elem.
 
 #### Fedező tűz biztosítása
 
@@ -215,6 +244,13 @@
 
 ---
 ## Észlelés/lopózás/rejtőzés (3)
+
+### Csoport: Rejtve maradás és hirtelen eltűnés → meglévő Szituáció
+
+> **[C/D] Meglévő Szituáció alá sorolható.** Beszédes cím a 150-es oldalra: **Rejtve maradás és hirtelen
+> eltűnés**. Mindkét rekord a meglévő `lopakodas_rejtozes_es_eszlelese.md` (150-es oldalon: "Lopakodás/rejtőzés
+> és észlelése") köre: Lopakodás/rejtőzés + Észlelés ellenpróba. Nem kell új fájl, a meglévő Szituáció
+> bővítése (módosító + 1 alfejezet) fedi.
 
 #### Lélegzet, hang visszatartása
 
