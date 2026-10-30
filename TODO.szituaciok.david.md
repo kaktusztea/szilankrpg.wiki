@@ -87,7 +87,7 @@ Előzetes elemzés annotációk (Kiro, 2026-10-28). Besorolás minden elemhez:
 #### Mászás kötéllel segítve ❌
 
 felmászik vki előre, és ledob egy kötelet\
-❌ NEM kell Szituáció, elég a képzettség
+❌ NEM kell Szituáció; Mászás képzettség módosítóval
 
 #### Kötél/csáklya feldobása a fal mellett
 
