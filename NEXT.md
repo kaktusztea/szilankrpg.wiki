@@ -25,8 +25,8 @@ Társ segítése próbában: egy karakter végzi a próbát, egy másik segít n
 
 - Tulajdonságpróba: `+1` a dobásra
 - Képzettségpróba: `+3` a dobásra
-  - "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél (opt-in).
-  - Csak ott kerül be, ahol a segítség értelmes (lásd lent).
+  - "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél
+  - Csak ott kerül be, ahol a segítség értelmes
 
 ### Hol van értelme
 
@@ -39,6 +39,10 @@ Műhely / labor / asszisztencia:
 - Hajózás, Lovaglás, Léglovaglás, Természetjárás
 - Értékbecslés
 
+Fellépés
+- Előadóművészet, Álcázás/álruha
+
+
 Elhatárolás a csoportos próbától: ahol a képzettségnek van csoportos (Vezető fortélyos) formája is (pl. Mászás, Lopakodás, Orvoslás, Lovaglás), ott a két mechanika MÁS szituáció. A leírásban el kell határolni.
 - csoportos = mindenki csinálja
 - assist = egy csinálja, más segíti.
@@ -50,14 +54,8 @@ Elhatárolás a csoportos próbától: ahol a képzettségnek van csoportos (Vez
 ### Kihagyva (kompetitív / ellenpróbás - segítő nonszensz)
 
 - Befolyásolás, Szerencsejáték
-
-### Nyitott
-
-- Vegyes/passzív képzettségek külön nem lettek besorolva
--  Etikett, Nyelvtanulás, Művészetismeret, Képzőművészet, Előadóművészet, Álcázás/álruha, Városi jártasság) - alapból nem kapnak assist-sort, de egyedi döntés jöhet.
-- Segítő feltétele (legyen-e min. 1 szint a képzettségben?) - eldöntendő.
-- Halmozódás (több segítő) - alapból nem halmozódik, eldöntendő.
-- Harcban a segítő akció-költsége - eldöntendő.
+- Etikett, Nyelvtanulás, Városi jártasság)
+- Művészetismeret, Képzőművészet
 
 <br /> <br />
 
