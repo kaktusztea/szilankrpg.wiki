@@ -4,10 +4,10 @@
 
 ## [Új Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
 
+- [Dávid szituációi](TODO.szituaciok.david)
 - Új: Pajzs ártalmatlanítása: leírni, hivatkozni
   - beledobálás (dárda, dobófejsze)
   - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
-- [Dávid szituációi](TODO.szituaciok.david): mik azok, amik már meg lettek valósítva valahol és mik azok, amik talán túl specifikusak és nem is kell rájuk saját Szituáció?
 - Történelemismeret
 - Humán ismeret próbák
 - Mérgezés (példák már vannak)
@@ -28,30 +28,44 @@ Társ segítése próbában: egy karakter végzi a próbát, egy másik segít n
   - "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél
   - Csak ott kerül be, ahol a segítség értelmes
 
-### Hol van értelme
+### ✅ Hol van értelme
 
 Fizikai / manuális, ahol a társ tart, húz, fedez, világít:
-- Akrobatika, Mászás, Lopakodás/rejtőzés
-- Csapdaállítás, Zárnyitás
+- Akrobatika
+- Mászás
+- Lopakodás/rejtőzés
+- Csapdaállítás
+- Zárnyitás
 
 Műhely / labor / asszisztencia:
-- Kézművesség, Alkímia, Vajákosság, Orvoslás
-- Hajózás, Lovaglás, Léglovaglás, Természetjárás
+- Kézművesség
+- Alkímia
+- Vajákosság
+- Orvoslás
+- Hajózás
+- Lovaglás
+- Léglovaglás
+- Természetjárás
 - Értékbecslés
 
 Fellépés
-- Előadóművészet, Álcázás/álruha
+- Előadóművészet
+- Álcázás/álruha
 
 
-Elhatárolás a csoportos próbától: ahol a képzettségnek van csoportos (Vezető fortélyos) formája is (pl. Mászás, Lopakodás, Orvoslás, Lovaglás), ott a két mechanika MÁS szituáció. A leírásban el kell határolni.
+### 📖 Elhatárolás a csoportos próbától
+
+- ahol a képzettségnek van csoportos (Vezető fortélyos) formája is (pl. Mászás, Lopakodás, Orvoslás, Lovaglás), ott a két mechanika MÁS szituáció. A leírásban el kell határolni.
 - csoportos = mindenki csinálja
-- assist = egy csinálja, más segíti.
+- assist = egy csinálja, más segíti
 
-### Kihagyva (a csoportos szellemi próba MAX már fedi - dupla-fedés lenne)
+### ❌ Kihagyva (csoportos szellemi próba MAX már fedi)
 
-- Tudás-összedugós: Lexikum, Kvantikum, Észlelés, Nyomozás, Emberismeret, Lopás
+- Lexikum, Kvantikum
+- Észlelés, Nyomozás
+- Emberismeret, Lopás
 
-### Kihagyva (kompetitív / ellenpróbás - segítő nonszensz)
+### ❌ Kihagyva (kompetitív / ellenpróbás)
 
 - Befolyásolás, Szerencsejáték
 - Etikett, Nyelvtanulás, Városi jártasság)
