@@ -19,14 +19,23 @@ data layer: képzettségek kapcsolódó Szituációk -- link lista update
 ---
 ## Assist
 
-Társ segítése próbában: egy karakter végzi a próbát, egy másik segít neki (a segítő nem a próba alanya). NEM azonos a csoportos próbával (ott mindenki ugyanazt csinálja).
+
+Társ segítése próbában: egy karakter végzi a próbát, egy másik segít neki (a segítő nem a próba alanya).\
+NEM azonos a csoportos próbával (ott mindenki ugyanazt csinálja).
 
 ### Mechanika: statikus bónusz
 
 - Tulajdonságpróba: `+1` a dobásra
 - Képzettségpróba: `+3` a dobásra
   - "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél
-  - Csak ott kerül be, ahol a segítség értelmes
+  - Csak annál a képzettségnél kerül be, ahol a személyes segítségnek van értelme
+
+### Feltétel
+
+- Segítőnek: meg kell dobnia ugyanazt a próbát `+3` bónusszal (könnyebb).
+- Ha sikerül a próba, akkor él a bónuszt a társad dobására.
+- az egyes kepzettségeket megjelölni h lehet eájuk assist-ot adni
+- ha többen segítenek, akkor ez halmozódhat. Max `+2/+6`
 
 ### ✅ Hol van értelme
 
