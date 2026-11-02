@@ -45,15 +45,17 @@ Fizikai / manuális, ahol a társ tart, húz, fedez, világít:
 - Lopakodás/rejtőzés
 - Csapdaállítás
 - Zárnyitás
+- Hajózás
+- Lovaglás
+- Léglovaglás
+
+‼️Lehet, hogy elég csak a fizikai próbáknál. A többi lehet Csoportos próba‼️
 
 Műhely / labor / asszisztencia:
 - Kézművesség
 - Alkímia
 - Vajákosság
 - Orvoslás
-- Hajózás
-- Lovaglás
-- Léglovaglás
 - Természetjárás
 - Értékbecslés
 
