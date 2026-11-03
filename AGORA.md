@@ -38,6 +38,8 @@ Tehát egy átlagember (Erő: 0) már egy Hajlékonyvértben is büntit kap.
 Társ segítése próbában: egy karakter végzi a próbát, egy másik segít neki (a segítő nem a próba alanya).\
 NEM azonos a csoportos próbával (ott mindenki ugyanazt csinálja).
 
+🟢 Bálint: csak egyes fizikai próbákra vonatkozzon, a szellemieknél csoportos próba, vagy a másik fél is ugyanarra dob, külön.
+
 ### Mechanika: statikus bónusz
 
 - Tulajdonságpróba: `+1` a dobásra
