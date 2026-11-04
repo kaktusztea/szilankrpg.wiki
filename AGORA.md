@@ -51,5 +51,34 @@ NEM azonos a csoportos próbával (ott mindenki ugyanazt csinálja).
 
 - Segítőnek: meg kell dobnia ugyanazt a próbát `+3` bónusszal (könnyebb).
 - Ha sikerül a próba, akkor él a bónuszt a társad dobására.
-- az egyes kepzettségeket megjelölni h lehet eájuk assist-ot adni
+- az egyes kepzettségeket megjelölni h lehet-e rájuk assist-ot adni
 - ha többen segítenek, akkor ez halmozódhat. Max `+2/+6`
+
+### ✅ Hol van értelme
+
+Fizikai / manuális, ahol a társ tart, húz, fedez, világít:
+- Akrobatika
+- Mászás
+- Lopakodás/rejtőzés
+- Csapdaállítás
+- Zárnyitás
+- Hajózás
+- Lovaglás
+- Léglovaglás
+
+
+### ❓ Műhely / labor
+
+‼️Lehet, hogy elég csak a fizikai próbáknál. Ezek vagy csoportos próbák, vagy külön egyéni próbák
+
+- Kézművesség
+- Alkímia
+- Vajákosság
+- Orvoslás
+- Természetjárás
+- Értékbecslés
+
+Fellépés
+- Befolyásolás
+- Előadóművészet
+- Álcázás/álruha
