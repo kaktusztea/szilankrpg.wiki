@@ -19,29 +19,12 @@ data layer: képzettségek kapcsolódó Szituációk -- link lista update
 ---
 ## Assist
 
-Társ segítése próbában: egy karakter végzi a próbát, egy másik segít neki (a segítő nem a próba alanya).\
-NEM azonos a csoportos próbával (ott mindenki ugyanazt csinálja).
-
 ### Mechanika: statikus bónusz
 
-- Tulajdonságpróba: `+1` a dobásra
-- Képzettségpróba: `+3` a dobásra
-  - "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél
-  - Csak annál a képzettségnél kerül be, ahol a személyes segítségnek van értelme
-
-
-🟢 Agóra:
-- fontos, hogy ki segít
-- 1.fok: +2 dobásbónusz  -- 1-el könnyebb próba
-- 2.fok: +4 dobásbónusz -- 1:1 Nehézség
-- helyzetfüggő, hogy hányan segíthetnek, ezt nem szabályozzuk
-
-### Feltétel
-
-- Segítőnek: meg kell dobnia ugyanazt a próbát `+3` bónusszal (könnyebb).
-- Ha sikerül a próba, akkor él a bónuszt a társad dobására.
-- az egyes kepzettségeket megjelölni h lehet eájuk assist-ot adni
-- ha többen segítenek, akkor ez halmozódhat. Max `+2/+6`
+- Képzettségpróba: `+3/+6` a dobásra
+- "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél
+- Csak annál a képzettségnél kerül be, ahol a személyes segítségnek van értelme
+- Elhatárolás a [csoportos képzettségpróbától](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_02_csoportos_kepzettsegproba.md)
 
 ### ✅ Hol van értelme
 
@@ -54,12 +37,6 @@ Fizikai / manuális, ahol a társ tart, húz, fedez, világít:
 - Hajózás
 - Lovaglás
 - Léglovaglás
-
-### 📖 Elhatárolás a csoportos próbától
-
-- ahol a képzettségnek van csoportos (Vezető fortélyos) formája is (pl. Mászás, Lopakodás, Orvoslás, Lovaglás), ott a két mechanika MÁS szituáció. A leírásban el kell határolni.
-- csoportos = mindenki csinálja
-- assist = egy csinálja, más segíti
 
 <br /> <br />
 
