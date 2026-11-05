@@ -1,7 +1,3 @@
-# ⚜️ Fő backlog
-
-<br />
-
 ## Új Szituációk
 
 - [Dávid szituációinak feldolgozása](TODO.szituaciok.david)
