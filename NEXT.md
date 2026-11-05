@@ -19,7 +19,6 @@ data layer: képzettségek kapcsolódó Szituációk -- link lista update
 ---
 ## Assist
 
-
 Társ segítése próbában: egy karakter végzi a próbát, egy másik segít neki (a segítő nem a próba alanya).\
 NEM azonos a csoportos próbával (ott mindenki ugyanazt csinálja).
 
@@ -29,6 +28,13 @@ NEM azonos a csoportos próbával (ott mindenki ugyanazt csinálja).
 - Képzettségpróba: `+3` a dobásra
   - "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél
   - Csak annál a képzettségnél kerül be, ahol a személyes segítségnek van értelme
+
+
+🟢 Agóra:
+- fontos, hogy ki segít
+- 1.fok: +2 dobásbónusz  -- 1-el könnyebb próba
+- 2.fok: +4 dobásbónusz -- 1:1 Nehézség
+- helyzetfüggő, hogy hányan segíthetnek, ezt nem szabályozzuk
 
 ### Feltétel
 
@@ -49,38 +55,11 @@ Fizikai / manuális, ahol a társ tart, húz, fedez, világít:
 - Lovaglás
 - Léglovaglás
 
-‼️Lehet, hogy elég csak a fizikai próbáknál. A többi lehet Csoportos próba‼️
-
-Műhely / labor / asszisztencia:
-- Kézművesség
-- Alkímia
-- Vajákosság
-- Orvoslás
-- Természetjárás
-- Értékbecslés
-
-Fellépés
-- Előadóművészet
-- Álcázás/álruha
-
-
 ### 📖 Elhatárolás a csoportos próbától
 
 - ahol a képzettségnek van csoportos (Vezető fortélyos) formája is (pl. Mászás, Lopakodás, Orvoslás, Lovaglás), ott a két mechanika MÁS szituáció. A leírásban el kell határolni.
 - csoportos = mindenki csinálja
 - assist = egy csinálja, más segíti
-
-### ❌ Kihagyva (csoportos szellemi próba MAX már fedi)
-
-- Lexikum, Kvantikum
-- Észlelés, Nyomozás
-- Emberismeret, Lopás
-
-### ❌ Kihagyva (kompetitív / ellenpróbás)
-
-- Befolyásolás, Szerencsejáték
-- Etikett, Nyelvtanulás, Városi jártasság)
-- Művészetismeret, Képzőművészet
 
 <br /> <br />
 
