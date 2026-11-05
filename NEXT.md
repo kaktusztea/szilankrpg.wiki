@@ -2,25 +2,22 @@
 
 <br />
 
-## [Új Szituációk](https://github.com/kaktusztea/szilankrpg/blob/master/md/150_szituaciok.md)
+## Új Szituációk
 
-- [Dávid szituációi](TODO.szituaciok.david)
-- Új: Pajzs ártalmatlanítása: leírni, hivatkozni
-  - beledobálás (dárda, dobófejsze)
-  - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
-- Történelemismeret
-- Humán ismeret próbák
-- Mérgezés (példák már vannak)
-
-data layer: képzettségek kapcsolódó Szituációk -- link lista update
+- [Dávid szituációinak feldolgozása](TODO.szituaciok.david)
+- Új Szituációk létrehozása
+  - Pajzs ártalmatlanítása: leírni, hivatkozni
+    - beledobálás (dárda, dobófejsze)
+    - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
+  - Történelemismeret
+  - Humán ismeret próbák
+  - Mérgezés: méregkeverés, méregállenállás -- ezekre linkek csak
+- data layer: képzettségek kapcsolódó Szituációk -- link lista update
 
 <br />
 
 ---
----
-# ⚜️ Hangolások
-
-## [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
+## Hangolás: [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
 
 - webapp
   - tartalmi konzisztencia check md vs data-layer vs code
@@ -33,7 +30,7 @@ data layer: képzettségek kapcsolódó Szituációk -- link lista update
 <br />
 
 ---
-## Fegyver értékek hangolása
+## Hangolás: Fegyver értékek
 
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
 
