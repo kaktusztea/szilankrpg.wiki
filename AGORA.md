@@ -2,7 +2,7 @@
 
 🟡Márk 🟣Freevo 🟢Bálint
 
-### Szekunder képzettség review
+## Képzettség review
 
 - [Természetjárás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/termeszetjaras.md) 🚧 • [Szituáció: Nyomok észrevétele, Nyomkövetés - természetben](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/nyomok_nyomkovetes_termeszet.md)
 - [Vajákosság](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/vajakossag.md)
