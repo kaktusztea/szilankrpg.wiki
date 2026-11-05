@@ -17,30 +17,6 @@ data layer: képzettségek kapcsolódó Szituációk -- link lista update
 <br />
 
 ---
-## Assist
-
-### Mechanika: statikus bónusz
-
-- Képzettségpróba: `+3/+6` a dobásra
-- "Helyzetfüggő módosító" sorként, de NEM minden képzettségnél
-- Csak annál a képzettségnél kerül be, ahol a személyes segítségnek van értelme
-- Elhatárolás a [csoportos képzettségpróbától](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_02_csoportos_kepzettsegproba.md)
-
-### ✅ Hol van értelme
-
-Fizikai / manuális, ahol a társ tart, húz, fedez, világít:
-- Akrobatika
-- Mászás
-- Lopakodás/rejtőzés
-- Csapdaállítás
-- Zárnyitás
-- Hajózás
-- Lovaglás
-- Léglovaglás
-
-<br /> <br />
-
----
 ---
 # ⚜️ Hangolások
 
