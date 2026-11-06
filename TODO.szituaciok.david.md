@@ -13,10 +13,15 @@ Előzetes elemzés annotációk (Kiro, 2026-10-28). Besorolás minden elemhez:
 - **Megfélemlítés tettel és felszereléssel** → meglévő `befolyasolas_modszerei.md`. [C]
 - **Rejtve maradás és hirtelen eltűnés** → meglévő `lopakodas_rejtozes_es_eszlelese.md`. [C/D]
 
-## Szociális/általános (8)
+---
+## Kész Szituációk
 
 - ✅ [Étel](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/etelt_kesziteni.md)
 - ✅ [Piálás](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/pialas.md)
+
+
+
+
 
 
 ### Csoport: Szándék és állapot felmérése
@@ -115,6 +120,9 @@ felmászik vki előre, és ledob egy kötelet\
 
 - **[B] Túl specifikus.** Drámai, de egyszeri Akrobatika/Gyorsaság + Erő próba. KM-döntés. Nem kell elem.
 
+
+
+---
 ### Csoport: Mozgó vagy ingatag felületen mozgás és egyensúly
 
 > **[B/C] Közös módosító-kategória, NEM új Szituáció.** Beszédes cím a 150-es oldalra:
@@ -241,6 +249,9 @@ felmászik vki előre, és ledob egy kötelet\
   belharcos manőverek köre (`feszítés_leszorítás` → fulladás a víz alatti szabállyal). Kész.
 
 <br />
+
+
+
 
 ---
 ## Észlelés/lopózás/rejtőzés (3)
