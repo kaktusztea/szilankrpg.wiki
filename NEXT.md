@@ -28,6 +28,8 @@
 ---
 ## Hangolás: Fegyver értékek
 
+DEVSTATE elem: "Fegyverek: hangolás és utómunka"
+
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
 
 - Manőver Áttörés alkalmas
