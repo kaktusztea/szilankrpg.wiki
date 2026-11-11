@@ -13,7 +13,6 @@ Kapcsolódik: [Fortélyok táp kategóriái](ADR.fortelyok.tap.kategoriai)
 - ❌ MODELL-C: `1` fokú SzF `+2`-t ad alapból, mint a fortélyok - nem pedig `0` bónuszt.
 - ❌ MODELL-D: Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
 
-
 <br />
 
 ## MODELL-A
@@ -89,7 +88,7 @@ Alternatív elnevezések a három KP típusra:
 - 1 fokúak. Ne legyenek több fokúak (!), mert akkor megint kreáltunk értékesebb és kevésbé értékes fortélyokat egy kategórián belül és a játékos tuti arra költi majd a pontjait.
 - `6 KP / fok` mint bármelyik normál fortély
 - ❗Hátrányai❗:
-  - egy teljes alrendszer oszthatóvá válik 6-tal, és ezzel 1 Szabad ponttá válik 
+  - egy teljes alrendszer oszthatóvá válik 6-tal, és ezzel 1 Szabad ponttá válik
   - vagy a szintenként kapott mértékének kell nem szigorúan 6-nak lennie, vagy kell valami, amit nem pontosan 6-os egységekben vásárolhat meg ezekből a KP-kból (Bronz képzettségek, vagy esetleg Antiss HM-et?)
 
 
