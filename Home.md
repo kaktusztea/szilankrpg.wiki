@@ -143,6 +143,7 @@
 
 - [Alakzatharc](ADR.alakzatharc)
 - [Belharc](ADR.belharc)
+- [Bónusz maximalizálás](ADR.bonusz.maximalizalas)
 - [Csoportos képzettségpróba](ADR.csoportos.kepzettsegproba)
 - [Felszerelés, inventory](ADR.felszereles)
 - [Forgószél támadás](ADR.forgoszel.tamadas)
