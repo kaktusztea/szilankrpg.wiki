@@ -1,11 +1,13 @@
 ## Tervezésnapló: Képzettségpróbák bónuszlimitje
 **2026-11-11** · 🚧 DRAFT — Agóra elé kerül
 
-A képzettségpróbákra sok forrásból érkezhet pozitív módosító: fortély-kiterjesztés, helyzetfüggő módosító, felszerelés, társ segítése, mágia, karma, háttér, mesterbónusz. Ezek jelenleg korlátlanul összeadódhatnak. Egy optimalizált karakter így a `k10` dobást gyakorlatilag kikapcsolva automatikusan sikerrel dobhat olyan feladatot, ami a karakter tényleges tudásához képest Emberfeletti kellene legyen.
+A képzettségpróbákra sok forrásból érkezhet pozitív módosító: fortély-kiterjesztés, helyzetfüggő módosító, felszerelés, társ segítése, mágia, karma, háttér, mesterbónusz. Ezeket úgy kell összehangolni, hogy maximálva legyen az összeadódó statikus bóniszok értéke, hogy ne lehessen ilyen módon elinflálni a k10 dobás értékét.
 
 Kérdés: legyen-e globális plafon a képzettségpróbák pozitív módosítóinak összegére? Ha igen, mennyi legyen, és mi számítson bele?
 
 A cél a D&D 5e *bounded accuracy* szelleméhez hasonló: a kocka maradjon releváns, a specializáció érje meg, de a bónuszhalmozás ne tegye triviálissá a magas nehézségeket.
+
+TODO: még át kell nézni a mágiarendszert, át kell nézni a képzettségdobásokról szóló doksit, és az alapján kell az alábbi AI által generált megoldási modelleket pontosítani.
 
 ---
 ## Megoldási modellek
