@@ -115,6 +115,7 @@
 ### Standard nyitott ADR
 
 - [Játékstílus](ADR.jatekstilus)
+- [Képzettségpróbák bónuszlimitje](ADR.bonusz.maximalizalas) 🚧
 
 ### Misztikus nyitott ADR
 
