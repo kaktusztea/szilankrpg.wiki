@@ -9,20 +9,15 @@ Kapcsolódik: [Fortélyok táp kategóriái](ADR.fortelyok.tap.kategoriai)
   - Ezt választottuk, mert belesimul a meglevő Fortély-rendszerbe
   - Jó, mert a Szabad Fortélyok kompatibilisek a a többi fortéllyal. Egyszerre jár az ingyen keret, DE lehet vásárolni is.
   - Jó, mert jól kontrollálható, hogy mi az ami csak csökkentést okoz a képzettségpróbában (Normál kiterjesztés) és mi az, ami letilt (Erős kiterjesztés).
-- ❌ MODELL-B: Arany KP, Ezüst KP, Bronz KP
-- ❌ MODELL-C: `1` fokú SzF `+2`-t ad alapból, mint a fortélyok - nem pedig `0` bónuszt.
-- ❌ MODELL-D: Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
+- ❌ MODELL-B: Előny-Hátrány modell a kiterjesztés dokától függően
+- ❌ MODELL-C: Arany KP, Ezüst KP, Bronz KP
+- ❌ MODELL-D: `1` fokú SzF `+2`-t ad alapból, mint a fortélyok - nem pedig `0` bónuszt.
+- ❌ MODELL-E: Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
 
 <br />
 
 ## MODELL-A
 
-- Alap KP
-  - `(50 + Intelligencia) / TSz`
-  - mindenre költhetsz belőle
-- Szekunder KP
-  - `(20 + Emlékezet) / TSz`
-  - Csak Szekunder ismeretekre költhetsz belőle
 - Szabad Fortélyok
   - Ingyen jár `1 fok / TSz`
   - Lehet ingyen is kapni a KM-től kaland során/után
@@ -52,6 +47,28 @@ Kapcsolódik: [Fortélyok táp kategóriái](ADR.fortelyok.tap.kategoriai)
 
 ---
 ## MODELL-B
+
+### Képzettségek és fortélyok kapcsolata
+
+- Normál kiterjesztés
+  - `0.fok`: `Hátrány-1` dobásra
+  - `1.fok`: `-`
+  - `2.fok`: `Előny+1` dobásra
+
+- Erős kiterjesztés
+  - `0.fok`: letiltja a képzettség használatát a szituációnál szükséges fortély hiányakor
+  - `1.fok`: unlock és `-`
+  - `2.fok`: `Előny+1` dobásra
+
+- Bónusz
+  - `1.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+2`
+  - `2.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+4`
+  - `3.fok`: valamilyen bónuszt ad. Ha számszerűsíteni kell, akkor standard `+6`
+  - ...
+
+
+---
+## MODELL-C
 
 ### Karakteralkotó Pontok
 
@@ -124,7 +141,7 @@ A "Követelmény" és "Kiterjesztés" vegyes használata helyett ezzel az egysé
 
 <br />
 
-### 🔵 Lexikum - MODELL-B szerint
+### 🔵 Lexikum - MODELL-C szerint
 
 #### Erős kapcsolat
 - Írástudó
@@ -143,7 +160,7 @@ A "Követelmény" és "Kiterjesztés" vegyes használata helyett ezzel az egysé
 <br />
 
 ---
-## MODELL-C
+## MODELL-D
 
 Mint a MODELL-A, de:
 
@@ -155,7 +172,7 @@ Mint a MODELL-A, de:
 
 <br />
 
-### 🔵 Lexikum - MODELL-C szerint
+### 🔵 Lexikum - MODELL-D szerint
 
 Általános ismeret amely a tárgyi tudásra támaszkodó tudományok alapját adja. Könyvtárazás, tárgyi ismeretek gyűjtése, rengeteg olvasás, magolás.
 
@@ -186,7 +203,7 @@ Igazi potenciálját a kiterjesztését megvalósító **Tudományos Fortélyokk
 <br />
 
 ---
-## MODELL-D
+## MODELL-E
 
 Legyen néhány drágább SzH, ami nem 1 pontba kerül, hanem többe.
 
