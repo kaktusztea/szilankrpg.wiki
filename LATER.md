@@ -66,6 +66,14 @@ Kidobott pszí diszciplínák listája. ÉS indoklás, hogy miért.
 <br />
 
 ---
+## Angol fordítás
+
+- szabályrendszer
+- webapp
+
+<br />
+
+---
 ## Szilánk logó
 
 Kör, amiből 9 apró szilánk válik ki a kör kerületén

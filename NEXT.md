@@ -13,6 +13,13 @@
 <br />
 
 ---
+## Review: Freevo ADR
+
+[ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
+
+<br />
+
+---
 ## Hangolás: [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
 
 - webapp
