@@ -13,9 +13,21 @@
 <br />
 
 ---
+## Fortély kiterjesztés: statikus bónusz mégis inkább???
+
+- `revert 17d7a1fe`
+- webapp alatt is
+- Még 1x átgondolni
+- Hány 2 fokú fortély terjeszt ki most? `7 db`.
+
+<br />
+
+---
 ## Review: Freevo ADR
 
 [ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
+
+ Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
 
 <br />
 
