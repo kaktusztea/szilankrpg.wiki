@@ -14,7 +14,7 @@ Lásd ott.
 <br />
 
 ---
-## [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/orvoslas.md) képzettség
+## [Kirurgia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md) képzettség
 
 Ez még hiányzik:
 - Betegségek kezelése
@@ -160,10 +160,10 @@ Arkánumok
 - istennek nem tetsző alany, aura sötét foltokkal - nem sikerül
 - egy személyt csak 1x lehet gyógyítani imák között
 - akit gyógyítok, annak kell bemutatnia egy áldozatot, ha másodszorra is gyógyítják
-- ⚜️ Orvoslás == Gyógyítás Arkánum
-- [Orvoslás](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/orvoslas.md) képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
-  - Ugyanaz, ami most az Orvoslás, csak besoroljuk a szférák alá.
-- A Pap viszont az **Életerő** szférát veszi fel. Papi gyógyítás, ami sokkal hatékonyabb, mint a Gyógyítás varázslat, vagy az Orvoslás képzettség
+- ⚜️ Kirurgia == Gyógyítás Arkánum
+- [Kirurgia](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md) képzettség  === Gyógyítás Arkánum  (nem kell tradíció hozzá)
+  - Ugyanaz, ami most a Kirurgia, csak besoroljuk a szférák alá.
+- A Pap viszont az **Életerő** szférát veszi fel. Papi gyógyítás, ami sokkal hatékonyabb, mint a Gyógyítás varázslat, vagy a Kirurgia képzettség
 
 ### Formulák
 - [Sebgyógyítás](https://github.com/kaktusztea/szilankrpg/blob/master/md/magia.papi.varazslatok/sebgyogyitas.md) (DONE)
