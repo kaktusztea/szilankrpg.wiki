@@ -20,6 +20,15 @@
 - Még 1x átgondolni
 - Hány 2 fokú fortély terjeszt ki most? `7 db`.
 
+```
+1. statikus bónusz:
+   letilt; -3;+2
+      --- ezt beszéltük meg, de billegősen
+2. E/H
+   letilt, Hátrány-2; semmi; Előny+1
+      --- most ezen vagyunk, webapp is
+```
+
 <br />
 
 ---
