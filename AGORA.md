@@ -10,3 +10,11 @@
 - [Lexikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/lexikum.md)
 
 ---
+## Faj érzék fortélyok
+
+Meghatározni a hiányzó fortélyokat: [link](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md)
+
+- Buzzgoblin például
+- többit is végignézni
+
+---
