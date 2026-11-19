@@ -4,7 +4,6 @@
 
 ## Képzettség review
 
-- [Vajákosság](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/vajakossag.md)
 - [Városi jártasság](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/varosi_jartassag.md) • [Szituáció: Ismerem azt a nevet? Mit tudhatok róla?](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/ismerem_mit_tudhatok_rola.md)
 - [Kvantikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/kvantikum.md)
 - [Lexikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/lexikum.md)
@@ -16,5 +15,30 @@ Meghatározni a hiányzó fortélyokat: [link](https://github.com/kaktusztea/szi
 
 - Buzzgoblin például
 - többit is végignézni
+
+---
+
+## Vajákos készítmények - új fejezet
+
+| Készítmény                          | Leírás                   | Biztos tudás kell |   Célszám    | Játékmechanikai hatás (NEM gyógyít `ÉP`-t!)                                                                                                                                                                                          |
+| ----------------------------------- | ------------------------ | ----------------- | :----------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Nyugtató / Pihentető gyógytea       |                          |                   |     `6`      | Pihenés alatt megszüntet státuszt:<br>Félelem (1) Szorongás<br>  vagy<br>Szellemi (1) Kialvatlanság                                                                                                                                  |
+| Erősítő gyógytea / Borogatás (`FP`) |                          |                   |     `9`      | `FP` regeneráció sebességét duplázza.<br>Valódi `ÉP` sebre nem hat!                                                                                                                                                                  |
+| Áfium 1.                            | Fájdalomcsillapító főzet |                   |     `9`      | Fájdalomtűrés próbára: `Előny+1` (1 jelenet alatt) minden `` próbára 1 jelenetre<br><br>Árnyoldal: Eszmélet (1) Bódultság státuszt okoz!                                                                                             |
+| Áfium 2.                            | Fájdalomcsillapító főzet |                   |     `12`     | Fájdalomtűrés próbára: `Előny+2` (1 jelenet alatt)<br><br>`1` fokkal tompítja a `Sérült (S3/S4)` próba-hátrányát 1 jelenetre.<br><br>Árnyoldal: Eszmélet (1) Bódultság státuszt okoz!                                                |
+| Élénkítő / Menettartó főzet 1.      |                          |                   |     `9`      | Fizikai (1) Fáradtság Státusz büntetéseit `1` órára felfüggeszti.<br><br>Lejáratkor `Edzettség` próba (`4`), különben `+2 FP`.                                                                                                       |
+| Élénkítő / Menettartó főzet 2.      |                          |                   |     `12`     | Fizikai (2) Kimerültség Státusz büntetéseit `2` órára felfüggeszti.<br><br>Lejáratkor `Edzettség` próba (`4`), különben `+2 FP`.                                                                                                     |
+| Theriaca                            | Általános tisztító főzet |                   | Nehéz (`12`) | Méregellenállás próbára: `+3` Helyzetfüggő módosító (Időben beadva)<br><br>`1` fokozattal enyhíti a `Rosszullét (1,2)` státuszt. <br><br>Halálos/specifikus méreg semlegesítéséhez a **Mérgek** képzettség Ellenméreg keverése kell! |
+| Bódító                              |                          |                   |     `12`     | Eszmélet (1) Kábultság Státusz vesz erőt a fogyasztón                                                                                                                                                                                |
+| Altató                              |                          |                   |     `15`     | Eszmélet (2) Bódultság, a fogyasztó könnyebben elalszik, mely álomból felébreszthető, sőt ellen is állhat neki:<br>Önuralom próba: `4`                                                                                               |
+| Afrodiziákum 1.                     | Vágykeltő főzet          |                   |     `9`      | Hangulat (1) Fogékony                                                                                                                                                                                                                |
+| Afrodiziákum 2.                     | Vágykeltő főzet          |                   |     `12`     | Hangulat (2) Inspirált                                                                                                                                                                                                               |
+| Afrodiziákum 3.                     | Vágykeltő főzet          |                   |     `15`     | Hangulat (3) Eufórikus                                                                                                                                                                                                               |
+| Harci gomba 1.                      |                          |                   |     `12`     | Indulat (1) Harag Státuszt vált ki                                                                                                                                                                                                   |
+| Harci gomba 2.                      |                          |                   |     `15`     | Indulat (2) Gyűlölet Státuszt vált ki                                                                                                                                                                                                |
+| Harci gomba 3.                      |                          |                   |     `18`     | Indulat (3) Őrjöngés Státuszt vált ki                                                                                                                                                                                                |
+| Vadászkence                         | Szagelfedő / Riasztó     |                   | Nehéz (`12`) | Bestiák szaglás-alapú `Észlelés` próbája `Hátrány-2`-t kap; vérszívók és rovarrajok elkerülik.                                                                                                                                       |
+| Hasznos orvosi gyógyszer            |                          | `6.szint`         |     `12`     | Vajákosság próbára: `+3` Helyzetfüggő módosító. Sebek és betegségek orvosi kezeléséhez.                                                                                                                                              |
+| Legjobb orvosi gyógyszer            |                          | `9.szint`         |     `15`     | Vajákosság próbára: `+6` Helyzetfüggő módosító. Sebek és betegségek orvosi kezeléséhez.                                                                                                                                              |
 
 ---
