@@ -48,7 +48,7 @@ Fájdalomcsillapító főzet
 ```
 Biztos tudás: -
 Nehézség: 9
-Hatás: Fájdalomtűrés próbára: Előny+1
+Hatás: Fájdalomtűrés próbára Előny+1
 Időtartam: 1 jelenet
 Árnyoldal:
   Eszmélet (1) Bódultság státuszt okoz!
@@ -62,7 +62,7 @@ Fájdalomcsillapító főzet
 Biztos tudás: -
 Nehézség: 12
 Hatás:
-  Fájdalomtűrés próbára: Előny+2;
+  Fájdalomtűrés próbára Előny+2;
   1 fokkal tompítja a Sérült (S3/S4)
   próba-hátrányát
 Időtartam: 1 jelenet
@@ -116,7 +116,7 @@ Nehézség: 15
 Hatás:
   Eszmélet (2) Bódultság, a fogyasztó
   könnyebben elalszik, mely álomból
-  felébreszthető
+  felébreszthető.
 Ellenállás:
   az elalvásnak Önuralom próba: 4
 ```
@@ -128,7 +128,7 @@ Biztos tudás: -
 Nehézség: 12
 Hatás:
   Eszmélet (1) Kábultság Státusz vesz
-  erőt a fogyasztón
+  erőt a fogyasztón.
 ```
 
 ### Élénkítő / Menettartó főzet 1.
@@ -137,8 +137,8 @@ Hatás:
 Biztos tudás: -
 Nehézség: 9
 Hatás:
-  Fizikai (1) Fáradtság Státusz
-  büntetéseit felfüggeszti
+  Felfüggeszti ezen státusz
+  büntetéseit: Fizikai (1) Fáradtság
 Időtartam: 1 óra
 Lejáratkor:
   Edzettség próba (4), különben +2 FP
@@ -150,8 +150,8 @@ Lejáratkor:
 Biztos tudás: -
 Nehézség: 12
 Hatás:
-  Fizikai (2) Kimerültség Státusz
-  büntetéseit felfüggeszti
+  Felfüggeszti ezen státusz
+  büntetéseit: Fizikai (2) Kimerültség
 Időtartam: 2 óra
 Lejáratkor:
   Edzettség próba (4), különben +2 FP

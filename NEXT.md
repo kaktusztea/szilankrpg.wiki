@@ -13,6 +13,13 @@
 <br />
 
 ---
+## Vajákos készítmény generátor
+
+[STUDY.vajakos.keszitmenyek](STUDY.vajakos.keszitmenyek)
+
+<br />
+
+---
 ## Fortély kiterjesztés: statikus bónusz mégis inkább???
 
 - `revert 17d7a1fe`
