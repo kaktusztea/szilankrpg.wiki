@@ -31,7 +31,7 @@ Fontos: ezek a készítmények NEM gyógyítanak Életerő Pontot (`ÉP`).
 - [Bódító](#bódító)
 - [Élénkítő / Menettartó főzet 1.](#élénkítő--menettartó-főzet-1)
 - [Élénkítő / Menettartó főzet 2.](#élénkítő--menettartó-főzet-2)
-- [Erősítő gyógytea / Borogatás (FP)](#erősítő-gyógytea--borogatás-fp)
+- [Erősítő gyógytea / Borogatás](#erősítő-gyógytea--borogatás)
 - [Harci gomba 1.](#harci-gomba-1)
 - [Harci gomba 2.](#harci-gomba-2)
 - [Harci gomba 3.](#harci-gomba-3)
@@ -149,7 +149,7 @@ Lejáratkor: Edzettség próba (4), különben
             +2 FP
 ```
 
-### Erősítő gyógytea / Borogatás (FP)
+### Erősítő gyógytea / Borogatás
 
 ```
 Biztos tudás: -
