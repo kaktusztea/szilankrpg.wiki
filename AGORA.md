@@ -49,9 +49,9 @@ Fájdalomcsillapító főzet
 Biztos tudás: -
 Nehézség: 9
 Hatás: Fájdalomtűrés próbára: Előny+1
-Időtartam: 1 jelenet alatt minden próbára
-Árnyoldal: Eszmélet (1) Bódultság státuszt
-           okoz!
+Időtartam: 1 jelenet
+Árnyoldal:
+  Eszmélet (1) Bódultság státuszt okoz!
 ```
 
 ### Áfium 2.
@@ -61,12 +61,13 @@ Fájdalomcsillapító főzet
 ```
 Biztos tudás: -
 Nehézség: 12
-Hatás: Fájdalomtűrés próbára: Előny+2; 1
-       fokkal tompítja a Sérült (S3/S4)
-       próba-hátrányát
+Hatás:
+  Fájdalomtűrés próbára: Előny+2;
+  1 fokkal tompítja a Sérült (S3/S4)
+  próba-hátrányát
 Időtartam: 1 jelenet
-Árnyoldal: Eszmélet (1) Bódultság státuszt
-           okoz!
+Árnyoldal:
+  Eszmélet (1) Bódultság státuszt okoz!
 ```
 
 ### Afrodiziákum 1.
@@ -77,8 +78,9 @@ Vágykeltő főzet
 Biztos tudás: -
 Nehézség: 9
 Hatás: Hangulat (1) Fogékony
-Ellenállás: ellenkező nemű egyednek
-            Önuralom próba: 4
+Ellenállás:
+  ellenkező nemű egyednek Önuralom
+  próba: 4
 ```
 
 ### Afrodiziákum 2.
@@ -89,8 +91,9 @@ Vágykeltő főzet
 Biztos tudás: -
 Nehézség: 12
 Hatás: Hangulat (2) Inspirált
-Ellenállás: ellenkező nemű egyednek
-            Önuralom próba: 6
+Ellenállás:
+  ellenkező nemű egyednek Önuralom
+  próba: 6
 ```
 
 ### Afrodiziákum 3.
@@ -100,8 +103,9 @@ Vágykeltő főzet
 ```
 Biztos tudás: -
 Nehézség: 15
-Hatás: Hangulat (3) Eufórikus. Képtelen
-       ellenállni ellenkező nemű egyednek.
+Hatás:
+  Hangulat (3) Eufórikus. Képtelen
+  ellenállni ellenkező nemű egyednek.
 ```
 
 ### Altató
@@ -109,11 +113,12 @@ Hatás: Hangulat (3) Eufórikus. Képtelen
 ```
 Biztos tudás: -
 Nehézség: 15
-Hatás: Eszmélet (2) Bódultság, a fogyasztó
-       könnyebben elalszik, mely álomból
-       felébreszthető
-Ellenállás: az elalvásnak Önuralom próba:
-            4
+Hatás:
+  Eszmélet (2) Bódultság, a fogyasztó
+  könnyebben elalszik, mely álomból
+  felébreszthető
+Ellenállás:
+  az elalvásnak Önuralom próba: 4
 ```
 
 ### Bódító
@@ -121,8 +126,9 @@ Ellenállás: az elalvásnak Önuralom próba:
 ```
 Biztos tudás: -
 Nehézség: 12
-Hatás: Eszmélet (1) Kábultság Státusz vesz
-       erőt a fogyasztón
+Hatás:
+  Eszmélet (1) Kábultság Státusz vesz
+  erőt a fogyasztón
 ```
 
 ### Élénkítő / Menettartó főzet 1.
@@ -130,11 +136,12 @@ Hatás: Eszmélet (1) Kábultság Státusz vesz
 ```
 Biztos tudás: -
 Nehézség: 9
-Hatás: Fizikai (1) Fáradtság Státusz
-       büntetéseit felfüggeszti
+Hatás:
+  Fizikai (1) Fáradtság Státusz
+  büntetéseit felfüggeszti
 Időtartam: 1 óra
-Lejáratkor: Edzettség próba (4), különben
-            +2 FP
+Lejáratkor:
+  Edzettség próba (4), különben +2 FP
 ```
 
 ### Élénkítő / Menettartó főzet 2.
@@ -142,11 +149,12 @@ Lejáratkor: Edzettség próba (4), különben
 ```
 Biztos tudás: -
 Nehézség: 12
-Hatás: Fizikai (2) Kimerültség Státusz
-       büntetéseit felfüggeszti
+Hatás:
+  Fizikai (2) Kimerültség Státusz
+  büntetéseit felfüggeszti
 Időtartam: 2 óra
-Lejáratkor: Edzettség próba (4), különben
-            +2 FP
+Lejáratkor:
+  Edzettség próba (4), különben +2 FP
 ```
 
 ### Erősítő gyógytea / Borogatás
@@ -154,7 +162,8 @@ Lejáratkor: Edzettség próba (4), különben
 ```
 Biztos tudás: -
 Nehézség: 9
-Hatás: FP regeneráció sebességét duplázza.
+Hatás:
+  FP regeneráció sebességét duplázza.
 ```
 
 ### Harci gomba 1.
@@ -162,7 +171,8 @@ Hatás: FP regeneráció sebességét duplázza.
 ```
 Biztos tudás: -
 Nehézség: 12
-Hatás: Indulat (1) Harag Státuszt vált ki
+Hatás:
+  Indulat (1) Harag Státuszt vált ki
 ```
 
 ### Harci gomba 2.
@@ -170,8 +180,8 @@ Hatás: Indulat (1) Harag Státuszt vált ki
 ```
 Biztos tudás: -
 Nehézség: 15
-Hatás: Indulat (2) Gyűlölet Státuszt vált
-       ki
+Hatás:
+  Indulat (2) Gyűlölet Státuszt vált ki
 ```
 
 ### Harci gomba 3.
@@ -179,8 +189,8 @@ Hatás: Indulat (2) Gyűlölet Státuszt vált
 ```
 Biztos tudás: -
 Nehézség: 18
-Hatás: Indulat (3) Őrjöngés Státuszt vált
-       ki.
+Hatás:
+  Indulat (3) Őrjöngés Státuszt vált ki.
 ```
 
 ### Hasznos orvosi gyógyszer
@@ -188,9 +198,10 @@ Hatás: Indulat (3) Őrjöngés Státuszt vált
 ```
 Biztos tudás: 6. szint
 Nehézség: 12
-Hatás: Vajákosság próbára: +3 Helyzetfüggő
-       módosító. Sebek és betegségek
-       orvosi kezeléséhez.
+Hatás:
+  Vajákosság próbára: +3 Helyzetfüggő
+  módosító. Sebek és betegségek orvosi
+  kezeléséhez.
 ```
 
 ### Legjobb orvosi gyógyszer
@@ -198,9 +209,10 @@ Hatás: Vajákosság próbára: +3 Helyzetfüggő
 ```
 Biztos tudás: 9. szint
 Nehézség: 15
-Hatás: Vajákosság próbára: +6 Helyzetfüggő
-       módosító. Sebek és betegségek
-       orvosi kezeléséhez.
+Hatás:
+  Vajákosság próbára: +6 Helyzetfüggő
+  módosító. Sebek és betegségek orvosi
+  kezeléséhez.
 ```
 
 ### Nyugtató / Pihentető gyógytea
@@ -208,9 +220,10 @@ Hatás: Vajákosság próbára: +6 Helyzetfüggő
 ```
 Biztos tudás: -
 Nehézség: 6
-Hatás: Pihenés alatt megszüntet státuszt:
-       Félelem (1) Szorongás vagy Szellemi
-       (1) Kialvatlanság
+Hatás:
+  Pihenés alatt megszüntet státuszt:
+  Félelem (1) Szorongás vagy Szellemi
+  (1) Kialvatlanság
 ```
 
 ### Theriaca
@@ -220,14 +233,15 @@ Hatás: Pihenés alatt megszüntet státuszt:
 ```
 Biztos tudás: -
 Nehézség: Nehéz (12)
-Hatás: Méregellenállás próbára: +3
-       Helyzetfüggő módosító (Időben
-       beadva); 1 fokozattal enyhíti a
-       Rosszullét (1,2) státuszt.
-Megjegyzés: Halálos/specifikus méreg
-            semlegesítéséhez a Mérgek
-            képzettség Ellenméreg keverése
-            kell!
+Hatás:
+  Méregellenállás próbára:
+  +3 Helyzetfüggő módosító (Időben
+  beadva); 1 fokozattal enyhíti a
+  Rosszullét (1,2) státuszt.
+Megjegyzés:
+  Halálos/specifikus méreg
+  semlegesítéséhez a Mérgek képzettség
+  Ellenméreg keverése kell!
 ```
 
 ### Vadászkence
@@ -237,9 +251,10 @@ Szagelfedő / Riasztó
 ```
 Biztos tudás: -
 Nehézség: Nehéz (12)
-Hatás: Bestiák szaglás-alapú Észlelés
-       próbája Hátrány-2-t kap; vérszívók
-       és rovarrajok elkerülik.
+Hatás:
+  Bestiák szaglás-alapú Észlelés próbája
+  Hátrány-2-t kap; vérszívók és
+  rovarrajok elkerülik.
 ```
 
 ---
