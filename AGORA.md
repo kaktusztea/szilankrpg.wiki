@@ -17,17 +17,9 @@ Meghatározni a hiányzó fortélyokat: [link](https://github.com/kaktusztea/szi
 - többit is végignézni
 
 ---
-## Vajákos készítmény generátor
-
-[STUDY.vajakos.keszitmenyek](STUDY.vajakos.keszitmenyek)
-
-<br />
-
----
-
 ## Vajákos készítmények - új fejezet
 
-Vajákos készítmény generátor: [STUDY.vajakos.keszitmenyek](STUDY.vajakos.keszitmenyek)
+Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator.md)
 
 Fontos: ezek a készítmények NEM gyógyítanak Életerő Pontot (`ÉP`).
 

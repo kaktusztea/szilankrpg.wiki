@@ -13,9 +13,16 @@
 <br />
 
 ---
-## Vajákos készítmény generátor
+## Vajákos-készítmény-generátor
 
-[STUDY.vajakos.keszitmenyek](STUDY.vajakos.keszitmenyek)
+[STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator.md)
+
+<br />
+
+---
+## Alkimista készítmény generátor
+
+Kitalálni. A Vajákos
 
 <br />
 
