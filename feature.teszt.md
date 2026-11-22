@@ -4,6 +4,36 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 <br />
 
+---
+## Agentic teszt: Lejátszatni sok játékot
+
+- 1 KM agent
+- 4 JK agent
+
+Mi az erősségek különböző szettingek esetén:
+- városi kaland
+- dungeon crawling
+
+Felállás
+- 1:1
+- két csapat harca
+
+Vedd figyelembe és értékeld ki:
+- környezet
+- hasznosítható tereptárgyak
+- ellenfél páncélja
+- ellenfelek száma (van-e túlerő)
+- ellenfelek fegyverei, azok ismert bónuszai, hátrányai
+- saját képzettségek, fortélyok
+- bajtársak
+
+A fentiek alapján próbálj
+- minél előnyösebb harci helyzeteket kialakítani
+- harci taktikákat használni
+- megfelelő fegyvert választani
+- csapat szinten kombinálni a fentieket, olyan heterogén kombókat kialakítani, ami a leghatékonyabb az aktuális ellenfelek ellen
+
+<br />
 
 ---
 ## Átlagemberek, városőrök harcértékei

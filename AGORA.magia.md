@@ -22,6 +22,15 @@
 <br />
 
 ---
+## Képzettség-mágia arkánumok
+
+- bizonyos képzettségekbe tud manát tenni, feltölteni azt
+- Arkánum: Vajákosság booster (külön képzettség)
+- ne simán szint bónuszt adjon. A jelleg legyen intenzívebb..?
+
+<br />
+
+---
 ## 🟡Márk: Legyen bestiagenerátor
 
 - Legyen ott is KP költés. Tehát karaktert alkotva készítsük el, passzoljon a rendszerbe.
