@@ -27,7 +27,9 @@ Kitalálni. A Vajákos
 <br />
 
 ---
-## Fortély kiterjesztés: statikus bónusz mégis inkább???
+## Fortély kiterjesztés: statikus bónusz vagy E/H
+
+Most E/H, de a statikus bónuszt beszéltük meg. Viszont: lehet, hogy mégis maradjunk az E/H metódusnál.
 
 - `revert 17d7a1fe`
 - webapp alatt is
