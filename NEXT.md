@@ -1,48 +1,4 @@
-## Vajákos-készítmény-generátor
-
-[STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
-
-<br />
-
----
-## Alkimista készítmény generátor
-
-Kitalálni. A Vajákos-készítmény-generátor mintájára.
-
-<br />
-
----
-## Fortély kiterjesztés: statikus bónusz vagy E/H
-
-Most E/H, de a statikus bónuszt beszéltük meg. Viszont: lehet, hogy mégis maradjunk az E/H metódusnál.
-
-- `revert 17d7a1fe`
-- webapp alatt is
-- Még 1x átgondolni
-- Hány 2 fokú fortély terjeszt ki most? `7 db`.
-
-```
-1. statikus bónusz:
-   letilt; -3;+2
-      --- ezt beszéltük meg, de billegősen
-2. E/H
-   letilt, Hátrány-2; semmi; Előny+1
-      --- most ezen vagyunk, webapp is
-```
-
-<br />
-
----
-## Review: Freevo ADR
-
-[ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
-
- Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
-
-<br />
-
----
-## Hangolás: [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
+# Hangolás: [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
 
 - webapp
   - tartalmi konzisztencia check: md szabálykönyv  vs.  data-layer & code
@@ -123,6 +79,50 @@ Végigmentem a 080/081/082 fejezeteken, a `hatasok.yaml` / `statuszok.yaml` fáj
     - **A) Data layer:** `alcél` a képzettség- és tulajdonság-specifikus hatásokra. A szituációs Előnyök/Hátrányok `szöveges` módra vagy feltételesre (Hangulat, Fájdalomtűrés, Fizikai (3) nem-harci). Az Eszmélet és a Félelem megjegyzéseinek javítása.
     - **B) Engine:** státuszok a Tulajdonságpróbán, a Harcképtelenség tiltsa a Támadó dobást, az Érzékvesztés ugyanarra az érzékre ne legyen kétszer felvehető.
     - **C) Szabálykönyv:** az összegzési szabály, a taktika-elsőbbség, a kategórialista. Ezekhez a te döntésed kell.
+
+<br />
+
+---
+## Vajákos-készítmény-generátor
+
+[STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
+
+<br />
+
+---
+## Alkimista készítmény generátor
+
+Kitalálni. A Vajákos-készítmény-generátor mintájára.
+
+<br />
+
+---
+## Fortély kiterjesztés: statikus bónusz vagy E/H
+
+Most E/H, de a statikus bónuszt beszéltük meg. Viszont: lehet, hogy mégis maradjunk az E/H metódusnál.
+
+- `revert 17d7a1fe`
+- webapp alatt is
+- Még 1x átgondolni
+- Hány 2 fokú fortély terjeszt ki most? `7 db`.
+
+```
+1. statikus bónusz:
+   letilt; -3;+2
+      --- ezt beszéltük meg, de billegősen
+2. E/H
+   letilt, Hátrány-2; semmi; Előny+1
+      --- most ezen vagyunk, webapp is
+```
+
+<br />
+
+---
+## Review: Freevo ADR
+
+[ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
+
+ Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
 
 <br />
 
