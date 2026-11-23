@@ -1,40 +1,19 @@
 # Dávid - Szituációk (36)
 
-### Csoport: Szándék és állapot felmérése
-
-Új: **Szándék és állapot felmérése**.
-
-Közös mechanika: Észlelés + Emberismeret/Állatismeret - személy, állat vagy harcoló felek szándékának, állapotának beazonosítása. Ide tartozik a Harc szekció "Harcoló felek felismerése" rekordja is.
-
 #### Állapot felmérés: másik elfszabású
+
+ Emberismeret képzettség
 
 - full éber a városőr, vagy félig alszik
 - keménykedni/verekedni akar az asztaltársaság
-
-### Harcoló felek felismerése
-
 - benyitok a kocsmába, megy a bunyó. mit látok? random emberek verekszenek/van két harcoló csapat/a piros sapkás matrózok verekszenek a helyi tímárcéh tagjaival, és látom azt is, hogy kik a vezetőik
-- **[D→összevonás]** A Szociális szekció "Csoport: Szándék és állapot felmérése" új Szituáció egyik példája
-  (Észlelés + Emberismeret: felek, csapatok, vezérek beazonosítása). Oda tartozik, nem külön elem.
 
 #### Állat szándékának felmérése
 
+Természetjárás képzettség
+
 - Felém rohanó kutya támad vagy játszani akar, vagy van mögöttem egy macska, és afelé rohan?
 - Medve a csak bóklászik, vagy a kicsinyeit védi
-
-#### Kártya/hamiskártya
-
-- akár csak a játékos csal, akár az ellenfele, akár mindketten - a lényeg, hogy a játékosnak a dobálásból ne legyen egyértelmű, hogy csal-e a másik
-- [Szerencsejáték képzettség](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/szerencsejatek.md) bővítése: csalás-észlelés rejtett ellenpróba, a KM dob a játékos helyett.
-- ❌ Nem kell Szituáció, elég a képzettség
-
-<br />
-
----
-## Rossz mászó, úszó segítése
-
-- az ork harcos és az elf íjász segít átmászni a túlsúlyos törp varázslónak a kétméteres falon
-- **[C] Képzettség-bővítés (+ általános szabály).** Hiányzik egy "társ felülről húz / segít +X" módosító sor a   `mászás`-hoz (az úszós megfelelő az Úszás fortélyhoz). Általánosabban: a "más segítése fizikai próbánál" egy általános képzettségpróba-szabály lehetne (ki dob, mekkora bónuszt ad a segítő) - 1 bekezdés a próba-fejezetben, nem Szituáció.
 
 ---
 ### Csoport: Mozgó vagy ingatag felületen mozgás és egyensúly
