@@ -20,7 +20,7 @@ data layer: képzettségek kapcsolódó Szituációk -- link lista update
 ---
 ## Alkimista készítmény generátor
 
-Kitalálni. A Vajákos
+Kitalálni. A Vajákos-készítmény-generátor mintájára.
 
 <br />
 
