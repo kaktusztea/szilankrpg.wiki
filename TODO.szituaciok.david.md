@@ -58,16 +58,6 @@ Előzetes elemzés annotációk (Kiro, 2026-10-28). Besorolás minden elemhez:
 
 ### Csoport: Tárgy, jelkép valódiságának és eredetének felismerése
 
-**[C] Meglévő képzettség + próba képzetlenül, NEM új Szituáció.** Beszédes cím a 150-es oldalra:\
-**Tárgy, jelkép valódiságának és eredetének felismerése**. Közös tő: a megfelelő szaktudás-képzettség (Értékbecslés, Heraldika, stb.) alacsony Nehézségű próbája, képzetlenül is megkísérelhető. Rokon a meglévő `hamisitas_es_felismerese.md` Szituációval. Az alábbiak ugyanazt variálják - nem új Szituáció.
-
-#### Pénz, egyszerű tárgyak valódiságának ellenőrzése
-
-- beleharapok az aranypénzbe
-- Értékbecslés képzettség + Intelligencia
-  - "valódi-e" ellenőrzés: alacsony Nehézségű próba
-  - Ha nincs, akkor [próba képzetlenül](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#pr%C3%B3ba-k%C3%A9pzetlen%C3%BCl)
-
 #### Képzetlen heraldika
 
 - országok, fővárosok, fontos tartományok és szervezetek zászlóinak, szimbólumainak felismerése
@@ -89,11 +79,6 @@ Előzetes elemzés annotációk (Kiro, 2026-10-28). Besorolás minden elemhez:
 ---
 ## Fizikai (10)
 
-#### Mászás kötéllel segítve ❌
-
-felmászik vki előre, és ledob egy kötelet\
-❌ NEM kell Szituáció; Mászás képzettség módosítóval
-
 #### Kötél/csáklya feldobása a fal mellett
 
 - ⭕ ???
@@ -101,26 +86,7 @@ felmászik vki előre, és ledob egy kötelet\
 #### Rossz mászó, úszó segítése
 
 - az ork harcos és az elf íjász segít átmászni a túlsúlyos törp varázslónak a kétméteres falon
-- **[C] Képzettség-bővítés (+ általános szabály).** Hiányzik egy "társ felülről húz / segít +X" módosító sor a
-  `mászás`-hoz (az úszós megfelelő az Úszás fortélyhoz). Általánosabban: a "más segítése fizikai próbánál" egy
-  általános képzettségpróba-szabály lehetne (ki dob, mekkora bónuszt ad a segítő) - 1 bekezdés a próba-fejezetben,
-  nem Szituáció.
-
-#### Mászás rozzant létrán, átkelés rozzant hídon
-
-- **[B/C] Túl specifikus.** Mászás vagy Akrobatika egy "rozzant/instabil felület -X" módosítóval. Rokon a
-  "Vékony jégen járás"-sal. Nem kell saját Szituáció.
-
-#### Lóról, kocsiról lerántás
-
-- **[A] Megvalósítva.** Harci oldalról: `lóhátról_lerántás` manőver (gyalogos lovas ellen). Esés-oldalról:
-  `hatasrol_leeses.md` Szituáció (Akrobatika/Lovaglás). Kész.
-
-#### A szakadékba zuhanó társam után vetődöm, hogy elkapjam
-
-- **[B] Túl specifikus.** Drámai, de egyszeri Akrobatika/Gyorsaság + Erő próba. KM-döntés. Nem kell elem.
-
-
+- **[C] Képzettség-bővítés (+ általános szabály).** Hiányzik egy "társ felülről húz / segít +X" módosító sor a   `mászás`-hoz (az úszós megfelelő az Úszás fortélyhoz). Általánosabban: a "más segítése fizikai próbánál" egy általános képzettségpróba-szabály lehetne (ki dob, mekkora bónuszt ad a segítő) - 1 bekezdés a próba-fejezetben, nem Szituáció.
 
 ---
 ### Csoport: Mozgó vagy ingatag felületen mozgás és egyensúly
@@ -241,17 +207,7 @@ felmászik vki előre, és ledob egy kötelet\
   "Meglepetésből, vagy észrevétlen fegyverrántás"). A fegyver elrejtése az `álcázás_álruha` / `lopakodás_rejtőzés`
   köre - max 1 utalás/módosító ott. Nem kell új Szituáció.
 
-#### Vízben
-
-- fojtogatás
-- 2 karakter víz alatt harcol, és próbálják megfojtani egymást
-- **[A] Megvalósítva.** `viz_alatt_birni.md` Szituáció (Úszás fortély, levegő-visszatartás) + a fojtogatás a
-  belharcos manőverek köre (`feszítés_leszorítás` → fulladás a víz alatti szabállyal). Kész.
-
 <br />
-
-
-
 
 ---
 ## Észlelés/lopózás/rejtőzés (3)
