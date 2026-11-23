@@ -1,21 +1,22 @@
 ## Új Szituációk
 
 - [Dávid szituációinak feldolgozása](TODO.szituaciok.david)
-- Új Szituációk létrehozása
-  - Pajzs ártalmatlanítása: leírni, hivatkozni
-    - beledobálás (dárda, dobófejsze)
-    - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
-  - Történelemismeret
-  - Humán ismeret próbák
-  - Mérgezés: méregkeverés, méregállenállás -- ezekre linkek csak
-- data layer: képzettségek kapcsolódó Szituációk -- link lista update
+
+- Pajzs ártalmatlanítása: leírni, hivatkozni
+  - beledobálás (dárda, dobófejsze)
+  - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
+- Történelemismeret
+- Humán ismeret próbák
+- Mérgezés: méregkeverés, méregállenállás -- ezekre linkek csak
+
+data layer: képzettségek kapcsolódó Szituációk -- link lista update
 
 <br />
 
 ---
 ## Vajákos-készítmény-generátor
 
-[STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator.md)
+[STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
 
 <br />
 
