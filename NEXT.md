@@ -5,7 +5,6 @@
   - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
 - Történelemismeret
 - Humán ismeret próbák
-- Mérgezés: méregkeverés, méregállenállás -- ezekre linkek csak
 
 data layer: képzettségek kapcsolódó Szituációk -- link lista update
 
