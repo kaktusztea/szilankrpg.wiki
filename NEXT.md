@@ -1,7 +1,5 @@
 ## Új Szituációk
 
-- [Dávid szituációinak feldolgozása](TODO.szituaciok.david)
-
 - Pajzs ártalmatlanítása: leírni, hivatkozni
   - beledobálás (dárda, dobófejsze)
   - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
