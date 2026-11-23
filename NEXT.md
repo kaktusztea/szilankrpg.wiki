@@ -8,10 +8,6 @@
 - Mennyire molyolós?
 - Mi van ha több Státusz egyszerre súlyt valakit?
 
-## Elemzés eredménye
-
-Végigmentem a 080/081/082 fejezeteken, a `hatasok.yaml` / `statuszok.yaml` fájlokon és az engine-en. A meglévő 723 teszt zöld. Írtam egy saját stressz-tesztet is: státusz-kombinációkat futtat végig képzettségenként és harci dobásonként. Ebből jött ki a legtöbb hiba. Semmit nem módosítottam a repókban. A Playwrightot nem futtattam, arról lent kérdezek.
-
 ## Kritikus webapp-hibák
 
 1. **A Tulajdonságpróba figyelmen kívül hagyja a státuszokat.** A `TulajdonsagProbaPopup` nem kapja meg az `aktív_státuszok`-at. Emiatt Tulajdonságpróbán nem hat:
