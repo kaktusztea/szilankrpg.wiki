@@ -1,16 +1,3 @@
-## Új Szituációk
-
-- Pajzs ártalmatlanítása: leírni, hivatkozni
-  - beledobálás (dárda, dobófejsze)
-  - leverni a VÉ-jét (Pajzsrongálás fegyver-extra fegyverrel)
-- Történelemismeret
-- Humán ismeret próbák
-
-data layer: képzettségek kapcsolódó Szituációk -- link lista update
-
-<br />
-
----
 ## Vajákos-készítmény-generátor
 
 [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
