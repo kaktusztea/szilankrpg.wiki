@@ -1,3 +1,24 @@
+## Webapp: Véreztetés módosító auto-választás fegyver jelleg alapján
+
+Véreztetés (1) / (2) "Fegyver sebzés típus" Helyzetfüggő módosító (`-2` Szúró, `0` Vágás egyenes penge, `+2` Vágás íves penge) jelenleg kézi sor.
+A fegyvermódoknak van `jelleg` mezője (`szúró` / `vágó-egyenes` / `vágó-íves` / `zúzó`, `fegyverek_v2.json`), ezzel automatikusan előválasztható.
+
+- Új feltétel-prefix: `fegyver_sebzésjelleg:<jelleg>` (`konstansok.yaml` → `feltétel_prefixek`, az `ellenfél_fegyver_sebzésjelleg` párja)
+- `szitFeltételTeljesül` (`engine/harc/manover-dobas-calc.ts`): az aktív fegyver módjának `jelleg`-ével összevetni
+- `manoverek.yaml`: `véreztetés_1` / `véreztetés_2` sorai kapják meg a feltételt
+- Unit teszt + `engine_spec.md` §42 prefixlista + `AGENTS.md` "Feltétel rendszer"
+
+Nyitott döntések:
+
+- ⭕ Melyik mód számít?
+  - (a) mindig az elsődleges mód (kicsi változtatás, másodlagos módnál kézi átkattintás)
+  - (b) a Manőver popup is kap módválasztót több módú fegyvernél (pl. Kés: íves vágás / szúrás), az előválasztás ahhoz igazodik. Most a választott aktor csak a Támadó dobás popupban él (lokális state), sessionben nincs.
+- ⭕ Zúzófegyver: nincs rá sor. Maradjon kijelöletlen, vagy kerüljön be `99` "nem kísérelhető meg" sor `fegyver_sebzésjelleg:zúzó` feltétellel? (md-ben nincs rögzítve)
+
+<br />
+
+---
+
 ## Vajákos-készítmény-generátor
 
 [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
