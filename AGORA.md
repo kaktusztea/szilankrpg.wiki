@@ -13,7 +13,7 @@
 ---
 ## Kirurgia: legutóbbról maradt kérdés
 
-### `1.` "[Hasznos gyógyszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md#%EF%B8%8F-k%C3%B6r%C3%BClm%C3%A9ny-)" (Vajákos által) helyzetfüggő módosító mwgmaradjon?
+### `1.` "[Hasznos gyógyszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md#%EF%B8%8F-k%C3%B6r%C3%BClm%C3%A9ny-)" (Vajákos által) helyzetfüggő módosító megmaradjon?
 
 - A) Törölni
 - B) Lehet pl. fertőtlenítő, ami dobhat rajta. De ha marad,
