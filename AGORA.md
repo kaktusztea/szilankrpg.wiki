@@ -8,20 +8,52 @@
 - [Kvantikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/kvantikum.md)
 - [Lexikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/lexikum.md)
 
+<br />
+
 ---
-## Faj érzék fortélyok
+## Használjuk-e a [Vérzés(1,2,3)](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-v%C3%A9rz%C3%A9s---gyenge ) Hatást ?
 
-Meghatározni a hiányzó fortélyokat: [link](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md)
+- Jelenleg nincs bekötve egyik Státusz alá sem.
+- Talán némileg kapcsolódó Státusz: [Sérült(1,2,3)](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-s%C3%A9r%C3%BClt-1-s3)
 
-- Buzzgoblin például
-- többit is végignézni
+### Tervek
+
+`A)` Kössük be őket `1:1` egy új, `3` fokú Státusz alá:
+
+`Vérző (1,2,3)  -- Vérzés(1,2,3)`:
+- Vérzés (1) gyenge: legnagyobb seb legalább`5 ÉP`
+- Vérzés (2) közepes: legnagyobb seb legalább`10 ÉP`
+- Vérzés (3) erős: legnagyobb seb legalább`20 ÉP`
+
+`B)` Töröljük ezeket a Hatásokat, már amúgy is elég szigorú a harcrendszer
+
+
+<br />
+
+---
+## Harci láz
+
+Jelenleg van egy elég egyedi, nagyon ötletes, de talán túl komplex modell Márk által.\
+Márk azt mondta, szeretné újragondolni.
+
+- [Képzettség: Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
+- [Státusz: Indulat](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-indulat-1-harag)
+
+<br />
 
 ---
 ## Vajákos készítmények - új fejezet
 
-Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
+Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
+
+❓Kérdés: Legyen ez egy közös vajákos-alkímia-készítmény generátor❓
+- Vannak készítmények, amikbe mindkettő kellhet
+- Talán egyszerű, mint 2 külön generátor
+
 
 Fontos: ezek a készítmények NEM gyógyítanak Életerő Pontot (`ÉP`).
+
+### Freevo listája - még nem a generátor által készített értékekkel:
 
 - [Áfium 1.](#áfium-1)
 - [Áfium 2.](#áfium-2)
@@ -257,5 +289,13 @@ Hatás:
   Hátrány-2-t kap; vérszívók és
   rovarrajok elkerülik.
 ```
+
+---
+## Faj érzék fortélyok
+
+Meghatározni a hiányzó fortélyokat: [link](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md)
+
+- Buzzgoblin például
+- többit is végignézni
 
 ---
