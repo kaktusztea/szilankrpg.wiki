@@ -40,6 +40,12 @@ A fentiek alapján próbálj
 
 Létrehozni néhányat.
 
+- gladiátor
+- tudós
+- váorsőr
+- kirurgus
+
+
 <br />
 
 ---

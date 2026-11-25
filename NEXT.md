@@ -37,6 +37,8 @@ Most E/H, de a statikus bónuszt beszéltük meg. Viszont: lehet, hogy mégis ma
       --- most ezen vagyunk, webapp is
 ```
 
+Csináltatni statisztikákat. Feeling-et is figyelembe venni.
+
 <br />
 
 ---

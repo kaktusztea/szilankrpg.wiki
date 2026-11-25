@@ -1,26 +1,11 @@
 # Agóra
 
-🟡Márk 🟣Freevo 🟢Bálint
+🟡Márk 🟣Freevo 🟢Bálint 🔵Agóra-döntés
 
 ## Képzettség review
 
-- [Városi jártasság](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/varosi_jartassag.md) • [Szituáció: Ismerem azt a nevet? Mit tudhatok róla?](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/ismerem_mit_tudhatok_rola.md)
 - [Kvantikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/kvantikum.md)
 - [Lexikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/lexikum.md)
-
-<br />
-
----
-## Kirurgia: legutóbbról maradt kérdés
-
-### `1.` "[Hasznos gyógyszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md#%EF%B8%8F-k%C3%B6r%C3%BClm%C3%A9ny-)" (Vajákos által) helyzetfüggő módosító megmaradjon?
-
-- A) Törölni
-- B) Lehet pl. fertőtlenítő, ami dobhat rajta. De ha marad,
-
-### `2.` [Kirurgia próbáknál](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md#pr%C3%B3b%C3%A1k-)
-
-Gyógyulási sebesség szorzók maradjanak?
 
 <br />
 
@@ -50,6 +35,19 @@ A Kirurgia egyik fő skillje a vérzés elállítása.
 `B)` Töröljük ezeket a Hatásokat, már amúgy is elég szigorú a harcrendszer
 
 
+🔵Agóra-döntés: legyen Manőver
+
+`C)` Manőver: Véreztetés
+- Hatás: nincs fegyver sebzés, hanem Hatás ÉP rögtön
+- Státusz: Vérző (`1,2`)
+  - Vérzés - `1,2`
+    - `1`: `2 ÉP/kör`  → `3/4`-re csökkenti a harc hosszát (kb)
+    - `2`: `4 ÉP/kör`  → `1/2`-re csökkenti a harc hosszát (kb)
+- Szúró: mínusszal
+- Vágással
+  - Egyenes penge: alap
+  - Íves penge: bónusz
+
 <br />
 
 ---
@@ -61,6 +59,12 @@ Márk azt mondta, szeretné újragondolni.
 - [Képzettség: Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
 - [Státusz: Indulat](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-indulat-1-harag)
 
+Chi harccal együtt (ha lesz) - harci mágia, berkserk. Harci boostok.
+
+Legyen niesche, amiben ő a legjobb.
+
+Chi harc: csak puszta kézzel lehessen.
+
 <br />
 
 ---
@@ -71,7 +75,6 @@ Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.genera
 ❓Kérdés: Legyen ez egy közös vajákos-alkímia-készítmény generátor❓
 - Vannak készítmények, amikbe mindkettő kellhet
 - Talán egyszerű, mint 2 külön generátor
-
 
 Fontos: ezek a készítmények NEM gyógyítanak Életerő Pontot (`ÉP`).
 
