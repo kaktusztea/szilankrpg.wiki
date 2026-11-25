@@ -31,6 +31,24 @@
 <br />
 
 ---
+## Harci láz
+
+Chi harccal együtt (ha lesz) - harci mágia, berkserk. Harci boostok.
+
+Chi harc:
+- csak puszta kézzel lehessen.
+- legyen niesche, amiben ő a legjobb.
+
+Jelenleg van egy elég egyedi, nagyon ötletes, de talán túl komplex modell Márk által.\
+Márk azt mondta, szeretné újragondolni.
+
+- [Képzettség: Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
+- [Státusz: Indulat](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-indulat-1-harag)
+
+
+<br />
+
+---
 ## 🟡Márk: Legyen bestiagenerátor
 
 - Legyen ott is KP költés. Tehát karaktert alkotva készítsük el, passzoljon a rendszerbe.

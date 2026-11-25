@@ -30,47 +30,7 @@
 
 <br />
 
----
-## Új Manőver: Véreztetés(1)
 
-- Hatás:
-  - Státusz: Vérző (1)
-  - nincs fegyver sebzés, hanem a fenti Hatás / kör alkalmazódik rögtön amíg el nem állítják a vérzést
-- Nehézség: `10`
-- Helyzetfüggő módosítók
-  - Szúró: `-2`
-  - Vágás egyenes penge: `+0`
-  - Vágás íves penge: `+2`
-
-## Új Manőver: Véreztetés(2)
-
-- Hatás:
-  - Státusz: Vérző (2)
-  - nincs fegyver sebzés, hanem a fenti Hatás / kör alkalmazódik rögtön amíg el nem állítják a vérzést
-- Nehézség: `12`
-- Helyzetfüggő módosítók
-  - Szúró: `-2`
-  - Vágás egyenes penge: `+0`
-  - Vágás íves penge: `+2`
-
-<br />
-
----
-## Harci láz
-
-Jelenleg van egy elég egyedi, nagyon ötletes, de talán túl komplex modell Márk által.\
-Márk azt mondta, szeretné újragondolni.
-
-- [Képzettség: Harci láz](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/harci/harci_laz.md)
-- [Státusz: Indulat](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-indulat-1-harag)
-
-Chi harccal együtt (ha lesz) - harci mágia, berkserk. Harci boostok.
-
-Legyen niesche, amiben ő a legjobb.
-
-Chi harc: csak puszta kézzel lehessen.
-
-<br />
 
 ---
 ## Vajákos készítmények - új fejezet

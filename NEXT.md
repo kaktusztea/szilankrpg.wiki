@@ -1,10 +1,3 @@
-# Hangolás: [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
-
-Webapp Playwright végignyomogatás
-
-<br />
-
----
 ## Vajákos-készítmény-generátor
 
 [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
@@ -20,6 +13,8 @@ Kitalálni. A Vajákos-készítmény-generátor mintájára.
 
 ---
 ## Fortély kiterjesztés: statikus bónusz vagy E/H
+
+🔵Agóra-döntés: Csináltatni statisztikákat. Játékkos feeling-et is figyelembe venni.
 
 Most E/H, de a statikus bónuszt beszéltük meg. Viszont: lehet, hogy mégis maradjunk az E/H metódusnál.
 
@@ -37,7 +32,7 @@ Most E/H, de a statikus bónuszt beszéltük meg. Viszont: lehet, hogy mégis ma
       --- most ezen vagyunk, webapp is
 ```
 
-🔵Agóra-döntés: Csináltatni statisztikákat. Feeling-et is figyelembe venni.
+
 
 <br />
 
