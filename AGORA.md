@@ -11,6 +11,20 @@
 <br />
 
 ---
+## Kirurgia: legutóbbról maradt kérdés
+
+### `1.` "[Hasznos gyógyszer](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md#%EF%B8%8F-k%C3%B6r%C3%BClm%C3%A9ny-)" (Vajákos által) helyzetfüggő módosító mwgmaradjon?
+
+- A) Törölni
+- B) Lehet pl. fertőtlenítő, ami dobhat rajta. De ha marad,
+
+### `2.` [Kirurgia próbáknál](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/kirurgia.md#pr%C3%B3b%C3%A1k-)
+
+Gyógyulási sebesség szorzók maradjanak?
+
+<br />
+
+---
 ## Használjuk-e a [Vérzés(1,2,3)](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-v%C3%A9rz%C3%A9s---gyenge ) Hatást ?
 
 - Jelenleg nincs bekötve egyik Státusz alá sem.
