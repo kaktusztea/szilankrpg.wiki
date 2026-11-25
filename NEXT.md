@@ -1,16 +1,6 @@
 # Hangolás: [Státuszok, Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/080_hatasok_es_statuszok.md) tesztelése
 
-- webapp
-  - tartalmi konzisztencia check: md szabálykönyv  vs.  data-layer & code
-  - webapp működés stressz teszt -- edge case hibák felfedezése
-  - Playwright végignyomogatás
-- Kellően gyors harcban?
-- Mennyire molyolós?
-- Mi van ha több Státusz egyszerre súlyt valakit?
-
-## Kritikus webapp-hibák
-
-`work/statusz-teszt/BACKLOG.md`
+Webapp Playwright végignyomogatás
 
 <br />
 
