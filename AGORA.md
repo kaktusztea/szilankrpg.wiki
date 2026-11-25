@@ -34,6 +34,8 @@ Gyógyulási sebesség szorzók maradjanak?
 
 `A)` Kössük be őket `1:1` egy új, `3` fokú Státusz alá:
 
+A Kirurgia egyik fő skillje a vérzés elállítása.
+
 `Vérző (1,2,3)`  → [Vérzés(1,2,3)](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-v%C3%A9rz%C3%A9s---gyenge )
 - Vérzés (1) gyenge:
   - Feltétel (új): legnagyobb seb legalább`5 ÉP`
