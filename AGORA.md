@@ -310,6 +310,8 @@ Hatás:
   rovarrajok elkerülik.
 ```
 
+<br />
+
 ---
 ## Faj érzék fortélyok
 
