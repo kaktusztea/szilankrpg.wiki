@@ -20,10 +20,16 @@
 
 `A)` Kössük be őket `1:1` egy új, `3` fokú Státusz alá:
 
-`Vérző (1,2,3)  -- Vérzés(1,2,3)`:
-- Vérzés (1) gyenge: legnagyobb seb legalább`5 ÉP`
-- Vérzés (2) közepes: legnagyobb seb legalább`10 ÉP`
-- Vérzés (3) erős: legnagyobb seb legalább`20 ÉP`
+`Vérző (1,2,3)`  → [Vérzés(1,2,3)](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-v%C3%A9rz%C3%A9s---gyenge )
+- Vérzés (1) gyenge:
+  - Feltétel (új): legnagyobb seb legalább`5 ÉP`
+  - Hatás: `-1 ÉP / 10 perc` (harcban nem számít)
+- Vérzés (2) közepes:
+  - Feltétel (új): legnagyobb seb legalább`10 ÉP`
+  - Hatás: `-1 ÉP / 2 kör`
+- Vérzés (3) erős:
+  - Feltétel (új): legnagyobb seb legalább`20 ÉP`
+  - Hatás: `-1 ÉP / kör`
 
 `B)` Töröljük ezeket a Hatásokat, már amúgy is elég szigorú a harcrendszer
 
