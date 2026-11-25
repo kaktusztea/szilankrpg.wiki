@@ -15,38 +15,43 @@
 - Jelenleg nincs bekötve egyik Státusz alá sem.
 - Talán némileg kapcsolódó Státusz: [Sérült(1,2,3)](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md#%EF%B8%8F-s%C3%A9r%C3%BClt-1-s3)
 
-### Tervek
 
-`A)` Kössük be őket `1:1` egy új, `3` fokú Státusz alá:
+### Hatás: Vérzés(1,2)
 
-A Kirurgia egyik fő skillje a vérzés elállítása.
+- `2 ÉP/kör`  → `3/4`-re csökkenti a harc hosszát (kb)  -- stat tesztelni
+# Agóra
 
-`Vérző (1,2,3)`  → [Vérzés(1,2,3)](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md#-v%C3%A9rz%C3%A9s---gyenge )
-- Vérzés (1) gyenge:
-  - Feltétel (új): legnagyobb seb legalább`5 ÉP`
-  - Hatás: `-1 ÉP / 10 perc` (harcban nem számít)
-- Vérzés (2) közepes:
-  - Feltétel (új): legnagyobb seb legalább`10 ÉP`
-  - Hatás: `-1 ÉP / 2 kör`
-- Vérzés (3) erős:
-  - Feltétel (új): legnagyobb seb legalább`20 ÉP`
-  - Hatás: `-1 ÉP / kör`
+🟡Márk 🟣Freevo 🟢Bálint 🔵Agóra-döntés
 
-`B)` Töröljük ezeket a Hatásokat, már amúgy is elég szigorú a harcrendszer
+## Képzettség review
 
+- [Kvantikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/kvantikum.md)
+- [Lexikum](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.szekunder/lexikum.md)
 
-🔵Agóra-döntés: legyen Manőver
+<br />
 
-`C)` Manőver: Véreztetés
-- Hatás: nincs fegyver sebzés, hanem Hatás ÉP rögtön
-- Státusz: Vérző (`1,2`)
-  - Vérzés - `1,2`
-    - `1`: `2 ÉP/kör`  → `3/4`-re csökkenti a harc hosszát (kb)
-    - `2`: `4 ÉP/kör`  → `1/2`-re csökkenti a harc hosszát (kb)
-- Szúró: mínusszal
-- Vágással
-  - Egyenes penge: alap
-  - Íves penge: bónusz
+---
+## Új Manőver: Véreztetés(1)
+
+- Hatás:
+  - Státusz: Vérző (1)
+  - nincs fegyver sebzés, hanem a fenti Hatás / kör alkalmazódik rögtön amíg el nem állítják a vérzést
+- Nehézség: `10`
+- Helyzetfüggő módosítók
+  - Szúró: `-2`
+  - Vágás egyenes penge: `+0`
+  - Vágás íves penge: `+2`
+
+## Új Manőver: Véreztetés(2)
+
+- Hatás:
+  - Státusz: Vérző (2)
+  - nincs fegyver sebzés, hanem a fenti Hatás / kör alkalmazódik rögtön amíg el nem állítják a vérzést
+- Nehézség: `12`
+- Helyzetfüggő módosítók
+  - Szúró: `-2`
+  - Vágás egyenes penge: `+0`
+  - Vágás íves penge: `+2`
 
 <br />
 
