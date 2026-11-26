@@ -1,6 +1,27 @@
-## Melyik Státusz csinál KÉ dobást vesztést?
+## Státuszok: "Szellemi képzettségpróbákra" (md) vs `szellemi_próba` (data)
 
-Ha egyáltalán.
+A Próba-kategóriák ökölszabálya (`010_11`) szerint a Szellemi próba Képzettség- ÉS Tulajdonságpróba is lehet (a dobás Tulajdonsága dönt). A data `szellemi_próba` célja így működik (`statusz-proba.ts` → `hatásVonatkozik`). A `082` Hatásai viszont "Szellemi **képzettség**próbákra" szólnak.
+
+Érintett (md szöveg → data cél: `szellemi_próba`):
+
+- Fizikai (1) Fáradtság, Fejfájás: Hátrány-1
+- Fizikai (2) Kimerültség: Hátrány-2
+- Indulat (3) Őrjöngés: Automatikus kudarc
+- Szellemi (2) Eltompultság: Hátrány-1
+- Szellemi (3) Delírium: Hátrány-2 (nem-mágikus)
+- Zavar (1) Kizökkent: Hátrány-2
+- Zavar (2) Megrendült: Automatikus kudarc
+
+Képzettségpróbán a kettő ugyanaz. A különbség a puszta Szellemi Tulajdonságpróba (Intelligencia, Emlékezet, Önuralom, Érzékenység). Ma a data szerint pl.:
+
+- fáradt karakter (Fizikai 1): Hátrány-1 egy sima Intelligencia-próbára
+- megrendült karakter (Zavar 2): automatikus kudarc minden Önuralom Tulajdonságpróbán (Késztetésnek ellenállás is)
+- őrjöngő karakter (Indulat 3): automatikus kudarc minden Érzékenység-próbán
+
+Nyitott döntés:
+
+- ⭕ (A) md igazodik a data-hoz: a 7 helyen "Szellemi próbákra" (Delírium: "Nem-mágikus szellemi próbákra"). Data/kód nem változik, a `030_07` kivonat maradhat. Következetes az ökölszabállyal.
+- ⭕ (B) data igazodik a md-hez: új próba-cél (pl. `szellemi_képzettségpróba`: csak Képzettségpróba + Szellemi Tulajdonság) az `esemenyek.yaml`-ba és a `hatásVonatkozik`-ba, a 7 előfordulás cél-cseréje, regressziós snapshot frissítés. A Szellemi Tulajdonságpróbák kiesnek.
 
 <br />
 
