@@ -1,11 +1,14 @@
-## Agóra feldolgozása
+## Melyik Státusz csinál KÉ dobást vesztést?
 
-Beírni mindent.
+Ha egyáltalán.
+
+<br />
 
 ---
-## Webapp: Véreztetés módosító auto-választás fegyver jelleg alapján
+## Webapp: Véreztetés manőver módosító auto-választás fegyver jelleg alapján
 
 Véreztetés (1) / (2) "Fegyver sebzés típus" Helyzetfüggő módosító (`-2` Szúró, `0` Vágás egyenes penge, `+2` Vágás íves penge) jelenleg kézi sor.
+
 A fegyvermódoknak van `jelleg` mezője (`szúró` / `vágó-egyenes` / `vágó-íves` / `zúzó`, `fegyverek_v2.json`), ezzel automatikusan előválasztható.
 
 - Új feltétel-prefix: `fegyver_sebzésjelleg:<jelleg>` (`konstansok.yaml` → `feltétel_prefixek`, az `ellenfél_fegyver_sebzésjelleg` párja)
@@ -23,10 +26,23 @@ Nyitott döntések:
 <br />
 
 ---
+## Fortélyok kiterjesztéslistája ábra
+
+Aktualizálni.
+
+Vagy legyen code block helyette?
+
+<br />
+
+---
 
 ## Vajákos-készítmény-generátor
 
-[STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
+Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
+
+❓Kérdés: Legyen ez egy közös vajákos-alkímia-készítmény generátor❓
+- Vannak készítmények, amikbe mindkettő kellhet
+- Talán egyszerű, mint 2 külön generátor
 
 <br />
 
@@ -34,40 +50,6 @@ Nyitott döntések:
 ## Alkimista készítmény generátor
 
 Kitalálni. A Vajákos-készítmény-generátor mintájára.
-
-<br />
-
----
-## Fortély kiterjesztés: statikus bónusz vagy E/H
-
-🔵Agóra-döntés: Csináltatni statisztikákat. Játékkos feeling-et is figyelembe venni.
-
-Most E/H, de a statikus bónuszt beszéltük meg. Viszont: lehet, hogy mégis maradjunk az E/H metódusnál.
-
-- `revert 17d7a1fe`
-- webapp alatt is
-- Még 1x átgondolni
-- Hány 2 fokú fortély terjeszt ki most? `7 db`.
-
-```
-1. statikus bónusz:
-   letilt; -3;+2
-      --- ezt beszéltük meg, de billegősen
-2. E/H
-   letilt, Hátrány-2; semmi; Előny+1
-      --- most ezen vagyunk, webapp is
-```
-
-
-
-<br />
-
----
-## Review: Freevo ADR
-
-[ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
-
- Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
 
 <br />
 
@@ -116,6 +98,13 @@ Mert eléggé egyenlőtlen
 <br />
 
 ---
+## Státusz változások webapp alatt
+
+Adj példákat: hogy tesztelhetem a webapp felületén a Státusz változásokat?
+
+<br />
+
+---
 ## [Feature tesztek](feature.teszt)
 
 Elvégezni.
@@ -123,8 +112,8 @@ Elvégezni.
 <br />
 
 ---
-## Példamérgek
+## Méreglista
 
-Létrehozni őket.
+Létrehozni konkrét mérgeket.
 
 ---

@@ -1,4 +1,5 @@
 ## Tervezésnapló: Képzettségpróbák bónuszlimitje
+
 **2026-11-11** · 🚧 DRAFT — Agóra elé kerül
 
 A képzettségpróbákra sok forrásból érkezhet pozitív módosító: fortély-kiterjesztés, helyzetfüggő módosító, felszerelés, társ segítése, mágia, karma, háttér, mesterbónusz. Ezeket úgy kell összehangolni, hogy maximálva legyen az összeadódó statikus bóniszok értéke, hogy ne lehessen ilyen módon elinflálni a k10 dobás értékét.
@@ -38,7 +39,7 @@ Példa: `Természetjárás 6 + Érzékenység +1 = 7`. Egy `15`-ös (Nagyon neh�
 Minden pozitív módosító, ami a képzettségpróbát éri:
 
 - Helyzetfüggő módosítók (időjárás, felszerelés, környezet, hírnév, stb.)
-- Fortély-kiterjesztések (`Előny+1 = +1`, `Előny+2 = +2`)
+- Fortély-kiterjesztések (statikus módosító: `2.fok` → `+2`; `md/030_08_01`)
 - Társak segítése (Asszisztencia)
 - Mágikus/szakrális buffok
 - Karma, háttér, numerikus mesterbónusz
@@ -78,7 +79,7 @@ A pozitív módosítókat forrás szerint külön plafonolja, majd az összeget 
 
 ```text
 Helyzetfüggő módosító: max +3
-Fortély-kiterjesztés:   max +3 (Előny formában is)
+Fortély-kiterjesztés:   max +3
 Felszerelés:            max +3
 Társak segítése:        max +3
 Mágia / karma / háttér: max +3
