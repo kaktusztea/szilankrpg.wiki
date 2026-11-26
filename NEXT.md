@@ -1,3 +1,8 @@
+## Agóra feldolgozása
+
+Beírni mindent.
+
+---
 ## Webapp: Véreztetés módosító auto-választás fegyver jelleg alapján
 
 Véreztetés (1) / (2) "Fegyver sebzés típus" Helyzetfüggő módosító (`-2` Szúró, `0` Vágás egyenes penge, `+2` Vágás íves penge) jelenleg kézi sor.
