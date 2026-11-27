@@ -51,15 +51,6 @@ Nyitott döntések:
 <br />
 
 ---
-## Fortélyok kiterjesztéslistája ábra
-
-Aktualizálni.
-
-Vagy legyen code block helyette?
-
-<br />
-
----
 
 ## Vajákos-készítmény-generátor
 
