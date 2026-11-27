@@ -18,7 +18,11 @@ Képzettségpróbán a kettő ugyanaz. A különbség a puszta Szellemi Tulajdon
 - megrendült karakter (Zavar 2): automatikus kudarc minden Önuralom Tulajdonságpróbán (Késztetésnek ellenállás is)
 - őrjöngő karakter (Indulat 3): automatikus kudarc minden Érzékenység-próbán
 
-Nyitott döntés:
+#### Hatás követelmény
+
+legyen bevitt seb (páncélon átment)
+
+#### Nyitott döntések
 
 - ⭕ (A) md igazodik a data-hoz: a 7 helyen "Szellemi próbákra" (Delírium: "Nem-mágikus szellemi próbákra"). Data/kód nem változik, a `030_07` kivonat maradhat. Következetes az ökölszabállyal.
 - ⭕ (B) data igazodik a md-hez: új próba-cél (pl. `szellemi_képzettségpróba`: csak Képzettségpróba + Szellemi Tulajdonság) az `esemenyek.yaml`-ba és a `hatásVonatkozik`-ba, a 7 előfordulás cél-cseréje, regressziós snapshot frissítés. A Szellemi Tulajdonságpróbák kiesnek.
