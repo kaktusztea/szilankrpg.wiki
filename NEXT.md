@@ -18,10 +18,6 @@ Képzettségpróbán a kettő ugyanaz. A különbség a puszta Szellemi Tulajdon
 - megrendült karakter (Zavar 2): automatikus kudarc minden Önuralom Tulajdonságpróbán (Késztetésnek ellenállás is)
 - őrjöngő karakter (Indulat 3): automatikus kudarc minden Érzékenység-próbán
 
-#### Hatás követelmény
-
-legyen bevitt seb (páncélon átment)
-
 #### Nyitott döntések
 
 - ⭕ (A) md igazodik a data-hoz: a 7 helyen "Szellemi próbákra" (Delírium: "Nem-mágikus szellemi próbákra"). Data/kód nem változik, a `030_07` kivonat maradhat. Következetes az ökölszabállyal.
@@ -41,7 +37,11 @@ A fegyvermódoknak van `jelleg` mezője (`szúró` / `vágó-egyenes` / `vágó-
 - `manoverek.yaml`: `véreztetés_1` / `véreztetés_2` sorai kapják meg a feltételt
 - Unit teszt + `engine_spec.md` §42 prefixlista + `AGENTS.md` "Feltétel rendszer"
 
-Nyitott döntések:
+### Hatás követelmény
+
+legyen bevitt seb (páncélon átment)
+
+### Nyitott döntések
 
 - ⭕ Melyik mód számít?
   - (a) mindig az elsődleges mód (kicsi változtatás, másodlagos módnál kézi átkattintás)
