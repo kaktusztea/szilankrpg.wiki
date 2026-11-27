@@ -4,6 +4,18 @@
 
 <br />
 
+---
+## Mielőtt nekikezdünk...
+
+Táblás legyen/ne-legyen megbeszélés.\
+Max 3-3 mondat a mágiáról és világról, amihez mindig vissza tudunk nyúlni.
+
+- Mágia premissza
+- Világ premissza
+
+<br />
+
+---
 ## Feltételek a mágiában. IF-THEN-ELSE legyen?
 
 🟢Bálint: `1 db` **IF** lehessen egy varázslatban / varázshatásban

@@ -51,6 +51,18 @@ Nyitott döntések:
 <br />
 
 ---
+## Vérzés Hatások (1,2)
+
+- közepes: `-2 ÉP / kör`
+- erős: `-4 ÉP / kör`
+
+Ezt hangolni:
+- közepes: `X kör` alatt kivérzik egy átlagember (`40 ÉP`)
+- erős: `Y kör` alatt kivérzik egy átlagember (`40 ÉP`)
+
+<br />
+
+---
 
 ## Vajákos-készítmény-generátor
 
