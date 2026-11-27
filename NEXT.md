@@ -60,6 +60,15 @@ Ezt hangolni:
 - közepes: `X kör` alatt kivérzik egy átlagember (`40 ÉP`)
 - erős: `Y kör` alatt kivérzik egy átlagember (`40 ÉP`)
 
+🟡Márk:
+
+```
+(1) 75%
+(2) 50%
+```
+
+"A száz százalék az, amennyi kör alatt átlagosan le lehet verni az Ép-jét (nem a Vé-jét) maxról 0-ra. Ezt a vérzés ennyi időre csökkenti (továbbra is verik le az Ép-jét). Ezt AI tudja kiszámolni, mert sokváltozós egyenlet ez, és rengeteg harc átlagát kell nézni. Érdemes lenne headlessben futtatni erre teszteket a karakteralkotóban."
+
 <br />
 
 ---
