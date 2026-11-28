@@ -1,21 +1,3 @@
-## Vajákos-készítmény-generátor
-
-Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
-
-❓Kérdés: Legyen ez egy közös vajákos-alkímia-készítmény generátor❓
-- Vannak készítmények, amikbe mindkettő kellhet
-- Talán egyszerű, mint 2 külön generátor
-
-<br />
-
----
-## Alkimista készítmény generátor
-
-Kitalálni. A Vajákos-készítmény-generátor mintájára.
-
-<br />
-
----
 ## Hangolás: Fegyver értékek
 
 DEVSTATE elem: "Fegyverek: hangolás és utómunka"
@@ -56,6 +38,24 @@ Mert eléggé egyenlőtlen
 ### ❗Összehasonlítás
 
  A régi fegyver v1 értékekkel.
+
+<br />
+
+---
+## Vajákos-készítmény-generátor
+
+Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
+
+❓Kérdés: Legyen ez egy közös vajákos-alkímia-készítmény generátor❓
+- Vannak készítmények, amikbe mindkettő kellhet
+- Talán egyszerű, mint 2 külön generátor
+
+<br />
+
+---
+## Alkimista készítmény generátor
+
+Kitalálni. A Vajákos-készítmény-generátor mintájára.
 
 <br />
 
