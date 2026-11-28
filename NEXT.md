@@ -1,22 +1,26 @@
 ## Vérzés Hatások (1,2)
 
-- közepes: `-2 ÉP / kör`
-- erős: `-4 ÉP / kör`
+Jelenleg:
+- közepes: `-2 ÉP / kör`   (X=-2)
+- erős: `-4 ÉP / kör`          (
 
-⭕ Véreztetés Hatás követelmény: legyen bevitt seb (páncélon átment)?
+### A) A fenti értékeket hangolni
 
-Ezt hangolni:
-- közepes: `X kör` alatt kivérzik egy átlagember (`40 ÉP`)
-- erős: `Y kör` alatt kivérzik egy átlagember (`40 ÉP`)
+- közepes: `X kör` alatt kivérzik egy átlagember (`28 ÉP`)  -- ehhez igazítani fenn a jelenleg `-2` értéket
+- erős: `Y kör` alatt kivérzik egy átlagember (`28 ÉP`)  -- ehhez igazítani fenn a jelenleg `-4` értéket
 
-🟡Márk:
+🟡Márk javaslata az értékek kidertésére, behangolására:
 
 ```
 (1) 75%
 (2) 50%
 ```
 
-"A száz százalék az, amennyi kör alatt átlagosan le lehet verni az Ép-jét (nem a Vé-jét) maxról 0-ra. Ezt a vérzés ennyi időre csökkenti (továbbra is verik le az Ép-jét). Ezt AI tudja kiszámolni, mert sokváltozós egyenlet ez, és rengeteg harc átlagát kell nézni. Érdemes lenne headlessben futtatni erre teszteket a karakteralkotóban."
+"A száz százalék az, amennyi kör alatt átlagosan le lehet verni az ÉP-jét (nem a VÉ-jét) maxról 0-ra egy átlagembernek (`28 ÉP`). Ezt a Vérzés a fenti százalék időre csökkenti (továbbra is verik le az ÉP-jét).
+Ezt AI tudja kiszámolni, mert sokváltozós egyenlet ez, és rengeteg harc átlagát kell nézni. Érdemes lenne headlessben futtatni erre teszteket a karakteralkotóban."
+
+### B)
+⭕ Véreztetés Hatás követelmény: legyen bevitt seb (páncélon átment)?
 
 <br />
 
