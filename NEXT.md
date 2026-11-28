@@ -104,13 +104,6 @@ Mert eléggé egyenlőtlen
 <br />
 
 ---
-## Státusz változások webapp alatt
-
-Adj példákat: hogy tesztelhetem a webapp felületén a Státusz változásokat?
-
-<br />
-
----
 ## [Feature tesztek](feature.teszt)
 
 Elvégezni.
