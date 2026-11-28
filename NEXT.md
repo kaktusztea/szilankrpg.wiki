@@ -9,12 +9,9 @@ A fegyvermódoknak van `jelleg` mezője (`szúró` / `vágó-egyenes` / `vágó-
 - `manoverek.yaml`: `véreztetés_1` / `véreztetés_2` sorai kapják meg a feltételt
 - Unit teszt + `engine_spec.md` §42 prefixlista + `AGENTS.md` "Feltétel rendszer"
 
-### Hatás követelmény
-
-legyen bevitt seb (páncélon átment)
-
 ### Nyitott döntések
 
+- Hatás követelmény: legyen bevitt seb (páncélon átment)
 - ⭕ Melyik mód számít?
   - (a) mindig az elsődleges mód (kicsi változtatás, másodlagos módnál kézi átkattintás)
   - (b) a Manőver popup is kap módválasztót több módú fegyvernél (pl. Kés: íves vágás / szúrás), az előválasztás ahhoz igazodik. Most a választott aktor csak a Támadó dobás popupban él (lokális state), sessionben nincs.
