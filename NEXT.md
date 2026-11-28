@@ -1,3 +1,19 @@
+## Manőverek
+
+Lehet, hogy hatásukban több **Státuszt** / **Harci helyzetet** kéne okozniuk.
+
+#### Ha nyakadba ugrottak (manőverrel) sikeresen
+
+Ekkorr más ellenfelekkel szemben milyen büntit kapsz?
+- Státusz: Blokkolt (1) Közepesen -- vagy ez mindenki ellen?
+
+#### Belharcban vagy
+
+Ilyenkor mások ellen (akik nem belharcolnak veled) full harcértékkel harcolsz. Ezt egyértelműsíteni.
+
+<br />
+
+---
 ## Hangolás: Fegyver értékek
 
 DEVSTATE elem: "Fegyverek: hangolás és utómunka"
