@@ -1,8 +1,8 @@
 ## Vérzés Hatások (1,2)
 
 Jelenleg:
-- közepes: `-2 ÉP / kör`   (X=-2)
-- erős: `-4 ÉP / kör`          (
+- közepes: `-2 ÉP / kör`
+- erős: `-4 ÉP / kör`
 
 ### A) A fenti értékeket hangolni
 
