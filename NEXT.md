@@ -4,6 +4,9 @@ DEVSTATE elem: "Fegyverek: hangolás és utómunka"
 
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
 
+Vegyél tapasztalatot a 16. századi középkori fegyverekből, klasszikus fantasy szerepjátékokból.
+Ezek lenn még csak kezdeti javaslatok. Bővítsd, ha szükségesnek látod (nem muszáj).
+
 - Manőver Áttörés alkalmas
   - Megkapják fegyverek
     - közepes pajzs
@@ -12,7 +15,7 @@ DEVSTATE elem: "Fegyverek: hangolás és utómunka"
 - Manőver Csonkolás alkalmas
   - Megkapják fegyverek:
     - ⭕ ???
-- - név: Manőver Lovas megakasztása
+- Manőver Lovas megakasztása
   - Megkapják fegyverek:
     - Pika
     - ⭕ ???
