@@ -1,10 +1,14 @@
 ## Manőverek
 
-Lehet, hogy hatásukban több **Státuszt** / **Harci helyzetet** kéne okozniuk. Végigmenni a manővereken és a Státuszokon/Harci helyzeteken.
+Pár belharcos manőver lehet , hogy **Státuszt**** kéne okoznia.
 
-#### Ha nyakadba ugrottak (manőverrel) sikeresen
+- Feszítés, Leszorítás
+- Kéztörés
+- Lábtörés
 
-Ekkorr más ellenfelekkel szemben milyen büntit kapsz?
+#### Ha nyakadba ugrottak (manőverrel) sikeresen (áldozat)
+
+Ekkor más ellenfelekkel szemben milyen büntit kapsz?
 - Státusz: Blokkolt (1) Közepesen -- vagy ez mindenki ellen?
 
 <br />
