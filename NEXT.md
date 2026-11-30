@@ -1,15 +1,40 @@
-## Manőverek
+## Manőver: Kéztörés, Lábtörés
 
-Pár belharcos manőver lehet , hogy **Státuszt** kéne okoznia.
+**Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el. Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés nyitott:
 
-- Feszítés, Leszorítás
-- Kéztörés
-- Lábtörés
+- a Láb pontos hatásai (Mozgás - feleződik, TÉ hátrány, földre kerül-e);
+- a törés és a csonkolás egy Státusz legyen megjegyzéssel, vagy két fok.
 
-#### Ha nyakadba ugrottak (manőverrel) sikeresen (áldozat)
+#### Ötletem
 
-Ekkor más ellenfelekkel szemben milyen büntit kapsz?
-- Státusz: Blokkolt (1) Közepesen -- vagy ez mindenki ellen?
+```
+Kéztörés
+  a) Semmi
+  b) Harci helyzet: Gyengébb kéz
+
+Lábtörés
+  Mozgás - feleződik (de ez Hatás és ide Státusz kell)
+```
+
+<br />
+
+---
+## Nem használt Hatások
+
+- `VÉ csökkentés bónusz +[1;2]`
+  - a katalógusban senki nem hivatkozik rá.
+  - Ugyanezt a fogalmat a Láthatatlan - részlegesen / teljesen és a Lények méret különbsége saját, beágyazott `vé_csökkentés` sorral írja le.
+  - A Hatás maga csak felirat (`szöveges`).
+- VÉ csökkentés: X
+  - csak az md hivatkozik rá a Fegyverviszonynál (`064_02_03`), az adatban senki. Ez is csak felirat.
+  - A Hatások alól ki kéne törölni.
+
+<br />
+
+---
+## Manőverek és Státuszok
+
+Vannak még Manőverek, amik Státuszokat, vagy Harci helyzeteket kéne okozzanak szerinted?
 
 <br />
 
