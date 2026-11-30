@@ -1,6 +1,6 @@
 ## Manőverek
 
-Pár belharcos manőver lehet , hogy **Státuszt**** kéne okoznia.
+Pár belharcos manőver lehet , hogy **Státuszt** kéne okoznia.
 
 - Feszítés, Leszorítás
 - Kéztörés
