@@ -19,15 +19,12 @@ Lábtörés
 <br />
 
 ---
-## Nem használt Hatások
 
-- `VÉ csökkentés bónusz +[1;2]`
-  - a katalógusban senki nem hivatkozik rá.
-  - Ugyanezt a fogalmat a Láthatatlan - részlegesen / teljesen és a Lények méret különbsége saját, beágyazott `vé_csökkentés` sorral írja le.
-  - A Hatás maga csak felirat (`szöveges`).
-- VÉ csökkentés: X
-  - csak az md hivatkozik rá a Fegyverviszonynál (`064_02_03`), az adatban senki. Ez is csak felirat.
-  - A Hatások alól ki kéne törölni.
+### Taktika kötelező: X
+
+- Félelem (1)(2), Indulat (1)(2)
+- kikényszerítés a taktika-pickerben.
+- Előbb meg kell nézni, mennyi van már kész, mert létezik egy `kotelezo-taktika.test.ts`.
 
 <br />
 
