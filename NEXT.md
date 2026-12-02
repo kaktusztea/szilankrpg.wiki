@@ -1,6 +1,7 @@
 ## Manőver: Kéztörés, Lábtörés
 
-**Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el. Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés nyitott:
+**Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el.
+Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés nyitott:
 
 - a Láb pontos hatásai (Mozgás - feleződik, TÉ hátrány, földre kerül-e);
 - a törés és a csonkolás egy Státusz legyen megjegyzéssel, vagy két fok.
@@ -15,16 +16,6 @@ Kéztörés
 Lábtörés
   Mozgás - feleződik (de ez Hatás és ide Státusz kell)
 ```
-
-<br />
-
----
-
-### Taktika kötelező: X
-
-- Félelem (1)(2), Indulat (1)(2)
-- kikényszerítés a taktika-pickerben.
-- Előbb meg kell nézni, mennyi van már kész, mert létezik egy `kotelezo-taktika.test.ts`.
 
 <br />
 
