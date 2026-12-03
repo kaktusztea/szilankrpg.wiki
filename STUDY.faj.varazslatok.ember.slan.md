@@ -17,7 +17,7 @@
   - De ez egy passzív, állandó dolog legyen? Vagy:
   - X Erősségű, alapból 1 percig él. De amint Szabad varázslat lesz, korlátlan ideig működhet. Amíg aktív, addig nem lehet mást varázsolni.
 - Hanzó vágása (??)
-- Lándzsarúgás: az adott támadásra a pengehossz 3
+- Lándzsarúgás: az adott támadásra a fegyverhossz 9
 - Pengén állás
   - Ideiglenesen lefegyverzés is
   - Nem tudja kihúzni a lába alól a pengét az ellenfél. Csak ha az alkalmazó elengedi.
@@ -205,13 +205,13 @@ A Puszta kéz értékei emelkednek.
 ```
 Erősség: ⭕
 Komplexitás: ⭕
-  9: 0.5 penge
- 12: 1 penge
- 15: 1.5 penge
- 18:   2 penge
+  9: fegyverhossz 2
+ 12: fegyverhossz 3
+ 15: fegyverhossz 5
+ 18: fegyverhossz 7
 ```
 
-Puszta kéz "pengehossza" nagyobb mint `+0`
+A Puszta kéz fegyverhossza a táblázat szerinti értékre nő.
 
 <br />
 
