@@ -22,7 +22,9 @@ Lábtörés
 ---
 ## Manőverek és Státuszok
 
-Vannak még Manőverek, amik Státuszokat, vagy Harci helyzeteket kéne okozzanak szerinted?
+
+
+### Vannak még Manőverek, amik Státuszokat, vagy Harci helyzeteket kéne okozzanak?
 
 `1.` Leütés hátulról: a szöveg "Bódultság státuszt" és "Ájulást" említ. Mindkettő létezik az eszmélet státuszban (fok 1 Bódultság, fok 3 Ájulás). Ezt kellene névvel és fokkal megadni.
 
@@ -35,11 +37,20 @@ Vannak még Manőverek, amik Státuszokat, vagy Harci helyzeteket kéne okozzana
 
 `5.` Lánccsapda: a szöveg Helyhez kötve-t ír, és a helyzetben az "Okozza" jegyzet is megvan. Ez rendben van. A foglyul ejtett fegyver állapotára viszont nincs helyzet. A Lefegyverzés +5 sora ezt kézzel kapcsolja.
 
-
 #### "Orvtámadás harci helyzet" és "Belharci helyzet" követelmények
 
 Típus: "egyéb" jelenleg, tehát informatívak.\
 Ha ezek helyzet-ellenőrzésre kapnának típust, gépileg is kiértékelhetők lennének. Ez a másik irány (manőver követeli a helyzetet), nem a most kérdezett.
+
+### webapp mechanika bekötés
+
+❓ A kódban nincs manőver-id-hez kötött helyzetkiváltás ❓
+
+Passzív Manőver sikere esetén (ami nekem rossz):
+- Státusz / Harci helyzet hatások bekapcsolnak
+
+Aktív Manőver sikere esetén (ami nekem jó):
+- Szöveges formában az eredménynél, hogy a másik félnek mit kell bekapcsolnia
 
 
 <br />
