@@ -24,6 +24,24 @@ Lábtörés
 
 Vannak még Manőverek, amik Státuszokat, vagy Harci helyzeteket kéne okozzanak szerinted?
 
+`1.` Leütés hátulról: a szöveg "Bódultság státuszt" és "Ájulást" említ. Mindkettő létezik az eszmélet státuszban (fok 1 Bódultság, fok 3 Ájulás). Ezt kellene névvel és fokkal megadni.
+
+`2.` Leforgatás/Irányítás: a szöveg "Leszorított ellenfél" és "Leszorított állapot", pedig az új helyzetek neve
+  Leszorítva - harcol és Leszorítva - tehetetlen. A +4 módosító sorának nincs feltétel-e, így nem kapcsol be magától, mint a többi helyzetfüggő sor.
+
+`3.` Rávetődés hátulról (mindkét változat) és Mögékerülés: a szöveg szerint belharci szituáció és hátulról bónusz jár. A Rávetődések esetén a belharci_helyzet és a hátulról helyzetet kellene megnevezni. A Mögékerülésnél a Hátulról helyzet jár.
+
+`4.` Földre vivő manőverek: Földrevitel, Lábkirántás szálfegyverrel, Pajzzsal felöklelés, Átdobás, Gáncsolás, Lóhátról lerántás. Mind "Földön fekve módosítók"-at említ, ez rendben van. A földön_fekve helyzetnek viszont nincs "Okozza / Megszűnteti" jegyzete, a Felállás földről sem hivatkozik rá.
+
+`5.` Lánccsapda: a szöveg Helyhez kötve-t ír, és a helyzetben az "Okozza" jegyzet is megvan. Ez rendben van. A foglyul ejtett fegyver állapotára viszont nincs helyzet. A Lefegyverzés +5 sora ezt kézzel kapcsolja.
+
+
+#### "Orvtámadás harci helyzet" és "Belharci helyzet" követelmények
+
+Típus: "egyéb" jelenleg, tehát informatívak.\
+Ha ezek helyzet-ellenőrzésre kapnának típust, gépileg is kiértékelhetők lennének. Ez a másik irány (manőver követeli a helyzetet), nem a most kérdezett.
+
+
 <br />
 
 ---
