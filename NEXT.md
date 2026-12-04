@@ -40,16 +40,7 @@ Lábtörés
 Típus: "egyéb" jelenleg, tehát informatívak.\
 Ha ezek helyzet-ellenőrzésre kapnának típust, gépileg is kiértékelhetők lennének. Ez a másik irány (manőver követeli a helyzetet), nem a most kérdezett.
 
-### webapp mechanika bekötés
-
-❓ A kódban nincs manőver-id-hez kötött helyzetkiváltás ❓
-
-Passzív Manőver sikere esetén (ami nekem rossz):
-- Státusz / Harci helyzet hatások bekapcsolnak
-
-Aktív Manőver sikere esetén (ami nekem jó):
-- Szöveges formában az eredménynél, hogy a másik félnek mit kell bekapcsolnia
-
+Ezek már be lettek közben kötve?
 
 <br />
 
