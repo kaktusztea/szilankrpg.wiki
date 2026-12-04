@@ -22,8 +22,6 @@ Lábtörés
 ---
 ## Manőverek és Státuszok
 
-
-
 ### Vannak még Manőverek, amik Státuszokat, vagy Harci helyzeteket kéne okozzanak?
 
 `1.` Leütés hátulról: a szöveg "Bódultság státuszt" és "Ájulást" említ. Mindkettő létezik az eszmélet státuszban (fok 1 Bódultság, fok 3 Ájulás). Ezt kellene névvel és fokkal megadni.
