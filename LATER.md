@@ -4,14 +4,61 @@
 
 ## ⚜️ Webapp DEVSTATE
 
-```
-Good  to have
- - Harc alakzatban (§28)
- - Méreggenerátor (§39)
- - Harcszimulátor fejlesztése
-   - Hogy minél több szituációt le tudjunk fedni.
-   - Lehet, hogy nekem kéne konkrét helyzeteket leírni.
-```
+Nem sürgős webapp-fejlesztések. Ma semmit nem számolnak rosszul, csak hiányoznak.
+
+<br />
+
+---
+## Harc alakzatban (§28)
+
+Az alakzatban harcoló csapat (3-20 fő) közös Támadó / Védekező szintet és közös TÉ / VÉ-t kap. Az Alakzatharc képzettség már működik, maga az alakzat még nincs a webappban.
+
+Előfeltétel: a [Harc alakzatban](https://github.com/kaktusztea/szilankrpg/blob/master/md/065_04_harc_alakzatban.md) fejezet véglegesítése.
+
+Teendők:
+
+- [ ] alakzat-típusok listájának bővítése
+- [ ] KM-eszköz: NJK alakzat kalkulátor
+- [ ] "Alakzat ellen" harci helyzet (mérsékelt VÉ csökkentés, egyes taktikák tiltása)
+- [ ] Fárasztó, Kezdeményező, Kiváró és Visszafogott taktika tiltása alakzat ellen
+
+Kapcsolódik: [Alakzatharc teszt](feature.teszt#alakzatharc-teszt)
+
+<br />
+
+---
+## Méreggenerátor (§39)
+
+KM-eszköz, amely a [méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_mereggenerator.md) alapján összerak egy mérget, és kiszámolja a komplexitását és a keveréshez szükséges szintet.
+
+Teendők:
+
+- [ ] a méreg-paraméterek táblái adatként
+- [ ] a generátor felülete
+- [ ] kész mérgek a [példamérgekből](https://github.com/kaktusztea/szilankrpg/blob/master/md/148_peldamergek.md)
+
+Kapcsolódik: [Méreglista](NEXT#méreglista) (NEXT)
+
+<br />
+
+---
+## Ellenfél statblokk nézet
+
+Ma a webapp csak a saját karaktert ismeri, ezért az ellenféltől függő hatásokat a KM-nek kell fejben tartania (például a sebzésjelleg és az ellenfél páncélja, az ellenfél harci helyzete, a Precíz támadás lefedettség-sora).
+
+Ötlet: egy KM-nézet, ahol megadható az ellenfél néhány értéke (páncél, SFÉ, VÉ, harci helyzet), és ezek a hatások maguktól kiszámolódnak.
+
+Előtte el kell dönteni: hol tárolódik, csak harc idejére vagy NJK-ból töltve, mennyire részletes.
+
+<br />
+
+---
+## Fegyverek véglegesítése, egyedi fegyver
+
+- [ ] Mind a 67 fegyver értékei még "nyers" (`raw`) állapotúak. Balansz után véglegesíteni kell őket. Eszköz: a fegyvergenerátor szimulátora, l. [STUDY.fegyvergenerator_harcszimulacio](STUDY.fegyvergenerator_harcszimulacio).
+- [ ] Egyedi (generált) fegyver a karakterben. Nyitott, hogy a webapp előre vagy futás közben számolja ki, l. [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2) 4a.
+
+Kapcsolódik: [Hangolás: Fegyver értékek](feature.teszt#hangolás-fegyver-értékek)
 
 <br />
 
@@ -23,9 +70,13 @@ Elkészíteni.
 <br />
 
 ---
-## [STUDY.szabalykonyv_todo_audit](STUDY.szabalykonyv_todo_audit)
+## Szabálykönyv: hiányzó részek
 
-Pótolni a hiányzó részeket.
+A szabálykönyvben ⭕-gal jelölt, még kitöltendő helyek (a misztikus fejezetek nélkül).
+
+- [Példa karakterek](https://github.com/kaktusztea/szilankrpg/blob/master/md/160_pelda_karakterek.md): a fejezet és a "Slan harcművészetet ismerő típusok" bevezetője hiányzik.
+- [Természetes páncél](https://github.com/kaktusztea/szilankrpg/blob/master/md/fortelyok.harci/termeszetes_pancel.md) fortély: a fokonkénti faj-háttér példák hiányosak (Sáskaharcos, Gyíklény ellenőrizendő, a 2. fokhoz nincs példa).
+- [Érzékelés, észlelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/szituaciok/erzekeles_eszleles_aktiv_passziv.md) szituáció: az érzékelés tágabb, általános szabályai (Hatodik érzék, mágikus érzékelés) még nincsenek összegyűjtve. Kapcsolódik: [FAQ: Hatodik érzék](#a-hatodik-érzék-az-vaaan).
 
 <br />
 
