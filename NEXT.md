@@ -63,10 +63,6 @@ Lábtörés
 
 ⭕ Állapot: nyitott. A Belharci helyzet követelmény már gépi, a Leszorítva helyzetek nincsenek bekötve.
 
-`4.` Földre vivő manőverek: Földrevitel, Lábkirántás szálfegyverrel, Pajzzsal felöklelés, Átdobás, Gáncsolás, Lóhátról lerántás. Mind "Földön fekve módosítók"-at említ, ez rendben van. A földön_fekve helyzetnek viszont nincs "Okozza / Megszűnteti" jegyzete, a Felállás földről sem hivatkozik rá.
-
-🟡 Állapot: részben kész. A Földrevitel gépileg Földön fekvést ad, a Felállás földről gépileg követeli és leveszi. Nyitott: a többi földre vivő manőver gépi hatása, és a földön_fekve helyzet "Okozza / Megszűnteti" jegyzete.
-
 `5.` Lánccsapda: a szöveg Helyhez kötve-t ír, és a helyzetben az "Okozza" jegyzet is megvan. Ez rendben van. A foglyul ejtett fegyver állapotára viszont nincs helyzet. A Lefegyverzés +5 sora ezt kézzel kapcsolja.
 
 ⭕ Állapot: nyitott.
@@ -102,14 +98,6 @@ Forrás: `work/headless-sim-terv.md` "Harci motor-hiányok" 5. (terv, előtte KM
 
 <br />
 
-### Vakharc - nyitott KM-kérdés
-
-Forrás: `work/headless-sim-terv.md` "Harci motor-hiányok" 1. (a kód kész, ez maradt).
-
-- Teljes Láthatatlan ellenfél félhomályban: megmarad-e a bónusza? Javaslat: igen, a Vakharc Hátrány-1 mellett.
-
-<br />
-
 ### Szituációk: gépi próbák és KM-átnézés
 
 Forrás: DEVSTATE, Headless sim.
@@ -136,16 +124,7 @@ Forrás: DEVSTATE, Headless sim, "Heterogén csapatok - maradék".
 - A beépített `taktikai_ai` célválasztása a Python-port, nincs saját közrefogó taktika (a külső irányító dönt).
 - Csapatharc összevetése a Python szimulátor csapatos forgatókönyveivel (az F4e csak párbajt mért).
 
-Kapcsolódik: [Agentic teszt](#agentic-teszt-lejátszatni-sok-játékot), [Harc teszt vezetővel](feature.teszt#harc-teszt-vezetővel) (feature.teszt)
-
-<br />
-
----
-## Manőver popup: kódba írt konstansok
-
-Forrás: DEVSTATE, Good to have.
-
-A `ManoverDobasPopup.tsx` `VÉGREHAJTÁS_KOCKA` (20), `ELLENPRÓBA_KOCKA` (10), `ELLENPRÓBA_NORMÁL_HIÁNY_EH` (-2) konstansai → `konstansok.yaml` (`manőver` blokk) + séma. Javaslat: refactorlog `2026-11-27.md` "Nem része".
+Kapcsolódik: [Headless sim: agent-csapat teszt](https://github.com/kaktusztea/szilankrpg/blob/master/data/docs/sim_agent_manual.md#127-agent-csapat-km--4-jk) (sim_agent_manual 12.7), [Harc teszt vezetővel](feature.teszt#harc-teszt-vezetővel) (feature.teszt)
 
 <br />
 
