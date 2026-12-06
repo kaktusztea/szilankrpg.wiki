@@ -1,12 +1,3 @@
-## Új Flag?
-
-Legyen olyan flag, hogy egyes Manővereknél az Ellenpróba fázisánál
-- automatikusan felugorjon a Helyzetfüggő módosító ablak
-- Példa: "Precíz támadás"
-
-<br />
-
------
 ## "Tőr, páncélszúró"
 
 Mi legyen vele Precíz támadás Manővernél?
