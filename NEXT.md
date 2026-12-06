@@ -65,20 +65,6 @@ Lábtörés
 
 A szimulátort érintő tételek: motor-hiányok (a szituáció-receptek ma kézi pótlást írnak elő), nyitott KM-kérdés, szituációk, a popupok és a sim közös kockázása.
 
-### Hajítás alkalmatlan fegyverrel - fortély nélkül
-
-Forrás: `work/headless-sim-terv.md` "Harci motor-hiányok" 4. (kész terv, jóváhagyásra vár).
-
-Ma a hajítás alkalmatlan fegyverrel / nem dobásra készített tárggyal fortély nélkül nem választható (a webappban sem).
-
-Terv (engine, webapp is):
-
-- `getAlkalmatlanInfo`: a lista a fortély elemein túl a karakter közelharci fegyvereit is adja (ismétlés és saját távfegyver-adattal rendelkezők, pl. Tőr, nélkül), az Alkalmi tárgy mindig választható.
-- A büntetés a meglévő harci helyzetből jön, a fortély enyhít.
-- Távharc fül: a csoport címe és a lista bővül, új képernyő nincs.
-
-<br />
-
 ### Pajzsrongáló / Pajzsbénító
 
 Forrás: `work/headless-sim-terv.md` "Harci motor-hiányok" 5. (terv, előtte KM-döntések kellenek).
