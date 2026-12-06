@@ -1,3 +1,20 @@
+## Új Flag?
+
+Legyen olyan flag, hogy egyes Manővereknél az Ellenpróba fázisánál
+- automatikusan felugorjon a Helyzetfüggő módosító ablak
+- Példa: "Precíz támadás"
+
+<br />
+
+-----
+## "Tőr, páncélszúró"
+
+Mi legyen vele Precíz támadás Manővernél?
+
+<br />
+
+---
+
 ## Manőver: Kéztörés, Lábtörés
 
 **Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el.
@@ -88,6 +105,18 @@ Mert eléggé egyenlőtlen
 ### ❗Összehasonlítás
 
  A régi fegyver v1 értékekkel.
+
+<br />
+
+---
+## Szabályok specben
+
+Minden webapp mechanika, ami nem tehető a rules.json-ba vagy máshova a data layerben, legyen meta-kóddal dokumentálva a engine_spec-ben. A cél: ha valaki újra fel akarja használni a motort, megtehesse.
+
+---
+## Egyszerűsítések
+
+Nézd át fejezetenként: milyen túlbonyolító kivételszabályok vannak, amik törölhetőek lennének?
 
 <br />
 
