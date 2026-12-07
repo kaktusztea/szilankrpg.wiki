@@ -1,24 +1,12 @@
 ## Manőverek és Státuszok
 
-#### `1.` Leütés hátulról
-
-a szöveg "Bódultság státuszt" és "Ájulást" említ. Mindkettő létezik az eszmélet státuszban (fok 1 Bódultság, fok 3 Ájulás). Ezt kellene névvel és fokkal megadni.
-
-⭕ Állapot: nyitott, nincs gépi hatása.
-
-#### `2.` Leforgatás/Irányítás
-
-A szöveg "Leszorított ellenfél" és "Leszorított állapot", pedig az új helyzetek neve Leszorítva - harcol és Leszorítva - tehetetlen. A +4 módosító sorának nincs feltétel-e, így nem kapcsol be magától, mint a többi helyzetfüggő sor.
-
-⭕ Állapot: nyitott. A Belharci helyzet követelmény már gépi, a Leszorítva helyzetek nincsenek bekötve.
-
-#### `3.` Lánccsapda
+#### `1.` Lánccsapda
 
 a szöveg Helyhez kötve-t ír, és a helyzetben az "Okozza" jegyzet is megvan. Ez rendben van. A foglyul ejtett fegyver állapotára viszont nincs helyzet. A Lefegyverzés +5 sora ezt kézzel kapcsolja.
 
 ⭕ Állapot: nyitott.
 
-#### `4.` Manőver: Kéztörés, Lábtörés
+#### `2.` Manőver: Kéztörés, Lábtörés
 
 **Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el.
 Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés nyitott:
