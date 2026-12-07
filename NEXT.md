@@ -1,24 +1,24 @@
-## "Tőr, páncélszúró"
+## Manőverek és Státuszok
 
-Mi legyen vele Precíz támadás Manővernél?
+#### `1.` Leütés hátulról
 
-Forrás: DEVSTATE, fegyverhangolás A) 4.
+a szöveg "Bódultság státuszt" és "Ájulást" említ. Mindkettő létezik az eszmélet státuszban (fok 1 Bódultság, fok 3 Ájulás). Ezt kellene névvel és fokkal megadni.
 
-Ötlet: Precíz támadás - pontra:
-- `+3` Helyzetfüggő módosító
-- `100 %` páncélfedésnél is használahtó
+⭕ Állapot: nyitott, nincs gépi hatása.
 
-Ötlet-2:
-- Ma `Átütés 0`, pedig a páncél réseinek áttörésére készült.
-- Javaslat:
-  - aktor `pengehegy-tőr` → `pengehegy-kard` (`TÉ3 VÉ3 SP+4 Át0` → `TÉ3 VÉ3 SP+5 Át1`)
-  - opcionálisan + `pontos` extra (Precíz támadás).
-- Ütközés: a [068_02](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_02_kozelharci_fegyverek.md) leírása szerint "rések közt beszúr", a [069_04](https://github.com/kaktusztea/szilankrpg/blob/master/md/069_04_vedett_terulet.md) szerint viszont `100%`-os lefedettségnél a páncél résein át nem lehet beszúrni. Melyik legyen a szabály?
+#### `2.` Leforgatás/Irányítás
 
-<br />
+A szöveg "Leszorított ellenfél" és "Leszorított állapot", pedig az új helyzetek neve Leszorítva - harcol és Leszorítva - tehetetlen. A +4 módosító sorának nincs feltétel-e, így nem kapcsol be magától, mint a többi helyzetfüggő sor.
 
----
-## Manőver: Kéztörés, Lábtörés
+⭕ Állapot: nyitott. A Belharci helyzet követelmény már gépi, a Leszorítva helyzetek nincsenek bekötve.
+
+#### `3.` Lánccsapda
+
+a szöveg Helyhez kötve-t ír, és a helyzetben az "Okozza" jegyzet is megvan. Ez rendben van. A foglyul ejtett fegyver állapotára viszont nincs helyzet. A Lefegyverzés +5 sora ezt kézzel kapcsolja.
+
+⭕ Állapot: nyitott.
+
+#### `4.` Manőver: Kéztörés, Lábtörés
 
 **Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el.
 Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés nyitott:
@@ -26,7 +26,7 @@ Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés ny
 - a Láb pontos hatásai (Mozgás - feleződik, TÉ hátrány, földre kerül-e);
 - a törés és a csonkolás egy Státusz legyen megjegyzéssel, vagy két fok.
 
-#### Ötletem
+Ötletem
 
 ```
 Kéztörés
@@ -36,26 +36,6 @@ Kéztörés
 Lábtörés
   Mozgás - feleződik (de ez Hatás és ide Státusz kell)
 ```
-
-<br />
-
----
-## Manőverek és Státuszok
-
-### Vannak még Manőverek, amik Státuszokat, vagy Harci helyzeteket kéne okozzanak?
-
-`1.` Leütés hátulról: a szöveg "Bódultság státuszt" és "Ájulást" említ. Mindkettő létezik az eszmélet státuszban (fok 1 Bódultság, fok 3 Ájulás). Ezt kellene névvel és fokkal megadni.
-
-⭕ Állapot: nyitott, nincs gépi hatása.
-
-`2.` Leforgatás/Irányítás: a szöveg "Leszorított ellenfél" és "Leszorított állapot", pedig az új helyzetek neve
-  Leszorítva - harcol és Leszorítva - tehetetlen. A +4 módosító sorának nincs feltétel-e, így nem kapcsol be magától, mint a többi helyzetfüggő sor.
-
-⭕ Állapot: nyitott. A Belharci helyzet követelmény már gépi, a Leszorítva helyzetek nincsenek bekötve.
-
-`5.` Lánccsapda: a szöveg Helyhez kötve-t ír, és a helyzetben az "Okozza" jegyzet is megvan. Ez rendben van. A foglyul ejtett fegyver állapotára viszont nincs helyzet. A Lefegyverzés +5 sora ezt kézzel kapcsolja.
-
-⭕ Állapot: nyitott.
 
 <br />
 
