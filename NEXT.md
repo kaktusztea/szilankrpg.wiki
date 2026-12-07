@@ -63,7 +63,7 @@ Lábtörés
 ---
 ## Headless sim
 
-A szimulátort érintő tételek: motor-hiányok (pajzs), a szituációk KM-átnézése, csapatharc-validálás.
+A szimulátort érintő tételek: motor-hiány (pajzs), csapatharc-validálás.
 
 ### Pajzsrongáló / Pajzsbénító
 
@@ -72,29 +72,7 @@ Forrás: `work/headless-sim-terv.md` "Harci motor-hiányok" 5. (terv, előtte KM
 - Karakter: új `pajzs.vé_levonás` (alap 0), a pajzs VÉ-jéből levonódik (min 0).
 - Pajzsrongáló: ha a cél pajzsot használ, és a k20 11-20: a pajzs VÉ -1 (véglegesen).
 - Pajzsbénító: lövés "pajzsba", találatnál nincs seb, a pajzs VÉ -3 / -5 + Blokkolt helyzet.
-
-<br />
-
-### Szituációk: gépi próbák és KM-átnézés
-
-Forrás: DEVSTATE, Headless sim.
-
-Állapot (2026-12-07): mind a 47 szituáció le van fedve a `data/sources/szituaciok.yaml`-ben.
-
-- 33 gépi próbával;
-- 10 sim-recepttel ("Nincs saját próba. Sim: ...");
-- 4 egyedi megoldással:
-  - `loveskiteres`: a `lövés` lépés `kitérés` mezője;
-  - `viz_alatt_birni_harcolni`: idő-szabály, víz alatti harc belharc-manőverrel;
-  - `human_tudomanyos_ismeretek`: képzettségpróba KM-nehézséggel;
-  - `pajzs_artalmatlanitasa`: ⭕ a Pajzs-VÉ csökkenése nincs modellezve, l. [Pajzsrongáló / Pajzsbénító](#pajzsrongáló--pajzsbénító).
-
-Kézi döntés marad (a recept szerint a teszter / KM adja meg):
-
-- `fegyverrantas`: a fegyverméret Hátránya és a fortély Előnye összevonva `eh`-ként; a kezdeményezés következménye;
-- `lovesz_nyul_fegyvereert_tamad_ra_harcos`: a lőfegyver mérete szerinti hátrány.
-
-⭕ Nyitott: KM-átnézés a 33 gépi próbára: a módosítók iránya (dobásra vagy célszámra hat) és a csoportok.
+- Ezzel válik gépivé a `pajzs_artalmatlanitasa` szituáció (az utolsó, amelyikhez a sim ma nem ad eszközt).
 
 <br />
 
