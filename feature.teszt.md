@@ -61,8 +61,7 @@ Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempo
    - `TÉ5 VÉ5 SP+7 Át2 Seb10` másfélkezes → `TÉ7 VÉ7 SP+8 Át2 Seb11` kétkezes
 3. **Harci kalapács: ma azonos a Buzogány, kétkezes-sel.** A harci kalapácsnak (bec de corbin, lucerni kalapács) tüskés hátoldala is van: második aktor `lándzsahegy-rövid-keskeny`, `akadály` 2 → 1.
    - zúzó `TÉ7 VÉ5 SP+9 Át0 Seb10` (elsődleges, változatlan) + szúró `TÉ7 VÉ7 SP+7 Át4 Seb10` (másodlagos, páncéltörő)
-4. **Tőr, páncélszúró: Átütés 0.** Külön elem: [NEXT](NEXT#tőr-páncélszúró).
-5. **Akadály egységesítése.** A hossz 7 körül vegyesen 1 és 2 szerepel. A 2 ("csak szekéren szállítható") az alabárdra / pikára illik, a kétkezes kardot vállon hordták: Kard, kétkezes 2 → 1. Alabárd, Pika marad 2.
+4. **Akadály egységesítése.** A hossz 7 körül vegyesen 1 és 2 szerepel. A 2 ("csak szekéren szállítható") az alabárdra / pikára illik, a kétkezes kardot vállon hordták: Kard, kétkezes 2 → 1. Alabárd, Pika marad 2.
 
 #### B) Realisztikusabbá tétel
 
