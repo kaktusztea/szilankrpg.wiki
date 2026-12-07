@@ -63,7 +63,7 @@ Lábtörés
 ---
 ## Headless sim
 
-A szimulátort érintő tételek: motor-hiányok (a szituáció-receptek ma kézi pótlást írnak elő), nyitott KM-kérdés, szituációk, a popupok és a sim közös kockázása.
+A szimulátort érintő tételek: motor-hiányok (pajzs), a szituációk KM-átnézése, csapatharc-validálás.
 
 ### Pajzsrongáló / Pajzsbénító
 
@@ -79,17 +79,22 @@ Forrás: `work/headless-sim-terv.md` "Harci motor-hiányok" 5. (terv, előtte KM
 
 Forrás: DEVSTATE, Headless sim.
 
-- `data/sources/szituaciok.yaml`: 33 / 47 szituációnak van gépi próbája, a harci / távharc szituációknak lépés-receptje. 14 hiányzik.
-- KM-átnézés kell: a módosítók iránya (dobásra vagy célszámra hat) és a csoportok.
+Állapot (2026-12-07): mind a 47 szituáció le van fedve a `data/sources/szituaciok.yaml`-ben.
 
-<br />
+- 33 gépi próbával;
+- 10 sim-recepttel ("Nincs saját próba. Sim: ...");
+- 4 egyedi megoldással:
+  - `loveskiteres`: a `lövés` lépés `kitérés` mezője;
+  - `viz_alatt_birni_harcolni`: idő-szabály, víz alatti harc belharc-manőverrel;
+  - `human_tudomanyos_ismeretek`: képzettségpróba KM-nehézséggel;
+  - `pajzs_artalmatlanitasa`: ⭕ a Pajzs-VÉ csökkenése nincs modellezve, l. [Pajzsrongáló / Pajzsbénító](#pajzsrongáló--pajzsbénító).
 
-### Technikai adósság: kockadobás a popupokban
+Kézi döntés marad (a recept szerint a teszter / KM adja meg):
 
-Forrás: DEVSTATE, Headless sim.
+- `fegyverrantas`: a fegyverméret Hátránya és a fortély Előnye összevonva `eh`-ként; a kezdeményezés következménye;
+- `lovesz_nyul_fegyvereert_tamad_ra_harcos`: a lőfegyver mérete szerinti hátrány.
 
-- A harci popupok még maguk dobnak kockával. Cél: ESLint-tiltás a `rollElőnyHátrány*` hívásra a `components/` alatt. A szabály-összerakás már közös (`tamadas-allapot.ts`), a Manőver / KÉ / CÉ popup dobás-logikája még a komponensben van.
-- A próba-popup dobás-sorrendje (`useProbaDobas` + Vállalás k6) és a sim `próbaDobás`-a párhuzamos: a szabály közös (`proba-common`), a kocka-sorrend nem. Ha a popup kockázása változik, a sim-et is igazítani kell.
+⭕ Nyitott: KM-átnézés a 33 gépi próbára: a módosítók iránya (dobásra vagy célszámra hat) és a csoportok.
 
 <br />
 
