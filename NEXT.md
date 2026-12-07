@@ -1,12 +1,4 @@
-## Manőverek és Státuszok
-
-#### `1.` Lánccsapda
-
-a szöveg Helyhez kötve-t ír, és a helyzetben az "Okozza" jegyzet is megvan. Ez rendben van. A foglyul ejtett fegyver állapotára viszont nincs helyzet. A Lefegyverzés +5 sora ezt kézzel kapcsolja.
-
-⭕ Állapot: nyitott.
-
-#### `2.` Manőver: Kéztörés, Lábtörés
+## Manőver: Kéztörés, Lábtörés
 
 **Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el.
 Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés nyitott:
@@ -14,7 +6,7 @@ Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés ny
 - a Láb pontos hatásai (Mozgás - feleződik, TÉ hátrány, földre kerül-e);
 - a törés és a csonkolás egy Státusz legyen megjegyzéssel, vagy két fok.
 
-Ötletem
+#### Ötletem
 
 ```
 Kéztörés
@@ -60,14 +52,16 @@ Kitalálni. A Vajákos-készítmény-generátor mintájára.
 <br />
 
 ---
-## Szabályok specben
-
-Minden webapp mechanika, ami nem tehető a rules.json-ba vagy máshova a data layerben, legyen meta-kóddal dokumentálva a engine_spec-ben. A cél: ha valaki újra fel akarja használni a motort, megtehesse.
-
----
 ## Egyszerűsítések
 
 Nézd át fejezetenként: milyen túlbonyolító kivételszabályok vannak, amik törölhetőek lennének?
+
+<br />
+
+---
+## Szabályok specben
+
+Minden webapp mechanika, ami nem tehető a rules.json-ba vagy máshova a data layerben, legyen meta-kóddal dokumentálva a engine_spec-ben. A cél: ha valaki újra fel akarja használni a motort, megtehesse.
 
 <br />
 
