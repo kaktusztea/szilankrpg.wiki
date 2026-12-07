@@ -1,28 +1,6 @@
-## Manőver: Kéztörés, Lábtörés
+## Beszorítva harci helyzet
 
-**Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el.
-Az irány (egy Státusz Kéz/Láb alkategóriával) megvan, de négy kérdés nyitott:
-
-- a Láb pontos hatásai (Mozgás - feleződik, TÉ hátrány, földre kerül-e);
-- a törés és a csonkolás egy Státusz legyen megjegyzéssel, vagy két fok.
-
-#### Ötletem
-
-```
-Kéztörés
-  a) Semmi
-  b) Harci helyzet: Gyengébb kéz
-
-Lábtörés
-  Mozgás - feleződik (de ez Hatás és ide Státusz kell)
-```
-
-<br />
-
----
-## Beszorítva is jár a Fegyverelőny?
-
-Bálint: Ne
+Fegyverviszony: Fegyverelőny megszűnjön?
 
 <br />
 
