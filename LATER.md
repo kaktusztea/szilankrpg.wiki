@@ -27,6 +27,19 @@ Kapcsolódik: [Alakzatharc teszt](feature.teszt#alakzatharc-teszt)
 <br />
 
 ---
+## Csapatharc-validálás (sim)
+
+Forrás: DEVSTATE, Headless sim, "Heterogén csapatok - maradék".
+
+- A Közrefogás ma pozíció nélküli közelítés ("2+ ellenfél támadta", `harc.ts közrefogott`). Ellenőrizni, mennyire tér el a valós helyzettől.
+- A beépített `taktikai_ai` célválasztása a Python-port, nincs saját közrefogó taktika (a külső irányító dönt).
+- Csapatharc összevetése a Python szimulátor csapatos forgatókönyveivel (az F4e csak párbajt mért).
+
+Kapcsolódik: [Headless sim: agent-csapat teszt](https://github.com/kaktusztea/szilankrpg/blob/master/data/docs/sim_agent_manual.md#127-agent-csapat-km--4-jk) (sim_agent_manual 12.7), [Harc teszt vezetővel](feature.teszt#harc-teszt-vezetővel) (feature.teszt)
+
+<br />
+
+---
 ## Méreggenerátor (§39)
 
 KM-eszköz, amely a [méregkeverés szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_mereggenerator.md) alapján összerak egy mérget, és kiszámolja a komplexitását és a keveréshez szükséges szintet.

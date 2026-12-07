@@ -18,7 +18,6 @@ Forrás: DEVSTATE, fegyverhangolás A) 4.
 <br />
 
 ---
-
 ## Manőver: Kéztörés, Lábtörés
 
 **Kéztörés, Lábtörés (és Végtag csonkolása) → Státusz.** Az elejét hagytuk el.
@@ -61,46 +60,6 @@ Lábtörés
 <br />
 
 ---
-## Headless sim
-
-A szimulátort érintő tételek: motor-hiány (pajzs), csapatharc-validálás.
-
-### Pajzsrongáló / Pajzsbénító
-
-Forrás: `work/headless-sim-terv.md` "Harci motor-hiányok" 5. (terv, előtte KM-döntések kellenek).
-
-- Karakter: új `pajzs.vé_levonás` (alap 0), a pajzs VÉ-jéből levonódik (min 0).
-- Pajzsrongáló: ha a cél pajzsot használ, és a k20 11-20: a pajzs VÉ -1 (véglegesen).
-- Pajzsbénító: lövés "pajzsba", találatnál nincs seb, a pajzs VÉ -3 / -5 + Blokkolt helyzet.
-- Ezzel válik gépivé a `pajzs_artalmatlanitasa` szituáció (az utolsó, amelyikhez a sim ma nem ad eszközt).
-
-<br />
-
-### Csapatharc-validálás (sim)
-
-Forrás: DEVSTATE, Headless sim, "Heterogén csapatok - maradék".
-
-- A Közrefogás ma pozíció nélküli közelítés ("2+ ellenfél támadta", `harc.ts közrefogott`). Ellenőrizni, mennyire tér el a valós helyzettől.
-- A beépített `taktikai_ai` célválasztása a Python-port, nincs saját közrefogó taktika (a külső irányító dönt).
-- Csapatharc összevetése a Python szimulátor csapatos forgatókönyveivel (az F4e csak párbajt mért).
-
-Kapcsolódik: [Headless sim: agent-csapat teszt](https://github.com/kaktusztea/szilankrpg/blob/master/data/docs/sim_agent_manual.md#127-agent-csapat-km--4-jk) (sim_agent_manual 12.7), [Harc teszt vezetővel](feature.teszt#harc-teszt-vezetővel) (feature.teszt)
-
-<br />
-
----
-## Szabályok specben
-
-Minden webapp mechanika, ami nem tehető a rules.json-ba vagy máshova a data layerben, legyen meta-kóddal dokumentálva a engine_spec-ben. A cél: ha valaki újra fel akarja használni a motort, megtehesse.
-
----
-## Egyszerűsítések
-
-Nézd át fejezetenként: milyen túlbonyolító kivételszabályok vannak, amik törölhetőek lennének?
-
-<br />
-
----
 ## Vajákos-készítmény-generátor
 
 Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
@@ -115,6 +74,18 @@ Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.genera
 ## Alkimista készítmény generátor
 
 Kitalálni. A Vajákos-készítmény-generátor mintájára.
+
+<br />
+
+---
+## Szabályok specben
+
+Minden webapp mechanika, ami nem tehető a rules.json-ba vagy máshova a data layerben, legyen meta-kóddal dokumentálva a engine_spec-ben. A cél: ha valaki újra fel akarja használni a motort, megtehesse.
+
+---
+## Egyszerűsítések
+
+Nézd át fejezetenként: milyen túlbonyolító kivételszabályok vannak, amik törölhetőek lennének?
 
 <br />
 
