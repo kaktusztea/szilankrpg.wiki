@@ -87,6 +87,12 @@ Kapcsolódik: [Fegyverek véglegesítése, egyedi fegyver](LATER#fegyverek-végl
 
 <br />
 
+----
+## Szimulátor taskok
+
+- Manőver Ellenpróba Nehézség értékeinek hangolása
+- Harci taktikák "ereje"
+
 ---
 ## Átlagemberek, városőrök harcértékei
 

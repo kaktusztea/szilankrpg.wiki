@@ -40,6 +40,13 @@ Lábtörés
 <br />
 
 ---
+## Beszorítva is jár a Fegyverelőny?
+
+Bálint: Ne
+
+<br />
+
+---
 ## Fegyver értékek
 
 [Hangolás](feature.teszt#hangol%C3%A1s-fegyver-%C3%A9rt%C3%A9kek)
