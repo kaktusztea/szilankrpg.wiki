@@ -2,9 +2,12 @@
 
 <br />
 
-## ⚜️ Webapp DEVSTATE
+## Fegyverek véglegesítése, egyedi fegyver
 
-Nem sürgős webapp-fejlesztések. Ma semmit nem számolnak rosszul, csak hiányoznak.
+- [ ] Mind a 67 fegyver értékei még "nyers" (`raw`) állapotúak. Balansz után véglegesíteni kell őket. Eszköz: a fegyvergenerátor szimulátora, l. [STUDY.fegyvergenerator_harcszimulacio](STUDY.fegyvergenerator_harcszimulacio).
+- [ ] Egyedi (generált) fegyver a karakterben. Nyitott, hogy a webapp előre vagy futás közben számolja ki, l. [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2) 4a.
+
+Kapcsolódik: [Hangolás: Fegyver értékek](feature.teszt#hangolás-fegyver-értékek)
 
 <br />
 
@@ -62,16 +65,6 @@ Ma a webapp csak a saját karaktert ismeri, ezért az ellenféltől függő hat�
 Ötlet: egy KM-nézet, ahol megadható az ellenfél néhány értéke (páncél, SFÉ, VÉ, harci helyzet), és ezek a hatások maguktól kiszámolódnak.
 
 Előtte el kell dönteni: hol tárolódik, csak harc idejére vagy NJK-ból töltve, mennyire részletes.
-
-<br />
-
----
-## Fegyverek véglegesítése, egyedi fegyver
-
-- [ ] Mind a 67 fegyver értékei még "nyers" (`raw`) állapotúak. Balansz után véglegesíteni kell őket. Eszköz: a fegyvergenerátor szimulátora, l. [STUDY.fegyvergenerator_harcszimulacio](STUDY.fegyvergenerator_harcszimulacio).
-- [ ] Egyedi (generált) fegyver a karakterben. Nyitott, hogy a webapp előre vagy futás közben számolja ki, l. [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2) 4a.
-
-Kapcsolódik: [Hangolás: Fegyver értékek](feature.teszt#hangolás-fegyver-értékek)
 
 <br />
 
