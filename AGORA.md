@@ -18,15 +18,6 @@
 <br />
 
 ---
-## Review: Freevo ADR
-
-[ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
-
- Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
-
-<br />
-
----
 ## Pénz vs KP
 
 #### KP-ba kerüljön?
@@ -42,6 +33,17 @@
 pozitív == 10x ár
 negatív == 1/10 ár
 ```
+
+<br />
+
+---
+## Review: Freevo ADR
+
+[ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
+
+ Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
+
+<br />
 
 ---
 ## Faj érzék fortélyok
