@@ -27,6 +27,23 @@
 <br />
 
 ---
+## Pénz vs KP
+
+#### KP-ba kerüljön?
+
+```
+- Fegyver / Felszerelés pénz
+- Készpénz
+```
+
+#### 1 db fegyver extra
+
+```
+pozitív == 10x ár
+negatív == 1/10 ár
+```
+
+---
 ## Faj érzék fortélyok
 
 Meghatározni a hiányzó fortélyokat: [link](https://github.com/kaktusztea/szilankrpg/blob/master/md/021_faj_hatterek.md)
