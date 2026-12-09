@@ -9,6 +9,7 @@ Nincs most átlapolódás "Precíz támadás - pontra" manőverrel?
 
 - Lopakodás
 - Természetjárás
+- van még? Freevo ADR-t nézni
 
 <br />
 
