@@ -1,6 +1,5 @@
 ## Helyzetfüggő módosítók extrém kilengései
 
-- Lopakodás
 - Természetjárás
 - Akrobatika
 - Hajózás
