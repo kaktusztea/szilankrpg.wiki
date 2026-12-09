@@ -2,7 +2,10 @@
 
 - Lopakodás
 - Természetjárás
-- van még? Freevo ADR-t nézni
+- Akrobatika
+- Hajózás
+
+Van még? Freevo doksi: [ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
 
 <br />
 

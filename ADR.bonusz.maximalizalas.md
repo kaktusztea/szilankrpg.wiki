@@ -225,16 +225,16 @@ Az alábbi adatok a teljes `szilank` szabálykönyv (`md/`) és adatréteg (`dat
 
 A 32 helyzetfüggő módosítóval rendelkező képzettség túlnyomó többsége (24 db) jelenleg is **`-12 .. +6`** közötti sávban marad. Az alábbi néhány képzettség mutat kiugró elméleti sávot:
 
-| Képzettség | Helyzetfüggő sáv (YAML + szituációk) | Mi okozza a kilengést? |
-|---|---:|---|
-| **Lopakodás/rejtőzés** *(ellenpróba)* | `-39 .. +33` | 7 egymásra adódó `single` kategória (`Láthatóság`, `Látótér`, `Mozgás`, `Zajok`, `Környezet`, `Távolság`, `Asszisztencia`). A gyakorlati példák (`Orvtámadás`) előjeles összege `0` és `-6`. |
-| **Természetjárás** | `-30 .. +6` | 6 kategória negatív halmozódása (időjárás `-6`, tél `-3`, felszerelés+kapkodás `-6`, zavaros `-3`, több napos `-6`, sziklás `-6`). Nyomkövetés nélkül `-15 .. 0`. |
-| **Hajózás** | `-21 .. +6` | Vihar/orkán (`-9`) + súlyosan sérült hajó (`-6`) + képzetlen legénység (`-6`). |
-| **Akrobatika** *(szituációkkal)* | `-18 .. +6` | `Ugrás` szituációban: helyből (`-6`) + nagyon súlyos felszerelés (`-6`) + merev páncél (`-6`). |
-| **Mászás** | `-15 .. +12` | Negatív: sötét+gyors+mentő (`-9`) + nagy túlsúly (`-6`). Pozitív: stabil kötél (`+6`) + Asszisztencia (`+6`). |
-| **Csapdaállítás** | `-15 .. +6` | Kapkodás (`-6`) + zavaró+rossz látás (`-6`) + nyom nélkül (`-3`). |
-| **Kirurgia** | `-12 .. +9`* | ⚠️ Adathiba: a `Körülmény (multi)` táblában együtt választható a `+3` hasznos és `+6` legjobb gyógyszer (valójában kölcsönösen kizáró → javítva `+6`). |
-| **Nyomozás** | `-9 .. +9` | Szemtanú (`+3`) + eszközök (`+3`) + szerepjátékos módosító (`+3`). |
+| Képzettség                            | Helyzetfüggő sáv (YAML + szituációk) | Mi okozza a kilengést?                                                                                                                                                                       |
+| ------------------------------------- | -----------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Lopakodás/rejtőzés** *(ellenpróba)* |                         `-39 .. +33` | 7 egymásra adódó `single` kategória (`Láthatóság`, `Látótér`, `Mozgás`, `Zajok`, `Környezet`, `Távolság`, `Asszisztencia`). A gyakorlati példák (`Orvtámadás`) előjeles összege `0` és `-6`. |
+| **Természetjárás**                    |                          `-30 .. +6` | 6 kategória negatív halmozódása (időjárás `-6`, tél `-3`, felszerelés+kapkodás `-6`, zavaros `-3`, több napos `-6`, sziklás `-6`). Nyomkövetés nélkül `-15 .. 0`.                            |
+| **Hajózás**                           |                          `-21 .. +6` | Vihar/orkán (`-9`) + súlyosan sérült hajó (`-6`) + képzetlen legénység (`-6`).                                                                                                               |
+| **Akrobatika** *(szituációkkal)*      |                          `-18 .. +6` | `Ugrás` szituációban: helyből (`-6`) + nagyon súlyos felszerelés (`-6`) + merev páncél (`-6`).                                                                                               |
+| **Mászás**                            |                         `-15 .. +12` | Negatív: sötét+gyors+mentő (`-9`) + nagy túlsúly (`-6`). Pozitív: stabil kötél (`+6`) + Asszisztencia (`+6`).                                                                                |
+| **Csapdaállítás**                     |                          `-15 .. +6` | Kapkodás (`-6`) + zavaró+rossz látás (`-6`) + nyom nélkül (`-3`).                                                                                                                            |
+| **Kirurgia**                          |                         `-12 .. +9`* | ⚠️ Adathiba: a `Körülmény (multi)` táblában együtt választható a `+3` hasznos és `+6` legjobb gyógyszer (valójában kölcsönösen kizáró → javítva `+6`).                                       |
+| **Nyomozás**                          |                           `-9 .. +9` | Szemtanú (`+3`) + eszközök (`+3`) + szerepjátékos módosító (`+3`).                                                                                                                           |
 
 ### 5.3 Mágia Komplexitás-próbák (`k10`)
 A [Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md) és a [Mágia metódusok](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magia_metodusok.md) összes alapmódosítója (Spontán/Formula/Tekercs, Harci/Nyugalmi/Rituális, Metódus fok, több Arkánum) már jelenleg is az **`Előny/Hátrány [-2, +2]`** tengelyen működik. A későbbi statikus Komponens/Összhang módosítókra ([STUDY: Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)) a **3.3-as szabály** (*külső rásegítésekből csak a legnagyobb statikus bónusz számít*) természetesen kiterjeszthető.
