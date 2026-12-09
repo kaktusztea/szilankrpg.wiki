@@ -1,3 +1,18 @@
+## Páncélszúró belharcban
+
+Nincs most átlapolódás "Precíz támadás - pontra" manőverrel?
+
+<br />
+
+---
+## Helyzetfüggő módosítók extrém kilengései
+
+- Lopakodás
+- Természetjárás
+
+<br />
+
+---
 ## Fegyver értékek
 
 [Hangolás](feature.teszt#hangol%C3%A1s-fegyver-%C3%A9rt%C3%A9kek)

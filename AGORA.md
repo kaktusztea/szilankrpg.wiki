@@ -43,7 +43,16 @@ negatív == 0.5x ár szorzó
 
 [ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
 
- Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
+Mi legyen a negatív buffokkal? Ott is legyen "cap"? `-6` esetleg.
+
+#### 🟢Bálint Olvastam egy ilyet az ADR-ben:\
+"Külső/mágikus statikus bónuszokból a legnagyobb számítson"\
+Ez javaslat volt? Ha igen, átbeszélni.
+
+#### Helyzetfüggő módosítók
+
+- A) Sima CAP
+- B) 🟢Bálint: szerintem előbb összegezzük - hátha kioltják egymást!!  - aztán cap: `-9/+9`
 
 <br />
 
