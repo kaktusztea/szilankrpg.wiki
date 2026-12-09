@@ -1,10 +1,3 @@
-## Páncélszúró belharcban
-
-Nincs most átlapolódás "Precíz támadás - pontra" manőverrel?
-
-<br />
-
----
 ## Helyzetfüggő módosítók extrém kilengései
 
 - Lopakodás
