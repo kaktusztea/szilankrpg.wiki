@@ -9,6 +9,17 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 DEVSTATE elem: "Fegyverek: hangolás és utómunka"
 
+### Fegyver-extrák
+
+```
+ Nettó   Fegyverek száma
+  -2       6
+  -1       9
+   0      40
+  +1      17
+  +2       3
+```
+
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
 
 Vegyél tapasztalatot a 16. századi középkori fegyverekből, klasszikus fantasy szerepjátékokból.
