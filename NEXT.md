@@ -1,10 +1,6 @@
-## Helyzetfüggő módosítók extrém kilengései
+## Suhanó árnyék fortély
 
-- Természetjárás
-- Akrobatika
-- Hajózás
-
-Van még? Freevo doksi: [ADR.bonusz.maximalizalas](ADR.bonusz.maximalizalas)
+A Lopakodás/rejtőzés egyszerűsítése után nem egyértelmű a hatása.
 
 <br />
 
