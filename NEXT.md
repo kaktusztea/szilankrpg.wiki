@@ -1,10 +1,3 @@
-## Suhanó árnyék fortély
-
-A Lopakodás/rejtőzés egyszerűsítése után nem egyértelmű a hatása.
-
-<br />
-
----
 ## Fegyver értékek
 
 [Hangolás](feature.teszt#hangol%C3%A1s-fegyver-%C3%A9rt%C3%A9kek)
