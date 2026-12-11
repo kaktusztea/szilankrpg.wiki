@@ -30,13 +30,6 @@ Nézd át fejezetenként: milyen túlbonyolító kivételszabályok vannak, amik
 <br />
 
 ---
-## Szabályok specben
-
-Minden webapp mechanika, ami nem tehető a rules.json-ba vagy máshova a data layerben, legyen meta-kóddal dokumentálva a engine_spec-ben. A cél: ha valaki újra fel akarja használni a motort, megtehesse.
-
-<br />
-
----
 ## [Feature tesztek](feature.teszt)
 
 Elvégezni.

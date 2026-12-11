@@ -163,5 +163,9 @@ Támadó és Védő alkazat fortélyok használatával.
 - léglovasként
 - lovas/léglovas manőverek használata
 - taktikák használata
+- lovas helyzet aktiválás → fortély TÉ/VÉ módosítók érvényesülnek; fortély nélkül a `0.fok` büntetés (`-9/-9`)
+- kizárás mátrix (2-nél több helyzet) működik
+- Lovas taktikák csak lovas helyzetnél elérhetőek
+- Fegyverfogás disabled + auto-reset
 
 ---
