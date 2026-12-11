@@ -22,6 +22,12 @@ Itt listázzuk, mit kéne tesztelni játékban.
 ```
 
 
+### Új fegyver-extrák
+
+- "belharc képes"
+- "drága"                 (vigyázz, van fegyver "Ár" paraméter!)
+- "nagyon drága"
+
 
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
 
