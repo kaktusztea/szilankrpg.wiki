@@ -8,7 +8,7 @@ Itt listázzuk, mit kéne tesztelni játékban.
 ## Hangolás: Fegyver értékek
 
 - DEVSTATE elem: "Fegyverek: hangolás és utómunka"
-- [Pathfinder anyag](file:///Users/kaktusz/repo/claude/szilankrpg/external/pathfinder_weapon_traits.md) olvasása
+- Pathfinder anyag olvasása
 
 ### Fegyver-extrák
 
