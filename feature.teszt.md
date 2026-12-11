@@ -21,7 +21,6 @@ Itt listázzuk, mit kéne tesztelni játékban.
   +2       3
 ```
 
-
 ### Új fegyver-extrák
 
 - "belharc képes"

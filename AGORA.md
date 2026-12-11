@@ -35,6 +35,17 @@ negatív == 0.5x ár szorzó
 ```
 
 🟢Bálint: az indok: így a fegyver **Ára** is egy táp tényező lenne és így lehetnének egyértelműen táposabb fegyverek több [fegyver-extrával](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_03_fegyver_extrak.md), viszont az árukkal mégis meg lehetne teremteni a balanszot.
+VAGY: új fegyver-extrák:
+- "drága-1"                 (vigyázz, van fegyver "Ár" paraméter jelenleg!)
+- "drága-2"
+- "drága-3"   (vagy elég a 2?)
+
+🟡Márk: A pénz szokott az a téma lenni, ahol nagyon nagy fluktuáció az értékben.
+Most ugye a varázstárgyakat aurából meg kell kötni, az már egy nem pénz alapú korlátozás.
+A nem mágikus, de tápos tárgyak (lemezvért pl) is rendelkeznek egyéb hátránnyal (pl utazásnál) Ennél finomabban meg nem kell korlátozni szerintem.
+Bizonyos hátterek adhatnak extra tárgyakat, de az egyben megkötés is.
+Szerintem érdemes lenne végiggondolni, hogy mi a legrosszabb, ami történhet, ha semmilyen korlátot nem vezetünk be a háttér, kultúra, adott régió gazdasági és kínálati racionalitásán felül
+
 
 <br />
 
