@@ -30,29 +30,29 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
 
-Vegyél tapasztalatot a 16. századi középkori fegyverekből, klasszikus fantasy szerepjátékokból.
-Ezek lenn még csak kezdeti javaslatok. Bővítsd, ha szükségesnek látod (nem muszáj).
+Javaslat: a szerkezetből következő extrákat a paraméter hozza (068_10 "Paraméterből származó extrák"). Kiosztás a mai paraméterekből számolva:
 
-- Manőver Áttörés alkalmas
-  - Megkapják fegyverek
-    - közepes pajzs
-    - nagy pajzs
-    - ⭕ És még?
-- Manőver Csonkolás alkalmas
-  - Megkapják fegyverek:
-    - ⭕ ???
-- Manőver Lovas megakasztása
-  - Megkapják fegyverek:
-    - Pika
-    - ⭕ ???
-- Manőver Mesterjel alkalmas
-  - Megkapják fegyverek:
-    - Tőrkard
-    - ⭕ ???
-- Manőver Távoltartás alkalmas
-  - Megkapják fegyverek:
-    - Pika
-    - ⭕ ???
+- Manőver Áttörés alkalmas (súly súlyos)
+  - kétkezes buzogány, kétkezes csatabárd, harci kalapács
+  - kézzel: közepes pajzs, nagy pajzs
+- Manőver Csonkolás alkalmas (elsődleges nagy vágóél)
+  - kétkezes kard, Slan csatakard, alabárd, kétkezes csatabárd
+- Manőver Lovas megakasztása (hossz 9+ és lándzsahegy)
+  - pikák, lándzsák, alabárd, kétkezes szigony
+- Manőver Mesterjel alkalmas (elsődleges pengehegy-kard, egykezes)
+  - tőrkard, rapír, hiequar
+- Manőver Távoltartás alkalmas (hossz 9+, vagy hossz 7 fanyelű nyéllel)
+  - pikák, lándzsák, alabárd, kétkezes szigony, ostor, ostorkard, hosszú bot
+- Manőver Lábkirántás (kampós aktor)
+  - ⭕ senki: alabárdra kampós aktor (fejdarab-költség) vagy új "horgos" paraméter?
+- Új: Félkard-fogás - másfélkezes kard, mesterkard
+- Új: Lóhátról hatékony - szablya, dzsenn szablya, kígyó kard, handzsár
+
+Nyitott döntések:
+- ⭕ Pajzsrongáló a buzogányokról (egykezes, shadleki, tollas, láncos) és a csatacsákányról lekerül?
+- Precíz támadás pontosabb (elsődleges pengehegy, nem rejtett, egykezes): ököltőr kimarad ✔
+- ⭕ Tőr, páncélszúró 4 pozitív extrával - túl sok: melyik menjen?
+- Hosszú bot Távoltartás ✔
 
 ### Sebzés mátrixot balanszolni
 
