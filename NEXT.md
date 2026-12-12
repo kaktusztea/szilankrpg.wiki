@@ -5,6 +5,49 @@ Most 14 taktika van, mindegyiknek saját listája arról, mivel kombinálható. 
 
 Bálint: megfontolni
 
+A Szilánk RPG rendszerében jelenleg 14 különálló harci taktika szerepel, és a szabálykönyv minden egyes taktikánál külön, egyedi listában rögzíti az azzal engedélyezett (✅) és tiltott (❌) egyéb taktikákat [230–245]. Emellett érvényben van egy általános ökölszabály is, miszerint a Védő Érték (VÉ) semmilyen kombinációval nem tolható el jobban, mint **`-12/+12`**.
+
+A harc közbeni gyorsabb döntéshozatal és a szabályok átláthatósága érdekében az egyedi tiltólisták helyett az alábbi **három jól működő egyszerűsítési modell** egyikét érdemes alkalmazni:
+
+Gem javaslata:
+
+#### 1. Kategóriaalapú egyszerűsítés (Ajánlott)
+
+Az egyedi ✅/❌ listák magukra a taktikák tulajdonságaira épülnek, így a taktikákat **4 fő kategóriába** sorolva egyetlen univerzális szabállyal kiváltható az összes tiltólista:
+
+1. **Kizárólagos (Extrém) taktikák (költség: teljes kör):** _Roham, Öngyilkos roham, Teljes Védekezés, Fárasztó taktika_.
+2. **Attitűd / Irány taktikák:** _Támadó taktika, Védő taktika, Kiváró taktika, Tettetés_.
+3. **Ritmus / Ütem taktikák:** _1 támadás taktika, Plusz támadás taktika, Kezdeményező taktika_.
+4. **Technikai módosítók:** _Támadás erőből, Érintő taktika, Visszafogott taktika_.
+
+**Egyszerűsített alapszabály:**
+
+- **Ha Kizárólagos taktikát választasz**, más taktika nem használható abban a körben.
+- **Minden más esetben:** Körönként legfeljebb **1 Attitűd + 1 Ritmus vagy Technikai taktika** kombinálható (például _Támadó + Plusz támadás_ vagy _Védő + 1 támadás_).
+
+#### 2. Slot-rendszer (Taktikai keret)
+
+Minden karakter a kör elején (a Kezdeményezés bejelentése előtt) [228–229] **2 Taktikai Slot-tal** rendelkezik:
+
+- **Sima / Módosító taktika:** 1 Slotba kerül (pl. _Támadó, Védő, Támadás erőből, 1 támadás_).
+- **Nehéz / Összetett taktika:** 2 Slotba kerül (pl. _Roham, Öngyilkos roham, Teljes Védekezés, Fárasztó taktika_).
+
+**Szabály:** Egy körben maximum 2 Slot használható fel, azzal a megkötéssel, hogy ellentétes irányú taktikák (például a _Támadó_ és a _Védő_) nem választhatók egyszerre.
+
+---
+
+### 3. VÉ-korlátra épülő tiszta logika
+
+Megtartjuk a szabálykönyv meglévő **`-12/+12`-es VÉ eltolási korlátját**, mint egyetlen matematikai korlátot, és mindössze egyetlen általános elvet vezetünk be:
+
+- **Logikai ellentmondás tilalma:** Nem kombinálható két olyan taktika, amely egymással ellentétes szándékot fejez ki (pl. _Támadó vs. Védő_, vagy _Roham vs. Teljes Védekezés_).
+- Minden más kombináció engedélyezett, amennyiben az eredő VÉ módosítás nem lépi át a `-12/+12`-es határt.
+
+---
+
+🎮 Ha szeretnéd, kidolgozhatunk egy gyorsan áttekinthető segédletkártyát vagy táblázatot is a kiválasztott egyszerűsített taktika-modellhez!
+
+
 ---
 ## Egyszerűsítés: Kizáró listák
 
