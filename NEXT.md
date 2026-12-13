@@ -1,4 +1,3 @@
-
 ## Egyszerűsítés: Harci taktikák
 
 Most 14 taktika van, mindegyiknek saját listája arról, mivel kombinálható. Helyette két hely lenne: egy eltolás (pl. Támadó, Védő) és egy mód (pl. 1 támadás, Érintő), mellettük a Roham, a Teljes Védekezés és a Fárasztás csak magában választható. A mostani listák nagyjából 90%-ban ugyanezt adják ki.
@@ -34,25 +33,21 @@ Minden karakter a kör elején (a Kezdeményezés bejelentése előtt) [228–22
 
 **Szabály:** Egy körben maximum 2 Slot használható fel, azzal a megkötéssel, hogy ellentétes irányú taktikák (például a _Támadó_ és a _Védő_) nem választhatók egyszerre.
 
----
-
-### 3. VÉ-korlátra épülő tiszta logika
+#### 3. VÉ-korlátra épülő tiszta logika
 
 Megtartjuk a szabálykönyv meglévő **`-12/+12`-es VÉ eltolási korlátját**, mint egyetlen matematikai korlátot, és mindössze egyetlen általános elvet vezetünk be:
 
 - **Logikai ellentmondás tilalma:** Nem kombinálható két olyan taktika, amely egymással ellentétes szándékot fejez ki (pl. _Támadó vs. Védő_, vagy _Roham vs. Teljes Védekezés_).
 - Minden más kombináció engedélyezett, amennyiben az eredő VÉ módosítás nem lépi át a `-12/+12`-es határt.
 
----
-
-🎮 Ha szeretnéd, kidolgozhatunk egy gyorsan áttekinthető segédletkártyát vagy táblázatot is a kiválasztott egyszerűsített taktika-modellhez!
-
+<br />
 
 ---
 ## Egyszerűsítés: Kizáró listák
 
 A helyzetenkénti "Kizárja" listák helyére egyetlen elv kerülhet: egyszerre csak egy harcpozíció lehet aktív (lovas, földön fekve, belharc stb.).
 
+<br />
 
 ---
 ## Egyszerűsítés: Fáradtság
@@ -61,6 +56,8 @@ A fáradtság most kétfelé van könyvelve (FP és a Fizikai státuszok). Ezek 
 
 🟢Bálint: Ez harci kimerülés és általános fáradtság. Nem összevonhatóak.
 Vagy mégis??
+
+<br />
 
 ------
 ## Fegyver értékek
