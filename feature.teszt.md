@@ -25,7 +25,7 @@ Mert eléggé egyenlőtlen
 
 ### Bemenő paraméterek hangolása (javaslat, jóváhagyásra vár)
 
-Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`), a Fegyver extrák és a Felszerelés pont (`max(hossz-pont, táp-pont)`) figyelembevételével. Az értékek Erő=0 bázisértékek (előtte → utána).
+Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`), a Fegyver extrák és a Felszerelés pont (`max(hossz-pont, súly-pont)`) figyelembevételével. Az értékek Erő=0 bázisértékek (előtte → utána).
 
 #### A) Ellentmondások (javítás javasolt)
 
@@ -43,7 +43,7 @@ Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempo
    - szúró `TÉ3 VÉ3 SP+5 Át4 Seb8` (elsődleges) + zúzó `TÉ3 VÉ1 SP+6 Át0 Seb8`; Felsz. 0 → 1, Erő-követelmény 2
 7. **Buzogány, láncos: `súly` átlagos → nehéz.** Ugyanaz a buzogányfej láncon, nem lehet könnyebb az egykezes (nehéz) buzogánynál.
    - `SP+6 Seb8`, Felsz. 0 → `SP+7 Seb9`, Felsz. 1, Erő-köv. 2
-8. **Kard, rapír: második aktor `vágóél-egyenes-átlagos` → `-rövid`, + `pontos`, + `zuzo_ellen_rosszabb`.** A rapír éle gyenge, ma mégis a vágómód adja a jobb `TÉ` / `VÉ`-t. Precíziós szúrófegyver (mint a Tőrkard), a vékony penge rossz nehéz ütés hárítására.
+8. **Kard, rapír: második aktor `vágóél-egyenes-átlagos` → `-rövid`.** A rapír éle gyenge, ma mégis a vágómód adja a jobb `TÉ` / `VÉ`-t. (A `zuzo_ellen_rosszabb` már rajta van; a Precíz támadás pontosabb `extrak_kivétel`-lel tudatosan nincs.)
    - vágómód `TÉ6 VÉ6 SP+5` → `TÉ5 VÉ5 SP+4`
 9. **Szigony (egykezes, kétkezes): + `beakadas_kockazat`.** A szakállas hegy pontosan erre való.
 
@@ -52,6 +52,25 @@ Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempo
 10. **Ostor, Ostorkard: `hossz` 9 → kétkezes forgatás, Felsz. 2.** Mindkettő egykezes fegyver. Modell-korlát: a forgatás a hosszból jön, nincs "hosszú, de egykezes" kategória. A hossz 5 `TÉ`:-4 veszteség + fölösleges "1 kézzel" mód. Lehetőségek: marad / hossz 5 / felülírható `forgatás` mező (`konstansok.yaml` + séma bővítés).
 11. **Erőbónusz-limit 0: Dzsambia, Rövid bot.** Hasonló fegyvereknél 2 (Kés, Furkós bot); bunkónál, ívelt tőrnél az erőnek számítania kell → mindkettő 2. A Béltépő 0-ja marad (a Pocsék védekező extrával tudatos csomag).
 12. **Gyanús limitek (csak jelezve):** Kard, kígyó: 1; Kard, szablya: 4; Buzogány, egykezes és tollas: 4. A régi táblából jönnek; ha nincs mögöttük setting-indok, inkább 99 vagy 3.
+
+#### D) Fegyver-extrák: nyitott döntések
+
+13. **Garott + "Manőver Rávetődés hátulról alkalmas":** megtartsuk, vegyük ki, vagy kössük másik manőverre? A Garott saját mechanikája már Orvtámadásból Belharcot ad, a rávetődés más mozdulat.
+14. **Pajzsbénító - szálfegyver leírása:** ugyanaz a szöveg ("Hajítófegyver, pajzsba dobva…") és a "Harci helyzet" sor, mint a kisebb változatnál. Saját leírás kell.
+
+#### E) Balansz munka
+
+15. **SUM-balansz:** az átlag +1,87, a cél 0 közeli.
+    - A rövid fegyverek a Belharcos miatt +4-ről indulnak.
+    - A hosszú szálfegyverek negatívak (Pikák -8).
+    - Több fegyver +8-on áll (hárítók, Jatagán, Sequor, Tőr, páncélszúró).
+16. **Távfegyverek:** a 29 távfegyver extráit még nem néztük át.
+17. **Táp a yaml-ban:** a táp csak md-ben él. `táp` mező kell az `extrak.yaml`-ba, utána jöhet a gépi SUM-riport és esetleg build-gate is.
+
+#### F) Kisebb technikai tételek
+
+18. **"Lóhátról hatékony" (`TÉ` +2):** csak az Extrák gombon jelenik meg, a `TÉ`-be nem épül be. Az md "hangolandó"-nak jelöli.
+19. **Extrák popup:** a hárító (bal kéz) extráit nem listázza. A manőver-sorok auto-matchje már igen.
 
 Kapcsolódik: [Fegyverek véglegesítése, egyedi fegyver](LATER#fegyverek-véglegesítése-egyedi-fegyver) (LATER)
 
