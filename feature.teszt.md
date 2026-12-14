@@ -15,7 +15,7 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 Kiosztásaikat hangolni fegyverenként.
 
-### Bemenő paraméterek hangolása (javaslat, jóváhagyásra vár)
+### Bemenő paraméterek hangolása
 
 Forrás: DEVSTATE
 - Paraméterek: `data/sources/fegyverek/fegyverek.yaml`
