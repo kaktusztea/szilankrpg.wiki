@@ -7,7 +7,6 @@ Itt listázzuk, mit kéne tesztelni játékban.
 ---
 ## Hangolás: Fegyver értékek
 
-Forrás: DEVSTATE - "Fegyverek: hangolás és utómunka"
 - [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2)
 - Pathfinder anyag olvasása
 - Paraméterek: `data/sources/fegyverek/fegyverek.yaml`
@@ -19,16 +18,14 @@ Forrás: DEVSTATE - "Fegyverek: hangolás és utómunka"
 
 Kiosztásaikat hangolni fegyverenként.
 
-1. **SUM-balansz:** az átlag +1,87, a cél 0 közeli.
-    - A rövid fegyverek a Belharcos miatt +4-ről indulnak.
-    - A hosszú szálfegyverek negatívak (Pikák -8).
-    - Több fegyver +8-on áll (hárítók, Jatagán, Sequor, Tőr, páncélszúró).
-2. **Távfegyverek:** a 29 távfegyver extráit még nem néztük át.
-3. **Táp a yaml-ban:** a táp csak md-ben él. `táp` mező kell az `extrak.yaml`-ba, utána jöhet a gépi SUM-riport és esetleg build-gate is.
+1. **SUM-balansz** cél: 0 közeli.
+2. **Táp a yaml-ban:** a táp csak md-ben él. `táp` mező kell az `extrak.yaml`-ba, utána jöhet a gépi SUM-riport és esetleg build-gate is.
 
-### B) Kisebb technikai tételek
+<br />
 
-4. **Extrák popup:** a hárító (bal kéz) extráit nem listázza. A manőver-sorok auto-matchje már igen.
+### B) Távfegyverek
+
+1. A 29 távfegyver extráit még nem néztük át.
 
 <br />
 
