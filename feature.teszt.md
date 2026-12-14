@@ -18,9 +18,8 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 Kiosztásaikat hangolni fegyverenként.
 
-1. fegyverek_fixed.json -- az ebben levő értékek mind érvényesülnek? Az utólag rárakott fegyver-extra elvileg ugyanúgy kéne működnie
-2. **SUM-balansz** cél: 0 közeli.
-3. **SUM build-gate:** a SUM a generált fegyverlistában már látszik (`STUDY.fegyvergenerator_v2_fegyverlista`, SUM oszlop). A balansz lezárása után opcionálisan build-gate (pl. |SUM| ≤ X).
+1. **SUM-balansz** cél: 0 közeli.
+2. **SUM build-gate:** a SUM a generált fegyverlistában már látszik (`STUDY.fegyvergenerator_v2_fegyverlista`, SUM oszlop). A balansz lezárása után opcionálisan build-gate (pl. |SUM| ≤ X).
 
 <br />
 
