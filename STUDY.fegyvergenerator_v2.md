@@ -345,11 +345,13 @@ fegyverhossz kategória
     → példa: Csatakard (zweihandler)
   12:  TÉ/VÉ:12, SP:+5, Sebesség:9  🔗 forgatás: kétkezes,    Felszerelés pont: 2
 
-  → Felszerelés pont (md/010_03_06, md/068_01_13): KIZÁRÓLAG a forgatás-kategóriától függ
-    (egykezes:0 / másfélkezes:1 / kétkezes:2) — a "súly" tengely NEM számít bele. A
-    Felszerelés keret (2 + Erő) fölötti túlcsordulás pontonként 1 Felszerelés MGT
-    (-1 TÉ, -1 Harckeret). Éles szabályrendszerbe MÉG NINCS bevezetve (csak a v2
-    fegyvergenerátorban él, l. konstansok.yaml → fegyverhossz → felszerelés_pont).
+  → Felszerelés pont (md/010_03_06): MAX(hossz-ág, súly-ág), VAGY-VAGY.
+    hossz-ág: a TÉNYLEGES forgatásból (egykezes:0 / másfélkezes:1 / kétkezes:2), azaz a
+    fegyverhossz-kategóriából, vagy a `forgatás` felülírásból (pl. Ostor: hossz 9, egykezes → 0).
+    súly-ág: nehéz:1 / súlyos:2. Leképezés: data/sources/konstansok.yaml → felszerelés.
+    A Felszerelés keret (2 + Erő) negatívba csúszása Hátrányt ad a Fizikai Tulajdonság- és
+    Képzettségpróbákra (-1: Hátrány-1, -2: Hátrány-2, ez alatt nem tud harcolni); TÉ-t és
+    Harckeretet NEM érint.
 
 aktorok 🔁   (⚠️ mérvadó értékek: lásd "Aktorok → SP értékek" szekció)
   • botvég
@@ -523,6 +525,11 @@ erőbónusz_limit   (az SP-re alkalmazható Erőbónusz felső plafonja; EGYEDI 
   • 99 = nincs plafon (default; a legtöbb fegyver)
   • 0–5 = a fegyver plafonozza (pl. tőrök, könnyű/finesse pengék, egykezes buzogány/csatabárd)
   • az Erő=0 bázist NEM érinti → 1:1 áthalad a generált rekordba; a fegyverlistában külön "Erőlimit" oszlop
+
+forgatás   (opcionális felülírás; enum: egykezes/másfélkezes/kétkezes; hiányában a fegyverhossz-kategória adja)
+  • a Felszerelés pont is a felülírt forgatásból jön
+  • TÉ/VÉ/SP/Sebesség marad a hossz szerinti
+  • példa: Ostor, Ostorkard (hossz 9, egykezes)
 ```
 
 ### Nem önálló generátor-paraméter (levezetett / extra / logisztika)
