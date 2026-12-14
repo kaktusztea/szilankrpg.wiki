@@ -19,7 +19,6 @@ Itt listázzuk, mit kéne tesztelni játékban.
 Kiosztásaikat hangolni fegyverenként.
 
 1. **SUM-balansz** cél: 0 közeli.
-2. **SUM build-gate:** a SUM a generált fegyverlistában már látszik (`STUDY.fegyvergenerator_v2_fegyverlista`, SUM oszlop). A balansz lezárása után opcionálisan build-gate (pl. |SUM| ≤ X).
 
 <br />
 
