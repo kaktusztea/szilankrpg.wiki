@@ -19,7 +19,7 @@ Itt listázzuk, mit kéne tesztelni játékban.
 Kiosztásaikat hangolni fegyverenként.
 
 1. **SUM-balansz** cél: 0 közeli.
-2. **Táp a yaml-ban:** a táp csak md-ben él. `táp` mező kell az `extrak.yaml`-ba, utána jöhet a gépi SUM-riport és esetleg build-gate is.
+2. **SUM build-gate:** a SUM a generált fegyverlistában már látszik (`STUDY.fegyvergenerator_v2_fegyverlista`, SUM oszlop). A balansz lezárása után opcionálisan build-gate (pl. |SUM| ≤ X).
 
 <br />
 
