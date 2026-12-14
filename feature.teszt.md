@@ -7,23 +7,17 @@ Itt listázzuk, mit kéne tesztelni játékban.
 ---
 ## Hangolás: Fegyver értékek
 
-- DEVSTATE elem: "Fegyverek: hangolás és utómunka"
-- Pathfinder anyag olvasása
+Forrás: DEVSTATE - "Fegyverek: hangolás és utómunka"
 - [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2)
-
-### Fegyver extrák
-
-Kiosztásaikat hangolni fegyverenként.
-
-### Bemenő paraméterek hangolása
-
-Forrás: DEVSTATE
+- Pathfinder anyag olvasása
 - Paraméterek: `data/sources/fegyverek/fegyverek.yaml`
 - Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`)
 - Fegyver extrák és a Felszerelés pont (`max(hossz-pont, súly-pont)`) figyelembevételével.
 - Az értékek Erő=0 bázisértékek (előtte → utána).
 
-#### A) Balansz munka
+### A) Fegyver extrák - Balansz munka
+
+Kiosztásaikat hangolni fegyverenként.
 
 1. **SUM-balansz:** az átlag +1,87, a cél 0 közeli.
     - A rövid fegyverek a Belharcos miatt +4-ről indulnak.
@@ -32,13 +26,16 @@ Forrás: DEVSTATE
 2. **Távfegyverek:** a 29 távfegyver extráit még nem néztük át.
 3. **Táp a yaml-ban:** a táp csak md-ben él. `táp` mező kell az `extrak.yaml`-ba, utána jöhet a gépi SUM-riport és esetleg build-gate is.
 
-#### B) Kisebb technikai tételek
+### B) Kisebb technikai tételek
 
 4. **Extrák popup:** a hárító (bal kéz) extráit nem listázza. A manőver-sorok auto-matchje már igen.
 
-#### C) Összehasonlítás
+<br />
 
- A régi fegyver v1 értékekkel.
+---
+### Fegyverek összehasonlítása
+
+A régi fegyver v1 értékekkel.
 
 <br />
 
