@@ -1,4 +1,38 @@
+## Webapp: "belharci helyzet" jól muxik?
+
+Hajnalpengével jók az értékek? Felezett?
+
+<br />
+
+---
+## Tulajdonságpróbak helyzetfüggő módosítók
+
+- nem kell részletezni
+- elég csak annyi, hogy a dobott értékre mennek a módosítók
+
+<br />
+
+---
+## Rögzíteni, hogy a fegyver 2 fázisban készül el
+
+- `1.` Fegyvergenerátor automatika
+- `2.` Manuálisan kapott fegyver-extrák ráaggatása
+
+<br />
+
+---
+## Passzív: pajzs láncos ellen
+
+webapp: hogy valósítsuk meg a felezést?
+
+<br />
+
+---
 ## Egyszerűsítés: Harci taktikák
+
+ grouping
+ - aktív
+ - inaktív grouping
 
 Most 14 taktika van, mindegyiknek saját listája arról, mivel kombinálható. Helyette két hely lenne: egy eltolás (pl. Támadó, Védő) és egy mód (pl. 1 támadás, Érintő), mellettük a Roham, a Teljes Védekezés és a Fárasztás csak magában választható. A mostani listák nagyjából 90%-ban ugyanezt adják ki.
 
