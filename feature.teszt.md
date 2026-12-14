@@ -9,60 +9,15 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 - DEVSTATE elem: "Fegyverek: hangolás és utómunka"
 - Pathfinder anyag olvasása
-
-### Fegyver-extrák
-
-```
- Nettó   Fegyverek száma
-  -2       6
-  -1       9
-   0      40
-  +1      17
-  +2       3
-```
-
-### Új fegyver-extrák
-
-- "belharc képes"
-- "drága"                 (vigyázz, van fegyver "Ár" paraméter!)
-- "nagyon drága"
-
+- [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2)
 
 ### Fegyver extrákat kiosztani több fegyverre - ha indokolt
 
 Javaslat: a szerkezetből következő extrákat a paraméter hozza (068_10 "Paraméterből származó extrák"). Kiosztás a mai paraméterekből számolva:
 
-- Manőver Áttörés alkalmas (súly súlyos)
-  - kétkezes buzogány, kétkezes csatabárd, harci kalapács
-  - kézzel: közepes pajzs, nagy pajzs
-- Manőver Csonkolás alkalmas (elsődleges nagy vágóél)
-  - kétkezes kard, Slan csatakard, alabárd, kétkezes csatabárd
-- Manőver Lovas megakasztása (hossz 9+ és lándzsahegy)
-  - pikák, lándzsák, alabárd, kétkezes szigony
-- Manőver Mesterjel alkalmas (elsődleges pengehegy-kard, egykezes)
-  - tőrkard, rapír, hiequar
-- Manőver Távoltartás alkalmas (hossz 9+, vagy hossz 7 fanyelű nyéllel)
-  - pikák, lándzsák, alabárd, kétkezes szigony, ostor, ostorkard, hosszú bot
-- Manőver Lábkirántás (kampós aktor)
-  - ⭕ senki: alabárdra kampós aktor (fejdarab-költség) vagy új "horgos" paraméter?
-- Új: Félkard-fogás - másfélkezes kard, mesterkard
-- Új: Lóhátról hatékony - szablya, dzsenn szablya, kígyó kard, handzsár
-
-Nyitott döntések:
-- ⭕ Pajzsrongáló a buzogányokról (egykezes, shadleki, tollas, láncos) és a csatacsákányról lekerül?
-- Precíz támadás pontosabb (elsődleges pengehegy, nem rejtett, egykezes): ököltőr kimarad ✔
-- ⭕ Tőr, páncélszúró 4 pozitív extrával - túl sok: melyik menjen?
-- Hosszú bot Távoltartás ✔
-
 ### Sebzés mátrixot balanszolni
 
 Mert eléggé egyenlőtlen
-
-### Fegyverek összevonása
-
-`1` manifesztum alatt több név. Pl. "Hosszúkard" alá
-  - hosszúkard
-  - mesterkard
 
 ### ❗Összehasonlítás
 
@@ -70,7 +25,7 @@ Mert eléggé egyenlőtlen
 
 ### Bemenő paraméterek hangolása (javaslat, jóváhagyásra vár)
 
-Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`), a Fegyver extrák és a Felszerelés pont (`max(hossz-pont, súly-pont)`) figyelembevételével. Az értékek Erő=0 bázisértékek (előtte → utána).
+Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`), a Fegyver extrák és a Felszerelés pont (`max(hossz-pont, táp-pont)`) figyelembevételével. Az értékek Erő=0 bázisértékek (előtte → utána).
 
 #### A) Ellentmondások (javítás javasolt)
 
@@ -97,10 +52,6 @@ Forrás: DEVSTATE. Paraméterek: `data/sources/fegyverek/fegyverek.yaml`. Szempo
 10. **Ostor, Ostorkard: `hossz` 9 → kétkezes forgatás, Felsz. 2.** Mindkettő egykezes fegyver. Modell-korlát: a forgatás a hosszból jön, nincs "hosszú, de egykezes" kategória. A hossz 5 `TÉ`:-4 veszteség + fölösleges "1 kézzel" mód. Lehetőségek: marad / hossz 5 / felülírható `forgatás` mező (`konstansok.yaml` + séma bővítés).
 11. **Erőbónusz-limit 0: Dzsambia, Rövid bot.** Hasonló fegyvereknél 2 (Kés, Furkós bot); bunkónál, ívelt tőrnél az erőnek számítania kell → mindkettő 2. A Béltépő 0-ja marad (a Pocsék védekező extrával tudatos csomag).
 12. **Gyanús limitek (csak jelezve):** Kard, kígyó: 1; Kard, szablya: 4; Buzogány, egykezes és tollas: 4. A régi táblából jönnek; ha nincs mögöttük setting-indok, inkább 99 vagy 3.
-
-Szándékosan érintetlen: a Szilánk-specifikus fegyverek (Slan, Mara-sequor, Pugoss, Ramiera, Emrelin, Meneth), a teszt-minták (Naginata, Wakizashi), a `state` mező (marad `raw`).
-
-Végrehajtáskor: a `fegyverek.yaml` módosítás után az `update_fegyvertablazat.yml` workflow újragenerálja a `md/068_0x` táblákat; `npm run build`, az érintett golden tesztek frissítendők.
 
 Kapcsolódik: [Fegyverek véglegesítése, egyedi fegyver](LATER#fegyverek-véglegesítése-egyedi-fegyver) (LATER)
 

@@ -2,16 +2,6 @@
 
 <br />
 
-## Fegyverek véglegesítése, egyedi fegyver
-
-- [ ] Mind a 67 fegyver értékei még "nyers" (`raw`) állapotúak. Balansz után véglegesíteni kell őket. Eszköz: a fegyvergenerátor szimulátora, l. [STUDY.fegyvergenerator_harcszimulacio](STUDY.fegyvergenerator_harcszimulacio).
-- [ ] Egyedi (generált) fegyver a karakterben. Nyitott, hogy a webapp előre vagy futás közben számolja ki, l. [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2) 4a.
-
-Kapcsolódik: [Hangolás: Fegyver értékek](feature.teszt#hangolás-fegyver-értékek)
-
-<br />
-
----
 ## Harc alakzatban (§28)
 
 Az alakzatban harcoló csapat (3-20 fő) közös Támadó / Védekező szintet és közös TÉ / VÉ-t kap. Az Alakzatharc képzettség már működik, maga az alakzat még nincs a webappban.
