@@ -37,7 +37,7 @@ Forrás: DEVSTATE
 4. **"Lóhátról hatékony" (`TÉ` +2):** csak az Extrák gombon jelenik meg, a `TÉ`-be nem épül be. Az md "hangolandó"-nak jelöli.
 5. **Extrák popup:** a hárító (bal kéz) extráit nem listázza. A manőver-sorok auto-matchje már igen.
 
-### C) Összehasonlítás
+#### C) Összehasonlítás
 
  A régi fegyver v1 értékekkel.
 
