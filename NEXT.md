@@ -1,3 +1,10 @@
+## Fegyver értékek
+
+[Hangolás](STUDY.fegyver.extrak.balanszolas)
+
+<br />
+
+---
 ## Passzív: pajzs láncos ellen
 
 webapp: hogy valósítsuk meg a felezést?
@@ -67,13 +74,6 @@ A fáradtság most kétfelé van könyvelve (FP és a Fizikai státuszok). Ezek 
 
 🟢Bálint: Ez harci kimerülés és általános fáradtság. Nem összevonhatóak.
 Vagy mégis??
-
-<br />
-
-------
-## Fegyver értékek
-
-[Hangolás](STUDY.fegyver.extrak.balanszolas)
 
 <br />
 
