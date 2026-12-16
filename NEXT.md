@@ -1,26 +1,3 @@
-## Webapp: "belharci helyzet" jól muxik?
-
-Hajnalpengével jók az értékek? Felezett?
-
-<br />
-
----
-## Tulajdonságpróbak helyzetfüggő módosítók
-
-- nem kell részletezni
-- elég csak annyi, hogy a dobott értékre mennek a módosítók
-
-<br />
-
----
-## Rögzíteni, hogy a fegyver 2 fázisban készül el
-
-- `1.` Fegyvergenerátor automatika
-- `2.` Manuálisan kapott fegyver-extrák ráaggatása
-
-<br />
-
----
 ## Passzív: pajzs láncos ellen
 
 webapp: hogy valósítsuk meg a felezést?
