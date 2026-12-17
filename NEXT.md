@@ -5,9 +5,34 @@
 <br />
 
 ---
-## Passzív: pajzs láncos ellen
+## Másik fegyvert ismerni kell egyes fegyver-extráknak
 
-webapp: hogy valósítsuk meg a felezést?
+Ez gond. Manőveres extrák nem érintik ezt.
+
+- Láncos: pajzs VÉ felezés
+- Pajzs megkerülése
+- Hárítás csak rövid fegyver ellen
+- Pocsék védekező (páncélos ellen) ???
+
+#### Modellek
+
+Pl: ne pajzs VÉ felezés legyen hanem bónusz TÉ az extra aktiválásnál
+- fegyver beállítás gomb? Villanykörte
+- Ellenfél fegyver beállítás?
+  - nagy pajzs ellen: +5 TÉ ??
+  - közepes pajzs ellen: +3 TÉ ??
+
+#### webapp pajzs VÉ érték / rongálódás állítása
+
+- Kapcsolódik: Pajzsrongáló fegyver-extra
+- webapp: a pajzs "rongálódás" / "amortizáció" modellezése -- mint a páncél rongálódás
+
+<br />
+
+---
+## "Beakad" fegyver-extra
+
+Pajzsbénítást is okozzon?
 
 <br />
 
