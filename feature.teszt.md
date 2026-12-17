@@ -122,8 +122,7 @@ tűrésen kívül    26       9
 
 ### B) Távfegyverek
 
-1. A 29 távfegyver extráit még nem néztük át.
->>>>>>> Stashed changes
+`29` távfegyver extráit még nem néztük át.
 
 <br />
 
