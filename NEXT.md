@@ -99,6 +99,7 @@ Kitalálni. A Vajákos-készítmény-generátor mintájára.
 ## Egyszerűsítések
 
 Nézd át fejezetenként: milyen túlbonyolító kivételszabályok vannak, amik törölhetőek lennének?
+Apróságokra gondolok, nem koncepcionális dolgokra.
 
 <br />
 
