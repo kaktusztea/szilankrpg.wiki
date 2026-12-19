@@ -18,7 +18,7 @@ Ez gond. Manőveres extrák nem érintik ezt.
 
 Pl: ne pajzs VÉ felezés legyen hanem bónusz TÉ az extra aktiválásnál
 - fegyver beállítás gomb? Villanykörte
-- Ellenfél fegyver beállítás?
+- Ellenfél fegyver beállítás? A 3 méretű pajzs miatt ez macera
   - nagy pajzs ellen: +5 TÉ ??
   - közepes pajzs ellen: +3 TÉ ??
 
@@ -26,6 +26,14 @@ Pl: ne pajzs VÉ felezés legyen hanem bónusz TÉ az extra aktiválásnál
 
 - Kapcsolódik: Pajzsrongáló fegyver-extra
 - webapp: a pajzs "rongálódás" / "amortizáció" modellezése -- mint a páncél rongálódás
+
+<br />
+
+---
+## Másfélkezes, Kétkezes fegyver 1 kézzel
+
+- webapp implementáció
+- harci helyzet: Kéz, bénult -- esetén auto aktív
 
 <br />
 

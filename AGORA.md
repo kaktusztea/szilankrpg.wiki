@@ -46,6 +46,14 @@ A nem mágikus, de tápos tárgyak (lemezvért pl) is rendelkeznek egyéb hátr�
 Bizonyos hátterek adhatnak extra tárgyakat, de az egyben megkötés is.
 Szerintem érdemes lenne végiggondolni, hogy mi a legrosszabb, ami történhet, ha semmilyen korlátot nem vezetünk be a háttér, kultúra, adott régió gazdasági és kínálati racionalitásán felül
 
+<br />
+
+---
+## Pszí: Telekinézis, Telepátia
+
+Jelenleg ez a kettő A Pszí.
+
+🟢Bálint: intenzív használat `FP` pontokat okozhat. Nincs rá képlet, KM dönt.
 
 <br />
 
