@@ -71,7 +71,9 @@ Ez javaslat volt? Ha igen, átbeszélni.
 #### Helyzetfüggő módosítók
 
 - A) Sima CAP
-- B) 🟢Bálint: szerintem előbb összegezzük - hátha kioltják egymást!!  - aztán cap: `-9/+9`
+- B) 🟢Bálint:
+  - szerintem előbb összegezzük - hátha kioltják egymást!!  - aztán cap: `-9/+9`
+  - VAGY: egyáltalán ne legyen. Van, ami halmozva tényleg lehetetlen, narratívan kell alternatívát keresni
 
 <br />
 
