@@ -88,7 +88,7 @@ A negatív módosítókkal a játékos nem tud „tápolni”, mégis komoly já
 
 Ezért élesen megkülönböztetünk kétféle negatív módosítót:
 - **Döntés-alapú negatív *(van agency)*:** a játékos maga vállalja a hátrányt egy előnyért cserébe (pl. *gyors haladás `-6`*, *testközelbe lopakodás orvtámadáshoz `-9`*, *kapkodás `-3`*), vagy fortéllyal/eszközzel tudja semlegesíteni (pl. `Suhanó árnyék`, `Zártörő`, `Pók`).
-- **Környezet-rákényszerített negatív *(agency-deficit veszély)*:** a játékostól független, a KM által adott külső tényezők (pl. *téli idő `-3` + rossz idő `-3` + sziklás talaj `-6` + több napos nyom `-6` + zavaros nyom `-3` = `-21`*). Ezeket nem kemény alsó plafonnal kell „mesterségesen feljavítani”, hanem **tervezési egyensúllyal** és **asztali KM-irányelvvel** (lásd 3.4 és 4.1).
+- **Környezet-rákényszerített negatív *(agency-deficit veszély)*:** a játékostól független, a KM által adott külső tényezők (pl. *szélsőséges időjárás `-6` + sziklás talajon `-6` + több napos nyom `-6` = `-18`*). Ezeket nem kemény alsó plafonnal kell „mesterségesen feljavítani”, hanem **tervezési egyensúllyal** és **asztali KM-irányelvvel** (lásd 3.4 és 4.1).
 
 ### 1.5 A játékosok szintjével való skálázódás (különösen varázstárgyaknál)
 Jelenleg a szabályok többsége egy földi, *gritty* fizikai világra kalibrált. Amikor a játékosok varázstárgyakat, ereklyéket vagy elátkozott tárgyakat szereznek, fontos alapelv, hogy az elérhető módosítók **skálázódjanak a karakterek tapasztalati szintjével (`TSz`) és képzettségszintjével**:
@@ -171,7 +171,7 @@ Az alábbi irányelvek **nem a játékosoknak**, hanem a rendszer fejlesztőinek
 
 | Módosító típusa | Standard lépték (inkrementum) | Tervezési keret | Megjegyzés / Cél |
 |---|---|---|---|
-| **Helyzetfüggő módosító** (`1️⃣` single / `🔀` multi) | Kizárólag **`3`-as lépték** (`±3`, `±6`, kivételesen `-9`) | Egyetlen pozitív sor max **`+6`**. Képzettségenként cél: **`2–4` kategória**. | `3` pont = `1` nehézségi fokozat (`30%`). A 6–7 táblás képzettségek (`Lopakodás`, `Természetjárás`) extrém kilengést és lassú asztali kezelést okoznak — új tartalomnál kerülendő! |
+| **Helyzetfüggő módosító** (`1️⃣` single / `🔀` multi) | Kizárólag **`3`-as lépték** (`±3`, `±6`, kivételesen `-9`) | Egyetlen pozitív sor max **`+6`**. Képzettségenként cél: **`2–4` kategória**. | `3` pont = `1` nehézségi fokozat (`30%`). A 6–7 táblás képzettségek (korábban pl. `Lopakodás` 7, `Természetjárás` 6 — azóta konszolidálva 6 ill. 4 kategóriára) extrém kilengést és lassú asztali kezelést okoznak — új tartalomnál kerülendő! |
 | **Negatív helyzetfüggők aránya** | `-3`, `-6`, ritkán `-9` | A negatív kategóriák **legalább fele** legyen játékosi döntéssel befolyásolható (tempó, felszerelés, előkészület, enyhítő fortély). | Megelőzi a játékosi **agency-deficitet**. |
 | **Fortély statikus bónusz** | **`2`-es lépték** (`+2` / `+4`) | Szűk, tematikus szituációra, vagy negatív sor **enyhítéseként** (`0`-ig). | A fortély értékes, de egyetlen fokon nem ugrik át teljes nehézségi fokozatot, és nem nyomja el a képzettségszintet. |
 | **Képzettség-kiterjesztés** *(Normál / Erős)* | Statikus **`-3` / `letilt` ; `+0` ; `+2`** | `0.fok`: Normál `-3` (több hiányzónál is max `-3`), Erős letilt; `1.fok`: `+0`; `2.fok`-tól fokonként `+2`. Több fortély esetén a legalacsonyabb nem kimaxolt fok számít. | **Nem** `Előny/Hátrány`: a próba alapjára hat, így a Státuszok `[-2, +2]` korlátja nem nyeli el (`6383c9d51`, `4b2bbca01`). |
@@ -228,10 +228,10 @@ A 32 helyzetfüggő módosítóval rendelkező képzettség túlnyomó többség
 
 | Képzettség                            | Helyzetfüggő sáv (YAML + szituációk) | Mi okozza a kilengést?                                                                                                                                                                       |
 | ------------------------------------- | -----------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Lopakodás/rejtőzés** *(ellenpróba)* |                         `-39 .. +33` | 7 egymásra adódó `single` kategória (`Láthatóság`, `Látótér`, `Mozgás`, `Zajok`, `Környezet`, `Távolság`, `Asszisztencia`). A gyakorlati példák (`Orvtámadás`) előjeles összege `0` és `-6`. |
-| **Természetjárás**                    |                          `-30 .. +6` | 6 kategória negatív halmozódása (időjárás `-6`, tél `-3`, felszerelés+kapkodás `-6`, zavaros `-3`, több napos `-6`, sziklás `-6`). Nyomkövetés nélkül `-15 .. 0`.                            |
+| **Lopakodás/rejtőzés** *(ellenpróba)* |                         `-27 .. +30` | **6** egymásra adódó `single` kategória (`Láthatóság`, `Látótér, környezet`, `Mozgás, viselet zaja`, `Környezet zajai`, `Távolság`, `Asszisztencia` — *korábban 7 kategória, `-39 .. +33`*). A gyakorlati példák (`Orvtámadás`) előjeles összege `0` és `-6`. |
+| **Természetjárás**                    |                          `-24 .. +3` | **4** kategória: `Időjárás` (`-6..0`), `Körülmények (multi)` (`-6..0`), `Nyom jellege követésnél` (`-6..+3`), `Nyom kora` (`-6..0`) — *`Évszak` törölve, `Talaj` összevonva; korábban 6 kategória, `-30 .. +6`*. Nyomkövetés nélkül **`-12 .. 0`**. |
 | **Hajózás**                           |                          `-21 .. +6` | Vihar/orkán (`-9`) + súlyosan sérült hajó (`-6`) + képzetlen legénység (`-6`).                                                                                                               |
-| **Akrobatika** *(szituációkkal)*      |                          `-18 .. +6` | `Ugrás` szituációban: helyből (`-6`) + nagyon súlyos felszerelés (`-6`) + merev páncél (`-6`).                                                                                               |
+| **Akrobatika** *(ugrással, asszisztenciával)* |                  `-18 .. +9` | **4** `single` kategória: `Talaj` (`-6..0`), `Felszerelés` (`-6..0`, páncél és túlsúly összevonva), `Ugrás` (`-6..+3`, szituációból átemelve), `Asszisztencia` (`0..+6`). *Korábban Ugrás szituációban `-18 .. +6`.* |
 | **Mászás**                            |                         `-15 .. +12` | Negatív: sötét+gyors+mentő (`-9`) + nagy túlsúly (`-6`). Pozitív: stabil kötél (`+6`) + Asszisztencia (`+6`).                                                                                |
 | **Csapdaállítás**                     |                          `-15 .. +6` | Kapkodás (`-6`) + zavaró+rossz látás (`-6`) + nyom nélkül (`-3`).                                                                                                                            |
 | **Kirurgia**                          |                         `-12 .. +9`* | ⚠️ Adathiba: a `Körülmény (multi)` táblában együtt választható a `+3` hasznos és `+6` legjobb gyógyszer (valójában kölcsönösen kizáró → javítva `+6`).                                       |
@@ -262,8 +262,8 @@ A [Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/maste
 - **Miért jó ez így?** Egy direkt álcázott, kétkomponensű mestermérget az út szélén, labor nélkül azonosítani valóban legyen ~20%-os esélyű! Ha viszont a csapat elviszi a mintát egy rendes laborba (`+3` a `-3` helyett → `+6` javulás), az esély rögtön **`80%`**-ra ugrik — **a játékosoknak tiszta *agency*-jük van** arra, hogy okos döntéssel javítsanak a helyzeten!
 
 ### 4. Téli, sziklás nyomkövetés — Az *agency-deficit* elkerülése *(MODELL-A = MODELL-B)*
-- **Helyzet:** Rossz idő (`-3`), tél (`-3`), sziklás hegy (`-6`), több napos (`-6`), zavaros (`-3`) ork nyom = **`-21`** külső levonás.
-- **Rossz kezelés:** a KM rákényszeríti a dobást, a játékos `Természetjárás 12 + Érz +3 - 21 = -6 + k10`-zel tehetetlenül elbukik.
+- **Helyzet:** Szélsőséges időjárás (`-6`), sziklás talajon (`-6`), több napos (`-6`) ork nyom = **`-18`** külső levonás *(felszerelés hiányával és kapkodással akár `-24`)*.
+- **Rossz kezelés:** a KM rákényszeríti a dobást, a játékos `Természetjárás 12 + Érz +3 - 18 = -3 + k10`-zel tehetetlenül elbukik.
 - **Jó kezelés (3.4 KM-irányelv):** a KM előre kimondja, hogy *„a viharban, a sziklákon ez a régi nyom most követhetetlen”*, és felkínálja a játékosi döntést: várnak a hó/idő enyhülésére, keresnek egy puhább völgyi átkelőt (ahol a talaj `+3` a `-6` helyett, és nincs kapkodás), vagy más forrásból (pl. `Városi jártasság`, `Varázslás`, `Szilánk`) próbálnak irányt találni.
 
 ### 5. Lopakodás/rejtőzés — Vegyes előjelű módosítók és enyhítő fortély *(MODELL-A = MODELL-B)*
