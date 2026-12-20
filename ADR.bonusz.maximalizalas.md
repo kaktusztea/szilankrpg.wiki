@@ -1,6 +1,6 @@
 ## Tervezésnapló: Képzettségpróba-módosítók halmozódása és tervezési irányelvei (`k10`)
 
-**2026-12-08** *(eredeti draft: 2026-11-11)* · 🚧 DRAFT — Agóra elé kerül
+**2026-12-20** *(eredeti draft: 2026-11-11; előző frissítés: 2026-12-08)* · 🚧 DRAFT — Agóra elé kerül
 
 ### Kiinduló probléma és cél
 
@@ -36,7 +36,7 @@ A teljes szabálykönyv, a strukturált YAML-adatréteg és a webapp próba-moto
 - [Képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md) — `Tulajdonság + Képzettség + k10 vs Célszám`, *Vállalás*, *Biztos tudás*, *Képzetlen próba*, *Mentődobás*, *Asszisztencia*
 - [Csoportos képzettségpróba](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_02_csoportos_kepzettsegproba.md) és [Csoportosan végezhető képzettségek](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_03_csoportosan_vegezheto_kepzettsegek.md) — `MIN`/`MAX` szabály és Vezető fortélyok (`+2 / +4`)
 - [Képzettségszint skála](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_03_kepzettsegszint_skala.md) — `[0; 15]` szintskála
-- [Képzettségek és fortélyok kapcsolata](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md) — statikus fortély-bónuszok és Normál/Erős kiterjesztések (`Előny/Hátrány`)
+- [Képzettségek és fortélyok kapcsolata](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_08_01_kepzettsegek_fortelyok_kapcsolata.md) — statikus fortély-bónuszok és Normál/Erős kiterjesztések (statikus `-3 / letilt ; 0 ; +2` modell, nem `Előny/Hátrány`)
 - [Kézműves tárgyak Ideái](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_10_kezmuves_targyak_ideai.md) és [Fegyverek ideája](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_02_fegyver_idea.md) — tárgyminőség (`[-5; +5]`) és a mágikus befogadóképesség Idea-korlátja
 - [Hatások](https://github.com/kaktusztea/szilankrpg/blob/master/md/081_hatasok.md) és [Státuszok](https://github.com/kaktusztea/szilankrpg/blob/master/md/082_statuszok.md) — az `Előny/Hátrány [-2, +2]` és az *Automatikus kudarc* mechanikája
 - [Felszerelés](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md) — túlterhelés okozta `Hátrány-1/-2` fizikai próbákra
@@ -118,7 +118,7 @@ Tudatosan elválasztjuk azt,
 A 3.1, 3.2 és 3.4 pont **mindkét modellben közös**; a két modell kizárólag a **3.3-as pontban** (a külső rásegítések halmozódásában) tér el egymástól.
 
 ### 3.1 Helyzetfüggő módosítók, Fortélyok és Vállalás: nincs globális cap *(közös)*
-- A képzettségek és szituációk **helyzetfüggő (fizikai/környezeti) módosítói**, a **Fortély-bónuszok** (beleértve a *Csoportos Vezető* fortélyokat) és a **Vállalás** (`+1..+3`, kritikus hiba kockázattal) **szabadon összeadódnak**.
+- A képzettségek és szituációk **helyzetfüggő (fizikai/környezeti) módosítói**, a **Fortély-bónuszok** (beleértve a *Csoportos Vezető* fortélyokat), a **Képzettség-kiterjesztések** (statikus `-3 / letilt ; 0 ; +2` a próba alapjára — nem `Előny/Hátrány`, így a Státuszok `[-2, +2]` korlátja nem nyeli el) és a **Vállalás** (`+1..+3`, kritikus hiba kockázattal) **szabadon összeadódnak**.
 - Ha ezek együtt elérik vagy meghaladják a célszámot (`alap + 1 ≥ Célszám`), az **legitim Biztos siker** — nem kell dobni.
 - A **Biztos tudás követelmények** (pl. mérgeknél `Mk`, vajákos szereknél `Vk`) továbbra is kemény kapuk: bónuszokkal nem válthatók ki.
 - *Pontosítás a [Képzettségszint skálához](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_03_kepzettsegszint_skala.md):* a `15. szint` maximum a karakterlapon lévő képzettségszintre vonatkozik, nem a próbadobás módosítókkal növelt összegére (különben egy `15.` szintű nagymester sem tudná kihasználni a jó felszerelést a `24–30`-as célszámok ellen).
@@ -174,7 +174,8 @@ Az alábbi irányelvek **nem a játékosoknak**, hanem a rendszer fejlesztőinek
 | **Helyzetfüggő módosító** (`1️⃣` single / `🔀` multi) | Kizárólag **`3`-as lépték** (`±3`, `±6`, kivételesen `-9`) | Egyetlen pozitív sor max **`+6`**. Képzettségenként cél: **`2–4` kategória**. | `3` pont = `1` nehézségi fokozat (`30%`). A 6–7 táblás képzettségek (`Lopakodás`, `Természetjárás`) extrém kilengést és lassú asztali kezelést okoznak — új tartalomnál kerülendő! |
 | **Negatív helyzetfüggők aránya** | `-3`, `-6`, ritkán `-9` | A negatív kategóriák **legalább fele** legyen játékosi döntéssel befolyásolható (tempó, felszerelés, előkészület, enyhítő fortély). | Megelőzi a játékosi **agency-deficitet**. |
 | **Fortély statikus bónusz** | **`2`-es lépték** (`+2` / `+4`) | Szűk, tematikus szituációra, vagy negatív sor **enyhítéseként** (`0`-ig). | A fortély értékes, de egyetlen fokon nem ugrik át teljes nehézségi fokozatot, és nem nyomja el a képzettségszintet. |
-| **Kiterjesztések, Státuszok, Mágikus/Készítmény hatások** | **`Előny / Hátrány` (`±1 / ±2`)** | Alapértelmezett eszköz minden nem-fizikai buffra és debuffra. | Automatikusan korlátozott (`[-2, +2]`), nem töri meg a *Biztos siker* és *Lehetetlen* határokat. |
+| **Képzettség-kiterjesztés** *(Normál / Erős)* | Statikus **`-3` / `letilt` ; `+0` ; `+2`** | `0.fok`: Normál `-3` (több hiányzónál is max `-3`), Erős letilt; `1.fok`: `+0`; `2.fok`-tól fokonként `+2`. Több fortély esetén a legalacsonyabb nem kimaxolt fok számít. | **Nem** `Előny/Hátrány`: a próba alapjára hat, így a Státuszok `[-2, +2]` korlátja nem nyeli el (`6383c9d51`, `4b2bbca01`). |
+| **Státuszok, Mágikus/Készítmény hatások** | **`Előny / Hátrány` (`±1 / ±2`)** | Alapértelmezett eszköz minden nem-fizikai buffra és debuffra (valamint Státuszokra és túlterhelésre). | Automatikusan korlátozott (`[-2, +2]`), nem töri meg a *Biztos siker* és *Lehetetlen* határokat. |
 
 ### 4.2 Varázstárgyak és elátkozott tárgyak tervezési és skálázási elvei
 
@@ -288,6 +289,6 @@ A [Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/maste
 2. **Kódbázis-inkonzisztenciák javítása (MD ↔ YAML):**
    - **Kirurgia** (`kirurgia.md` / `kirurgia.yaml`): a `Körülmény (multi)` táblában jelenleg egyszerre bekapcsolható a `+3: hasznos gyógyszer` és a `+6: legjobb gyógyszer` (`+9`!). Külön `1️⃣ single` `Gyógyszer` kategóriába kell emelni őket.
    - **Mechanika** (`mechanika.md`, `zarnyitas.md` ↔ `mechanika.yaml`): a `.md` még `+2/+4` statikus Zárnyitás-bónuszt ír, míg a `.yaml`-ban már `módosítók: []` (csak kiterjesztés). Összhangba hozandó.
-   - **Történelemismeret 2. fok** (`tortenelemismeret.md` / `.yaml`): jelenleg egyszerre ad `Előny+1` kiterjesztést ÉS `+2` statikus bónuszt `Lexikum`/`Hadászat` próbára. Eldöntendő, hogy a `+2` régi maradvány-e.
+   - **Történelemismeret 2. fok** (`tortenelemismeret.md` / `.yaml`): az új kiterjesztés-modellben egyszerre ad **`+2` kiterjesztés-bónuszt ÉS `+2` statikus bónuszt** `Lexikum`/`Hadászat` próbára (korábban `Előny+1` + `+2` volt). Eldöntendő, hogy a `módosítók`-ban lévő `+2` régi maradvány-e.
    - **Méregérzékelés / Méregazonosítás / Ellenméreg** (`145`–`147` ↔ `mergek.yaml`): a `145`-ben tisztázandó, hogy a `-3: Kis adag` és a `-3: Kis adag és "Sűrű"` összeadódik-e (`-6`) vagy kizáró (`1️⃣`); a három oldal módosítóit célszerű beemelni a `mergek.yaml`-ba is.
    - **Vajákos készítmények (PILOT)** ([STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)): a `Theriaca` `+3` bónusza a `k6`-os Méregellenálláson aránytalanul nagy (a `144` adag-módosítója `±1`), célszerű `k6`-os léptékhez (`+1 / +2`) vagy `Előny+1`-hez igazítani.
