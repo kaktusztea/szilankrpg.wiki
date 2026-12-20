@@ -56,7 +56,7 @@ nagy             2       4       6
   - közép: SP ±3, felezés, -2…-5 pajzs-VÉ, a fegyver elvesztése (beakad), egy manőver feloldása
   - nagy: TÉ/VÉ 0, SFÉ ×2, a pajzs VÉ teljes kiütése, immunitás / "nem kísérelhető meg", azonnali halál
 - **Gyakoriság** (a fegyver tipikus használatához mérve):
-  - ritka: választott manőver, szűk helyzet (lovas harc, belharc + földön fekvő cél)
+  - ritka: szűk helyzet (lovas harc, belharc + földön fekvő cél)
   - néha: pajzsos / vérttelen ellenfél, beszorítva, közrefogás
   - gyakori: páncélos ellenfél, minden támadás
 - **Előjel:** a tulajdonosnak kedvez → pozitív. Aktív és passzív extra egyformán számít. A fortély-kapu (pl. Manőverfókusz) **nem** szempont.
