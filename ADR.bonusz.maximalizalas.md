@@ -14,16 +14,16 @@ A teljes szabálykönyv, a strukturált YAML-adatréteg és a webapp próba-moto
 
 ## Megoldási modellek (összefoglaló)
 
-- ✅ **`MODELL-A` *(javasolt)*: Külső rásegítések nem halmozódnak (csak a legnagyobb számít)**
+- ⚖️ **`MODELL-A` *(alternatíva)*: Külső rásegítések nem halmozódnak (csak a legnagyobb számít)**
   - A fizikai/környezeti helyzetfüggő módosítók, a Fortélyok, a Vállalás és `1` fő Asszisztencia szabadon érvényesülnek (legitim módon vezethetnek *Biztos sikerhez*).
   - A **külső rásegítések** (mágia, szakrális áldás, rituálé, varázstárgy/ereklye, bájital, vajákos készítmény, alkimista esszencia) statikus bónuszként **nem adódnak össze**, csak a legnagyobb számít; a további külső hatások legfeljebb az `Előny/Hátrány [-2, +2]` tengelyre hathatnak.
   - *Előny:* egyetlen, a Szorzó hatásoknál már ismert szabállyal megfogja a „buff-torony” szabály-ügyvédkedést, miközben minden valós, fizikai előkészületet érintetlenül hagy.
-  - *Hátrány:* játék közben meg kell különböztetni, hogy egy adott bónusz „fizikai/helyzetfüggő” vagy „külső rásegítés”-e.
-- ⚖️ **`MODELL-B`: Külső rásegítések is szabadon halmozódnak (nincs játékbeli halmozástiltás)**
-  - A fizikai helyzetfüggők mellett a külső/mágikus/készítmény-bónuszok is szabadon összeadódhatnak (marad az `Előny/Hátrány [-2, +2]` korlát, az `Asszisztencia` max `1` fő, és a varázstárgyak Aura-lekötése).
-  - A buff-tornyokat kizárólag a **tervezési ökölszabályok** (főleg `Előny/Hátrány` adása statikus számok helyett) és a **KM józan esze** tartja kordában.
-  - *Előny:* nulla új kivételszabály az asztalnál, a karakterek minden megszerzett erőforrása „érződik”.
-  - *Hátrány:* ha a játékosok harcon kívül (pl. méregkeverésnél) több független statikus külső forrást gyűjtenek össze, alacsonyabb szinten is könnyen átüthetik a csúcs célszámokat.
+  - *Hátrány:* játék közben meg kell különböztetni, hogy egy adott bónusz „fizikai/helyzetfüggő” vagy „külső rásegítés”-e, és elveszíthet néhány izgalmas, többrétegű mágikus kombinációt.
+- ✅ **`MODELL-B` *(javasolt / tervezői döntés)*: Külső rásegítések is szabadon halmozódnak (diegetikus fékekkel)**
+  - A fizikai helyzetfüggők mellett a külső/mágikus/készítmény-bónuszok is szabadon összeadódhatnak (marad az `Előny/Hátrány [-2, +2]` korlát, az `Asszisztencia` max `1` fő, és a tartós varázstárgyak Aura-lekötése).
+  - A buff-tornyokat **nem globális halmozástiltás**, hanem a **tervezési ökölszabályok** (főleg `Előny/Hátrány` adása statikus számok helyett), **diegetikus fékek** (szerek/főzetek: *összeférhetetlenség/túladagolás*; mágia/áldások: későbbi *ad-hoc kizáró szabályok* a mágiarendszerben) és a **KM józan esze** tartja kordában.
+  - *Előny:* nulla új kivételszabály az asztalnál; a karakterek megszerzett erőforrásai „érződnek”; működnek az atmoszférikus, több forrásból érkező mágikus kombók (pl. sassá változás + gyorsítás + félelmetes kisugárzás).
+  - *Hátrány:* az Aura-lekötés csak tartós varázstárgyakat fog meg; harcon kívül (idő/akciókorlát nélkül) több független statikus külső forrás összeadódva buff-torony problémát okozhat, és *ellenpróbákban* is növeli a fegyverkezési verseny kockázatát.
 
 *(A korábban felmerült globális statikus plafon `[-9, +6]` / `[-6, +6]` tudatosan elvetésre került — lásd 2. fejezet.)*
 
@@ -134,7 +134,7 @@ A 3.1, 3.2 és 3.4 pont **mindkét modellben közös**; a két modell kizáróla
 - Varázstárgyak és ereklyék statikus próba-bónuszai
 - Egyszer használatos szerek: bájitalok, tekercsek, vajákos készítmények (pl. orvosi gyógyszer, vadászkence) és alkimista esszencia
 
-#### ✅ `MODELL-A` *(javasolt)*: „Csak a legnagyobb számít”
+#### ⚖️ `MODELL-A` *(alternatíva)*: „Csak a legnagyobb számít”
 Az *Ökölszabály: Szorzó hatások* ([010_11](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_11_bonuszok_alkalmazasi_sorrendje_okolszabalyok.md#-ökölszabály-szorzó-hatások)) mintájára:
 
 ```text
@@ -146,16 +146,19 @@ Külső rásegítések (statikus bónuszok):
 - Ha valakire egyszerre hat egy `+3`-as rituálé, egy `+3`-as ereklye és egy `+6`-os vajákos főzet, egyszerűen **a legnagyobb (`+6`) él**, a többi nem adódik hozzá statikusan.
 - A *fizikai/szakmai környezet* (pl. `+3` Jól felszerelt labor) és a *karakter saját tudása* (pl. `+2` Élettan fortély) **továbbra is összeadódik** ezzel az egy külső rásegítéssel — így megmarad az előkészület értelme, de lehetetlenné válik a végtelen buff-torony.
 
-#### ⚖️ `MODELL-B`: Külső rásegítések is szabadon halmozódnak
+#### ✅ `MODELL-B` *(javasolt / tervezői döntés)*: Külső rásegítések is szabadon halmozódnak
 ```text
 Külső rásegítések (statikus bónuszok):
-  → szabadon összeadódnak egymással is (nincs külön halmozástiltás)
-  → az egyensúlyt a tervezési ökölszabályok (4. fejezet), a varázstárgyak
-    Aura-lekötése és a KM józan esze tartja kézben
+  → szabadon összeadódnak egymással is (nincs globális halmozástiltás)
+  → az egyensúlyt a tervezési ökölszabályok (4. fejezet), a tartós
+    varázstárgyak Aura-lekötése, diegetikus fékek és a KM józan esze tartja kézben
 ```
 
-- Nincs külön szabály az asztalnál a külső és a fizikai bónuszok szétválasztására: minden aktív forrás összeadódik.
-- A túlzott buff-halmozást itt nem játékbeli tiltás, hanem a **tartalomtervezés** (4.2: a mágikus/készítmény hatások elsődlegesen `Előny/Hátrány`-t adjanak, ne statikus számot) és a KM narratív szűrője előzi meg.
+- Nincs globális szabály az asztalnál a külső és a fizikai bónuszok szétválasztására: minden aktív forrás összeadódik.
+- **Tervezési döntés — diegetikus fékek és nyitott kockázatok *(itt még NEM kodifikált)*:**
+  - **Szerek / főzetek *(vajákos készítmények, bájitalok, alkimista esszenciák)*:** bevezetésre kerül az **összeférhetetlenség / túladagolás**, mint *diegetikus (fikción belüli)* fék. Több szer egyidejű fogyasztása nem egy elvont szabály miatt tiltott, hanem kézzelfogható következménnyel (mellékhatás, kioltás, `Hátrány`, mérgezés/kimerülés kockázata) jár — pontos kidolgozása a vonatkozó alrendszer feladata.
+  - **Mágia / papi áldások:** **nincs globális halmozási limit**, mert kifejezetten hangulatos és kívánatos, ha több különböző eredetű mágia egyszerre hat egy karakterre (pl. valaki sassá változtat, egy másik felgyorsít, egy harmadik félelmetes kisugárzást ad). Később, a mágiarendszer kidolgozásakor legfeljebb **ad-hoc, specifikus kizáró szabályok** kerülhetnek be.
+  - **Ismert kockázat (buff-torony és vakfoltok):** a tervezők tudatosan vállalják, hogy az *Aura-lekötés* csak a tartós varázstárgyakat fogja meg, és harcon kívül (akciógazdaság hiányában) vagy *ellenpróbákban* (ahol nincs `Mk`/`Vk` kapu) a halmozódó statikus buffok később **buff-torony problémát** okozhatnak. Szintén figyelni kell arra, hogy a `4.2`-es elv szerint preferált `Előny/Hátrány` a `[-2, +2]` korlát miatt a `3.` `Előny+1` forrástól már nem ad további bónuszt.
 
 ### 3.4 Negatív halmozódás és *agency*-védelem (KM-irányelv) *(közös)*
 - Negatív módosítókra nincs kemény alsó cap, **DE** a KM ne használja a halmozódó levonásokat a játékos tehetetlen „büntetésére”.
@@ -210,7 +213,7 @@ Az alábbi adatok a teljes `szilank` szabálykönyv (`md/`) és adatréteg (`dat
 
 | Próba (`k10`) | Képlet és Célszám | Helyzetfüggő sáv | Fortély / Vállalás | Kölcsönös kizárások és megjegyzések |
 |---|---|---:|---|---|
-| **Méreg kikeverése** ([141](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_mereggenerator.md), [Mérgek](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md)) | `Mérgek + Int + k10 vs Komplexitás (9–30)` | `-6 .. +3` | `Élettan (+2)` · `Vállalás (+1..+3)` | Felszerelés (`1️⃣`) és Komponensek (`1️⃣`). Asszisztencia és Csoportos próba **nem** alkalmazható. A külső/mágikus bónuszokra a 3.3 szabály (*csak a legnagyobb*) vonatkozik. |
+| **Méreg kikeverése** ([141](https://github.com/kaktusztea/szilankrpg/blob/master/md/141_mereggenerator.md), [Mérgek](https://github.com/kaktusztea/szilankrpg/blob/master/md/kepzettsegek.primer/altalanos/mergek.md)) | `Mérgek + Int + k10 vs Komplexitás (9–30)` | `-6 .. +3` | `Élettan (+2)` · `Vállalás (+1..+3)` | Felszerelés (`1️⃣`) és Komponensek (`1️⃣`). Asszisztencia és Csoportos próba **nem** alkalmazható. A külső/mágikus bónuszokra a 3.3 `MODELL-B` irányelvei vonatkoznak (szereknél későbbi összeférhetetlenség/túladagolás, mágiánál nincs globális halmozástiltás). |
 | **Méregérzékelés** ([145](https://github.com/kaktusztea/szilankrpg/blob/master/md/145_meregerzekeles.md)) | `Mérgek (min 3) + Érz + k10 vs 12` | `-12 .. +6` | `Élettan (+2)` · `Vállalás (+1..+3)` | *Szagtalan* ↔ *Büdös* kizáró; *Kis adag* ↔ *Nagy adag* kizáró. *(Tisztázandó: Kis adag `-3` és Kis adag+Sűrű `-3` összeadódik-e `-6`-ra.)* |
 | **Méregazonosítás** ([146](https://github.com/kaktusztea/szilankrpg/blob/master/md/146_meregazonositas.md) + `Mérgek`) | `Mérgek + Int + k10 vs 9` | `-15 (-18) .. +6` | `Élettan (+2)` · `Vállalás (+1..+3)` | *Szagtalan* ↔ *Büdös* kizáró; *Félrevezető tünetek 3* ↔ *6* kizáró. |
 | **Ellenméreg keverése** ([147](https://github.com/kaktusztea/szilankrpg/blob/master/md/147_ellenmereg_keverese.md) + `Mérgek`) | `Mérgek + Int + k10 vs Komplexitás` | `-9 .. +3` | `Élettan (+2)` · `Vállalás (+1..+3)` | Rontott azonosítás (`-3`) + Szegényes felszerelés (`-3`) + Hiányzó komponens (`-3`) = `-9`. |
@@ -238,7 +241,7 @@ A 32 helyzetfüggő módosítóval rendelkező képzettség túlnyomó többség
 | **Nyomozás**                          |                           `-9 .. +9` | Szemtanú (`+3`) + eszközök (`+3`) + szerepjátékos módosító (`+3`).                                                                                                                           |
 
 ### 5.3 Mágia Komplexitás-próbák (`k10`)
-A [Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md) és a [Mágia metódusok](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magia_metodusok.md) összes alapmódosítója (Spontán/Formula/Tekercs, Harci/Nyugalmi/Rituális, Metódus fok, több Arkánum) már jelenleg is az **`Előny/Hátrány [-2, +2]`** tengelyen működik. A későbbi statikus Komponens/Összhang módosítókra ([STUDY: Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)) a **3.3-as szabály** (*külső rásegítésekből csak a legnagyobb statikus bónusz számít*) természetesen kiterjeszthető.
+A [Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/master/md/102_06_varazslat_komplexitasa.md) és a [Mágia metódusok](https://github.com/kaktusztea/szilankrpg/blob/master/md/104_magia_metodusok.md) összes alapmódosítója (Spontán/Formula/Tekercs, Harci/Nyugalmi/Rituális, Metódus fok, több Arkánum) már jelenleg is az **`Előny/Hátrány [-2, +2]`** tengelyen működik. A későbbi statikus Komponens/Összhang módosítókra ([STUDY: Mágikus komponensek, összhangok](STUDY.magikus.komponensek.osszhangok)) a **3.3-as `MODELL-B` irányelv** vonatkozik (nincs globális halmozástiltás; esetleges ad-hoc kizáró szabályokat a mágiarendszer kidolgozása fogja rögzíteni).
 
 ---
 
@@ -283,7 +286,9 @@ A [Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/maste
 ## 7. Implementációs és adatjavítási teendők (az audit során feltárt eltérések)
 
 1. **Szabálykönyv frissítése (Agóra-jóváhagyás után):**
-   - [010_11_bonuszok_alkalmazasi_sorrendje_okolszabalyok.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_11_bonuszok_alkalmazasi_sorrendje_okolszabalyok.md): új `🔆 Ökölszabály: Külső rásegítések halmozódása` szekció (3.3 szabály).
+   - [010_11_bonuszok_alkalmazasi_sorrendje_okolszabalyok.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_11_bonuszok_alkalmazasi_sorrendje_okolszabalyok.md): rögzíteni, hogy `MODELL-B` szerint **nincs globális statikus plafon / külső halmozástiltás** (marad az `Előny/Hátrány [-2, +2]` korlát).
+   - **Szerek/főzetek alrendszer (későbbi kidolgozás):** összeférhetetlenség és túladagolás szabályok bevezetése diegetikus fékként.
+   - **Mágiarendszer (későbbi kidolgozás):** szükség esetén ad-hoc, specifikus kizáró szabályok meghatározása — globális limit nélkül, figyelve az esetleges buff-torony problémákra.
    - [030_06_01_kepzettsegproba.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#asszisztencia): `Asszisztencia` pontosítása (`max 1 segítő`, nem kombinálható Csoportos Vezetővel).
    - [030_03_kepzettsegszint_skala.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_03_kepzettsegszint_skala.md): pontosítás, hogy a `15. szint` maximum a karakterlap szintjére vonatkozik, nem a módosított próbadobásra.
 2. **Kódbázis-inkonzisztenciák javítása (MD ↔ YAML):**
