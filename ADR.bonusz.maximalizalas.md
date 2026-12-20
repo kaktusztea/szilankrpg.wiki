@@ -227,7 +227,7 @@ Az alábbi adatok a teljes `szilank` szabálykönyv (`md/`) és adatréteg (`dat
 
 ### 5.2 A többi képzettség kiugró sávjai (32 módosítós képzettség átvizsgálása alapján)
 
-A 32 helyzetfüggő módosítóval rendelkező képzettség túlnyomó többsége (24 db) jelenleg is **`-12 .. +6`** közötti sávban marad. Az alábbi néhány képzettség mutat kiugró elméleti sávot:
+A 32 helyzetfüggő módosítóval rendelkező képzettség túlnyomó többsége (25 db) jelenleg is **`-12 .. +6`** közötti sávban marad. Az alábbi néhány képzettség mutat kiugró elméleti sávot:
 
 | Képzettség                            | Helyzetfüggő sáv (YAML + szituációk) | Mi okozza a kilengést?                                                                                                                                                                       |
 | ------------------------------------- | -----------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -237,7 +237,6 @@ A 32 helyzetfüggő módosítóval rendelkező képzettség túlnyomó többség
 | **Akrobatika** *(ugrással, asszisztenciával)* |                  `-18 .. +9` | **4** `single` kategória: `Talaj` (`-6..0`), `Felszerelés` (`-6..0`, páncél és túlsúly összevonva), `Ugrás` (`-6..+3`, szituációból átemelve), `Asszisztencia` (`0..+6`). *Korábban Ugrás szituációban `-18 .. +6`.* |
 | **Mászás**                            |                         `-15 .. +12` | Negatív: sötét+gyors+mentő (`-9`) + nagy túlsúly (`-6`). Pozitív: stabil kötél (`+6`) + Asszisztencia (`+6`).                                                                                |
 | **Csapdaállítás**                     |                          `-15 .. +6` | Kapkodás (`-6`) + zavaró+rossz látás (`-6`) + nyom nélkül (`-3`).                                                                                                                            |
-| **Kirurgia**                          |                         `-12 .. +9`* | ⚠️ Adathiba: a `Körülmény (multi)` táblában együtt választható a `+3` hasznos és `+6` legjobb gyógyszer (valójában kölcsönösen kizáró → javítva `+6`).                                       |
 | **Nyomozás**                          |                           `-9 .. +9` | Szemtanú (`+3`) + eszközök (`+3`) + szerepjátékos módosító (`+3`).                                                                                                                           |
 
 ### 5.3 Mágia Komplexitás-próbák (`k10`)
@@ -292,7 +291,7 @@ A [Varázslat Komplexitása](https://github.com/kaktusztea/szilankrpg/blob/maste
    - [030_06_01_kepzettsegproba.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_06_01_kepzettsegproba.md#asszisztencia): `Asszisztencia` pontosítása (`max 1 segítő`, nem kombinálható Csoportos Vezetővel).
    - [030_03_kepzettsegszint_skala.md](https://github.com/kaktusztea/szilankrpg/blob/master/md/030_03_kepzettsegszint_skala.md): pontosítás, hogy a `15. szint` maximum a karakterlap szintjére vonatkozik, nem a módosított próbadobásra.
 2. **Kódbázis-inkonzisztenciák javítása (MD ↔ YAML):**
-   - **Kirurgia** (`kirurgia.md` / `kirurgia.yaml`): a `Körülmény (multi)` táblában jelenleg egyszerre bekapcsolható a `+3: hasznos gyógyszer` és a `+6: legjobb gyógyszer` (`+9`!). Külön `1️⃣ single` `Gyógyszer` kategóriába kell emelni őket.
+   - ~~**Kirurgia** (`kirurgia.md` / `kirurgia.yaml`): a `Körülmény (multi)` táblában jelenleg egyszerre bekapcsolható a `+3: hasznos gyógyszer` és a `+6: legjobb gyógyszer` (`+9`!). Külön `1️⃣ single` `Gyógyszer` kategóriába kell emelni őket.~~ *(Javítva: külön `Gyógyszer` `single` kategóriába emelve, sáv `-12 .. +6`.)*
    - **Mechanika** (`mechanika.md`, `zarnyitas.md` ↔ `mechanika.yaml`): a `.md` még `+2/+4` statikus Zárnyitás-bónuszt ír, míg a `.yaml`-ban már `módosítók: []` (csak kiterjesztés). Összhangba hozandó.
    - **Történelemismeret 2. fok** (`tortenelemismeret.md` / `.yaml`): az új kiterjesztés-modellben egyszerre ad **`+2` kiterjesztés-bónuszt ÉS `+2` statikus bónuszt** `Lexikum`/`Hadászat` próbára (korábban `Előny+1` + `+2` volt). Eldöntendő, hogy a `módosítók`-ban lévő `+2` régi maradvány-e.
    - **Méregérzékelés / Méregazonosítás / Ellenméreg** (`145`–`147` ↔ `mergek.yaml`): a `145`-ben tisztázandó, hogy a `-3: Kis adag` és a `-3: Kis adag és "Sűrű"` összeadódik-e (`-6`) vagy kizáró (`1️⃣`); a három oldal módosítóit célszerű beemelni a `mergek.yaml`-ba is.
