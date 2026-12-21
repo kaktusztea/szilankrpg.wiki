@@ -101,16 +101,6 @@ A helyzetenkénti "Kizárja" listák helyére egyetlen elv kerülhet: egyszerre 
 <br />
 
 ---
-## Egyszerűsítés: Fáradtság
-
-A fáradtság most kétfelé van könyvelve (FP és a Fizikai státuszok). Ezek egy sávba vonhatók össze.
-
-🟢Bálint: Ez harci kimerülés és általános fáradtság. Nem összevonhatóak.
-Vagy mégis??
-
-<br />
-
----
 ## Vajákos-készítmény-generátor
 
 Pilot STUDY: Vajákos-készítmény-generátor: [STUDY.vajakos.keszitmeny.generator](STUDY.vajakos.keszitmeny.generator)
