@@ -2,7 +2,15 @@
 
 **AI megjegyzés**: ez a dokumentum nagyrészt AI-val közös brainstorming eredménye. A döntések (rubrika, besorolások, kiosztás) emberek által történnek.
 
-Kapcsolódik: [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2), [Fegyver Extrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_03_fegyver_extrak.md) (éles katalógus), [feature.teszt](feature.teszt#hangol%C3%A1s-fegyver-%C3%A9rt%C3%A9kek)
+Kapcsolódik:
+- [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2)
+- [Fegyver Extrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_03_fegyver_extrak.md) (éles katalógus)
+- Pathfinder anyag olvasása
+- Paraméterek: `data/sources/fegyverek/fegyverek.yaml`
+- Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`)
+- Fegyver extrák és a Felszerelés pont (`max(hossz-pont, súly-pont)`) figyelembevételével.
+- Az értékek Erő=0 bázisértékek (előtte → utána).
+- Sebzés mátrixot balanszolni, mert eléggé egyenlőtlen
 
 Kiosztásaikat hangolni fegyverenként. Cél: SUM (a fegyver extráinak táp-összege) 0 közeli, tűrés `±2`.
 

@@ -4,37 +4,6 @@ Itt listázzuk, mit kéne tesztelni játékban.
 
 <br />
 
----
-## Hangolás: Fegyver értékek
-
-- [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2)
-- Pathfinder anyag olvasása
-- Paraméterek: `data/sources/fegyverek/fegyverek.yaml`
-- Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`)
-- Fegyver extrák és a Felszerelés pont (`max(hossz-pont, súly-pont)`) figyelembevételével.
-- Az értékek Erő=0 bázisértékek (előtte → utána).
-
-### Fegyver extrák balanszolása
-
-Külön dokumentumban: [STUDY.fegyver.extrak.balanszolas](STUDY.fegyver.extrak.balanszolas) (közelharci fegyverek SUM-balansza, táp-rubrika, kiosztási ötletek, távfegyverek).
-
-<br />
-
----
-### Fegyverek összehasonlítása
-
-A régi fegyver v1 értékekkel.
-
-<br />
-
----
-## Sebzés mátrixot balanszolni
-
-Mert eléggé egyenlőtlen
-
-<br />
-
-----
 ## Szimulátor taskok
 
 - Manőver Ellenpróba Nehézség értékeinek hangolása
@@ -89,9 +58,9 @@ Támadó és Védő alkazat fortélyok használatával.
 <br />
 
 ---
-## Harc teszt vezetővel
+## Harc teszt játékos-vezetővel
 
-Milyen ha a csapatnak van egy vezetője és a többiek engedelmesked a döntéseinek?
+Milyen ha a játékos csapatnak van egy vezetője és a többiek engedelmesked a döntéseinek?
 
 Kéne egy ilyen harc. A M* jelenleg erősen individualista harc tekintetében. A Szilánk viszont nagyon jól alkalmazható kooperációban.
 
