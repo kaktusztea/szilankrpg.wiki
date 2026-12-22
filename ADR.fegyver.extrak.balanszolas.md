@@ -74,10 +74,19 @@ A modellek csak a manőverre ható extrák tápját határozzák meg. A többi e
 Összevetés (75 fegyver, a nem manőver-extrák a mostani tápjukkal):
 
 ```
-             átlag SUM   |SUM| <= 2
-MODELL-A     +0,96       49 / 75
-MODELL-B     +0,91       36 / 75
-MODELL-C     +0,63       53 / 75
+             átlag SUM   |SUM| <= 2   szórás   max |SUM|
+MODELL-A     +0,96       49 / 75      3,1       8
+MODELL-B     +0,91       36 / 75      3,7      10
+MODELL-C     +0,63       53 / 75      2,7       8
+```
+
+Átlag SUM kategóriánként:
+
+```
+             kardvívó  közelharci  lándzsavívó  ostorharc  pajzs  romboló
+MODELL-A       +1,2       +1,8        -2,3        +1,3     +3,3    +1,5
+MODELL-B       +1,2       +1,7        -3,9        +4,7     +2,7    +2,1
+MODELL-C       +0,8       +1,4        -2,0        -0,7     +2,7    +1,2
 ```
 
 Nyitott (`MODELL-B` és `MODELL-C` közös):
@@ -94,9 +103,14 @@ Az `extrak.yaml` `táp` értékei, ahogy most vannak (`±2` Ellenpróba általá
 
 #### 🌀Előny-hátrány
 
-- \+ nincs átírás
-- \- érzésből jön, nincs mögötte szabály
-- \- pozitív eltolódás: a manőver-extrák összege átlagosan `+1,15` fegyverenként
+- \+ nincs átírás, a játékosok és a webapp már ezt ismerik
+- \+ a szórás közepes (`3,1`), a kategóriák nem szakadnak szét (a lándzsavívók kivételével)
+- \- érzésből jön, nincs mögötte szabály: új extránál nincs mihez igazodni
+- \- belső ellentmondások:
+  - a fortéllyal kapuzott "alkalmas" (`+2`) csak kétszerese a kapu nélkül ható "kevésbé alkalmas"-nak (`-1`)
+  - az ellenfél által kihasznált "ellene nehezebb / könnyebb" és a fanyél (`±4`) kétszer annyit ér, mint a saját "alkalmas" (`+2`)
+  - a Fegyvertörés-immunis (`+4`) ott is teljes értékű, ahol senki nem próbálná eltörni a fegyvert (kesztyű, alkarvédő)
+- \- pozitív eltolódás: a manőver-extrák összege átlagosan `+1,15` fegyverenként; a lándzsavívók átlaga `-2,3` (fanyél `-4`)
 
 <br />
 
@@ -190,9 +204,13 @@ Mérleg: `+0,91`, `36 / 75`. Tűrésen kívül:
 
 #### 🌀Előny-hátrány
 
-- \+ egy rubrika minden extrára
-- \- a gyakori manőverek (Lefegyverzés, Fegyvertörés) extrái nagyra nőnek (`+4`, immunitás `+6`), a kardok, rombolók, ostorok SUM-ja felszalad
-- \- a mérleg romlik: `36 / 75` a tűrésen belül
+- \+ egy rubrika minden extrára (manőver és nem manőver egyaránt), levezethető és data layerbe tehető
+- \+ a manővereket egymáshoz méri: a Lefegyverzés `+2`-je többet ér, mint a Terelésé
+- \+ a ritka manőverek (Csonkolás, Lovas megakasztása, Terelés stb.) extrái olcsóbbak (`+1`)
+- \- a gyakori manőverek (Lefegyverzés, Fegyvertörés) extrái nagyra nőnek (`+4`, immunitás `+6`): a kardok, rombolók, ostorok SUM-ja felszalad
+- \- a manőver-választékot összeadja: egyszerre egy manővert választasz, mégis minden manőver-bónusz teljes értékkel számít
+- \- a legrosszabb mérleg: `36 / 75`, szórás `3,7`, a Csatakesztyű `+10`; a kategóriák szétszakadnak (ostorharc `+4,7`, lándzsavívó `-3,9`)
+- \- sok besorolás kell (13 manőver × hatás-erő × gyakoriság, extránként lépcső-szabály), több vitatható ponttal
 
 #### Nyitott
 
@@ -245,10 +263,14 @@ Mérleg: `+0,63`, `53 / 75`. Tűrésen kívül:
 
 #### 🌀Előny-hátrány
 
-- \+ egyszerű, a legjobb mérleg (`53 / 75`)
-- \+ a manőverek összeadódása (egyszerre egy manővert választasz) kisebb tápokkal kevésbé torzít
+- \+ a legjobb mérleg: `53 / 75`, a legkisebb szórás (`2,7`); a kategóriák közelebb kerülnek egymáshoz (ostorharc `-0,7`, lándzsavívó `-2,0`)
+- \+ egyszerű: manőverenként egy besorolás (erős / gyenge / díszítő), data layerbe könnyen tehető
+- \+ kisebb manőver-tápok: az összeadódás (egyszerre egy manővert választasz) kevésbé torzít
+- \+ feloldja a `MODELL-A` ellentmondásait: az "ellene" extrák és a fanyél a saját "alkalmas"-sal egy szintre kerül (`±2`), az immunitás a hordozóhoz igazodik
+- \- durva felbontás: csak két szint, pl. a Lefegyverzés és a Lábkirántás egyformán erős (`MODELL-B` szerint `6` és `4`)
+- \- két módszer él egymás mellett: manőverekre az erősség, a többi extrára a mátrix
 - \- az erős / gyenge besorolás játéktapasztalaton múlik, egyeztetni kell
-- \- a felezés mérlegelés kérdése
+- \- a felezés mérlegelés kérdése, és ha egy extrát új (nem tipikus) fegyver kap, a tápját újra kell nézni
 
 <br />
 
