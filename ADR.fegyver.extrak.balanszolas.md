@@ -456,14 +456,18 @@ Leszedés helyett egy meglévő negatív extra, ami ugyanannak a felépítésnek
 - ✅ Kész: Tőr (`+3` → `+1`) és Tőr, ököl (`+4` → `+2`): `pancelszuro_belharcban` levéve, ez a Tőr, páncélszúró szakterülete.
 - ✅ Kész: Tőr, páncélszúró (`+4` → `+2`): `manover_preciz_tamadas_pontosabb` levéve (`extrak_kivétel`): vastag, merev penge, erőből nyomják a résbe, nem finom szike.
 - ✅ Kész: Kard, lovag (`+4` → `+2`): `manover_preciz_tamadas_resek_kozott` levéve. Szabály: a másfélkezes kard tud félkardozni, az egykezes nem (kivétel: Tőrkard, keskeny, merev szúrópenge).
+- ✅ Kész: Buzogány, egykezes (`+4` → `+2`): `fegyvertoresre_alkalmas` levéve. A többi egykezes buzogány sem kapja; a Baltánál és a Csatabárdnál az él, a kétkezeseknél a tömeg indokolja.
+- ✅ Kész: Meneth (`-4` → `-2`): `belharcos_fegyver` (+2) felvéve, a többi 2-es hosszú kard is belharcos.
+- ❔ Nyitott: Kard, szablya, Kard, dzsenn szablya, Kard, kígyó (mind `-3`): még átnézendő.
 
 ### Ötlet 3: Ostor elvágható
 
 Az Ostor hajlékony, de elvágható (technikailag Fegyvertörés). A `hajlékony` paraméter ne adja a Fegyvertörés-immunis extrát, a Korbács és az Ostorkard egyedileg kapja meg. A Fegyvertörés manőver leírásába: "Hajlékony fegyvert csak vágó fegyverrel lehet így elvágni." Az Ostor SUM-ja: `-1` → `-2`.
 
-### Ötlet 4: Csonkolás alkalmas - két fegyveren ma nem működik
+### Ötlet 4: Csonkolás alkalmas - Alabárd és Csatabárd, kétkezes
 
-Az Alabárd és a Csatabárd, kétkezes megkapja a `manover_csonkolas_alkalmas` extrát, de a Csonkolás manőver erős követelménye a Kardvívás harcmodor. Javaslat: a manőver követelményének bővítése vágó szálfegyverre és bárdra (szabályváltozás). Másik lehetőség: az extra levétele a két fegyverről.
+- ✅ Kész: Alabárd (`+3` → `+2`): `manover_csonkolas_alkalmas` levéve (`extrak_kivétel`).
+- ✅ Kész: Csatabárd, kétkezes (`0`): az extra marad, és már működik: a Csonkolás erős követelményei közül kikerült a Kardvívás harcmodor, helyette vágó aktor használata kell; a normál követelmény Harcmodor 6. szint.
 
 ### Ötlet 5: Rapír - Távoltartás levétele
 
