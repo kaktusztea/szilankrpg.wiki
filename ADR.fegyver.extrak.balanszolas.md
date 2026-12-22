@@ -439,16 +439,11 @@ Nyitott:
 
 Leszedés helyett egy meglévő negatív extra, ami ugyanannak a felépítésnek a fonákja.
 
-| Fegyver | SUM | + negatív extra (táp) | SUM utána | `2.` döntéssel |
-|---|---:|---|---:|---:|
-| Dzsambia | +5 | `sfe_duplazodik` (-6) | -1 | -3 |
-| Kard, handzsár | +4 | `beakadas_kockazat_kicsi` (-2) | +2 | +1 |
-| Tőr, páncélszúró | +4 | `zuzo_ellen_rosszabb` (-2) | +2 | +2 |
-| Levéltőr | +3 | `zuzo_ellen_rosszabb` (-2) | +1 | +1 |
-| Nagy Pajzs | +3 | `beszorithato_enyhen` (-2) | +1 | +1 |
-
 - ✅ Kész: Kard, jatagán (`+4` → `+2`): `fegyvertoresre_kevesbe_alkalmas` (-1, rövid, könnyű penge), `manover_lefegyverezes_ellene_konnyebb` (-1, nincs keresztvas).
 - ✅ Kész: Sequor (`+4` → `+3`, elfogadva): csak `fegyvertoresre_kevesbe_alkalmas` (-1). A Sequor wakizashi, van kézvédője (tsuba), ezért a lefegyverzési hátrány nem jár neki.
+- ✅ Kész: Dzsambia (`+3` → `+2`), Kard, handzsár (`+3` → `+2`), Kés (`+1` → `0`): `manover_lefegyverezes_ellene_konnyebb` (-1). Szabály: keresztvas nélküli pengének jár.
+- ✅ Levéltőr: marad `+3`, elfogadva (nincs hozzá illő hátrány).
+- ✅ Közepes Pajzs, Nagy Pajzs, Kopja, harci, Kopja, torna: maradnak `+3`-on, elfogadva. A hátrányaik szabályokban vannak: a pajzs belharcban csak Kis Pajzsnak számít, Erő követelmény, TÉ-levonás; a kopja bónusza csak lovas rohamban él.
 - A Hárító: Csatakesztyű kikerült: a `MODELL-D` szerint `+2`, tűrésen belül van.
 - ⚠ A `zuzo_ellen_rosszabb` csak néhány tőrre téve önkényes lenne (zúzófegyvert egyik tőr sem hárít jól): fegyverenként más, indokolt hátrányt keresünk.
 
@@ -456,10 +451,11 @@ Leszedés helyett egy meglévő negatív extra, ami ugyanannak a felépítésnek
 
 | Fegyver | SUM | - extra (táp) | SUM utána | Megjegyzés |
 |---|---:|---|---:|---|
-| Kard, lovag | +4 | `manover_preciz_tamadas_resek_kozott` (+2) | +2 | A félkardozás technika: vagy mind a négy hosszú kard kapja (a Kard, hosszú ma nem), vagy egyik sem. |
 | Garott | -3 | `manover_ravetodes_hatulrol_alkalmas` (+1), `sfe_duplazodik` (-6) | +2 | A Garott saját szabálya már Orvtámadásból Belharcot ad (a rávetődés redundáns); fojtásnál az SFÉ fogalmilag nem értelmezhető. |
 
 - ✅ Kész: Tőr (`+3` → `+1`) és Tőr, ököl (`+4` → `+2`): `pancelszuro_belharcban` levéve, ez a Tőr, páncélszúró szakterülete.
+- ✅ Kész: Tőr, páncélszúró (`+4` → `+2`): `manover_preciz_tamadas_pontosabb` levéve (`extrak_kivétel`): vastag, merev penge, erőből nyomják a résbe, nem finom szike.
+- ✅ Kész: Kard, lovag (`+4` → `+2`): `manover_preciz_tamadas_resek_kozott` levéve. Szabály: a másfélkezes kard tud félkardozni, az egykezes nem (kivétel: Tőrkard, keskeny, merev szúrópenge).
 
 ### Ötlet 3: Ostor elvágható
 
