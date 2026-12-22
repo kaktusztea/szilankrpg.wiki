@@ -114,6 +114,7 @@
 
 ### Standard nyitott ADR
 
+- [Fegyver extrák balanszolás](ADR.fegyver.extrak.balanszolas)
 - [Játékstílus](ADR.jatekstilus)
 - [Képzettségpróbák bónuszlimitje](ADR.bonusz.maximalizalas) 🚧
 

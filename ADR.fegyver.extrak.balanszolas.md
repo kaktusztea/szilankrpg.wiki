@@ -1,4 +1,7 @@
-# Fegyver-extrák balanszolása
+## Tervezésnapló: Fegyver-extrák balanszolása
+**2026-12-22**
+
+Hogyan határozzuk meg a fegyver-extrák tápját úgy, hogy a fegyverek SUM-ja (az extráik táp-összege) 0 közelébe kerüljön?
 
 **AI megjegyzés**: ez a dokumentum nagyrészt AI-val közös brainstorming eredménye. A döntések (rubrika, besorolások, kiosztás) emberek által történnek.
 
@@ -16,7 +19,18 @@ Kiosztásaikat hangolni fegyverenként. Cél: SUM (a fegyver extráinak táp-ös
 
 > ⚠ Az alábbiak **brainstorming ötletek**, nem eldöntött tételek és nem szabályok. Plusz infó a hangoláshoz.
 
-## Mostani állapot (75 fegyver)
+### Döntések
+
+Három egymásra épülő döntés. A SUM mindegyik után az összes extra tápjának összege.
+
+- ❔ `1.` Manőver-extrák tápja: `MODELL-A` / `MODELL-B` / `MODELL-C`
+- ❔ `2.` Nem manőver-extrák tápja: a Táp-mátrix, extránként elfogad / elvet
+- ❔ `3.` Fegyverenkénti kiosztás: ötletek, új negatív extrák (a számok az `1.` és `2.` döntés után véglegesek)
+
+<br />
+
+---
+## Kiindulás (75 fegyver)
 
 Forrás: a generált `fegyverek_v2.json` extrái (saját + paraméterből jövő, a fixed fegyverekkel együtt) és az `extrak.yaml` `táp` mezője. A build puha SUM-gate-je ugyanezt figyeli (`code/fegyvergenerator/parameterek.yaml` → `sum_gate`).
 
@@ -39,16 +53,54 @@ Tűrésen kívül:
 +8  Hárító: Csatakesztyű
 ```
 
-## Rendszerszintű húzóerők
+### Rendszerszintű húzóerők
 
 Fegyverenkénti kiosztással nem javíthatók, csak a táp-értékekkel:
 
 - `belharcos_fegyver` (`+2`): kb. 20 rövid fegyveren, felfelé tol. Inkább kapu (a belharci tiltás feloldása), mint bónusz.
-- `manover_fegyvertores_ellene_konnyebb_fanyel` (`-4`) és `beszorithato_nagyon` (`-4`): minden szálfegyveren, lefelé húz.
+- `manover_fegyvertores_ellene_konnyebb_fanyel` (most `-4`, az értéke az `1.` döntéstől függ) és `beszorithato_nagyon` (`-4`): minden szálfegyveren, lefelé húz.
 
-## Táp-rubrika (munkaváltozat)
+<br />
 
-Cél: a táp ne érzésből jöjjön, hanem két besorolásból, hogy stabilan lehessen rá építeni.
+---
+## `1.` döntés: manőver-extrák tápja
+
+A modellek csak a manőverre ható extrák tápját határozzák meg. A többi extra tápja a `2.` döntés.
+
+- ❔ `MODELL-A`: mostani kézi tápok
+- ❔ `MODELL-B`: a Táp-mátrix a manőverekre is
+- ❔ `MODELL-C`: manőver-erősség (erős / gyenge / díszítő) + hordozó-felezés
+
+Összevetés (75 fegyver, a nem manőver-extrák a mostani tápjukkal):
+
+```
+             átlag SUM   |SUM| <= 2
+MODELL-A     +0,96       49 / 75
+MODELL-B     +0,91       36 / 75
+MODELL-C     +0,63       53 / 75
+```
+
+Nyitott, minden modellre: a manőver-besorolás a data layerbe (`manoverek.yaml`: `MODELL-B`-nél `hatás_erő`, `gyakoriság`; `MODELL-C`-nél az erősség), és az extra tápja ebből levezetve, gate-elve.
+
+<br />
+
+---
+### ⚜️`MODELL-A`: mostani kézi tápok
+
+Az `extrak.yaml` `táp` értékei, ahogy most vannak (`±2` Ellenpróba általában `±2`, a letiltás / immunitás / "ellene" extrák `±4`). Mérleg: lásd Kiindulás (`+0,96`, `49 / 75`).
+
+#### 🌀Előny-hátrány
+
+- \+ nincs átírás
+- \- érzésből jön, nincs mögötte szabály
+- \- pozitív eltolódás: a manőver-extrák összege átlagosan `+1,15` fegyverenként
+
+<br />
+
+---
+### ⚜️`MODELL-B`: a Táp-mátrix a manőverekre is
+
+Cél: a táp ne érzésből jöjjön, hanem két besorolásból. Előbb a manővert soroljuk be a mátrixszal, az extra tápja ebből jön.
 
 `táp = hatás-erő × gyakoriság`
 
@@ -69,9 +121,7 @@ nagy             2       4       6
   - gyakori: páncélos ellenfél, minden támadás
 - **Előjel:** a tulajdonosnak kedvez → pozitív. Aktív és passzív extra egyformán számít. A fortély-kapu (pl. Manőverfókusz) **nem** szempont.
 
-### Manőver-extrák: előbb a manőver értékelése
-
-A manővereket nem lehet egy kalap alá venni: egy +2 Ellenpróba a Lefegyverzésnél mást ér, mint a Terelésnél. Ezért előbb a manővert értékeljük a mátrixszal, az extra tápja ebből jön.
+A manővereket nem lehet egy kalap alá venni: egy +2 Ellenpróba a Lefegyverzésnél mást ér, mint a Terelésnél.
 
 | Manőver | Hatás sikernél | Hatás-erő | Gyakoriság | Érték |
 |---|---|---|---|---:|
@@ -96,7 +146,7 @@ Az extra tápja a manőverből:
 - **Gyakoriság:** a manőveré, a hordozó fegyverekhez mérve (pl. a Pikával senki nem fegyverez le, ezért a "Lefegyverzésre alkalmatlan" rajta ritka).
 - **Több manőverre ható extra** (Precíz pontosabb, Csonkolás kéz + láb): a nagyobbik érték dönt.
 
-| Extra | Most | Rubrika | Levezetés |
+| Extra | `MODELL-A` | `MODELL-B` | Levezetés |
 |---|---:|---:|---|
 | Lefegyverzésre alkalmas | +2 | **+4** | ±2 Lefegyverzésnél: közép × gyakori |
 | Fegyvertörésre alkalmas | +2 | **+4** | ±2 Fegyvertörésnél: közép × gyakori |
@@ -118,9 +168,117 @@ Az extra tápja a manőverből:
 | Manőver Terelés alkalmas | +2 | **+1** | kis × néha |
 | Manőver Mesterjel alkalmas | 0 | 0 | kis manőver ±2-je |
 
-### Nem manőver-extrák
+Mérleg: `+0,91`, `36 / 75`. Tűrésen kívül:
 
-Egyezik a rubrikával (marad):
+```
+-10  Pika, keskeny hegyű, Pika, széles hegyű
+ -7  Lándzsa, átlagos, Szigony, kétkezes
+ -5  Vívóbot, Lándzsa, keskeny hegyű
+ -4  Béltépő, Szigony, egykezes, Bot, furkós, Hárító: Köpeny
+ -3  Tőrkard, Lándzsa, széles hegyű, Garott
+ +3  Karambit, Levéltőr, Tőr, Kard, kétkezes, Kard, rapír, Buzogány, kétkezes,
+     Közepes Pajzs, Nagy Pajzs
+ +4  Tőr, ököl, Tőr, páncélszúró, Kard, handzsár, Kard, hosszú, Kard, predoci egyeneskard,
+     Balta, Csatabárd, egykezes, Harci kalapács, Korbács, Ostorkard, Hárító: Alkarvédő
+ +5  Dzsambia
+ +6  Kard, jatagán, Kard, lovag, Sequor, Buzogány, egykezes, Ostor
++10  Hárító: Csatakesztyű
+```
+
+#### 🌀Előny-hátrány
+
+- \+ egy rubrika minden extrára
+- \- a gyakori manőverek (Lefegyverzés, Fegyvertörés) extrái nagyra nőnek (`+4`, immunitás `+6`), a kardok, rombolók, ostorok SUM-ja felszalad
+- \- a mérleg romlik: `36 / 75` a tűrésen belül
+
+#### Nyitott
+
+1. Hordozó-relatív gyakoriság: maradjon? (Nélküle a Pika "Lefegyverzésre alkalmatlan" extrája `-6`.)
+2. Több manőverre ható extra: a nagyobbik érték döntsön, vagy összeadódjanak?
+
+<br />
+
+---
+### ⚜️`MODELL-C`: manőver-erősség + hordozó-felezés
+
+Két kérdés extránként, szorzás nélkül:
+
+`1.` Mennyire erős a manőver?
+
+```
+                 ±2 Ellenpróba   letiltás / immunitás / feloldás
+erős                  ±2                 ±4
+gyenge                ±1                 ±2
+díszítő                0                  0
+```
+
+- erős: Lefegyverzés, Fegyvertörés, Távoltartás, Precíz támadás, Lábkirántás
+- gyenge: Áttörés, Terelés, Csonkolás, Lovas megakasztása, Lóhátról lerántás, Rávetődés
+- díszítő: Mesterjel
+
+`2.` Számít ez a hordozó fegyvernél? Ha ritkán: felezés (hordozó-relatív, mint a `MODELL-B` gyakorisága). Példák: Fegyvertörés-immunis (kesztyű, alkarvédő, korbács: alig próbálná valaki eltörni), Lefegyverzésre alkalmatlan (pikával úgysem fegyverez le senki), "kevésbé alkalmas" extrák, Rések között (csak teljes fedésű páncél ellen).
+
+Változás `MODELL-A`-hoz képest:
+
+```
+Fegyvertörés-immunis                          +4 → +2
+Lefegyverzés ellene nehezebb / könnyebb       ±4 → ±2
+Fanyél                                        -4 → -2
+Rések között                                  +4 → +2
+a hat gyenge manőver "alkalmas" extrája       +2 → +1
+```
+
+Mérleg: `+0,63`, `53 / 75`. Tűrésen kívül:
+
+```
+-8  Pika, keskeny hegyű, Pika, széles hegyű
+-4  Béltépő, Lándzsa, átlagos, Szigony, kétkezes, Hárító: Köpeny
+-3  Vívóbot, Garott
++3  Levéltőr, Tőr, Alabárd, Közepes Pajzs, Nagy Pajzs
++4  Tőr, ököl, Tőr, páncélszúró, Kard, handzsár, Kard, lovag, Buzogány, egykezes,
+    Hárító: Csatakesztyű
++5  Dzsambia
++6  Kard, jatagán, Sequor
+```
+
+#### 🌀Előny-hátrány
+
+- \+ egyszerű, a legjobb mérleg (`53 / 75`)
+- \+ a manőverek összeadódása (egyszerre egy manővert választasz) kisebb tápokkal kevésbé torzít
+- \- az erős / gyenge besorolás játéktapasztalaton múlik, egyeztetni kell
+- \- a felezés mérlegelés kérdése
+
+#### Nyitott
+
+- Ostor: hajlékony, de elvágható (technikailag Fegyvertörés). Ötlet: a `hajlékony` paraméter ne adja a Fegyvertörés-immunis extrát, a Korbács és az Ostorkard egyedileg kapja meg; a manőver leírásába: "Hajlékony fegyvert csak vágó fegyverrel lehet így elvágni."
+
+<br />
+
+---
+## `2.` döntés: nem manőver-extrák tápja
+
+A Táp-mátrix (ugyanaz, mint a `MODELL-B`-ben):
+
+`táp = hatás-erő × gyakoriság`
+
+```
+               ritka   néha   gyakori
+kis              1       1       2
+közép            1       2       4
+nagy             2       4       6
+```
+
+- **Hatás-erő** (ha a hatás életbe lép):
+  - kis: SP ±2
+  - közép: SP ±3, felezés, -2…-5 pajzs-VÉ, a fegyver elvesztése (beakad)
+  - nagy: TÉ/VÉ 0, SFÉ ×2, a pajzs VÉ teljes kiütése, azonnali halál
+- **Gyakoriság** (a fegyver tipikus használatához mérve):
+  - ritka: szűk helyzet (lovas harc, belharc + földön fekvő cél)
+  - néha: pajzsos / vérttelen ellenfél, beszorítva, közrefogás
+  - gyakori: páncélos ellenfél, minden támadás
+- **Előjel:** a tulajdonosnak kedvez → pozitív. Aktív és passzív extra egyformán számít.
+
+Egyezik a mátrixszal (marad):
 
 ```
 -6  Pocsék védekező (páncélos ellen), SFÉ dupla ellene, Távharc SFÉ duplán számít ellene,
@@ -133,39 +291,23 @@ Egyezik a rubrikával (marad):
 +6  Távharc Aquir kézben azonnali halál
 ```
 
-Eltér a rubrikától (még nem véleményezett):
+Eltér a mátrixtól (még nem véleményezett):
 
-| Extra | Most | Rubrika | Besorolás |
+| Extra | Most | Mátrix | Besorolás |
 |---|---:|---:|---|
 | Páncéltalant jobban sebez (SP +3) | +4 | **+2** | közép × néha |
 | Láncos: pajzs VÉ felezés | +4 | **+2** | közép × néha |
 | Pajzs megkerülése | +6 | **+4** | nagy × néha (a felezés kétszerese) |
 | Lóhátról hatékony (SP +2) | +2 | **+1** | kis × ritka |
 
-### Új negatív extra ötletek (a kiosztáshoz)
+Mérleg a `MODELL-B`-vel együtt: `+0,40`, `35 / 75`.
 
-A jelenlegi eszköztárban kevés a kis negatív (`-1`: csak a két "kevésbé alkalmas"). Meglévő harci helyzetre / manőverre épülnek, gépileg kiértékelhetők.
+<br />
 
-| Extra | Feltétel / hatás | Rubrika | Kinek |
-|---|---|---:|---|
-| Törékeny penge | passzív: Fegyvertörés Ellenpróba -2 (a fanyél általános változata) | -4 | vékony pengék (Rapír, Tőrkard, Levéltőr, Tőr, kígyó) |
-| Lóhátról nem forgatható | `harci_helyzet:lovas_harc` → fegyver-járulék TÉ/VÉ 0 | -2 | hosszú kétkezesek (Kard, kétkezes, Alabárd, Harci kalapács, Buzogány, kétkezes) |
-| Lóhátról nehézkes | `lovas_harc` → fegyver-járulék TÉ/VÉ fele | -1 | másfélkezes / hosszú egykezesek |
-| Közrefogva hátrányos | `harci_helyzet:közrefogás` → fegyver-járulék VÉ fele | -2 | lassú, nagy fegyverek |
-| Rossz hárító | Fegyverhátrány helyzetben a fegyver VÉ-járuléka fele | -1 | rövid csapó fegyverek (Balta, Csatabárd, egykezes) |
-| Csúszós talajon rossz | `harci_helyzet:csúszós_talaj` → TÉ fele | -1 | súlyos fegyverek |
+---
+## `3.` döntés: fegyverenkénti kiosztás
 
-(A "Törékeny penge" a fanyéllel azonos hatás, ezért a manőver-rubrika szerint `-4`.)
-
-### Nyitott a módszerben
-
-1. Hordozó-relatív gyakoriság: maradjon? (Nélküle a Pika "Lefegyverzésre alkalmatlan" extrája `-6`.)
-2. Több manőverre ható extra: a nagyobbik érték döntsön, vagy összeadódjanak?
-3. A manőver-besorolás a data layerbe (`manoverek.yaml`: `hatás_erő`, `gyakoriság`), és az extra tápja ebből levezetve, gate-elve.
-
-## Kiosztási ötletek
-
-Alap: a rubrika szerinti manőver-extra tápok (a négy, még nem véleményezett nem manőver-eltérés nélkül), a generált `fegyverek_v2.json` extrái.
+> ⚠ Az alábbi SUM-számok a `MODELL-B` tápjaival készültek (a `2.` döntés négy eltérése nélkül). A választott modell után újraszámolandók.
 
 ### Ötlet 1: nagy bónusz mellé hátrányos fegyver-extra
 
@@ -195,17 +337,29 @@ Leszedés helyett egy meglévő negatív extra, ami ugyanannak a felépítésnek
 | Tőr | +3 | `pancelszuro_belharcban` (+2) | +1 | Ez a Tőr, páncélszúró szakterülete. |
 | Garott | -3 | `manover_ravetodes_hatulrol_alkalmas` (+1), `sfe_duplazodik` (-6) | +2 | A Garott saját szabálya már Orvtámadásból Belharcot ad (a rávetődés redundáns); fojtásnál az SFÉ fogalmilag nem értelmezhető. |
 
-## Mérleg (számolt, nem alkalmazott)
+### Új negatív extra ötletek
+
+A jelenlegi eszköztárban kevés a kis negatív (`-1`: csak a két "kevésbé alkalmas"). Meglévő harci helyzetre / manőverre épülnek, gépileg kiértékelhetők.
+
+| Extra | Feltétel / hatás | Táp | Kinek |
+|---|---|---:|---|
+| Törékeny penge | passzív: Fegyvertörés Ellenpróba -2 (a fanyél általános változata) | -4 | vékony pengék (Rapír, Tőrkard, Levéltőr, Tőr, kígyó) |
+| Lóhátról nem forgatható | `harci_helyzet:lovas_harc` → fegyver-járulék TÉ/VÉ 0 | -2 | hosszú kétkezesek (Kard, kétkezes, Alabárd, Harci kalapács, Buzogány, kétkezes) |
+| Lóhátról nehézkes | `lovas_harc` → fegyver-járulék TÉ/VÉ fele | -1 | másfélkezes / hosszú egykezesek |
+| Közrefogva hátrányos | `harci_helyzet:közrefogás` → fegyver-járulék VÉ fele | -2 | lassú, nagy fegyverek |
+| Rossz hárító | Fegyverhátrány helyzetben a fegyver VÉ-járuléka fele | -1 | rövid csapó fegyverek (Balta, Csatabárd, egykezes) |
+| Csúszós talajon rossz | `harci_helyzet:csúszós_talaj` → TÉ fele | -1 | súlyos fegyverek |
+
+(A "Törékeny penge" a fanyéllel azonos hatás, ezért a tápja a fanyélét követi: `MODELL-A` / `MODELL-B` szerint `-4`, `MODELL-C` szerint `-2`.)
+
+### Mérleg (számolt, nem alkalmazott)
 
 ```
                                           átlag   |SUM| <= 2
-most                                      +0,96   49 / 75
-manőver-extrák a rubrika szerint          +0,91   36 / 75
-+ nem manőver-extrák a rubrika szerint    +0,40   35 / 75
-manőver-rubrika + Ötlet 1 + Ötlet 2       +0,47   46 / 75
+MODELL-B + Ötlet 1 + Ötlet 2              +0,47   46 / 75
 ```
 
-A manőver-rubrika + Ötlet 1 + 2 után is kilóg:
+Ez után is kilóg:
 
 ```
 -10  Pika, keskeny hegyű, Pika, széles hegyű
@@ -220,7 +374,7 @@ A manőver-rubrika + Ötlet 1 + 2 után is kilóg:
 ```
 
 - Negatív oldal: a szálfegyvereket a fanyél (`-4`) és a Beszorítható (nagyon) (`-4`) viszi le; hátrányos extra itt nem segít, bónusz vagy táp-döntés kell.
-- Pozitív oldal: a rubrika után a `lefegyverzesre_alkalmas` (+4, kardok, ostorok), a `fegyvertoresre_alkalmas` (+4, rombolók) és a `fegyvertores_immunis` (+6, ostorok, hárítók) a fő húzók. Ellensúlyuk az új negatív extrákból jöhet (pl. Törékeny penge, Lóhátról nem forgatható).
+- Pozitív oldal: a `MODELL-B` után a `lefegyverzesre_alkalmas` (+4, kardok, ostorok), a `fegyvertoresre_alkalmas` (+4, rombolók) és a `fegyvertores_immunis` (+6, ostorok, hárítók) a fő húzók. Ellensúlyuk az új negatív extrákból jöhet (pl. Törékeny penge, Lóhátról nem forgatható).
 
 <br />
 

@@ -1,6 +1,6 @@
 ## Fegyver értékek
 
-[Hangolás](STUDY.fegyver.extrak.balanszolas)
+[Hangolás](ADR.fegyver.extrak.balanszolas)
 
 <br />
 
