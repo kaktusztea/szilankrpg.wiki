@@ -1,21 +1,21 @@
 ## Tervezésnapló: Fegyver-extrák balanszolása
 **2026-12-22**
 
-Hogyan határozzuk meg a fegyver-extrák tápját úgy, hogy a fegyverek SUM-ja (az extráik táp-összege) 0 közelébe kerüljön?
+Hogyan határozzuk meg a fegyver-extrák tápját, és hogyan osszuk ki az extrákat fegyverenként úgy, hogy a fegyverek SUM-ja (az extráik táp-összege) 0 közelébe kerüljön? Tűrés: `±2`.
 
 **AI megjegyzés**: ez a dokumentum nagyrészt AI-val közös brainstorming eredménye. A döntések (rubrika, besorolások, kiosztás) emberek által történnek.
 
 Kapcsolódik:
 - [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2)
 - [Fegyver Extrák](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_03_fegyver_extrak.md) (éles katalógus)
+- Paraméterek: `data/sources/fegyverek/fegyverek.yaml`, táp: `data/sources/fegyverek/extrak.yaml`
+
+Munkaszempontok:
 - Pathfinder anyag olvasása
-- Paraméterek: `data/sources/fegyverek/fegyverek.yaml`
 - Szempontok: középkori fegyverismeret + más fantasy RPG-k konvenciói, a Fegyvergenerátor modelljén belül (`code/fegyvergenerator/modell.py`)
 - Fegyver extrák és a Felszerelés pont (`max(hossz-pont, súly-pont)`) figyelembevételével.
 - Az értékek Erő=0 bázisértékek (előtte → utána).
 - Sebzés mátrixot balanszolni, mert eléggé egyenlőtlen
-
-Kiosztásaikat hangolni fegyverenként. Cél: SUM (a fegyver extráinak táp-összege) 0 közeli, tűrés `±2`.
 
 > ⚠ Az alábbiak **brainstorming ötletek**, nem eldöntött tételek és nem szabályok. Plusz infó a hangoláshoz.
 
@@ -80,7 +80,10 @@ MODELL-B     +0,91       36 / 75
 MODELL-C     +0,63       53 / 75
 ```
 
-Nyitott, minden modellre: a manőver-besorolás a data layerbe (`manoverek.yaml`: `MODELL-B`-nél `hatás_erő`, `gyakoriság`; `MODELL-C`-nél az erősség), és az extra tápja ebből levezetve, gate-elve.
+Nyitott (`MODELL-B` és `MODELL-C` közös):
+
+1. Hordozó-relatív gyakoriság: maradjon? (`MODELL-B`: a gyakoriság a hordozókhoz mérve; `MODELL-C`: a felezés. Nélküle a Pika "Lefegyverzésre alkalmatlan" extrája `MODELL-B` szerint `-6`.)
+2. A manőver-besorolás a data layerbe (`manoverek.yaml`: `MODELL-B`-nél `hatás_erő`, `gyakoriság`; `MODELL-C`-nél az erősség), és az extra tápja ebből levezetve, gate-elve.
 
 <br />
 
@@ -193,8 +196,7 @@ Mérleg: `+0,91`, `36 / 75`. Tűrésen kívül:
 
 #### Nyitott
 
-1. Hordozó-relatív gyakoriság: maradjon? (Nélküle a Pika "Lefegyverzésre alkalmatlan" extrája `-6`.)
-2. Több manőverre ható extra: a nagyobbik érték döntsön, vagy összeadódjanak?
+- Több manőverre ható extra: a nagyobbik érték döntsön, vagy összeadódjanak?
 
 <br />
 
@@ -248,10 +250,6 @@ Mérleg: `+0,63`, `53 / 75`. Tűrésen kívül:
 - \- az erős / gyenge besorolás játéktapasztalaton múlik, egyeztetni kell
 - \- a felezés mérlegelés kérdése
 
-#### Nyitott
-
-- Ostor: hajlékony, de elvágható (technikailag Fegyvertörés). Ötlet: a `hajlékony` paraméter ne adja a Fegyvertörés-immunis extrát, a Korbács és az Ostorkard egyedileg kapja meg; a manőver leírásába: "Hajlékony fegyvert csak vágó fegyverrel lehet így elvágni."
-
 <br />
 
 ---
@@ -302,6 +300,10 @@ Eltér a mátrixtól (még nem véleményezett):
 
 Mérleg a `MODELL-B`-vel együtt: `+0,40`, `35 / 75`.
 
+Nyitott:
+
+- A fegyver elvesztése a Beakadnál közép, a Lefegyverzésnél nagy hatás-erő. Javaslat: mindkettő nagy; a Beakad tápja nem változik (az esély adja a gyakoriságot: 20% ritka `-2`, 40% néha `-4`).
+
 <br />
 
 ---
@@ -336,6 +338,10 @@ Leszedés helyett egy meglévő negatív extra, ami ugyanannak a felépítésnek
 | Kard, lovag | +6 | `manover_preciz_tamadas_resek_kozott` (+2) | +4 | A félkardozás technika: vagy mind a négy hosszú kard kapja (a Kard, hosszú ma nem), vagy egyik sem. |
 | Tőr | +3 | `pancelszuro_belharcban` (+2) | +1 | Ez a Tőr, páncélszúró szakterülete. |
 | Garott | -3 | `manover_ravetodes_hatulrol_alkalmas` (+1), `sfe_duplazodik` (-6) | +2 | A Garott saját szabálya már Orvtámadásból Belharcot ad (a rávetődés redundáns); fojtásnál az SFÉ fogalmilag nem értelmezhető. |
+
+### Ötlet 3: Ostor elvágható
+
+Az Ostor hajlékony, de elvágható (technikailag Fegyvertörés). A `hajlékony` paraméter ne adja a Fegyvertörés-immunis extrát, a Korbács és az Ostorkard egyedileg kapja meg. A Fegyvertörés manőver leírásába: "Hajlékony fegyvert csak vágó fegyverrel lehet így elvágni."
 
 ### Új negatív extra ötletek
 
@@ -379,7 +385,6 @@ Ez után is kilóg:
 <br />
 
 ---
-
 ## Távfegyverek
 
 1. A 29 távfegyver extráit még nem néztük át.
