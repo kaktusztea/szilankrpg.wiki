@@ -24,6 +24,7 @@ Forrás/terv: [STUDY.fegyvergenerator_v2](STUDY.fegyvergenerator_v2).
 - **Hossz** = Fegyverhossz kategória. **Sebesség** = magasabb = lassabb.
 - **Felszerelés pont** = `MAX(forgatás pont, súly pont)`, l. [md/010_03_06](https://github.com/kaktusztea/szilankrpg/blob/master/md/010_03_06_felszereles.md).
 - **Erőlimit** = Erőbónusz limit: a sebzésbe (SP) fordítható Erő felső plafonja; `99` = nincs plafon (`064_02_06`).
+- **Súly** = a tényleges súlykategória (Idea, anyag és nyél eltolása után); ebből jön a **Min Erő** (`064_02_06`: ha nincs meg, `Hátrány-1` a Támadó dobásra).
 - **Extrák** (`extrak.yaml`): a bázisra jövő, feltételhez kötött hatások neve. A lista a **felkészítetlen** bázist mutatja; ezek szituációsan jönnek rá.
 
 A hajító- és lőfegyverek nincsenek benne.
@@ -52,6 +53,7 @@ Béltépő
     Beakad (40%)
     Övön hordható
   Táp SUM: -4
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -73,6 +75,7 @@ Bot, rövid
     Manőver Fegyvertörés ellene könnyebb (fanyél)
     Övön hordható
   Táp SUM: +1
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -103,6 +106,7 @@ Dzsambia
     Manőver Lefegyverezés ellene könnyebb
     Övön hordható
   Táp SUM: +2
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -127,6 +131,7 @@ Karambit
     SFÉ dupla ellene
     Övön hordható
   Táp SUM: -2
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: Gyűrűs markolatú, görbe tépőpenge. Vágásra jó, szúrásra nem.
 ```
 
@@ -156,6 +161,7 @@ Kés
     Manőver Lefegyverezés ellene könnyebb
     Övön hordható
   Táp SUM: +0
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -176,6 +182,7 @@ Kő
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -205,6 +212,7 @@ Levéltőr
     Manőver Precíz támadás pontosabb
     Övön hordható
   Táp SUM: +3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -225,6 +233,7 @@ Markolatgomb
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: A kard markolatgombjával ütés. Ugyanazok az értékei, mint a
     Vasökölnek.
 ```
@@ -253,6 +262,7 @@ Méregfog
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: Sebzéskor a tárolt mérget befecskendezi. Ár: 5x szorzó
     (méreg-tartó mechanizmus).
 ```
@@ -282,6 +292,7 @@ Pugoss
     Manőver Precíz támadás pontosabb
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -304,6 +315,7 @@ Puszta kéz
     Fegyvertörésre alkalmatlan
     Övön hordható
   Táp SUM: +1
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -332,6 +344,7 @@ Ramiera
     Manőver Precíz támadás pontosabb
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -360,6 +373,7 @@ Tőr
     Fegyvertörésre kevésbé alkalmas
     Övön hordható
   Táp SUM: +1
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -387,6 +401,7 @@ Tőr, kígyó
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -407,6 +422,7 @@ Tőr, ököl
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: Tenyérbe rejtett ököltőr.
 ```
 
@@ -430,6 +446,7 @@ Tőr, páncélszúró
     Beakad (40%)
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -458,6 +475,7 @@ Tőr, Slan
     Manőver Precíz támadás pontosabb
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -478,6 +496,7 @@ Vasököl / páncélkesztyű
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -508,6 +527,7 @@ Kard, dzsenn szablya
     SFÉ dupla ellene
     Lóhátról hatékony
   Táp SUM: -3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -533,6 +553,7 @@ Kard, emrelin
   Felszerelés pont: 0
   Extrák: -
   Táp SUM: +0
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -554,6 +575,7 @@ Kard, handzsár
     Lóhátról hatékony
     Pajzsrongáló
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -581,6 +603,7 @@ Kard, hiequar
     Manőver Precíz támadás pontosabb
     Manőver Mesterjel alkalmas
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: elf
 ```
 
@@ -607,6 +630,7 @@ Kard, hosszú
   Extrák:
     Lefegyverzésre alkalmas
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -637,6 +661,7 @@ Kard, jatagán
     Manőver Lefegyverezés ellene könnyebb
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -668,6 +693,7 @@ Kard, kétkezes
     Manőver Csonkolás alkalmas
     Pajzsrongáló
   Táp SUM: +1
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -693,6 +719,7 @@ Kard, khossas
   Felszerelés pont: 0
   Extrák: -
   Táp SUM: +0
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: elf
 ```
 
@@ -721,6 +748,7 @@ Kard, kígyó
     SFÉ dupla ellene
     Lóhátról hatékony
   Táp SUM: -3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -747,6 +775,7 @@ Kard, lovag
   Extrák:
     Lefegyverzésre alkalmas
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -788,6 +817,7 @@ Kard, másfélkezes
     Manőver Precíz támadás - rések között
     Beszorítható (enyhén)
   Táp SUM: +0
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -830,6 +860,7 @@ Kard, mesterkard
     Manőver Precíz támadás - rések között
     Beszorítható (enyhén)
   Táp SUM: -1
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -856,6 +887,7 @@ Kard, predoci egyeneskard
   Extrák:
     Lefegyverzésre alkalmas
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -886,6 +918,7 @@ Kard, rapír
     Manőver Távoltartás alkalmas
     Manőver Mesterjel alkalmas
   Táp SUM: +0
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -914,6 +947,7 @@ Kard, rövid
     Belharcos fegyver
     Övön hordható
   Táp SUM: +1
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -955,6 +989,7 @@ Kard, Slan
     Különleges felkészítés
     Beszorítható (enyhén)
   Táp SUM: -2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -984,6 +1019,7 @@ Kard, Slan csatakard
     Manőver Csonkolás alkalmas
     Pajzsrongáló
   Táp SUM: -1
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1012,6 +1048,7 @@ Kard, Slan rövid
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1040,6 +1077,7 @@ Kard, szablya
     SFÉ dupla ellene
     Lóhátról hatékony
   Táp SUM: -3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1067,6 +1105,7 @@ Mara-sequor
     Különleges felkészítés
     Beszorítható (enyhén)
   Táp SUM: -2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1089,6 +1128,7 @@ Meneth
     SFÉ dupla ellene
     Övön hordható
   Táp SUM: -2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1118,6 +1158,7 @@ Sequor
     Fegyvertörésre kevésbé alkalmas
     Övön hordható
   Táp SUM: +3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1149,6 +1190,7 @@ Tőrkard
     Manőver Precíz támadás pontosabb
     Manőver Mesterjel alkalmas
   Táp SUM: +0
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1169,6 +1211,7 @@ Vívóbot
     Fegyvertörésre kevésbé alkalmas
     Manőver Fegyvertörés ellene könnyebb (fanyél)
   Táp SUM: -2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1210,6 +1253,7 @@ Alabárd
     Manőver Lovas megakasztása
     Pajzsrongáló
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -1234,6 +1278,7 @@ Bot, hosszú
     Manőver Fegyvertörés ellene könnyebb (fanyél)
     Manőver Távoltartás alkalmas
   Táp SUM: -2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1257,6 +1302,7 @@ Lándzsa, átlagos
     Manőver Távoltartás alkalmas
     Manőver Lovas megakasztása
   Táp SUM: -4
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1281,6 +1327,7 @@ Lándzsa, keskeny hegyű
     Manőver Távoltartás alkalmas
     Manőver Lovas megakasztása
   Táp SUM: -2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1305,6 +1352,7 @@ Lándzsa, széles hegyű
     Manőver Távoltartás alkalmas
     Manőver Lovas megakasztása
   Táp SUM: -2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1330,6 +1378,7 @@ Pika, keskeny hegyű
     Manőver Lovas megakasztása
     Pikás közrefogása
   Táp SUM: -7
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1355,6 +1404,7 @@ Pika, széles hegyű
     Manőver Lovas megakasztása
     Pikás közrefogása
   Táp SUM: -7
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1376,6 +1426,7 @@ Szigony, egykezes
     Beakad (40%)
     Manőver Fegyvertörés ellene könnyebb (fanyél)
   Táp SUM: -3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1401,6 +1452,7 @@ Szigony, kétkezes
     Manőver Távoltartás alkalmas
     Manőver Lovas megakasztása
   Táp SUM: -6
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1425,6 +1477,7 @@ Balta
     Pajzsrongáló
     Övön hordható
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -1444,6 +1497,7 @@ Bot, furkós
   Extrák:
     Manőver Fegyvertörés ellene könnyebb (fanyél)
   Táp SUM: -1
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1463,6 +1517,7 @@ Buzogány, egykezes
   Extrák:
     Pajzsrongáló
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -1485,6 +1540,7 @@ Buzogány, kétkezes
     Manőver Áttörés alkalmas
     Pajzsrongáló
   Táp SUM: +1
+  Súly: súlyos;  Min Erő: 3
   Megjegyzés: -
 ```
 
@@ -1505,6 +1561,7 @@ Buzogány, láncos
     Önsebzés-kockázat: közepes
     Láncos: pajzs VÉ felezés
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -1524,6 +1581,7 @@ Buzogány, shadleki
   Extrák:
     Pajzsrongáló
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -1544,6 +1602,7 @@ Buzogány, tollas
     Belharcos fegyver
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1566,6 +1625,7 @@ Csatabárd, egykezes
     Pajzsrongáló
     Övön hordható
   Táp SUM: +2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -1590,6 +1650,7 @@ Csatabárd, kétkezes
     Manőver Áttörés alkalmas
     Pajzsrongáló
   Táp SUM: +0
+  Súly: súlyos;  Min Erő: 3
   Megjegyzés: -
 ```
 
@@ -1617,6 +1678,7 @@ Csatacsákány
     Beakad (40%)
     Pajzsrongáló
   Táp SUM: -2
+  Súly: nehéz;  Min Erő: 2
   Megjegyzés: -
 ```
 
@@ -1647,6 +1709,7 @@ Harci kalapács
     Manőver Áttörés alkalmas
     Pajzsrongáló
   Táp SUM: +2
+  Súly: súlyos;  Min Erő: 3
   Megjegyzés: -
 ```
 
@@ -1671,6 +1734,7 @@ Korbács
     Pajzs megkerülése
     Fegyvertörés-immunis
   Táp SUM: +0
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1696,6 +1760,7 @@ Ostor
     Fegyvertörés-immunis
     Manőver Távoltartás alkalmas
   Táp SUM: -1
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1723,6 +1788,7 @@ Ostorkard
     Fegyvertörés-immunis
     Manőver Távoltartás alkalmas
   Táp SUM: -5
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: Urumi néven is ismert.
 ```
 
@@ -1739,8 +1805,7 @@ Garott
   Hossz: -1
   Átütés: 0
   Erőlimit: 5
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: vágó-íves
   Sebzéstípus: elsődleges
   Forgatás: kétkezes
@@ -1751,6 +1816,7 @@ Garott
     Manőver Rávetődés hátulról alkalmas
     Övön hordható
   Táp SUM: -3
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: Sebzés: SP:+8 az 1. körben, +4 SP a további körökben (a fenti SP
     mező az 1. kör értékét adja). Siker esetén (Orvtámadás Harci helyzet
     követelmény) azonnal Belharci helyzet alakul ki, a hurok az áldozat nyakára
@@ -1766,8 +1832,7 @@ Hárító: Csatakesztyű
   Hossz: 0
   Átütés: 0
   Erőlimit: 99
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: zúzó
   Sebzéstípus: elsődleges
   Forgatás: egykezes
@@ -1777,6 +1842,7 @@ Hárító: Csatakesztyű
     Fegyvertörés-immunis
     Övön hordható
   Táp SUM: +2
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: Hárítófegyver: csak a gyengébb kézben forgatható, a Hárítófegyver
     használat fortéllyal. Nem támadhat vele - a fenti mód csak a passzív
     VÉ-bónuszt jelzi. Ha mindkét kéz hárítófegyvert forgat, akkor is csak ennyi
@@ -1790,8 +1856,7 @@ Hárító: Alkarvédő
   Hossz: 0
   Átütés: 0
   Erőlimit: 0
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: zúzó
   Sebzéstípus: elsődleges
   Forgatás: egykezes
@@ -1802,6 +1867,7 @@ Hárító: Alkarvédő
     Hárítás csak rövid fegyver ellen
     Övön hordható
   Táp SUM: -1
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: Hárítófegyver: csak a gyengébb kézben forgatható, a Hárítófegyver
     használat fortéllyal. Az SP:-10 arra a (nem rendeltetésszerű) esetre
     vonatkozik, ha támadásra próbálják használni.
@@ -1814,8 +1880,7 @@ Hárító: Tonfa
   Hossz: 0
   Átütés: 0
   Erőlimit: 0
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: zúzó
   Sebzéstípus: elsődleges
   Forgatás: egykezes
@@ -1826,6 +1891,7 @@ Hárító: Tonfa
     Hárítás csak rövid fegyver ellen
     Övön hordható
   Táp SUM: -1
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: Hárítófegyver: csak a gyengébb kézben forgatható, a Hárítófegyver
     használat fortéllyal. Az SP:-3 arra a (nem rendeltetésszerű) esetre
     vonatkozik, ha támadásra próbálják használni.
@@ -1838,8 +1904,7 @@ Hárító: Köpeny
   Hossz: 0
   Átütés: 0
   Erőlimit: 0
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: zúzó
   Sebzéstípus: elsődleges
   Forgatás: egykezes
@@ -1848,6 +1913,7 @@ Hárító: Köpeny
     Hárítás csak rövid fegyver ellen
     Övön hordható
   Táp SUM: -4
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: Hárítófegyver: csak a gyengébb kézben forgatható, a Hárítófegyver
     használat fortéllyal. Az SP:-20 arra a (nem rendeltetésszerű) esetre
     vonatkozik, ha támadásra próbálják használni.
@@ -1860,8 +1926,7 @@ Kopja, harci
   Hossz: 4
   Átütés: 5
   Erőlimit: 0
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: szúró
   Sebzéstípus: elsődleges
   Forgatás: kétkezes
@@ -1870,6 +1935,7 @@ Kopja, harci
     Kopja lovas rohamban
     Lefegyverzésre alkalmatlan
   Táp SUM: +3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: Csak lovon használható, Lándzsavívás harcmodorban forgatandó. A
     fegyver rögzített volta miatt a személyes Erőbónusz nem számít (Erőlimit:0)
     - a ló lendülete már beszámításra került a Sebzés értékbe. Lovas roham
@@ -1884,8 +1950,7 @@ Kopja, torna
   Hossz: 4
   Átütés: 0
   Erőlimit: 0
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: szúró
   Sebzéstípus: elsődleges
   Forgatás: kétkezes
@@ -1894,6 +1959,7 @@ Kopja, torna
     Kopja lovas rohamban
     Lefegyverzésre alkalmatlan
   Táp SUM: +3
+  Súly: átlagos;  Min Erő: -
   Megjegyzés: Puhafa, lovagi tornákra való. A fegyver rögzített volta miatt a
     személyes Erőbónusz nem számít (Erőlimit:0) - a ló lendülete már
     beszámításra került a Sebzés értékbe. Lovas roham taktika esetén a Sebzéshez
@@ -1907,8 +1973,7 @@ Kis Pajzs
   Hossz: 0
   Átütés: 0
   Erőlimit: 0
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: zúzó
   Sebzéstípus: elsődleges
   Forgatás: egykezes
@@ -1916,6 +1981,7 @@ Kis Pajzs
   Extrák:
     Belharcos fegyver
   Táp SUM: +2
+  Súly: könnyű;  Min Erő: -
   Megjegyzés: -
 ```
 
@@ -1926,8 +1992,7 @@ Közepes Pajzs
   Hossz: 0
   Átütés: 0
   Erőlimit: 2
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: zúzó
   Sebzéstípus: elsődleges
   Forgatás: egykezes
@@ -1936,7 +2001,8 @@ Közepes Pajzs
     Belharcos fegyver
     Manőver Áttörés alkalmas
   Táp SUM: +3
-  Megjegyzés: Erő követelmény: +1.
+  Súly: átlagos;  Min Erő: 1
+  Megjegyzés: -
 ```
 
 ```
@@ -1946,8 +2012,7 @@ Nagy Pajzs
   Hossz: 0
   Átütés: 0
   Erőlimit: 4
-  Aktorok:
-    kivétel
+  Aktorok: -
   Sebzésjelleg: zúzó
   Sebzéstípus: elsődleges
   Forgatás: egykezes
@@ -1956,7 +2021,7 @@ Nagy Pajzs
     Belharcos fegyver
     Manőver Áttörés alkalmas
   Táp SUM: +3
-  Megjegyzés: Erő követelmény: +2. Legfeljebb 2 fegyverhossz-kategóriájú fegyver
-    lehet a másik kézben. Minden plusz 1 fegyverhossz-kategória TÉ:-3 büntetést
-    ad.
+  Súly: nehéz;  Min Erő: 2
+  Megjegyzés: Legfeljebb 2 fegyverhossz-kategóriájú fegyver lehet a másik
+    kézben. Minden plusz 1 fegyverhossz-kategória TÉ:-3 büntetést ad.
 ```
