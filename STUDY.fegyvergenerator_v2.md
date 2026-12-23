@@ -37,7 +37,8 @@ A generátor determinisztikus, és **minden érték adatból (YAML) származik**
 
 **Szkriptek** (`szilank.code/code/balance/`):
 - `modell.py` → a modell + balansz self-test (regresszió, sebzés-mátrix, tempó); induláskor validál.
-- `wiki_fegyverlista.py` → a mainstream fegyverlistát emittálja md-be (a wiki [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) oldal ebből **generált**).
+- `md_fegyvertablak_sync.py` → az éles `md/068_0x` fegyver-fejezetek és a pajzsok code blockjait frissíti.
+- `wiki_fegyverlista.py` → ugyanezeket a code blockokat írja ki `Táp SUM` sorral (a wiki [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) oldal ebből **generált**).
 - `json_export.py` → a mainstream fegyverlistát JSON-ba emittálja (`data/sources/fegyverek/fegyverek.generated.json`); **a jövőbeli webapp adatforrás első lépése** (lásd lent, "JSON export" alszekció).
 - `fegyverek_validator.py` → a `fegyverek.yaml`-t a sémához méri (kötelező/ismeretlen mezők, típusok, enumok, katalógus-hivatkozások), bekötve a balansz.py-ba.
 - `extrak_validator.py` → a `extrak.yaml`-t az `extrak.schema.yaml` egységes effekt-modell vokabulárjához méri, bekötve a balansz.py-ba.
@@ -1474,7 +1475,7 @@ Ha a Fegyvergenerátor és a balansz-hangolás lezárult, a jelenlegi (régi, k�
 - **Fogalom-lecserélés** ✅ **KÉSZ**: a [Terminológia-váltás](#-terminológia-váltás-v2-fegyverrendszer) szekció 4 tétele (Pengehossz→Fegyverhossz, Pengeelőny→Fegyverelőny, Pengehátrány→Fegyverhátrány, Alappenge→Fegyverazonosság) minden rétegen átvezetett. `code/balance/`, a webapp (context kulcs `aktív_fegyver_fegyverhossz`, `min_fegyverméret` követelmény), a `data/sources/*.yaml` és a teljes éles `md/` (manőverek, kétkezes, belharc, lovas/léglovas, harci alakzat, Nagy pajzs, harci akrobatika, `068_02`-`068_06` fegyvertáblák, `068_09` pajzstábla) penge-mentes.
 - **Fejezet-átírás**: [Fegyverek általános szabályai](https://github.com/kaktusztea/szilankrpg/blob/master/md/068_01_00_fegyverek_altalanos_szabalyai.md) és a `068_0x_*` fegyvertáblázat-fejezetek (Közelharci, Kardvívó, Lándzsavívó, Romboló, Ostorharc, stb.) teljes újraírása a generátor paraméter-modelljéhez igazítva (Aktor, Sebzésjelleg, Sebzéstípus, Erőlimit, FP — l. "Fegyver Harcértékek (végső)" szekció mezői). Ahol a régi fejezet fogalma megszűnt (pl. "MK", "KF" oszlopok, ha a generátor máshogy fejezi ki), a fejezetet kell átírni, nem a generátort a fejezethez igazítani.
 - **Új fejezetek**, ha a generátor olyan fogalmat vezet be, ami korábban nem létezett explicit fejezetként (pl. Sebzésjelleg × páncél mátrix mint önálló szabály, ha eddig csak a generátor doksijában élt).
-- **Fegyvertáblázatok automatikus generálása**: a `068_0x_*.md` fájlok fegyvertáblái a jövőben **script generálja**, nem kézzel karbantartott markdown. A `code/fegyvergenerator/wiki_fegyverlista.py` már ma is ezt csinálja (l. modul docstring — jelenleg tervezői kimenet, `STUDY.fegyvergenerator_v2_fegyverlista.md`-be), migrációkor a célja megváltozik: közvetlenül a `md/068_0x_*.md` fájlokba írjon (vagy egy új, erre dedikált script, ha az éles fejezet struktúrája eltér a wiki-riportétól — pl. harcmodoronkénti bontás, fejezet-sorrend, linkek). A jelenlegi "FIGYELEM: NE írd rá automatikusan az éles `md/068_0x_*.md`" megkötés migrációkor feloldódik — ez a script válik a fegyvertáblázatok kanonikus forrásává.
+- **Fegyver-fejezetek automatikus generálása** ✅ **KÉSZ**: a `068_02`-`068_06` és a `068_09` (pajzsok) statisztikáit a `code/fegyvergenerator/md_fegyvertablak_sync.py` írja a tag-pár közé, fegyverenként egy code blockba. A wiki [fegyverlista](STUDY.fegyvergenerator_v2_fegyverlista) ugyanebből a kódból készül, plusz `Táp SUM` sorral (`wiki_fegyverlista.py`).
 
 ### 2. GitHub Workflow — automatikus fegyvertáblázat-generálás
 

@@ -5,6 +5,26 @@
 <br />
 
 ---
+## Fegyverek új adatlapja
+
+```
+Kard, dzsenn szablya
+  TÉ: 4;  VÉ: 4;  SP: +6
+  Sebesség: 8
+  Hossz: 3
+  Átütés: 0
+  Erőlimit: 99
+  Aktorok:
+    vágóél-íves-átlagos
+  Sebzésjelleg: vágó-íves
+  Sebzéstípus: elsődleges
+  Forgatás: egykezes
+  Felszerelés pont: 0
+  Extrák:
+    Páncéltalant jobban sebez
+  Megjegyzés: -
+```
+---
 ## Másik fegyvert ismerni kell egyes fegyver-extráknak
 
 Ez gond. Manőveres extrák nem érintik ezt.
