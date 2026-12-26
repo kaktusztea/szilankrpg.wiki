@@ -1,6 +1,6 @@
 > ⚠️ **AUTOMATIKUSAN GENERÁLT OLDAL - kézzel NE szerkeszd.**
 >
-> Generálva: `2026-12-23` · Forrás: `data/sources/fegyverek/*.yaml`, `fegyverek_fixed.json`
+> Generálva: `2026-12-26` · Forrás: `data/sources/fegyverek/*.yaml`, `fegyverek_fixed.json`
 
 Előállító parancs (`szilank.code` repóból):
 
@@ -524,9 +524,8 @@ Kard, dzsenn szablya
   Felszerelés pont: 0
   Extrák:
     Páncéltalant jobban sebez
-    SFÉ dupla ellene
     Lóhátról hatékony
-  Táp SUM: -3
+  Táp SUM: +3
   Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
@@ -745,9 +744,8 @@ Kard, kígyó
   Felszerelés pont: 0
   Extrák:
     Páncéltalant jobban sebez
-    SFÉ dupla ellene
     Lóhátról hatékony
-  Táp SUM: -3
+  Táp SUM: +3
   Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```
@@ -1074,9 +1072,8 @@ Kard, szablya
   Felszerelés pont: 0
   Extrák:
     Páncéltalant jobban sebez
-    SFÉ dupla ellene
     Lóhátról hatékony
-  Táp SUM: -3
+  Táp SUM: +3
   Súly: átlagos;  Min Erő: -
   Megjegyzés: -
 ```

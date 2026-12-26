@@ -458,7 +458,7 @@ Leszedés helyett egy meglévő negatív extra, ami ugyanannak a felépítésnek
 - ✅ Kész: Kard, lovag (`+4` → `+2`): `manover_preciz_tamadas_resek_kozott` levéve. Szabály: a másfélkezes kard tud félkardozni, az egykezes nem (kivétel: Tőrkard, keskeny, merev szúrópenge).
 - ✅ Kész: Buzogány, egykezes (`+4` → `+2`): `fegyvertoresre_alkalmas` levéve. A többi egykezes buzogány sem kapja; a Baltánál és a Csatabárdnál az él, a kétkezeseknél a tömeg indokolja.
 - ✅ Kész: Meneth (`-4` → `-2`): `belharcos_fegyver` (+2) felvéve, a többi 2-es hosszú kard is belharcos.
-- ❔ Nyitott: Kard, szablya, Kard, dzsenn szablya, Kard, kígyó (mind `-3`): még átnézendő.
+- ✅ Kész: Kard, szablya, Kard, dzsenn szablya, Kard, kígyó: az SFÉ dupla ellene lekerült, `-3` → `+3`, elfogadva. A páncél elleni gyengeséget a sebzésjelleg-mátrix kezeli (vágó-íves: lánc `-2`, merev `-4`), az extra ezt még egyszer számolta, és a szúrást is büntette. A Páncéltalant jobban sebez marad.
 
 ### Ötlet 3: Ostor elvágható
 
