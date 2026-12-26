@@ -68,7 +68,7 @@ Futtatás:  python3 code/fegyvergenerator/json_export.py > data/sources/fegyvere
 
 **Bejegyzések:**
 
-`1.` **Garott** (fojtóhurok) → `TÉ:0, VÉ:0, SP:8` (1. kör, a `megjegyzés` tartalmazza a +4/kör folytatást), `Forgatás:kétkezes, Erőlimit:5, aktor:"kivétel"`. A `megjegyzés` a teljes narratív szabályt tartalmazza: Orvtámadás → Belharci helyzet trigger, Leforgatás/Irányítás manőverrel terelhető, Belharcból kibontakozás (Nehézség:9) a szabadulás, a használó is Helyhez kötve.
+`1.` **Garott** (fojtóhurok) → `TÉ:0, VÉ:0, SP:8` (az 1. kör értéke), `Forgatás:kétkezes, Erőlimit:5, jelleg:"nincs", aktor:"kivétel"`. A teljes szabály csak az éles `068_02` "Garottos támadás" részében él, a megkötés a `használat_követelmény` mezőben (Orvtámadás / Belharci helyzet, 100% alatti lefedettség).
 
 `2.` **Hárító: Csatakesztyű** (`kardvívó`) → `TÉ:0, VÉ:2, SP:0, Forgatás:egykezes, Erőlimit:99, aktor:"kivétel"`. Az első tisztán hárító fegyver a rétegben (nincs támadó mód) → a `módok:` egyetlen eleme csak a passzív VÉ-bónuszt jelzi, a `megjegyzés` rögzíti, hogy nem támadható vele, csak a gyengébb kézben forgatható a Hárítófegyver használat fortéllyal, és két hárítófegyver együtt sem összeadódó bónuszt.
 

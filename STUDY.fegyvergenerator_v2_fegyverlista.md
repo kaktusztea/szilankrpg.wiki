@@ -1803,23 +1803,19 @@ Garott
   Átütés: 0
   Erőlimit: 5
   Aktorok: -
-  Sebzésjelleg: vágó-íves
+  Sebzésjelleg: nincs
   Sebzéstípus: elsődleges
   Forgatás: kétkezes
   Felszerelés pont: 0
   Extrák:
     Belharcos fegyver
-    SFÉ dupla ellene
-    Manőver Rávetődés hátulról alkalmas
     Övön hordható
-  Táp SUM: -3
+  Táp SUM: +2
+  Használat:
+    Orvtámadás, utána a kialakult Belharci helyzet
+    A célpont páncél lefedettsége 100% alatti
   Súly: könnyű;  Min Erő: -
-  Megjegyzés: Sebzés: SP:+8 az 1. körben, +4 SP a további körökben (a fenti SP
-    mező az 1. kör értékét adja). Siker esetén (Orvtámadás Harci helyzet
-    követelmény) azonnal Belharci helyzet alakul ki, a hurok az áldozat nyakára
-    feszül. Áldozat Leforgatás/Irányítás manőverrel terelhető. Szabadulás:
-    Belharcból kibontakozás manőver, Nehézség:9 (magasabb, mint az alap). A
-    Garott használója is kiszolgáltatott: Helyhez kötve módosítókat szenved el.
+  Megjegyzés: SP: az 1. kör sebzése. Szabály: Garottos támadás.
 ```
 
 ```
@@ -1932,12 +1928,13 @@ Kopja, harci
     Kopja lovas rohamban
     Lefegyverzésre alkalmatlan
   Táp SUM: +3
+  Használat:
+    Lovas harc vagy Léglovas harc
   Súly: átlagos;  Min Erő: -
-  Megjegyzés: Csak lovon használható, Lándzsavívás harcmodorban forgatandó. A
-    fegyver rögzített volta miatt a személyes Erőbónusz nem számít (Erőlimit:0)
-    - a ló lendülete már beszámításra került a Sebzés értékbe. Lovas roham
-    taktika esetén a Sebzéshez +10 SP bónusz jár (a fenti SP mező ezt NEM
-    tartalmazza).
+  Megjegyzés: Lándzsavívás harcmodorban forgatandó. A fegyver rögzített volta
+    miatt a személyes Erőbónusz nem számít (Erőlimit:0) - a ló lendülete már
+    beszámításra került a Sebzés értékbe. Lovas roham taktika esetén a Sebzéshez
+    +10 SP bónusz jár (a fenti SP mező ezt NEM tartalmazza).
 ```
 
 ```
@@ -1956,6 +1953,8 @@ Kopja, torna
     Kopja lovas rohamban
     Lefegyverzésre alkalmatlan
   Táp SUM: +3
+  Használat:
+    Lovas harc vagy Léglovas harc
   Súly: átlagos;  Min Erő: -
   Megjegyzés: Puhafa, lovagi tornákra való. A fegyver rögzített volta miatt a
     személyes Erőbónusz nem számít (Erőlimit:0) - a ló lendülete már

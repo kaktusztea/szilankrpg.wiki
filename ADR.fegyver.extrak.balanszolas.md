@@ -449,10 +449,7 @@ Leszedés helyett egy meglévő negatív extra, ami ugyanannak a felépítésnek
 
 ### Ötlet 2: pozitív extra levétele (ahol nincs illő hátrány)
 
-| Fegyver | SUM | - extra (táp) | SUM utána | Megjegyzés |
-|---|---:|---|---:|---|
-| Garott | -3 | `manover_ravetodes_hatulrol_alkalmas` (+1), `sfe_duplazodik` (-6) | +2 | A Garott saját szabálya már Orvtámadásból Belharcot ad (a rávetődés redundáns); fojtásnál az SFÉ fogalmilag nem értelmezhető. |
-
+- ✅ Kész: Garott (`-3` → `+2`): `sfe_duplazodik` levéve (fojtásnál az SFÉ nem értelmezhető, a szabálya kimondja), `manover_ravetodes_hatulrol_alkalmas` levéve és a katalógusból is törölve (csak a Garott hordozta, a saját szabálya már Orvtámadásból Belharcot ad). Sebzésjelleg: `nincs`. A megkötése használati követelmény lett.
 - ✅ Kész: Tőr (`+3` → `+1`) és Tőr, ököl (`+4` → `+2`): `pancelszuro_belharcban` levéve, ez a Tőr, páncélszúró szakterülete.
 - ✅ Kész: Tőr, páncélszúró (`+4` → `+2`): `manover_preciz_tamadas_pontosabb` levéve (`extrak_kivétel`): vastag, merev penge, erőből nyomják a résbe, nem finom szike.
 - ✅ Kész: Kard, lovag (`+4` → `+2`): `manover_preciz_tamadas_resek_kozott` levéve. Szabály: a másfélkezes kard tud félkardozni, az egykezes nem (kivétel: Tőrkard, keskeny, merev szúrópenge).
