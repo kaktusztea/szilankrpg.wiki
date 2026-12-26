@@ -1977,6 +1977,8 @@ Kis Pajzs
   Extrák:
     Belharcos fegyver
   Táp SUM: +2
+  Használat:
+    Pajzshasználat fortély
   Súly: könnyű;  Min Erő: -
   Megjegyzés: -
 ```
@@ -1997,6 +1999,8 @@ Közepes Pajzs
     Belharcos fegyver
     Manőver Áttörés alkalmas
   Táp SUM: +3
+  Használat:
+    Pajzshasználat fortély
   Súly: átlagos;  Min Erő: 1
   Megjegyzés: -
 ```
@@ -2017,6 +2021,8 @@ Nagy Pajzs
     Belharcos fegyver
     Manőver Áttörés alkalmas
   Táp SUM: +3
+  Használat:
+    Pajzshasználat fortély
   Súly: nehéz;  Min Erő: 2
   Megjegyzés: Legfeljebb 2 fegyverhossz-kategóriájú fegyver lehet a másik
     kézben. Minden plusz 1 fegyverhossz-kategória TÉ:-3 büntetést ad.
