@@ -469,7 +469,7 @@ súly   (önálló tengely; a fegyverhossz+alapanyag adta "természetes" súlyt�
    • Erő-követelmény: +3
 
   Erő-követelmény mechanika: ✅ KÉSZ (éles: `md/064_02_06_erobonusz_erolimit.md` → "Fegyverek Erő
-   követelménye"; webapp: `combat-roll-info.ts` `collectDobásInfo`, `fegyverek_v2.json` erő_követelmény mező)
+   követelménye"; webapp: `combat-roll-info.ts` `collectDobásInfo`, `fegyverek_v2.json` használat_követelmény, `tulajdonság` sor)
    Ha a viselő Erő-je < a fegyver súly-kategóriájának követelménye: Hátrány-1 Támadó dobásra.
    → Egyszerű, nem skálázott (binary) büntetés - nincs pontonkénti TÉ/Sebesség-levonás, nincs
      Erőbónusz-SP maxolás; a korábbi, itt tervezett skálázott verzió (lásd git history) nem
@@ -1390,7 +1390,7 @@ Ezek a régi éles rendszer értékei, amelyekhez a generátort validáltuk → 
 
 ### ✅ Megoldott döntések
 
-- **Erő-követelmény mechanika** (súly paraméter, nehéz/súlyos) → **✅ KÉSZ, éles szabály + implementálva** (`md/064_02_06_erobonusz_erolimit.md` → "Fegyverek Erő követelménye"): ha a viselő Erő-je < a fegyver súly-kategóriájának követelménye (nehéz: `2`, súlyos: `3`), **Hátrány-1 Támadó dobásra**. Egyszerű, nem skálázott (binary) büntetés - a korábban itt tervezett skálázott verzió (pontonkénti `TÉ:-2, Sebesség:+1` + Erőbónusz-SP maxolás) NEM ez lett, az éles szabály a mérvadó. Data layer: `modell.py` `modok()` kiadja az effektív (idea/alapanyag/nyélanyag súly-shift utáni) `erő_követelmény`-t, a `json_export.py` fegyver-szintű mezőként exportálja (`fegyverek_v2.json`). Webapp: `combat-roll-info.ts` `collectDobásInfo` opcionális `aktívFegyver` paraméterrel kiértékeli (`karakter.tulajdonságok.erő < aktívFegyver.erő_követelmény` → Hátrány-1 a `té_dobás`-ra), bekötve a `HarcScreen.tsx` Támadó dobás popup-jába.
+- **Erő-követelmény mechanika** (súly paraméter, nehéz/súlyos) → **✅ KÉSZ, éles szabály + implementálva** (`md/064_02_06_erobonusz_erolimit.md` → "Fegyverek Erő követelménye"): ha a viselő Erő-je < a fegyver súly-kategóriájának követelménye (nehéz: `2`, súlyos: `3`), **Hátrány-1 Támadó dobásra**. Egyszerű, nem skálázott (binary) büntetés - a korábban itt tervezett skálázott verzió (pontonkénti `TÉ:-2, Sebesség:+1` + Erőbónusz-SP maxolás) NEM ez lett, az éles szabály a mérvadó. Data layer: `modell.py` `modok()` kiadja az effektív (idea/alapanyag/nyélanyag súly-shift utáni) `erő_követelmény`-t, a `json_export.py` a fegyver `használat_követelmény` listájába írja `tulajdonság` sorként (`fegyverek_v2.json`). Webapp: `combat-roll-info.ts` `collectDobásInfo` opcionális `aktívFegyver` paraméterrel kiértékeli (`használatHiány` → Hátrány-1 a `té_dobás`-ra), bekötve a `HarcScreen.tsx` Támadó dobás popup-jába.
 
 - **Meneth `erőbónusz_limit`** → **`99` (nincs plafon).** A régi táblában a Meneth `99/0`-t kapott, de a `/0` részt egyetlen szabály sem magyarázza (a Speciális mező csak az „SFÉ duplán számít ellene"-t említi). Az új, egy-aktoros modellben a `99` a mérvadó; ha a `/0` később valós mechanikának bizonyul, külön szabály + aktormód nyithatja újra.
 
